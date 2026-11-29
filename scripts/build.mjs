@@ -16,6 +16,16 @@ const TAXONOMY_FILE = path.join(ROOT, "taxonomy.json");
 const UNCATEGORIZED = "미분류";
 
 const flags = new Set(process.argv.slice(2));
+
+// 형광펜을 GitHub에 남길 저장소(app/config.json 과 같은 값)
+const highlightRepo = (() => {
+  try {
+    const config = JSON.parse(fs.readFileSync(path.join(ROOT, "app", "config.json"), "utf8"));
+    return { owner: config.owner || "", repo: config.repo || "", branch: config.branch || "main" };
+  } catch {
+    return { owner: "", repo: "", branch: "main" };
+  }
+})();
 const WATCH = flags.has("--watch");
 const NO_PDF = flags.has("--no-pdf");
 
@@ -260,7 +270,7 @@ function shiftHeadings(html) {
   return html.replace(/<(\/?)h([234])(\s|>)/g, (whole, close, level, rest) => `<${close}h${Number(level) - 1}${rest}`);
 }
 
-function buildPage({ title, body, css, nav = "" }) {
+function buildPage({ title, body, css, nav = "", page = "" }) {
   return `<!doctype html>
 <html lang="ko">
 <head>
@@ -275,9 +285,32 @@ ${css}
 <main class="sheet">
 ${nav}${body}
 </main>
+${page ? highlightScript(page) : ""}
 </body>
 </html>
 `;
+}
+
+// 형광펜·밑줄 — 페이지마다 같은 스크립트를 넣고, 저장 위치(highlights/<page>.json)를 알려 준다.
+// 저장소에 커밋된 형광펜은 HTML 안에 구워 두어, 스크립트가 못 불러와도 그대로 보이게 한다.
+function highlightScript(page) {
+  const script = fs.readFileSync(path.join(TEMPLATES, "highlight.js"), "utf8");
+  const config = { page, ...highlightRepo };
+  const seedFile = path.join(ROOT, "highlights", `${page}.json`);
+  let seed = [];
+  if (fs.existsSync(seedFile)) {
+    try {
+      const data = JSON.parse(fs.readFileSync(seedFile, "utf8"));
+      seed = (data.items || []).filter((item) => !item.d);
+    } catch {
+      seed = [];
+    }
+  }
+  return `<script>window.FMHL_CFG=${JSON.stringify(config).replace(/</g, "\\u003c")};</script>
+<script>window.FMHL_SEED=${JSON.stringify({ items: seed }).replace(/</g, "\\u003c")};</script>
+<script>
+${script}
+</script>`;
 }
 
 function printPdf(chrome, htmlPath, pdfPath) {
@@ -709,7 +742,7 @@ ${extraRows}
 })();
 </script>`;
 
-  return buildPage({ title: "가정의학과 기출 개념 단권화", body, css });
+  return buildPage({ title: "가정의학과 기출 개념 단권화", body, css, page: "index" });
 }
 
 function build() {
@@ -736,6 +769,7 @@ function build() {
       buildPage({
         title: `${entry.division} — 기본 정리`,
         css,
+        page: `base/${entry.slug}`,
         nav: `<nav class="topnav"><a href="../index.html">← 목록으로</a></nav>`,
         body: `<article class="note">
 <div class="meta"><span>기본 정리 · ${escapeHtml(entry.sources)}</span></div>
@@ -759,6 +793,7 @@ ${shiftHeadings(entry.html)}
       buildPage({
         title: note.title,
         css,
+        page: `html/${note.id}`,
         nav: `<nav class="topnav"><a href="../index.html">← 목록으로</a></nav>`,
         body: `<article class="note">
 <div class="meta"><span>${escapeHtml(meta)}</span></div>

@@ -1,0 +1,813 @@
+/* fm_board_enhance — 형광펜 · 밑줄
+ *
+ * 빌드된 HTML(base/*.html, html/<id>.html, index.html) 어디서든 같은 기능이 뜬다.
+ *   · 글자를 끌어 선택하면 고른 도구(형광펜·밑줄·물결 밑줄)로 칠해진다.
+ *   · 칠한 곳을 누르면 골라지고, 그 상태에서 다른 범위를 끌면 그 범위로 다시 칠해진다.
+ *   · 지우개로 누르거나, 고른 뒤 Delete 로 지운다.
+ *
+ * 남기는 곳 세 군데 — 어느 기기에서 봐도 같게 보인다.
+ *   1) localStorage: 이 브라우저에 즉시.
+ *   2) GitHub 저장소 highlights/<페이지>.json: 토큰이 있으면 자동 커밋 → 다른 기기·다른 브라우저가 읽는다.
+ *      (읽기는 토큰 없이 raw.githubusercontent.com 에서 공개 저장소라 가능)
+ *   3) 'HTML로 저장': 지금 상태를 파일 안에 구워 내려받는다(어디서 열어도 그대로).
+ * 위치는 본문 글자 오프셋으로 기억하고, 글자가 바뀌었으면 인용문으로 다시 찾는다.
+ */
+(function () {
+  "use strict";
+
+  var CFG = window.FMHL_CFG || {};
+  var COLORS = ["#f7e07a", "#b8e6b4", "#f6c2d4", "#bcd8f5"];
+  var TYPES = { hl: "형광펜", u: "밑줄", w: "물결 밑줄" };
+  var TAGS = { hl: "mark", u: "span", w: "span" };
+  var pagePath = CFG.page || decodeURIComponent(location.pathname.replace(/^\/+/, "")).replace(/\.html?$/i, "");
+  var LOCAL_KEY = "fmhl:v1:" + pagePath;
+  var TOKEN_KEY = "fm_gh_token";
+  // 파일 이름은 페이지 경로 그대로(한글도 그대로) — 빌드가 같은 경로로 읽는다
+  var remotePath = "highlights/" + pagePath + ".json";
+
+  var container =
+    document.querySelector("article.note") || document.querySelector("main.sheet") || document.body;
+  var items = [];
+  var mode = "hl"; // hl | u | w | erase
+  var color = COLORS[0];
+  var selectedId = null;
+  var bar = null;
+  var countEl = null;
+  var statusEl = null;
+  var memoryOnly = false;
+  var remoteSha = null;
+  var syncing = false;
+  var syncTimer = null;
+
+  // ---------- 저장 ----------
+  function normalize(item) {
+    if (!item || typeof item.s !== "number" || typeof item.e !== "number" || item.e <= item.s) return null;
+    var type = TYPES[item.t] ? item.t : "hl";
+    return {
+      id: String(item.id || "h" + item.s + "-" + item.e),
+      s: item.s,
+      e: item.e,
+      t: type,
+      c: /^#[0-9a-f]{6}$/i.test(item.c || "") ? item.c : COLORS[0],
+      q: typeof item.q === "string" ? item.q : "",
+      ts: typeof item.ts === "number" && item.ts > 0 ? item.ts : 1,
+      d: item.d ? 1 : 0,
+    };
+  }
+
+  function mergeItems(a, b) {
+    var map = new Map();
+    a.concat(b).forEach(function (raw) {
+      var item = normalize(raw);
+      if (!item) return;
+      var old = map.get(item.id);
+      if (!old || item.ts > old.ts) map.set(item.id, item);
+    });
+    // 오래된 지움 표시는 버린다(파일이 무한정 커지지 않게)
+    var floor = Date.now() - 60 * 24 * 60 * 60 * 1000;
+    return [...map.values()].filter(function (item) {
+      return !item.d || item.ts > floor;
+    });
+  }
+
+  function fromRaw(raw) {
+    if (!raw) return [];
+    try {
+      var data = JSON.parse(raw);
+      if (Array.isArray(data)) return data;
+      if (data && Array.isArray(data.items)) return data.items;
+    } catch (error) {}
+    return [];
+  }
+
+  function localItems() {
+    try {
+      return fromRaw(localStorage.getItem(LOCAL_KEY));
+    } catch (error) {
+      memoryOnly = true;
+      return [];
+    }
+  }
+
+  function storeLocal() {
+    try {
+      localStorage.setItem(LOCAL_KEY, JSON.stringify(items));
+    } catch (error) {
+      memoryOnly = true;
+    }
+    updateCount();
+  }
+
+  function liveItems() {
+    return items.filter(function (item) {
+      return !item.d;
+    });
+  }
+
+  function updateCount() {
+    if (!countEl) return;
+    countEl.textContent = liveItems().length ? liveItems().length + "곳" : "없음";
+  }
+
+  function setStatus(text, tone) {
+    if (!statusEl) return;
+    statusEl.textContent = text;
+    statusEl.dataset.tone = tone || "";
+  }
+
+  // ---------- GitHub 동기화 ----------
+  function token() {
+    if (CFG.token) return CFG.token;
+    try {
+      return localStorage.getItem(TOKEN_KEY) || "";
+    } catch (error) {
+      return "";
+    }
+  }
+
+  function rawUrl() {
+    if (!CFG.owner || !CFG.repo) return "";
+    var url =
+      "https://raw.githubusercontent.com/" + CFG.owner + "/" + CFG.repo + "/" + (CFG.branch || "main") + "/" + remotePath;
+    var encoded = url.split("/").map(function (part, i) { return i < 5 ? part : encodeURIComponent(decodeURIComponent(part)); }).join("/");
+    return encoded + "?t=" + Date.now();
+  }
+
+  function apiUrl() {
+    var path = remotePath.split("/").map(encodeURIComponent).join("/");
+    return "https://api.github.com/repos/" + CFG.owner + "/" + CFG.repo + "/contents/" + path;
+  }
+
+  function authHeaders() {
+    var headers = { Accept: "application/vnd.github+json" };
+    if (token()) headers.Authorization = "Bearer " + token();
+    return headers;
+  }
+
+  function fromBase64(text) {
+    try {
+      var binary = atob(String(text || "").replace(/\s/g, ""));
+      return new TextDecoder().decode(Uint8Array.from(binary, function (c) { return c.charCodeAt(0); }));
+    } catch (error) {
+      return "";
+    }
+  }
+
+  function toBase64(text) {
+    var bytes = new TextEncoder().encode(text);
+    var binary = "";
+    bytes.forEach(function (b) {
+      binary += String.fromCharCode(b);
+    });
+    return btoa(binary);
+  }
+
+  async function loadRemote() {
+    if (!CFG.owner || !CFG.repo) return [];
+    try {
+      var response = await fetch(rawUrl(), { cache: "no-store" });
+      if (!response.ok) return [];
+      return fromRaw(await response.text());
+    } catch (error) {
+      return [];
+    }
+  }
+
+  async function pushRemote() {
+    if (!CFG.owner || !CFG.repo) return;
+    if (!token()) {
+      setStatus("동기화 안 됨", "off");
+      return;
+    }
+    if (syncing) return;
+    syncing = true;
+    setStatus("동기화 중…", "");
+    try {
+      // 서버 판과 내 판을 합친 뒤 커밋한다(다른 기기에서 칠한 것도 살린다)
+      var remote = [];
+      var sha = remoteSha;
+      var headers = authHeaders();
+      var current = await fetch(apiUrl() + "?ref=" + encodeURIComponent(CFG.branch || "main"), { headers: headers });
+      if (current.ok) {
+        var data = await current.json();
+        sha = data.sha || sha;
+        remote = fromRaw(fromBase64(data.content));
+      } else if (current.status === 401 || current.status === 403) {
+        setStatus("토큰을 확인하세요", "off");
+        syncing = false;
+        return;
+      }
+      var merged = mergeItems(remote, items);
+      items = merged;
+      storeLocal();
+      render();
+
+      var putOnce = async function (baseSha) {
+        var body = JSON.stringify({ page: pagePath, updated: new Date().toISOString(), items: items }, null, 1);
+        return fetch(apiUrl(), {
+          method: "PUT",
+          headers: { ...headers, "Content-Type": "application/json" },
+          body: JSON.stringify({
+            message: "highlight: " + pagePath,
+            content: toBase64(body),
+            branch: CFG.branch || "main",
+            ...(baseSha ? { sha: baseSha } : {}),
+          }),
+        });
+      };
+
+      var put = await putOnce(sha);
+      // 다른 기기가 먼저 올렸으면(409) 그 판을 다시 받아 합치고 한 번 더 시도한다
+      if (put.status === 409) {
+        var again = await fetch(apiUrl() + "?ref=" + encodeURIComponent(CFG.branch || "main"), { headers: headers });
+        if (again.ok) {
+          var fresh = await again.json();
+          items = mergeItems(fromRaw(fromBase64(fresh.content)), items);
+          storeLocal();
+          render();
+          put = await putOnce(fresh.sha);
+        }
+      }
+      if (!put.ok) {
+        var detail = await put.json().catch(function () { return {}; });
+        setStatus(put.status === 401 || put.status === 403 ? "토큰 권한 필요" : put.status + " " + (detail.message || "저장 실패"), "off");
+      } else {
+        var saved = await put.json().catch(function () { return {}; });
+        remoteSha = saved.content && saved.content.sha ? saved.content.sha : remoteSha;
+        setStatus("저장됨", "on");
+      }
+    } catch (error) {
+      setStatus("동기화 실패", "off");
+    }
+    syncing = false;
+  }
+
+  function queueSync() {
+    if (syncTimer) clearTimeout(syncTimer);
+    if (!token()) {
+      setStatus("이 기기만", "off");
+      return;
+    }
+    setStatus("저장 대기…", "");
+    syncTimer = setTimeout(function () {
+      syncTimer = null;
+      pushRemote();
+    }, 1200);
+  }
+
+  function askToken() {
+    var value = window.prompt(
+      "다른 기기와 형광펜을 함께 쓰려면 GitHub 토큰이 필요하다.\n" +
+        "(fine-grained token · 권한: Contents = Read and write · 이 저장소만)\n" +
+        "이 브라우저에만 저장되고, 저장소 highlights/ 폴더에 커밋된다.",
+    );
+    if (!value) return false;
+    try {
+      localStorage.setItem(TOKEN_KEY, value.trim());
+    } catch (error) {
+      return false;
+    }
+    pushRemote();
+    return true;
+  }
+
+  async function syncNow() {
+    if (!token()) {
+      askToken();
+      return;
+    }
+    setStatus("불러오는 중…", "");
+    var remote = await loadRemote();
+    items = mergeItems(items, remote);
+    storeLocal();
+    render();
+    setStatus("불러옴", "on");
+    pushRemote();
+  }
+
+  // ---------- 글자 오프셋 ----------
+  function skipNode(node) {
+    var parent = node.parentElement;
+    if (!parent) return true;
+    return !!parent.closest("script,style,noscript,.fmhl-bar");
+  }
+
+  function textNodes() {
+    var walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (node) {
+        if (!node.nodeValue) return NodeFilter.FILTER_REJECT;
+        return skipNode(node) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+      },
+    });
+    var list = [];
+    var node;
+    while ((node = walker.nextNode())) list.push(node);
+    return list;
+  }
+
+  function textOf() {
+    return textNodes()
+      .map(function (node) {
+        return node.nodeValue;
+      })
+      .join("");
+  }
+
+  function offsetOf(node, offset) {
+    try {
+      if (!container.contains(node) && node !== container) return null;
+      var range = document.createRange();
+      range.selectNodeContents(container);
+      range.setEnd(node, offset);
+      return range.toString().length;
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function unwrap(el) {
+    var parent = el.parentNode;
+    if (!parent) return;
+    while (el.firstChild) parent.insertBefore(el.firstChild, el);
+    parent.removeChild(el);
+  }
+
+  function clearMarks() {
+    container.querySelectorAll("[data-hl]").forEach(unwrap);
+    container.normalize();
+  }
+
+  function wrapRange(start, end, item) {
+    var nodes = textNodes();
+    var segments = [];
+    var pos = 0;
+    for (var i = 0; i < nodes.length; i += 1) {
+      var node = nodes[i];
+      var len = node.nodeValue.length;
+      var from = Math.max(start, pos);
+      var to = Math.min(end, pos + len);
+      if (from < to) segments.push([node, from - pos, to - pos]);
+      pos += len;
+      if (pos >= end) break;
+    }
+    for (var j = segments.length - 1; j >= 0; j -= 1) {
+      var pair = segments[j];
+      var target = pair[0];
+      var localStart = pair[1];
+      var localEnd = pair[2];
+      if (localEnd < target.nodeValue.length) target.splitText(localEnd);
+      if (localStart > 0) target = target.splitText(localStart);
+      var el = document.createElement(TAGS[item.t] || "mark");
+      el.className = item.t === "hl" ? "fm-hl" : item.t === "u" ? "fm-u" : "fm-u fm-u-wavy";
+      el.dataset.hl = item.id;
+      el.style.setProperty("--hl", item.c);
+      el.title = TYPES[item.t] + " · 누르면 선택 · Delete 로 지우기";
+      target.parentNode.insertBefore(el, target);
+      el.appendChild(target);
+    }
+  }
+
+  function findQuote(text, item) {
+    var needle = item.q;
+    if (!needle) return null;
+    var index = text.indexOf(needle);
+    var best = -1;
+    while (index >= 0) {
+      if (best < 0 || Math.abs(index - item.s) < Math.abs(best - item.s)) best = index;
+      index = text.indexOf(needle, index + 1);
+    }
+    return best >= 0 ? best : null;
+  }
+
+  function render() {
+    clearMarks();
+    var text = textOf();
+    var list = liveItems()
+      .filter(function (item) {
+        return text.slice(item.s, item.e).length > 0;
+      })
+      .sort(function (a, b) {
+        return a.s - b.s;
+      });
+
+    // 글자가 바뀐 페이지는 저장된 오프셋이 어긋난다 — 인용문으로 위치를 다시 찾는다
+    list.forEach(function (item) {
+      if (!item.q) return;
+      if (text.slice(item.s, item.s + item.q.length) === item.q) return;
+      var found = findQuote(text, item);
+      if (found === null) {
+        item.d = 1;
+        item.ts = Date.now();
+        item.q = "";
+        return;
+      }
+      item.e = Math.min(text.length, found + (item.e - item.s));
+      item.s = found;
+    });
+
+    list
+      .filter(function (item) {
+        return !item.d && text.slice(item.s, item.e).trim();
+      })
+      .sort(function (a, b) {
+        return b.s - a.s;
+      })
+      .forEach(function (item) {
+        wrapRange(item.s, item.e, item);
+      });
+
+    if (selectedId) select(selectedId);
+    updateCount();
+  }
+
+  // ---------- 칠하기 · 지우기 ----------
+  function currentSelection() {
+    var sel = window.getSelection();
+    if (!sel || sel.rangeCount === 0 || sel.isCollapsed) return null;
+    var range = sel.getRangeAt(0);
+    if (!container.contains(range.commonAncestorContainer)) return null;
+    if (range.commonAncestorContainer.parentElement && range.commonAncestorContainer.parentElement.closest(".fmhl-bar")) return null;
+    var start = offsetOf(range.startContainer, range.startOffset);
+    var end = offsetOf(range.endContainer, range.endOffset);
+    if (start === null || end === null) return null;
+    if (end < start) {
+      var swap = start;
+      start = end;
+      end = swap;
+    }
+    if (end - start < 1) return null;
+    if (!textOf().slice(start, end).trim()) return null;
+    return { s: start, e: end };
+  }
+
+  function paint(range) {
+    var text = textOf();
+    var previous = items.find(function (item) {
+      return item.id === selectedId;
+    });
+    var usedType = previous ? previous.t : mode;
+    var usedColor = previous ? previous.c : color;
+    var id = "h" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 6);
+    var now = Date.now();
+
+    // 새 범위와 겹치는 기존 표시는 지운다(다시 칠하기 = 범위 재지정)
+    var kept = [];
+    items.forEach(function (item) {
+      if (item.d) {
+        kept.push(item);
+        return;
+      }
+      if (item.id === selectedId) {
+        kept.push({ id: item.id, s: item.s, e: item.e, t: item.t, c: item.c, q: "", ts: now, d: 1 });
+        return;
+      }
+      if (item.e <= range.s || item.s >= range.e) {
+        kept.push(item);
+        return;
+      }
+      kept.push({ id: item.id, s: item.s, e: item.e, t: item.t, c: item.c, q: "", ts: now, d: 1 });
+    });
+
+    kept.push({
+      id: id,
+      s: range.s,
+      e: range.e,
+      t: usedType,
+      c: usedColor,
+      q: text.slice(range.s, Math.min(range.e, range.s + 80)),
+      ts: now,
+      d: 0,
+    });
+    items = kept;
+    selectedId = null;
+    storeLocal();
+    render();
+    queueSync();
+  }
+
+  function removeById(id) {
+    var item = items.find(function (entry) {
+      return entry.id === id;
+    });
+    if (!item || item.d) return;
+    item.d = 1;
+    item.ts = Date.now();
+    item.q = "";
+    if (selectedId === id) selectedId = null;
+    storeLocal();
+    render();
+    queueSync();
+  }
+
+  function removeOverlapping(range) {
+    var now = Date.now();
+    var hit = 0;
+    items.forEach(function (item) {
+      if (item.d) return;
+      if (item.s < range.e && item.e > range.s) {
+        item.d = 1;
+        item.ts = now;
+        item.q = "";
+        hit += 1;
+      }
+    });
+    if (hit) {
+      storeLocal();
+      render();
+      queueSync();
+    }
+    return hit;
+  }
+
+  function select(id) {
+    selectedId = id;
+    container.querySelectorAll("[data-hl]").forEach(function (el) {
+      el.classList.toggle("is-selected", el.dataset.hl === id);
+    });
+    updateHint();
+  }
+
+  function clearSelection() {
+    selectedId = null;
+    container.querySelectorAll("[data-hl].is-selected").forEach(function (el) {
+      el.classList.remove("is-selected");
+    });
+    updateHint();
+  }
+
+  function retype(type) {
+    if (!selectedId) return;
+    var item = items.find(function (entry) {
+      return entry.id === selectedId;
+    });
+    if (!item) return;
+    item.t = type;
+    item.c = color;
+    item.ts = Date.now();
+    storeLocal();
+    render();
+    select(selectedId);
+    queueSync();
+  }
+
+  // ---------- UI ----------
+  function updateHint() {
+    if (!bar) return;
+    bar.dataset.mode = mode;
+    var hint = bar.querySelector(".fmhl-hint");
+    if (hint) {
+      hint.textContent =
+        mode === "erase"
+          ? "지우개: 칠한 곳을 누르면 지워진다"
+          : selectedId
+            ? "고른 곳 · 다른 범위를 끌면 그 범위로 다시 칠해진다"
+            : "끌어서 칠하기 · 누르면 고르기";
+    }
+    bar.querySelectorAll("[data-mode]").forEach(function (button) {
+      button.classList.toggle("is-on", button.dataset.mode === mode);
+    });
+    bar.querySelectorAll("[data-color]").forEach(function (button) {
+      button.classList.toggle("is-on", button.dataset.color === color);
+    });
+  }
+
+  function buildBar() {
+    bar = document.createElement("div");
+    bar.className = "fmhl-bar";
+    bar.setAttribute("role", "toolbar");
+    bar.setAttribute("aria-label", "형광펜과 밑줄");
+    bar.innerHTML =
+      '<span class="fmhl-group">' +
+      '<button type="button" data-mode="hl" title="형광펜 (M)">형광펜</button>' +
+      '<button type="button" data-mode="u" title="밑줄 (U)">밑줄</button>' +
+      '<button type="button" data-mode="w" title="물결 밑줄 (W)">물결</button>' +
+      '<button type="button" data-mode="erase" title="지우개 (E)">지우개</button>' +
+      "</span>" +
+      '<span class="fmhl-group">' +
+      COLORS.map(function (c) {
+        return '<button type="button" class="fmhl-swatch" data-color="' + c + '" style="--sw:' + c + '" aria-label="색"></button>';
+      }).join("") +
+      "</span>" +
+      '<span class="fmhl-count" title="칠한 곳">없음</span>' +
+      '<span class="fmhl-status"></span>' +
+      '<span class="fmhl-group fmhl-tools">' +
+      '<button type="button" data-act="sync" class="fmhl-sync" title="깃허브와 맞추기 — 다른 기기에서도 같은 형광펜">동기화</button>' +
+      '<button type="button" data-act="download" title="지금 상태를 담아 HTML 파일로 내려받기">HTML 저장</button>' +
+      '<button type="button" data-act="clear" title="이 페이지의 형광펜·밑줄을 모두 지운다">모두 지우기</button>' +
+      '<button type="button" data-act="hide" class="fmhl-hide" title="도구 막대 숨기기 (M 다시 누르면 열린다)">×</button>' +
+      "</span>" +
+      '<span class="fmhl-hint"></span>';
+    document.body.appendChild(bar);
+    countEl = bar.querySelector(".fmhl-count");
+    statusEl = bar.querySelector(".fmhl-status");
+
+    bar.querySelectorAll("[data-mode]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        if (selectedId && button.dataset.mode !== "erase") {
+          mode = button.dataset.mode;
+          retype(mode);
+          return;
+        }
+        setMode(button.dataset.mode);
+      });
+    });
+    bar.querySelectorAll("[data-color]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        color = button.dataset.color;
+        if (selectedId) {
+          var item = items.find(function (entry) {
+            return entry.id === selectedId;
+          });
+          if (item) {
+            item.c = color;
+            item.ts = Date.now();
+            storeLocal();
+            render();
+            select(selectedId);
+            queueSync();
+          }
+        }
+        updateHint();
+      });
+    });
+    bar.querySelector('[data-act="clear"]').addEventListener("click", function () {
+      var live = liveItems();
+      if (!live.length) return;
+      if (!window.confirm("이 페이지의 형광펜·밑줄 " + live.length + "곳을 모두 지울까요?")) return;
+      var now = Date.now();
+      live.forEach(function (item) {
+        item.d = 1;
+        item.ts = now;
+        item.q = "";
+      });
+      selectedId = null;
+      storeLocal();
+      render();
+      queueSync();
+    });
+    bar.querySelector('[data-act="download"]').addEventListener("click", download);
+    bar.querySelector('[data-act="sync"]').addEventListener("click", syncNow);
+    bar.querySelector('[data-act="hide"]').addEventListener("click", function () {
+      bar.hidden = true;
+      document.documentElement.classList.remove("fmhl-on");
+    });
+    document.documentElement.classList.add("fmhl-on");
+    updateHint();
+    updateCount();
+  }
+
+  function setMode(next) {
+    mode = next;
+    bar.hidden = false;
+    document.documentElement.classList.add("fmhl-on");
+    updateHint();
+  }
+
+  function download() {
+    var doc = document.cloneNode(true);
+    var cloneBar = doc.querySelector(".fmhl-bar");
+    if (cloneBar) cloneBar.remove();
+
+    var cloneContainer = doc.querySelector("article.note") || doc.querySelector("main.sheet") || doc.body;
+    cloneContainer.querySelectorAll("[data-hl]").forEach(unwrap);
+    cloneContainer.normalize();
+
+    // 원래 HTML 에 구워 둔 씨앗은 지우고, 지금 상태로 다시 심는다
+    doc.querySelectorAll("script").forEach(function (script) {
+      if (script.textContent && script.textContent.indexOf("FMHL_SEED") >= 0) script.remove();
+    });
+    var seed = doc.createElement("script");
+    seed.textContent =
+      "window.FMHL_SEED=" +
+      JSON.stringify({ items: items.filter(function (item) { return !item.d; }) }) +
+      ";";
+    doc.head.appendChild(seed);
+
+    var name = decodeURIComponent(location.pathname.split("/").pop() || "page.html");
+    var blob = new Blob(["\uFEFF" + doc.documentElement.outerHTML], { type: "text/html;charset=utf-8" });
+    var link = doc.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = name.replace(/\.html?$/i, "") + "-표시.html";
+    link.click();
+    setTimeout(function () {
+      URL.revokeObjectURL(link.href);
+    }, 4000);
+    setStatus("파일로 저장됨", "on");
+  }
+
+  // ---------- 사건 ----------
+  function onSelectEnd() {
+    var range = currentSelection();
+    if (!range) {
+      clearSelection();
+      return;
+    }
+    if (bar && bar.hidden) bar.hidden = false;
+    if (mode === "erase") {
+      removeOverlapping(range);
+      window.getSelection().removeAllRanges();
+      return;
+    }
+    paint(range);
+    window.getSelection().removeAllRanges();
+  }
+
+  // 칠한 곳을 눌렀을 때는 선택(고르기)로 처리한다 — 끌기가 아니므로 칠하지 않는다
+  function onMark(target) {
+    return !!(target && target.closest && target.closest("[data-hl]"));
+  }
+
+  document.addEventListener("mouseup", function (event) {
+    if (bar && bar.contains(event.target)) return;
+    if (onMark(event.target) && window.getSelection().isCollapsed) return;
+    setTimeout(onSelectEnd, 0);
+  });
+
+  document.addEventListener("touchend", function (event) {
+    if (bar && bar.contains(event.target)) return;
+    if (onMark(event.target) && window.getSelection().isCollapsed) return;
+    setTimeout(onSelectEnd, 260);
+  });
+
+  container.addEventListener("click", function (event) {
+    var el = event.target.closest && event.target.closest("[data-hl]");
+    if (!el) return;
+    if (mode === "erase" || event.altKey) {
+      event.preventDefault();
+      removeById(el.dataset.hl);
+      return;
+    }
+    select(el.dataset.hl);
+  });
+
+  document.addEventListener("keydown", function (event) {
+    var target = event.target;
+    if (target && (target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName))) return;
+    if (event.metaKey || event.ctrlKey || event.altKey) return;
+
+    if (event.key === "Escape") {
+      clearSelection();
+      if (mode === "erase") setMode("hl");
+      return;
+    }
+    if (event.key === "m" || event.key === "M") {
+      setMode("hl");
+      return;
+    }
+    if (event.key === "u" || event.key === "U") {
+      if (selectedId) retype("u");
+      else setMode("u");
+      return;
+    }
+    if (event.key === "w" || event.key === "W") {
+      if (selectedId) retype("w");
+      else setMode("w");
+      return;
+    }
+    if (event.key === "e" || event.key === "E") {
+      setMode("erase");
+      return;
+    }
+    if ((event.key === "Delete" || event.key === "Backspace") && selectedId) {
+      event.preventDefault();
+      removeById(selectedId);
+      return;
+    }
+    if (selectedId && event.key === "Enter") clearSelection();
+  });
+
+  window.addEventListener("storage", function (event) {
+    if (event.key !== LOCAL_KEY) return;
+    items = mergeItems(items, localItems());
+    render();
+  });
+
+  // ---------- 시작 ----------
+  async function boot() {
+    var seed = window.FMHL_SEED && Array.isArray(window.FMHL_SEED.items) ? window.FMHL_SEED.items : [];
+    items = mergeItems(items, localItems().concat(seed));
+    render();
+    bindBar();
+
+    if (CFG.owner && CFG.repo) {
+      setStatus("불러오는 중…", "");
+      var remote = await loadRemote();
+      if (remote.length) {
+        var before = JSON.stringify(items);
+        items = mergeItems(items, remote);
+        if (JSON.stringify(items) !== before) {
+          storeLocal();
+          render();
+        }
+      }
+      setStatus(token() ? "깃허브 연결" : "이 기기에만", token() ? "on" : "off");
+    }
+  }
+
+  function bindBar() {
+    buildBar();
+    if (memoryOnly) setStatus("저장 막힘", "off");
+  }
+
+  boot();
+})();

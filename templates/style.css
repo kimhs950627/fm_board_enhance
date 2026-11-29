@@ -673,3 +673,137 @@ hr {
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+
+/* ── 형광펜 · 밑줄 (화면 전용, 인쇄에서도 남는다) ───────────────── */
+
+mark.fm-hl,
+span.fm-u {
+  background-color: var(--hl, #f7e07a);
+  color: inherit;
+  padding: 0.06em 0;
+  border-radius: 2px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  cursor: pointer;
+}
+
+span.fm-u {
+  background: none;
+  border-bottom: 2px solid var(--hl, #f7e07a);
+  border-radius: 0;
+  padding-bottom: 0.08em;
+  text-decoration: none;
+}
+
+span.fm-u.fm-u-wavy {
+  border-bottom: none;
+  text-decoration: underline wavy var(--hl, #f7e07a);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+mark.fm-hl.is-selected,
+span.fm-u.is-selected {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 1px;
+}
+
+.fmhl-bar {
+  position: fixed;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  max-width: min(1000px, calc(100vw - 24px));
+  padding: 8px 10px;
+  background: var(--color-paper);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius, 4px);
+  outline: 3px solid var(--color-surface-0);
+  font-size: var(--text-small);
+}
+
+.fmhl-bar[hidden] { display: none; }
+
+/* 도구 막대가 본문 끝을 가리지 않게 */
+html.fmhl-on .sheet { padding-bottom: 132px; }
+
+.fmhl-bar button {
+  font: inherit;
+  padding: 5px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface-0);
+  color: var(--color-text-1);
+  cursor: pointer;
+}
+
+.fmhl-bar button:hover { border-color: var(--color-border-strong); }
+
+.fmhl-bar button.is-on {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-text-on-accent);
+}
+
+.fmhl-bar .fmhl-group {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.fmhl-bar .fmhl-tools { margin-left: auto; }
+
+.fmhl-bar .fmhl-swatch {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border-radius: 50%;
+  background: var(--sw);
+}
+
+.fmhl-bar .fmhl-swatch.is-on {
+  outline: 2px solid var(--color-text-1);
+  outline-offset: 2px;
+}
+
+.fmhl-bar .fmhl-sep {
+  width: 1px;
+  height: 20px;
+  background: var(--color-border);
+}
+
+.fmhl-bar .fmhl-count {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--color-surface-1);
+  color: var(--color-text-2);
+  font-size: var(--text-micro);
+  font-variant-numeric: tabular-nums;
+}
+
+.fmhl-bar .fmhl-status { font-size: var(--text-micro); color: var(--color-text-3); }
+.fmhl-bar .fmhl-count:empty { display: none; }
+.fmhl-bar .fmhl-status[data-tone="on"] { color: var(--color-positive); }
+.fmhl-bar .fmhl-status[data-tone="off"] { color: var(--color-warning); }
+
+.fmhl-bar .fmhl-hint {
+  flex: 1 1 220px;
+  font-size: var(--text-micro);
+  color: var(--color-text-3);
+}
+
+.fmhl-bar .fmhl-hide {
+  margin-left: auto;
+  line-height: 1;
+}
+
+@media print {
+  .fmhl-bar { display: none !important; }
+  html.fmhl-on .sheet { padding-bottom: 0; }
+  mark.fm-hl { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

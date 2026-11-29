@@ -9,6 +9,7 @@ on:
       - "app/**"
       - "scripts/**"
       - "templates/**"
+      - "highlights/**"
       - ".github/workflows/build.yml"
   workflow_dispatch:
 
