@@ -2,6 +2,7 @@
 id: 20261128-024028-z1bt
 title: DVT/PE
 created: 2026-11-28T02:40:28
+merged: true
 division: 심혈관
 topics: 심부정맥혈전증 / 폐색전증
 ---

@@ -2,6 +2,7 @@
 id: 20261128-030749-uh5k
 title: 대동맥질환 내용추가
 created: 2026-11-28T03:07:49
+merged: true
 division: 심혈관
 topics: 대동맥 질환
 ---

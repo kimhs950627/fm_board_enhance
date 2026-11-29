@@ -98,7 +98,11 @@ function stripFence(text) {
   return text.replace(/^```(?:markdown)?\n/, "").replace(/\n```$/, "").trim();
 }
 
-/** 문장을 다듬어도 사라지면 안 되는 '내용어'만 남긴다. 목록 번호·흔한 접속사는 검사에서 뺀다. */
+/**
+ * 문장을 다듬어도 사라지면 안 되는 '내용어'만 남긴다.
+ * 소문자 영단어는 한국어로 옮겨도 되는 서술어(m/c cause, most important …)라 검사하지 않고,
+ * 약어·약물명·검사명처럼 대문자가 섞인 표기만 원문 유지를 요구한다.
+ */
 const STOP_LATIN = new Set([
   "the", "and", "or", "vs", "with", "without", "from", "to", "in", "of", "a", "an", "is", "are", "be",
   "for", "by", "on", "as", "per", "via", "if", "then", "not", "no", "all", "was", "it", "this", "that",
@@ -124,9 +128,17 @@ function entityLoss(sourceText, answer) {
   const source = unmarkup(sourceText);
   const ordinals = listOrdinals(source);
   const numbers = (text) => new Set((text.match(/\d+(?:[.,]\d+)?/g) || []));
-  const latin = (text) => new Set((text.match(/[A-Za-z][A-Za-z0-9]{1,}/g) || []).map((w) => w.toLowerCase()));
+  // 한국어로 옮겨도 되는 소문자 서술어(m/c cause, most important …)는 검사하지 않는다.
+  // 약어(DOAC·IVC·AAA)·약물명(Warfarin)·검사명(ABI)처럼 대문자가 섞인 표기만 원문 유지를 요구한다.
+  const latin = (text) =>
+    new Set(
+      (text.match(/[A-Za-z][A-Za-z0-9]{1,}/g) || [])
+        .filter((word) => /^[A-Z0-9]+$/.test(word) || /[A-Z]/.test(word.slice(1)))
+        .map((word) => word.toLowerCase()),
+    );
+  const allLatin = (text) => new Set((text.match(/[A-Za-z][A-Za-z0-9]{1,}/g) || []).map((w) => w.toLowerCase()));
   const answerNumbers = numbers(unmarkup(answer));
-  const answerLatin = latin(unmarkup(answer));
+  const answerLatin = allLatin(unmarkup(answer));
   const missingNumbers = [...numbers(source)]
     .filter((token) => !ordinals.has(token))
     .filter((token) => !answerNumbers.has(token));
