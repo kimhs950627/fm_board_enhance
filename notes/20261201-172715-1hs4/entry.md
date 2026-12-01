@@ -2,6 +2,7 @@
 id: 20261201-172715-1hs4
 title: 염증성 장질환
 created: 2026-12-01T17:27:15
+merged: true
 division: 소화기
 topics: 염증성 장 질환
 ---

@@ -2,6 +2,7 @@
 id: 20261201-170324-l0ib
 title: peptic ulcer with H pylori
 created: 2026-12-01T17:03:24
+merged: true
 division: 소화기
 topics: 소화성 궤양
 ---

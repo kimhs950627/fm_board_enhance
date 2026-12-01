@@ -2,6 +2,7 @@
 id: 20261201-023321-o1do
 title: 식도질환
 created: 2026-12-01T02:33:21
+merged: true
 division: 소화기
 topics: 식도 질환
 ---
