@@ -18,7 +18,7 @@ NS = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "fm 보드시험 단원별정리"
 
-CONTENT_PREFIX = re.compile(r"^(●|○|-|\*|→|⇒|※|▶|[0-9]+[).]|[①-⑩]|[가-힣]\)|\([0-9]+\)|[a-zA-Z])")
+CONTENT_PREFIX = re.compile(r"^(●|○|-|\*|→|⇒|※|▶|[0-9]+[).]|[①-⑩]|[가-힣]\)|\([0-9]+\))")
 HEADER = re.compile(r"^\[(.+)\]$")
 MAX_TOPIC_LEN = 45
 
@@ -49,7 +49,9 @@ def paragraphs(path):
 
 
 def is_topic(text, size, bold):
-    if not bold or size < 24 and size != 0:
+    if size < 24 and size != 0:
+        return False
+    if not bold:
         return False
     if CONTENT_PREFIX.match(text) or len(text) > MAX_TOPIC_LEN:
         return False
