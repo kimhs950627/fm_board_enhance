@@ -242,7 +242,9 @@ function shiftHeadings(html) {
 }
 
 function markdownToHtml(note) {
-  const source = expandTableText(fs.readFileSync(path.join(note.dir, note.file), "utf8"));
+  // 제목 앞에 빈 줄이 없으면 pandoc 이 앞 목록 항목에 삼켜 계층이 사라진다
+  const source = expandTableText(fs.readFileSync(path.join(note.dir, note.file), "utf8"))
+    .replace(/([^\n])\n(#{2,3} )/g, "$1\n\n$2");
   const result = spawnSync(
     "pandoc",
     [

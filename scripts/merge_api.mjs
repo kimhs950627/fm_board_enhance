@@ -128,6 +128,28 @@ function stripFence(text) {
   return text.replace(/^```(?:markdown)?\n/, "").replace(/\n```$/, "").trim();
 }
 
+// 기록이 참조하는 그림을 base/assets/<대단원>/ 으로 옮기고 경로를 그쪽으로 바꾼다.
+// 그러지 않으면 base md 가 notes/<id>/ 에만 있는 파일을 가리켜 pandoc 이 그림을 못 읽는다.
+function adoptImages(id, division, markdown) {
+  const dir = assetDir(division);
+  const local = path.join(NOTES, id);
+  return markdown.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (whole, alt, src) => {
+    if (/^(https?:|data:|assets\/)/.test(src)) return whole;
+    const from = path.join(local, src);
+    if (!fs.existsSync(from)) return whole;
+    fs.mkdirSync(dir, { recursive: true });
+    const name = path.basename(src);
+    const to = path.join(dir, name);
+    if (!fs.existsSync(to)) fs.copyFileSync(from, to);
+    const rel = `assets/${path.basename(dir)}/${name}`;
+    return `![${alt}](${rel})`;
+  });
+}
+
+function assetDir(division) {
+  return path.join(BASE, "assets", division.replace(/[\\/:*?"<>|]/g, "_"));
+}
+
 function markMerged(id) {
   const entry = path.join(NOTES, id, "entry.md");
   const text = fs.readFileSync(entry, "utf8");
@@ -174,7 +196,7 @@ async function mergeOne(id) {
     } catch {
       /* 순서를 모르면 파일 끝에 붙인다 */
     }
-    const updated = `${text.slice(0, insertAt).trimEnd()}\n\n${section}\n${text.slice(insertAt).trimStart()}`;
+    const updated = `${text.slice(0, insertAt).trimEnd()}\n\n${adoptImages(id, division, section)}\n${text.slice(insertAt).trimStart()}`;
     fs.writeFileSync(filePath, updated, "utf8");
     const check = py(["scripts/check_content.py", `base/${file}`, "--quiet"]);
     if (!check.ok) {
@@ -195,9 +217,10 @@ async function mergeOne(id) {
   if (!/^#{3,4} \S/.test(answer)) return { ok: false, reason: "형식 위반" };
   // 모델이 '### ' 로 돌려줘도 원래 레벨을 유지한다(계층이 무너지지 않게)
   const fixed = `${hashes} ${answer.replace(/^#{3,4} /, "")}`;
+  const adopted = adoptImages(id, division, fixed);
 
   const before = text;
-  const updated = [...range.lines.slice(0, range.start), `${fixed.trim()}\n`, ...range.lines.slice(range.end)].join("\n");
+  const updated = [...range.lines.slice(0, range.start), `${adopted.trim()}\n`, ...range.lines.slice(range.end)].join("\n");
   fs.writeFileSync(filePath, updated, "utf8");
 
   const check = py(["scripts/check_content.py", `base/${file}`, "--quiet"]);
