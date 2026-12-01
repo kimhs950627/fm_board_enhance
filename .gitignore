@@ -9,3 +9,5 @@ logs/
 Thumbs.db
 .base-queue.txt
 pat.txt
+__pycache__/
+*.pyc

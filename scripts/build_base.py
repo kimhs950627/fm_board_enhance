@@ -274,9 +274,9 @@ def render_lines(raw_lines: list[str]) -> list[str]:
             name = label.group(1).strip()
             # 이름표(짧고 콜론 없음)는 소제목, 문장·수치 기준은 불릿
             plain_label = (
-                len(name) <= 40
-                and ": " not in name
-                and not name.endswith(":")
+                len(name) <= 45
+                and "," not in name
+                and ":" not in name
                 and not re.search(r"[<>≤≥%]", name)
                 and re.match(r"^[가-힣A-Za-z0-9(]", name)
             )

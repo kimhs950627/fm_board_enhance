@@ -230,6 +230,17 @@ function expandTableText(markdown) {
     .replace(/(<\/table>)[ \t]*\\+\r?\n?/g, "$1\n\n");
 }
 
+// base/*.md 는 소단원을 `###` 로 적는다(문서 h1 은 대단원). 한 페이지 HTML 에서는
+// 대단원이 h1 이므로 소단원·소제목을 한 단계씩 올려 h1 → h2 → h3 계층을 지킨다.
+function shiftHeadings(html) {
+  // 중분류(`## 위장관`)가 있으면 h2·h3·h4 를 그대로 둔다(이미 h1 → h2 → h3).
+  // 없으면 소단원이 h3 이므로 한 단계 올려 h1 → h2 → h3 로 맞춘다.
+  if (/<h2[\s>]/.test(html)) return html;
+  return html.replace(/<(\/?)h([3-6])(\s|>)/g, (whole, close, level, rest) => {
+    return `<${close}h${Math.max(2, Number(level) - 1)}${rest}`;
+  });
+}
+
 function markdownToHtml(note) {
   const source = expandTableText(fs.readFileSync(path.join(note.dir, note.file), "utf8"));
   const result = spawnSync(
@@ -263,11 +274,6 @@ function markdownToHtml(note) {
       const name = decodeURIComponent(src.split("/").pop() || src);
       return `<img${attrs.replace(/alt="[^"]*"/, "").trimEnd()} alt="${name}">`;
     });
-}
-
-// 한 페이지짜리 문서에서는 h3 를 h2 로 올려 제목 계층을 지킨다
-function shiftHeadings(html) {
-  return html.replace(/<(\/?)h([234])(\s|>)/g, (whole, close, level, rest) => `<${close}h${Number(level) - 1}${rest}`);
 }
 
 function buildPage({ title, body, css, nav = "", page = "" }) {
@@ -560,7 +566,7 @@ ${topics}`;
 
   const baseBlock = (entry) => `<section class="base-block">
   <h2 class="part-title">기본 정리</h2>
-${entry.html}
+${shiftHeadings(entry.html)}
 </section>`;
 
   const noteChapter = (division) => tree.chapters.find((c) => c.division === division);
