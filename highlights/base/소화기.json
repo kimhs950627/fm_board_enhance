@@ -1,6 +1,6 @@
 {
  "page": "base/소화기",
- "updated": "2026-12-01T15:54:53.803Z",
+ "updated": "2026-12-01T15:55:01.826Z",
  "items": [
   {
    "id": "hmx4vo9hm-ue1z",
@@ -10,6 +10,16 @@
    "c": "#f7e07a",
    "q": "PCAB/PPI로 위산을 저해하면 Fe(Fe3+ → Fe2+로 환원 안 됨), Vit B12(intrinsic factor와 붙지 못함), Mg",
    "ts": 1796140492042,
+   "d": 0
+  },
+  {
+   "id": "hmx4vofqw-je4s",
+   "s": 1254,
+   "e": 1308,
+   "t": "hl",
+   "c": "#f7e07a",
+   "q": "특히 식도괄약근을 방해하는 CCB!!, Diazepam, Anticholinergic 등은 피한다",
+   "ts": 1796140500152,
    "d": 0
   }
  ]
