@@ -1,6 +1,6 @@
 {
  "page": "base/소화기",
- "updated": "2026-12-01T15:58:03.331Z",
+ "updated": "2026-12-01T15:59:04.099Z",
  "items": [
   {
    "id": "hmx4vo9hm-ue1z",
@@ -130,6 +130,26 @@
    "c": "#f6c2d4",
    "q": "1차 치료로 PAMC 10 days를 사용한다(아래 사진 참고).",
    "ts": 1796140681765,
+   "d": 0
+  },
+  {
+   "id": "hmx4vtjbi-3iwm",
+   "s": 3350,
+   "e": 3438,
+   "t": "hl",
+   "c": "#f6c2d4",
+   "q": "",
+   "ts": 1796140741527,
+   "d": 1
+  },
+  {
+   "id": "hmx4vtlzr-uixf",
+   "s": 3350,
+   "e": 3438,
+   "t": "hl",
+   "c": "#f6c2d4",
+   "q": "Antibody 종류: Puke ⇒ PUC, p-ANCA는 UCASCA ⇒ Always Suspect Crohn Antibody, Crohn’s",
+   "ts": 1796140741527,
    "d": 0
   }
  ]
