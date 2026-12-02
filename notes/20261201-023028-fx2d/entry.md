@@ -2,6 +2,7 @@
 id: 20261201-023028-fx2d
 title: 총론 내용 정리
 created: 2026-12-01T02:30:28
+merged: true
 division: 소화기
 topics: 위장관 주요 증상 (구역
 ---

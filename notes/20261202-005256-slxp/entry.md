@@ -2,6 +2,7 @@
 id: 20261202-005256-slxp
 title: 염증성 장질환
 created: 2026-12-02T00:52:56
+merged: true
 division: 소화기
 topics: 염증성 장 질환
 ---
