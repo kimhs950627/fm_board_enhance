@@ -2,6 +2,7 @@
 id: 20261203-021125-wk89
 title: 항문질환
 created: 2026-12-03T02:11:25
+merged: true
 division: 소화기
 topics: 항문 질환, 탈장
 ---

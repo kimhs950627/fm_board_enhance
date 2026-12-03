@@ -2,6 +2,7 @@
 id: 20261203-234030-sloa
 title: 간기능평가 (총론)
 created: 2026-12-03T23:40:30
+merged: true
 division: 소화기
 topics: 간기능 평가
 ---

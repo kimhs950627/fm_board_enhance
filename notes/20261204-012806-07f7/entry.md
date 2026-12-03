@@ -2,6 +2,7 @@
 id: 20261204-012806-07f7
 title: prophylaxis of viral hepatitis (post exposure pro.)
 created: 2026-12-04T01:28:06
+merged: true
 division: 소화기
 topics: 간염
 ---

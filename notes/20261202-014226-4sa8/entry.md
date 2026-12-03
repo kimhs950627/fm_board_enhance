@@ -2,6 +2,7 @@
 id: 20261202-014226-4sa8
 title: IBS
 created: 2026-12-02T01:42:26
+merged: true
 division: 소화기
 topics: 과민대장 증후군
 ---
