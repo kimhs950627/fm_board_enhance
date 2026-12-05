@@ -2,6 +2,7 @@
 id: 20261203-014721-vykk
 title: 게실염, appe 및 기타 RLQ pain 유발가능 질환들, 초음파소견과 같이
 created: 2026-12-03T01:47:21
+merged: true
 division: 소화기
 topics: 게실 질환
 ---

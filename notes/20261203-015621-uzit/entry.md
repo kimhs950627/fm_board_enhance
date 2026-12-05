@@ -2,6 +2,7 @@
 id: 20261203-015621-uzit
 title: 장폐쇄
 created: 2026-12-03T01:56:21
+merged: true
 division: 소화기
 topics: 장 폐쇄
 ---
