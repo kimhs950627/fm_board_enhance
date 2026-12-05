@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 /**
- * merge_api.mjs — 새 기록(polished.md)을 base 의 해당 소단원 안으로 병합한다. (API 직접 호출)
+ * merge_api.mjs — 새 기록(polished.md)을 base 의 해당 소단원 안으로 병합한다.
  *
- * 대상 섹션을 잘라 모델에 보내고, 돌려받은 섹션으로 교체한다.
+ * 병합은 **덧붙이기 전용**이다. 기존 줄은 건드리지 않고 새 기록만 섹션 끝에 붙인다.
+ * (모델에게 섹션을 통째로 다시 쓰게 하면 기존 문장·계층이 조용히 바뀐다.)
  * check_content.py 를 통과해야 남기고, 실패하면 파일을 되돌린다.
  * 성공하면 entry.md 에 merged: true 를 찍는다.
  *
@@ -12,7 +13,6 @@
 import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
-import { complete } from "./llm.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const NOTES = path.join(ROOT, "notes");
@@ -85,9 +85,12 @@ function sectionRange(text, title) {
 function pickSection(text, topics) {
   const heads = [...text.matchAll(/^(#{3,4}) (.+)$/gm)].map((m) => ({ level: m[1].length, title: m[2].trim() }));
   const titles = heads.map((h) => h.title);
+  // '장 폐쇄' / '장폐쇄' 처럼 띄어쓰기만 다른 제목은 같은 소단원이다.
+  const squash = (value) => value.replace(/\s+/g, "");
   for (const topic of topics) {
     const find = (predicate) => heads.find((h) => predicate(h.title));
     let hit = find((title) => title === topic)
+      || find((title) => squash(title) === squash(topic))
       || find((title) => title.includes(topic) || topic.includes(title));
     if (!hit) {
       // 괄호가 잘린 토픽("… (Chest pain")은 앞부분으로 다시 맞춘다
@@ -97,37 +100,6 @@ function pickSection(text, topics) {
     if (hit) return hit;
   }
   return null;
-}
-
-function promptFor(section, note) {
-  return [
-    "너는 한국어 의학 교재 편집자다. 아래 '기존 소단원'에 '새 기록'의 내용을 자연스럽게 합쳐라.",
-    "규칙:",
-    "1) 기존 항목을 빼지 않는다. 새 내용도 빠뜨리지 않는다.",
-    "2) 같은 사실은 하나로 합치고, 새 항목은 관련 위치에 넣는다. 단원 끝에 몰아 붙이지 않는다.",
-    "3) 수치·단위·약물명·검사명은 그대로 쓴다. 같은 의미로 더 짧고 부드럽게 다듬는 것은 허용.",
-    "4) 흐름이 갈리면 하위 불릿으로 나눈다(급성기 치료, 리듬 조절, 예방 같은 단계).",
-    "5) 족보 표시(￥)는 그대로 둔다.",
-    "6) <table> … </table> 태그가 보이면 안쪽 줄을 읽어 **마크다운 파이프 표**로 바꾸고 태그는 지운다.",
-    "   한 줄을 한 행으로 옮겨 적지 말고 행·열 두 축을 먼저 찾아 격자로 채운다.",
-    "   예: '- 증상(-), ABI low : PAD 확진' 6줄 → 행=증상(-/+), 열=ABI(low·borderline·normal), 칸=판단·처치.",
-    "   첫 칸이 행 이름이면 머리행 첫 칸은 비운다. 수치·약물명·검사명·￥는 그대로 옮긴다.",
-    "   축을 둘로 못 가르는 줄만 표 아래 불릿으로 남긴다(버리지 않는다).",
-    "출력은 합친 마크다운만. 설명·코드펜스 금지. 첫 줄은 반드시 '### ' 로 시작한다.",
-    "",
-    "```markdown",
-    section,
-    "```",
-    "",
-    "새 기록:",
-    "```markdown",
-    note,
-    "```",
-  ].join("\n");
-}
-
-function stripFence(text) {
-  return text.replace(/^```(?:markdown)?\n/, "").replace(/\n```$/, "").trim();
 }
 
 // 기록이 참조하는 그림을 base/assets/<대단원>/ 으로 옮기고 경로를 그쪽으로 바꾼다.
@@ -140,7 +112,17 @@ function adoptImages(id, division, markdown) {
     const from = path.join(local, src);
     if (!fs.existsSync(from)) return whole;
     fs.mkdirSync(dir, { recursive: true });
-    const name = path.basename(src);
+    // 기록마다 img-1.png 를 쓰므로 대단원 폴더에 그대로 복사하면 서로 덮어쓴다.
+    // 대단원 안에서 유일한 이름을 만들고, 같은 파일이 이미 있으면 그 이름을 다시 쓴다.
+    const stem = path.basename(src).replace(/\.[^.]+$/, "");
+    const ext = path.extname(src);
+    const prefix = id.split("-")[0] || id;
+    let name = `${prefix}-${stem}${ext}`;
+    for (let i = 2; fs.existsSync(path.join(dir, name)); i += 1) {
+      const candidate = path.join(dir, name);
+      if (fs.readFileSync(candidate).equals(fs.readFileSync(from))) break;
+      name = `${prefix}-${stem}-${i}${ext}`;
+    }
     const to = path.join(dir, name);
     if (!fs.existsSync(to)) fs.copyFileSync(from, to);
     const rel = `assets/${path.basename(dir)}/${name}`;
@@ -160,6 +142,22 @@ function markMerged(id) {
     ? text.replace(/^(created:.*)$/m, "$1\nmerged: true")
     : text.replace(/^---\n/, "---\nmerged: true\n");
   fs.writeFileSync(entry, stamped, "utf8");
+}
+
+/**
+ * 덧붙이기 병합의 안전장치: 원본의 모든 줄이 결과에 그대로, 같은 순서로 남아 있어야 한다.
+ * check_content.py 는 git HEAD 와 비교하므로, base 를 되돌린 직후에는 쓸 수 없다.
+ */
+function preserves(before, after) {
+  const lines = after.split("\n");
+  let cursor = 0;
+  for (const line of before.split("\n")) {
+    if (!line.trim()) continue;
+    while (cursor < lines.length && lines[cursor] !== line) cursor += 1;
+    if (cursor === lines.length) return false;
+    cursor += 1;
+  }
+  return true;
 }
 
 async function mergeOne(id) {
@@ -204,8 +202,7 @@ async function mergeOne(id) {
     }
     const updated = `${text.slice(0, insertAt).trimEnd()}\n\n${adoptImages(id, division, section)}\n${text.slice(insertAt).trimStart()}`;
     fs.writeFileSync(filePath, updated, "utf8");
-    const check = py(["scripts/check_content.py", `base/${file}`, "--quiet"]);
-    if (!check.ok) {
+    if (!preserves(text, updated)) {
       fs.writeFileSync(filePath, text, "utf8");
       return { ok: false, reason: "내용 삭제 감지" };
     }
@@ -214,29 +211,49 @@ async function mergeOne(id) {
   }
 
   const range = sectionRange(text, title.title);
-  const hashes = "#".repeat(range.level);
-  const section = range.lines.slice(range.start, range.end).join("\n").trim();
-  // polished.md 의 front matter 는 보내지 않는다(섹션에 제목이 중복된다)
   const note = frontMatter(path.join(NOTES, id, "polished.md")).body.trim();
 
-  const answer = stripFence(await complete(promptFor(section, note), { maxTokens: 24000 }));
-  if (!/^#{3,4} \S/.test(answer)) return { ok: false, reason: "형식 위반" };
-  // 모델이 '### ' 로 돌려줘도 원래 레벨을 유지한다(계층이 무너지지 않게)
-  const fixed = `${hashes} ${answer.replace(/^#{3,4} /, "")}`;
-  const adopted = adoptImages(id, division, fixed);
+  // 병합은 덧붙이기 전용이다. 모델이 섹션을 통째로 다시 쓰면 기존 문장·계층이 조용히 바뀌었고
+  // (2026-12-05: '### 치료' 승격, 빈 '#### 진단 및 감별' 생성) 실제로 내용이 날아갔다.
+  // 기존 줄은 한 글자도 건드리지 않고, 새 기록만 섹션 끝에 계층에 맞춰 붙인다.
+  const indent = "#".repeat(Math.min(range.level + 1, 6));
+  const sectionText = range.lines.slice(range.start, range.end).join("\n");
+  // 이미 섹션에 있는 문장은 다시 붙이지 않는다(같은 기록이 두 번 병합되지 않게).
+  const norm = (s) => s.replace(/[\s\-*[\]{}`>]/g, "").toLowerCase();
+  const seen = new Set(
+    sectionText
+      .split("\n")
+      .map((line) => norm(line.replace(/^#{1,6}\s+/, "")))
+      .filter((s) => s.length > 8),
+  );
+  const demoted = note
+    .split("\n")
+    .map((line) => {
+      const m = /^(#{1,6})\s+(.*)$/.exec(line);
+      if (!m) return line;
+      return `${indent} ${m[2]}`;
+    })
+    .filter((line) => {
+      const key = norm(line.replace(/^#{1,6}\s+/, "").replace(/^-\s*/, ""));
+      return key.length <= 8 || !seen.has(key);
+    })
+    .join("\n");
+  const adopted = adoptImages(id, division, demoted).trim();
+  if (!adopted) return { ok: false, reason: "병합할 본문 없음" };
 
   const before = text;
-  const updated = [...range.lines.slice(0, range.start), `${adopted.trim()}\n`, ...range.lines.slice(range.end)].join("\n");
+  const head = range.lines.slice(0, range.end).join("\n").replace(/\s+$/, "");
+  const tail = range.lines.slice(range.end).join("\n");
+  const updated = `${head}\n\n${adopted}\n${tail ? `\n${tail}` : ""}`;
   fs.writeFileSync(filePath, updated, "utf8");
 
-  const check = py(["scripts/check_content.py", `base/${file}`, "--quiet"]);
-  if (!check.ok) {
+  if (!preserves(before, updated)) {
     fs.writeFileSync(filePath, before, "utf8");
     return { ok: false, reason: "내용 삭제 감지" };
   }
 
   markMerged(id);
-  return { ok: true, reason: `'${title.title}' 에 병합` };
+  return { ok: true, reason: `'${title.title}' 에 덧붙임` };
 }
 
 async function main() {
