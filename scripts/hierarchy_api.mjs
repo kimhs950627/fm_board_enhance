@@ -62,14 +62,65 @@ function baseFile(division) {
   return files.find((name) => name.startsWith(division)) || files.find((name) => name === `${division}.md`);
 }
 
-/** '### 제목' 부터 다음 '###' 전까지를 잘라낸다. */
+/** '### 제목' 부터 같은/상위 레벨 제목 전까지를 잘라낸다. */
 function sectionRange(text, title) {
   const lines = text.split("\n");
   const start = lines.findIndex((line) => line.trim() === `### ${title}` || line.trim().startsWith(`### ${title}`));
   if (start === -1) return null;
+  // '###' 뿐 아니라 '#', '##' 도 경계다. 못 보면 상위 섹션을 넘어 먹는다.
+  const heading = /^(#{1,6})\s+/;
   let end = start + 1;
-  while (end < lines.length && !lines[end].startsWith("### ")) end += 1;
+  while (end < lines.length) {
+    const m = heading.exec(lines[end].trim());
+    if (m && m[1].length <= 3) break;
+    end += 1;
+  }
   return { lines, start, end };
+}
+
+/** 본문도 자식 제목도 없는 제목(껍데기 제목) 목록. */
+function orphanHeadings(text) {
+  const lines = text.split("\n");
+  const heading = /^(#{1,6})\s+(.+)$/;
+  const bad = [];
+  for (let i = 0; i < lines.length; i += 1) {
+    const m = heading.exec(lines[i].trim());
+    if (!m) continue;
+    const level = m[1].length;
+    let hasBody = false;
+    for (let j = i + 1; j < lines.length; j += 1) {
+      const hm = heading.exec(lines[j].trim());
+      if (hm) {
+        if (hm[1].length <= level) break;
+        hasBody = true; // 자식 제목이 있으면 껍데기가 아니다
+        break;
+      }
+      if (lines[j].trim()) {
+        hasBody = true;
+        break;
+      }
+    }
+    if (!hasBody) bad.push(m[2].trim());
+  }
+  return bad;
+}
+
+/** 제목 목록이 구조적으로 온전한가 — 소제목이 사라지거나 레벨이 바뀌거나 껍데기가 늘면 거부. */
+function structurePreserved(before, after) {
+  const heading = /^(#{1,6})\s+(.+)$/gm;
+  const entries = (text) => [...text.matchAll(heading)].map((m) => ({ level: m[1].length, title: m[2].trim() }));
+  const norm = (s) => s.replace(/\s+/g, "");
+  const beforeEntries = entries(before);
+  const afterMap = new Map(entries(after).map((e) => [norm(e.title), e.level]));
+  for (const e of beforeEntries) {
+    const level = afterMap.get(norm(e.title));
+    if (level === undefined) return { ok: false, reason: `소제목 사라짐: ${e.title}` };
+    if (level !== e.level) return { ok: false, reason: `제목 레벨 변경: ${e.title} (${e.level}→${level})` };
+  }
+  const beforeOrphans = new Set(orphanHeadings(before));
+  const newOrphans = orphanHeadings(after).filter((t) => !beforeOrphans.has(t));
+  if (newOrphans.length) return { ok: false, reason: `빈 제목 생김: ${newOrphans.slice(0, 2).join(", ")}` };
+  return { ok: true };
 }
 
 function promptFor(file, section, body) {
@@ -78,11 +129,12 @@ function promptFor(file, section, body) {
     "규칙:",
     "1) 문장·수치·약물명·검사명은 그대로 둔다. 같은 의미로 더 짧고 부드럽게 다듬는 것은 허용.",
     "2) 다룬 항목을 빼지 않는다. 항목이 사라지면 실패다.",
-    "3) 한 줄에 여러 계층이 뭉쳐 있으면 상위 불릿과 하위 불릿으로 나눈다.",
+    "3) 한 줄에 여러 계층이 뭉쳐 있으면 상위 불릿과 하위 불릿으로 나눈다. 불릿 깊이만 쓴다.",
     "4) 들여쓰기가 잘못됐으면 바로잡는다(상위여야 할 것이 하위에 있거나 반대인 경우).",
-    "5) 병명이 불릿 머리에 있으면 '### 병명' 으로 승격하되, 한 줄짜리 소단원을 남발하지 않는다.",
+    "5) 이미 있는 '#' 제목의 레벨은 절대 바꾸지 않는다. 새 제목을 만들지도 않는다.",
+    "   제목은 normalize_hierarchy.py 가 따로 맞춘다. 너는 불릿 들여쓰기만 정리한다.",
     "6) 족보 표시(￥)는 그대로 둔다.",
-    "출력은 고친 마크다운만. 설명·코드펜스·머리말 금지. 첫 줄은 반드시 '### ' 로 시작한다.",
+    "출력은 고친 마크다운만. 설명·코드펜스·머리말 금지. 첫 줄은 입력과 같은 제목으로 시작한다.",
     "",
     `대상 파일: base/${file}`,
     "",
@@ -114,6 +166,13 @@ async function processOne(row, done) {
 
   const before = fs.readFileSync(filePath, "utf8");
   const updated = [...range.lines.slice(0, range.start), `${answer.trim()}\n`, ...range.lines.slice(range.end)].join("\n");
+
+  // 구조가 깨지면(소제목 소실·빈 제목 생성) 되돌린다. 계층 작업은 구조가 본체다.
+  const structure = structurePreserved(body, answer);
+  if (!structure.ok) {
+    return { ok: false, reason: `구조 손상 — ${structure.reason}` };
+  }
+
   fs.writeFileSync(filePath, updated, "utf8");
 
   const check = py(["scripts/check_content.py", `base/${file}`, "--quiet"]);
