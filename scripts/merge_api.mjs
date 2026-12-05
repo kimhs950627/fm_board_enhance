@@ -58,11 +58,14 @@ function baseFile(division) {
 
 function sectionRange(text, title) {
   const lines = text.split("\n");
-  const head = /^(#{3,4}) (.+)$/;
+  // 시작 제목은 ### ~ #### 만 찾는다(소단원 단위).
+  const startHead = /^(#{3,4}) (.+)$/;
+  // 끝 경계는 **모든** 제목을 봐야 한다. ## 를 못 보면 상위(##) 경계를 넘어 다음 ### 까지 먹는다.
+  const anyHead = /^(#{1,6}) (.+)$/;
   let start = -1;
   let level = 3;
   for (let i = 0; i < lines.length; i += 1) {
-    const m = head.exec(lines[i].trim());
+    const m = startHead.exec(lines[i].trim());
     if (!m) continue;
     const name = m[2].trim();
     if (name === title || name.startsWith(title)) {
@@ -75,7 +78,7 @@ function sectionRange(text, title) {
   // 같은 레벨이나 더 위 제목이 나오면 그 소단원이 끝난다
   let end = start + 1;
   while (end < lines.length) {
-    const m = head.exec(lines[end].trim());
+    const m = anyHead.exec(lines[end].trim());
     if (m && m[1].length <= level) break;
     end += 1;
   }
