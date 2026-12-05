@@ -2,6 +2,7 @@
 id: 20261204-003943-qeuq
 title: Acute Viral hepatitis
 created: 2026-12-04T00:39:43
+merged: true
 division: 소화기
 topics: 간염
 ---

@@ -11,6 +11,11 @@ on:
       - "templates/**"
       - "highlights/**"
       - ".github/workflows/build.yml"
+  # nightly 가 GITHUB_TOKEN 으로 push 하면 push 이벤트가 다른 워크플로를 깨우지 않는다.
+  # 그래서 야간 커밋 뒤에도 사이트가 옛 판에 머물렀다 — 완료를 직접 받아 빌드한다.
+  workflow_run:
+    workflows: ["nightly"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -24,9 +29,14 @@ concurrency:
 
 jobs:
   build:
+    # nightly 가 실패했거나 바뀐 것이 없으면 굳이 다시 빌드하지 않는다
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # workflow_run 이면 야간 push 가 이미 반영된 기본 브랜치 최신 판을 빌드한다
+          ref: ${{ github.event_name == 'workflow_run' && 'main' || github.ref }}
 
       - uses: actions/setup-node@v4
         with:

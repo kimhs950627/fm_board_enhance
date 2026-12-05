@@ -130,30 +130,38 @@ function entityLoss(sourceText, answer) {
   const numbers = (text) => new Set((text.match(/\d+(?:[.,]\d+)?/g) || []));
   // 한국어로 옮겨도 되는 소문자 서술어(m/c cause, most important …)는 검사하지 않는다.
   // 약어(DOAC·IVC·AAA)·약물명(Warfarin)·검사명(ABI)처럼 대문자가 섞인 표기만 원문 유지를 요구한다.
+  // 하이픈·공백 표기는 판본마다 다르므로(anti-HBc / antiHBc) 영숫자만 남겨 비교한다.
+  const norm = (word) => word.toLowerCase().replace(/[^a-z0-9]/g, "");
   const latin = (text) =>
     new Set(
-      (text.match(/[A-Za-z][A-Za-z0-9]{1,}/g) || [])
+      (text.match(/[A-Za-z][A-Za-z0-9-]{1,}/g) || [])
         .filter((word) => /^[A-Z0-9]+$/.test(word) || /[A-Z]/.test(word.slice(1)))
-        .map((word) => word.toLowerCase()),
+        .map(norm)
+        .filter(Boolean),
     );
-  const allLatin = (text) => new Set((text.match(/[A-Za-z][A-Za-z0-9]{1,}/g) || []).map((w) => w.toLowerCase()));
+  const answerTokens = [...new Set((unmarkup(answer).match(/[A-Za-z][A-Za-z0-9-]*/g) || []).map(norm).filter(Boolean))];
   const answerNumbers = numbers(unmarkup(answer));
-  const answerLatin = allLatin(unmarkup(answer));
   const missingNumbers = [...numbers(source)]
     .filter((token) => !ordinals.has(token))
     .filter((token) => !answerNumbers.has(token));
   const missingLatin = [...latin(source)]
     .filter((token) => !STOP_LATIN.has(token))
-    .filter((token) => !answerLatin.has(token));
+    // 표기가 붙거나 떨어져도(anti-HBc / antiHBc / anti HBc) 같은 약어로 본다
+    .filter((token) => !answerTokens.some((candidate) => candidate === token || candidate.includes(token)));
   return { missingNumbers, missingLatin };
 }
 
 async function polishOne(id, categories) {
   const entryPath = path.join(NOTES, id, "entry.md");
   const { raw, body } = frontMatter(entryPath);
+  let lastLoss = null;
 
   for (let attempt = 0; attempt < 2; attempt += 1) {
-    const answer = stripFence(await complete(promptFor(raw, categories), { maxTokens: 8000 }));
+    const retryNote =
+      attempt === 0 || !lastLoss
+        ? ""
+        : `\n\n직전 시도에서 ${[...lastLoss.missingNumbers, ...lastLoss.missingLatin].join(", ")} 가 사라졌다. 이번에는 그 표기를 본문에 그대로 남겨라.`;
+    const answer = stripFence(await complete(promptFor(raw, categories) + retryNote, { maxTokens: 24000 }));
     if (!answer.startsWith("---")) return { ok: false, reason: "형식 위반" };
     if (!/^division:\s*\S/m.test(answer)) return { ok: false, reason: "division 없음" };
 
@@ -163,6 +171,7 @@ async function polishOne(id, categories) {
       fs.writeFileSync(path.join(NOTES, id, "polished.md"), `${answer}\n`, "utf8");
       return { ok: true, reason: "polished.md 생성" };
     }
+    lastLoss = loss;
     if (attempt === 1) {
       return { ok: false, reason: `내용 누락(수치 ${loss.missingNumbers.slice(0, 3).join(",") || "-"} / 고유명 ${loss.missingLatin.slice(0, 3).join(",") || "-"})` };
     }

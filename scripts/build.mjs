@@ -106,6 +106,7 @@ function loadNotes() {
       created: data.created || "",
       polished: hasPolished,
       merged: String(data.merged || "").toLowerCase() === "true",
+      locked: String(data.locked || "").toLowerCase() === "true",
       body: hasPolished ? polished.body : entry.body,
     });
   }
@@ -555,7 +556,7 @@ ${note.html}
         const topics = part.topics
           .map((group) => {
             const heading = group.topic ? `<h2 class="topic-title">${escapeHtml(group.topic)}</h2>` : "";
-            const live = group.notes.filter((note) => !note.merged);
+            const live = group.notes.filter((note) => !note.merged && !note.locked);
             if (!live.length) return ""; // 병합된 기록만 있으면 제목도 남기지 않는다
             return `${heading}
 ${live.map(noteArticle).join("\n")}`;
@@ -586,7 +587,7 @@ ${shiftHeadings(entry.html)}
         notes
           ? `기록 ${
               new Set(
-                notes.parts.flatMap((p) => p.topics.flatMap((t) => t.notes.filter((note) => !note.merged))).map((note) => note.id),
+                notes.parts.flatMap((p) => p.topics.flatMap((t) => t.notes.filter((note) => !note.merged && !note.locked))).map((note) => note.id),
               ).size
             }개`
           : "",
@@ -652,7 +653,7 @@ function buildIndex(tree, base, css) {
   // 소단원이 둘 이상이면 같은 기록이 두 번 잡힌다 — id 로 합친다
   const allNotes = [...new Map(flatNotes.map((note) => [note.id, note])).values()];
   const live = allNotes
-    .filter((note) => !note.merged)
+    .filter((note) => !note.merged && !note.locked)
     .sort((a, b) => String(b.created).localeCompare(String(a.created)));
 
   const excerptOf = (note) =>

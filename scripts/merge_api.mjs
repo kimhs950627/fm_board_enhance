@@ -46,7 +46,9 @@ function pending() {
     .readdirSync(NOTES)
     .filter((id) => !onlyId || `notes/${id}` === onlyId)
     .filter((id) => fs.existsSync(path.join(NOTES, id, "polished.md")))
-    .filter((id) => String(frontMatter(path.join(NOTES, id, "entry.md")).data.merged).toLowerCase() !== "true");
+    .filter((id) => String(frontMatter(path.join(NOTES, id, "entry.md")).data.merged).toLowerCase() !== "true")
+    // locked: true 는 자동 병합 제외 표시다(polish_api 와 같은 규칙).
+    .filter((id) => String(frontMatter(path.join(NOTES, id, "entry.md")).data.locked).toLowerCase() !== "true");
 }
 
 function baseFile(division) {
@@ -161,7 +163,11 @@ function markMerged(id) {
 }
 
 async function mergeOne(id) {
-  const { data } = frontMatter(path.join(NOTES, id, "entry.md"));
+  // 다듬은 판(polished.md)이 대단원·소단원을 확정한다. entry.md 에는 비어 있는 경우가 있다.
+  const entry = frontMatter(path.join(NOTES, id, "entry.md"));
+  const polished = frontMatter(path.join(NOTES, id, "polished.md"));
+  const data = { ...entry.data };
+  for (const [key, value] of Object.entries(polished.data)) if (value) data[key] = value;
   const division = data.division || "";
   if (!division) return { ok: false, reason: "대단원 없음" };
   const file = baseFile(division);
@@ -213,7 +219,7 @@ async function mergeOne(id) {
   // polished.md 의 front matter 는 보내지 않는다(섹션에 제목이 중복된다)
   const note = frontMatter(path.join(NOTES, id, "polished.md")).body.trim();
 
-  const answer = stripFence(await complete(promptFor(section, note), { maxTokens: 8000 }));
+  const answer = stripFence(await complete(promptFor(section, note), { maxTokens: 24000 }));
   if (!/^#{3,4} \S/.test(answer)) return { ok: false, reason: "형식 위반" };
   // 모델이 '### ' 로 돌려줘도 원래 레벨을 유지한다(계층이 무너지지 않게)
   const fixed = `${hashes} ${answer.replace(/^#{3,4} /, "")}`;
