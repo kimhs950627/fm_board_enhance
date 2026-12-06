@@ -2,6 +2,7 @@
 id: 20261206-012618-ap0p
 title: chronic hepatitis
 created: 2026-12-06T01:26:18
+merged: true
 division: 소화기
 topics: 간염
 ---
