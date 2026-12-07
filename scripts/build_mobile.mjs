@@ -32,17 +32,24 @@ function esc(v = "") {
   return String(v).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
 
-/* ---------- 개념 탭 ---------- */
-function renderConcept(divisionFile) {
-  const md = path.join(BASE, divisionFile);
-  const r = spawnSync("pandoc", ["-f", "markdown", "-t", "html5", "--wrap=none", md], {
-    encoding: "utf8", maxBuffer: 32 * 1024 * 1024,
-  });
-  if (r.status !== 0) return `<p>렌더 실패: ${esc(divisionFile)}</p>`;
-  let html = r.stdout;
-  // base/assets/... → assets/base/... 로 재작성(빌드가 복사한다)
-  html = html.replace(/src="assets\//g, 'src="../assets/base/');
-  return html;
+/* ---------- 개념 탭 ----------
+ * 개념 설명은 dist/base/<대단원>.html 을 그대로 참조한다.
+ * 그 파일은 매일 밤 base/*.md 에서 다시 빌드되므로 항상 최신이다.
+ * 중복 삽입하지 않으려고 iframe 으로 띄우고, 소단원 제목의 앵커로 바로 이동시킨다.
+ */
+function loadAnchors(division) {
+  // dist/base/<대단원>.html 의 h2 id 를 제목→id 로 모은다
+  const map = {};
+  const f = path.join(ROOT, "dist", "base", `${division}.html`);
+  if (!fs.existsSync(f)) return map;
+  const html = fs.readFileSync(f, "utf8");
+  const re = /<h2[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/g;
+  let m;
+  while ((m = re.exec(html))) {
+    const title = m[2].replace(/<[^>]+>/g, "").trim();
+    map[title] = m[1];
+  }
+  return map;
 }
 
 /* ---------- 문항 탭 ---------- */
@@ -270,11 +277,9 @@ function build() {
     return { division: d.division, file, topics: d.topics.map((t) => t.topic) };
   });
 
-  const concepts = {};
-  for (const d of divisions) {
-    if (!d.file) continue;
-    concepts[d.division] = renderConcept(d.file);
-  }
+  // 소단원 제목 → dist/base/*.html 의 앵커 id
+  const anchors = {};
+  for (const d of divisions) anchors[d.division] = loadAnchors(d.division);
 
   // 문항은 JSON 으로 빼고 브라우저가 렌더한다(파일 크기·메모리 한계 회피)
   const itemsMain = items.filter((it) => (it.cls && it.cls.division) !== "기타");
@@ -297,9 +302,24 @@ function build() {
     divCounts[k] = (divCounts[k] || 0) + 1;
   }
 
+  // 대단원별 소단원(### 제목) 위치를 본문에서 찾아 앵커를 심는다.
+  const topicCounts = {};
+  for (const it of itemsData) {
+    const k = it.div + "\u0000" + it.topic;
+    topicCounts[k] = (topicCounts[k] || 0) + 1;
+  }
+
+  // 소단원 이름은 base md 트리(tree.json)에서 온다. 문항 수는 분류 결과에서 센다.
   const conceptHtml = divisions.map((d) => {
-    if (!concepts[d.division]) return "";
-    return `<section class="concept-block" data-div="${esc(d.division)}" hidden>${concepts[d.division]}</section>`;
+    const nav = d.topics.map((t) => {
+      const count = topicCounts[d.division + "\u0000" + t] || 0;
+      const anchorId = anchors[d.division][t] || "";
+      return `<button class="topiclink" data-div="${esc(d.division)}" data-topic="${esc(t)}" data-anchor="${esc(anchorId)}">` +
+        `<span class="tl-title">${esc(t)}</span>` +
+        `<span class="tl-count">${count ? count + "문항" : ""}</span></button>`;
+    }).join("");
+    return `<section class="concept-block" data-div="${esc(d.division)}" hidden>` +
+      `<div class="topic-list" data-div="${esc(d.division)}">${nav}</div></section>`;
   }).join("\n");
 
   const divCards = divisions.map((d) => `<button class="divcard" data-goto="${esc(d.division)}">
@@ -326,6 +346,16 @@ function build() {
   <div class="searchbox"><input id="divSearch" type="search" placeholder="대단원 검색"></div>
   <div class="card-grid" id="divList">${divCards}</div>
   <div id="conceptBody"></div>
+  <div class="topicbar" id="topicBar" hidden>
+    <div class="ttabs" id="topicTabs" role="tablist">
+      <button class="ttab" role="tab" data-ttab="concept" aria-selected="true">개념</button>
+      <button class="ttab" role="tab" data-ttab="quiz" aria-selected="false">문제</button>
+    </div>
+  </div>
+  <div id="topicQuiz" hidden></div>
+  <div id="conceptFrame" hidden>
+    <iframe id="conceptIframe" title="개념 교재" loading="lazy"></iframe>
+  </div>
   <div id="conceptDocs">
 ${conceptHtml}
   </div>

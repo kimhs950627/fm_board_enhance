@@ -35,30 +35,84 @@
   }
 
   /* ---------- 개념 탭 ---------- */
-  function showDivision(div) {
+  let currentDiv = null, currentTopic = null, conceptTab = "concept";
+
+  function setConceptView() {
     $$(".concept-block").forEach(b => {
-      b.hidden = b.dataset.div !== div;
-      b.style.display = b.dataset.div === div ? "block" : "none";
+      const on = b.dataset.div === currentDiv && !currentTopic;
+      b.hidden = !on;
+      b.style.display = on ? "block" : "none";
     });
-    // hidden 속성만으로는 display:grid 가 이긴다 → style 로 직접 감춘다
+    const frame = $("#conceptFrame");
+    const fOn = !!(currentDiv && currentTopic && conceptTab === "concept");
+    frame.hidden = !fOn;
+    frame.style.display = fOn ? "block" : "none";
     const list = $("#divList");
-    list.hidden = true;
-    list.style.display = "none";
+    const showList = !currentDiv;
+    list.hidden = !showList;
+    list.style.display = showList ? "" : "none";
     const sb = $("#divSearch").parentNode;
-    sb.hidden = true;
-    sb.style.display = "none";
-    $("#conceptBody").innerHTML = '<button class="chip" id="backDiv">← 대단원 목록</button>';
-    $("#backDiv").onclick = () => {
-      $("#conceptBody").innerHTML = "";
-      list.hidden = false;
-      list.style.display = "";
-      sb.hidden = false;
-      sb.style.display = "";
-      $$(".concept-block").forEach(b => { b.hidden = true; b.style.display = "none"; });
-      $("#mobTitle").textContent = "개념";
-    };
+    sb.hidden = !showList;
+    sb.style.display = showList ? "" : "none";
+    $("#topicBar").hidden = !currentTopic;
+    $("#topicBar").style.display = currentTopic ? "flex" : "none";
+    $("#topicQuiz").hidden = !(currentTopic && conceptTab === "quiz");
+    $("#topicQuiz").style.display = (currentTopic && conceptTab === "quiz") ? "block" : "none";
+    $$("#topicTabs .ttab").forEach(b =>
+      b.setAttribute("aria-selected", String(b.dataset.ttab === conceptTab)));
+    $("#conceptBody").innerHTML = currentDiv && !currentTopic
+      ? '<button class="chip" id="backDiv">← 대단원 목록</button>'
+      : (currentTopic ? '<button class="chip" id="backTopic">← 소단원 목록</button>' : "");
+    const b1 = $("#backDiv");
+    if (b1) b1.onclick = () => { currentDiv = null; currentTopic = null; $("#mobTitle").textContent = "개념"; setConceptView(); };
+    const b2 = $("#backTopic");
+    if (b2) b2.onclick = () => { currentTopic = null; $("#mobTitle").textContent = currentDiv; setConceptView(); window.scrollTo(0, 0); };
+  }
+
+  function showDivision(div) {
+    currentDiv = div;
+    currentTopic = null;
+    conceptTab = "concept";
     $("#mobTitle").textContent = div;
+    setConceptView();
     window.scrollTo(0, 0);
+  }
+
+  function showTopic(div, topic, anchor) {
+    currentDiv = div;
+    currentTopic = topic;
+    conceptTab = "concept";
+    $("#mobTitle").textContent = topic;
+    // dist/base/<대단원>.html 은 매일 밤 다시 빌드된다 — 그 파일을 그대로 띄운다.
+    const url = "../base/" + encodeURIComponent(div) + ".html" + (anchor ? "#" + anchor : "");
+    const fr = $("#conceptIframe");
+    fr.src = url;
+    // iframe 안 형광펜 도구막대는 부모 화면을 가린다 → 숨긴다
+    fr.onload = () => {
+      try {
+        const d = fr.contentDocument;
+        if (!d) return;
+        const st = d.createElement("style");
+        st.textContent = ".fmhl-bar{display:none !important} .sheet{padding-bottom:24px !important}";
+        d.head.appendChild(st);
+      } catch (e) {}
+    };
+    renderTopicQuiz(div, topic);
+    setConceptView();
+    window.scrollTo(0, 0);
+  }
+
+  /* 소단원 문제 목록 — 같은 대단원·소단원으로 분류된 문항만 */
+  function renderTopicQuiz(div, topic) {
+    const box = $("#topicQuiz");
+    const hit = ITEMS.filter(it => it.div === div && it.topic === topic);
+    if (!hit.length) {
+      box.innerHTML = '<div class="empty-state">이 소단원으로 분류된 문항이 아직 없습니다.</div>';
+      return;
+    }
+    box.innerHTML = '<p class="qcount">' + hit.length + '문항</p>' + hit.map(itemHtml).join("");
+    restore();
+    restoreMemo();
   }
 
   /* ---------- 문제 렌더 ---------- */
@@ -330,6 +384,18 @@
   function bind() {
     $$(".tab").forEach(t => t.onclick = () => showPanel(t.dataset.panel));
     $$("[data-goto]").forEach(b => b.onclick = () => showDivision(b.dataset.goto));
+    document.addEventListener("click", e => {
+      const t = e.target.closest(".topiclink");
+      if (t) { showTopic(t.dataset.div, t.dataset.topic, t.dataset.anchor); return; }
+      const st = e.target.closest("#topicTabs .ttab");
+      if (st) { conceptTab = st.dataset.ttab; setConceptView(); }
+    });
+    $("#topicQuiz").addEventListener("click", onOptClick);
+    $("#topicQuiz").addEventListener("click", e => {
+      const b = e.target.closest(".memobtn");
+      if (b) { toggleMemo(b.dataset.memo); b.classList.add("has-memo"); }
+    });
+    $("#topicQuiz").addEventListener("input", onMemoInput);
     $("#divSearch").oninput = e => {
       const q = e.target.value.trim();
       $$("#divList .divcard").forEach(c => {
@@ -385,6 +451,7 @@
     restore();
     restoreMemo();
     setMode("all");
+    setConceptView();
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);

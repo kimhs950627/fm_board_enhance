@@ -901,3 +901,33 @@ html.fmhl-on .sheet { padding-bottom: 132px; }
 .memostatus { font-size: 11.5px; color: var(--color-text-3); margin-top: 4px; min-height: 14px; }
 .memosync { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; }
 .memostate { font-size: 12px; color: var(--color-text-3); }
+
+/* 소단원 목록·서브탭 */
+.topic-list { display: grid; gap: 8px; margin: 4px 0 18px; }
+.topiclink {
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  width: 100%; text-align: left; padding: 13px 15px; min-height: 48px;
+  border: 1px solid var(--color-border); border-radius: 8px;
+  background: var(--color-paper); color: var(--color-text-1);
+  font: inherit; font-size: 15.5px; cursor: pointer; word-break: keep-all;
+}
+.topiclink:active { background: var(--color-surface-1); }
+.tl-title { flex: 1; }
+.tl-count { font-size: 12px; color: var(--color-accent); white-space: nowrap; }
+.topicbar { position: sticky; top: 52px; z-index: 30; background: var(--color-surface-0);
+  padding: 6px 0 8px; }
+.ttabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.ttab {
+  min-height: 42px; border: 1.5px solid var(--color-border); border-radius: 8px;
+  background: var(--color-paper); color: var(--color-text-2); font: inherit;
+  font-size: 14px; cursor: pointer;
+}
+.ttab[aria-selected="true"] { background: var(--color-accent); border-color: var(--color-accent);
+  color: #fff; font-weight: 700; }
+
+/* 개념 교재 iframe — dist/base/*.html 을 그대로 참조한다 */
+#conceptFrame { margin: 0 -16px; }
+#conceptIframe {
+  width: 100%; height: calc(100vh - var(--tab-h) - 120px);
+  border: 0; background: var(--color-surface-0); display: block;
+}
