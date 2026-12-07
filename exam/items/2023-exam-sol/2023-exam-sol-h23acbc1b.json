@@ -1,0 +1,25 @@
+{
+ "src_page": 81,
+ "qnum": null,
+ "stem": "안구건조증, 입도마른다 검사는?",
+ "options": [],
+ "answer": "anti RO/ssa",
+ "answer_source": "가답안",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h23acbc1b",
+ "answer_raw": "anti RO/ssa",
+ "stem_raw": "안구건조증, 입도마른다 검사는?",
+ "stem_clean": "안구건조증과 입 마름이 있을 때 시행하는 검사는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

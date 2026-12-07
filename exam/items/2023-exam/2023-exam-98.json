@@ -1,0 +1,24 @@
+{
+ "src_page": 46,
+ "qnum": "98",
+ "stem": "갈색세포종 의심되는 환자 검사는? 카테콜아민",
+ "options": [],
+ "answer": "카테콜아민",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-98",
+ "answer_raw": "카테콜아민",
+ "stem_clean": "갈색세포종 의심되는 환자 검사는? 카테콜아민",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "option_count"
+}

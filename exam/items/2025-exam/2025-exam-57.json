@@ -1,0 +1,33 @@
+{
+ "src_page": 28,
+ "qnum": "57",
+ "stem": "32세 남자가 남아프리카공화국출장을 다녀온 뒤 1주일째, 오한과 고열(39.8℃), 근육통이 발생하여 응급실로 내원하였다. 여행 전부터 메프로퀸으로 예방약을 복용해 왔다. 내원 시 혈압 90/58 mmHg, 맥박 118회/분으로 저혈압과 빈맥이 있으며, 의식은 명료하다. 말초혈액도말검사에서 Plasmodium falciparum이 확인되었다. 다음 중 가장 적절한 치료는?",
+ "options": [
+  "Cefepime",
+  "Artesunate",
+  "Vancomycin",
+  "Meaoquine",
+  "Chloroquine"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-57",
+ "stem_clean": "32세 남자가 남아프리카공화국출장을 다녀온 뒤 1주일째, 오한과 고열(39.8℃), 근육통이 발생하여 응급실로 내원하였다. 여행 전부터 메프로퀸으로 예방약을 복용해 왔다. 내원 시 혈압 90/58 mmHg, 맥박 118회/분으로 저혈압과 빈맥이 있으며, 의식은 명료하다. 말초혈액도말검사에서 Plasmodium falciparum이 확인되었다. 다음 중 가장 적절한 치료는?",
+ "options_clean": [
+  "Cefepime",
+  "Artesunate",
+  "Vancomycin",
+  "Meaoquine",
+  "Chloroquine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['meaoquine'] extra=['mefloquine']"
+}

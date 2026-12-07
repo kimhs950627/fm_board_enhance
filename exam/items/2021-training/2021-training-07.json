@@ -1,0 +1,48 @@
+{
+ "src_page": 7,
+ "qnum": "07",
+ "stem": "58세 여자가 2개월 전부터 양쪽 무릎이 아프다며 왔다. 키 157 cm, 몸무게 70 kg, 혈압 135/85 mmHg, 맥박수 분당 90회, 호흡수 분당 20회, 체온 37.0도 이다. 양쪽 무릎에 열감이나 부종은 없으며, 압통이 있다. 무릎 X-선 검사 <사진> 이다. 치료는?",
+ "options": [
+  "체중감량",
+  "트라마돌 투여",
+  "글루코사민 투여",
+  "인공관절치환술",
+  "관절강 내 히알루론산 주사"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "[정형외과] 골관절염 - 관절의 기능 부전, 가장 흔함, 노인 - 관절의 취약성, 부하 (비만, 반복 사용 등) - 증상: (1) 비염증성 관절염 - 활동에 의해 악화, 조조강직 30분 미만, 침범되는 관절은 압력, 힘이 가해지는 부위 (DIP/PIP, 무릎, 고관절, 경추, 요천추, 엄지손가락, 1st MTP) ** 손목, 팔꿈치, 발목은 잘 침범하지 않음 ★ Standing x-ray 영상 소견: \"LOSS\" - Loss of joint space, Osteophyte, Subchondral sclerosis, Subchondral cyst 나머지 검사 결과는 정상 - 치료: 비약물적 치료 - 부하운동 회피, 근육 강화, *체중감량 약물적 치료 - Acetaminophen, NSAIDs (Ibuprofen, naproxen, piroxicam, indomethacin) Intraarticular injection (glucocorticoid, hyaluronic acid)",
+ "explanation_source": "원문",
+ "images_hint": [
+  "양쪽 무릎의 전후면 X-선 사진"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-07",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2021-training/p0007-page.webp"
+ ],
+ "stem_raw": "58세 여자가 2개월 전부터 양쪽 무릎이 아프다며 왔다. 키 157 cm, 몸무게 70 kg, 혈압 135/85 mmHg, 맥박수 분당 90회, 호흡수 분당 20회, 체온 37.0도 이다. 양쪽 무릎에 열감이나 부종은 없으며, 압통이 있다. 무릎 X-선 검사 <사진> 이다. 치료는?",
+ "stem_clean": "58세 여자가 2개월 전부터 양쪽 무릎이 아프다며 왔다. 키 157 cm, 몸무게 70 kg, 혈압 135/85 mmHg, 맥박수 분당 90회, 호흡수 분당 20회, 체온 37.0도이다. 양쪽 무릎에 열감이나 부종은 없으며, 압통이 있다. 무릎 X-선 검사 <사진>이다. 치료는?",
+ "options_raw": [
+  "체중감량",
+  "트라마돌 투여",
+  "글루코사민 투여",
+  "인공관절치환술",
+  "관절강 내 히알루론산 주사"
+ ],
+ "options_clean": [
+  "체중 감량",
+  "트라마돌 투여",
+  "글루코사민 투여",
+  "인공관절 치환술",
+  "관절강 내 히알루론산 주사"
+ ],
+ "rewrite": "ok"
+}

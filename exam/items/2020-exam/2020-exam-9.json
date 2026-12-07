@@ -1,0 +1,44 @@
+{
+ "src_page": 17,
+ "qnum": "9",
+ "stem": "32세 남자 환자가 amlodipine 5mg, candesartan 8mg 복용중이나 혈압이 148/94mmHg로 측정되었다. 전해질 검사에서 K 3.1mmol/L 이었다. 검사 한가지를 고르시오.",
+ "options": [
+  "plasma renin aldosterone test",
+  "24h urine metanephrine, catecholamine",
+  "1g dexamethasone suppression test",
+  "tredmil test",
+  "holter monitor",
+  "adrenal CT",
+  "경식도 초음파",
+  "Angiography",
+  "수면다원검사"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "R-type",
+  "options_unusual"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-9",
+ "stem_clean": "32세 남자 환자가 amlodipine 5mg, candesartan 8mg 복용중이나 혈압이 148/94mmHg로 측정되었다. 전해질 검사에서 K 3.1mmol/L 이었다. 검사 한가지를 고르시오.",
+ "options_clean": [
+  "plasma renin aldosterone test",
+  "24h urine metanephrine, catecholamine",
+  "1g dexamethasone suppression test",
+  "tredmil test",
+  "holter monitor",
+  "adrenal CT",
+  "경식도 초음파",
+  "Angiography",
+  "수면다원검사"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['tredmil', 'urine'] extra=['treadmill']"
+}

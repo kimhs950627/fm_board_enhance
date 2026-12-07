@@ -1,0 +1,39 @@
+{
+ "src_page": 27,
+ "qnum": "36",
+ "stem": "52세 여자, 3일 전부터 기침 가래로 약물 복용 중. 어제부터 가래에 피가 섞여 나옴. 최근 4-5년 전부터 수차례 폐렴을\n앓았음.\nx-ray - both hilar 주변과 both lower lung zone 에 bronchial wall thickening 및 dilatation 소견 보임.\n다음 검사는?",
+ "options": [
+  "기관지경",
+  "기관지동맥 조영술",
+  "식도위내시경",
+  "흉부 CT",
+  "결핵균 도말검사"
+ ],
+ "answer": "4",
+ "answer_source": "답",
+ "explanation": "bronchiectasis 에 대한 diagnostic gold standard 로 4번",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-36",
+ "answer_raw": "4",
+ "stem_clean": "52세 여자, 3일 전부터 기침 가래로 약물 복용 중. 어제부터 가래에 피가 섞여 나옴. 최근 4-5년 전부터 수차례 폐렴을\n앓았음.\nx-ray - both hilar 주변과 both lower lung zone 에 bronchial wall thickening 및 dilatation 소견 보임.\n다음 검사는?",
+ "options_clean": [
+  "기관지경",
+  "기관지동맥 조영술",
+  "식도위내시경",
+  "흉부 CT",
+  "결핵균 도말검사"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['both', 'bronchial', 'dilatation', 'hilar', 'lower'] extra=[]",
+ "images": [
+  "exam/images/2023-exam-sol/p0055-1.webp"
+ ]
+}

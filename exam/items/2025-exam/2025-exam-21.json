@@ -1,0 +1,36 @@
+{
+ "src_page": 12,
+ "qnum": "21",
+ "stem": "16세의 여고생이 전신 쇠약감과 어지러움을 자주 느껴 내원하였다. 11세에 생리를 시작하여 매월 1주 이상 지속되었으며, 혈액검사 결과는 다음과 같다. 시행할 조치로 가장 적절한 것은?\nHb 7.5, WBC 5,000(seg 70%), PLT 500,000,\nMCV 65, RDW 20%, TIBC 550, serum iron 20, serum ferritin 2.0",
+ "options": [
+  "골수검사",
+  "위내시경",
+  "분변잠혈검사",
+  "적혈구수혈",
+  "경구철분제복용"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-21",
+ "images": [
+  "exam/images/2025-exam/p0012-1.webp"
+ ],
+ "stem_clean": "16세의 여고생이 전신 쇠약감과 어지러움을 자주 느껴 내원하였다. 11세에 생리를 시작하여 매월 1주 이상 지속되었으며, 혈액검사 결과는 다음과 같다. 시행할 조치로 가장 적절한 것은?\nHb 7.5, WBC 5,000(seg 70%), PLT 500,000,\nMCV 65, RDW 20%, TIBC 550, serum iron 20, serum ferritin 2.0",
+ "options_clean": [
+  "골수검사",
+  "위내시경",
+  "분변잠혈검사",
+  "적혈구수혈",
+  "경구철분제복용"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['2.0', '20', '5000', '500000', '550'] extra=[]"
+}

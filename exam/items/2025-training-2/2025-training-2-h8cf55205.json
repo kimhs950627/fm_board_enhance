@@ -1,0 +1,47 @@
+{
+ "src_page": 16,
+ "qnum": null,
+ "stem": "손가락에 난 손톱",
+ "options": [
+  "경골 관절",
+  "슬관절 탈구",
+  "고관절 탈구",
+  "선천성 대퇴",
+  "? O"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "손으로 아기의 발을 잡고 있는 사진"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-h8cf55205",
+ "images": [
+  "exam/images/2025-training-2/p0016-page.webp"
+ ],
+ "stem_raw": "손가락에 난 손톱",
+ "stem_clean": "손가락에 난 손톱",
+ "options_raw": [
+  "경골 관절",
+  "슬관절 탈구",
+  "고관절 탈구",
+  "선천성 대퇴",
+  "? O"
+ ],
+ "options_clean": [
+  "경골 관절",
+  "슬관절 탈구",
+  "고관절 탈구",
+  "선천성 대퇴",
+  "?"
+ ],
+ "rewrite": "ok"
+}

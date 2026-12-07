@@ -1,0 +1,46 @@
+{
+ "src_page": 112,
+ "qnum": "89",
+ "stem": "72세 남자가 전신 무력감, 심계항진, 손발 마비감으로 왔다. 관상동맥 스텐트 삽입술 후 안지오텐신 수용체 차단제, 이뇨제, 베타 차단제, 아스피린을 복용 중이다. 2개월 전부터 식사를 잘 못해 평소 좋아하는 과일을 갈아 먹었다고 한다. 심전도는 다음과 같다. 진단은?",
+ "options": [
+  "저칼륨혈증",
+  "고칼륨혈증",
+  "고나트륨혈증",
+  "저나트륨혈증",
+  "급성심근경색"
+ ],
+ "answer": "2",
+ "answer_source": "해설",
+ "explanation": "[순환기내과 / 신장내과]\nEKG 상 tall T -> Hyperkalemia, Hyperacute MI\n\n* 고칼륨혈증(Hyperkalemia) : K > 5.5 - 소변 나오지 않는 신부전, 심전도 tall T\n증상: 사지마비, 구음장애, 감각 이상, GI 증상 - ACEi, spironolactone 연관\n치료: Calcium gluconate (응급), Insulin+glucose, albuterol, thiazide, kalimate, dialysis\n답: 2) 고칼륨혈증\n\ncf. 연관문제: 75번\n저칼륨혈증(Hypokalemia) : K < 3.5, 인슐린, 대사성 알칼리증, 중탄산염 - urine K, MAC/MAIK, HTN 유무, EKG U wave\n증상: 근무력감, 피로, 근경련, 변비; 치료: oral KCl\n저나트륨혈증(Hyponatremia) : Na < 135 - hypovolemia (renal loss), euvolemia (hypothyroidism, glucocorticoid def., SIADH), hypervolemia ; 치료: 증상 심하면 hypertonic saline (3%), hypovolemic 이면 N/S, euvolemic 이면 기저질환 치료, hypervolemic 이면 수분 제한\n* 부작용: Osmotic demyelination syndrome (ODS) - 급속한 저나트륨혈증 교정의 부작용 - 이완성 마비, 구음장애\n고나트륨혈증(Hypernatremia) : Na > 145 - 항이뇨호르몬(AVP) 분비 증가 - 열, loop diuretics ; 신경학적증상(의식 혼탁, 경련, 혼수, 다뇨, 구갈 - 처리는 수분 보충 (경구, 5%):",
+ "explanation_source": "순환기내과 / 신장내과",
+ "images_hint": [
+  "12유도 심전도. tall T wave가 관찰됨"
+ ],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-89",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2020-training/p0112-page.webp"
+ ],
+ "stem_raw": "72세 남자가 전신 무력감, 심계항진, 손발 마비감으로 왔다. 관상동맥 스텐트 삽입술 후 안지오텐신 수용체 차단제, 이뇨제, 베타 차단제, 아스피린을 복용 중이다. 2개월 전부터 식사를 잘 못해 평소 좋아하는 과일을 갈아 먹었다고 한다. 심전도는 다음과 같다. 진단은?",
+ "stem_clean": "72세 남자가 전신 무력감, 심계항진, 손발 마비감으로 왔다. 관상동맥 스텐트 삽입술 후 안지오텐신 수용체 차단제, 이뇨제, 베타 차단제, 아스피린을 복용 중이다. 2개월 전부터 식사를 잘 못해 평소 좋아하는 과일을 갈아 먹었다고 한다. 심전도는 다음과 같다. 진단은?",
+ "options_raw": [
+  "저칼륨혈증",
+  "고칼륨혈증",
+  "고나트륨혈증",
+  "저나트륨혈증",
+  "급성심근경색"
+ ],
+ "options_clean": [
+  "저칼륨혈증",
+  "고칼륨혈증",
+  "고나트륨혈증",
+  "저나트륨혈증",
+  "급성심근경색"
+ ],
+ "rewrite": "ok"
+}

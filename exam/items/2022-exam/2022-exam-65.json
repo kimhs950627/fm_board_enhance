@@ -1,0 +1,32 @@
+{
+ "src_page": 22,
+ "qnum": "65",
+ "stem": "75 세 여자, 다른 특이력 없음. 허리통증 있으나 하지 저림이나 다른 신경학적 증상은 없음. X-ray 로 골다공증성 척추골절 보여주었고 Lumbar T score -3 점대로 골다공증. 가족중 골절과거력없고 본인 골절력없고 HTN이외 치료중인질환없는. 치료로 옳은 것은?",
+ "options": [
+  "Alendronate",
+  "Raloxifen",
+  "Denosumab",
+  "Zoledronate"
+ ],
+ "answer": "Denosumab",
+ "answer_source": "원문",
+ "explanation": "cr 2.1이지 않았나요ㅜ 그래서 zoleronate alendronate빼고 70세넘어서 serm빼고 denosumab 햇네요. eGFR 28 이었습니다",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-65",
+ "answer_raw": "Denosumab",
+ "stem_clean": "75 세 여자, 다른 특이력 없음. 허리통증 있으나 하지 저림이나 다른 신경학적 증상은 없음. X-ray 로 골다공증성 척추골절 보여주었고 Lumbar T score -3 점대로 골다공증. 가족중 골절과거력없고 본인 골절력없고 HTN이외 치료중인질환없는. 치료로 옳은 것은?",
+ "options_clean": [
+  "Alendronate",
+  "Raloxifen",
+  "Denosumab",
+  "Zoledronate"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['lumbar', 'raloxifen', 'x-ray'] extra=['raloxifene']"
+}

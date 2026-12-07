@@ -1,0 +1,34 @@
+{
+ "src_page": 50,
+ "qnum": null,
+ "stem": "심잡음 들리고 실신",
+ "options": [
+  "심장초음파",
+  "24시간 심전도"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "fragment",
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h5b1d02b0",
+ "stem_raw": "심잡음 들리고 실신",
+ "stem_clean": "심잡음이 들리고 실신한 환자에서 시행할 검사는?",
+ "options_raw": [
+  "심장초음파",
+  "24시간 심전도"
+ ],
+ "options_clean": [
+  "심장초음파",
+  "24시간 심전도"
+ ],
+ "rewrite": "ok"
+}

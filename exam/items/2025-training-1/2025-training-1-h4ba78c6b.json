@@ -1,0 +1,34 @@
+{
+ "src_page": 14,
+ "qnum": null,
+ "stem": "65세 여자가 검진으로 시행한 식도위내시경 검사에서 1 cm 크기 용종이 위 체부에서 발견되었다며 왔다. 검사 결과는 다음과 같다. 조치는?\nCLOtest: 음성\n위 용종 조직검사: 증식성 용종",
+ "options": [
+  "내시경초음파",
+  "위 궤기질제술",
+  "식도위내시경 추적관찰",
+  "내시경 점막하 절제술",
+  "헬리코박터 제균치료"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h4ba78c6b",
+ "images": [],
+ "stem_clean": "65세 여자가 검진으로 시행한 식도위내시경 검사에서 1 cm 크기 용종이 위 체부에서 발견되었다며 왔다. 검사 결과는 다음과 같다. 조치는?\nCLOtest: 음성\n위 용종 조직검사: 증식성 용종",
+ "options_clean": [
+  "내시경초음파",
+  "위 궤기질제술",
+  "식도위내시경 추적관찰",
+  "내시경 점막하 절제술",
+  "헬리코박터 제균치료"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['clotest'] extra=[]"
+}

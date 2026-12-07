@@ -1,0 +1,31 @@
+{
+ "src_page": 14,
+ "qnum": "62",
+ "stem": "2세 여아. 고열(39.8도)과 컹컹대는 기침. 호흡곤란과 침 흘리는 모습. 해야할 검사는?",
+ "options": [
+  "목 x ray",
+  "흉부 x ray",
+  "부비동 x ray",
+  "설압자로 인두관찰"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-62",
+ "stem_clean": "2세 여아. 고열(39.8도)과 컹컹대는 기침. 호흡곤란과 침 흘리는 모습. 해야할 검사는?",
+ "options_clean": [
+  "목 x ray",
+  "흉부 x ray",
+  "부비동 x ray",
+  "설압자로 인두관찰"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['ray'] extra=['x-ray']"
+}

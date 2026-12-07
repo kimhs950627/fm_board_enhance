@@ -1,0 +1,30 @@
+{
+ "src_page": 89,
+ "qnum": null,
+ "stem": "겨울에 완화되고 여름에 악화 기미 사진",
+ "options": [],
+ "answer": "hydroquinone 크림",
+ "answer_source": "전공의 카페",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "기미 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-hccb9e480",
+ "answer_raw": "hydroquinone 크림",
+ "stem_raw": "겨울에 완화되고 여름에 악화 기미 사진",
+ "stem_clean": "겨울에 완화되고 여름에 악화되는 기미의 사진",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam-sol/p0089-page.webp"
+ ]
+}

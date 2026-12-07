@@ -1,0 +1,9 @@
+{
+ "id": "2022-exam-58",
+ "division": "정형외과",
+ "topic": "척추",
+ "subtopic": "척추 압박골절",
+ "confidence": 0.75,
+ "reason": "자세 변화와 무관한 흉배부 통증, 영상에서 압박골절 감별",
+ "reclassified": true
+}

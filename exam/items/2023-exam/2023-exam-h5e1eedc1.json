@@ -1,0 +1,25 @@
+{
+ "src_page": 51,
+ "qnum": null,
+ "stem": "60대 남자, 과거력없고 복용약도 없는데 잠들기 어려워서 내원. 좋은 수면위생 물어보는 문제",
+ "options": [],
+ "answer": "배고픈 상태로 잠들지 않기",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h5e1eedc1",
+ "answer_raw": "배고픈 상태로 잠들지 않기",
+ "stem_raw": "60대 남자, 과거력없고 복용약도 없는데 잠들기 어려워서 내원. 좋은 수면위생 물어보는 문제",
+ "stem_clean": "복용약이 없고 과거력이 없는 60대 남자가 잠들기 어려워 내원하였다. 좋은 수면위생에 대한 설명으로 옳은 것은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

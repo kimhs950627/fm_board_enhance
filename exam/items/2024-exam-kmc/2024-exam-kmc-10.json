@@ -1,0 +1,38 @@
+{
+ "src_page": 11,
+ "qnum": "10",
+ "stem": "45세 남자가 기억력 감소로 왔다. 한 달간 식사를 거의 하지 않고 매일 소주 2병 정도를 마셨다고 하며, 1주 전부터 사물이 두 개로 보이고 걸을 때 자주 옆으로 넘어질 것 같다고 한다. 만성 음주로 인한 입원력 외 특이병력은 없었다. 혈압 126/80 mmHg, 체온은 36.5℃이고 응급 뇌 컴퓨터단층촬영과 혈액검사, 전해질검사 결과는 정상이었다. 치료는?",
+ "options": [
+  "naltrexon",
+  "Haloperidol",
+  "Acamprosate",
+  "Thiamin",
+  "chlordiazepoxide"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 4\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n원본족보는 베르니케를 묻는 거여서 보기를 살짝 변형해보았습니다.\n베르니케 병증은 응급으로 티아민을 투여해야 하며, 3개월에서 1 년에 걸쳐 서서히 회복됩니다.\n\n4] 오답선지 해설 By KMC :\n1 .Naltrexone : 알코올 의존증 치료제(금주 보조제)로, 음주 욕구를 줄이는 데 사용\n2. Haloperidol : 신경학적 증상을 보이고 있으므로 비적절\n3. Acamprosate : 만성 음주로 인한 급성 신경학적 문제에는 효과가 없음\n5. Chlordiazepoxide: BDZ, 알코올 금단 증상(예: 불안, 진전, 발작)을 완화하기 위해 사용\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n원본족보 : 술 마시고 베르니케 증상. 티아민\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정",
+  "유사족보문항",
+  "보기수정함"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-10",
+ "answer_raw": "4",
+ "stem_clean": "45세 남자가 기억력 감소로 왔다. 한 달간 식사를 거의 하지 않고 매일 소주 2병 정도를 마셨다고 하며, 1주 전부터 사물이 두 개로 보이고 걸을 때 자주 옆으로 넘어질 것 같다고 한다. 만성 음주로 인한 입원력 외 특이병력은 없었다. 혈압 126/80 mmHg, 체온은 36.5℃이고 응급 뇌 컴퓨터단층촬영과 혈액검사, 전해질검사 결과는 정상이었다. 치료는?",
+ "options_clean": [
+  "naltrexon",
+  "Haloperidol",
+  "Acamprosate",
+  "Thiamin",
+  "chlordiazepoxide"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['naltrexon', 'thiamin'] extra=['naltrexone', 'thiamine']"
+}

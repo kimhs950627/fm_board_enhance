@@ -1,0 +1,9 @@
+{
+ "id": "2022-exam-5",
+ "division": "정형외과",
+ "topic": "견갑부",
+ "subtopic": "견관절 탈구",
+ "confidence": 0.85,
+ "reason": "내전 내회전 시 통증은 견관절 전방탈구 소견",
+ "reclassified": true
+}

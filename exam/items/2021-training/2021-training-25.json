@@ -1,0 +1,43 @@
+{
+ "src_page": 29,
+ "qnum": "25",
+ "stem": "68세 남자가 십이지장궤양 천공으로 수술받고 중환자실에 입원 중이다. 수술 후 이틀째부터 주위 사람을 알아보지 못하고 헛소리를 하면서 정맥주사 부위를 잡아 뜯으려고 한다. 파킨슨병, 경도인지장애, 고혈압, 당뇨병, 만성 B형 간염으로 약물 치료중이다. 파킨슨병 약물을 줄였으나 증상은 지속되었다. 치료제는?",
+ "options": [
+  "aripiprazole",
+  "diazepam",
+  "donepezil",
+  "naltrexone",
+  "quetiapine"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "[정신건강의학과] 섬망 (Delirium) : 단기간에 의식 혼탁 (지남력 저하) + 주의집중력 저하 - 악화, 호전 반복, 밤에 악화 (1) Haloperidol (1st), risperidone, olanzapine, quetiapine (2) Lorazepam (알코올 금단 섬망에서만) 담. 5) quetiapine *2020년 42번 비슷",
+ "explanation_source": "정신건강의학과",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-25",
+ "answer_raw": "5",
+ "stem_raw": "68세 남자가 십이지장궤양 천공으로 수술받고 중환자실에 입원 중이다. 수술 후 이틀째부터 주위 사람을 알아보지 못하고 헛소리를 하면서 정맥주사 부위를 잡아 뜯으려고 한다. 파킨슨병, 경도인지장애, 고혈압, 당뇨병, 만성 B형 간염으로 약물 치료중이다. 파킨슨병 약물을 줄였으나 증상은 지속되었다. 치료제는?",
+ "stem_clean": "68세 남자가 십이지장궤양 천공으로 수술받고 중환자실에 입원 중이다. 수술 후 이틀째부터 주위 사람을 알아보지 못하고 헛소리를 하면서 정맥주사 부위를 잡아 뜯으려고 한다. 파킨슨병, 경도인지장애, 고혈압, 당뇨병, 만성 B형 간염으로 약물 치료 중이다. 파킨슨병 약물을 줄였으나 증상은 지속되었다. 치료제는?",
+ "options_raw": [
+  "aripiprazole",
+  "diazepam",
+  "donepezil",
+  "naltrexone",
+  "quetiapine"
+ ],
+ "options_clean": [
+  "aripiprazole",
+  "diazepam",
+  "donepezil",
+  "naltrexone",
+  "quetiapine"
+ ],
+ "rewrite": "ok"
+}

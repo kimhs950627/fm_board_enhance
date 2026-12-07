@@ -1,0 +1,25 @@
+{
+ "src_page": 4,
+ "qnum": "86",
+ "stem": "하지 마비, 심부건반사 소실(길랑바레)",
+ "options": [],
+ "answer": "immunoglobulin",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-86",
+ "answer_raw": "immunoglobulin",
+ "stem_raw": "하지 마비, 심부건반사 소실(길랑바레)",
+ "stem_clean": "하지 마비, 심부건반사 소실(길랑바레)",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

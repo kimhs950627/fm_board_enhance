@@ -1,0 +1,44 @@
+{
+ "src_page": 3,
+ "qnum": "03",
+ "stem": "52세 여자가 최근 건망증이 심해져서 왔다. 장보기, 요리하기 등의 일상생활에 지장은 없고 기분장애도 없다. MMSE 28점, MoCA (Montreal Cognitive Assessment) 24점, CDR 0.5, 뇌 자기공명영상촬영은 정상이다. 진단은?",
+ "options": [
+  "혈관성치매",
+  "경도인지장애",
+  "루이소체치매",
+  "전두측두치매",
+  "알츠하이머병"
+ ],
+ "answer": "2",
+ "answer_source": "정답",
+ "explanation": "[정신건강의학과 / 신경과]\n치매 (dementia) : 기억장애를 포함한 전반적 인지기능 장애, 생활/사회/직업적 기능 저하 - MMSE\n알츠하이머 치매 (1st. 서서히, 최근 일 기억 안남, 미묘한 성격 변화), 혈관성 치매 (2nd, 갑자기), 루이소체 치매 (환시), 이마관자엽 치매 (성격/행동 변화, 언어장애, Pick body)\n- 치료 : 알츠하이머 치매 - cholinesterase 억제제 (donepezil, rivastigmine, galantamine), NMDA rc. antagonist (memantine)\n경도인지장애 (Mild cognitive impairment) : 주관적 기억장애 호소, 객관적 기억 능력 저하 일상생활능력 (Activities of daily living, ADL) 보존 - 여러 질환의 진구 단계 (알츠하이머 치매 등)\n=> '일상 생활에 지장이 없으므로' 치매가 아니라 경도인지장애\n답. 2) 경도인지장애\ncf. MoCA (Montreal Cognitive Assessment) : MMSE 비슷 치매 선별 검사, 30점 만점, 예민도가 높다\nClinical Dementia Rating Scale (CDR) : 치매 환자의 전반적인 인지 및 사회 기능 정도를 측정",
+ "explanation_source": "정신건강의학과 / 신경과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-03",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2021-training/p0003-1.webp"
+ ],
+ "stem_raw": "52세 여자가 최근 건망증이 심해져서 왔다. 장보기, 요리하기 등의 일상생활에 지장은 없고 기분장애도 없다. MMSE 28점, MoCA (Montreal Cognitive Assessment) 24점, CDR 0.5, 뇌 자기공명영상촬영은 정상이다. 진단은?",
+ "stem_clean": "52세 여자가 최근 건망증이 심해져서 왔다. 장보기, 요리하기 등의 일상생활에 지장은 없고 기분장애도 없다. MMSE 28점, MoCA (Montreal Cognitive Assessment) 24점, CDR 0.5, 뇌 자기공명영상촬영은 정상이다. 진단은?",
+ "options_raw": [
+  "혈관성치매",
+  "경도인지장애",
+  "루이소체치매",
+  "전두측두치매",
+  "알츠하이머병"
+ ],
+ "options_clean": [
+  "혈관성치매",
+  "경도인지장애",
+  "루이소체치매",
+  "전두측두치매",
+  "알츠하이머병"
+ ],
+ "rewrite": "ok"
+}

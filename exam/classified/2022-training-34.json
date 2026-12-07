@@ -1,0 +1,9 @@
+{
+ "id": "2022-training-34",
+ "division": "신경과",
+ "topic": "두통",
+ "subtopic": "두통",
+ "confidence": 0.85,
+ "reason": "발열+경부강직 두통 → 뇌수막염 의심, 천자 전 혈액배양",
+ "reclassified": true
+}

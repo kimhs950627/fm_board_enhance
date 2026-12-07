@@ -1,0 +1,33 @@
+{
+ "src_page": 51,
+ "qnum": null,
+ "stem": "52세 남자가 건강검진 결과 빈혈이 있다며 왔다. 증상은 없으며, 흡연과 음주는 하지 않는다. 2년 전부터 궤양대장염으로 sulfasalazine을 복용 중이다. 혈압 106/60 mmHg, 맥박 88회/분, 호흡 14회/분, 체온 37.0°C이다. 혈액검사 결과는 다음과 같다. 검사는?\n\nHb 9.5 g/dL, Hct 29.2%, WBC 5,430/mm³ (Neut 54.1%), platelet 235,000/mm³, MCV 108 fL (참고치 79-93.3), MCH 37 pg/cell (참고치 26.7-31.9), MCHC 37 g/dL (참고치 32.3-35.9), ESR 18 mm/hr, CRP 0.7 mg/L (참고치, <10), FBS 100 mg/dL, HbA1c 5.5%, BUN/Cr 13.2/1.13 mg/dL, Na⁺/K⁺/Cl⁻ 140/4.0/105 mEq/L, Ca/P 9.0/4.1 mg/dL, AST/ALT/GGT 26/19/38 U/L, ALP 77 U/L, total/direct bilirubin 1.1/0.2 mg/dL, T-C/TG/HDL-C/LDL-C 250/57/76/168 mg/dL",
+ "options": [
+  "비타민 B6",
+  "비타민 B9",
+  "비타민 B12",
+  "비타민 C",
+  "비타민 D"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h91f06ce9",
+ "stem_clean": "52세 남자가 건강검진 결과 빈혈이 있다며 왔다. 증상은 없으며, 흡연과 음주는 하지 않는다. 2년 전부터 궤양대장염으로 sulfasalazine을 복용 중이다. 혈압 106/60 mmHg, 맥박 88회/분, 호흡 14회/분, 체온 37.0°C이다. 혈액검사 결과는 다음과 같다. 검사는?\n\nHb 9.5 g/dL, Hct 29.2%, WBC 5,430/mm³ (Neut 54.1%), platelet 235,000/mm³, MCV 108 fL (참고치 79-93.3), MCH 37 pg/cell (참고치 26.7-31.9), MCHC 37 g/dL (참고치 32.3-35.9), ESR 18 mm/hr, CRP 0.7 mg/L (참고치, <10), FBS 100 mg/dL, HbA1c 5.5%, BUN/Cr 13.2/1.13 mg/dL, Na⁺/K⁺/Cl⁻ 140/4.0/105 mEq/L, Ca/P 9.0/4.1 mg/dL, AST/ALT/GGT 26/19/38 U/L, ALP 77 U/L, total/direct bilirubin 1.1/0.2 mg/dL, T-C/TG/HDL-C/LDL-C 250/57/76/168 mg/dL",
+ "options_clean": [
+  "비타민 B6",
+  "비타민 B9",
+  "비타민 B12",
+  "비타민 C",
+  "비타민 D"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.2', '0.7', '1.1', '1.13', '10'] extra=[]"
+}

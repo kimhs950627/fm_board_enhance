@@ -1,0 +1,50 @@
+{
+ "src_page": 24,
+ "qnum": "20",
+ "stem": "62세 여자가 골다공증 치료를 받으려 한다. 어머니가 고관절 골절로 수술을 받았고 한다. 키 159.6 cm, 몸무게 50.6 kg이며, 과거 수술이나 골절 병력은 없다. 골밀도 검사상 T-값이 2.0이다. 치료는?",
+ "options": [
+  "vitamin D",
+  "raloxifene",
+  "ibandronate",
+  "pamidronate",
+  "denosumab"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "척추 골밀도 검사 이미지와 T-점수 그래프 및 표",
+  "고관절 골밀도 검사 이미지와 T-점수 그래프 및 표",
+  "골밀도 검사 결과지와 골절 위험도 그래프"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-20",
+ "answer_raw": "3",
+ "images": [
+  "exam/images/2025-training-2/p0024-page.webp"
+ ],
+ "stem_raw": "62세 여자가 골다공증 치료를 받으려 한다. 어머니가 고관절 골절로 수술을 받았고 한다. 키 159.6 cm, 몸무게 50.6 kg이며, 과거 수술이나 골절 병력은 없다. 골밀도 검사상 T-값이 2.0이다. 치료는?",
+ "stem_clean": "62세 여자가 골다공증 치료를 받으려 한다. 어머니가 고관절 골절로 수술을 받은 병력이 있다. 키 159.6 cm, 몸무게 50.6 kg이며, 과거 수술이나 골절 병력은 없다. 골밀도 검사상 T-값이 2.0이다. 치료는?",
+ "options_raw": [
+  "vitamin D",
+  "raloxifene",
+  "ibandronate",
+  "pamidronate",
+  "denosumab"
+ ],
+ "options_clean": [
+  "vitamin D",
+  "raloxifene",
+  "ibandronate",
+  "pamidronate",
+  "denosumab"
+ ],
+ "rewrite": "ok"
+}

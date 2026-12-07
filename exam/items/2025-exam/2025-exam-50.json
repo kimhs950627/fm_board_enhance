@@ -1,0 +1,40 @@
+{
+ "src_page": 26,
+ "qnum": "50",
+ "stem": "고혈압 환자 2,000명을 대상으로 새 약제 A의 심혈관 사건 예방 효과를 평가한 무작위 대조 임상시험을 시행하였다. 5년 추적 관찰 결과, 약제 A는 대조군 대비 심혈관 사건의 상대위험 감소(relative risk reduction, RRR) 25%, 절대위험감소(absolute risk reduction, ARR) 5%를 보였다. 이 연구 결과로부터 계산되는 NNT(Number Needed to Treat)는 얼마인가?",
+ "options": [
+  "4",
+  "5",
+  "10",
+  "20",
+  "25"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-50",
+ "stem_raw": "고혈압 환자 2,000명을 대상으로 새 약제 A의 심혈관 사건 예방 효과를 평가한 무작위 대조 임상시험을 시행하였다. 5년 추적 관찰 결과, 약제 A는 대조군 대비 심혈관 사건의 상대위험 감소(relative risk reduction, RRR) 25%, 절대위험감소(absolute risk reduction, ARR) 5%를 보였다. 이 연구 결과로부터 계산되는 NNT(Number Needed to Treat)는 얼마인가?",
+ "stem_clean": "고혈압 환자 2,000명을 대상으로 새 약제 A의 심혈관 사건 예방 효과를 평가한 무작위 대조 임상시험을 시행하였다. 5년 추적 관찰 결과, 약제 A는 대조군 대비 심혈관 사건의 상대위험 감소(relative risk reduction, RRR) 25%, 절대위험감소(absolute risk reduction, ARR) 5%를 보였다. 이 연구 결과로부터 계산되는 NNT(Number Needed to Treat)는 얼마인가?",
+ "options_raw": [
+  "4",
+  "5",
+  "10",
+  "20",
+  "25"
+ ],
+ "options_clean": [
+  "4",
+  "5",
+  "10",
+  "20",
+  "25"
+ ],
+ "rewrite": "ok"
+}

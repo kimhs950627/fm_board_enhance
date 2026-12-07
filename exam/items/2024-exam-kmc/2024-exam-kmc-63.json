@@ -1,0 +1,46 @@
+{
+ "src_page": 64,
+ "qnum": "63",
+ "stem": "30대 여성 환자가 백일해를 앓은 적이 없고, 현재 특별한 호흡기 증상 없이 무증상으로 내원하였다. 건강검진상 촬영한 흉부 X-ray에서 낭성(cystic) 음영이 관찰되고, CT 촬영은 다음과 같다면 가장 가능성 높은 진단은?",
+ "options": [
+  "Bronchiectasis",
+  "Sarcoidosis",
+  "Emphysema",
+  "Asthma",
+  "Lung Abscess"
+ ],
+ "answer": "1",
+ "answer_source": "가답안 by KMC",
+ "explanation": "복기기반-KMC제작문제\n[제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 문제의식기 링크 : https://cafe.naver.com/fmboardman/13268\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n보통의 기관지 확장증은 잦은 감염으로 생기나, 이문제에서는 반복적인감염(백일해)가 없었음에도 발생한 무증상 기관지확장증을 시사하는 문제라고 볼 수 있겠습니다. (선천적일수도...?)\n특히 X-ray에서 Cystic Shadow 와 CT에서 signet ring sign이 보였다면 기관지확장증이라고 진단할 수 있겠습니다.\nPS. signet ring은 기관지 확장증에서 매우 특징적인 병변입니다, CT는 전형적인 signet ring sign을 찾아 넣었습니다.\n4] 오답선지 해설 By KMC :\n2. Sarcoidosis : 양측 hilar 림프절 비대\n3. Emphysema : 폐 과팽창 및 폐포벽파괴가 특징적\n4. Asthma : 가역적인 기도협착이조 임상양상을 첫을겁니다. 무증상이라서 폐스\n5. Lung Abscess - 두꺼운 공동이 있어야하는데 그렇진 않은듯하네요\n5] 채팅방 복기내용\n-백일해 앓은 적 없는(!) 여성. 무증상. Xray상cystic shadow, ct상signet ring sign.\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "흉부 CT 이미지. 양측 폐야에 다발성 낭성 병변이 화살표로 표시되어 있음"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-63",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2024-exam-kmc/p0064-1.webp"
+ ],
+ "stem_raw": "30대 여성 환자가 백일해를 앓은 적이 없고, 현재 특별한 호흡기 증상 없이 무증상으로 내원하였다. 건강검진상 촬영한 흉부 X-ray에서 낭성(cystic) 음영이 관찰되고, CT 촬영은 다음과 같다면 가장 가능성 높은 진단은?",
+ "stem_clean": "30대 여성 환자가 백일해를 앓은 적이 없고, 현재 특별한 호흡기 증상 없이 무증상으로 내원하였다. 건강검진상 촬영한 흉부 X-ray에서 낭성(cystic) 음영이 관찰되었고, CT 촬영 소견이 다음과 같을 때 가장 가능성 높은 진단은?",
+ "options_raw": [
+  "Bronchiectasis",
+  "Sarcoidosis",
+  "Emphysema",
+  "Asthma",
+  "Lung Abscess"
+ ],
+ "options_clean": [
+  "Bronchiectasis",
+  "Sarcoidosis",
+  "Emphysema",
+  "Asthma",
+  "Lung Abscess"
+ ],
+ "rewrite": "ok"
+}

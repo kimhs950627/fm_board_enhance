@@ -1,0 +1,46 @@
+{
+ "src_page": 66,
+ "qnum": "75",
+ "stem": "60세 남자가 몇 년 전부터 간헐적인 소량의 흰색 가래가 있어 왔다. 23갑년 흡연자로 30대에 10년간 대리석 가공일을 했다. 혈압 120/82 mmHg, 맥박 82회/분, 호흡 16회/분, 체온 36.3℃이다. 호흡음은 정상이다. 가슴 X선 <사진>이다. 진단은?",
+ "options": [
+  "asbestosis",
+  "silicosis",
+  "chronic bronchitis",
+  "pulmonary tuberculosis",
+  "hypersensitivity pneumonitis"
+ ],
+ "answer": "나",
+ "answer_source": "가답안",
+ "explanation": "X-ray 에서는 폐의 비정상적인 음영과 병변이 보입니다. 이러한 병변은 먼지에 대한 노출로 인한 폐 질환을 생각해볼 수 있습니다. 병력청취상 환자는 10년간 대리석 가공일을 하였고, 대리석 가공 시 발생하는 먼지 중에는 결정질 규산염이 포함될 수 있습니다. 이러한 규산염에 대한 장기간 노출은 규폐증(silicosis)의 위험을 증가시킵니다. 따라서 답은 나\n[오답선지 해설] ㉮ Asbestosis: 석면 노출로 인해 발생하는 직업성 폐 질환입니다. 환자의 과거력에서 석면 노출에 대한 언급은 없습니다. ㉰ Chronic bronchitis: 만성 기관지염은 장기간의 흡연력과 관련이 있으며, 가래 증상을 유발할 수 있습니다. 그러나 X선 사진에서는 폐의 구조 변화보다는 공기 흐름의 변화로 인한 비정상적인 음영을 보여주는 경우가 더 흔합니다. ㉱ Pulmonary tuberculosis: 결핵은 X선 사진에서 뚜렷한 폐의 병변을 보여줄 수 있지만, 특히 활동성 결핵에서는 기침, 체중 감소, 야간 발한과 같은 다른 증상들이 동반됩니다. ㉲ Hypersensitivity pneumonitis: 알레르기 반응에 의한 폐 질환으로, 특정 물질에 대한 반복적인 노출로 발생합니다. 이는 호흡 곤란, 기침 등의 증상을 유발하며, X선 사진에서 뚜렷한 패턴을 보일 수 있습니다. 전반적으로 \"대리석\" 이라는 조건을 준 만큼, 규폐증을 고르는 문항으로 생각되어집니다.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "가슴 X선 사진"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-75",
+ "answer_raw": "나",
+ "stem_raw": "60세 남자가 몇 년 전부터 간헐적인 소량의 흰색 가래가 있어 왔다. 23갑년 흡연자로 30대에 10년간 대리석 가공일을 했다. 혈압 120/82 mmHg, 맥박 82회/분, 호흡 16회/분, 체온 36.3℃이다. 호흡음은 정상이다. 가슴 X선 <사진>이다. 진단은?",
+ "stem_clean": "60세 남자가 몇 년 전부터 간헐적으로 소량의 흰색 가래가 있어 왔다. 23갑년 흡연자로 30대에 10년간 대리석 가공일을 했다. 혈압 120/82 mmHg, 맥박 82회/분, 호흡 16회/분, 체온 36.3℃이다. 호흡음은 정상이다. 가슴 X선은 <사진>과 같다. 진단은?",
+ "options_raw": [
+  "asbestosis",
+  "silicosis",
+  "chronic bronchitis",
+  "pulmonary tuberculosis",
+  "hypersensitivity pneumonitis"
+ ],
+ "options_clean": [
+  "asbestosis",
+  "silicosis",
+  "chronic bronchitis",
+  "pulmonary tuberculosis",
+  "hypersensitivity pneumonitis"
+ ],
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조): 가슴 X선 사진"
+}

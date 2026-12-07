@@ -1,0 +1,9 @@
+{
+ "id": "2025-training-2-130",
+ "division": "신경과",
+ "topic": "뇌졸중",
+ "subtopic": "뇌졸중",
+ "confidence": 0.7,
+ "reason": "운동 중 어지럼/메스꺼움, 뇌 CT·MRI 제시 → 뇌졸중 감별",
+ "reclassified": true
+}

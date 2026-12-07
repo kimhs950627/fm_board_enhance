@@ -1,0 +1,43 @@
+{
+ "src_page": 37,
+ "qnum": "94",
+ "stem": "건강검진에서 pap smear했는데 ascus나와서 hpv시행하여 음성 나오고 colposcopy시행해서 음성 나온 환자. 이후 처치는?",
+ "options": [
+  "6개월 후 질확대경 검사",
+  "12개월 후 질확대경 검사",
+  "6개월 후 pap smear",
+  "12개월 후 pap smear + HPV 재검",
+  "36개월 후 pap smear + HPV 재검"
+ ],
+ "answer": "4",
+ "answer_source": "원문(응시자 선택)",
+ "explanation": "-12개월 후 pap smear + hpv 재검 골랐습니다... / Ascus -> HPV 음성 확인됬음에도 colposcopy 음성까지 확인한 상황인데.. 저희 교과서를 기준으로 하면 3년뒤 재검 5번 같긴 한데ㅠㅠ 잘 모르겠습니다. Hpv가 음성인데 질확대경 안해도 되는데 굳이 또 해서 음성까지 봤다는건 3년뒤 5번인듯 / 저희 교과서를 기준으로 해서 정리해보면 1. 복원이 잘못된게 아니라면.. 5번) 3년뒤 병용검사가 정답 2. 복원이 잘못된거라면 .. 예를 들어 HPV 양성이라 colposcopy해서 음성확인인 상황이라면 4번) 1년 뒤 병용검사가 정답이겠군요. / 앗 이거 다른분도 HPV(-)라고 적으셨네요. 그럼 2023기출은 답이 아마도 5번이 맞을거같긴하네요",
+ "explanation_source": "전공의 카페",
+ "images_hint": [],
+ "flags": [
+  "answer_uncertain"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-94",
+ "answer_raw": "4",
+ "stem_raw": "건강검진에서 pap smear했는데 ascus나와서 hpv시행하여 음성 나오고 colposcopy시행해서 음성 나온 환자. 이후 처치는?",
+ "stem_clean": "건강검진에서 Pap smear 검사에서 ASCUS가 나와 HPV 검사를 시행하여 음성이 나왔고, 질확대경 검사에서도 음성이 나온 환자에서 이후 처치는?",
+ "options_raw": [
+  "6개월 후 질확대경 검사",
+  "12개월 후 질확대경 검사",
+  "6개월 후 pap smear",
+  "12개월 후 pap smear + HPV 재검",
+  "36개월 후 pap smear + HPV 재검"
+ ],
+ "options_clean": [
+  "6개월 후 질확대경 검사",
+  "12개월 후 질확대경 검사",
+  "6개월 후 Pap smear",
+  "12개월 후 Pap smear + HPV 재검",
+  "36개월 후 Pap smear + HPV 재검"
+ ],
+ "rewrite": "ok"
+}

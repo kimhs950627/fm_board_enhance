@@ -1,0 +1,24 @@
+{
+ "src_page": 18,
+ "qnum": "46",
+ "stem": "4도치핵 ; 치핵절제술",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-46",
+ "stem_raw": "4도치핵 ; 치핵절제술",
+ "stem_clean": "4도 치핵; 치핵절제술",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

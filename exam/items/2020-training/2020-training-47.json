@@ -1,0 +1,46 @@
+{
+ "src_page": 56,
+ "qnum": "47",
+ "stem": "특발성 혈소판 감소성 자반증 (Idiopathic Thrombocytopenic Purpura) 이 있어 스테로이드 치료를 받은 환자가 재발되어 비장절제술을 받을 예정이다. 수술전 필요한 조치는?",
+ "options": [
+  "신선동결혈장 투여",
+  "폐렴구균 예방접종",
+  "B형간염 예방접종",
+  "면역글로불린 투여",
+  "광범위 항생제 투여"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "Idiopathic thrombocytopenic purpura (ITP) : 어린 아이, 바이러스 감염 - 출혈, 자반, 신비대x, 림프비대x, PLT 만 감소 - 치료는 prednisolone, IVIG, splenectomy\n** Splenectomy 2주 전: S. pneumoniae, N. meningitidis, H. influenzae 백신",
+ "explanation_source": "혈액내과",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-47",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2020-training/p0056-1.webp"
+ ],
+ "stem_raw": "특발성 혈소판 감소성 자반증 (Idiopathic Thrombocytopenic Purpura) 이 있어 스테로이드 치료를 받은 환자가 재발되어 비장절제술을 받을 예정이다. 수술전 필요한 조치는?",
+ "stem_clean": "특발성 혈소판 감소성 자반증(Idiopathic Thrombocytopenic Purpura)이 있어 스테로이드 치료를 받은 환자가 재발되어 비장절제술을 받을 예정이다. 수술 전 필요한 조치는?",
+ "options_raw": [
+  "신선동결혈장 투여",
+  "폐렴구균 예방접종",
+  "B형간염 예방접종",
+  "면역글로불린 투여",
+  "광범위 항생제 투여"
+ ],
+ "options_clean": [
+  "신선동결혈장 투여",
+  "폐렴구균 예방접종",
+  "B형간염 예방접종",
+  "면역글로불린 투여",
+  "광범위 항생제 투여"
+ ],
+ "rewrite": "ok"
+}

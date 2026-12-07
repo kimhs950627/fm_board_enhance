@@ -1,0 +1,29 @@
+{
+ "src_page": 16,
+ "qnum": null,
+ "stem": "손등쪽 1cm정도 둥근 ganglioma 보이고 통증? 압통 있었지만같은데",
+ "options": [
+  "흡인 및 스테로이드 주사"
+ ],
+ "answer": "수술",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "불완전"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h661ddeb2",
+ "answer_raw": "수술",
+ "stem_clean": "손등쪽 1cm정도 둥근 ganglioma 보이고 통증? 압통 있었지만같은데",
+ "options_clean": [
+  "흡인 및 스테로이드 주사"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['ganglioma'] extra=[]"
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": 41,
+ "qnum": "129",
+ "stem": "얼굴에 나비모양발진. 햇빛 받으면 악화된다. 진단을 위해 필요한 검사는?",
+ "options": [],
+ "answer": "항핵항체",
+ "answer_source": "원문표기",
+ "explanation": "129번 보충, nasolabial fold 침범 없었다는 설명 있었어요",
+ "explanation_source": "댓글",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-129",
+ "answer_raw": "항핵항체",
+ "stem_raw": "얼굴에 나비모양발진. 햇빛 받으면 악화된다. 진단을 위해 필요한 검사는?",
+ "stem_clean": "얼굴에 나비 모양 발진이 있고, 햇빛을 받으면 악화된다. 진단을 위해 필요한 검사는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

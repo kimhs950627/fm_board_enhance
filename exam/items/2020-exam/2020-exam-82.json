@@ -1,0 +1,31 @@
+{
+ "src_page": 15,
+ "qnum": "82",
+ "stem": "67세 여자 3개월째 피로 미열 고관절과 어깨 통증 다음으로 해볼 진단검사는?",
+ "options": [
+  "ESR",
+  "어깨 x ray",
+  "bone scan",
+  "HLA b27"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-82",
+ "stem_clean": "67세 여자 3개월째 피로 미열 고관절과 어깨 통증 다음으로 해볼 진단검사는?",
+ "options_clean": [
+  "ESR",
+  "어깨 x ray",
+  "bone scan",
+  "HLA b27"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['b27', 'hla', 'ray'] extra=['hla-b27', 'x-ray']"
+}

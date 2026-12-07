@@ -1,0 +1,48 @@
+{
+ "src_page": 122,
+ "qnum": "99",
+ "stem": "53세 남자가 2일 전 화학염 폐렴으로 입원 치료 중 갑작스러운 호흡곤란이 있었다. 가슴 X-선 <사진> 이다. 처치를 위해 시행해야 할 중요한 검사는?",
+ "options": [
+  "Creatinine",
+  "Troponin-I",
+  "Brain natriuretic peptide (BNP)",
+  "Arterial blood gas analysis (ABGA)",
+  "Chest CT"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "급성 호흡곤란 증후군(ARDS) : 원인 'TAPS' - Trauma, Aspiration, Pneumonia, Sepsis\n증상: 호흡곤란, 비호흡, 청색증 - rale 들림\nChest x-ray : diffuse bilat. peripheral pul. infiltrate ; ABGA : PaO2 감소, PaCO2 감소\n치료 : Low tidal volume, PEEP\n답: 4) Arterial blood gas analysis (ABGA)",
+ "explanation_source": "원문",
+ "images_hint": [
+  "흉부 X-선 사진"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-99",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2020-training/p0122-page.webp"
+ ],
+ "stem_raw": "53세 남자가 2일 전 화학염 폐렴으로 입원 치료 중 갑작스러운 호흡곤란이 있었다. 가슴 X-선 <사진> 이다. 처치를 위해 시행해야 할 중요한 검사는?",
+ "stem_clean": "53세 남자가 2일 전 화학염 폐렴으로 입원 치료 중 갑작스러운 호흡곤란이 발생하였다. 가슴 X-선은 <사진>과 같다. 처치를 위해 시행해야 할 중요한 검사는?",
+ "options_raw": [
+  "Creatinine",
+  "Troponin-I",
+  "Brain natriuretic peptide (BNP)",
+  "Arterial blood gas analysis (ABGA)",
+  "Chest CT"
+ ],
+ "options_clean": [
+  "Creatinine",
+  "Troponin-I",
+  "Brain natriuretic peptide (BNP)",
+  "Arterial blood gas analysis (ABGA)",
+  "Chest CT"
+ ],
+ "rewrite": "ok"
+}

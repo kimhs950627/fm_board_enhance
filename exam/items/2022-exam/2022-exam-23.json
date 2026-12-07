@@ -1,0 +1,37 @@
+{
+ "src_page": 10,
+ "qnum": "23",
+ "stem": "산부인과 호르몬 치료 2년간 받았던 여자 질출혈, 확진을 위한 검사?",
+ "options": [
+  "자궁내막생검",
+  "자궁경부생검",
+  "복강경",
+  "개복술"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-23",
+ "stem_raw": "산부인과 호르몬 치료 2년간 받았던 여자 질출혈, 확진을 위한 검사?",
+ "stem_clean": "산부인과에서 호르몬 치료를 2년간 받았던 여성의 질출혈에서 확진을 위한 검사는?",
+ "options_raw": [
+  "자궁내막생검",
+  "자궁경부생검",
+  "복강경",
+  "개복술"
+ ],
+ "options_clean": [
+  "자궁내막생검",
+  "자궁경부생검",
+  "복강경",
+  "개복술"
+ ],
+ "rewrite": "ok"
+}

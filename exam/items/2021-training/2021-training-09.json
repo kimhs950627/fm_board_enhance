@@ -1,0 +1,43 @@
+{
+ "src_page": 8,
+ "qnum": "09",
+ "stem": "중학교 3학년 남학생이 자위행위 한 것을 이웃 모두가 알게 되었다며 9개월 전부터 집안에만 있다고 한다. 한 달 전부터는 사람들이 자신을 욕하고 비웃는 소리가 들린다며 큰 소리로 욕을 하기 시작했다. 5일 전부터는 잠을 자지 않고 하루종일 중얼거리고 킥킥거리며 방안을 서성거렸다. 진단은?",
+ "options": [
+  "schizophrenia",
+  "manic episode",
+  "delusional disorder",
+  "schizoaffective disorder",
+  "schizophreniform disorder"
+ ],
+ "answer": "1",
+ "answer_source": "해설",
+ "explanation": "[정신건강의학과]\n조현병 (Schizophrenia) : '최소 6개월' 이상 다음 증상 중 2개 이상 있어야 함 - 망상, 환각, 와해된 언어\n- Tx. : haloperidol IM, 비정형 항정신병 약물 (olanzapine, risperidone), 기타 (Benzodiazepine)\ncf. 망상장애 (Delusional disorder) : 정교하고 체계화된 지속적인 망상, 최소 1개월\n분열정동장애 (Schizoaffective disorder) : 조현병 + 기분(정동)장애 양쪽 증상을 모두 가지고 있음\n- 항우울제, 항조증제 우선 사용\n조현양상장애 (Schizophreniform disorder) : 1개월~6개월, 조현병 유사 증상\n답. 1) schizophrenia",
+ "explanation_source": "정신건강의학과",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-09",
+ "answer_raw": "1",
+ "stem_raw": "중학교 3학년 남학생이 자위행위 한 것을 이웃 모두가 알게 되었다며 9개월 전부터 집안에만 있다고 한다. 한 달 전부터는 사람들이 자신을 욕하고 비웃는 소리가 들린다며 큰 소리로 욕을 하기 시작했다. 5일 전부터는 잠을 자지 않고 하루종일 중얼거리고 킥킥거리며 방안을 서성거렸다. 진단은?",
+ "stem_clean": "중학교 3학년 남학생이 자위행위 한 것을 이웃 모두가 알게 되었다며 9개월 전부터 집안에만 있다고 한다. 한 달 전부터는 사람들이 자신을 욕하고 비웃는 소리가 들린다며 큰 소리로 욕을 하기 시작했다. 5일 전부터는 잠을 자지 않고 하루종일 중얼거리고 킥킥거리며 방안을 서성거렸다. 진단은?",
+ "options_raw": [
+  "schizophrenia",
+  "manic episode",
+  "delusional disorder",
+  "schizoaffective disorder",
+  "schizophreniform disorder"
+ ],
+ "options_clean": [
+  "schizophrenia",
+  "manic episode",
+  "delusional disorder",
+  "schizoaffective disorder",
+  "schizophreniform disorder"
+ ],
+ "rewrite": "ok"
+}

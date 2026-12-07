@@ -1,0 +1,36 @@
+{
+ "src_page": 59,
+ "qnum": null,
+ "stem": "다음은 어떤 가족기능 평가 모델인가?\n\n\"6개의 척도 - 2개의 결속력과 유연성의 균형 수준과 4개의 결속력(이탈과 밀착)과 유연성(경직과 혼란)에 대한 불균형 수준 - 에 대한 각 7항목이 있다. 42개 항목을 이용하여 6가지의 가족형태로 구분한다.\"",
+ "options": [
+  "가계도",
+  "가족원",
+  "가족기능도 지수",
+  "가족의 삶의 질 평가",
+  "가족 적응력-결속력 척도"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h4f39d753",
+ "images": [
+  "exam/images/2025-training-1/p0059-page.webp"
+ ],
+ "stem_clean": "다음은 어떤 가족기능 평가 모델인가?\n\n\"6개의 척도 - 2개의 결속력과 유연성의 균형 수준과 4개의 결속력(이탈과 밀착)과 유연성(경직과 혼란)에 대한 불균형 수준 - 에 대한 각 7항목이 있다. 42개 항목을 이용하여 6가지의 가족형태로 구분한다.\"",
+ "options_clean": [
+  "가계도",
+  "가족원",
+  "가족기능도 지수",
+  "가족의 삶의 질 평가",
+  "가족 적응력-결속력 척도"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['2', '4', '42', '6', '7'] extra=[]"
+}

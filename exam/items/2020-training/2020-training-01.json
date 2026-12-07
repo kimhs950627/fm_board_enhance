@@ -1,0 +1,44 @@
+{
+ "src_page": 1,
+ "qnum": "01",
+ "stem": "알코올성 간경변증으로 치료 중인 60세 남자가 하루 전부터 열이 나고 배가 뻣뻣해서 왔다. 배 전체가 아프다고 한다. 복수천자 액 소견은 백혈구 1,200/mm3, 다형백혈구 80% 이다. 조치는?",
+ "options": [
+  "Norfloxacin 경구 투여",
+  "Spironolactone 경구 투여",
+  "Furosemide 주사",
+  "Vasopressin 주사",
+  "Cefotaxime 주사"
+ ],
+ "answer": "5",
+ "answer_source": "해설",
+ "explanation": "[소화기내과] 자발성 세균 복막염 (Spontaneous bacterial peritonitis, SBP)\n- 간경변 환자에서 발열, 전체 복부의 통증 -> para 에서 PMN 1200x80 > 250 으로 항생제 적응증 -\n> cefotaxime\n답 5) Cefotaxime 주사",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-01",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2020-training/p0001-1.webp"
+ ],
+ "stem_raw": "알코올성 간경변증으로 치료 중인 60세 남자가 하루 전부터 열이 나고 배가 뻣뻣해서 왔다. 배 전체가 아프다고 한다. 복수천자 액 소견은 백혈구 1,200/mm3, 다형백혈구 80% 이다. 조치는?",
+ "stem_clean": "알코올성 간경변증으로 치료 중인 60세 남자가 하루 전부터 열이 나고 배가 뻣뻣해서 왔다. 배 전체가 아프다고 한다. 복수천자 액 소견은 백혈구 1,200/mm3, 다형백혈구 80%이다. 조치는?",
+ "options_raw": [
+  "Norfloxacin 경구 투여",
+  "Spironolactone 경구 투여",
+  "Furosemide 주사",
+  "Vasopressin 주사",
+  "Cefotaxime 주사"
+ ],
+ "options_clean": [
+  "Norfloxacin 경구 투여",
+  "Spironolactone 경구 투여",
+  "Furosemide 주사",
+  "Vasopressin 주사",
+  "Cefotaxime 주사"
+ ],
+ "rewrite": "ok"
+}

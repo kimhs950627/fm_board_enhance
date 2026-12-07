@@ -1,0 +1,30 @@
+{
+ "src_page": 47,
+ "qnum": null,
+ "stem": "# 어루러기 사진만 주고? 진단",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "어루러기 사진"
+ ],
+ "flags": [
+  "options_incomplete",
+  "options_missing"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h0e212c1e",
+ "images": [
+  "exam/images/2022-exam/p0047-page.webp"
+ ],
+ "stem_raw": "# 어루러기 사진만 주고? 진단",
+ "stem_clean": "어루러기 사진을 제시하였다. 진단은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

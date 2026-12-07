@@ -1,0 +1,37 @@
+{
+ "src_page": 31,
+ "qnum": "54",
+ "stem": "서해부 튀어나온 혹 옆면 튀어나옴 묻지르면 정삭 구조물 안으로 끌려들어가는 느낌",
+ "options": [
+  "탈장",
+  "꼬임",
+  "수종"
+ ],
+ "answer": "탈장",
+ "answer_source": "원문 의견",
+ "explanation": "답은 탈장으로 보입니다",
+ "explanation_source": "원문 의견",
+ "images_hint": [],
+ "flags": [
+  "incomplete_options"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-54",
+ "answer_raw": "탈장",
+ "stem_raw": "서해부 튀어나온 혹 옆면 튀어나옴 묻지르면 정삭 구조물 안으로 끌려들어가는 느낌",
+ "stem_clean": "서해부에 튀어나온 혹이 옆으로 튀어나오며, 묻지르면 정삭 구조물 안으로 끌려들어가는 느낌이 있다.",
+ "options_raw": [
+  "탈장",
+  "꼬임",
+  "수종"
+ ],
+ "options_clean": [
+  "탈장",
+  "꼬임",
+  "수종"
+ ],
+ "rewrite": "ok"
+}

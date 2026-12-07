@@ -1,0 +1,45 @@
+{
+ "src_page": 139,
+ "qnum": "84",
+ "stem": "72세 남자가 1년 전부터 목 앞쪽에 종괴가 만져진다며 왔다. 특, 종괴는 갑자기 커졌다고 하고, 숨을 쉬기 힘들다. 키 170 cm, 몸무게 65 kg이다. 혈압 130/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 36.5℃이다. 원쪽 어깨쪽 위쪽에 크고 단단한 결절과 주위에 여러 개의 림프절이 촉진된다. 갑상선 초음파 <사진>이다. 진단은?",
+ "options": [
+  "Hurthle cell carcinoma",
+  "papillary thyroid carcinoma",
+  "follicular thyroid carcinoma",
+  "medullary thyroid carcinoma",
+  "anaplastic thyroid carcinoma"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "갑상선 초음파 사진"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-84",
+ "images": [
+  "exam/images/2025-training-2/p0139-page.webp"
+ ],
+ "stem_raw": "72세 남자가 1년 전부터 목 앞쪽에 종괴가 만져진다며 왔다. 특, 종괴는 갑자기 커졌다고 하고, 숨을 쉬기 힘들다. 키 170 cm, 몸무게 65 kg이다. 혈압 130/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 36.5℃이다. 원쪽 어깨쪽 위쪽에 크고 단단한 결절과 주위에 여러 개의 림프절이 촉진된다. 갑상선 초음파 <사진>이다. 진단은?",
+ "stem_clean": "72세 남자가 1년 전부터 목 앞쪽에 종괴가 만져진다며 왔다. 특이하게도 종괴는 갑자기 커졌다고 하고, 숨을 쉬기 힘들다. 키 170 cm, 몸무게 65 kg이다. 혈압 130/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 36.5℃이다. 왼쪽 어깨쪽 위쪽에 크고 단단한 결절과 주위에 여러 개의 림프절이 촉진된다. 갑상선 초음파 <사진>이다. 진단은?",
+ "options_raw": [
+  "Hurthle cell carcinoma",
+  "papillary thyroid carcinoma",
+  "follicular thyroid carcinoma",
+  "medullary thyroid carcinoma",
+  "anaplastic thyroid carcinoma"
+ ],
+ "options_clean": [
+  "Hurthle cell carcinoma",
+  "papillary thyroid carcinoma",
+  "follicular thyroid carcinoma",
+  "medullary thyroid carcinoma",
+  "anaplastic thyroid carcinoma"
+ ],
+ "rewrite": "ok"
+}

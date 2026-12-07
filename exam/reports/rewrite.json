@@ -1,0 +1,3140 @@
+{
+ "stats": {
+  "ok": 1518,
+  "reject": 783
+ },
+ "rejected": [
+  {
+   "id": "2020-exam-10",
+   "why": "token_mismatch missing=['tredmil'] extra=['treadmill']"
+  },
+  {
+   "id": "2020-exam-104",
+   "why": "token_mismatch missing=['furosemide'] extra=[]"
+  },
+  {
+   "id": "2020-exam-11",
+   "why": "token_mismatch missing=['vit'] extra=[]"
+  },
+  {
+   "id": "2020-exam-110",
+   "why": "token_mismatch missing=['xray'] extra=['x-ray']"
+  },
+  {
+   "id": "2020-exam-118",
+   "why": "token_mismatch missing=['flumazenil'] extra=[]"
+  },
+  {
+   "id": "2020-exam-115",
+   "why": "token_mismatch missing=['lorandtadine'] extra=[]"
+  },
+  {
+   "id": "2020-exam-117",
+   "why": "token_mismatch missing=['cogenital', 'dre', 'megacolon'] extra=[]"
+  },
+  {
+   "id": "2020-exam-124",
+   "why": "token_mismatch missing=['impingement'] extra=[]"
+  },
+  {
+   "id": "2020-exam-122",
+   "why": "token_mismatch missing=[] extra=['sling']"
+  },
+  {
+   "id": "2020-exam-128",
+   "why": "token_mismatch missing=['ladder', 'step', 'xray'] extra=['x-ray']"
+  },
+  {
+   "id": "2020-exam-140",
+   "why": "token_mismatch missing=['stroke'] extra=[]"
+  },
+  {
+   "id": "2020-exam-143",
+   "why": "token_mismatch missing=['donezepil'] extra=['donepezil']"
+  },
+  {
+   "id": "2020-exam-145",
+   "why": "token_mismatch missing=['pramipexole'] extra=[]"
+  },
+  {
+   "id": "2020-exam-147",
+   "why": "token_mismatch missing=['storke'] extra=[]"
+  },
+  {
+   "id": "2020-exam-15",
+   "why": "token_mismatch missing=['10'] extra=[]"
+  },
+  {
+   "id": "2020-exam-152",
+   "why": "token_mismatch missing=['hypothyroidism', 'lab'] extra=[]"
+  },
+  {
+   "id": "2020-exam-155",
+   "why": "token_mismatch missing=['doxycycline'] extra=[]"
+  },
+  {
+   "id": "2020-exam-160",
+   "why": "empty"
+  },
+  {
+   "id": "2020-exam-168",
+   "why": "token_mismatch missing=['pericarditis'] extra=[]"
+  },
+  {
+   "id": "2020-exam-18",
+   "why": "token_mismatch missing=['amox', 'clari'] extra=['amoxicillin', 'pylori']"
+  },
+  {
+   "id": "2020-exam-25",
+   "why": "token_mismatch missing=['ppi', 'prokinetics'] extra=[]"
+  },
+  {
+   "id": "2020-exam-26",
+   "why": "token_mismatch missing=['azothromycin', 'ceftraxne'] extra=['azithromycin', 'ceftriaxone']"
+  },
+  {
+   "id": "2020-exam-27",
+   "why": "token_mismatch missing=['atrovastatin'] extra=['atorvastatin']"
+  },
+  {
+   "id": "2020-exam-28",
+   "why": "token_mismatch missing=[] extra=['lobe']"
+  },
+  {
+   "id": "2020-exam-3",
+   "why": "token_mismatch missing=['bcc'] extra=[]"
+  },
+  {
+   "id": "2020-exam-33",
+   "why": "token_mismatch missing=['alt'] extra=['hbv']"
+  },
+  {
+   "id": "2020-exam-39",
+   "why": "token_mismatch missing=['atypia'] extra=[]"
+  },
+  {
+   "id": "2020-exam-42",
+   "why": "token_mismatch missing=['ft4', 'tsh'] extra=['4']"
+  },
+  {
+   "id": "2020-exam-40",
+   "why": "token_mismatch missing=['9', 'doxazocin'] extra=['55', '90', 'doxazosin']"
+  },
+  {
+   "id": "2020-exam-45",
+   "why": "token_mismatch missing=['345', 'lab', 'wnl'] extra=['3', '4', '5']"
+  },
+  {
+   "id": "2020-exam-50",
+   "why": "token_mismatch missing=[] extra=['hcg']"
+  },
+  {
+   "id": "2020-exam-49",
+   "why": "token_mismatch missing=['valacyclovir'] extra=[]"
+  },
+  {
+   "id": "2020-exam-47",
+   "why": "token_mismatch missing=['48.'] extra=['48']"
+  },
+  {
+   "id": "2020-exam-5",
+   "why": "token_mismatch missing=['levonogestrel-ius', 'medroxypreogestrone'] extra=['levonorgestrel-ius', 'medroxyprogesterone']"
+  },
+  {
+   "id": "2020-exam-54",
+   "why": "token_mismatch missing=['immunoglobulin'] extra=[]"
+  },
+  {
+   "id": "2020-exam-55",
+   "why": "token_mismatch missing=['asl', 'ezetimibe', 'fibronate'] extra=['ast']"
+  },
+  {
+   "id": "2020-exam-57",
+   "why": "token_mismatch missing=['thyroidectomy'] extra=[]"
+  },
+  {
+   "id": "2020-exam-58",
+   "why": "token_mismatch missing=[] extra=['due']"
+  },
+  {
+   "id": "2020-exam-60",
+   "why": "empty"
+  },
+  {
+   "id": "2020-exam-6",
+   "why": "token_mismatch missing=['levonogestrel-ius', 'medroxypreogestrone'] extra=['levonorgestrel-ius', 'medroxyprogesterone']"
+  },
+  {
+   "id": "2020-exam-62",
+   "why": "token_mismatch missing=['ray'] extra=['x-ray']"
+  },
+  {
+   "id": "2020-exam-70",
+   "why": "token_mismatch missing=['clomipamine'] extra=['clomipramine']"
+  },
+  {
+   "id": "2020-exam-78",
+   "why": "token_mismatch missing=['arb', 'ator', 'chlorothiaxide'] extra=[]"
+  },
+  {
+   "id": "2020-exam-77",
+   "why": "token_mismatch missing=[] extra=['mmhg']"
+  },
+  {
+   "id": "2020-exam-80",
+   "why": "token_mismatch missing=['famotidne'] extra=['famotidine']"
+  },
+  {
+   "id": "2020-exam-76",
+   "why": "token_mismatch missing=['bluntting', 'cxr', 'thorcostomy'] extra=['thoracostomy']"
+  },
+  {
+   "id": "2020-exam-81",
+   "why": "token_mismatch missing=[] extra=['bulb', 'helicobacter']"
+  },
+  {
+   "id": "2020-exam-82",
+   "why": "token_mismatch missing=['b27', 'hla', 'ray'] extra=['hla-b27', 'x-ray']"
+  },
+  {
+   "id": "2020-exam-83",
+   "why": "token_mismatch missing=['apct', 'appe', 'rlq'] extra=[]"
+  },
+  {
+   "id": "2020-exam-85",
+   "why": "token_mismatch missing=['pattern', 'x-ray'] extra=[]"
+  },
+  {
+   "id": "2020-exam-9",
+   "why": "token_mismatch missing=['tredmil', 'urine'] extra=['treadmill']"
+  },
+  {
+   "id": "2020-exam-91",
+   "why": "token_mismatch missing=['8', 'pt17', 'tb4'] extra=['17']"
+  },
+  {
+   "id": "2020-exam-84",
+   "why": "token_mismatch missing=['pcos'] extra=[]"
+  },
+  {
+   "id": "2020-exam-93",
+   "why": "token_mismatch missing=['alb', 'anti', 'autoimmune', 'fatty', 'ghav'] extra=['albumin', 'alt', 'anti-hbs', 'anti-hcv', 'ast']"
+  },
+  {
+   "id": "2020-exam-87",
+   "why": "token_mismatch missing=['fib', 'stable'] extra=[]"
+  },
+  {
+   "id": "2020-exam-92",
+   "why": "token_mismatch missing=['hypokalemia', 'hyponatremia', 'lab', 'mild'] extra=['25.']"
+  },
+  {
+   "id": "2020-exam-95",
+   "why": "token_mismatch missing=['clidamycin', 'gentamycin'] extra=['clindamycin', 'gentamicin']"
+  },
+  {
+   "id": "2020-exam-h519fcfcd",
+   "why": "token_mismatch missing=['20182017', 'igra', 'tst'] extra=[]"
+  },
+  {
+   "id": "2020-exam-h85386571",
+   "why": "token_mismatch missing=['2012'] extra=[]"
+  },
+  {
+   "id": "2020-exam-96",
+   "why": "token_mismatch missing=['losartan', 'thiazid'] extra=[]"
+  },
+  {
+   "id": "2020-exam-h8617cf0c",
+   "why": "token_mismatch missing=['parietal'] extra=[]"
+  },
+  {
+   "id": "2020-exam-h8842e6da",
+   "why": "token_mismatch missing=['2012'] extra=[]"
+  },
+  {
+   "id": "2020-exam-hb8d61039",
+   "why": "token_mismatch missing=['2018'] extra=[]"
+  },
+  {
+   "id": "2020-exam-hc082727e",
+   "why": "token_mismatch missing=['2017'] extra=[]"
+  },
+  {
+   "id": "2020-exam-hc94506f6",
+   "why": "token_mismatch missing=['2013'] extra=[]"
+  },
+  {
+   "id": "2020-training-06",
+   "why": "token_mismatch missing=['levofloxacin', 'pyrazinamide'] extra=[]"
+  },
+  {
+   "id": "2020-exam-hf793326c",
+   "why": "token_mismatch missing=['furocemide', 'nitopruside'] extra=['furosemide', 'nitroprusside']"
+  },
+  {
+   "id": "2020-training-09",
+   "why": "token_mismatch missing=['1.5', '10000', '20.8', '200000', '3'] extra=[]"
+  },
+  {
+   "id": "2020-training-05",
+   "why": "token_mismatch missing=['1.0', '11.4', '150000', '3800', '60'] extra=[]"
+  },
+  {
+   "id": "2020-training-10",
+   "why": "token_mismatch missing=['5500', '6.0', '60', '600000', '9.8'] extra=[]"
+  },
+  {
+   "id": "2020-training-104",
+   "why": "token_mismatch missing=['1.8', '10', '11', '2', '3.4'] extra=[]"
+  },
+  {
+   "id": "2020-training-105",
+   "why": "token_mismatch missing=['1.2', '10.3', '12.8', '125000', '15'] extra=[]"
+  },
+  {
+   "id": "2020-training-106",
+   "why": "token_mismatch missing=['112', '115', '14.3', '15800', '20'] extra=[]"
+  },
+  {
+   "id": "2020-training-111",
+   "why": "token_mismatch missing=['0.01', '0.34', '0.70', '1.24', '135'] extra=[]"
+  },
+  {
+   "id": "2020-training-114",
+   "why": "token_mismatch missing=['0.8', '165', '180', '2.0', '240'] extra=[]"
+  },
+  {
+   "id": "2020-training-115",
+   "why": "token_mismatch missing=['hyphae'] extra=[]"
+  },
+  {
+   "id": "2020-training-118",
+   "why": "token_mismatch missing=['0.3', '1', '1.9', '23', '26'] extra=['crigler-najjar']"
+  },
+  {
+   "id": "2020-training-124",
+   "why": "token_mismatch missing=['1.15', '1.73', '10360', '11.4', '11.7'] extra=[]"
+  },
+  {
+   "id": "2020-training-15",
+   "why": "token_mismatch missing=['113', '12.6', '136', '15', '2.8'] extra=[]"
+  },
+  {
+   "id": "2020-training-19",
+   "why": "token_mismatch missing=['0.4', '0.8', '10', '119.0', '195000'] extra=[]"
+  },
+  {
+   "id": "2020-training-26",
+   "why": "token_mismatch missing=['30', '53', '54', '7.35', 'hco3'] extra=[]"
+  },
+  {
+   "id": "2020-training-24",
+   "why": "token_mismatch missing=['10.5', '11.0', '2.7', '3', '4.0'] extra=[]"
+  },
+  {
+   "id": "2020-training-25",
+   "why": "token_mismatch missing=['0.27', '0.82', '13', '150000', '15900'] extra=[]"
+  },
+  {
+   "id": "2020-training-29",
+   "why": "token_mismatch missing=['0.1', '1.2', '12', '15', '2.5'] extra=[]"
+  },
+  {
+   "id": "2020-training-49",
+   "why": "token_mismatch missing=['1', '49', '50', '8'] extra=[]"
+  },
+  {
+   "id": "2020-training-52",
+   "why": "token_mismatch missing=['1', '10', '18.7', '200', '22'] extra=[]"
+  },
+  {
+   "id": "2020-training-64",
+   "why": "token_mismatch missing=['losartan', 'thiazide'] extra=[]"
+  },
+  {
+   "id": "2020-training-61",
+   "why": "token_mismatch missing=['0.5', '1', '16', '2', '4'] extra=[]"
+  },
+  {
+   "id": "2020-training-69",
+   "why": "token_mismatch missing=['mmhg'] extra=[]"
+  },
+  {
+   "id": "2020-training-71",
+   "why": "token_mismatch missing=['0.34', '0.7', '1.21', '1.24', '11.0'] extra=[]"
+  },
+  {
+   "id": "2020-training-81",
+   "why": "token_mismatch missing=['famotidine'] extra=[]"
+  },
+  {
+   "id": "2020-training-83",
+   "why": "token_mismatch missing=['1.4', '1.9', '10', '3.2', '405'] extra=[]"
+  },
+  {
+   "id": "2020-training-h003a7ae3",
+   "why": "token_mismatch missing=['0.34', '0.70', '1.24', '1.6', '135'] extra=[]"
+  },
+  {
+   "id": "2021-exam-100",
+   "why": "token_mismatch missing=['spo2'] extra=['2']"
+  },
+  {
+   "id": "2021-exam-1",
+   "why": "token_mismatch missing=['lab'] extra=[]"
+  },
+  {
+   "id": "2021-exam-107",
+   "why": "token_mismatch missing=['0.8', 'anti', 'ccp', 'nuclear', 'rnp'] extra=['0.8.', 'anti-ccp', 'anti-nuclear', 'anti-rnp']"
+  },
+  {
+   "id": "2021-exam-114",
+   "why": "token_mismatch missing=[] extra=['rheumatica']"
+  },
+  {
+   "id": "2021-exam-112",
+   "why": "token_mismatch missing=['glenohugmeral', 'shoulder'] extra=['glenohumeral']"
+  },
+  {
+   "id": "2021-exam-130",
+   "why": "token_mismatch missing=['case'] extra=[]"
+  },
+  {
+   "id": "2021-exam-12",
+   "why": "token_mismatch missing=['tsh'] extra=['follow-up']"
+  },
+  {
+   "id": "2021-exam-128",
+   "why": "token_mismatch missing=['fissure', 'flare', 'x-ray'] extra=[]"
+  },
+  {
+   "id": "2021-exam-14",
+   "why": "token_mismatch missing=[] extra=['ptu']"
+  },
+  {
+   "id": "2021-exam-16",
+   "why": "token_mismatch missing=['rate', 'stable'] extra=['receptor']"
+  },
+  {
+   "id": "2021-exam-2",
+   "why": "token_mismatch missing=['anemia', 'ckd', 'ferrous', 'folate', 'lab'] extra=['b12']"
+  },
+  {
+   "id": "2021-exam-22",
+   "why": "token_mismatch missing=['6', 'c-peptide5', 'gliptin', 'sita'] extra=['5.6', 'c-peptide', 'sitagliptin']"
+  },
+  {
+   "id": "2021-exam-29",
+   "why": "token_mismatch missing=['10000', '104', '118', '2.0', 'alt'] extra=[]"
+  },
+  {
+   "id": "2021-exam-34",
+   "why": "token_mismatch missing=['1', '34'] extra=[]"
+  },
+  {
+   "id": "2021-exam-30",
+   "why": "token_mismatch missing=['acmaprosate'] extra=[]"
+  },
+  {
+   "id": "2021-exam-33",
+   "why": "token_mismatch missing=['2014'] extra=[]"
+  },
+  {
+   "id": "2021-exam-3",
+   "why": "token_mismatch missing=['80000.', 'biopsy'] extra=['80000']"
+  },
+  {
+   "id": "2021-exam-41",
+   "why": "token_mismatch missing=['104.'] extra=['104']"
+  },
+  {
+   "id": "2021-exam-4",
+   "why": "token_mismatch missing=[] extra=['60.']"
+  },
+  {
+   "id": "2021-exam-39",
+   "why": "token_mismatch missing=['isoniazide', 'ray'] extra=['isoniazid']"
+  },
+  {
+   "id": "2021-exam-42",
+   "why": "token_mismatch missing=['cxr', 'pheripheral'] extra=[]"
+  },
+  {
+   "id": "2021-exam-6",
+   "why": "token_mismatch missing=['1'] extra=[]"
+  },
+  {
+   "id": "2021-exam-57",
+   "why": "token_mismatch missing=[] extra=['mmhg']"
+  },
+  {
+   "id": "2021-exam-44",
+   "why": "token_mismatch missing=['brain'] extra=[]"
+  },
+  {
+   "id": "2021-exam-61",
+   "why": "token_mismatch missing=['ekg', 'fib', 'nsr', 'stable'] extra=[]"
+  },
+  {
+   "id": "2021-exam-68",
+   "why": "token_mismatch missing=['1', '68'] extra=[]"
+  },
+  {
+   "id": "2021-exam-70",
+   "why": "token_mismatch missing=['1', '70.'] extra=[]"
+  },
+  {
+   "id": "2021-exam-71",
+   "why": "token_mismatch missing=['71', 'xray'] extra=['x-ray']"
+  },
+  {
+   "id": "2021-exam-69",
+   "why": "token_mismatch missing=['d-dimer', 'profile'] extra=[]"
+  },
+  {
+   "id": "2021-exam-82",
+   "why": "token_mismatch missing=['1', '82'] extra=[]"
+  },
+  {
+   "id": "2021-exam-85",
+   "why": "token_mismatch missing=['cbc', 'glucose', 'una', 'uosm', 'wbc'] extra=[]"
+  },
+  {
+   "id": "2021-exam-88",
+   "why": "token_mismatch missing=['doxycyclin'] extra=['doxycycline']"
+  },
+  {
+   "id": "2021-exam-99",
+   "why": "token_mismatch missing=['acetylysteine'] extra=['n-acetylcysteine']"
+  },
+  {
+   "id": "2021-exam-97",
+   "why": "token_mismatch missing=['ant', 'post'] extra=['anterior', 'posterior']"
+  },
+  {
+   "id": "2021-exam-h0c321705",
+   "why": "token_mismatch missing=['influ'] extra=['influenzae']"
+  },
+  {
+   "id": "2021-exam-h00a703b7",
+   "why": "token_mismatch missing=['cxr'] extra=[]"
+  },
+  {
+   "id": "2021-exam-h12aff4e7",
+   "why": "token_mismatch missing=['12', '13', '3'] extra=[]"
+  },
+  {
+   "id": "2021-exam-h22c869f2",
+   "why": "token_mismatch missing=['reumatica'] extra=[]"
+  },
+  {
+   "id": "2021-exam-h661ddeb2",
+   "why": "token_mismatch missing=['ganglioma'] extra=[]"
+  },
+  {
+   "id": "2021-exam-h79f75e9a",
+   "why": "token_mismatch missing=['oxofloxacin'] extra=['mmhg', 'ofloxacin']"
+  },
+  {
+   "id": "2021-exam-h7cc03481",
+   "why": "token_mismatch missing=['2'] extra=[]"
+  },
+  {
+   "id": "2021-exam-h27d9a6e8",
+   "why": "token_mismatch missing=['hpf', 'sulbacillin'] extra=['crp', 'sulbactam']"
+  },
+  {
+   "id": "2021-exam-h2d33304e",
+   "why": "token_mismatch missing=['uri'] extra=[]"
+  },
+  {
+   "id": "2021-exam-h9331ab83",
+   "why": "token_mismatch missing=['doxycyclin'] extra=['doxycycline']"
+  },
+  {
+   "id": "2021-exam-h88fa44c5",
+   "why": "token_mismatch missing=['hpf', 'lat', 'sulbacillin'] extra=['crp', 'sulbactam']"
+  },
+  {
+   "id": "2021-exam-h9781defc",
+   "why": "token_mismatch missing=['3.4.', 'insuli'] extra=['3.4', 'insulin']"
+  },
+  {
+   "id": "2021-exam-h9a0d1f38",
+   "why": "token_mismatch missing=['dapagliflozine'] extra=['dapagliflozin']"
+  },
+  {
+   "id": "2021-exam-h9f08c6e1",
+   "why": "token_mismatch missing=['dix', 'hall', 'pike'] extra=['dix-hallpike']"
+  },
+  {
+   "id": "2021-exam-ha0e1c1f3",
+   "why": "token_mismatch missing=['facial'] extra=[]"
+  },
+  {
+   "id": "2021-exam-ha52a92c1",
+   "why": "token_mismatch missing=['stable'] extra=[]"
+  },
+  {
+   "id": "2021-exam-hb116821a",
+   "why": "token_mismatch missing=['ipratopium', 'mmrc1'] extra=['ipratropium', 'mmrc']"
+  },
+  {
+   "id": "2021-exam-hbf7dfd7f",
+   "why": "token_mismatch missing=['2', 'sertrarin'] extra=['sertraline']"
+  },
+  {
+   "id": "2021-exam-hcf67e20f",
+   "why": "token_mismatch missing=[] extra=['oseltamivir']"
+  },
+  {
+   "id": "2021-exam-hd09717f3",
+   "why": "token_mismatch missing=['aspirin', 'bypass', 'revascularization'] extra=[]"
+  },
+  {
+   "id": "2021-exam-hdc2c2daf",
+   "why": "token_mismatch missing=['1'] extra=[]"
+  },
+  {
+   "id": "2021-exam-hd3bd18ce",
+   "why": "token_mismatch missing=['doxycyclin'] extra=['doxycycline']"
+  },
+  {
+   "id": "2021-exam-he24abbbc",
+   "why": "token_mismatch missing=[] extra=['oseltamivir']"
+  },
+  {
+   "id": "2021-exam-he8ec5947",
+   "why": "token_mismatch missing=['2'] extra=[]"
+  },
+  {
+   "id": "2021-exam-hf0662acc",
+   "why": "token_mismatch missing=['kerley', 'xray'] extra=[]"
+  },
+  {
+   "id": "2021-exam-hf9ca92ed",
+   "why": "token_mismatch missing=['sertrarin'] extra=['sertraline']"
+  },
+  {
+   "id": "2021-exam-hf944916e",
+   "why": "token_mismatch missing=['reticulo'] extra=[]"
+  },
+  {
+   "id": "2021-exam-hfef74c31",
+   "why": "token_mismatch missing=['2'] extra=[]"
+  },
+  {
+   "id": "2021-training-04",
+   "why": "token_mismatch missing=['1680', '20000', '7.5', 'mm3'] extra=[]"
+  },
+  {
+   "id": "2021-training-10",
+   "why": "token_mismatch missing=['0.34', '0.54', '1.29', '106', '13.1'] extra=[]"
+  },
+  {
+   "id": "2021-training-105",
+   "why": "token_mismatch missing=['1.73', '10.5', '12', '150', '2'] extra=[]"
+  },
+  {
+   "id": "2021-training-110",
+   "why": "token_mismatch missing=['1.2', '112', '14', '25', '35'] extra=[]"
+  },
+  {
+   "id": "2021-training-116",
+   "why": "token_mismatch missing=['115', '240', '3.0', '55', '90'] extra=[]"
+  },
+  {
+   "id": "2021-training-114",
+   "why": "token_mismatch missing=['0.8', '12.7', '12000', '13.2', '13.6'] extra=[]"
+  },
+  {
+   "id": "2021-training-12",
+   "why": "token_mismatch missing=['0.20', '0.67', '10.3', '107', '124'] extra=[]"
+  },
+  {
+   "id": "2021-training-119",
+   "why": "token_mismatch missing=['fvc'] extra=[]"
+  },
+  {
+   "id": "2021-training-121",
+   "why": "token_mismatch missing=['1'] extra=[]"
+  },
+  {
+   "id": "2021-training-19",
+   "why": "token_mismatch missing=['1.25', '11.4', '134', '14600', '175000'] extra=[]"
+  },
+  {
+   "id": "2021-training-24",
+   "why": "token_mismatch missing=['0.2', '1.6', '100', '21.5', '25'] extra=[]"
+  },
+  {
+   "id": "2021-training-21",
+   "why": "token_mismatch missing=['0.3', '0.8', '0.9', '159000', '17'] extra=[]"
+  },
+  {
+   "id": "2021-training-28",
+   "why": "token_mismatch missing=['amlodipine', 'telmisartan'] extra=[]"
+  },
+  {
+   "id": "2021-training-35",
+   "why": "token_mismatch missing=['penicillin'] extra=[]"
+  },
+  {
+   "id": "2021-training-36",
+   "why": "token_mismatch missing=['11.0', '13000', '140000', 'mm3', 'platelet'] extra=[]"
+  },
+  {
+   "id": "2021-training-43",
+   "why": "token_mismatch missing=['0.9', '12.3', '145', '16', '162000'] extra=[]"
+  },
+  {
+   "id": "2021-training-50",
+   "why": "token_mismatch missing=['1.2', '10', '11.0', '2.5', '20000'] extra=[]"
+  },
+  {
+   "id": "2021-training-57",
+   "why": "token_mismatch missing=['pft'] extra=[]"
+  },
+  {
+   "id": "2021-training-61",
+   "why": "token_mismatch missing=['0', '1', '3', 'dysmorphic', 'hpf'] extra=[]"
+  },
+  {
+   "id": "2021-training-65",
+   "why": "token_mismatch missing=['0.8', '1.02', '12.6', '140', '18.0'] extra=[]"
+  },
+  {
+   "id": "2021-training-71",
+   "why": "token_mismatch missing=['rinne', 'weber'] extra=[]"
+  },
+  {
+   "id": "2021-training-73",
+   "why": "token_mismatch missing=['acmprosate'] extra=['acamprosate']"
+  },
+  {
+   "id": "2021-training-78",
+   "why": "token_mismatch missing=['11.3', '1276.0', '13', '150', '187'] extra=[]"
+  },
+  {
+   "id": "2021-training-81",
+   "why": "token_mismatch missing=['0.35', '0.83', '0.95', '1.76', '12'] extra=[]"
+  },
+  {
+   "id": "2021-training-80",
+   "why": "token_mismatch missing=['anti'] extra=['anti-hcv']"
+  },
+  {
+   "id": "2021-training-85",
+   "why": "token_mismatch missing=['103', '120', '135', '280', '34'] extra=[]"
+  },
+  {
+   "id": "2021-training-84",
+   "why": "token_mismatch missing=['112', '115', '14.3', '15800', '20'] extra=[]"
+  },
+  {
+   "id": "2021-training-91",
+   "why": "token_mismatch missing=['11', '13.3', '16800', '235000', '38'] extra=[]"
+  },
+  {
+   "id": "2021-training-87",
+   "why": "token_mismatch missing=['1.4', '3.2', '3.9', '405', '474'] extra=[]"
+  },
+  {
+   "id": "2021-training-89",
+   "why": "token_mismatch missing=['h1n1'] extra=['1']"
+  },
+  {
+   "id": "2021-training-86",
+   "why": "token_mismatch missing=['pef'] extra=[]"
+  },
+  {
+   "id": "2021-training-98",
+   "why": "token_mismatch missing=['01', '03', '04', '08'] extra=['3', '4', '8']"
+  },
+  {
+   "id": "2021-training-99",
+   "why": "token_mismatch missing=['11800', '15.5', '297000', '34.0', '42.0'] extra=[]"
+  },
+  {
+   "id": "2021-training-95",
+   "why": "token_mismatch missing=['0.16', '0.34', '0.69', '0.8', '1.14'] extra=[]"
+  },
+  {
+   "id": "2021-training-h1938cd49",
+   "why": "token_mismatch missing=['115', '240', '3.0', '55', '90'] extra=[]"
+  },
+  {
+   "id": "2021-training-haedbc469",
+   "why": "token_mismatch missing=['ampicillin', 'aureus', 'oxacillin', 'penicillin'] extra=[]"
+  },
+  {
+   "id": "2022-exam-11",
+   "why": "token_mismatch missing=['lab', 'normal', 'range', 'stable'] extra=[]"
+  },
+  {
+   "id": "2022-exam-113",
+   "why": "token_mismatch missing=['copd'] extra=[]"
+  },
+  {
+   "id": "2022-exam-112",
+   "why": "token_mismatch missing=['tsh'] extra=[]"
+  },
+  {
+   "id": "2022-exam-116",
+   "why": "token_mismatch missing=['116', 'r-type'] extra=[]"
+  },
+  {
+   "id": "2022-exam-120",
+   "why": "token_mismatch missing=['cxr'] extra=[]"
+  },
+  {
+   "id": "2022-exam-13",
+   "why": "token_mismatch missing=['2', 'r-type'] extra=[]"
+  },
+  {
+   "id": "2022-exam-132",
+   "why": "token_mismatch missing=['depression'] extra=[]"
+  },
+  {
+   "id": "2022-exam-133",
+   "why": "token_mismatch missing=['glimepride'] extra=[]"
+  },
+  {
+   "id": "2022-exam-142",
+   "why": "token_mismatch missing=['fluid', 'glucose'] extra=[]"
+  },
+  {
+   "id": "2022-exam-15",
+   "why": "token_mismatch missing=['nnt'] extra=[]"
+  },
+  {
+   "id": "2022-exam-17",
+   "why": "token_mismatch missing=['stable'] extra=[]"
+  },
+  {
+   "id": "2022-exam-16",
+   "why": "token_mismatch missing=['16.', '2'] extra=[]"
+  },
+  {
+   "id": "2022-exam-18",
+   "why": "token_mismatch missing=['39.0.'] extra=['39.0']"
+  },
+  {
+   "id": "2022-exam-26",
+   "why": "token_mismatch missing=['anti'] extra=[]"
+  },
+  {
+   "id": "2022-exam-27",
+   "why": "token_mismatch missing=[] extra=['1']"
+  },
+  {
+   "id": "2022-exam-29",
+   "why": "token_mismatch missing=['2', '29'] extra=[]"
+  },
+  {
+   "id": "2022-exam-30",
+   "why": "token_mismatch missing=['30.'] extra=['30']"
+  },
+  {
+   "id": "2022-exam-39",
+   "why": "token_mismatch missing=['abi'] extra=[]"
+  },
+  {
+   "id": "2022-exam-44",
+   "why": "token_mismatch missing=['atable', 'normal', 'range', 'sign'] extra=[]"
+  },
+  {
+   "id": "2022-exam-54",
+   "why": "token_mismatch missing=['000', '6', 'hb12', 'plt110', 'wbc4600'] extra=['110000', '12.6', '4600', 'plt', 'wbc']"
+  },
+  {
+   "id": "2022-exam-49",
+   "why": "token_mismatch missing=['nephritis', 'ritis', 'vaculitis'] extra=[]"
+  },
+  {
+   "id": "2022-exam-59",
+   "why": "token_mismatch missing=['type'] extra=[]"
+  },
+  {
+   "id": "2022-exam-58",
+   "why": "token_mismatch missing=['view'] extra=[]"
+  },
+  {
+   "id": "2022-exam-61",
+   "why": "token_mismatch missing=['event'] extra=[]"
+  },
+  {
+   "id": "2022-exam-62",
+   "why": "token_mismatch missing=['copd', 'x-ray'] extra=[]"
+  },
+  {
+   "id": "2022-exam-63",
+   "why": "token_mismatch missing=['wnl'] extra=[]"
+  },
+  {
+   "id": "2022-exam-56",
+   "why": "token_mismatch missing=['aspirin', 'clopidogrel'] extra=[]"
+  },
+  {
+   "id": "2022-exam-65",
+   "why": "token_mismatch missing=['lumbar', 'raloxifen', 'x-ray'] extra=['raloxifene']"
+  },
+  {
+   "id": "2022-exam-66",
+   "why": "token_mismatch missing=['hydro'] extra=[]"
+  },
+  {
+   "id": "2022-exam-57",
+   "why": "token_mismatch missing=['peeudoclaudication', 'slr', 'spine', 'x-ray'] extra=['pseudoclaudication']"
+  },
+  {
+   "id": "2022-exam-67",
+   "why": "token_mismatch missing=['1'] extra=[]"
+  },
+  {
+   "id": "2022-exam-68",
+   "why": "token_mismatch missing=['2'] extra=[]"
+  },
+  {
+   "id": "2022-exam-75",
+   "why": "token_mismatch missing=['acei'] extra=[]"
+  },
+  {
+   "id": "2022-exam-79",
+   "why": "token_mismatch missing=['1', '79.'] extra=[]"
+  },
+  {
+   "id": "2022-exam-77",
+   "why": "token_mismatch missing=['77', 'ibuprofen'] extra=[]"
+  },
+  {
+   "id": "2022-exam-87",
+   "why": "token_mismatch missing=['26'] extra=['26.']"
+  },
+  {
+   "id": "2022-exam-89",
+   "why": "option_count"
+  },
+  {
+   "id": "2022-exam-94",
+   "why": "token_mismatch missing=['1', '94', '99'] extra=[]"
+  },
+  {
+   "id": "2022-exam-92",
+   "why": "token_mismatch missing=['xray'] extra=['x-ray']"
+  },
+  {
+   "id": "2022-exam-95",
+   "why": "token_mismatch missing=['brain'] extra=[]"
+  },
+  {
+   "id": "2022-exam-98",
+   "why": "token_mismatch missing=[] extra=['x-ray']"
+  },
+  {
+   "id": "2022-exam-h0a9165d8",
+   "why": "token_mismatch missing=['stemi'] extra=[]"
+  },
+  {
+   "id": "2022-exam-99",
+   "why": "token_mismatch missing=['1', '99'] extra=[]"
+  },
+  {
+   "id": "2022-exam-h1d6f7697",
+   "why": "token_mismatch missing=['permethrine'] extra=['permethrin']"
+  },
+  {
+   "id": "2022-exam-h17b7da4f",
+   "why": "token_mismatch missing=['23..'] extra=['23']"
+  },
+  {
+   "id": "2022-exam-h20f845da",
+   "why": "token_mismatch missing=['surgery'] extra=[]"
+  },
+  {
+   "id": "2022-exam-h2a9f7d19",
+   "why": "token_mismatch missing=['3'] extra=[]"
+  },
+  {
+   "id": "2022-exam-h2cacdb3f",
+   "why": "token_mismatch missing=['min'] extra=[]"
+  },
+  {
+   "id": "2022-exam-h236b4b31",
+   "why": "token_mismatch missing=['acylovir', 'azothromycin', 'lab', 'x-ray'] extra=['acyclovir', 'azithromycin']"
+  },
+  {
+   "id": "2022-exam-h25cf607b",
+   "why": "token_mismatch missing=['anemia', 'deficiency', 'folate'] extra=[]"
+  },
+  {
+   "id": "2022-exam-h3e99b82e",
+   "why": "token_mismatch missing=['contracutre'] extra=['contracture']"
+  },
+  {
+   "id": "2022-exam-h37e91fe7",
+   "why": "token_mismatch missing=['min'] extra=[]"
+  },
+  {
+   "id": "2022-exam-h40fe86ac",
+   "why": "token_mismatch missing=['paod'] extra=[]"
+  },
+  {
+   "id": "2022-exam-h521fdd44",
+   "why": "token_mismatch missing=['aspiration', 'cyst'] extra=[]"
+  },
+  {
+   "id": "2022-exam-h5d99352b",
+   "why": "token_mismatch missing=['electrolyte', 'lab', 'level'] extra=[]"
+  },
+  {
+   "id": "2022-exam-h5b5816fb",
+   "why": "token_mismatch missing=['knee', 'lat'] extra=[]"
+  },
+  {
+   "id": "2022-exam-h5c04eeb4",
+   "why": "option_count"
+  },
+  {
+   "id": "2022-exam-h7053abfd",
+   "why": "token_mismatch missing=['aspiraion', 'cyst'] extra=[]"
+  },
+  {
+   "id": "2022-exam-ha65e187c",
+   "why": "token_mismatch missing=['megloblastic', 'vitb12'] extra=['b12', 'megaloblastic']"
+  },
+  {
+   "id": "2022-exam-hd290aea3",
+   "why": "token_mismatch missing=['bmi'] extra=[]"
+  },
+  {
+   "id": "2022-exam-hd3497e2b",
+   "why": "token_mismatch missing=[] extra=['mmhg']"
+  },
+  {
+   "id": "2022-exam-he88bc12f",
+   "why": "empty"
+  },
+  {
+   "id": "2022-exam-hea02f440",
+   "why": "token_mismatch missing=['0.5.'] extra=['0.5']"
+  },
+  {
+   "id": "2022-exam-hf87dd54e",
+   "why": "token_mismatch missing=['bakers', 'patella', 'prepatella', 'tendonitis'] extra=['baker', 'patellar', 'prepatellar', 'tendinitis']"
+  },
+  {
+   "id": "2022-training-100",
+   "why": "token_mismatch missing=['1.7', '12000', '56', 'amoxacillin', 'c-reactive'] extra=['amoxicillin']"
+  },
+  {
+   "id": "2022-training-101",
+   "why": "token_mismatch missing=['amoxacillin', 'clarythromycin'] extra=['amoxicillin', 'clarithromycin', 'levofloxacin']"
+  },
+  {
+   "id": "2022-training-103",
+   "why": "token_mismatch missing=['0', '1.5', '10000', '113', '20'] extra=[]"
+  },
+  {
+   "id": "2022-training-07",
+   "why": "token_mismatch missing=['1085', '11900', '13.2', '150000', '2.03'] extra=[]"
+  },
+  {
+   "id": "2022-training-107",
+   "why": "token_mismatch missing=['auspits'] extra=['auspitz']"
+  },
+  {
+   "id": "2022-training-109",
+   "why": "token_mismatch missing=[] extra=['meq']"
+  },
+  {
+   "id": "2022-training-11",
+   "why": "token_mismatch missing=['0.34', '0.5', '0.7', '1.1', '1.24'] extra=[]"
+  },
+  {
+   "id": "2022-training-113",
+   "why": "token_mismatch missing=['0', '0.8', '10', '141', '150'] extra=[]"
+  },
+  {
+   "id": "2022-training-116",
+   "why": "token_mismatch missing=['0.34', '0.70', '1.12', '1.24', '1.77'] extra=[]"
+  },
+  {
+   "id": "2022-training-117",
+   "why": "token_mismatch missing=['0.9', '100', '1250', '140', '15.5'] extra=[]"
+  },
+  {
+   "id": "2022-training-126",
+   "why": "token_mismatch missing=[] extra=['finger']"
+  },
+  {
+   "id": "2022-training-125",
+   "why": "token_mismatch missing=[] extra=['ciprofloxacin', 'fluconazole']"
+  },
+  {
+   "id": "2022-training-128",
+   "why": "token_mismatch missing=[] extra=['ciprofloxacin']"
+  },
+  {
+   "id": "2022-training-127",
+   "why": "token_mismatch missing=[] extra=['empagliflozin']"
+  },
+  {
+   "id": "2022-training-129",
+   "why": "token_mismatch missing=['0', '111', '20', '56.2', '7910'] extra=[]"
+  },
+  {
+   "id": "2022-training-17",
+   "why": "token_mismatch missing=['12.0', '180000', '9000', 'mm3'] extra=[]"
+  },
+  {
+   "id": "2022-training-19",
+   "why": "token_mismatch missing=['0.74', '1.23', '1.3', '11.9', '12400'] extra=[]"
+  },
+  {
+   "id": "2022-training-24",
+   "why": "token_mismatch missing=['1.0', '115', '117', '13.5', '130'] extra=[]"
+  },
+  {
+   "id": "2022-training-27",
+   "why": "token_mismatch missing=['0.34', '0.7', '1.9', '10', '10.4'] extra=[]"
+  },
+  {
+   "id": "2022-training-33",
+   "why": "token_mismatch missing=['0.34', '0.7', '0.98', '1.24', '1.40'] extra=['fenofibrate']"
+  },
+  {
+   "id": "2022-training-32",
+   "why": "token_mismatch missing=[] extra=['dorsiflexion']"
+  },
+  {
+   "id": "2022-training-35",
+   "why": "token_mismatch missing=['1.73', '1.87', '2.87', '28', '36.6'] extra=[]"
+  },
+  {
+   "id": "2022-training-37",
+   "why": "token_mismatch missing=['antiplatelet', 'change', 'counterpulation', 'enhanced', 'external'] extra=[]"
+  },
+  {
+   "id": "2022-training-38",
+   "why": "token_mismatch missing=['octereotide'] extra=['octreotide']"
+  },
+  {
+   "id": "2022-training-47",
+   "why": "token_mismatch missing=['112', '140000', '28', '3900', '79'] extra=[]"
+  },
+  {
+   "id": "2022-training-48",
+   "why": "token_mismatch missing=[] extra=['ciprofloxacin']"
+  },
+  {
+   "id": "2022-training-49",
+   "why": "token_mismatch missing=['mmhg'] extra=[]"
+  },
+  {
+   "id": "2022-training-51",
+   "why": "token_mismatch missing=['3', '5.5', 'blood', 'cast', 'glucose'] extra=[]"
+  },
+  {
+   "id": "2022-training-55",
+   "why": "token_mismatch missing=['0', '1', '10', '135', '13500'] extra=[]"
+  },
+  {
+   "id": "2022-training-66",
+   "why": "token_mismatch missing=['alendronate'] extra=[]"
+  },
+  {
+   "id": "2022-training-65",
+   "why": "token_mismatch missing=[] extra=['3']"
+  },
+  {
+   "id": "2022-training-52",
+   "why": "token_mismatch missing=['metronidazole'] extra=['ciprofloxacin', 'difficile']"
+  },
+  {
+   "id": "2022-training-79",
+   "why": "token_mismatch missing=['tachcardia'] extra=['fibrillation', 'flutter']"
+  },
+  {
+   "id": "2022-training-82",
+   "why": "token_mismatch missing=['2.02', '2.32', '73', '78', '85'] extra=[]"
+  },
+  {
+   "id": "2022-training-80",
+   "why": "token_mismatch missing=['lactulose', 'spironolactone'] extra=['flapping']"
+  },
+  {
+   "id": "2022-training-89",
+   "why": "token_mismatch missing=['0.8', '1', '1.2', '10.2', '100'] extra=[]"
+  },
+  {
+   "id": "2022-training-91",
+   "why": "token_mismatch missing=[] extra=['confidentiality', 'conflict']"
+  },
+  {
+   "id": "2022-training-85",
+   "why": "token_mismatch missing=['nsaid'] extra=[]"
+  },
+  {
+   "id": "2022-training-88",
+   "why": "token_mismatch missing=['1.2', '10.3', '12.9', '125000', '15'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-10",
+   "why": "token_mismatch missing=[] extra=['fluoxetine']"
+  },
+  {
+   "id": "2022-training-ans-100",
+   "why": "token_mismatch missing=['1.7', '12000', '56', 'amoxacillin', 'c-reactive'] extra=['amoxicillin']"
+  },
+  {
+   "id": "2022-training-ans-101",
+   "why": "token_mismatch missing=['amoxacillin', 'clarythromycin'] extra=['amoxicillin', 'clarithromycin', 'levofloxacin']"
+  },
+  {
+   "id": "2022-training-ans-103",
+   "why": "token_mismatch missing=['0', '1.5', '10000', '113', '20'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-07",
+   "why": "token_mismatch missing=['1085', '11900', '13.2', '150000', '2.03'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-104",
+   "why": "token_mismatch missing=[] extra=['inflammatory']"
+  },
+  {
+   "id": "2022-training-ans-109",
+   "why": "token_mismatch missing=['30', '53', '54', '7.35', 'hco3'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-107",
+   "why": "token_mismatch missing=['auspits'] extra=['auspitz']"
+  },
+  {
+   "id": "2022-training-ans-110",
+   "why": "token_mismatch missing=['0.2', '1', '1.3', '103', '142'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-115",
+   "why": "token_mismatch missing=['124', '12500', '3.0', '3.1', '40'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-117",
+   "why": "token_mismatch missing=['0.9', '100', '1250', '140', '15.5'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-116",
+   "why": "token_mismatch missing=['0.34', '0.70', '1.12', '1.24', '1.77'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-126",
+   "why": "token_mismatch missing=[] extra=['finger']"
+  },
+  {
+   "id": "2022-training-ans-125",
+   "why": "token_mismatch missing=[] extra=['ciprofloxacin', 'fluconazole']"
+  },
+  {
+   "id": "2022-training-ans-128",
+   "why": "token_mismatch missing=[] extra=['ciprofloxacin']"
+  },
+  {
+   "id": "2022-training-ans-127",
+   "why": "token_mismatch missing=[] extra=['empagliflozin']"
+  },
+  {
+   "id": "2022-training-ans-129",
+   "why": "token_mismatch missing=['0', '111', '20', '56.2', '7910'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-17",
+   "why": "token_mismatch missing=['12.0', '180000', '9000', 'mm3'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-19",
+   "why": "token_mismatch missing=['0.74', '1.23', '1.3', '11.9', '12400'] extra=['ciprofloxacin']"
+  },
+  {
+   "id": "2022-training-ans-25",
+   "why": "token_mismatch missing=['50', '84', '98'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-24",
+   "why": "token_mismatch missing=['1.0', '115', '117', '13.5', '130'] extra=['fluoxetine']"
+  },
+  {
+   "id": "2022-training-ans-33",
+   "why": "token_mismatch missing=['0.34', '0.7', '0.98', '1.24', '1.40'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-35",
+   "why": "token_mismatch missing=['1.73', '1.87', '2.87', '28', '36.6'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-37",
+   "why": "token_mismatch missing=['counterpulation', 'life', 'style'] extra=['counterpulsation', 'lifestyle']"
+  },
+  {
+   "id": "2022-training-ans-38",
+   "why": "token_mismatch missing=['1.2', '1200', '170', '17000', '170000'] extra=['octreotide']"
+  },
+  {
+   "id": "2022-training-ans-47",
+   "why": "token_mismatch missing=['112', '140000', '28', '3900', '79'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-48",
+   "why": "token_mismatch missing=[] extra=['ciprofloxacin']"
+  },
+  {
+   "id": "2022-training-ans-49",
+   "why": "token_mismatch missing=['1.2', '2', '25', '3', '400000'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-51",
+   "why": "token_mismatch missing=['3', '5.5', 'blood', 'cast', 'glucose'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-55",
+   "why": "token_mismatch missing=['0', '1', '10', '135', '13500'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-52",
+   "why": "token_mismatch missing=['metronidazole'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-66",
+   "why": "token_mismatch missing=['alendronate'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-67",
+   "why": "token_mismatch missing=['45', '80', '82', 'alt', 'ast'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-68",
+   "why": "token_mismatch missing=['0.40', '0.74', '110', '12.4', '14800'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-65",
+   "why": "token_mismatch missing=[] extra=['3']"
+  },
+  {
+   "id": "2022-training-ans-79",
+   "why": "token_mismatch missing=['tachcardia'] extra=['fibrillation', 'flutter']"
+  },
+  {
+   "id": "2022-training-ans-80",
+   "why": "token_mismatch missing=['lactulose', 'spironolactone'] extra=['flapping']"
+  },
+  {
+   "id": "2022-training-ans-84",
+   "why": "token_mismatch missing=['bone', 'fatigue', 'fracture', 'gout', 'hallux'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-85",
+   "why": "token_mismatch missing=['nsaid'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-88",
+   "why": "token_mismatch missing=['1.2', '10.3', '12.9', '125000', '15'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-89",
+   "why": "token_mismatch missing=['0.8', '1', '1.2', '10.2', '100'] extra=[]"
+  },
+  {
+   "id": "2023-exam-1",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-101",
+   "why": "token_mismatch missing=['thymoma'] extra=[]"
+  },
+  {
+   "id": "2022-training-ans-93",
+   "why": "token_mismatch missing=[] extra=['fluoxetine']"
+  },
+  {
+   "id": "2023-exam-108",
+   "why": "token_mismatch missing=['afib', 'doac'] extra=['atrial', 'fibrillation']"
+  },
+  {
+   "id": "2023-exam-104",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-109",
+   "why": "token_mismatch missing=['2020'] extra=[]"
+  },
+  {
+   "id": "2023-exam-111",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-110",
+   "why": "token_mismatch missing=['2022'] extra=[]"
+  },
+  {
+   "id": "2023-exam-113",
+   "why": "token_mismatch missing=['l-spine'] extra=[]"
+  },
+  {
+   "id": "2023-exam-116",
+   "why": "token_mismatch missing=['5'] extra=[]"
+  },
+  {
+   "id": "2023-exam-11",
+   "why": "token_mismatch missing=['hbv', 'lab'] extra=[]"
+  },
+  {
+   "id": "2023-exam-114",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-123",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-118",
+   "why": "token_mismatch missing=['1', '2', 'mtx', 'normal', 'osteoporosis'] extra=[]"
+  },
+  {
+   "id": "2023-exam-128",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-121",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-13",
+   "why": "token_mismatch missing=['10', '60', '7', '70', '8'] extra=[]"
+  },
+  {
+   "id": "2023-exam-127",
+   "why": "token_mismatch missing=['mirtazapine'] extra=[]"
+  },
+  {
+   "id": "2023-exam-134",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-132",
+   "why": "token_mismatch missing=['anti'] extra=[]"
+  },
+  {
+   "id": "2023-exam-131",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-130",
+   "why": "token_mismatch missing=[] extra=['no-show']"
+  },
+  {
+   "id": "2023-exam-14",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-138",
+   "why": "token_mismatch missing=['prokinetics'] extra=[]"
+  },
+  {
+   "id": "2023-exam-145",
+   "why": "token_mismatch missing=['air'] extra=[]"
+  },
+  {
+   "id": "2023-exam-18",
+   "why": "token_mismatch missing=['xray'] extra=['x-ray']"
+  },
+  {
+   "id": "2023-exam-17",
+   "why": "token_mismatch missing=['direct', 'fragility', 'osmotic', 'pbs', 'spherocyte'] extra=[]"
+  },
+  {
+   "id": "2023-exam-23",
+   "why": "token_mismatch missing=['anti', 'lab', 'prolatin', 'tpo'] extra=['anti-tpo', 'prolactin']"
+  },
+  {
+   "id": "2023-exam-25",
+   "why": "token_mismatch missing=['ray'] extra=['x-ray']"
+  },
+  {
+   "id": "2023-exam-26",
+   "why": "token_mismatch missing=['anemia', 'autoimmune', 'hemolytic'] extra=['spherocyte']"
+  },
+  {
+   "id": "2023-exam-32",
+   "why": "token_mismatch missing=['5', 'bt36', 'rr20'] extra=['20', '36.5.']"
+  },
+  {
+   "id": "2023-exam-2",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-31",
+   "why": "token_mismatch missing=['quetiapine'] extra=[]"
+  },
+  {
+   "id": "2023-exam-34",
+   "why": "token_mismatch missing=['agonist', 'ics', 'stool'] extra=[]"
+  },
+  {
+   "id": "2023-exam-36",
+   "why": "token_mismatch missing=['both', 'bronchial', 'dilatation', 'hilar', 'lower'] extra=[]"
+  },
+  {
+   "id": "2023-exam-38",
+   "why": "token_mismatch missing=['both', 'lower', 'ray'] extra=[]"
+  },
+  {
+   "id": "2023-exam-33",
+   "why": "token_mismatch missing=['prokinetics'] extra=[]"
+  },
+  {
+   "id": "2023-exam-4",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-42",
+   "why": "token_mismatch missing=['reduction', 'weight'] extra=[]"
+  },
+  {
+   "id": "2023-exam-39",
+   "why": "token_mismatch missing=['atorvastatin', 'ezetimibe', 'rosuvastatin', 'tg300'] extra=['300']"
+  },
+  {
+   "id": "2023-exam-40",
+   "why": "token_mismatch missing=['testosterone'] extra=[]"
+  },
+  {
+   "id": "2023-exam-50",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-51",
+   "why": "token_mismatch missing=[] extra=['ppi']"
+  },
+  {
+   "id": "2023-exam-52",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-56",
+   "why": "token_mismatch missing=['honeycomb'] extra=[]"
+  },
+  {
+   "id": "2023-exam-58",
+   "why": "token_mismatch missing=['glc', 'ptn'] extra=['glucose', 'protein']"
+  },
+  {
+   "id": "2023-exam-62",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-60",
+   "why": "token_mismatch missing=['ibs'] extra=[]"
+  },
+  {
+   "id": "2023-exam-67",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-71",
+   "why": "token_mismatch missing=['60'] extra=[]"
+  },
+  {
+   "id": "2023-exam-7",
+   "why": "token_mismatch missing=['tzd'] extra=[]"
+  },
+  {
+   "id": "2023-exam-66",
+   "why": "token_mismatch missing=['exam', 'neurologic', 'stable'] extra=[]"
+  },
+  {
+   "id": "2023-exam-76",
+   "why": "token_mismatch missing=['ekg'] extra=[]"
+  },
+  {
+   "id": "2023-exam-73",
+   "why": "token_mismatch missing=['predisolone'] extra=['prednisolone']"
+  },
+  {
+   "id": "2023-exam-79",
+   "why": "token_mismatch missing=['lab'] extra=[]"
+  },
+  {
+   "id": "2023-exam-75",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-81",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-82",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-87",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-86",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-89",
+   "why": "token_mismatch missing=['syndrome'] extra=[]"
+  },
+  {
+   "id": "2023-exam-80",
+   "why": "token_mismatch missing=['spo2', 'stable'] extra=['2', 'inferolateral']"
+  },
+  {
+   "id": "2023-exam-91",
+   "why": "token_mismatch missing=['vital'] extra=[]"
+  },
+  {
+   "id": "2023-exam-93",
+   "why": "token_mismatch missing=['59', 'rtx'] extra=['59.']"
+  },
+  {
+   "id": "2023-exam-95",
+   "why": "token_mismatch missing=['1112'] extra=['11', '12', 'mmhg']"
+  },
+  {
+   "id": "2023-exam-99",
+   "why": "token_mismatch missing=['fesoterodine'] extra=[]"
+  },
+  {
+   "id": "2023-exam-98",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-h04b0c890",
+   "why": "token_mismatch missing=['anemia'] extra=[]"
+  },
+  {
+   "id": "2023-exam-h09244032",
+   "why": "token_mismatch missing=['stone'] extra=[]"
+  },
+  {
+   "id": "2023-exam-h0d42583d",
+   "why": "token_mismatch missing=['anemia', 'ferritin', 'mchc', 'mcv', 'rdw'] extra=['vitamin']"
+  },
+  {
+   "id": "2023-exam-h2e148ffc",
+   "why": "token_mismatch missing=['ray'] extra=['x-ray']"
+  },
+  {
+   "id": "2023-exam-h0b449ef5",
+   "why": "token_mismatch missing=['hazziness', 'rll'] extra=[]"
+  },
+  {
+   "id": "2023-exam-h286f1e6b",
+   "why": "token_mismatch missing=['mtx', 'osteoporosis', 'romosozumab', 'steroid'] extra=[]"
+  },
+  {
+   "id": "2023-exam-h3a1d1a3c",
+   "why": "token_mismatch missing=['atypical', 'lymphocyte'] extra=[]"
+  },
+  {
+   "id": "2023-exam-h4936d21f",
+   "why": "token_mismatch missing=['esr'] extra=[]"
+  },
+  {
+   "id": "2023-exam-h495b69ca",
+   "why": "token_mismatch missing=['uri'] extra=[]"
+  },
+  {
+   "id": "2023-exam-h5b13cdee",
+   "why": "token_mismatch missing=['3', '5'] extra=[]"
+  },
+  {
+   "id": "2023-exam-h50b96b82",
+   "why": "token_mismatch missing=['15', 'contrast', 'left', 'non', 'protein'] extra=[]"
+  },
+  {
+   "id": "2023-exam-h65542918",
+   "why": "token_mismatch missing=['dexa'] extra=[]"
+  },
+  {
+   "id": "2023-exam-h78ab2aac",
+   "why": "token_mismatch missing=['primodine'] extra=['primidone']"
+  },
+  {
+   "id": "2023-exam-h9273da9d",
+   "why": "token_mismatch missing=['ekg'] extra=[]"
+  },
+  {
+   "id": "2023-exam-h95d3c629",
+   "why": "token_mismatch missing=['elevation'] extra=[]"
+  },
+  {
+   "id": "2023-exam-h91b139bf",
+   "why": "token_mismatch missing=['12', 'lab'] extra=['b12', 'pancytopenia', 'vitamin']"
+  },
+  {
+   "id": "2023-exam-h8c3698e8",
+   "why": "token_mismatch missing=['flush'] extra=[]"
+  },
+  {
+   "id": "2023-exam-ha22a5f4f",
+   "why": "token_mismatch missing=['1'] extra=['skin', 'test', 'tuberculin']"
+  },
+  {
+   "id": "2023-exam-hb2052c4c",
+   "why": "token_mismatch missing=['5'] extra=[]"
+  },
+  {
+   "id": "2023-exam-hc847060e",
+   "why": "token_mismatch missing=['asus', 'coposcopy'] extra=['ascus']"
+  },
+  {
+   "id": "2023-exam-hd433ea01",
+   "why": "token_mismatch missing=['x-ray'] extra=[]"
+  },
+  {
+   "id": "2023-exam-hd9327b8b",
+   "why": "token_mismatch missing=['uterus'] extra=[]"
+  },
+  {
+   "id": "2023-exam-hde8ab30f",
+   "why": "token_mismatch missing=['pattern', 'pft', 'restrive'] extra=[]"
+  },
+  {
+   "id": "2023-exam-hf9c0801b",
+   "why": "token_mismatch missing=['spiculated'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-101",
+   "why": "token_mismatch missing=['thymoma'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-108",
+   "why": "token_mismatch missing=['afib'] extra=['atrial', 'fibrillation']"
+  },
+  {
+   "id": "2023-exam-sol-109",
+   "why": "token_mismatch missing=['2020'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-104",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-sol-110",
+   "why": "token_mismatch missing=['2022'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-11",
+   "why": "token_mismatch missing=['lab'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-113",
+   "why": "token_mismatch missing=['l-spine'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-114",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-sol-116",
+   "why": "token_mismatch missing=['5'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-115",
+   "why": "token_mismatch missing=['reticulocyte', 'vit'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-118",
+   "why": "token_mismatch missing=['1', '2', 'mtx', 'normal', 'osteoporosis'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-121",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-sol-122",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-sol-123",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-sol-125",
+   "why": "empty"
+  },
+  {
+   "id": "2023-exam-sol-130",
+   "why": "token_mismatch missing=[] extra=['no-show']"
+  },
+  {
+   "id": "2023-exam-sol-128",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-sol-145",
+   "why": "token_mismatch missing=['air'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-16",
+   "why": "token_mismatch missing=['lab'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-17",
+   "why": "token_mismatch missing=['direct', 'fragility', 'osmotic', 'pbs', 'spherocyte'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-18",
+   "why": "token_mismatch missing=['4', 'chest', 'malignant', 'margin', 'pleural'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-23",
+   "why": "token_mismatch missing=['anti', 'lab', 'prolatin', 'tpo'] extra=['anti-tpo', 'prolactin']"
+  },
+  {
+   "id": "2023-exam-sol-26",
+   "why": "token_mismatch missing=[] extra=['spherocyte']"
+  },
+  {
+   "id": "2023-exam-sol-22",
+   "why": "token_mismatch missing=['fasting', 'glucose', 'reticulocyte'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-25",
+   "why": "token_mismatch missing=['ray'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-34",
+   "why": "token_mismatch missing=['agonist', 'ics', 'stool'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-36",
+   "why": "token_mismatch missing=['both', 'bronchial', 'dilatation', 'hilar', 'lower'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-28",
+   "why": "token_mismatch missing=['subacute', 'thyroiditis'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-39",
+   "why": "token_mismatch missing=['atorvastatin', 'ezetimibe', 'rosuvastatin', 'tg300'] extra=['300']"
+  },
+  {
+   "id": "2023-exam-sol-32",
+   "why": "token_mismatch missing=['5', 'bt36', 'rr20'] extra=['20', '36.5.']"
+  },
+  {
+   "id": "2023-exam-sol-38",
+   "why": "token_mismatch missing=['both', 'chest', 'lower', 'ray'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-56",
+   "why": "token_mismatch missing=['honeycomb'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-51",
+   "why": "token_mismatch missing=[] extra=['ppi']"
+  },
+  {
+   "id": "2023-exam-sol-40",
+   "why": "token_mismatch missing=['testosterone'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-58",
+   "why": "token_mismatch missing=['glc', 'ptn'] extra=['glucose', 'protein']"
+  },
+  {
+   "id": "2023-exam-sol-64",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-sol-60",
+   "why": "token_mismatch missing=['ibs'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-67",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-sol-73",
+   "why": "token_mismatch missing=['predisolone'] extra=['prednisolone']"
+  },
+  {
+   "id": "2023-exam-sol-71",
+   "why": "token_mismatch missing=['60'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-75",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-sol-76",
+   "why": "token_mismatch missing=['ekg'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-80",
+   "why": "token_mismatch missing=['spo2', 'stable'] extra=['2', 'inferolateral']"
+  },
+  {
+   "id": "2023-exam-sol-79",
+   "why": "token_mismatch missing=['lab'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-82",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-sol-81",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-sol-86",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-sol-89",
+   "why": "token_mismatch missing=['syndrome'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-87",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-sol-93",
+   "why": "token_mismatch missing=['59', 'rtx'] extra=['59.']"
+  },
+  {
+   "id": "2023-exam-sol-98",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-sol-95",
+   "why": "token_mismatch missing=['1112'] extra=['11', '12']"
+  },
+  {
+   "id": "2023-exam-sol-h04b0c890",
+   "why": "token_mismatch missing=['anemia'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-h09244032",
+   "why": "token_mismatch missing=['stone'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-99",
+   "why": "token_mismatch missing=['fesoterodine'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-h0b449ef5",
+   "why": "token_mismatch missing=['hazziness', 'rll', 'rul'] extra=['haziness']"
+  },
+  {
+   "id": "2023-exam-sol-h320b0410",
+   "why": "empty"
+  },
+  {
+   "id": "2023-exam-sol-h286f1e6b",
+   "why": "token_mismatch missing=['mtx', 'osteoporosis', 'romosozumab', 'steroid'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-h44d5935d",
+   "why": "token_mismatch missing=['ray'] extra=['x-ray']"
+  },
+  {
+   "id": "2023-exam-sol-h483d34b0",
+   "why": "token_mismatch missing=['uri'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-h4936d21f",
+   "why": "token_mismatch missing=['esr'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-h3892c76a",
+   "why": "token_mismatch missing=['12', 'lab', 'mchc', 'mcv', 'megaloblast'] extra=['megaloblastic', 'pancytopenia', 'vitamin']"
+  },
+  {
+   "id": "2023-exam-sol-h5965bf12",
+   "why": "token_mismatch missing=['ray'] extra=['x-ray']"
+  },
+  {
+   "id": "2023-exam-sol-h65542918",
+   "why": "token_mismatch missing=['dexa'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-h8c3698e8",
+   "why": "token_mismatch missing=['flush'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-h91d3afb4",
+   "why": "token_mismatch missing=['spiculated'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-h95d3c629",
+   "why": "token_mismatch missing=['elevation'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-ha22a5f4f",
+   "why": "token_mismatch missing=['1', 'tst'] extra=['skin', 'test', 'tuberculin']"
+  },
+  {
+   "id": "2023-exam-sol-hc7043fb5",
+   "why": "option_count"
+  },
+  {
+   "id": "2023-exam-sol-hc847060e",
+   "why": "token_mismatch missing=['asus', 'coposcopy'] extra=['ascus']"
+  },
+  {
+   "id": "2023-exam-sol-hd433ea01",
+   "why": "token_mismatch missing=['x-ray'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-hde8ab30f",
+   "why": "token_mismatch missing=['pattern', 'pft', 'restrive'] extra=[]"
+  },
+  {
+   "id": "2023-exam-sol-hee570bb4",
+   "why": "token_mismatch missing=[] extra=['colles']"
+  },
+  {
+   "id": "2023-exam-sol-hd9327b8b",
+   "why": "token_mismatch missing=['uterus'] extra=[]"
+  },
+  {
+   "id": "2023-training-1",
+   "why": "token_mismatch missing=['aicd'] extra=['acid']"
+  },
+  {
+   "id": "2023-training-101",
+   "why": "token_mismatch missing=['cl-138'] extra=['138']"
+  },
+  {
+   "id": "2023-training-109",
+   "why": "token_mismatch missing=['zbular'] extra=['fibular']"
+  },
+  {
+   "id": "2023-training-11",
+   "why": "token_mismatch missing=['0.8', '165', '180', '2.0', '240'] extra=[]"
+  },
+  {
+   "id": "2023-training-111",
+   "why": "token_mismatch missing=['0.54', '1.15', '1.18', '1.29', '1.73'] extra=[]"
+  },
+  {
+   "id": "2023-training-119",
+   "why": "token_mismatch missing=['0', '0.6', '1.4', '1.47', '10'] extra=[]"
+  },
+  {
+   "id": "2023-training-120",
+   "why": "token_mismatch missing=['0.7', '1000', '12.7', '12.8', '15.4'] extra=[]"
+  },
+  {
+   "id": "2023-training-125",
+   "why": "token_mismatch missing=['5', 't3120', 't41'] extra=['1.5', '120', '3', '4', 'alt']"
+  },
+  {
+   "id": "2023-training-126",
+   "why": "token_mismatch missing=['1.8', '105', '139', '158', '28'] extra=[]"
+  },
+  {
+   "id": "2023-training-127",
+   "why": "token_mismatch missing=['13000', '14.5', '171', '3.43', '35'] extra=[]"
+  },
+  {
+   "id": "2023-training-13",
+   "why": "token_mismatch missing=['zbular'] extra=['fibular']"
+  },
+  {
+   "id": "2023-training-130",
+   "why": "token_mismatch missing=['levo', 'oxacin'] extra=['levofloxacin']"
+  },
+  {
+   "id": "2023-training-20",
+   "why": "token_mismatch missing=['zbromyalgia'] extra=['fibromyalgia']"
+  },
+  {
+   "id": "2023-training-21",
+   "why": "token_mismatch missing=['0.6', '0.8', '11.2', '141', '2.0'] extra=['deficiency']"
+  },
+  {
+   "id": "2023-training-24",
+   "why": "token_mismatch missing=['0', '0.0', '0.05', '0.34', '0.7'] extra=[]"
+  },
+  {
+   "id": "2023-training-23",
+   "why": "token_mismatch missing=['0.93', '1.19', '100', '11.9', '114'] extra=[]"
+  },
+  {
+   "id": "2023-training-25",
+   "why": "token_mismatch missing=['0.34', '1.3', '110', '14.0', '220'] extra=[]"
+  },
+  {
+   "id": "2023-training-27",
+   "why": "token_mismatch missing=['99', 'tsh2'] extra=['2.99', 'tsh']"
+  },
+  {
+   "id": "2023-training-28",
+   "why": "token_mismatch missing=['0.01', '0.34', '0.8', '1.7', '2.9'] extra=[]"
+  },
+  {
+   "id": "2023-training-32",
+   "why": "token_mismatch missing=['0.05', '0.99', '1090', '12.6', '12.7'] extra=[]"
+  },
+  {
+   "id": "2023-training-33",
+   "why": "token_mismatch missing=['10', '12.5', '188000', '2', '7100'] extra=[]"
+  },
+  {
+   "id": "2023-training-38",
+   "why": "token_mismatch missing=['0', '0.6', '1', '1.018', '109'] extra=[]"
+  },
+  {
+   "id": "2023-training-42",
+   "why": "token_mismatch missing=['0.6', '1.2', '1.5', '12.7', '13.3'] extra=[]"
+  },
+  {
+   "id": "2023-training-45",
+   "why": "token_mismatch missing=['alt'] extra=[]"
+  },
+  {
+   "id": "2023-training-44",
+   "why": "token_mismatch missing=['catether'] extra=['catheter']"
+  },
+  {
+   "id": "2023-training-48",
+   "why": "token_mismatch missing=['0.9', '15.9', '18', '21.600', '23.5'] extra=[]"
+  },
+  {
+   "id": "2023-training-57",
+   "why": "token_mismatch missing=['cl-138'] extra=['138']"
+  },
+  {
+   "id": "2023-training-50",
+   "why": "token_mismatch missing=['0', '3', '5.5'] extra=[]"
+  },
+  {
+   "id": "2023-training-62",
+   "why": "token_mismatch missing=['0.6', '10', '10200', '110', '12.6'] extra=['ciprofloxacin']"
+  },
+  {
+   "id": "2023-training-64",
+   "why": "token_mismatch missing=['10', '13500', '15', '2.5', '29'] extra=['ciprofloxacin']"
+  },
+  {
+   "id": "2023-training-68",
+   "why": "token_mismatch missing=['0.34', '0.70', '1.24', '139.0', '139.80'] extra=[]"
+  },
+  {
+   "id": "2023-training-77",
+   "why": "token_mismatch missing=['amlodipine'] extra=[]"
+  },
+  {
+   "id": "2023-training-84",
+   "why": "token_mismatch missing=['dapagli', 'ozin'] extra=['dapagliflozin']"
+  },
+  {
+   "id": "2023-training-79",
+   "why": "token_mismatch missing=['0', '0.8', '179', '2.5', '3.5'] extra=[]"
+  },
+  {
+   "id": "2023-training-87",
+   "why": "token_mismatch missing=['uconazole'] extra=['fluconazole']"
+  },
+  {
+   "id": "2023-training-91",
+   "why": "token_mismatch missing=['0.52', '0.8', '1.0', '135', '14.2'] extra=['empagliflozin']"
+  },
+  {
+   "id": "2023-training-90",
+   "why": "token_mismatch missing=['cl-139'] extra=['139']"
+  },
+  {
+   "id": "2023-training-93",
+   "why": "token_mismatch missing=['10', '10.3', '10400', '13.1', '17'] extra=[]"
+  },
+  {
+   "id": "2023-training-94",
+   "why": "token_mismatch missing=['10', '13.5', '188000', '20', '7100'] extra=[]"
+  },
+  {
+   "id": "2024-exam-101",
+   "why": "token_mismatch missing=['pneumocysti'] extra=[]"
+  },
+  {
+   "id": "2024-exam-10",
+   "why": "token_mismatch missing=['naltrexon', 'thiamin'] extra=['naltrexone', 'thiamine']"
+  },
+  {
+   "id": "2024-exam-105",
+   "why": "token_mismatch missing=['hematoma', 'subdural', 'temporal'] extra=[]"
+  },
+  {
+   "id": "2024-exam-107",
+   "why": "token_mismatch missing=['scolporamine'] extra=['scopolamine']"
+  },
+  {
+   "id": "2024-exam-15",
+   "why": "token_mismatch missing=['2020', '2021'] extra=[]"
+  },
+  {
+   "id": "2024-exam-19",
+   "why": "token_mismatch missing=['nodule', 'tft', 'thyroid'] extra=['isoechoic']"
+  },
+  {
+   "id": "2024-exam-16",
+   "why": "token_mismatch missing=[] extra=['mmhg']"
+  },
+  {
+   "id": "2024-exam-17",
+   "why": "token_mismatch missing=['colposcopy', 'pap', 'smear'] extra=[]"
+  },
+  {
+   "id": "2024-exam-12",
+   "why": "token_mismatch missing=['0.3', '1.2', '11.2', '130', '144'] extra=[]"
+  },
+  {
+   "id": "2024-exam-20",
+   "why": "token_mismatch missing=['livercirrhosis', 'slymphoma', 'xray'] extra=['cirrhosis', 'liver']"
+  },
+  {
+   "id": "2024-exam-21",
+   "why": "token_mismatch missing=['dysplasia'] extra=[]"
+  },
+  {
+   "id": "2024-exam-22",
+   "why": "token_mismatch missing=['20', '2022', '64', 'ancaw', 'lab'] extra=[]"
+  },
+  {
+   "id": "2024-exam-24",
+   "why": "token_mismatch missing=['0.05', '0.8', '1.5', '2021', '40'] extra=[]"
+  },
+  {
+   "id": "2024-exam-23",
+   "why": "token_mismatch missing=[] extra=['hypert', 'tft']"
+  },
+  {
+   "id": "2024-exam-25",
+   "why": "token_mismatch missing=['1.1', '110', '2', '2020', '31'] extra=['4', 'free']"
+  },
+  {
+   "id": "2024-exam-26",
+   "why": "token_mismatch missing=['dapaglizozin', 'hgbala1c'] extra=['dapagliflozin', 'hba1c']"
+  },
+  {
+   "id": "2024-exam-28",
+   "why": "token_mismatch missing=['empaglizozin'] extra=['empagliflozin']"
+  },
+  {
+   "id": "2024-exam-27",
+   "why": "token_mismatch missing=['empaglizozin', 'gimepiride', 'hgba1c'] extra=['empagliflozin', 'glimepiride', 'hba1c']"
+  },
+  {
+   "id": "2024-exam-31",
+   "why": "token_mismatch missing=['1', 'day', 'q31'] extra=[]"
+  },
+  {
+   "id": "2024-exam-34",
+   "why": "token_mismatch missing=['2021'] extra=[]"
+  },
+  {
+   "id": "2024-exam-35",
+   "why": "token_mismatch missing=['150', 'acid', 'atovastatin', 'lipid', 'profile'] extra=['150.', 'atorvastatin']"
+  },
+  {
+   "id": "2024-exam-32",
+   "why": "token_mismatch missing=['1', 'multiple', 'q32'] extra=[]"
+  },
+  {
+   "id": "2024-exam-30",
+   "why": "token_mismatch missing=['1', '2017', 'q30'] extra=[]"
+  },
+  {
+   "id": "2024-exam-29",
+   "why": "token_mismatch missing=['alt180', 'anti', 'ast160', 'empaglizozin', 'glimepride'] extra=['160', '180', 'anti-hbc', 'empagliflozin', 'glimepiride']"
+  },
+  {
+   "id": "2024-exam-3",
+   "why": "token_mismatch missing=['2021'] extra=[]"
+  },
+  {
+   "id": "2024-exam-36",
+   "why": "token_mismatch missing=['allopurinole', 'gout', 'prebecinoid'] extra=['allopurinol', 'probenecid']"
+  },
+  {
+   "id": "2024-exam-41",
+   "why": "token_mismatch missing=['methylohenidate', 'rivastigmin'] extra=['methylphenidate', 'rivastigmine']"
+  },
+  {
+   "id": "2024-exam-38",
+   "why": "token_mismatch missing=['115', '120', '2011', '240', '4'] extra=[]"
+  },
+  {
+   "id": "2024-exam-39",
+   "why": "token_mismatch missing=['60.', 'aki', 'alkalosis', 'lab', 'metabolic'] extra=['60', 'mmhg']"
+  },
+  {
+   "id": "2024-exam-4",
+   "why": "token_mismatch missing=['2018', 'represeantativeness'] extra=['representativeness']"
+  },
+  {
+   "id": "2024-exam-42",
+   "why": "token_mismatch missing=['n-acetylcystein', 'physotigmine'] extra=['n-acetylcysteine', 'physostigmine']"
+  },
+  {
+   "id": "2024-exam-46",
+   "why": "token_mismatch missing=['mirtazapin'] extra=['mirtazapine']"
+  },
+  {
+   "id": "2024-exam-44",
+   "why": "token_mismatch missing=['ridgidity'] extra=['rigidity']"
+  },
+  {
+   "id": "2024-exam-5",
+   "why": "token_mismatch missing=['1', '25.02.08', '5'] extra=[]"
+  },
+  {
+   "id": "2024-exam-49",
+   "why": "token_mismatch missing=[] extra=['normal']"
+  },
+  {
+   "id": "2024-exam-47",
+   "why": "token_mismatch missing=['4', 'ray'] extra=['air-fluid']"
+  },
+  {
+   "id": "2024-exam-55",
+   "why": "token_mismatch missing=['acid', 'amlodipin', 'exam', 'neurologic', 'omeprazole'] extra=['amlodipine', 'metformin']"
+  },
+  {
+   "id": "2024-exam-53",
+   "why": "token_mismatch missing=['chestpa'] extra=['acth', 'chest', 'renal']"
+  },
+  {
+   "id": "2024-exam-6",
+   "why": "token_mismatch missing=['1', '2995', '3000', '450', '50'] extra=[]"
+  },
+  {
+   "id": "2024-exam-66",
+   "why": "token_mismatch missing=['ics-saba'] extra=[]"
+  },
+  {
+   "id": "2024-exam-65",
+   "why": "token_mismatch missing=['100', '25', '75', 'dlco', 'fef'] extra=[]"
+  },
+  {
+   "id": "2024-exam-69",
+   "why": "token_mismatch missing=['catopril', 'propanolol'] extra=['propranolol']"
+  },
+  {
+   "id": "2024-exam-7",
+   "why": "token_mismatch missing=['1', '7.', 'nnt'] extra=[]"
+  },
+  {
+   "id": "2024-exam-68",
+   "why": "token_mismatch missing=['bal', 'sillicosis'] extra=['silicosis']"
+  },
+  {
+   "id": "2024-exam-71",
+   "why": "token_mismatch missing=['asprin', 'klter', 'unstable'] extra=['aspirin', 'filter', 'pte']"
+  },
+  {
+   "id": "2024-exam-73",
+   "why": "token_mismatch missing=['crp'] extra=[]"
+  },
+  {
+   "id": "2024-exam-75",
+   "why": "token_mismatch missing=['polyp'] extra=[]"
+  },
+  {
+   "id": "2024-exam-72",
+   "why": "token_mismatch missing=['aspiration', 'assisted', 'bore', 'chest', 'insertion'] extra=[]"
+  },
+  {
+   "id": "2024-exam-8",
+   "why": "token_mismatch missing=['1', '8.'] extra=[]"
+  },
+  {
+   "id": "2024-exam-81",
+   "why": "token_mismatch missing=['2', 'cirrrhosis', 'hcc', 'mass', 'phase'] extra=['cirrhosis']"
+  },
+  {
+   "id": "2024-exam-82",
+   "why": "token_mismatch missing=['anti', 'ccp', 'hydroxycholoquine', 'lezunomide'] extra=['anti-ccp', 'hydroxychloroquine', 'leflunomide', 'mmhg']"
+  },
+  {
+   "id": "2024-exam-87",
+   "why": "token_mismatch missing=['colon', 'dysplasia', 'polyp', 'sig'] extra=['sigmoid', 'transverse']"
+  },
+  {
+   "id": "2024-exam-9",
+   "why": "token_mismatch missing=['albuminuria', 'zuoxetine'] extra=['duloxetine']"
+  },
+  {
+   "id": "2024-exam-94",
+   "why": "token_mismatch missing=['stable'] extra=[]"
+  },
+  {
+   "id": "2024-exam-95",
+   "why": "token_mismatch missing=['dermatome'] extra=[]"
+  },
+  {
+   "id": "2024-exam-97",
+   "why": "token_mismatch missing=['vesiclor'] extra=['versicolor']"
+  },
+  {
+   "id": "2024-exam-98",
+   "why": "token_mismatch missing=[] extra=['ige']"
+  },
+  {
+   "id": "2024-exam-kmc-10",
+   "why": "token_mismatch missing=['naltrexon', 'thiamin'] extra=['naltrexone', 'thiamine']"
+  },
+  {
+   "id": "2024-exam-kmc-106",
+   "why": "token_mismatch missing=['2016', '2021'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-108",
+   "why": "token_mismatch missing=['hydromorphine'] extra=['hydromorphone']"
+  },
+  {
+   "id": "2024-exam-kmc-12",
+   "why": "token_mismatch missing=['0.3', '1.2', '11.2', '130', '144'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-13",
+   "why": "token_mismatch missing=['calcification'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-107",
+   "why": "token_mismatch missing=['scolporamine'] extra=['scopolamine']"
+  },
+  {
+   "id": "2024-exam-kmc-16",
+   "why": "token_mismatch missing=[] extra=['mmhg']"
+  },
+  {
+   "id": "2024-exam-kmc-17",
+   "why": "token_mismatch missing=['colposcopy'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-18",
+   "why": "token_mismatch missing=['12'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-20",
+   "why": "token_mismatch missing=['livercirrhosis', 'pelvic', 'skull', 'slymphoma', 'x-ray'] extra=['cirrhosis', 'liver']"
+  },
+  {
+   "id": "2024-exam-kmc-19",
+   "why": "token_mismatch missing=['cystic', 'nodule', 'partially', 'tft', 'thyroid'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-21",
+   "why": "token_mismatch missing=['dysplasia'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-24",
+   "why": "token_mismatch missing=['0.05', '0.8', '1.5', '2021', '40'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-22",
+   "why": "token_mismatch missing=['2022', 'ancaw', 'lab'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-30",
+   "why": "token_mismatch missing=['2017'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-29",
+   "why": "token_mismatch missing=['alt180', 'anti', 'ast160', 'glimepride', 'hbc'] extra=['160', '180', 'anti-hbc', 'glimepiride']"
+  },
+  {
+   "id": "2024-exam-kmc-27",
+   "why": "token_mismatch missing=['gimepiride'] extra=['glimepiride']"
+  },
+  {
+   "id": "2024-exam-kmc-32",
+   "why": "token_mismatch missing=['1', 'multiple', 'q32'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-34",
+   "why": "token_mismatch missing=['2021'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-35",
+   "why": "token_mismatch missing=['cbc', 'profile'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-31",
+   "why": "token_mismatch missing=['acetaminophen', 'day', 'fluoxetine'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-39",
+   "why": "token_mismatch missing=['60.', 'aki', 'alkalosis', 'lab', 'urine'] extra=['60', 'mmhg']"
+  },
+  {
+   "id": "2024-exam-kmc-38",
+   "why": "token_mismatch missing=['121', '2', '2011', '48', 'nsclc'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-41",
+   "why": "token_mismatch missing=['methylohenidate', 'rivastigmin'] extra=['methylphenidate', 'rivastigmine']"
+  },
+  {
+   "id": "2024-exam-kmc-36",
+   "why": "token_mismatch missing=['gout'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-42",
+   "why": "token_mismatch missing=['n-acetylcystein', 'physotigmine'] extra=['n-acetylcysteine', 'physostigmine']"
+  },
+  {
+   "id": "2024-exam-kmc-4",
+   "why": "token_mismatch missing=['2018', 'represeantativeness'] extra=['representativeness']"
+  },
+  {
+   "id": "2024-exam-kmc-46",
+   "why": "token_mismatch missing=['mirtazapin'] extra=['mirtazapine']"
+  },
+  {
+   "id": "2024-exam-kmc-47",
+   "why": "token_mismatch missing=['ray'] extra=['air', 'x-ray']"
+  },
+  {
+   "id": "2024-exam-kmc-49",
+   "why": "token_mismatch missing=[] extra=['tachycardia']"
+  },
+  {
+   "id": "2024-exam-kmc-54",
+   "why": "token_mismatch missing=['0.62', '0.8', '12.6', '140', '18.0'] extra=['amitriptyline']"
+  },
+  {
+   "id": "2024-exam-kmc-55",
+   "why": "token_mismatch missing=['acid', 'amlodipin', 'exam', 'neurologic', 'omeprazole'] extra=['amlodipine', 'metformin']"
+  },
+  {
+   "id": "2024-exam-kmc-6",
+   "why": "token_mismatch missing=['2995', '3000', '450', '50', '500'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-53",
+   "why": "token_mismatch missing=['chestpa'] extra=['acth', 'chest', 'renal']"
+  },
+  {
+   "id": "2024-exam-kmc-61",
+   "why": "empty"
+  },
+  {
+   "id": "2024-exam-kmc-65",
+   "why": "token_mismatch missing=['100', '25', '36.8', '75', 'dlco'] extra=['36.8.']"
+  },
+  {
+   "id": "2024-exam-kmc-70",
+   "why": "empty"
+  },
+  {
+   "id": "2024-exam-kmc-7",
+   "why": "token_mismatch missing=['nnt'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-69",
+   "why": "token_mismatch missing=['propanolol'] extra=['propranolol']"
+  },
+  {
+   "id": "2024-exam-kmc-71",
+   "why": "token_mismatch missing=['unstable'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-73",
+   "why": "token_mismatch missing=['3.2'] extra=['3.2.']"
+  },
+  {
+   "id": "2024-exam-kmc-72",
+   "why": "token_mismatch missing=['2', 'aspiration', 'assisted', 'bore', 'chest'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-74",
+   "why": "token_mismatch missing=['112', '115', '14.3', '15800', '20'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-81",
+   "why": "token_mismatch missing=['0.7', '0.9', '1.08', '1.2', '12.6'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-84",
+   "why": "token_mismatch missing=['chlorhexidin'] extra=['chlorhexidine']"
+  },
+  {
+   "id": "2024-exam-kmc-85",
+   "why": "token_mismatch missing=['105', '1324', '325', '48', '5'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-87",
+   "why": "token_mismatch missing=['2018', 'colon', 'distal', 'dysplasia', 'focal'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-82",
+   "why": "token_mismatch missing=['1.2', '10.3', '110', '12.8', '125000'] extra=['hydroxychloroquine']"
+  },
+  {
+   "id": "2024-exam-kmc-91",
+   "why": "token_mismatch missing=['2017'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-94",
+   "why": "token_mismatch missing=['rr18'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-9",
+   "why": "token_mismatch missing=['albuminuria'] extra=[]"
+  },
+  {
+   "id": "2024-exam-kmc-97",
+   "why": "token_mismatch missing=['vesicolor'] extra=['versicolor']"
+  },
+  {
+   "id": "2024-exam-kmc-96",
+   "why": "token_mismatch missing=['2018'] extra=[]"
+  },
+  {
+   "id": "2025-exam-10",
+   "why": "token_mismatch missing=['9.2'] extra=['vegf']"
+  },
+  {
+   "id": "2025-exam-100",
+   "why": "token_mismatch missing=['1', '1.2', '13.2', '1700', '190'] extra=[]"
+  },
+  {
+   "id": "2025-exam-13",
+   "why": "token_mismatch missing=['2500', '40', '6'] extra=[]"
+  },
+  {
+   "id": "2025-exam-15",
+   "why": "token_mismatch missing=['0.6'] extra=['0.6.']"
+  },
+  {
+   "id": "2025-exam-18",
+   "why": "token_mismatch missing=['htn'] extra=[]"
+  },
+  {
+   "id": "2025-exam-20",
+   "why": "token_mismatch missing=[] extra=['rbc']"
+  },
+  {
+   "id": "2025-exam-29",
+   "why": "token_mismatch missing=[] extra=['3']"
+  },
+  {
+   "id": "2024-exam-kmc-98",
+   "why": "token_mismatch missing=[] extra=['ige']"
+  },
+  {
+   "id": "2025-exam-33",
+   "why": "token_mismatch missing=['bromatosis', 'neuro'] extra=['neurofibromatosis']"
+  },
+  {
+   "id": "2025-exam-36",
+   "why": "token_mismatch missing=['gastrectomy'] extra=[]"
+  },
+  {
+   "id": "2025-exam-39",
+   "why": "token_mismatch missing=['sildena'] extra=['sildenafil']"
+  },
+  {
+   "id": "2025-exam-40",
+   "why": "token_mismatch missing=['lat'] extra=[]"
+  },
+  {
+   "id": "2025-exam-41",
+   "why": "token_mismatch missing=['levoaoxacin'] extra=['levofloxacin']"
+  },
+  {
+   "id": "2025-exam-21",
+   "why": "token_mismatch missing=['2.0', '20', '5000', '500000', '550'] extra=[]"
+  },
+  {
+   "id": "2025-exam-30",
+   "why": "token_mismatch missing=['het', 'lab'] extra=['hct']"
+  },
+  {
+   "id": "2025-exam-44",
+   "why": "token_mismatch missing=['ciproaoxacin', 'terbini'] extra=['ciprofloxacin', 'terbinafine']"
+  },
+  {
+   "id": "2025-exam-48",
+   "why": "token_mismatch missing=['367'] extra=['36.7']"
+  },
+  {
+   "id": "2025-exam-43",
+   "why": "token_mismatch missing=['stable'] extra=['nrs']"
+  },
+  {
+   "id": "2025-exam-45",
+   "why": "token_mismatch missing=['mmhg'] extra=[]"
+  },
+  {
+   "id": "2025-exam-5",
+   "why": "token_mismatch missing=['20.'] extra=['20']"
+  },
+  {
+   "id": "2025-exam-57",
+   "why": "token_mismatch missing=['meaoquine'] extra=['mefloquine']"
+  },
+  {
+   "id": "2025-exam-59",
+   "why": "token_mismatch missing=['1000', '12.0', '220000', '3', '7900'] extra=[]"
+  },
+  {
+   "id": "2025-exam-60",
+   "why": "token_mismatch missing=['12'] extra=['12.']"
+  },
+  {
+   "id": "2025-exam-61",
+   "why": "token_mismatch missing=['didcile'] extra=['difficile']"
+  },
+  {
+   "id": "2025-exam-62",
+   "why": "token_mismatch missing=['mm3'] extra=[]"
+  },
+  {
+   "id": "2025-exam-65",
+   "why": "token_mismatch missing=['366'] extra=['36.6']"
+  },
+  {
+   "id": "2025-exam-67",
+   "why": "token_mismatch missing=['stable'] extra=[]"
+  },
+  {
+   "id": "2025-exam-71",
+   "why": "token_mismatch missing=['stable'] extra=[]"
+  },
+  {
+   "id": "2025-exam-77",
+   "why": "token_mismatch missing=['freepsa'] extra=[]"
+  },
+  {
+   "id": "2025-exam-80",
+   "why": "token_mismatch missing=['wafarin'] extra=['warfarin']"
+  },
+  {
+   "id": "2025-exam-76",
+   "why": "token_mismatch missing=['stable'] extra=[]"
+  },
+  {
+   "id": "2025-exam-8",
+   "why": "token_mismatch missing=['egfr'] extra=[]"
+  },
+  {
+   "id": "2025-exam-79",
+   "why": "token_mismatch missing=['cpa'] extra=['angle', 'costophrenic']"
+  },
+  {
+   "id": "2025-exam-78",
+   "why": "token_mismatch missing=['betablocker', 'diuretics'] extra=[]"
+  },
+  {
+   "id": "2025-exam-83",
+   "why": "token_mismatch missing=['auoxetine', 'buspiron', 'clomipramin'] extra=['buspirone', 'clomipramine', 'fluoxetine']"
+  },
+  {
+   "id": "2025-exam-82",
+   "why": "token_mismatch missing=[] extra=['mri']"
+  },
+  {
+   "id": "2025-exam-88",
+   "why": "token_mismatch missing=['abduction', 'active', 'calci', 'impulse', 'passive'] extra=['calcic']"
+  },
+  {
+   "id": "2025-exam-90",
+   "why": "token_mismatch missing=['crp'] extra=[]"
+  },
+  {
+   "id": "2025-exam-9",
+   "why": "token_mismatch missing=['0.9.'] extra=['0.9']"
+  },
+  {
+   "id": "2025-exam-91",
+   "why": "token_mismatch missing=['het'] extra=['hct']"
+  },
+  {
+   "id": "2025-exam-96",
+   "why": "token_mismatch missing=['1.6', '8211', 'isoaavone', 'progesteron'] extra=['1.6.', 'isoflavone', 'progesterone']"
+  },
+  {
+   "id": "2025-exam-95",
+   "why": "token_mismatch missing=['noraoxacin'] extra=['norfloxacin']"
+  },
+  {
+   "id": "2025-exam-97",
+   "why": "token_mismatch missing=['0.2'] extra=['0.2.']"
+  },
+  {
+   "id": "2025-exam-99",
+   "why": "token_mismatch missing=['12.8', '7800', '82', 'mn3'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h0a7ca372",
+   "why": "token_mismatch missing=['0', '0.0', '0.62', '00', '01'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h0b569145",
+   "why": "token_mismatch missing=['10', '13600', '14.0', '15.9', '210000'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h1b52dc90",
+   "why": "token_mismatch missing=['0.6', '0.60', '118', '12.7', '138'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h3f6bacba",
+   "why": "token_mismatch missing=['0.16', '0.34', '0.69', '0.8', '1.14'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h43662b56",
+   "why": "token_mismatch missing=['12.6', '136', '3.8', '4.0', '4.2'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h40238e4e",
+   "why": "token_mismatch missing=['0.40', '0.74', '110', '12.4', '14800'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h449b102b",
+   "why": "token_mismatch missing=['130', '344000', '4.1', '76.2', '7750'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h4ba78c6b",
+   "why": "token_mismatch missing=['clotest'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h4f39d753",
+   "why": "token_mismatch missing=['2', '4', '42', '6', '7'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h62161030",
+   "why": "token_mismatch missing=['0', '0.6', '1', '1.018', '109'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h6b128cc8",
+   "why": "token_mismatch missing=['0', '12', '260', '30', '41'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h5c9743e5",
+   "why": "token_mismatch missing=['0.6', '0.60', '118', '12.7', '138'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h74bdcaee",
+   "why": "token_mismatch missing=['1.1', '1.73', '12.1', '15.0', '200'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h7cba4502",
+   "why": "token_mismatch missing=['0.3', '0.8', '1.0', '100', '109'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h83edf311",
+   "why": "token_mismatch missing=['0.38', '0.65', '1.0', '1.7', '100'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h880705ab",
+   "why": "token_mismatch missing=['0', '0.074', '0.1', '0.5', '10'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h8e73906b",
+   "why": "token_mismatch missing=['12.5', '200000', '8500', 'platelet', 'wbc'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h8e159708",
+   "why": "token_mismatch missing=['12'] extra=['1']"
+  },
+  {
+   "id": "2025-training-1-h8f84cb1a",
+   "why": "token_mismatch missing=['0.34', '0.7', '0.8', '1.21', '1.24'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h86c32c25",
+   "why": "token_mismatch missing=['0.2', '0.6', '1.0', '1.7', '10'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h91f06ce9",
+   "why": "token_mismatch missing=['0.2', '0.7', '1.1', '1.13', '10'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ha992337f",
+   "why": "token_mismatch missing=['0.86', '1.0', '10000', '13.5', '151000'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-hb540f729",
+   "why": "token_mismatch missing=['0.2', '0.7', '1.1', '1.13', '10'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-hbba2c0bf",
+   "why": "token_mismatch missing=['0.35', '0.64', '0.71', '0.83', '1.01'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-h940e4359",
+   "why": "token_mismatch missing=['0.2', '1.0', '140000', '18.0', '180'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-hbf7786d4",
+   "why": "token_mismatch missing=['210', '232', '290', 'hdl-c', 'ldl-c'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-hc7a5df82",
+   "why": "token_mismatch missing=['antiplatelet', 'change', 'counterpulsation', 'enhanced', 'external'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-hd5816146",
+   "why": "token_mismatch missing=['10', '13600', '14.0', '15.9', '210000'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-hdf165c36",
+   "why": "token_mismatch missing=['0.86', '108', '12.7', '13.0', '136'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-hf359bda3",
+   "why": "token_mismatch missing=['0', '0.7', '1', '1.020', '102'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-hff778da1",
+   "why": "token_mismatch missing=['0.5', '1.0', '11.4', '150000', '3800'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h0a7ca372",
+   "why": "token_mismatch missing=['0', '0.0', '0.62', '00', '01'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h0a015d9f",
+   "why": "token_mismatch missing=['0.20', '0.34', '0.67', '1.0', '10.3'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h17a35a9d",
+   "why": "token_mismatch missing=['10', '13600', '14.0', '15.9', '210000'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h1cb058f8",
+   "why": "token_mismatch missing=['130', '344000', '4.1', '76.2', '7750'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-hed5d806a",
+   "why": "token_mismatch missing=['0.34', '0.71', '0.8', '0.84', '1.63'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h2ada894b",
+   "why": "token_mismatch missing=['0.40', '0.74', '110', '12.4', '14800'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h3620cc38",
+   "why": "token_mismatch missing=['0.2', '0.7', '1.1', '1.13', '10'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h3e4ca5f5",
+   "why": "token_mismatch missing=['10', '13', '2', '29', '4'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h3fcce1b7",
+   "why": "token_mismatch missing=['adenoma', 'dysplasia', 'grade', 'low', 'tubulovillous'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h3f6bacba",
+   "why": "token_mismatch missing=['0.16', '0.34', '0.69', '0.8', '1.14'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h4ba78c6b",
+   "why": "token_mismatch missing=['clotest'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h43662b56",
+   "why": "token_mismatch missing=['12.6', '136', '3.8', '4.0', '4.2'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h569587a6",
+   "why": "token_mismatch missing=['0.38', '0.65', '1.0', '1.7', '100'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h5c9743e5",
+   "why": "token_mismatch missing=['0.6', '0.60', '118', '12.7', '138'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h5fc26236",
+   "why": "token_mismatch missing=['0', '0.1', '0.2', '0.77', '1.0'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h62353391",
+   "why": "token_mismatch missing=['0', '0.34', '0.53', '0.71', '0.8'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h62161030",
+   "why": "token_mismatch missing=['0', '0.6', '1', '1.018', '109'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h813181fc",
+   "why": "token_mismatch missing=['0', '180', '252', '436', '513'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h8f84cb1a",
+   "why": "token_mismatch missing=['0.34', '0.7', '0.8', '1.21', '1.24'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-h8e73906b",
+   "why": "token_mismatch missing=['12.5', '200000', '8500', 'platelet', 'wbc'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-ha02ca0b5",
+   "why": "token_mismatch missing=['0.008', '0.1', '0.34', '0.5', '0.6'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-hbba2c0bf",
+   "why": "token_mismatch missing=['0.35', '0.64', '0.71', '0.83', '1.01'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-haf3478fc",
+   "why": "token_mismatch missing=['50', '84', '98'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-hc232bbb2",
+   "why": "token_mismatch missing=['23', '29', 'anxiety', 'beck', 'depression'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-hc24d7903",
+   "why": "token_mismatch missing=['79', '82', '86', 'fev1', 'fvc'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-hc791b914",
+   "why": "token_mismatch missing=['10', '13600', '14.0', '15.9', '210000'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-hc02a1be9",
+   "why": "token_mismatch missing=['12'] extra=['2']"
+  },
+  {
+   "id": "2025-training-1-ans-hdaef6844",
+   "why": "token_mismatch missing=['0.6', '10', '12.8', '167000', '28'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-hd8790c8b",
+   "why": "token_mismatch missing=['12'] extra=['1']"
+  },
+  {
+   "id": "2025-training-1-ans-heb370c66",
+   "why": "token_mismatch missing=['0', '0.5', '0.88', '1.41', '11.1'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-heb8bbc89",
+   "why": "token_mismatch missing=['0.2', '0.8', '1.0', '10', '10.0'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-he7651b0c",
+   "why": "token_mismatch missing=['14', '29000', '6800', 'platelet', 'wbc'] extra=[]"
+  },
+  {
+   "id": "2025-training-1-ans-hfbd12bb0",
+   "why": "token_mismatch missing=['10.2', '120000', '13.5', '138', '2.7'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-107",
+   "why": "token_mismatch missing=['1.', '2.'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-106",
+   "why": "token_mismatch missing=['210', '232', '290', 'apoipoprotein', 'hdl-c'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-108",
+   "why": "token_mismatch missing=['0.5', '1.0', '11.4', '150000', '3800'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-115",
+   "why": "token_mismatch missing=['0.38', '0.65', '1.0', '1.7', '100'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-121",
+   "why": "token_mismatch missing=['0', '0.5', '0.88', '1.41', '11.1'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-122",
+   "why": "token_mismatch missing=['0', '1'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-16",
+   "why": "token_mismatch missing=['12.5', '200000', '8500', 'platelet', 'wbc'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-27",
+   "why": "token_mismatch missing=['12'] extra=['1']"
+  },
+  {
+   "id": "2025-training-2-26",
+   "why": "token_mismatch missing=['t-c'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-31",
+   "why": "token_mismatch missing=['0.45', '0.8', '1.1', '1.2', '1.4'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-5",
+   "why": "token_mismatch missing=['2', '4', '42', '6', '7'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-46",
+   "why": "token_mismatch missing=['q46'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-49",
+   "why": "token_mismatch missing=['10.2', '120000', '13.5', '138', '2.7'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-51",
+   "why": "token_mismatch missing=['9'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-54",
+   "why": "token_mismatch missing=['1.1', '1.73', '12.1', '15.0', '200'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-61",
+   "why": "token_mismatch missing=['0.29', '0.73', '0.8', '1.0', '11'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-60",
+   "why": "token_mismatch missing=['0', '0.1', '0.2', '0.77', '1.0'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-66",
+   "why": "token_mismatch missing=['10', '141', '150', '19.3', '19.6'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-67",
+   "why": "token_mismatch missing=['0', '0.34', '0.7', '1.16', '1.20'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-7",
+   "why": "token_mismatch missing=['cellulitis'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-73",
+   "why": "token_mismatch missing=['0.3', '0.8', '1.0', '100', '109'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-77",
+   "why": "token_mismatch missing=['0.8', '1.4', '15000', '3.2', '3.9'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-83",
+   "why": "token_mismatch missing=['0.2', '0.8', '1.0', '10', '10.0'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-78",
+   "why": "token_mismatch missing=['0.86', '108', '12.7', '13.0', '136'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-90",
+   "why": "token_mismatch missing=['0.2', '0.6', '1.0', '1.7', '10'] extra=[]"
+  },
+  {
+   "id": "2025-training-2-89",
+   "why": "token_mismatch missing=['0.6', '0.60', '118', '12.7', '138'] extra=[]"
+  }
+ ]
+}

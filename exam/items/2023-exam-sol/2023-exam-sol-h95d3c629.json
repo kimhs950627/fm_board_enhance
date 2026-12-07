@@ -1,0 +1,24 @@
+{
+ "src_page": 91,
+ "qnum": null,
+ "stem": "통풍환자 급성기 아님. cr elevation 관상동맥질환 과거력 치료는?",
+ "options": [],
+ "answer": "febuxostat",
+ "answer_source": "전공의 카페",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h95d3c629",
+ "answer_raw": "febuxostat",
+ "stem_clean": "통풍환자 급성기 아님. cr elevation 관상동맥질환 과거력 치료는?",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['elevation'] extra=[]"
+}

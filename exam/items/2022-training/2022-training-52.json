@@ -1,0 +1,34 @@
+{
+ "src_page": 61,
+ "qnum": "52",
+ "stem": "50세 여자가 1주일 전부터 하복부 통증과 다량의 물설사가 있어서 왔다. 15일 전 자궁선근증으로 자궁절제술을 받았다. 대변 배양검사에서 C. diﬃcile 양성으로 metronidazole 을 복용했는데도 증상이 지속되고 있다. 치료제는?",
+ "options": [
+  "ampicillin",
+  "ceftriaxone",
+  "vancomycin",
+  "ciproﬂoxacin",
+  "amikacin"
+ ],
+ "answer": "3",
+ "answer_source": "원문",
+ "explanation": "위막성 대장염 PMC pseudomembranous colitis\n- 항생제 치료 이후 발생, C. dincile\n- sx. : 수양성 설사, 발열, 혈변, N/V, 백혈구 증가\n- dx. : 빠른 진단은 내시경 - 설사, toxin A, B (C. dincile)\n- tx. : oral vancomycin, metronidazole, hdaxomicin",
+ "explanation_source": "개인해설",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-52",
+ "answer_raw": "3",
+ "stem_clean": "50세 여자가 1주일 전부터 하복부 통증과 다량의 물설사가 있어서 왔다. 15일 전 자궁선근증으로 자궁절제술을 받았다. 대변 배양검사에서 C. diﬃcile 양성으로 metronidazole 을 복용했는데도 증상이 지속되고 있다. 치료제는?",
+ "options_clean": [
+  "ampicillin",
+  "ceftriaxone",
+  "vancomycin",
+  "ciproﬂoxacin",
+  "amikacin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['metronidazole'] extra=['ciprofloxacin', 'difficile']"
+}

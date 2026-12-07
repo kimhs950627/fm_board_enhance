@@ -1,0 +1,29 @@
+{
+ "src_page": 51,
+ "qnum": null,
+ "stem": "46세 남자가 1주 전부터 침삼킬 때 오른쪽 목 안이 아프고 기도 아래로 이물감이 있다며 왔다. 입을 벌리고 숨을 쉬면서 자야 하고, 한쪽으로 누워야 편하다. 양치할 때나 입을 벌릴 때 아프고 밥을 먹지도 힘들다. 혈압 128/70 mmHg, 맥박 70회/분, 호흡 14회/분, 체온 37.6°C이다. 오른쪽 턱 아래 림프절이 여러 개 만져지며 압통이 있다. 혈액검사 결과는 다음과 같다. 입 안 <사진>이다. 진단은?\n\nHb 14.0 g/dL, Hct 42.0%, WBC 13,600/mm³, platelet 210,000/mm³, ESR 35 mm/hr, CRP 15.9 mg/L (참고치, <10)",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "입을 크게 벌린 남성의 구강 내부를 진찰하는 모습"
+ ],
+ "flags": [
+  "options_incomplete",
+  "split"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-hd5816146",
+ "images": [
+  "exam/images/2025-training-1/p0051-2.webp"
+ ],
+ "stem_clean": "46세 남자가 1주 전부터 침삼킬 때 오른쪽 목 안이 아프고 기도 아래로 이물감이 있다며 왔다. 입을 벌리고 숨을 쉬면서 자야 하고, 한쪽으로 누워야 편하다. 양치할 때나 입을 벌릴 때 아프고 밥을 먹지도 힘들다. 혈압 128/70 mmHg, 맥박 70회/분, 호흡 14회/분, 체온 37.6°C이다. 오른쪽 턱 아래 림프절이 여러 개 만져지며 압통이 있다. 혈액검사 결과는 다음과 같다. 입 안 <사진>이다. 진단은?\n\nHb 14.0 g/dL, Hct 42.0%, WBC 13,600/mm³, platelet 210,000/mm³, ESR 35 mm/hr, CRP 15.9 mg/L (참고치, <10)",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['10', '13600', '14.0', '15.9', '210000'] extra=[]"
+}

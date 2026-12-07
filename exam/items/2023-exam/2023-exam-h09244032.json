@@ -1,0 +1,30 @@
+{
+ "src_page": 41,
+ "qnum": null,
+ "stem": "젊은 여자 왼쪽 옆구리가 갑자기 아프다 NRS 7점, CT 상에 왼쪽 요관에 아주 작은 stone 보임. 치료는?",
+ "options": [
+  "수분섭취",
+  "ESWL"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "번호미상"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h09244032",
+ "stem_clean": "젊은 여자 왼쪽 옆구리가 갑자기 아프다 NRS 7점, CT 상에 왼쪽 요관에 아주 작은 stone 보임. 치료는?",
+ "options_clean": [
+  "수분섭취",
+  "ESWL"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['stone'] extra=[]"
+}

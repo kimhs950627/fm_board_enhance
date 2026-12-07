@@ -1,0 +1,39 @@
+{
+ "src_page": 22,
+ "qnum": "21",
+ "stem": "50대 남자가 건강검진에서 분변잠혈검사(+) 나와서 대장내시경 실시하였다. 내장내시경상 용종12개 발견되었고, 조직검사상 전부 tubuloadenoma, low grade dysplasia 확인되었다. 이후 다음 대장내시경f/u 주기는?",
+ "options": [
+  "1년 뒤 대장내시경 확인",
+  "3년 뒤 대장내시경 확인",
+  "5년 뒤 대장내시경 확인",
+  "7년 뒤 대장내시경 확인",
+  "10년 뒤 대장내시경 확인"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1) 가답안 By KMC :\n2) 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n3) 해설 By KMC : 탈줄했던 문제입니다 ㅎ...\n\n대장 폴립 절제 후 추적검사 지침, 2022 에 따르면\n대장내시경추적검사기준\n고위험군 (10 Adenoma)에서 1년주기\n중등도위험군 (Adenoma>=10mm or 5-9 Adenomas or Adenoma with Villous/Tubulovillous/High-grade Dysplasia or Traditional serrated adenoma or Sessile serrated lesion with dysplasia or Serrated polyp>=10mm or Sessile Serrated lesions>=5개이상 에서 3년주기\n3-4 Adenomas or 3-4 Sessile serrated lesions 에서 5년주기\n저위험군 (1-2개의 low grade tubula)에서 5-10년 입니다.\n\n4) 오답선지 해설 By KMC :\n\n5) 참고할만한 카페 / 채팅방 논의 내용 :\n전3년이라고 했는데10개 이상이면1년이란이야기... / 헛공부한듯...3년or 5년만 외웠는데../ 탈줄함 ㅎㅂ\n\n6) 참고개념 :",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "High quality baseline colonoscopy 상자에서 여러 폴립 소견이 화살표로 Recommendations for post-polypectomy surveillance 상자로 이어지는 추적 검사 주기 도표. >10 Adenomas는 1 year, Adenoma ≥10 mm·5-10 Adenomas·Adenoma with villous or tubulovillous·Adenoma with high-grade dysplasia·Traditional serrated adenoma·Sessile serrated lesion with dysplasia·Serrated polyp ≥10 mm·≥5 Sessile serrated lesions은 3 years, 3-4 Adenomas·3-4 Sessile serrated lesions은 5-5 years, Colonoscopy without high-risk findings은 5-10 years로 표시됨"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-21",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2024-exam-kmc/p0022-page.webp"
+ ],
+ "stem_clean": "50대 남자가 건강검진에서 분변잠혈검사(+) 나와서 대장내시경 실시하였다. 내장내시경상 용종12개 발견되었고, 조직검사상 전부 tubuloadenoma, low grade dysplasia 확인되었다. 이후 다음 대장내시경f/u 주기는?",
+ "options_clean": [
+  "1년 뒤 대장내시경 확인",
+  "3년 뒤 대장내시경 확인",
+  "5년 뒤 대장내시경 확인",
+  "7년 뒤 대장내시경 확인",
+  "10년 뒤 대장내시경 확인"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['dysplasia'] extra=[]"
+}

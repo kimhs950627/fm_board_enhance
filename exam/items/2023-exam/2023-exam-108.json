@@ -1,0 +1,24 @@
+{
+ "src_page": 47,
+ "qnum": "108",
+ "stem": "afib 인가 암튼 뭔가 DOAC 주는 문제가 있었어요",
+ "options": [],
+ "answer": "DOAC",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-108",
+ "answer_raw": "DOAC",
+ "stem_clean": "afib 인가 암튼 뭔가 DOAC 주는 문제가 있었어요",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['afib', 'doac'] extra=['atrial', 'fibrillation']"
+}

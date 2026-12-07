@@ -1,0 +1,37 @@
+{
+ "src_page": 39,
+ "qnum": null,
+ "stem": "여자노인. 손 관절이 아프고 pip dip에 결절이 있다고 문제에 나왔고 손을 많이 쓰면 악화된다는 히스토리가 있었습니다. 손 x ray 사진 줌",
+ "options": [
+  "cppd",
+  "관절염",
+  "RA",
+  "gout"
+ ],
+ "answer": "2",
+ "answer_source": "원문 표기(답. 골관절염)",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "손 x ray 사진"
+ ],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h2e148ffc",
+ "answer_raw": "2",
+ "stem_clean": "여자노인. 손 관절이 아프고 pip dip에 결절이 있다고 문제에 나왔고 손을 많이 쓰면 악화된다는 히스토리가 있었습니다. 손 x ray 사진 줌",
+ "options_clean": [
+  "cppd",
+  "관절염",
+  "RA",
+  "gout"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['ray'] extra=['x-ray']",
+ "images": [
+  "exam/images/2023-exam/p0039-page.webp"
+ ]
+}

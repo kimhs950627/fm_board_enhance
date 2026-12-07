@@ -1,0 +1,34 @@
+{
+ "src_page": 55,
+ "qnum": null,
+ "stem": "45세 남자가 피부가 가렵다고 왔다. 양 다리에 발적과 함께 타는 듯한 통증이 있다. 통증은 운동과 무관하며 발을 차갑게 하거나 들어올리면 좋아 진다. 고혈압으로 amlodipine 5 mg을 복용 중이고, 심혈관질환의 가족력은 없다. 하루 2잔씩 25년간 흡연 중이고, 키 175 cm, 몸무게 92 kg이다. 혈압 140/80 mmHg, 맥박 60회/분, 호흡 18회/분, 체온 36.5°C이다. 비장비대는 없고, 발등동맥의 맥박은 정상이다. 혈액검사 결과는 다음과 같다. 치료는?\n\nHb 18.0 g/dL, Hct 55%,\nWBC 8,600/mm³, platelet 140,000/mm³,\nAST/ALT/GTP 20/30/32 U/L, ALP 50 U/L,\ntotal/direct bilirubin 1.0/0.2 mg/dL,\nT-C/HDL-C 180/52 mg/dL",
+ "options": [
+  "사혈",
+  "금연",
+  "체중감량",
+  "이뇨제 추가",
+  "수분섭취 제한"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h940e4359",
+ "images": [],
+ "stem_clean": "45세 남자가 피부가 가렵다고 왔다. 양 다리에 발적과 함께 타는 듯한 통증이 있다. 통증은 운동과 무관하며 발을 차갑게 하거나 들어올리면 좋아 진다. 고혈압으로 amlodipine 5 mg을 복용 중이고, 심혈관질환의 가족력은 없다. 하루 2잔씩 25년간 흡연 중이고, 키 175 cm, 몸무게 92 kg이다. 혈압 140/80 mmHg, 맥박 60회/분, 호흡 18회/분, 체온 36.5°C이다. 비장비대는 없고, 발등동맥의 맥박은 정상이다. 혈액검사 결과는 다음과 같다. 치료는?\n\nHb 18.0 g/dL, Hct 55%,\nWBC 8,600/mm³, platelet 140,000/mm³,\nAST/ALT/GTP 20/30/32 U/L, ALP 50 U/L,\ntotal/direct bilirubin 1.0/0.2 mg/dL,\nT-C/HDL-C 180/52 mg/dL",
+ "options_clean": [
+  "사혈",
+  "금연",
+  "체중감량",
+  "이뇨제 추가",
+  "수분섭취 제한"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.2', '1.0', '140000', '18.0', '180'] extra=[]"
+}

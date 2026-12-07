@@ -1,0 +1,9 @@
+{
+ "id": "2023-training-43",
+ "division": "소화기",
+ "topic": "위장관 주요 검사",
+ "subtopic": "대장내시경",
+ "confidence": 0.55,
+ "reason": "대장내시경 소견(대장흑색증) 판독 및 경과관찰 결정",
+ "reclassified": true
+}

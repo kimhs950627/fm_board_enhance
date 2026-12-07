@@ -1,0 +1,43 @@
+{
+ "src_page": 2,
+ "qnum": "2",
+ "stem": "45세 남자가 최근 가끔씩 다리가 붓고 열이 있으며 한 달째 기침이 나오며 가래가 있다. 한 달 전에 건강검진을 받았는데 혈액검사 결과는 다음과 같다. 진단은? Hb 18.0 g/dL, Hct 55%, WBC 8,600/mm³, platelet 140,000/mm³, AST/ALT/GTP 20/32/32 U/L, ALP 50 U/L, total/direct bilirubin 1.0/0.2 mg/dL, T-C/HDL-C 180/52 mg/dL",
+ "options": [
+  "급성 기관지염",
+  "폐렴",
+  "폐결핵",
+  "기관지 확장증",
+  "특발성 폐섬유증"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-2",
+ "images": [
+  "exam/images/2025-training-2/p0002-1.webp"
+ ],
+ "stem_raw": "45세 남자가 최근 가끔씩 다리가 붓고 열이 있으며 한 달째 기침이 나오며 가래가 있다. 한 달 전에 건강검진을 받았는데 혈액검사 결과는 다음과 같다. 진단은? Hb 18.0 g/dL, Hct 55%, WBC 8,600/mm³, platelet 140,000/mm³, AST/ALT/GTP 20/32/32 U/L, ALP 50 U/L, total/direct bilirubin 1.0/0.2 mg/dL, T-C/HDL-C 180/52 mg/dL",
+ "stem_clean": "45세 남자가 최근 가끔씩 다리가 붓고 열이 있으며 한 달째 기침과 가래가 있다. 한 달 전에 건강검진을 받았는데 혈액검사 결과는 다음과 같다. 진단은? Hb 18.0 g/dL, Hct 55%, WBC 8,600/mm³, platelet 140,000/mm³, AST/ALT/GTP 20/32/32 U/L, ALP 50 U/L, total/direct bilirubin 1.0/0.2 mg/dL, T-C/HDL-C 180/52 mg/dL",
+ "options_raw": [
+  "급성 기관지염",
+  "폐렴",
+  "폐결핵",
+  "기관지 확장증",
+  "특발성 폐섬유증"
+ ],
+ "options_clean": [
+  "급성 기관지염",
+  "폐렴",
+  "폐결핵",
+  "기관지 확장증",
+  "특발성 폐섬유증"
+ ],
+ "rewrite": "ok"
+}

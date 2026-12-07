@@ -1,0 +1,30 @@
+{
+ "src_page": 120,
+ "qnum": "73",
+ "stem": "68세 남자가 건강검진 결과 및 갑상선 초음파 이상으로 왔다. 5년 전부터 이상지질혈증으로 약물치료 중이다. 비흡연자로 2년 전부터 금주한 상태이다. 혈압 132/84 mmHg, 맥박 65회/분, 호흡 14회/분, 체온 36.5°C이다. 혈액검사 결과와 경부 및 갑상선 초음파 <사진>이다. 검사는?\nHb 14.8 g/dL, WBC 8,500/mm³, platelet 288,000/mm³,\nFBS 109 mg/dL, BUN/Cr 18/0.8 mg/dL, uric acid 8.0 mg/dL,\nNa⁺/K⁺/Cl⁻ 140/4.7/100 mEq/L, Ca/P 11.5/3.2 mg/dL, ionized Ca 6.5 mg/dL,\nAST/ALT 50/48, ALP 48 IU/L,\ntotal protein/albumin 7.8/5.0 g/dL,\ntotal/direct bilirubin 1.0/0.3 mg/dL, T-C 190 mg/dL.",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "갑상선 초음파 사진. 오른쪽 아래에 3.5cm, 왼쪽 아래에 Dist 0.639 cm 표시가 있음",
+  "갑상선 초음파 사진. 우측 상단에 3.5cm 눈금자가 있고, 좌측 하단에 Dist 0.639 cm 가 표시되어 있으며, 갑상선 부위에 하얀 점선 십자 표시가 있다."
+ ],
+ "flags": [
+  "options_incomplete",
+  "split"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-73",
+ "images": [
+  "exam/images/2025-training-2/p0120-page.webp"
+ ],
+ "stem_clean": "68세 남자가 건강검진 결과 및 갑상선 초음파 이상으로 왔다. 5년 전부터 이상지질혈증으로 약물치료 중이다. 비흡연자로 2년 전부터 금주한 상태이다. 혈압 132/84 mmHg, 맥박 65회/분, 호흡 14회/분, 체온 36.5°C이다. 혈액검사 결과와 경부 및 갑상선 초음파 <사진>이다. 검사는?\nHb 14.8 g/dL, WBC 8,500/mm³, platelet 288,000/mm³,\nFBS 109 mg/dL, BUN/Cr 18/0.8 mg/dL, uric acid 8.0 mg/dL,\nNa⁺/K⁺/Cl⁻ 140/4.7/100 mEq/L, Ca/P 11.5/3.2 mg/dL, ionized Ca 6.5 mg/dL,\nAST/ALT 50/48, ALP 48 IU/L,\ntotal protein/albumin 7.8/5.0 g/dL,\ntotal/direct bilirubin 1.0/0.3 mg/dL, T-C 190 mg/dL.",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.3', '0.8', '1.0', '100', '109'] extra=[]"
+}

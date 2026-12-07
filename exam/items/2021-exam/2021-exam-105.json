@@ -1,0 +1,27 @@
+{
+ "src_page": 46,
+ "qnum": "105",
+ "stem": "무릎통증 할머니(?) 전신적으로 열감 있고 짜증하지만 히스토리는 기억이안나며 무릎에도 부종 열감 동반",
+ "options": [],
+ "answer": "septic arthritis",
+ "answer_source": "원문 표기",
+ "explanation": "joint fluid에서 leukocyte가 매우 많아서 septic arthritis골랐습니다...",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "incomplete",
+  "note",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-105",
+ "answer_raw": "septic arthritis",
+ "stem_raw": "무릎통증 할머니(?) 전신적으로 열감 있고 짜증하지만 히스토리는 기억이안나며 무릎에도 부종 열감 동반",
+ "stem_clean": "무릎 통증이 있는 할머니가 전신적으로 열감이 있고 짜증을 보이지만 병력은 기억하지 못하며, 무릎에도 부종과 열감이 동반되어 있다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

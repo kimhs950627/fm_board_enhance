@@ -1,0 +1,30 @@
+{
+ "src_page": 141,
+ "qnum": "116",
+ "stem": "68세 여자가 전신쇠약과 의식혼탁으로 왔다. 혈압 120/80 mmHg, 체온 36.8도, 맥박수 분당 100회, 호흡수 분당 22회였다. 혈액검사 결과는 다음과 같다. 치료는?\nNa+/K+/Cl- 115/3.0/90 mEq/L\nserum osmolarity 240 mOsm\nurine Na+ 55 mEq/L",
+ "options": [
+  "0.9% saline 투여",
+  "half saline 투여"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-116",
+ "stem_clean": "68세 여자가 전신쇠약과 의식혼탁으로 왔다. 혈압 120/80 mmHg, 체온 36.8도, 맥박수 분당 100회, 호흡수 분당 22회였다. 혈액검사 결과는 다음과 같다. 치료는?\nNa+/K+/Cl- 115/3.0/90 mEq/L\nserum osmolarity 240 mOsm\nurine Na+ 55 mEq/L",
+ "options_clean": [
+  "0.9% saline 투여",
+  "half saline 투여"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['115', '240', '3.0', '55', '90'] extra=[]"
+}

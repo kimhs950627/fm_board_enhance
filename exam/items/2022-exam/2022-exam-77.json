@@ -1,0 +1,33 @@
+{
+ "src_page": 25,
+ "qnum": "77",
+ "stem": "2교시 77번 17세 여자 13세 초경 하였고 그때부터 생리가 시작되면 하복부 통증 2일 지속간 지속된다. 14살부터 그랬다 구역, 구토가 동반되며 복부통증 양상은 산통처럼. 구역구토복통외 기분변화라던가 다른 증상 지문에 없음",
+ "options": [
+  "아미트립틸린",
+  "파로세틴",
+  "ibuprofen"
+ ],
+ "answer": "ibuprofen",
+ "answer_source": "풀이/답",
+ "explanation": "pms 아닌 생리통조절 toc 약 그로란것으로 생각하고 nsaid인 이부프로펜",
+ "explanation_source": "풀이/답",
+ "images_hint": [],
+ "flags": [
+  "split",
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-77",
+ "answer_raw": "ibuprofen",
+ "stem_clean": "2교시 77번 17세 여자 13세 초경 하였고 그때부터 생리가 시작되면 하복부 통증 2일 지속간 지속된다. 14살부터 그랬다 구역, 구토가 동반되며 복부통증 양상은 산통처럼. 구역구토복통외 기분변화라던가 다른 증상 지문에 없음",
+ "options_clean": [
+  "아미트립틸린",
+  "파로세틴",
+  "ibuprofen"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['77', 'ibuprofen'] extra=[]"
+}

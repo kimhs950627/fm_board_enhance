@@ -1,0 +1,39 @@
+{
+ "src_page": 63,
+ "qnum": "17",
+ "stem": "58세 여환, 온 몸에 가려움 동반한 발진 주소로 내원. 고혈압, 당뇨, 뇌졸중 치료 중이며 6개월 전부터 요양원에서 지내고 있음. VS stable. 손의 병변 [사진] 과 병변에서 채취한 검체의 현미경 [사진].",
+ "options": [
+  "tretinoin",
+  "mupirocin",
+  "permethrin",
+  "clomitazole",
+  "clindamycin"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "손등의 발진과 가려움을 보이는 피부 병변 사진 및 현미경 검체 사진"
+ ],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-17",
+ "images": [
+  "exam/images/2022-exam/p0063-1.webp",
+  "exam/images/2022-exam/p0063-2.webp"
+ ],
+ "stem_clean": "58세 여환, 온 몸에 가려움 동반한 발진 주소로 내원. 고혈압, 당뇨, 뇌졸중 치료 중이며 6개월 전부터 요양원에서 지내고 있음. VS stable. 손의 병변 [사진] 과 병변에서 채취한 검체의 현미경 [사진].",
+ "options_clean": [
+  "tretinoin",
+  "mupirocin",
+  "permethrin",
+  "clomitazole",
+  "clindamycin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['stable'] extra=[]"
+}

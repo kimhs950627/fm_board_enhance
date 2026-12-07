@@ -1,0 +1,36 @@
+{
+ "src_page": 34,
+ "qnum": "67",
+ "stem": "34세여성 화재현장에서 불이 몸에 옮겨붙으며 옷이 약간 팔다리에 붙어있는 상태로 내원하였다, v/s stable 현재 몸에 옷이 일부 붙어있고 우측 팔,다리에 수포 약간 있었다. 치료는?",
+ "options": [
+  "수포 흡인",
+  "옷은 그대로 두고 얼음을 가져다 댄다",
+  "항생제 IV",
+  "식염수로 세척하며 옷을 벗긴다",
+  "옷을 전부 벗긴후 hexachloride로 소독"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-67",
+ "images": [
+  "exam/images/2025-exam/p0034-1.webp"
+ ],
+ "stem_clean": "34세여성 화재현장에서 불이 몸에 옮겨붙으며 옷이 약간 팔다리에 붙어있는 상태로 내원하였다, v/s stable 현재 몸에 옷이 일부 붙어있고 우측 팔,다리에 수포 약간 있었다. 치료는?",
+ "options_clean": [
+  "수포 흡인",
+  "옷은 그대로 두고 얼음을 가져다 댄다",
+  "항생제 IV",
+  "식염수로 세척하며 옷을 벗긴다",
+  "옷을 전부 벗긴후 hexachloride로 소독"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['stable'] extra=[]"
+}

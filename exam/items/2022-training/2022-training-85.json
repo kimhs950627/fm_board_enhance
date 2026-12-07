@@ -1,0 +1,34 @@
+{
+ "src_page": 97,
+ "qnum": "85",
+ "stem": "37세 남자가 2주 전부터 시작된 양 손가락과 오른쪽 천장 관절 통증으로 왔다. 혈압 120/80 mmHg, 맥박 78회/분, 호흡 16회/분, 체온은 36.8도 이다. 손톱에 과각형성, 함몰, 황색 침착의 변성이 있었다. 왼쪽 2번째 손가락이 단축 (telescoping) 되었고, 양 원위 수지 관절에 종창과 압통이 있고, 천장 관절에 압통이 있다. 류마티스인자 음성이고, 손 X-선 사진에서 원위 수지 관절 미란과 주변 새로운 골 형성 (whiskering) 이 확인된다. NSAID 에 의해 통증은 조금 호전되었다. 진단은?",
+ "options": [
+  "gouty arthritis",
+  "reactive arthritis",
+  "psoriatic arthritis",
+  "ankylosing spondylitis",
+  "rheumatoid arthritis"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "[정형외과 / 류마티스내과]\n건선 관절염 psoriatic arthritis\n- 건선 환자에서 발생하는 자가면역 및 자가염증성 특징\n- RF(-), DIP joint 침범, spine, SI joint 침범, 특징적 방사선 소견, 가족력\n- 평균 발생연령 37세\n- sx. : 관절염 polyarthritis, 손톱 변화 (90%, pitting, yellowish discoloration of the nail margin, hyperkeratosis)\n- dx. : ESR, CRP 상승, RF (-)\n- tx. : anti-TNF alpha agent\n답. 3) psoriatic arthritis**",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-85",
+ "answer_raw": "3",
+ "stem_clean": "37세 남자가 2주 전부터 시작된 양 손가락과 오른쪽 천장 관절 통증으로 왔다. 혈압 120/80 mmHg, 맥박 78회/분, 호흡 16회/분, 체온은 36.8도 이다. 손톱에 과각형성, 함몰, 황색 침착의 변성이 있었다. 왼쪽 2번째 손가락이 단축 (telescoping) 되었고, 양 원위 수지 관절에 종창과 압통이 있고, 천장 관절에 압통이 있다. 류마티스인자 음성이고, 손 X-선 사진에서 원위 수지 관절 미란과 주변 새로운 골 형성 (whiskering) 이 확인된다. NSAID 에 의해 통증은 조금 호전되었다. 진단은?",
+ "options_clean": [
+  "gouty arthritis",
+  "reactive arthritis",
+  "psoriatic arthritis",
+  "ankylosing spondylitis",
+  "rheumatoid arthritis"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['nsaid'] extra=[]"
+}

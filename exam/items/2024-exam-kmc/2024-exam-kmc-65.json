@@ -1,0 +1,34 @@
+{
+ "src_page": 66,
+ "qnum": "65",
+ "stem": "72세 남자 환자. 이전에는 힘든일을 하면 숨이 찼음. 1달 전부터 오르막길을 조금만 걸으면 숨이 찬 것으로 내원하였다.\nV/S 130/80-80-20-36.8\n폐기능 검사 결과 (FEF 25~75, FEF 75~100?, VC, DLCO 등도 있었음)\nFVC pre 82% post 80%\nFEV1 pre 72% post 76%\nFEV1/FVC pre 58% post 60%",
+ "options": [
+  "육아종증",
+  "천식",
+  "울혈성 심부전",
+  "IPF",
+  "만성폐쇄성폐질환"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제: 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 5\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n 나이가 많습니다. 천식보다 COPD 가능성이 좀더 높을듯 하죠\nPFT상 기관지 확장제 투여 이후 변화가 없습니다 (천식은 12%이상증가, 200mL이상 증가)\n비가역성폐쇄소견입니다\n따라서 COPD를 고르면 되겠습니다.\n\n4] 오답선지 해설 By KMC :\n1) 육아종증 : 제한성패턴\n2) 천식 : 기관지확장제 반응이 없습니다.\n3) 울혈성 심부전 : 운동시 호흡곤란이 있을수는 있지만 PFT랑 관련없죠\n4) IPF : 제한성패턴\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -\n제한성 패턴 : FEV1 감소, FVC 감소, FEV1/FVC 정상or증가 Ex. IPF, 사르코이드\n폐쇄성 패턴 : FEV1 감소, FVC 정상or감소, FEV1/FVC 감소 (0.7미만) Ex. COPD, 천식",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-65",
+ "answer_raw": "5",
+ "stem_clean": "72세 남자 환자. 이전에는 힘든일을 하면 숨이 찼음. 1달 전부터 오르막길을 조금만 걸으면 숨이 찬 것으로 내원하였다.\nV/S 130/80-80-20-36.8\n폐기능 검사 결과 (FEF 25~75, FEF 75~100?, VC, DLCO 등도 있었음)\nFVC pre 82% post 80%\nFEV1 pre 72% post 76%\nFEV1/FVC pre 58% post 60%",
+ "options_clean": [
+  "육아종증",
+  "천식",
+  "울혈성 심부전",
+  "IPF",
+  "만성폐쇄성폐질환"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['100', '25', '36.8', '75', 'dlco'] extra=['36.8.']"
+}

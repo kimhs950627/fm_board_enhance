@@ -11,3 +11,7 @@ Thumbs.db
 pat.txt
 __pycache__/
 *.pyc
+
+# 기출 원시 배치(파생물) — 문항·그림만 커밋한다
+exam/raw/
+ocr/

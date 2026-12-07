@@ -1,0 +1,39 @@
+{
+ "src_page": 81,
+ "qnum": null,
+ "stem": "35세 남자 종아리와 발가락이 아프다, 18살때부터 하루반갑 흡연력. 다리혈관 조영사진 있♘음",
+ "options": [
+  "버거씨",
+  "다카야스"
+ ],
+ "answer": "버거씨",
+ "answer_source": "원문 답",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "다리혈관 조영사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h895b6b39",
+ "answer_raw": "버거씨",
+ "stem_raw": "35세 남자 종아리와 발가락이 아프다, 18살때부터 하루반갑 흡연력. 다리혈관 조영사진 있♘음",
+ "stem_clean": "35세 남자가 종아리와 발가락 통증을 호소하며, 18세부터 하루 반 갑의 흡연력이 있다. 다리 혈관 조영사진이 있다.",
+ "options_raw": [
+  "버거씨",
+  "다카야스"
+ ],
+ "options_clean": [
+  "버거씨병",
+  "다카야스병"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam-sol/p0081-page.webp"
+ ]
+}

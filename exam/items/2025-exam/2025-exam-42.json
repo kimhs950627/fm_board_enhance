@@ -1,0 +1,40 @@
+{
+ "src_page": 22,
+ "qnum": "42",
+ "stem": "22세 남자, 3일전 오른쪽 이통 발생, 전날 음식을 삼키지 못할 정도의 통증이 발생함. 평소에 귀를 잘 후비는 습관이 있고, 이경검사상 오른쪽 외이도 부종 및 심한농이 관찰되었다. 치료는?",
+ "options": [
+  "acyclovir 연고도포",
+  "auconazole 연고도포",
+  "betamethasone 연고도포",
+  "외이도세척",
+  "절개후 배농"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-42",
+ "stem_raw": "22세 남자, 3일전 오른쪽 이통 발생, 전날 음식을 삼키지 못할 정도의 통증이 발생함. 평소에 귀를 잘 후비는 습관이 있고, 이경검사상 오른쪽 외이도 부종 및 심한농이 관찰되었다. 치료는?",
+ "stem_clean": "22세 남자. 3일 전 오른쪽 이통이 발생하였고, 전날에는 음식을 삼키지 못할 정도의 통증이 발생하였다. 평소 귀를 잘 후비는 습관이 있으며, 이경검사상 오른쪽 외이도 부종 및 심한 농이 관찰되었다. 치료는?",
+ "options_raw": [
+  "acyclovir 연고도포",
+  "auconazole 연고도포",
+  "betamethasone 연고도포",
+  "외이도세척",
+  "절개후 배농"
+ ],
+ "options_clean": [
+  "acyclovir 연고 도포",
+  "auconazole 연고 도포",
+  "betamethasone 연고 도포",
+  "외이도 세척",
+  "절개 후 배농"
+ ],
+ "rewrite": "ok"
+}

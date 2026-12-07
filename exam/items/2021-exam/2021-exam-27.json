@@ -1,0 +1,38 @@
+{
+ "src_page": 66,
+ "qnum": "27",
+ "stem": "비만 BMI 27 협심증, 고혈압, 당뇨 있는데 조절 잘안되고있다. 비만치료제는?",
+ "options": [
+  "phentermine",
+  "Naltrexone SR/Bupropion SR",
+  "phentermine/topiramate",
+  "liraglutide"
+ ],
+ "answer": "liraglutide",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-27",
+ "answer_raw": "liraglutide",
+ "stem_raw": "비만 BMI 27 협심증, 고혈압, 당뇨 있는데 조절 잘안되고있다. 비만치료제는?",
+ "stem_clean": "BMI 27의 비만 환자로 협심증, 고혈압, 당뇨가 있으나 조절이 잘 되지 않고 있다. 비만 치료제는 무엇인가?",
+ "options_raw": [
+  "phentermine",
+  "Naltrexone SR/Bupropion SR",
+  "phentermine/topiramate",
+  "liraglutide"
+ ],
+ "options_clean": [
+  "phentermine",
+  "Naltrexone SR/Bupropion SR",
+  "phentermine/topiramate",
+  "liraglutide"
+ ],
+ "rewrite": "ok"
+}

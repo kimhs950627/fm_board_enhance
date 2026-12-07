@@ -1,0 +1,33 @@
+{
+ "src_page": 30,
+ "qnum": "61",
+ "stem": "62세 여자가 자궁경부암으로 골반 방사선치료를 받는 중이었다. 10일 전 폐렴으로 입원하여 광범위 항생제(ceftriaxone + azithromycin) 치료를 받았고, 항생제 시작 5일 후부터 하루 8-10회의 물설사가 지속된다. 복통이 동반되며 미열(37.9℃)이 있다. 혈변은 없다. 혈액검사상 WBC 16,800/μL, Cr 1.6 mg/dL. 복부는 경미한 압통만 있고 반발통은 없다. 이 환자에서 가장 적절한 초기 진단 검사는?",
+ "options": [
+  "대장내시경",
+  "대변 C. didcile 독소 유전자 PCR (toxin PCR)",
+  "대변 세균 배양검사",
+  "대변 기생충 검사",
+  "복부 CT"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-61",
+ "stem_clean": "62세 여자가 자궁경부암으로 골반 방사선치료를 받는 중이었다. 10일 전 폐렴으로 입원하여 광범위 항생제(ceftriaxone + azithromycin) 치료를 받았고, 항생제 시작 5일 후부터 하루 8-10회의 물설사가 지속된다. 복통이 동반되며 미열(37.9℃)이 있다. 혈변은 없다. 혈액검사상 WBC 16,800/μL, Cr 1.6 mg/dL. 복부는 경미한 압통만 있고 반발통은 없다. 이 환자에서 가장 적절한 초기 진단 검사는?",
+ "options_clean": [
+  "대장내시경",
+  "대변 C. didcile 독소 유전자 PCR (toxin PCR)",
+  "대변 세균 배양검사",
+  "대변 기생충 검사",
+  "복부 CT"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['didcile'] extra=['difficile']"
+}

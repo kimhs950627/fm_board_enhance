@@ -1,0 +1,33 @@
+{
+ "src_page": 11,
+ "qnum": "28",
+ "stem": "시계를 그리면 오른쪽은 대체로 잘 그려진 반면 왼쪽 부분은 거의 그림이 그려져 있지 않았음. (한쪽의 자극만을 인식하고 다른 쪽 자극을 인식하지 못하는 편측 무시현상을 보임, unilateral spatial agnosia, unilateral neglect, 주로 시각 신호의 처리와 관련된 right parietal lobe의 이상에 의해 발생하는 경우가 많음), 왼쪽 편측 무시가 보였음. 어느 부위에 병변이 의심되는가?",
+ "options": [
+  "왼쪽 두정엽",
+  "왼쪽 측두엽",
+  "우측 두정엽",
+  "우측 측두엽"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "blank_option"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-28",
+ "stem_clean": "시계를 그리면 오른쪽은 대체로 잘 그려진 반면 왼쪽 부분은 거의 그림이 그려져 있지 않았음. (한쪽의 자극만을 인식하고 다른 쪽 자극을 인식하지 못하는 편측 무시현상을 보임, unilateral spatial agnosia, unilateral neglect, 주로 시각 신호의 처리와 관련된 right parietal lobe의 이상에 의해 발생하는 경우가 많음), 왼쪽 편측 무시가 보였음. 어느 부위에 병변이 의심되는가?",
+ "options_clean": [
+  "왼쪽 두정엽",
+  "왼쪽 측두엽",
+  "우측 두정엽",
+  "우측 측두엽"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['lobe']"
+}

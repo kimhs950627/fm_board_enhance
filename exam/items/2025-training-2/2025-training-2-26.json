@@ -1,0 +1,43 @@
+{
+ "src_page": 35,
+ "qnum": "26",
+ "stem": "30세 남자가 1시간 전 견과류 호흡곤란을 경험한 뒤 응급실에 왔다. 과거력에서 특이 병력은 없고, 음주와 흡연은 하지 않는다. 키 167 cm, 몸무게 72 kg이다. 혈압 160/100 mmHg, 맥박 128회/분, 체온 36.9°C이다. 신체검진과 흉부청진은 정상이다. 검사 결과는 다음과 같다. 가슴 증상을 동반한 쇼크의 가능성이 있는 진단은? 혈액: Hb 16.1 g/dL, WBC 8,590/mm³ (Neut 72.1%), platelet 292,000/mm³, FBS 112 mg/dL, HbA1c 5.1%, BUN/Cr 12.2/0.5 mg/dL, Na⁺/K⁺/Cl⁻ 135/4.8/108 mEq/L, AST/ALT/γ-GTP 16/26/63 U/L, T-C/TG/HDL-C/LDL-C 240/50/70/118 mg/dL, ESR 6 mm/hr, CRP 2.6 mg/L (참고치, <10), CK/CK-MB 91 IU/L/4 ng/mL (참고치, 46-171/0-5.0), Troponin-T 0.074 ng/mL (참고치, <0.1), NT-pro BNP 6,760 pg/mL (참고치, <285), D-dimer 10.09 µg/mL (참고치 0-0.5) 동맥혈가스분석: pH 7.37, PaO₂ 78 mmHg, PaCO₂ 32 mmHg, HCO₃⁻ 21.4 mmol/L",
+ "options": [
+  "기침",
+  "폐색전",
+  "심낭삼출",
+  "급성심근경색",
+  "상대정맥증후군"
+ ],
+ "answer": "폐색전",
+ "answer_source": "원문 체크 표시",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "흉부 CT 영상",
+  "흉부 CT 축상면 영상",
+  "목 부위 CT 영상"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-26",
+ "answer_raw": "폐색전",
+ "images": [
+  "exam/images/2025-training-2/p0035-page.webp"
+ ],
+ "stem_clean": "30세 남자가 1시간 전 견과류 호흡곤란을 경험한 뒤 응급실에 왔다. 과거력에서 특이 병력은 없고, 음주와 흡연은 하지 않는다. 키 167 cm, 몸무게 72 kg이다. 혈압 160/100 mmHg, 맥박 128회/분, 체온 36.9°C이다. 신체검진과 흉부청진은 정상이다. 검사 결과는 다음과 같다. 가슴 증상을 동반한 쇼크의 가능성이 있는 진단은? 혈액: Hb 16.1 g/dL, WBC 8,590/mm³ (Neut 72.1%), platelet 292,000/mm³, FBS 112 mg/dL, HbA1c 5.1%, BUN/Cr 12.2/0.5 mg/dL, Na⁺/K⁺/Cl⁻ 135/4.8/108 mEq/L, AST/ALT/γ-GTP 16/26/63 U/L, T-C/TG/HDL-C/LDL-C 240/50/70/118 mg/dL, ESR 6 mm/hr, CRP 2.6 mg/L (참고치, <10), CK/CK-MB 91 IU/L/4 ng/mL (참고치, 46-171/0-5.0), Troponin-T 0.074 ng/mL (참고치, <0.1), NT-pro BNP 6,760 pg/mL (참고치, <285), D-dimer 10.09 µg/mL (참고치 0-0.5) 동맥혈가스분석: pH 7.37, PaO₂ 78 mmHg, PaCO₂ 32 mmHg, HCO₃⁻ 21.4 mmol/L",
+ "options_clean": [
+  "기침",
+  "폐색전",
+  "심낭삼출",
+  "급성심근경색",
+  "상대정맥증후군"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['t-c'] extra=[]"
+}

@@ -1,0 +1,42 @@
+{
+ "src_page": 24,
+ "qnum": "18",
+ "stem": "63세 여자 건강검진상 chest xray 이상으로 내원. 비염 병력으로 가끔 기침 있는거 말고 다른 병력은 언급되지 않음. chest CT검사 시행하여 다음과 같은 소견 관찰됨. 다음 검사는?",
+ "options": [
+  "경피적세침흡인검사",
+  "기관지내시경",
+  "초음파가이드 기관지내시경",
+  "3개월후 CT f/u",
+  "PET CT"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "경피세침흡인입니다",
+ "explanation_source": "전공의 카페",
+ "images_hint": [
+  "chest CT Coronal view 1장, axial view 3장: RUL 등쪽에 가까운쪽에 크기 9mm-13mm즈음? 모양 뚜렷하지 않은 결절이 관찰됨",
+  "spn은 spiculated margin, pleural tagging 동반한 malignant spn이었고 경피적 접근 가능한 위치에 있었다"
+ ],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-18",
+ "images": [
+  "exam/images/2023-exam/p0024-1.webp",
+  "exam/images/2023-exam/p0024-2.webp",
+  "exam/images/2023-exam/p0024-3.webp"
+ ],
+ "stem_clean": "63세 여자 건강검진상 chest xray 이상으로 내원. 비염 병력으로 가끔 기침 있는거 말고 다른 병력은 언급되지 않음. chest CT검사 시행하여 다음과 같은 소견 관찰됨. 다음 검사는?",
+ "options_clean": [
+  "경피적세침흡인검사",
+  "기관지내시경",
+  "초음파가이드 기관지내시경",
+  "3개월후 CT f/u",
+  "PET CT"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['xray'] extra=['x-ray']",
+ "answer_raw": "1"
+}

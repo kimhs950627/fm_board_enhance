@@ -1,0 +1,47 @@
+{
+ "src_page": 46,
+ "qnum": null,
+ "stem": "80세 남자가 1주일 전부터 시작된 간헐적인 발열과 오한으로 왔다. 1년 전 고관절 수술 후 거의 침대에 누워 지내고 있으며, 의사소통은 가능하지만 정확한 발열 시점이나 복통 여부는 기억하지 못했다. 평소 기저귀를 사용해 배뇨한다. 당뇨병과 골다공증으로 약을 치료 중이며, 3년 전 배양암으로 좌측 폐상엽 절제술, 3년 전 방광암으로 요도경유방광절제를 받았고, 경막하출혈 및 기흉의 과거력이 있다. 혈압 90/55 mmHg, 맥박 90회/분, 호흡 18회/분, 체온 38.2°C이다. 검사결과는 다음과 같다. 복부 컴퓨터단층촬영 <사진>이다. 치료제는? 혈액: Hb 10.2 g/dL, WBC 39,930/mm³ (Neut 93.9%), platelet 582,000/mm³, FBS 300 mg/dL, HbA1c 11.2%, BUN/Cr 24.8/1.0 mg/dL, AST/ALT 32/16 U/L, total/direct bilirubin 0.2/0.1 mg/dL, amylase 58 U/L, lactate 31.5 mg/dL (참고치, 4.5~19.8), CRP 270.3 mg/L (참고치, <10), procalcitonin 0.77 ng/mL (참고치, 0~0.1) 소변: SG 1.067, protein (2+), nitrite (+), RBC many/HPF, WBC many/HPF",
+ "options": [
+  "amoxicillin-clavulanate",
+  "ceftriaxone",
+  "fosfomycin",
+  "piperacillin-tazobactam",
+  "vancomycin"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "복부 컴퓨터단층촬영 축면상, 신장 주변의 큰 낭성 병변과 척추가 보임",
+  "복부 컴퓨터단층촬영 축면상, 이전 이미지와 동일한 단면에 50mm 스케일 바가 추가됨"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h5fc26236",
+ "images": [
+  "exam/images/2025-training-1/p0046-1.webp",
+  "exam/images/2025-training-1/p0046-2.webp"
+ ],
+ "stem_raw": "80세 남자가 1주일 전부터 시작된 간헐적인 발열과 오한으로 왔다. 1년 전 고관절 수술 후 거의 침대에 누워 지내고 있으며, 의사소통은 가능하지만 정확한 발열 시점이나 복통 여부는 기억하지 못했다. 평소 기저귀를 사용해 배뇨한다. 당뇨병과 골다공증으로 약을 치료 중이며, 3년 전 배양암으로 좌측 폐상엽 절제술, 3년 전 방광암으로 요도경유방광절제를 받았고, 경막하출혈 및 기흉의 과거력이 있다. 혈압 90/55 mmHg, 맥박 90회/분, 호흡 18회/분, 체온 38.2°C이다. 검사결과는 다음과 같다. 복부 컴퓨터단층촬영 <사진>이다. 치료제는? 혈액: Hb 10.2 g/dL, WBC 39,930/mm³ (Neut 93.9%), platelet 582,000/mm³, FBS 300 mg/dL, HbA1c 11.2%, BUN/Cr 24.8/1.0 mg/dL, AST/ALT 32/16 U/L, total/direct bilirubin 0.2/0.1 mg/dL, amylase 58 U/L, lactate 31.5 mg/dL (참고치, 4.5~19.8), CRP 270.3 mg/L (참고치, <10), procalcitonin 0.77 ng/mL (참고치, 0~0.1) 소변: SG 1.067, protein (2+), nitrite (+), RBC many/HPF, WBC many/HPF",
+ "stem_clean": "80세 남자가 1주일 전부터 시작된 간헐적인 발열과 오한으로 왔다. 1년 전 고관절 수술 후 거의 침대에 누워 지내고 있으며, 의사소통은 가능하지만 정확한 발열 시점이나 복통 여부는 기억하지 못했다. 평소 기저귀를 사용해 배뇨한다. 당뇨병과 골다공증으로 약을 치료 중이며, 3년 전 폐암으로 좌측 폐상엽 절제술, 3년 전 방광암으로 경요도방광절제술을 받았고, 경막하출혈 및 기흉의 과거력이 있다. 혈압 90/55 mmHg, 맥박 90회/분, 호흡 18회/분, 체온 38.2°C이다. 검사결과는 다음과 같다. 복부 컴퓨터단층촬영 <사진>이다. 치료제는? 혈액: Hb 10.2 g/dL, WBC 39,930/mm³ (Neut 93.9%), platelet 582,000/mm³, FBS 300 mg/dL, HbA1c 11.2%, BUN/Cr 24.8/1.0 mg/dL, AST/ALT 32/16 U/L, total/direct bilirubin 0.2/0.1 mg/dL, amylase 58 U/L, lactate 31.5 mg/dL (참고치, 4.5~19.8), CRP 270.3 mg/L (참고치, <10), procalcitonin 0.77 ng/mL (참고치, 0~0.1) 소변: SG 1.067, protein (2+), nitrite (+), RBC many/HPF, WBC many/HPF",
+ "options_raw": [
+  "amoxicillin-clavulanate",
+  "ceftriaxone",
+  "fosfomycin",
+  "piperacillin-tazobactam",
+  "vancomycin"
+ ],
+ "options_clean": [
+  "amoxicillin-clavulanate",
+  "ceftriaxone",
+  "fosfomycin",
+  "piperacillin-tazobactam",
+  "vancomycin"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,43 @@
+{
+ "src_page": 67,
+ "qnum": null,
+ "stem": "56세 여자. 고열, 왼쪽 옆구리 통증. 왼쪽 신우신염 의심하에 ceftriaxone IV 3일간 투약했으나 증상지속. 입원시 시행한 urine culture에서 ESBL(+) 나옴. 처치는?",
+ "options": [
+  "amikacin",
+  "amoxicillin-clavulanate",
+  "ceftazidime",
+  "ciprofloxacin",
+  "imipenem"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "uncertain_answer"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-hc4dfacbd",
+ "answer_raw": "5",
+ "stem_raw": "56세 여자. 고열, 왼쪽 옆구리 통증. 왼쪽 신우신염 의심하에 ceftriaxone IV 3일간 투약했으나 증상지속. 입원시 시행한 urine culture에서 ESBL(+) 나옴. 처치는?",
+ "stem_clean": "56세 여자. 고열, 왼쪽 옆구리 통증. 왼쪽 신우신염 의심하에 ceftriaxone IV 3일간 투약했으나 증상 지속. 입원 시 시행한 urine culture에서 ESBL(+) 나옴. 처치는?",
+ "options_raw": [
+  "amikacin",
+  "amoxicillin-clavulanate",
+  "ceftazidime",
+  "ciprofloxacin",
+  "imipenem"
+ ],
+ "options_clean": [
+  "amikacin",
+  "amoxicillin-clavulanate",
+  "ceftazidime",
+  "ciprofloxacin",
+  "imipenem"
+ ],
+ "rewrite": "ok"
+}

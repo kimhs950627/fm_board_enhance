@@ -1,0 +1,24 @@
+{
+ "src_page": 3,
+ "qnum": "61",
+ "stem": "이전에 event 있어서 약 먹던사람이 증상 악화?",
+ "options": [],
+ "answer": "관상동맥 조영술",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-61",
+ "answer_raw": "관상동맥 조영술",
+ "stem_clean": "이전에 event 있어서 약 먹던사람이 증상 악화?",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['event'] extra=[]"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "2020-exam-hc082727e",
+ "division": "신경과",
+ "topic": "뇌졸중",
+ "subtopic": "뇌졸중",
+ "confidence": 0.6,
+ "reason": "계단식 의식변화+국소신경증상은 뇌졸중(뇌혈관질환) 접근",
+ "reclassified": true
+}

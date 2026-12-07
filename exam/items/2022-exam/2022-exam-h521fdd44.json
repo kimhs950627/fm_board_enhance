@@ -1,0 +1,38 @@
+{
+ "src_page": 43,
+ "qnum": null,
+ "stem": "귀 아래쪽에 빨간 cyst 생긴 환자 사진과, cyst에서 aspiration 한 사진. 흡인 했지만 나중에 다시 차올랐다. 치료는?",
+ "options": [
+  "절제",
+  "레이져?",
+  "병변네스테로이드 주사 등"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "귀 아래쪽에 빨간 cyst 생긴 환자 사진",
+  "cyst에서 aspiration 한 사진"
+ ],
+ "flags": [
+  "recall",
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h521fdd44",
+ "stem_clean": "귀 아래쪽에 빨간 cyst 생긴 환자 사진과, cyst에서 aspiration 한 사진. 흡인 했지만 나중에 다시 차올랐다. 치료는?",
+ "options_clean": [
+  "절제",
+  "레이져?",
+  "병변네스테로이드 주사 등"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['aspiration', 'cyst'] extra=[]",
+ "images": [
+  "exam/images/2022-exam/p0043-page.webp"
+ ]
+}

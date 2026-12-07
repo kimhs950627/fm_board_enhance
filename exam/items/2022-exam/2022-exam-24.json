@@ -1,0 +1,25 @@
+{
+ "src_page": 2,
+ "qnum": "24",
+ "stem": "건강에 관심이 많은 사람들",
+ "options": [],
+ "answer": "자원자 비뚤림",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-24",
+ "answer_raw": "자원자 비뚤림",
+ "stem_raw": "건강에 관심이 많은 사람들",
+ "stem_clean": "건강에 관심이 많은 사람들",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

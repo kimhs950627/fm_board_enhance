@@ -1,0 +1,34 @@
+{
+ "src_page": 55,
+ "qnum": "54",
+ "stem": "22세 여자가 3개월 전부터 계속된 우울감, 흥미상실, 불면으로 왔다. 3개월 전 두달 동안 지속된 기분고양, 과대사고, 사고비약으로 입원한 적이 있었다. 검사 결과는 아래와 같다. 치료제는?\nLAB\nWBC 2,900/mm3, Hb 12.6 g/dL, platelet 184,000/mm3\nAST/ALT 40/52 U/L, BUN/Cr 18.0/0.8 mg/dL, Na+/K+ 140/ 4.5 mEq/L TSH 9.18 μIU/mL, free T4 0.62 ng/dL",
+ "options": [
+  "lithium",
+  "clozapine",
+  "amitryptiline",
+  "valproic acid",
+  "carbamazepine"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 4\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/finboardman/13268\n\n3] 해설 By KMC :\n조증+우울증이니까 Bipolar 생각해야겠지요\n애매한 AST, ALT 상승소견 과 함께 갑상선기능저하소견 (TSH상승 ft4저하) 있으니까 갑독성이 있\n는 리튬을 피하고 Valproic acid 써야겠습니다.\n\n4] 오답선지 해설 By KMC :\n1) lithium, 신장, 갑상선 기능에 영향을 미칠수있습니다. 갑독성도있습니다.\n2) clozapine : 항정신신약품,, SZ,\n3) amitryptyline : TCA, 양극성장애에서 항우울제 단독투여는 조증리스크 있습니다.\n5) carbamazepine : 갑독성 있어서 패스\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n원본족보 : 양극성장애 갑상선기능저하있어서 발프로메이트가 답\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-54",
+ "answer_raw": "4",
+ "stem_clean": "22세 여자가 3개월 전부터 계속된 우울감, 흥미상실, 불면으로 왔다. 3개월 전 두달 동안 지속된 기분고양, 과대사고, 사고비약으로 입원한 적이 있었다. 검사 결과는 아래와 같다. 치료제는?\nLAB\nWBC 2,900/mm3, Hb 12.6 g/dL, platelet 184,000/mm3\nAST/ALT 40/52 U/L, BUN/Cr 18.0/0.8 mg/dL, Na+/K+ 140/ 4.5 mEq/L TSH 9.18 μIU/mL, free T4 0.62 ng/dL",
+ "options_clean": [
+  "lithium",
+  "clozapine",
+  "amitryptiline",
+  "valproic acid",
+  "carbamazepine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.62', '0.8', '12.6', '140', '18.0'] extra=['amitriptyline']"
+}

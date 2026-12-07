@@ -1,0 +1,45 @@
+{
+ "src_page": 28,
+ "qnum": null,
+ "stem": "49세 남자가 알코올간경화증으로 정기검사를 받으러 왔다. 간헐적 소화불량 동반되었으나 토혈이나 흑색변은 없다. 비흡연자이며 주 1회 소주 2병 음주 중이다. 혈압 125/85 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 36.5°C이다. 식도위내시경 <사진>이다. 처치는?",
+ "options": [
+  "endoscopic ligation",
+  "sclerosing therapy",
+  "Levin tube irrigation",
+  "terlipressin IV",
+  "endoscopic cauterization"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "식도 내시경 사진"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h61670e21",
+ "images": [
+  "exam/images/2025-training-1/p0028-1.webp"
+ ],
+ "stem_raw": "49세 남자가 알코올간경화증으로 정기검사를 받으러 왔다. 간헐적 소화불량 동반되었으나 토혈이나 흑색변은 없다. 비흡연자이며 주 1회 소주 2병 음주 중이다. 혈압 125/85 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 36.5°C이다. 식도위내시경 <사진>이다. 처치는?",
+ "stem_clean": "49세 남자가 알코올간경화증으로 정기검사를 받으러 왔다. 간헐적 소화불량이 동반되었으나 토혈이나 흑색변은 없다. 비흡연자이며 주 1회 소주 2병을 음주 중이다. 혈압 125/85 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 36.5°C이다. 식도위내시경 사진은 <사진>과 같다. 처치는?",
+ "options_raw": [
+  "endoscopic ligation",
+  "sclerosing therapy",
+  "Levin tube irrigation",
+  "terlipressin IV",
+  "endoscopic cauterization"
+ ],
+ "options_clean": [
+  "endoscopic ligation",
+  "sclerosing therapy",
+  "Levin tube irrigation",
+  "terlipressin IV",
+  "endoscopic cauterization"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,41 @@
+{
+ "src_page": 50,
+ "qnum": "77",
+ "stem": "38세 남자 척식으로 ICS + LABA 지속 사용 중이다. 4개월간 주1회 주증증상 있다 없다 하고 야간 증상 및 급성악화 없었다. 치료는 ?",
+ "options": [
+  "ICS 지속, LABA 중단",
+  "ICS 지속, LABA 감량",
+  "ICS 중단, LABA 지속",
+  "ICS 중단, LABA 감량",
+  "ICS 감량, LABA 지속"
+ ],
+ "answer": "가",
+ "answer_source": "정답",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-77",
+ "answer_raw": "가",
+ "stem_raw": "38세 남자 척식으로 ICS + LABA 지속 사용 중이다. 4개월간 주1회 주증증상 있다 없다 하고 야간 증상 및 급성악화 없었다. 치료는 ?",
+ "stem_clean": "38세 남자가 천식으로 ICS + LABA를 지속 사용 중이다. 4개월간 주 1회 주간 증상이 있다 없다 하고, 야간 증상 및 급성 악화는 없었다. 치료는?",
+ "options_raw": [
+  "ICS 지속, LABA 중단",
+  "ICS 지속, LABA 감량",
+  "ICS 중단, LABA 지속",
+  "ICS 중단, LABA 감량",
+  "ICS 감량, LABA 지속"
+ ],
+ "options_clean": [
+  "ICS 지속, LABA 중단",
+  "ICS 지속, LABA 감량",
+  "ICS 중단, LABA 지속",
+  "ICS 중단, LABA 감량",
+  "ICS 감량, LABA 지속"
+ ],
+ "rewrite": "ok"
+}

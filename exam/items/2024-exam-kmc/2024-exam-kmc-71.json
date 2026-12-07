@@ -1,0 +1,39 @@
+{
+ "src_page": 72,
+ "qnum": "71",
+ "stem": "대퇴골절로 일주일이상 누워있던분 갑자기 호흡곤란을 호소하였다. V/S unstable 출혈과거력 없음 촬영한 Chest CT 는 다음과 같다",
+ "options": [
+  "aortoplasty",
+  "embolectomy",
+  "IVC filter",
+  "Aspirin",
+  "NSAIDs"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제] 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 2\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n원쪽보에서 *답 선지중에 fibrinolysis가 없었음 이라고 주어진 문제입니다.\n7일간 누워있었으므로 DVT 고위험군이고 CT를 보니 Plaque가 확인됩니다 PTE내요\nv/s를 명확히 주진 않았으나 unstable 하므로 Massive PTE의 치료는 tPA 입니다.\ntPA 금기거나 효과 없는경우 침습적 치료인 Embolectomy를 시행해야겠습니다.\n\n4] 오답선지 해설 By KMC :\n1. aortoplasty : PTE와 관련없음\n3. IVC filter : PTE 예방목적입니다., Massive PTE 발생한 상태에서는 즉각적인 치료가 필요합니다.\n4. Aspirin : PTE 치료에는 효과없죠\n5. NSAIDs : 혈전용해효과 없음\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n*답 선지중에 fibrinolysis가 없었음\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "흉부 CT 영상. 우측 폐동맥에 혈전으로 보이는 병변이 화살표로 표시됨"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-71",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2024-exam-kmc/p0072-1.webp"
+ ],
+ "stem_clean": "대퇴골절로 일주일이상 누워있던분 갑자기 호흡곤란을 호소하였다. V/S unstable 출혈과거력 없음 촬영한 Chest CT 는 다음과 같다",
+ "options_clean": [
+  "aortoplasty",
+  "embolectomy",
+  "IVC filter",
+  "Aspirin",
+  "NSAIDs"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['unstable'] extra=[]"
+}

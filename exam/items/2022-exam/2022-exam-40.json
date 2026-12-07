@@ -1,0 +1,25 @@
+{
+ "src_page": 2,
+ "qnum": "40",
+ "stem": "당뇨약 고르는 문제 Hb 11점대 인 사람",
+ "options": [],
+ "answer": "인슐린",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-40",
+ "answer_raw": "인슐린",
+ "stem_raw": "당뇨약 고르는 문제 Hb 11점대 인 사람",
+ "stem_clean": "당뇨약 선택 문제: Hb 11점대인 환자",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": 6,
+ "qnum": "139",
+ "stem": "결핵 증상있고 결핵 도말검사 4(+) 다음 검사",
+ "options": [],
+ "answer": "결핵균 핵산증폭검사 PCR",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-139",
+ "answer_raw": "결핵균 핵산증폭검사 PCR",
+ "stem_raw": "결핵 증상있고 결핵 도말검사 4(+) 다음 검사",
+ "stem_clean": "결핵 증상이 있고 결핵 도말검사 4(+)인 환자에서 다음으로 시행할 검사는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "src_page": 39,
+ "qnum": "38",
+ "stem": "원본족보 : 48세 2주 전 NSCLC 진단 받은 여자 현재 Na 121\n\n유사족보문항\n57세 남자가 기면상태로 내원하였다. 4개월 전 폐의 소세포암 진단 받은 환자로, 피부 긴장도는 정상, 부종은 없었다. 검사상 BP 120/78 체크 되었으며, Na 115, UA 4.2, S. osm 240, Urine Na 62였다. 무슨 합병증인가?\n[2011 전문의]",
+ "options": [
+  "renal metastasis",
+  "pancoast syndrome",
+  "tumor lysis syndrome",
+  "Eaton-Lambert syndrome",
+  "SIADH"
+ ],
+ "answer": "5",
+ "answer_source": "가답안 by KMC",
+ "explanation": "[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 5\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n3] 해설 By KMC :\n제가 살림문제내요 랩도 거의 족보랑 대동소이했습니다.\n족보문제 기준으로 풀이드리겠습니다.\n저나트륨혈증 (na 115), 혈청삼투압 240 (저삼투), Urin Na 62 (나트륨소변배설증가), 소변삼투압도 높게줄겁니다.\n부종은 없고 피부긴장도도 정상 = 저혈량상태가 아님\nBP normal = 순환질환\nNSCLC의 가장 흔한 합병증으로 부적절한 ADH 분비(과다하게분비)되어 물재흡수가 증가합니다.\n따라서 혈중 Na와 삼투압이 낮아지고, 나머지는 소변으로 배출되어 소변 Na와 삼투압이 높아집니다.\n혈압정상, 피부긴장도 정상은, 저혈량성, 고혈량성 저나트륨혈증을 배제하라고 주어졌습니다.\n따라서 NSCLC 진단후 가장흔한 합병증인 SIADH를 고르면 되겠습니다. 치료는 6] 참고하세요\n4] 오답선지 해설 By KMC :\n1) renal metastasis : 신장전이는 신기능저하나 구조적이상을 동반하겠죠? 저나트륨혈증과는 관련없어보입니다.\n2) pancoast syndrome : 폐 apex쪽에 생긴암이 교감신경절을 침범할때 발생합니다, 호너증후군(눈꺼풀처짐, 동공축소)등 이 증상\n3) tumor lysis syndrome 암세포 급격히 파괴되면서 고칼륨, 고요산, 고인산, 저칼슘혈증등을 동반,,, 항암치료할때 생기죠\n4) Eaton-Lambert syndrome : 근력약화 및 자율신경증상?\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n6] 참고개념 : SIADH 치료\nSIADH 치료는 저나트륨혈증 교정 및 수분균형조절\n24년국시 na>120은 수분제한 800-1000/day 하면 될듯합니다. 저염식은 치료가아닙니다 나트륨섭취는 유지\n이전국시 Na<120 or 혼수등, 3% NaCl로 급속교정후 120이상부터 하루에 6~8mEq/L 까지 천천히 올립니다. + loop이뇨제 (필요시)\nADH길항제 (~vaptan)은 단기로 중증심할때 쓸수있습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-38",
+ "answer_raw": "5",
+ "stem_clean": "원본족보 : 48세 2주 전 NSCLC 진단 받은 여자 현재 Na 121\n\n유사족보문항\n57세 남자가 기면상태로 내원하였다. 4개월 전 폐의 소세포암 진단 받은 환자로, 피부 긴장도는 정상, 부종은 없었다. 검사상 BP 120/78 체크 되었으며, Na 115, UA 4.2, S. osm 240, Urine Na 62였다. 무슨 합병증인가?\n[2011 전문의]",
+ "options_clean": [
+  "renal metastasis",
+  "pancoast syndrome",
+  "tumor lysis syndrome",
+  "Eaton-Lambert syndrome",
+  "SIADH"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['121', '2', '2011', '48', 'nsclc'] extra=[]"
+}

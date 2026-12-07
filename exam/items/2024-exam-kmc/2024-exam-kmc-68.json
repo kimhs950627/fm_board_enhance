@@ -1,0 +1,46 @@
+{
+ "src_page": 69,
+ "qnum": "68",
+ "stem": "50대남성이 최근들어 호흡곤란이 심해지는가 같다고 하며  왔다, 30년간 건설업을 했다고 하며 내원하여 시행한 BAL은 사진과 같다.\n\n진단은?",
+ "options": [
+  "Asbestosis",
+  "폐암",
+  "Silicosis",
+  "탄광부 진폐증 CWP",
+  "HyperSensitivity Pneumonitis"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n3] 해설 By KMC :\n30년간 건설업을 했네요 석면(Asbestos) 노출위험이 있습니다\nBAL 시행상 Asbestos가 확인이 되는군요 (사진은 구글에서 찾음)\n건설업, 조선소, 단열재 작업자 등으로 주어지며 서서히 진행하는 호흡곤란과, 수포음(건조한) 동반하는케이스로 줍니다.\n4] 오답선지 해설 By KMC :\n2. 폐암 : 물론 가능성 높습니다 근데 석면소체 주변 일단 석면폐증부터 골라야죠\n3. Silicosis : \"채석장, 유리공장, 광산노동자\"로 줍니다.\n4. 탄광부 진폐증 CWP : 석탄가루노출로 대규모 섬유화를 줍니다\n5 HyperSensitivity Pneumonitis : BAL에서 림프구증가를 줬때 고르시면됩니다.\n5] 채팅방 복기내용\n30년간 건설업,BAL : asbestos body (사진) -건설업 남성. 석면소체 보임. 석면폐증\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "현미경 사진 4장 - 폐 조직 검체에서 갈색 막대 모양의 섬유질 구조물이 관찰됨"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-68",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2024-exam-kmc/p0069-1.webp"
+ ],
+ "stem_raw": "50대남성이 최근들어 호흡곤란이 심해지는가 같다고 하며  왔다, 30년간 건설업을 했다고 하며 내원하여 시행한 BAL은 사진과 같다.\n\n진단은?",
+ "stem_clean": "50대 남성이 최근 들어 호흡곤란이 심해지는 것 같다고 하며 왔다. 30년간 건설업을 했다고 하며 내원하여 시행한 BAL은 사진과 같다. 진단은?",
+ "options_raw": [
+  "Asbestosis",
+  "폐암",
+  "Silicosis",
+  "탄광부 진폐증 CWP",
+  "HyperSensitivity Pneumonitis"
+ ],
+ "options_clean": [
+  "Asbestosis",
+  "폐암",
+  "Silicosis",
+  "탄광부 진폐증(CWP)",
+  "Hypersensitivity Pneumonitis"
+ ],
+ "rewrite": "ok"
+}

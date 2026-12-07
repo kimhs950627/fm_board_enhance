@@ -1,0 +1,25 @@
+{
+ "src_page": 45,
+ "qnum": "53",
+ "stem": "외측대퇴표피신경포착 짤기 문제",
+ "options": [],
+ "answer": "외측대퇴표피신경포착",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-53",
+ "answer_raw": "외측대퇴표피신경포착",
+ "stem_raw": "외측대퇴표피신경포착 짤기 문제",
+ "stem_clean": "외측대퇴표피신경 포착 문제",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

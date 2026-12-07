@@ -1,0 +1,25 @@
+{
+ "src_page": 50,
+ "qnum": null,
+ "stem": "최근 5년간 폐렴 많이 앓은 여성. 객혈 필요 검사는?",
+ "options": [],
+ "answer": "흉부 CT",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-hd9270a6c",
+ "answer_raw": "흉부 CT",
+ "stem_raw": "최근 5년간 폐렴 많이 앓은 여성. 객혈 필요 검사는?",
+ "stem_clean": "최근 5년간 폐렴을 많이 앓은 여성에서 객혈이 있을 때 필요한 검사는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

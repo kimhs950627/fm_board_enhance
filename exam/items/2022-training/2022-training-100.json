@@ -1,0 +1,41 @@
+{
+ "src_page": 112,
+ "qnum": "100",
+ "stem": "43세 여자가 1주일 전부터 열이 나고 기침과 가래가 있다며 왔다. 혈압 130/86 mmHg, 맥박 90회/분, 호흡 24회분, 체온 38.5도 이다. 오른쪽 폐 아래 부위에서 수포음이 들린다. 혈액검사 결과는 다음과 같다. 가슴 X-선 <사진> 이다. 치료제는?\nWBC 12,000/mm3\nC-reactive protein 56 mg/L,\nprocalcitonin 1.7 ng/mL",
+ "options": [
+  "cefuroxime",
+  "tetracycline",
+  "erythromycin",
+  "piperacillin/tazobactam",
+  "amoxacillin & azithromycin"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "[호흡기내과]\n폐렴 pneumonia\n- 폐실질의 염증 - 대엽성, 기관지, 간질성 / 지역사회획득, 병원내 (72hr)\n- 폐렴구균 (S. pneumoniae) 이 절반, 우리나라 결핵 감별 / 40세 이전은 '비정형 폐렴'\n- sx. : 기침, 열, 객담, 흉막성 흉통, 호흡곤란\n- 입원 기준 - CURB-65 - Confusion, blood Urea > 19, RR > 30, BP < 90/60,",
+ "explanation_source": "원문",
+ "images_hint": [
+  "가슴 X-선 <사진>"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-100",
+ "stem_clean": "43세 여자가 1주일 전부터 열이 나고 기침과 가래가 있다며 왔다. 혈압 130/86 mmHg, 맥박 90회/분, 호흡 24회분, 체온 38.5도 이다. 오른쪽 폐 아래 부위에서 수포음이 들린다. 혈액검사 결과는 다음과 같다. 가슴 X-선 <사진> 이다. 치료제는?\nWBC 12,000/mm3\nC-reactive protein 56 mg/L,\nprocalcitonin 1.7 ng/mL",
+ "options_clean": [
+  "cefuroxime",
+  "tetracycline",
+  "erythromycin",
+  "piperacillin/tazobactam",
+  "amoxacillin & azithromycin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1.7', '12000', '56', 'amoxacillin', 'c-reactive'] extra=['amoxicillin']",
+ "images": [
+  "exam/images/2022-training/p0112-page.webp"
+ ],
+ "answer_raw": "5"
+}

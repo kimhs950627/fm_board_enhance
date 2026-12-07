@@ -1,0 +1,34 @@
+{
+ "src_page": 13,
+ "qnum": null,
+ "stem": "56, RR 28, 36.9'C. 경정맥 확장, 양하지 오목부종(2+) 소견 있었고 양폐하부에 수포음 청진되었다. S1, S2, S3 심잡음 들리고, EKG상 Lateral lead/inferior lead에 ST elevation 소견. T-pa, heparin, morphine 투여 후 산소 4L 주고 산소포화도 91% 유지 중. 치료는?",
+ "options": [
+  "nitopruside",
+  "metoprolol",
+  "furocemide",
+  "normal saline"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-hf793326c",
+ "answer_raw": "4?",
+ "stem_clean": "56, RR 28, 36.9'C. 경정맥 확장, 양하지 오목부종(2+) 소견 있었고 양폐하부에 수포음 청진되었다. S1, S2, S3 심잡음 들리고, EKG상 Lateral lead/inferior lead에 ST elevation 소견. T-pa, heparin, morphine 투여 후 산소 4L 주고 산소포화도 91% 유지 중. 치료는?",
+ "options_clean": [
+  "nitopruside",
+  "metoprolol",
+  "furocemide",
+  "normal saline"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['furocemide', 'nitopruside'] extra=['furosemide', 'nitroprusside']"
+}

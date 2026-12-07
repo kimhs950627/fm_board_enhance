@@ -1,0 +1,37 @@
+{
+ "src_page": 11,
+ "qnum": "46",
+ "stem": "NTG 투여 후 혈압 떨어진 환자",
+ "options": [
+  "다리거상",
+  "Normal saline",
+  "노르핀",
+  "아트로핀"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-46",
+ "stem_raw": "NTG 투여 후 혈압 떨어진 환자",
+ "stem_clean": "NTG 투여 후 혈압이 떨어진 환자",
+ "options_raw": [
+  "다리거상",
+  "Normal saline",
+  "노르핀",
+  "아트로핀"
+ ],
+ "options_clean": [
+  "다리 거상",
+  "Normal saline",
+  "노르핀",
+  "아트로핀"
+ ],
+ "rewrite": "ok"
+}

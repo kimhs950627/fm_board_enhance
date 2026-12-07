@@ -1,0 +1,24 @@
+{
+ "src_page": 47,
+ "qnum": "123",
+ "stem": "진주종 환자 안면 신경 문제 치료는? 유양돌기절제술",
+ "options": [],
+ "answer": "유양돌기절제술",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-123",
+ "answer_raw": "유양돌기절제술",
+ "stem_clean": "진주종 환자 안면 신경 문제 치료는? 유양돌기절제술",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "option_count"
+}

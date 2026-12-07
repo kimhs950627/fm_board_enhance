@@ -1,0 +1,25 @@
+{
+ "src_page": 1,
+ "qnum": "3",
+ "stem": "치매인 할아버지 폭력적인 행동",
+ "options": [],
+ "answer": "리스페리돈",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-3",
+ "answer_raw": "리스페리돈",
+ "stem_raw": "치매인 할아버지 폭력적인 행동",
+ "stem_clean": "치매인 할아버지의 폭력적인 행동",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

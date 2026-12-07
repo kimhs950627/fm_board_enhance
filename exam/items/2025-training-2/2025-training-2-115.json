@@ -1,0 +1,42 @@
+{
+ "src_page": 183,
+ "qnum": "115",
+ "stem": "34세 여자가 어지럼다며 왔다. 평소 어지럼다던가 오늘 갑자기 더 어지럽다고 한다. 2주 전 하지방사 생리량이 시작되 3일 앞서부터 생리는 3일 동안 대량으로 하루에 5~6회 갈색이 갈 때도 있다. 생리하는 동안 배뇨 증상이 심하다. 생리할 때 평정하는데 나가오기도 한다. 혈압 142/69 mmHg, 맥박 96회/분, 호흡 14회/분, 체온 36.6℃이다. 말초검사 결과는 다음과 같다. 자궁 초음파 <사진>이다. 치료는?\n\nHb 7.4 g/dL, Hct 19.2%,\nWBC 3,300/mm³, platelet 266,000/mm³,\nMCV 57.2 fL, MCH 16.1 pg/cell,\nMCHC 28.1 g/dL, RDW 21.2%,\nreticulocyte 1.7%,\niron 15 ㎍/dL, TIBC 517 ㎍/dL,\nferritin 2.2 ng/mL (정상치, 13-150),\nFBS 100 mg/dL, BUN/Cr 7.6/0.65 mg/dL,\nAST/ALT 16/9 U/L,\nESR 18 mm/hr, hs-CRP 0.38 mg/dL (정상치, <1.0)",
+ "options": [
+  "간경변",
+  "간혈관종",
+  "간세포암",
+  "전이성간암",
+  "간의피각스테마타"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "자궁 초음파 사진 (UT Long)",
+  "간 초음파 사진. 간 우엽에 경계가 불분명한 저에코성 병변이 있고, 두 개의 점선 측정 표시가 있다."
+ ],
+ "flags": [
+  "split",
+  "options_mismatch"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-115",
+ "images": [
+  "exam/images/2025-training-2/p0183-page.webp"
+ ],
+ "stem_clean": "34세 여자가 어지럼다며 왔다. 평소 어지럼다던가 오늘 갑자기 더 어지럽다고 한다. 2주 전 하지방사 생리량이 시작되 3일 앞서부터 생리는 3일 동안 대량으로 하루에 5~6회 갈색이 갈 때도 있다. 생리하는 동안 배뇨 증상이 심하다. 생리할 때 평정하는데 나가오기도 한다. 혈압 142/69 mmHg, 맥박 96회/분, 호흡 14회/분, 체온 36.6℃이다. 말초검사 결과는 다음과 같다. 자궁 초음파 <사진>이다. 치료는?\n\nHb 7.4 g/dL, Hct 19.2%,\nWBC 3,300/mm³, platelet 266,000/mm³,\nMCV 57.2 fL, MCH 16.1 pg/cell,\nMCHC 28.1 g/dL, RDW 21.2%,\nreticulocyte 1.7%,\niron 15 ㎍/dL, TIBC 517 ㎍/dL,\nferritin 2.2 ng/mL (정상치, 13-150),\nFBS 100 mg/dL, BUN/Cr 7.6/0.65 mg/dL,\nAST/ALT 16/9 U/L,\nESR 18 mm/hr, hs-CRP 0.38 mg/dL (정상치, <1.0)",
+ "options_clean": [
+  "간경변",
+  "간혈관종",
+  "간세포암",
+  "전이성간암",
+  "간의피각스테마타"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.38', '0.65', '1.0', '1.7', '100'] extra=[]"
+}

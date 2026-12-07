@@ -1,0 +1,36 @@
+{
+ "src_page": 10,
+ "qnum": "96",
+ "stem": "지루성 피부염 문제였습니다. 이마, 눈썹, 코주변 노랗고 인설. 얼굴에 바를 수 있는 것",
+ "options": [
+  "nystatin",
+  "hydrocortisone"
+ ],
+ "answer": "hydrocortisone",
+ "answer_source": "원문 추정",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "incomplete_options",
+  "options_incomplete",
+  "uncertain_answer"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-96",
+ "answer_raw": "hydrocortisone",
+ "stem_raw": "지루성 피부염 문제였습니다. 이마, 눈썹, 코주변 노랗고 인설. 얼굴에 바를 수 있는 것",
+ "stem_clean": "이마, 눈썹, 코 주변에 노란 인설이 관찰되는 지루성 피부염 환자에서 얼굴에 바를 수 있는 약제는?",
+ "options_raw": [
+  "nystatin",
+  "hydrocortisone"
+ ],
+ "options_clean": [
+  "nystatin",
+  "hydrocortisone"
+ ],
+ "rewrite": "ok"
+}

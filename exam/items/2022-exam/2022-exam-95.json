@@ -1,0 +1,35 @@
+{
+ "src_page": 20,
+ "qnum": "95",
+ "stem": "brain ct 사진주고 진단명",
+ "options": [
+  "경막바깥출혈?",
+  "경막하출혈"
+ ],
+ "answer": "SDH",
+ "answer_source": "원문",
+ "explanation": "저도 95번이었는데 1교시 히스토리는 60세 남자 치매 약물 복용중이었고 1년에 3번 넘어진 적 있었다",
+ "explanation_source": "원문",
+ "images_hint": [
+  "brain ct 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-95",
+ "answer_raw": "SDH",
+ "stem_clean": "brain ct 사진주고 진단명",
+ "options_clean": [
+  "경막바깥출혈?",
+  "경막하출혈"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['brain'] extra=[]",
+ "images": [
+  "exam/images/2022-exam/p0020-page.webp"
+ ]
+}

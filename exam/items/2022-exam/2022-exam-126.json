@@ -1,0 +1,25 @@
+{
+ "src_page": 6,
+ "qnum": "126",
+ "stem": "고혈압있고, 엄마랑 오빠 같은 병이라 하고 CT에 낭종 엄청보임",
+ "options": [],
+ "answer": "다낭신",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-126",
+ "answer_raw": "다낭신",
+ "stem_raw": "고혈압있고, 엄마랑 오빠 같은 병이라 하고 CT에 낭종 엄청보임",
+ "stem_clean": "고혈압이 있고, 어머니와 오빠가 같은 병을 앓고 있으며, CT에서 낭종이 많이 관찰되는 환자이다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

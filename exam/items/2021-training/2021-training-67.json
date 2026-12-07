@@ -1,0 +1,48 @@
+{
+ "src_page": 85,
+ "qnum": "67",
+ "stem": "54세 남자가 어제부터 생긴 발열, 오한, 빈뇨, 회음부 통증으로 왔다. 체온은 39도 이다. 혈액검사에서 WBC 16,000/mm3, CRP 9 mg/dL, 소변검사에서 WBC many/HPF, RBC 40/HPF 이다. 치료는?",
+ "options": [
+  "penicillin 2주",
+  "clindamycin 2주",
+  "ciprofloxacin 2주",
+  "cefuroxime 6주",
+  "levofloxacin 6주"
+ ],
+ "answer": "5",
+ "answer_source": "원문 답",
+ "explanation": "[비뇨의학과]\n급성 전립선염 acute prostatitis\n- sx. : 고열, 오한, 하부요통, 빈뇨 등 소변 증상\n- dx. : 그냥 요배양- 마사지X\n- tx. : fluoroquinolone (levofloxacin), azithromycin, doxycycline / 중등도 박테림, po ciprofloxacin 6주\n**가가이 6주임\n전뇨 있으면 알파차단제",
+ "explanation_source": "원문",
+ "images_hint": [
+  "활력징후 모니터 화면"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-67",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2021-training/p0085-page.webp"
+ ],
+ "stem_raw": "54세 남자가 어제부터 생긴 발열, 오한, 빈뇨, 회음부 통증으로 왔다. 체온은 39도 이다. 혈액검사에서 WBC 16,000/mm3, CRP 9 mg/dL, 소변검사에서 WBC many/HPF, RBC 40/HPF 이다. 치료는?",
+ "stem_clean": "54세 남자가 어제부터 생긴 발열, 오한, 빈뇨, 회음부 통증으로 왔다. 체온은 39도이다. 혈액검사에서 WBC 16,000/mm3, CRP 9 mg/dL, 소변검사에서 WBC many/HPF, RBC 40/HPF이다. 치료는?",
+ "options_raw": [
+  "penicillin 2주",
+  "clindamycin 2주",
+  "ciprofloxacin 2주",
+  "cefuroxime 6주",
+  "levofloxacin 6주"
+ ],
+ "options_clean": [
+  "penicillin 2주",
+  "clindamycin 2주",
+  "ciprofloxacin 2주",
+  "cefuroxime 6주",
+  "levofloxacin 6주"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,42 @@
+{
+ "src_page": 29,
+ "qnum": null,
+ "stem": "환자가 턱인가 입인가 만지고있는사진 (술폭)",
+ "options": [
+  "홍미롭다",
+  "불안하다",
+  "동의하지않는다"
+ ],
+ "answer": "3",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "환자가 턱인가 입인가 만지고있는 사진 (술폭)"
+ ],
+ "flags": [
+  "no_qnum"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-hb0b839da",
+ "answer_raw": "3",
+ "stem_raw": "환자가 턱인가 입인가 만지고있는사진 (술폭)",
+ "stem_clean": "환자가 턱인지 입인지 만지고 있는 사진 (술폭)",
+ "options_raw": [
+  "홍미롭다",
+  "불안하다",
+  "동의하지않는다"
+ ],
+ "options_clean": [
+  "흥미롭다",
+  "불안하다",
+  "동의하지 않는다"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2021-exam/p0029-page.webp"
+ ]
+}

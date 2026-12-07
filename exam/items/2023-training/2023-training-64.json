@@ -1,0 +1,36 @@
+{
+ "src_page": 57,
+ "qnum": "64",
+ "stem": "67세 남자가 어제부터 소변량이 줄고 다리가 부어서 왔다. 5년 전부터 고혈압으로 ramipril을 복용 중이며, 3개월 전부터 무릎 통증으로 ibuprofen을 복용하고 있다. 검사 결과는 다음과 같다. 조치는?\n혈액: 혈색소 9.1 g/dL, 백혈구 13,500/mm3, 호산구 15%\n혈액요소질소/크레아티닌 31/2.5 mg/dL, 칼륨 5.5 meq/L\n소변: 단백 (+), 백혈구 10∼29/HPF, 세균 (-), 단백질/크레아티닌 비 920 mg/g",
+ "options": [
+  "ramipril 중단",
+  "ibuprofen 중단",
+  "furosemide 투여",
+  "cipro[oxacin 투여",
+  "erythropoietin 투여"
+ ],
+ "answer": "나",
+ "answer_source": "가답안",
+ "explanation": "선지에 제시된 환자는 소변량 감소와 다리 부종을 경험하고 있으며, 혈액검사 결과 높은 혈액요소질소(BUN)/크레아티닌 비율과 고칼륨혈증을 보이고 있습니다. 또한 소변 검사에서는 단백뇨가 확인되었습니다. 이는 신기능 장애를 의심해볼수 있는 소견이며, NSAIDs ibuprofen은 신기능에 부정적인 영향을 줄 수 있습니다. (eGFR 30ml/min 미만에서 NSAIDs 사용은 권고되지 않습니다) 또한 고혈압 치료제인 ramipril은 혈압을 조절하는데 사용되지만, 일부 환자에서는 신장 기능을 악화시킬 수도 있습니다.\n㉮ Ramipril 중단: ACE 억제제로, 신장 기능에 영향을 줄 수 있으므로, 신장 기능 저하가 의심되는 환자",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-64",
+ "answer_raw": "나",
+ "stem_clean": "67세 남자가 어제부터 소변량이 줄고 다리가 부어서 왔다. 5년 전부터 고혈압으로 ramipril을 복용 중이며, 3개월 전부터 무릎 통증으로 ibuprofen을 복용하고 있다. 검사 결과는 다음과 같다. 조치는?\n혈액: 혈색소 9.1 g/dL, 백혈구 13,500/mm3, 호산구 15%\n혈액요소질소/크레아티닌 31/2.5 mg/dL, 칼륨 5.5 meq/L\n소변: 단백 (+), 백혈구 10∼29/HPF, 세균 (-), 단백질/크레아티닌 비 920 mg/g",
+ "options_clean": [
+  "ramipril 중단",
+  "ibuprofen 중단",
+  "furosemide 투여",
+  "cipro[oxacin 투여",
+  "erythropoietin 투여"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['10', '13500', '15', '2.5', '29'] extra=['ciprofloxacin']"
+}

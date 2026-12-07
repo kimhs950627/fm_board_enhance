@@ -1,0 +1,9 @@
+{
+ "id": "2025-training-2-22",
+ "division": "신경과",
+ "topic": "뇌졸중",
+ "subtopic": "뇌졸중",
+ "confidence": 0.75,
+ "reason": "2개월 진행성 어지럼, 뇌 MRI 제시 → 뇌졸중/허혈 평가",
+ "reclassified": true
+}

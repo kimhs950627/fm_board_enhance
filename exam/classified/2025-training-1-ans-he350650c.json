@@ -1,0 +1,9 @@
+{
+ "id": "2025-training-1-ans-he350650c",
+ "division": "신경과",
+ "topic": "두통",
+ "subtopic": "두통",
+ "confidence": 0.7,
+ "reason": "두통 환자에서 뇌 MRI로 종양 감별",
+ "reclassified": true
+}

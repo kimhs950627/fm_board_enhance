@@ -1,0 +1,8 @@
+{
+ "id": "2023-exam-79",
+ "division": "심혈관",
+ "topic": "STEMI (ST분절 상승 심근경색)",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "흉통+심근표지자 상승+EKG ST상승"
+}

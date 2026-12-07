@@ -1,0 +1,41 @@
+{
+ "src_page": 51,
+ "qnum": "94",
+ "stem": "59세 여환이 3일 전 발생한 발등 통증으로 내원하였다. 3년 전부터 당뇨약 복용 중이었다. 최근 외상력 없었고 발가락 사이 무좀 병력 있었다.\n\n빈맥 및 발열 있었고 이학적 검사 상 발등에 열감 및 압통 있었다. 적절한 치료 약제는?\n\nLab> WBC CRP 증가. urine lab clear",
+ "options": [
+  "Cefazolin",
+  "Cefotaxime",
+  "Gentamicine",
+  "Vancomycin",
+  "Famciclovir"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-94",
+ "answer_raw": "1",
+ "stem_raw": "59세 여환이 3일 전 발생한 발등 통증으로 내원하였다. 3년 전부터 당뇨약 복용 중이었다. 최근 외상력 없었고 발가락 사이 무좀 병력 있었다.\n\n빈맥 및 발열 있었고 이학적 검사 상 발등에 열감 및 압통 있었다. 적절한 치료 약제는?\n\nLab> WBC CRP 증가. urine lab clear",
+ "stem_clean": "59세 여환이 3일 전 발생한 발등 통증으로 내원하였다. 3년 전부터 당뇨약을 복용 중이었다. 최근 외상력은 없었고 발가락 사이 무좀 병력이 있었다. 빈맥 및 발열이 있었고, 이학적 검사상 발등에 열감 및 압통이 있었다. 적절한 치료 약제는? (Lab: WBC, CRP 증가. urine lab clear)",
+ "options_raw": [
+  "Cefazolin",
+  "Cefotaxime",
+  "Gentamicine",
+  "Vancomycin",
+  "Famciclovir"
+ ],
+ "options_clean": [
+  "Cefazolin",
+  "Cefotaxime",
+  "Gentamicine",
+  "Vancomycin",
+  "Famciclovir"
+ ],
+ "rewrite": "ok"
+}

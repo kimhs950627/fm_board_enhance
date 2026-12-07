@@ -1,0 +1,39 @@
+{
+ "src_page": 28,
+ "qnum": "25",
+ "stem": "65세 남자가 복통으로 왔다. 2일 전 오른쪽 배가 숨을 못 쉴 정도로 아파 응급실에서\n진통제 주사를 맞고 증상이 호전되었다. 혈액검사는 다음과 같다. 복부 초음파 <사진\n> 이다. 조치는?\nWBC 15,900/mm3, Hb 13 g/dL, platelet 150,000/mm3\nAst/ALT/ALP/GGT 27/25/193/30 U/L\ntotal/direct bilirubin 0.82/0.27 mg/dL",
+ "options": [
+  "ERCP 시행",
+  "UDCA 투여",
+  "항생제 투여",
+  "복강경 담낭절제술",
+  "6개월 후 초음파 검사"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "[소화기내과 / 외과]\n급성 담낭염 (Acute cholecystitis) : 담석 (GB stone) - RUQ pain, N/V, bilirubin 증가, 오한, 발열\nUS 상에서 shadowing 확인됨, 체위에 따라 이동\n치료 : 무증상이면 경과 관찰, 증상/과거합병증, 3cm 이상, porcelain, wall thickening, APBDU 이면 수술\n약물 치료는 거의 안하긴 함 - UDCA\n=> 통증 심하게 있었고 벽도 두껍고, 수술",
+ "explanation_source": "원문",
+ "images_hint": [
+  "복부 초음파 사진"
+ ],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-25",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2020-training/p0028-page.webp"
+ ],
+ "stem_clean": "65세 남자가 복통으로 왔다. 2일 전 오른쪽 배가 숨을 못 쉴 정도로 아파 응급실에서\n진통제 주사를 맞고 증상이 호전되었다. 혈액검사는 다음과 같다. 복부 초음파 <사진\n> 이다. 조치는?\nWBC 15,900/mm3, Hb 13 g/dL, platelet 150,000/mm3\nAst/ALT/ALP/GGT 27/25/193/30 U/L\ntotal/direct bilirubin 0.82/0.27 mg/dL",
+ "options_clean": [
+  "ERCP 시행",
+  "UDCA 투여",
+  "항생제 투여",
+  "복강경 담낭절제술",
+  "6개월 후 초음파 검사"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.27', '0.82', '13', '150000', '15900'] extra=[]"
+}

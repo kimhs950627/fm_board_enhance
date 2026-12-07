@@ -1,0 +1,28 @@
+{
+ "src_page": 50,
+ "qnum": "107",
+ "stem": "58세 여자가 6개월 전부터 발생한 관절통으로 내원하였다. 특이병력 없다. 조조강직 있고 오른손 1-3수지 중수수지관절과 근위지절관절. 왼손 3-5 중수수지관절에 종창과 압통이 있다.\n\nWBC 12357, Ptn/Alb 8.4/4.3, ESR 61, CRP 10.6, BUN/Cr 8.6/0.8\n\nRF, Anti CCP Ab 약간 증가, Anti nuclear Ab(-) Anti RNP Ab(-)\n\n알맞은 치료는?",
+ "options": [
+  "MTX"
+ ],
+ "answer": "마",
+ "answer_source": "정답",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-107",
+ "answer_raw": "마",
+ "stem_clean": "58세 여자가 6개월 전부터 발생한 관절통으로 내원하였다. 특이병력 없다. 조조강직 있고 오른손 1-3수지 중수수지관절과 근위지절관절. 왼손 3-5 중수수지관절에 종창과 압통이 있다.\n\nWBC 12357, Ptn/Alb 8.4/4.3, ESR 61, CRP 10.6, BUN/Cr 8.6/0.8\n\nRF, Anti CCP Ab 약간 증가, Anti nuclear Ab(-) Anti RNP Ab(-)\n\n알맞은 치료는?",
+ "options_clean": [
+  "MTX"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.8', 'anti', 'ccp', 'nuclear', 'rnp'] extra=['0.8.', 'anti-ccp', 'anti-nuclear', 'anti-rnp']"
+}

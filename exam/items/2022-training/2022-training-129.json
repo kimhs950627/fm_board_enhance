@@ -1,0 +1,34 @@
+{
+ "src_page": 147,
+ "qnum": "129",
+ "stem": "53세 여자가 3개월 전부터 지속된 양쪽 어깨와 엉덩이 통증으로 왔다. 야간에 미열이 있고, 최근 체중이 3kg 감소했다. 계단 오르기가 점점 더 힘들어졌고, tramadol 복용 중에도 통증이 지속된다. 어깨와 엉덩 관절 X-선 검사에서 이상 소견은 없다. 다음은 혈액검사 결과이다. 치료제는?\nWBC 7,910/mm3 (neutrophil 56.2%), ESR 111 mm/h (참고치 0-20)\nRheumatoid factor (-), Anti-CCP Ab (-), HLA-B27 (-)",
+ "options": [
+  "ibuprofen",
+  "sulfasalazine",
+  "methotrexate",
+  "prednisolone",
+  "colchicine"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "[류마티스내과 / 정형외과]\n류마티스성 다발근통 Polymyalgia rheumatica, PMR\n- 목, 어깨, 고관절 통증 - Temporal arteritis\n- dx. : ESR, CRP 증가\n- tx. : Prednisone - NSAIDs 는 효과 없다\n=> PMR - steroid",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-129",
+ "answer_raw": "4",
+ "stem_clean": "53세 여자가 3개월 전부터 지속된 양쪽 어깨와 엉덩이 통증으로 왔다. 야간에 미열이 있고, 최근 체중이 3kg 감소했다. 계단 오르기가 점점 더 힘들어졌고, tramadol 복용 중에도 통증이 지속된다. 어깨와 엉덩 관절 X-선 검사에서 이상 소견은 없다. 다음은 혈액검사 결과이다. 치료제는?\nWBC 7,910/mm3 (neutrophil 56.2%), ESR 111 mm/h (참고치 0-20)\nRheumatoid factor (-), Anti-CCP Ab (-), HLA-B27 (-)",
+ "options_clean": [
+  "ibuprofen",
+  "sulfasalazine",
+  "methotrexate",
+  "prednisolone",
+  "colchicine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0', '111', '20', '56.2', '7910'] extra=[]"
+}

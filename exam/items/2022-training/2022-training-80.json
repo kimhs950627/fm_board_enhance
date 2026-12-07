@@ -1,0 +1,36 @@
+{
+ "src_page": 92,
+ "qnum": "80",
+ "stem": "56세 남자가 의식 변화가 있어 왔다. 4일 전부터 발열과 복부 불편감이 있었으며, B형 간염과 간경화로 furosemide, spironolactone 과 lactulose 를 복용하고 있었다. 신체검사에서 혈압 100/70 mmHg, 맥박 104회/분, 호흡 20회/분, 체온 38.0도 이고, 시간과 장소에 대한 지남력은 없고 공격적이며 공막이 노랗게 보였다. 복부는 팽만되어 있고, 이동탁음과 액체파동이 있었다. 퍼덕떨림 (ﬂapping tremor)은 있었으나 목 경축과 눈부심은 없었다. 조치는?",
+ "options": [
+  "척수천자",
+  "복수천자",
+  "혈액 배양검사",
+  "동맥혈가스분석",
+  "두부 컴퓨터단층촬영"
+ ],
+ "answer": "2",
+ "answer_source": "정답",
+ "explanation": "[소화기내과]\n자발세균복막염 SBP\n- 복수 호중구 250 이상, E.coli, K.pneumoni, Pneumococci\n- tx. : empi 3rd cefotaxime, 미만이더라도 의심되면 한다\n- 예방 : norVoxacin, ciproVoxacin\nSBP 예방적 항생제 : norVoxacin 400mg daily or ciproVoxacin 750mg weekly\n=> SBP 를 물어보는 것이라 생각해서 복수천자 (열나면 혈액 배양검사도 당연히 해야겠지만...)",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "options_before_stem"
+ ],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-80",
+ "answer_raw": "2",
+ "stem_clean": "56세 남자가 의식 변화가 있어 왔다. 4일 전부터 발열과 복부 불편감이 있었으며, B형 간염과 간경화로 furosemide, spironolactone 과 lactulose 를 복용하고 있었다. 신체검사에서 혈압 100/70 mmHg, 맥박 104회/분, 호흡 20회/분, 체온 38.0도 이고, 시간과 장소에 대한 지남력은 없고 공격적이며 공막이 노랗게 보였다. 복부는 팽만되어 있고, 이동탁음과 액체파동이 있었다. 퍼덕떨림 (ﬂapping tremor)은 있었으나 목 경축과 눈부심은 없었다. 조치는?",
+ "options_clean": [
+  "척수천자",
+  "복수천자",
+  "혈액 배양검사",
+  "동맥혈가스분석",
+  "두부 컴퓨터단층촬영"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['lactulose', 'spironolactone'] extra=['flapping']"
+}

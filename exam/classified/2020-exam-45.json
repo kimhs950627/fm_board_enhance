@@ -1,0 +1,8 @@
+{
+ "id": "2020-exam-45",
+ "division": "심혈관",
+ "topic": "허혈성 심질환",
+ "subtopic": "NSTEMI (비-ST분절 상승 심근경색)",
+ "confidence": 0.9,
+ "reason": "troponin 상승 + ST depression - NSTEMI"
+}

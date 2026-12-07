@@ -1,0 +1,25 @@
+{
+ "src_page": 6,
+ "qnum": "136",
+ "stem": "상행결장에 게실 있는 사람",
+ "options": [],
+ "answer": "고섬유식이",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-136",
+ "answer_raw": "고섬유식이",
+ "stem_raw": "상행결장에 게실 있는 사람",
+ "stem_clean": "상행결장에 게실이 있는 사람",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

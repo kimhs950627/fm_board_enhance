@@ -1,0 +1,43 @@
+{
+ "src_page": 73,
+ "qnum": null,
+ "stem": "51세 여자가 허리와 엉덩이가 아파서 왔다. 요통은 6개월 전부터 시작되었으며, 엉덩이로 뻗치면서 아프다고 한다. 자주 피로하며, 자고나도 개운하지 않고, 집중력도 떨어졌다. 운동 후에는 팔과 어깨 부위에 근육통도 생긴다. 혈압 130/80 mmHg, 맥박 82회/분, 호흡 20회/분, 체온은 36.9°C이다. 관절 부기는 없으나, 엉덩이의 상외측과 무릎안쪽에 압통이 있다. 근력은 정상이다. 혈액검사 결과는 다음과 같다. 진단은? Hb 12.5 g/dL, WBC 5,820/mm³ (Neutro 64.0%), platelet 205,000/mm³, FBS 72 mg/dL, HbA1c 4.9%, BUN/Cr 13.0/0.6 mg/dL, Na⁺/K⁺/Cl⁻ 140/4.1/104 mEq/L, AST/ALT/GGT 12/19/23 U/L, ALP 90 U/L, total/direct bilirubin 1.0/0.2 mg/dL, T-C/TG/HDL-C/LDL-C 240/52/86/138 mg/dL, ESR 12 mm/hr, CRP 1.7 mg/L (참고치, <10)",
+ "options": [
+  "납다리신경병증",
+  "섬유근통",
+  "요추간판탈출",
+  "척추전방전위증",
+  "류마티스척추염"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-h86c32c25",
+ "images": [
+  "exam/images/2025-training-1-ans/p0073-page.webp"
+ ],
+ "stem_raw": "51세 여자가 허리와 엉덩이가 아파서 왔다. 요통은 6개월 전부터 시작되었으며, 엉덩이로 뻗치면서 아프다고 한다. 자주 피로하며, 자고나도 개운하지 않고, 집중력도 떨어졌다. 운동 후에는 팔과 어깨 부위에 근육통도 생긴다. 혈압 130/80 mmHg, 맥박 82회/분, 호흡 20회/분, 체온은 36.9°C이다. 관절 부기는 없으나, 엉덩이의 상외측과 무릎안쪽에 압통이 있다. 근력은 정상이다. 혈액검사 결과는 다음과 같다. 진단은? Hb 12.5 g/dL, WBC 5,820/mm³ (Neutro 64.0%), platelet 205,000/mm³, FBS 72 mg/dL, HbA1c 4.9%, BUN/Cr 13.0/0.6 mg/dL, Na⁺/K⁺/Cl⁻ 140/4.1/104 mEq/L, AST/ALT/GGT 12/19/23 U/L, ALP 90 U/L, total/direct bilirubin 1.0/0.2 mg/dL, T-C/TG/HDL-C/LDL-C 240/52/86/138 mg/dL, ESR 12 mm/hr, CRP 1.7 mg/L (참고치, <10)",
+ "stem_clean": "51세 여자가 허리와 엉덩이가 아파서 왔다. 요통은 6개월 전부터 시작되었으며, 엉덩이로 뻗치면서 아프다고 한다. 자주 피로하며, 자고 나도 개운하지 않고, 집중력도 떨어졌다. 운동 후에는 팔과 어깨 부위에 근육통도 생긴다. 혈압 130/80 mmHg, 맥박 82회/분, 호흡 20회/분, 체온은 36.9°C이다. 관절 부기는 없으나, 엉덩이의 상외측과 무릎 안쪽에 압통이 있다. 근력은 정상이다. 혈액검사 결과는 다음과 같다. 진단은? Hb 12.5 g/dL, WBC 5,820/mm³ (Neutro 64.0%), platelet 205,000/mm³, FBS 72 mg/dL, HbA1c 4.9%, BUN/Cr 13.0/0.6 mg/dL, Na⁺/K⁺/Cl⁻ 140/4.1/104 mEq/L, AST/ALT/GGT 12/19/23 U/L, ALP 90 U/L, total/direct bilirubin 1.0/0.2 mg/dL, T-C/TG/HDL-C/LDL-C 240/52/86/138 mg/dL, ESR 12 mm/hr, CRP 1.7 mg/L (참고치, <10)",
+ "options_raw": [
+  "납다리신경병증",
+  "섬유근통",
+  "요추간판탈출",
+  "척추전방전위증",
+  "류마티스척추염"
+ ],
+ "options_clean": [
+  "납다리신경병증",
+  "섬유근통",
+  "요추간판탈출",
+  "척추전방전위증",
+  "류마티스척추염"
+ ],
+ "rewrite": "ok"
+}

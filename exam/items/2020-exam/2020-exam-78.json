@@ -1,0 +1,37 @@
+{
+ "src_page": 15,
+ "qnum": "78",
+ "stem": "50세 남자 178cm 80kg 요산 8.2(정상3-7) 고혈압과 고지혈증이 있어서 thiazide와 atovastatin치료 하고 있었다. 다음 중 옳은 것은? Thiazide를 losartan으로 바꾼다. (족보 문제였습니다)",
+ "options": [
+  "allopurinol 투여",
+  "colchicine 투여",
+  "febuxostat 투여",
+  "chlorothiaxide 를 Arb 교체",
+  "ator 를 중단(??확실치않음)"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-78",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2020-exam/p0015-1.webp"
+ ],
+ "stem_clean": "50세 남자 178cm 80kg 요산 8.2(정상3-7) 고혈압과 고지혈증이 있어서 thiazide와 atovastatin치료 하고 있었다. 다음 중 옳은 것은? Thiazide를 losartan으로 바꾼다. (족보 문제였습니다)",
+ "options_clean": [
+  "allopurinol 투여",
+  "colchicine 투여",
+  "febuxostat 투여",
+  "chlorothiaxide 를 Arb 교체",
+  "ator 를 중단(??확실치않음)"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['arb', 'ator', 'chlorothiaxide'] extra=[]"
+}

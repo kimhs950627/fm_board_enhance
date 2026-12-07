@@ -1,0 +1,34 @@
+{
+ "src_page": 15,
+ "qnum": "44",
+ "stem": "29세 10주 임산부 갑상선 초음파상 0.8cm결절이보였고 피막을 벗어나지 않았음 FNA상 유두암 확인됨 Vital sign atable Tsh 2.05 T3 67.6 Ft4 0.96 (t3 정상치보다약간하강말고 둘다 normal range 안) 앞으로 진행은?",
+ "options": [
+  "레보티록신",
+  "요오드 절제술",
+  "항갑상선제?",
+  "추적초음파"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-44",
+ "answer_raw": "5",
+ "stem_clean": "29세 10주 임산부 갑상선 초음파상 0.8cm결절이보였고 피막을 벗어나지 않았음 FNA상 유두암 확인됨 Vital sign atable Tsh 2.05 T3 67.6 Ft4 0.96 (t3 정상치보다약간하강말고 둘다 normal range 안) 앞으로 진행은?",
+ "options_clean": [
+  "레보티록신",
+  "요오드 절제술",
+  "항갑상선제?",
+  "추적초음파"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['atable', 'normal', 'range', 'sign'] extra=[]"
+}

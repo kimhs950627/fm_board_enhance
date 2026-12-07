@@ -1,0 +1,27 @@
+{
+ "src_page": 43,
+ "qnum": null,
+ "stem": "42/M 1주 전부터 며칠부위 감자기 통증. 속 길속한 곳에서 통증 발생하였고 등과 왼쪽 옆구리로 방사. 흡연 10갑년이나 10년전부터 금연. 술 주4회 2병씩 마심.",
+ "options": [],
+ "answer": "급성췌장염",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_options",
+  "no_question",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h0f8bc847",
+ "answer_raw": "급성췌장염",
+ "stem_raw": "42/M 1주 전부터 며칠부위 감자기 통증. 속 길속한 곳에서 통증 발생하였고 등과 왼쪽 옆구리로 방사. 흡연 10갑년이나 10년전부터 금연. 술 주4회 2병씩 마심.",
+ "stem_clean": "42세 남자가 1주 전부터 며칠 부위에 갑자기 통증이 발생하였다. 속이 깊숙한 곳에서 통증이 발생하였고 등과 왼쪽 옆구리로 방사되었다. 흡연력은 10갑년이나 10년 전부터 금연하였다. 술은 주 4회 2병씩 마신다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

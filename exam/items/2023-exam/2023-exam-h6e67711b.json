@@ -1,0 +1,25 @@
+{
+ "src_page": 51,
+ "qnum": null,
+ "stem": "고혈압 20대 남자 간헐적 두통 빈맥시 호흡곤란",
+ "options": [],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h6e67711b",
+ "answer_raw": "pheochromocytoma, 24hr catecholamine",
+ "stem_raw": "고혈압 20대 남자 간헐적 두통 빈맥시 호흡곤란",
+ "stem_clean": "20대 남자 고혈압 환자가 간헐적 두통과 빈맥 시 호흡곤란을 보인다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

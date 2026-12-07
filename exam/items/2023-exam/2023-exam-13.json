@@ -1,0 +1,41 @@
+{
+ "src_page": 3,
+ "qnum": "13",
+ "stem": "65세 남자 IDA 소견 => 다음 처치는? Hb 7-8? ferritin 10? MCV 60-70? 등등 장황하게 lab 소견 보기 순서랑 내용은 정확히 기억이 나진 않네요.",
+ "options": [
+  "다형홍반",
+  "동전습진",
+  "체부백선",
+  "장비색비강진",
+  "동심원형발진??"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": "중년남성 IDA 소견 -> 위장관 출혈 의심하에 위/대장내시경 시행 => 4번 대장내시경",
+ "explanation_source": "원문",
+ "images_hint": [
+  "피부사진"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-13",
+ "answer_raw": "4",
+ "stem_clean": "65세 남자 IDA 소견 => 다음 처치는? Hb 7-8? ferritin 10? MCV 60-70? 등등 장황하게 lab 소견 보기 순서랑 내용은 정확히 기억이 나진 않네요.",
+ "options_clean": [
+  "다형홍반",
+  "동전습진",
+  "체부백선",
+  "장미색비강진",
+  "동심원형발진"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['10', '60', '7', '70', '8'] extra=[]",
+ "images": [
+  "exam/images/2023-exam-sol/p0048-page.webp"
+ ]
+}

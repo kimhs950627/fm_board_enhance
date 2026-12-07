@@ -1,0 +1,24 @@
+{
+ "src_page": 4,
+ "qnum": "75",
+ "stem": "ACEi 쓰던 여자 임신함",
+ "options": [],
+ "answer": "CCB로 바꾸기",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-75",
+ "answer_raw": "CCB로 바꾸기",
+ "stem_clean": "ACEi 쓰던 여자 임신함",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['acei'] extra=[]"
+}

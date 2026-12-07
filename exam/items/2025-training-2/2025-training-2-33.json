@@ -1,0 +1,45 @@
+{
+ "src_page": 47,
+ "qnum": "33",
+ "stem": "55세 남자가 복통과 설사로 입원치료 중이다. 입원 2일째 신체검진을 통하여 좌측고, 3일째 균사이 자살을 제외하려면 해 병동에서 퇴원하거나 하였다. 30간-년 동안에야며, 음주 주 6회, 소주 2병씩 마시며, 고혈압과 당뇨병을 진단받고 약물 복용 중이다. 혈압 130/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 36.5°C이다. 우선적으로 투여할 약물은?",
+ "options": [
+  "rifampin",
+  "pyrazinamide",
+  "isoniazid",
+  "ethambutol",
+  "streptomycin"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "ocr"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-33",
+ "images": [
+  "exam/images/2025-training-2/p0047-1.webp"
+ ],
+ "stem_raw": "55세 남자가 복통과 설사로 입원치료 중이다. 입원 2일째 신체검진을 통하여 좌측고, 3일째 균사이 자살을 제외하려면 해 병동에서 퇴원하거나 하였다. 30간-년 동안에야며, 음주 주 6회, 소주 2병씩 마시며, 고혈압과 당뇨병을 진단받고 약물 복용 중이다. 혈압 130/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 36.5°C이다. 우선적으로 투여할 약물은?",
+ "stem_clean": "55세 남자가 복통과 설사로 입원치료 중이다. 입원 2일째 신체검진에서 좌측 고관절 압통이 있었고, 3일째 균혈증이 의심되었다. 30갑-년의 흡연력이 있으며, 음주는 주 6회, 소주 2병씩 마시고, 고혈압과 당뇨병을 진단받고 약물 복용 중이다. 혈압 130/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 36.5°C이다. 우선적으로 투여할 약물은?",
+ "options_raw": [
+  "rifampin",
+  "pyrazinamide",
+  "isoniazid",
+  "ethambutol",
+  "streptomycin"
+ ],
+ "options_clean": [
+  "rifampin",
+  "pyrazinamide",
+  "isoniazid",
+  "ethambutol",
+  "streptomycin"
+ ],
+ "rewrite": "ok"
+}

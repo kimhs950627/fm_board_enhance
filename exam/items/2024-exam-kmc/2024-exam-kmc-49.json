@@ -1,0 +1,39 @@
+{
+ "src_page": 50,
+ "qnum": "49",
+ "stem": "30세 여자 15분 전부터 흉통 있어 내원함. 두근거림, 숨가쁨, 식은땀 동반됨. 특이과거력이나 약복용력 없음. 이전에도 2차례 비슷한 증상 있었으나 20분 후에 증상 호전됨. v/s 130-80-110-18-36.8 심전도는 다음과 같다. (EKG=normal sinus tachycardia였습니다.) 조치는?",
+ "options": [
+  "Aspirin 경구",
+  "Fluoxetine 경구",
+  "Lorazepam 근육주사",
+  "Metoprolol 정맥주사",
+  "Adenosine 정맥주사"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 3\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n이전에도 증상이 2차례있었고 자연호전 되었습니다, 지속되는 Panic Disorder 갈네요\n이전 과거력 없고 현재 simple Tachy만 있으므로 Panic Attack으로 생각되어집니다.\nTx는 즉각적인 완화를 위해 BDZ IM 입니다. 따라서 3번\n\n4] 오답선지 해설 By KMC :\n1) Aspirin 경구 : ACS 예방에 쓰죠, 관련 없는 선지\n2) Fluoxetine 경구 : SSRI는 장기치료약물이지, 급성기치료약물이 아닙니다\n3) Lorazepam 근육주사 : BDZ IM이 급성불안, 공황증상완화에 효과적입니다\n4) Metoprolol 정맥주사 : BB입니다만 IV로 고혈압, 협심증 등에서 사용합니다, 그리고 PO BB보다도 IM BDZ가 더 빠릅니다.\n5) Adenosine 정맥주사 : PSVT도 없어서 관련없는 선지, PSVT 감별용으로 주면 안된다는의견이 있는데, 현재 증상이 지속되는(Palpitation) 상태인데 EKG가 NSR이므로 아닙니다.\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n답: 3) Lorazepam 근육주사\n공황장애 급성기치료, 2021년 전문의 기출, 보드리뷰책에서는 답fluoxetine으로 되어있습니다.\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "EKG: normal sinus tachycardia"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-49",
+ "answer_raw": "3",
+ "stem_clean": "30세 여자 15분 전부터 흉통 있어 내원함. 두근거림, 숨가쁨, 식은땀 동반됨. 특이과거력이나 약복용력 없음. 이전에도 2차례 비슷한 증상 있었으나 20분 후에 증상 호전됨. v/s 130-80-110-18-36.8 심전도는 다음과 같다. (EKG=normal sinus tachycardia였습니다.) 조치는?",
+ "options_clean": [
+  "Aspirin 경구",
+  "Fluoxetine 경구",
+  "Lorazepam 근육주사",
+  "Metoprolol 정맥주사",
+  "Adenosine 정맥주사"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['tachycardia']",
+ "images": [
+  "exam/images/2024-exam-kmc/p0050-page.webp"
+ ]
+}

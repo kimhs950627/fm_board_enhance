@@ -1,0 +1,39 @@
+{
+ "src_page": 6,
+ "qnum": "06",
+ "stem": "35세 여자가 2개월 전부터 폐결핵으로 isoniazid, ethambutol, rifampin, pyrazinamide 를 복용중이다. 다음은 약제 감수성 결과이다. 치료는?\nisoniazid : R ethambutol : S rifampin : S pyrazinamide : S",
+ "options": [
+  "염 절제술",
+  "현재 약제를 최대 용량으로 변경",
+  "현재 약제를 모두 다른 결핵약으로 변경",
+  "isoniazid 를 중단하고 나머지 약제로 6개월간 치료",
+  "isoniazid 대신 levofloxacin 추가하여 나머지 약제와 함께 6개월간 치료"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "[호흡기내과]\n★ 객혈 감별진단: 감염 (기관지염), 폐결핵, 기관지확장증, 폐흡충증, 폐농양, 폐암\n폐결핵: M. tuberculosis, 면역 저하 환자, Ghon complex (hilar, paratracheal lymphadenopathy)\n고열, 기침, 객담/ 객혈, 체중감소, 쇠약 등등 - CXR 상염 공동 (cavitary), AFB, sputum culture, PCR\n2HERZ + 4HER (INH, RFP, PZA, EMB), 잠복결핵 9INH\n* 2차 약제: 퀴놀론, aminoglycoside (kanamycin), PAS, ETH, CS\ncf. 부작용: INH (말초신경병), RFP (간기능 이상), PZA (간독성), EMB (시신경염)\n약제내성결핵: 다제내성결핵 (MDR-TB) - INH, RFP 모두\n=> 약제 감수성 검사 결과에서 복용 중인 모든 결핵약에 내성이 없으면 약제를 그대로 유지하고, 내성이 있으면 내성을 보이는 약제를 제외하고 내성이 없는 약제로 처방을 변경\n답: 5) INH 제외, 2차 약제인 퀴놀론 추가",
+ "explanation_source": "호흡기내과",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-06",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2020-training/p0006-1.webp"
+ ],
+ "stem_clean": "35세 여자가 2개월 전부터 폐결핵으로 isoniazid, ethambutol, rifampin, pyrazinamide 를 복용중이다. 다음은 약제 감수성 결과이다. 치료는?\nisoniazid : R ethambutol : S rifampin : S pyrazinamide : S",
+ "options_clean": [
+  "염 절제술",
+  "현재 약제를 최대 용량으로 변경",
+  "현재 약제를 모두 다른 결핵약으로 변경",
+  "isoniazid 를 중단하고 나머지 약제로 6개월간 치료",
+  "isoniazid 대신 levofloxacin 추가하여 나머지 약제와 함께 6개월간 치료"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['levofloxacin', 'pyrazinamide'] extra=[]"
+}

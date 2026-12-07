@@ -1,0 +1,24 @@
+{
+ "src_page": 47,
+ "qnum": "138",
+ "stem": "당뇨위마비 prokinetics",
+ "options": [],
+ "answer": "prokinetics",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-138",
+ "answer_raw": "prokinetics",
+ "stem_clean": "당뇨위마비 prokinetics",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['prokinetics'] extra=[]"
+}

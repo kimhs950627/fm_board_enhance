@@ -1,0 +1,43 @@
+{
+ "src_page": 69,
+ "qnum": "78",
+ "stem": "뼈 전이가 동반된 진행성 유방암을 앓고 있는 45세 여자가 갑작스러운 피로, 오심, 구토로 왔다. 혈압 100/70 mmHg, 맥박 75회/분, 호흡 16회/분, 체온 36.9℃이다. 혈액검사 결과는 아래와 같다. 조치는? Hb 9.8 g/dL, WBC 4,980/mm3, platelet 132,000/mm3, BUN/Cr 23.4/0.72 mg/dL, glucose 130 mg/dL, AST 56 U/L, ALT 22 U/L, total bilirubin 1.42 mg/dL, albumin 3.2 g/dL, Na⁺/K⁺/Cl⁻ 135/5.2/102 mmol/L, total calcium 14.2 mg/dL",
+ "options": [
+  "응급 혈액 투석",
+  "적혈구 제제 수혈",
+  "총경정맥영양 공급",
+  "정맥 내 생리식염수 주입",
+  "뼈 전이 부위 방사선 치료"
+ ],
+ "answer": "라",
+ "answer_source": "가답안 By KMC",
+ "explanation": "환자는 현재 피로 오심 구토증상과 함Rp 14.2의 매우 높은 Ca 수치를 보이고 있습니다. 이는 증상(피로 오심 구토)의 원인이 될 수 있으며 암환자에서 흔하게 발생합니다. 따라서 고칼슘혈증을 교정하기 위한 정맥내 생리식염수주입이 옳겠습니다. (생리식염수 주입은 Dehydration을 교정함과 동시에 신장을 통한 Ca배출을 증가시킵니다.)",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-78",
+ "answer_raw": "라",
+ "stem_raw": "뼈 전이가 동반된 진행성 유방암을 앓고 있는 45세 여자가 갑작스러운 피로, 오심, 구토로 왔다. 혈압 100/70 mmHg, 맥박 75회/분, 호흡 16회/분, 체온 36.9℃이다. 혈액검사 결과는 아래와 같다. 조치는? Hb 9.8 g/dL, WBC 4,980/mm3, platelet 132,000/mm3, BUN/Cr 23.4/0.72 mg/dL, glucose 130 mg/dL, AST 56 U/L, ALT 22 U/L, total bilirubin 1.42 mg/dL, albumin 3.2 g/dL, Na⁺/K⁺/Cl⁻ 135/5.2/102 mmol/L, total calcium 14.2 mg/dL",
+ "stem_clean": "뼈 전이가 동반된 진행성 유방암을 앓고 있는 45세 여자가 갑작스러운 피로, 오심, 구토로 왔다. 혈압 100/70 mmHg, 맥박 75회/분, 호흡 16회/분, 체온 36.9℃이다. 혈액검사 결과는 아래와 같다. 조치는? Hb 9.8 g/dL, WBC 4,980/mm3, platelet 132,000/mm3, BUN/Cr 23.4/0.72 mg/dL, glucose 130 mg/dL, AST 56 U/L, ALT 22 U/L, total bilirubin 1.42 mg/dL, albumin 3.2 g/dL, Na⁺/K⁺/Cl⁻ 135/5.2/102 mmol/L, total calcium 14.2 mg/dL",
+ "options_raw": [
+  "응급 혈액 투석",
+  "적혈구 제제 수혈",
+  "총경정맥영양 공급",
+  "정맥 내 생리식염수 주입",
+  "뼈 전이 부위 방사선 치료"
+ ],
+ "options_clean": [
+  "응급 혈액 투석",
+  "적혈구 제제 수혈",
+  "총경정맥영양 공급",
+  "정맥 내 생리식염수 주입",
+  "뼈 전이 부위 방사선 치료"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,41 @@
+{
+ "src_page": 139,
+ "qnum": "121",
+ "stem": "42세 여자가 어제 저녁 외식 후 오늘 새벽부터 배가 아프면서 5회 정도 물 같은 설사를 한다고 한다. 혈압 110/80 mmHg, 맥박 98회/분, 호흡 16회/분, 체온 36.8도 였다. 조치는?",
+ "options": [
+  "금식",
+  "수분 전해질 공급",
+  "항생제 투여",
+  "지사제 투여",
+  "프로바이오틱스 투여"
+ ],
+ "answer": "2",
+ "answer_source": "답",
+ "explanation": "[소화기내과 / 감염내과]\n급성 감염성 설사질환\n- 물설사 - S. aureus, B. cereus (1-6시간) ; 노로, 로타\n- 이질성 설사 - 점액성, 혈성 - Salmonella (유제품), Shigella, campylobacter, EHEC (갈은 고기, 소시지 - HUS), EIEC - m/c salmonella\n- 캄보디아, 생우유 - Campylobacter\n- dx. : 열이나면서 염증성 장질환 의심인 경우 - 대변 배양 검사\n- tx. : 경구 수분, 전해질 공급 - 탈수 심할경우 IV - 그래도 호전 안되면 loperamide [2022 인트]\ncf. 여행자 설사 - 혈변, 발열 있으면 항생제 - tx. : 태국 이외 FQ (cipro, levo), azithro, rifaximin / 태국 azithro, FQ (FQ 내성 높음)\ncf. EHEC (고기, 소시지, 생우유), shigella (감자, 상추, 야채), vibrio (갑각류)\n=> 발열(-), 혈성 설사(-), 수양성 설사 - 바이러스성 설사에 가까우며 - conservative care",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-121",
+ "answer_raw": "2",
+ "stem_raw": "42세 여자가 어제 저녁 외식 후 오늘 새벽부터 배가 아프면서 5회 정도 물 같은 설사를 한다고 한다. 혈압 110/80 mmHg, 맥박 98회/분, 호흡 16회/분, 체온 36.8도 였다. 조치는?",
+ "stem_clean": "42세 여자가 어제 저녁 외식 후 오늘 새벽부터 복통과 함께 5회 정도의 물 같은 설사를 한다고 한다. 혈압 110/80 mmHg, 맥박 98회/분, 호흡 16회/분, 체온 36.8도였다. 조치는?",
+ "options_raw": [
+  "금식",
+  "수분 전해질 공급",
+  "항생제 투여",
+  "지사제 투여",
+  "프로바이오틱스 투여"
+ ],
+ "options_clean": [
+  "금식",
+  "수분 및 전해질 공급",
+  "항생제 투여",
+  "지사제 투여",
+  "프로바이오틱스 투여"
+ ],
+ "rewrite": "ok"
+}

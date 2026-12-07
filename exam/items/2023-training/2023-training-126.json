@@ -1,0 +1,39 @@
+{
+ "src_page": 112,
+ "qnum": "126",
+ "stem": "65세 여자가 혈압이 높다고 왔다. 제2형 당뇨병으로 약물 복용 중이다. 혈압 150/96 mmHg, 맥박 76/분, 호흡 14/분, 체온 36.8℃이다. 신체검사에서 이상은 없다. 혈액과 소변검사는 다음과 같다. 심전도 <사진>이다. 치료제는?\n공복혈당 158 mg/dL, 당화혈색소 8.2%, 아스파르테이트아미노전달효소 28 U/L, 알라닌아미노전달효소 36 U/L, 혈액요소질소 36 mg/dL, 크레아티닌 1.8 mg/dL, 나트륨/칼륨/염소 139/4.9/105 mEq/L, 요산 8.2 mg/dL, 요중 알부민 크레아티닌비 680.9 mg/mmol",
+ "options": [
+  "nebivolol",
+  "valsartan",
+  "doxazosin",
+  "amlodipine",
+  "hydrochlorothiazide"
+ ],
+ "answer": "나",
+ "answer_source": "가답안",
+ "explanation": "환자는 T2DM, 만성신질환, 단백뇨 를 보이고 있습니다. 당뇨병과 단백뇨가 동반된 HTN환자에게서는 신장보호가 중요합니다. 가이드라인을보면 단백뇨를 동반한 DM환자에게서는 ARB와 ACEi가 1차약제로 권장됩니다.\n[오답선지 해설] ㉮ nebivolol : BB는 심혈관계 보호 효과는 있지만, 단백뇨와 신장 보호에 대한 효과는 ACEi, ARB보다 떨어집니다. ㉰ doxazosin: 알파 차단제는 고혈압 치료에 사용할 수 있지만, 단백뇨가 동반된 신장질환 환자에서는 1차 선택 약제가 아닙니다. ㉱ amlodipine: CCB 또한 단백뇨와 신장 보호에 대한 효과는 ACEi, ARB보다 떨어집니다. ㉲ hydrochlorothiazide : 이뇨제, 신기능이 저하된 환자에서는 사용이 제한",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "심전도 사진"
+ ],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-126",
+ "answer_raw": "나",
+ "images": [
+  "exam/images/2023-training/p0112-1.webp"
+ ],
+ "stem_clean": "65세 여자가 혈압이 높다고 왔다. 제2형 당뇨병으로 약물 복용 중이다. 혈압 150/96 mmHg, 맥박 76/분, 호흡 14/분, 체온 36.8℃이다. 신체검사에서 이상은 없다. 혈액과 소변검사는 다음과 같다. 심전도 <사진>이다. 치료제는?\n공복혈당 158 mg/dL, 당화혈색소 8.2%, 아스파르테이트아미노전달효소 28 U/L, 알라닌아미노전달효소 36 U/L, 혈액요소질소 36 mg/dL, 크레아티닌 1.8 mg/dL, 나트륨/칼륨/염소 139/4.9/105 mEq/L, 요산 8.2 mg/dL, 요중 알부민 크레아티닌비 680.9 mg/mmol",
+ "options_clean": [
+  "nebivolol",
+  "valsartan",
+  "doxazosin",
+  "amlodipine",
+  "hydrochlorothiazide"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1.8', '105', '139', '158', '28'] extra=[]"
+}

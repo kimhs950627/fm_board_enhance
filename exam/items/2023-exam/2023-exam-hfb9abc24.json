@@ -1,0 +1,39 @@
+{
+ "src_page": 40,
+ "qnum": null,
+ "stem": "젊은남자 좌측 폐에 기흉. 다치진 않았고 갑자기 통증 발생 숨쉬기 힘들다 처치는?",
+ "options": [
+  "단순흡인",
+  "가슴관삽관",
+  "vats",
+  "개흉수술?"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "번호미상"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-hfb9abc24",
+ "stem_raw": "젊은남자 좌측 폐에 기흉. 다치진 않았고 갑자기 통증 발생 숨쉬기 힘들다 처치는?",
+ "stem_clean": "젊은 남자가 좌측 폐 기흉으로 내원하였다. 외상은 없었고 갑자기 통증이 발생하여 숨쉬기 힘들어한다. 처치는?",
+ "options_raw": [
+  "단순흡인",
+  "가슴관삽관",
+  "vats",
+  "개흉수술?"
+ ],
+ "options_clean": [
+  "단순흡인",
+  "가슴관삽관",
+  "VATS",
+  "개흉수술"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,43 @@
+{
+ "src_page": 68,
+ "qnum": "55",
+ "stem": "52세 남자가 어지럽고 숨이 답답하며 가슴이 두근거린다고 왔다. 최근 6개월 전부터 한 달에 한두번 응급실에 왔으나 매번 시행한 검사는 모두 정상이었으며, 계속 이런 증상이 생기는 것을 걱정하였다. 천식으로 치료 중이며, 8개월 전 낙상으로 두개골 골절, 뇌출혈이 발생하여 수술을 받고 스트레스가 많았다고 한다. 직장에서 근무 중 재발되는 경우가 많아 재발 방지 치료를 원한다. 치료제는?",
+ "options": [
+  "beta blocker",
+  "benzodiazepine",
+  "acetylcholinesterase inhibitor",
+  "serotonin-dopamine antagonist",
+  "selective serotonin reuptake inhibitor"
+ ],
+ "answer": "selective serotonin reuptake inhibitor",
+ "answer_source": "원문(답 변경)",
+ "explanation": "[신경과 / 정신건강의학과] ★ 어지러움 : 말초성 (BPPV, 전정신경염 (감염), 메니에르병 (물찬), 중추성 (소뇌경색), 기질성 (기립성, 저혈당/ 빈혈) 공황장애 (Panic disorder) : 심계항진, 떨림, 숨찬 느낌, 죽을 것 같은 두려움 등, 반복적으로 예상하지 못한 공황발작이 있음 + 예기불안 (다시 공황발작이 일어날까봐 지속적으로 걱정), 발작과 관련한 부적응적 행동 변화 치료 : 급성 발작기, 예기불안 (BZD) ; 주치료약물 SSRI (TOC), TCA, MAOI, 비정형 항정신약 => 문제를 잘 읽어야 합니다. \"재발 방지 치료\" - 주치료 약물인 SSRI",
+ "explanation_source": "신경과 / 정신건강의학과",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-55",
+ "answer_raw": "selective serotonin reuptake inhibitor",
+ "stem_raw": "52세 남자가 어지럽고 숨이 답답하며 가슴이 두근거린다고 왔다. 최근 6개월 전부터 한 달에 한두번 응급실에 왔으나 매번 시행한 검사는 모두 정상이었으며, 계속 이런 증상이 생기는 것을 걱정하였다. 천식으로 치료 중이며, 8개월 전 낙상으로 두개골 골절, 뇌출혈이 발생하여 수술을 받고 스트레스가 많았다고 한다. 직장에서 근무 중 재발되는 경우가 많아 재발 방지 치료를 원한다. 치료제는?",
+ "stem_clean": "52세 남자가 어지럽고 숨이 답답하며 가슴이 두근거린다고 왔다. 최근 6개월 전부터 한 달에 한두 번 응급실에 왔으나 매번 시행한 검사는 모두 정상이었으며, 계속 이런 증상이 생기는 것을 걱정하였다. 천식으로 치료 중이며, 8개월 전 낙상으로 두개골 골절과 뇌출혈이 발생하여 수술을 받고 스트레스가 많았다고 한다. 직장에서 근무 중 재발되는 경우가 많아 재발 방지 치료를 원한다. 치료제는?",
+ "options_raw": [
+  "beta blocker",
+  "benzodiazepine",
+  "acetylcholinesterase inhibitor",
+  "serotonin-dopamine antagonist",
+  "selective serotonin reuptake inhibitor"
+ ],
+ "options_clean": [
+  "beta blocker",
+  "benzodiazepine",
+  "acetylcholinesterase inhibitor",
+  "serotonin-dopamine antagonist",
+  "selective serotonin reuptake inhibitor"
+ ],
+ "rewrite": "ok"
+}

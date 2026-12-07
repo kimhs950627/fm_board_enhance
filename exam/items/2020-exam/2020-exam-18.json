@@ -1,0 +1,23 @@
+{
+ "src_page": 18,
+ "qnum": "18",
+ "stem": "H.pylori제균 ppi amox clari",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-18",
+ "stem_clean": "H.pylori제균 ppi amox clari",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['amox', 'clari'] extra=['amoxicillin', 'pylori']"
+}

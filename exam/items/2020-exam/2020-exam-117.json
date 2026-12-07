@@ -1,0 +1,29 @@
+{
+ "src_page": 9,
+ "qnum": "117",
+ "stem": "2개월 남아 태변 잘 배출, 복부에 가스, DRE 하고 빼면 가스 나온다. 진단법? (국시 Cogenital Megacolon 설명과 동일)",
+ "options": [
+  "직장생검",
+  "대장이완?검사?"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-117",
+ "stem_clean": "2개월 남아 태변 잘 배출, 복부에 가스, DRE 하고 빼면 가스 나온다. 진단법? (국시 Cogenital Megacolon 설명과 동일)",
+ "options_clean": [
+  "직장생검",
+  "대장이완?검사?"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['cogenital', 'dre', 'megacolon'] extra=[]"
+}

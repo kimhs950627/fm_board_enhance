@@ -1,0 +1,41 @@
+{
+ "src_page": 148,
+ "qnum": "130",
+ "stem": "42세 남자가 얼굴과 눈이 노래져서 왔다. 1주 전부터 입맛이 없고, 미식거리고, 구토를 2-3회 했으며, 설사가 있었다. 피로하고 뼈마디가 쑤셔서 3일 전부터 진통제를 복용하였다. 음주는 주 3회, 1회 음주량은 소주 한 병, 흡연은 하지 않는다. 진단 받은 질환이나 복용 중인 약은 없다. 2주 전에 동남아로 골프 여행을 다녀왔다. 혈압 100/60 mmHg, 맥박 80회/분, 호흡 14회/분, 체온 38.0도 이다. 검사는?",
+ "options": [
+  "Peripheral blood smear",
+  "Widal test",
+  "CMV DNA",
+  "IgM anti-HAV",
+  "Stool culture"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": "동남아 여행 후 발열 - 말라리아, 뎅기열 - 말라리아 : 말초도말검사 특이적, 발열 - 뎅기열 (dengue fever) : 간비종대, 혈소판 감소, '가슴 반점모양 발진', '심한 근육통, 후안와 통증' - IgM, ELISA 장티푸스 Salmonella typhi - 3/4 는 동남아 여행한 이후 발병, typhoid fever \"장장 CFA\" - 1군 법정 전염병 - 인도, 발열, 복통, \"장미반점 Rose spot\" - 전신감염 고려, 상대적 서맥 (맥박 빠르지 않음) -> 창자열 typhoid fever - dx. : 혈액배양 - S. typhi or S. parathyri 동정 (blood 1주, Urine 2주, Stool 3주) - tx. : Ceftriaxone - FQ, cefotaxime, azithromycin - 중증이면 dexamethasone 병합 => 위에 해당되는 내용은 없음 => 황달, N/V, diarrhea, 피로 - 간염 의심 - 동남아 여행 고려하여 A형 간염 체크",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-130",
+ "answer_raw": "4",
+ "stem_raw": "42세 남자가 얼굴과 눈이 노래져서 왔다. 1주 전부터 입맛이 없고, 미식거리고, 구토를 2-3회 했으며, 설사가 있었다. 피로하고 뼈마디가 쑤셔서 3일 전부터 진통제를 복용하였다. 음주는 주 3회, 1회 음주량은 소주 한 병, 흡연은 하지 않는다. 진단 받은 질환이나 복용 중인 약은 없다. 2주 전에 동남아로 골프 여행을 다녀왔다. 혈압 100/60 mmHg, 맥박 80회/분, 호흡 14회/분, 체온 38.0도 이다. 검사는?",
+ "stem_clean": "42세 남자가 얼굴과 눈이 노래져서 왔다. 1주 전부터 입맛이 없고, 미식거리고, 구토를 2-3회 했으며, 설사가 있었다. 피로하고 뼈마디가 쑤셔서 3일 전부터 진통제를 복용하였다. 음주는 주 3회, 1회 음주량은 소주 한 병, 흡연은 하지 않는다. 진단받은 질환이나 복용 중인 약은 없다. 2주 전에 동남아로 골프 여행을 다녀왔다. 혈압 100/60 mmHg, 맥박 80회/분, 호흡 14회/분, 체온 38.0도이다. 검사는?",
+ "options_raw": [
+  "Peripheral blood smear",
+  "Widal test",
+  "CMV DNA",
+  "IgM anti-HAV",
+  "Stool culture"
+ ],
+ "options_clean": [
+  "Peripheral blood smear",
+  "Widal test",
+  "CMV DNA",
+  "IgM anti-HAV",
+  "Stool culture"
+ ],
+ "rewrite": "ok"
+}

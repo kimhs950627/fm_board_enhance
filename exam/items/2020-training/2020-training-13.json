@@ -1,0 +1,44 @@
+{
+ "src_page": 15,
+ "qnum": "13",
+ "stem": "45세 여자가 최근 더위에 과민해지고 심계항진이 생겨 병원에 왔다. 체중감소와 피로감은 없었고, 자가면역질환 가족력도 없었다. 진찰에서 갑상선 종대, 안구돌출은 없었다. 혈액검사에서 TSH 0.01mIU/L (참고치 0.34-4.25), free T4 5.1 ng/dL (참고치 0.70-1.24) 였다. 확진에 가장 도움이 되는 검사는?",
+ "options": [
+  "Neck sonography",
+  "Thyroid scan",
+  "Free T3",
+  "Liver function test",
+  "Sella CT scan"
+ ],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": "[내분비내과]\nTSH 낮음, free T4 높음 -> Thyrotoxicosis (갑상샘 중독증)\n- 증상: 체중감소, 더위 못참음, 빈맥, 심방세동, 희발월경/무월경\n-> thyroid scan : RAIU 증가 (Graves' disease), 감소 (subacute granulomatous thyroiditis (통증o), subacute lymphocytic thyroiditis (통증x))\n- Graves' disease : 미만성 갑상샘 비후, 갑상샘 안구병증 -> anti TPO antibody, anti TSH receptor antibody",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-13",
+ "answer_raw": "2) thyroid scan",
+ "images": [
+  "exam/images/2020-training/p0015-1.webp"
+ ],
+ "stem_raw": "45세 여자가 최근 더위에 과민해지고 심계항진이 생겨 병원에 왔다. 체중감소와 피로감은 없었고, 자가면역질환 가족력도 없었다. 진찰에서 갑상선 종대, 안구돌출은 없었다. 혈액검사에서 TSH 0.01mIU/L (참고치 0.34-4.25), free T4 5.1 ng/dL (참고치 0.70-1.24) 였다. 확진에 가장 도움이 되는 검사는?",
+ "stem_clean": "45세 여자가 최근 더위에 과민해지고 심계항진이 생겨 병원에 왔다. 체중감소와 피로감은 없었고, 자가면역질환 가족력도 없었다. 진찰에서 갑상선 종대와 안구돌출은 없었다. 혈액검사에서 TSH 0.01mIU/L(참고치 0.34-4.25), free T4 5.1ng/dL(참고치 0.70-1.24)였다. 확진에 가장 도움이 되는 검사는?",
+ "options_raw": [
+  "Neck sonography",
+  "Thyroid scan",
+  "Free T3",
+  "Liver function test",
+  "Sella CT scan"
+ ],
+ "options_clean": [
+  "Neck sonography",
+  "Thyroid scan",
+  "Free T3",
+  "Liver function test",
+  "Sella CT scan"
+ ],
+ "rewrite": "ok"
+}

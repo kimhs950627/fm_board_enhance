@@ -1,0 +1,40 @@
+{
+ "src_page": 44,
+ "qnum": "48",
+ "stem": "42세 여자 조현병 약 몇 년 복용. 해배밍고 질룩거림",
+ "options": [
+  "partial seizure",
+  "tardive dyskinesia",
+  "acute dystonic reaction",
+  "drug induced parkinsonism"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_answer",
+  "blank_option"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-48",
+ "stem_raw": "42세 여자 조현병 약 몇 년 복용. 해배밍고 질룩거림",
+ "stem_clean": "42세 여자가 조현병으로 약물을 수년간 복용한 후 혀가 꿈틀거림",
+ "options_raw": [
+  "partial seizure",
+  "tardive dyskinesia",
+  "acute dystonic reaction",
+  "drug induced parkinsonism"
+ ],
+ "options_clean": [
+  "partial seizure",
+  "tardive dyskinesia",
+  "acute dystonic reaction",
+  "drug induced parkinsonism"
+ ],
+ "rewrite": "ok"
+}

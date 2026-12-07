@@ -1,0 +1,41 @@
+{
+ "src_page": 59,
+ "qnum": "58",
+ "stem": "70대 여자 인플루엔자 상담 위해 내원\n같이 사는 손자 2일 전 인플루엔자 진단 후 치료 중\n10년 전부터 당뇨. 심부전 치료 중\n1년 전 겨울 인플루엔자 감염 후 세균성 폐렴 앓은 적 있다\n예방접종 안 맞았다\n예방적 치료제는?",
+ "options": [
+  "ribavirin",
+  "amantadine",
+  "rimantadine",
+  "peramivir",
+  "oseltamivir"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 5\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n 2023 가을 인트레이닝에 나오고 변형해서 2024.02 국시에 나온문제입니다.\n고위험군이고 밀접접촉자에도 해당하네요, 고위험군은 치료권장인데\n고위험군+밀접접촉/2일이내/백신미접종자 면 예방적 치료기준 만족합니다\n따라서 PO Oseltamivir 부터 시도해보는게 좋겠습니다.\n\n4] 오답선지 해설 By KMC :\n1) ribavirin : RSV 치료제...\n2) amantadine : influenza 내성률이 높아서 이제는 안씁니다\n3) rimantadine : influenza 내성률이 높아서 이제는 안씁니다\n4) peramivir : IV는 주로 예방적 치료로 쓰지 않습니다, 급성기치료용\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : 인플루엔자 예방적 치료 권장되는 고위험군\n1. 만성질환 및 면역저하자\n 65세이상, 5세미만영유(24개월미만 특히), 임산부, BMI>30, 만성질환자\n2. 집단생활자\n 요양병원, 요양원, 병원입원 등\n3. 의료기관 및 필수업무 종사자\n 의사 간호사 등, 및 공공서비스인력(경찰, 소방관, 군인 등)",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-58",
+ "answer_raw": "5",
+ "stem_raw": "70대 여자 인플루엔자 상담 위해 내원\n같이 사는 손자 2일 전 인플루엔자 진단 후 치료 중\n10년 전부터 당뇨. 심부전 치료 중\n1년 전 겨울 인플루엔자 감염 후 세균성 폐렴 앓은 적 있다\n예방접종 안 맞았다\n예방적 치료제는?",
+ "stem_clean": "70대 여자가 인플루엔자 상담을 위해 내원하였다. 함께 사는 손자가 2일 전 인플루엔자로 진단받고 치료 중이다. 10년 전부터 당뇨병이 있으며 심부전 치료 중이다. 1년 전 겨울에 인플루엔자 감염 후 세균성 폐렴을 앓은 적이 있다. 예방접종은 맞지 않았다. 예방적 치료제는 무엇인가?",
+ "options_raw": [
+  "ribavirin",
+  "amantadine",
+  "rimantadine",
+  "peramivir",
+  "oseltamivir"
+ ],
+ "options_clean": [
+  "ribavirin",
+  "amantadine",
+  "rimantadine",
+  "peramivir",
+  "oseltamivir"
+ ],
+ "rewrite": "ok"
+}

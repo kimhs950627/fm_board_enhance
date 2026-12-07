@@ -1,0 +1,43 @@
+{
+ "src_page": 8,
+ "qnum": "14",
+ "stem": "52세 남자가 1시간 전부터 가슴이 아프다며 병원에 왔다. 통증은 왼쪽 목과 왼팔로 뻗친다고 하였다. 30갑년 흡연자였다. 내원 시 혈압은 78/56 mmHg, 맥박 135회/분, 호흡 30회/분, 체온 36.2℃였다. 흉부 X선과 심전도소견이다.",
+ "options": [
+  "Stable angina",
+  "Unstable Angina",
+  "Non ST-elevation MI",
+  "Acute Anterior wall MI",
+  "Acute Inferior wall MI"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-14",
+ "images": [
+  "exam/images/2025-exam/p0008-1.webp"
+ ],
+ "stem_raw": "52세 남자가 1시간 전부터 가슴이 아프다며 병원에 왔다. 통증은 왼쪽 목과 왼팔로 뻗친다고 하였다. 30갑년 흡연자였다. 내원 시 혈압은 78/56 mmHg, 맥박 135회/분, 호흡 30회/분, 체온 36.2℃였다. 흉부 X선과 심전도소견이다.",
+ "stem_clean": "52세 남자가 1시간 전부터 가슴이 아프다며 병원에 왔다. 통증은 왼쪽 목과 왼팔로 뻗친다고 하였다. 30갑년 흡연자였다. 내원 시 혈압은 78/56 mmHg, 맥박 135회/분, 호흡 30회/분, 체온 36.2℃였다. 흉부 X선과 심전도 소견은 다음과 같다.",
+ "options_raw": [
+  "Stable angina",
+  "Unstable Angina",
+  "Non ST-elevation MI",
+  "Acute Anterior wall MI",
+  "Acute Inferior wall MI"
+ ],
+ "options_clean": [
+  "Stable angina",
+  "Unstable angina",
+  "Non ST-elevation MI",
+  "Acute anterior wall MI",
+  "Acute inferior wall MI"
+ ],
+ "rewrite": "ok"
+}

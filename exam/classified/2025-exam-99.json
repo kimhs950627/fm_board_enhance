@@ -1,0 +1,9 @@
+{
+ "id": "2025-exam-99",
+ "division": "호흡기",
+ "topic": "폐렴",
+ "subtopic": "폐렴",
+ "confidence": 0.55,
+ "reason": "발열·비정상 흉부 X선의 면역저하/노인 폐렴 감별(좁쌀결핵 등) — 폐렴 감별 영역",
+ "reclassified": true
+}

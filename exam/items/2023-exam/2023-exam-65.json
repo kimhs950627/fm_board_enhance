@@ -1,0 +1,25 @@
+{
+ "src_page": 46,
+ "qnum": "65",
+ "stem": "손을 눌러도 안 들어가는 내치핵 치료는? 수술",
+ "options": [],
+ "answer": "수술",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-65",
+ "answer_raw": "수술",
+ "stem_raw": "손을 눌러도 안 들어가는 내치핵 치료는? 수술",
+ "stem_clean": "손을 눌러도 들어가지 않는 내치핵의 치료는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

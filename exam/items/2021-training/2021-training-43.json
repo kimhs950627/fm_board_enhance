@@ -1,0 +1,37 @@
+{
+ "src_page": 56,
+ "qnum": "43",
+ "stem": "45세 여자가 건강검진에서 고혈압, 당뇨병, 이상지질혈증을 진단받고 약을 복용한 2주 뒤부터 시작된 배뇨통, 잔뇨감과 빈뇨로 왔다. 혈압 130/80 mmHg, 맥박수 분당 80회, 호흡수 분당 14회, 체온 36.8도 이고, 검사실 소견은 아래와 같다. 원인 약제는?\n혈액검사: 혈색소 12.3 g/dL, 적혈구용적 37.0%, 백혈구 6,870/mm3, 혈소판 162,000/mm3\n공복혈당 145 mg/dL, 혈액요소질소 16 mg/dL, 크레아티닌 0.9 mg/dL\n소변검사: 당(3+), 단백(+), 백혈구 다수/HPF, 적혈구 3-5/HPF",
+ "options": [
+  "dapagliflozin",
+  "metformin",
+  "cobalamin",
+  "amlodipine",
+  "aspirin"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "[신장내과 / 비뇨의학과]\n★ 배뇨이상 감별 : 신장 (급성 신우신염), 방광 (방광염, 방광암), 전립선 (BPH, 전립선염, 전립선암), 요도 (요도염)\n약물 부작용\n- Aspirin : 과민반응 (두드러기), 위장질환 (오심, 구토, 소화 불량), 약 10%\n- Amlodipine : Edema, Headache, nausea, flushing\n- Cobalamin : 거의 부작용 없음\n- Metformin : 위장관 부작용 (식욕부진, 설사, 메스꺼움)\n- Dapagliflozin (상품명 포시가 Forxiga) : 저혈당, Cr 상승, 요로감염, 생식기 감염\n답: 1) dapagliflozin",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-43",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2021-training/p0056-1.webp"
+ ],
+ "stem_clean": "45세 여자가 건강검진에서 고혈압, 당뇨병, 이상지질혈증을 진단받고 약을 복용한 2주 뒤부터 시작된 배뇨통, 잔뇨감과 빈뇨로 왔다. 혈압 130/80 mmHg, 맥박수 분당 80회, 호흡수 분당 14회, 체온 36.8도 이고, 검사실 소견은 아래와 같다. 원인 약제는?\n혈액검사: 혈색소 12.3 g/dL, 적혈구용적 37.0%, 백혈구 6,870/mm3, 혈소판 162,000/mm3\n공복혈당 145 mg/dL, 혈액요소질소 16 mg/dL, 크레아티닌 0.9 mg/dL\n소변검사: 당(3+), 단백(+), 백혈구 다수/HPF, 적혈구 3-5/HPF",
+ "options_clean": [
+  "dapagliflozin",
+  "metformin",
+  "cobalamin",
+  "amlodipine",
+  "aspirin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.9', '12.3', '145', '16', '162000'] extra=[]"
+}

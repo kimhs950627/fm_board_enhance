@@ -1,0 +1,31 @@
+{
+ "src_page": 62,
+ "qnum": null,
+ "stem": "13개월 소아 1개월전 가와사키로 글로불린치료 이후 접종예대해서?",
+ "options": [
+  "바로 ○○○ 접종",
+  "3개월 간격두고 인플루엔자",
+  "3개월 간격두고 h.influ"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "ambiguous"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h0c321705",
+ "stem_clean": "13개월 소아 1개월전 가와사키로 글로불린치료 이후 접종예대해서?",
+ "options_clean": [
+  "바로 ○○○ 접종",
+  "3개월 간격두고 인플루엔자",
+  "3개월 간격두고 h.influ"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['influ'] extra=['influenzae']"
+}

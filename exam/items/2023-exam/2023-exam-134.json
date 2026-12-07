@@ -1,0 +1,24 @@
+{
+ "src_page": 47,
+ "qnum": "134",
+ "stem": "당뇨신경병증 치료는? duloxetine",
+ "options": [],
+ "answer": "duloxetine",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-134",
+ "answer_raw": "duloxetine",
+ "stem_clean": "당뇨신경병증 치료는? duloxetine",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "option_count"
+}

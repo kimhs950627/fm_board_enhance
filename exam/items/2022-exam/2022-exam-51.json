@@ -1,0 +1,35 @@
+{
+ "src_page": 12,
+ "qnum": "51",
+ "stem": "갑자기 발생한 두통있고 무거운 것 들다 의식소실 BP 160/90",
+ "options": [
+  "뇌동맥류 파열",
+  "고혈압성 어쩌고"
+ ],
+ "answer": "뇌동맥류 파열?",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "uncertain_answer"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-51",
+ "answer_raw": "뇌동맥류 파열?",
+ "stem_raw": "갑자기 발생한 두통있고 무거운 것 들다 의식소실 BP 160/90",
+ "stem_clean": "갑자기 발생한 두통이 있고 무거운 것을 들다가 의식소실이 발생하였다. 혈압은 160/90mmHg이다.",
+ "options_raw": [
+  "뇌동맥류 파열",
+  "고혈압성 어쩌고"
+ ],
+ "options_clean": [
+  "뇌동맥류 파열",
+  "고혈압성 어쩌고"
+ ],
+ "rewrite": "ok"
+}

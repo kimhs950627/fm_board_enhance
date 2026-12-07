@@ -1,0 +1,24 @@
+{
+ "src_page": 20,
+ "qnum": null,
+ "stem": "40세 남자, 잘 걷지 못한다고 내원, 20년 동안 매일 막걸리 2병씩 먹었다. 몸이 심하게 마르고 기운 없었다. 수평 안구운동이 제한되고 운동실조가 있었다. 결핍영양소는?(2012년 동일)",
+ "options": [],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-h85386571",
+ "answer_raw": "Vit. B1",
+ "stem_clean": "40세 남자, 잘 걷지 못한다고 내원, 20년 동안 매일 막걸리 2병씩 먹었다. 몸이 심하게 마르고 기운 없었다. 수평 안구운동이 제한되고 운동실조가 있었다. 결핍영양소는?(2012년 동일)",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['2012'] extra=[]"
+}

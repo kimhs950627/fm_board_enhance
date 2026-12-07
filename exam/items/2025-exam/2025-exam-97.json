@@ -1,0 +1,33 @@
+{
+ "src_page": 48,
+ "qnum": "97",
+ "stem": "65세 남자가 내원하였다. 2일 전부터 번쩍거리는 빛이 간헐적으로 보이고 비문증이 갑자기 늘었다. 오늘 아침부터는 시야의 아래쪽부터 검은 커튼을 치는듯 시야가 가려지며점차 중심부로 진행했고, 시력도 떨어졌다고 한다. 통증, 결막충혈은 없다.\n진행한 검사는 다음과 같을때 진단은?\n시력: 우안 0.8, 좌안 0.2\n안압: 우안 16 mmHg, 좌안 7 mmHg",
+ "options": [
+  "후유리체박리 (posterior vitreous detachment)",
+  "유리체출혈 (vitreous hemorrhage)",
+  "열공성 망막박리 (rhegmatogenous retinal detachment)",
+  "중심망막동맥폐쇄 (central retinal artery occlusion)",
+  "급성 폐쇄각 녹내장 (acute angle-closure glaucoma)"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-97",
+ "stem_clean": "65세 남자가 내원하였다. 2일 전부터 번쩍거리는 빛이 간헐적으로 보이고 비문증이 갑자기 늘었다. 오늘 아침부터는 시야의 아래쪽부터 검은 커튼을 치는듯 시야가 가려지며점차 중심부로 진행했고, 시력도 떨어졌다고 한다. 통증, 결막충혈은 없다.\n진행한 검사는 다음과 같을때 진단은?\n시력: 우안 0.8, 좌안 0.2\n안압: 우안 16 mmHg, 좌안 7 mmHg",
+ "options_clean": [
+  "후유리체박리 (posterior vitreous detachment)",
+  "유리체출혈 (vitreous hemorrhage)",
+  "열공성 망막박리 (rhegmatogenous retinal detachment)",
+  "중심망막동맥폐쇄 (central retinal artery occlusion)",
+  "급성 폐쇄각 녹내장 (acute angle-closure glaucoma)"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.2'] extra=['0.2.']"
+}

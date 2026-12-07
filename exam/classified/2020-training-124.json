@@ -1,0 +1,9 @@
+{
+ "id": "2020-training-124",
+ "division": "소화기",
+ "topic": "급성 복증 (Acute abdomen)",
+ "subtopic": "급성 복증 (Acute abdomen)",
+ "confidence": 0.7,
+ "reason": "발열 복통 설사, CT상 충수돌기염 감별",
+ "reclassified": true
+}

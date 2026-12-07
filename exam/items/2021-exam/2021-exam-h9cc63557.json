@@ -1,0 +1,34 @@
+{
+ "src_page": 66,
+ "qnum": null,
+ "stem": "3년전부터 겨울만 되면 손끝이 하얘진다(레이노드증후군 증상). 치료는?",
+ "options": [
+  "CCB",
+  "경과관찰"
+ ],
+ "answer": "CCB",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h9cc63557",
+ "answer_raw": "CCB",
+ "stem_raw": "3년전부터 겨울만 되면 손끝이 하얘진다(레이노드증후군 증상). 치료는?",
+ "stem_clean": "3년 전부터 겨울만 되면 손끝이 하얘진다(레이노드증후군 증상). 치료는?",
+ "options_raw": [
+  "CCB",
+  "경과관찰"
+ ],
+ "options_clean": [
+  "CCB",
+  "경과관찰"
+ ],
+ "rewrite": "ok"
+}

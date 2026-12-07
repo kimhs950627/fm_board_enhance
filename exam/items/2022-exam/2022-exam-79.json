@@ -1,0 +1,33 @@
+{
+ "src_page": 58,
+ "qnum": "79",
+ "stem": "1교시 79. acei먹고있는 여자 임신예정. 혈압약은?",
+ "options": [
+  "ccb로 변경",
+  "bb로 변경",
+  "기존약유지",
+  "기존약증량",
+  "arb로 변경"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-79",
+ "stem_clean": "1교시 79. acei먹고있는 여자 임신예정. 혈압약은?",
+ "options_clean": [
+  "ccb로 변경",
+  "bb로 변경",
+  "기존약유지",
+  "기존약증량",
+  "arb로 변경"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1', '79.'] extra=[]"
+}

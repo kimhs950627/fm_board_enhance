@@ -1,0 +1,32 @@
+{
+ "src_page": 42,
+ "qnum": null,
+ "stem": "중년아줌마 관절보다는 근육이 아프다 전신이다 아프다. 특별한 압통점은 없고 두통도 없다. ESR 상승됨",
+ "options": [
+  "스테로이드",
+  "TCA",
+  "가바펜틴"
+ ],
+ "answer": "FMS? rheumatica poly?",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "answer_uncertain"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h4936d21f",
+ "answer_raw": "FMS? rheumatica poly?",
+ "stem_clean": "중년아줌마 관절보다는 근육이 아프다 전신이다 아프다. 특별한 압통점은 없고 두통도 없다. ESR 상승됨",
+ "options_clean": [
+  "스테로이드",
+  "TCA",
+  "가바펜틴"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['esr'] extra=[]"
+}

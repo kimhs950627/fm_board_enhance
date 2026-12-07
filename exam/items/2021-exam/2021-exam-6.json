@@ -1,0 +1,45 @@
+{
+ "src_page": 20,
+ "qnum": "R-type 6",
+ "stem": "우울증이 답이었던 1가지 고르는 증례로 한문제 더 나왔습니다!",
+ "options": [
+  "갑상선항진증",
+  "당뇨병",
+  "만성골병",
+  "부신기능부전증",
+  "어급성 세균성 심내막염",
+  "악성빈혈",
+  "우울증",
+  "울혈성심부전",
+  "AIDS"
+ ],
+ "answer": "7",
+ "answer_source": "작성자",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "fragment",
+  "options_unusual"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-6",
+ "answer_raw": "7",
+ "stem_clean": "우울증이 답이었던 1가지 고르는 증례로 한문제 더 나왔습니다!",
+ "options_clean": [
+  "갑상선항진증",
+  "당뇨병",
+  "만성골병",
+  "부신기능부전증",
+  "어급성 세균성 심내막염",
+  "악성빈혈",
+  "우울증",
+  "울혈성심부전",
+  "AIDS"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1'] extra=[]"
+}

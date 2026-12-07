@@ -1,0 +1,36 @@
+{
+ "src_page": 21,
+ "qnum": "19",
+ "stem": "25세 남자가 교통사고로 상완골 개방성 골절로 수술을 받고 항생제를 사용한지 7일째부터 갑자기 고열과 복통, 수차례의 물 같은 설사를 한다. 혈액검사는 아래와 같다. 진단은?\nWBC 14,600/mm3, Hb 11.4 g/dL, platelet 175,000/mm3, AST/ALT 49/52 U/L, BUN/Cr 29.4/1.25 mg/dL, Na+/K+ 134/3.9 mEq/L, CRP 24.9 mg/L",
+ "options": [
+  "cholecystitis",
+  "pancreatitis",
+  "diverticulitis",
+  "gastroenteritis",
+  "pseudomembranous colitis"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": "설사 (Diarrhea) : 수양성 (Norovirus, Rotavirus / S. aureus, ETEC, vibrio cholerae), 혈성/점액성 (Shigella, Salmonella, EHEC, vibrio parahaemolyticus, C. difficile)\n(1) 수양성 : Rota (소아; 겨울/봄, 미열 이후 물 같은 설사), Noro (성인에서 집단 발병, 증상은 1-3일 only)\n(2) 혈성/점액성 : Shigella, Salmonella (Tenesmus, 직장 점혈), Campylobacter (닭고기)\ncf. 설사의 대증요법 : Bismuth, Smecta, Loperamide - 항생제 ciprofloxacin\n위막성 대장염 (Pseudomembranous colitis) : 항생제 복용 후 설사, C. difficile",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-19",
+ "answer_raw": "5",
+ "stem_clean": "25세 남자가 교통사고로 상완골 개방성 골절로 수술을 받고 항생제를 사용한지 7일째부터 갑자기 고열과 복통, 수차례의 물 같은 설사를 한다. 혈액검사는 아래와 같다. 진단은?\nWBC 14,600/mm3, Hb 11.4 g/dL, platelet 175,000/mm3, AST/ALT 49/52 U/L, BUN/Cr 29.4/1.25 mg/dL, Na+/K+ 134/3.9 mEq/L, CRP 24.9 mg/L",
+ "options_clean": [
+  "cholecystitis",
+  "pancreatitis",
+  "diverticulitis",
+  "gastroenteritis",
+  "pseudomembranous colitis"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1.25', '11.4', '134', '14600', '175000'] extra=[]"
+}

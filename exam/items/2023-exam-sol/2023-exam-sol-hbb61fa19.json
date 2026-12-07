@@ -1,0 +1,33 @@
+{
+ "src_page": 90,
+ "qnum": null,
+ "stem": "COPD 치료문제",
+ "options": [
+  "salbutamol",
+  "tiotropium"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "(논의 내용은 본 게시물 참고)",
+ "explanation_source": "전공의 카페",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-hbb61fa19",
+ "stem_raw": "COPD 치료문제",
+ "stem_clean": "COPD 치료에 사용되는 약물은?",
+ "options_raw": [
+  "salbutamol",
+  "tiotropium"
+ ],
+ "options_clean": [
+  "salbutamol",
+  "tiotropium"
+ ],
+ "rewrite": "ok"
+}

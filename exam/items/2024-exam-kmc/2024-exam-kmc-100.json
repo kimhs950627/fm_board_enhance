@@ -1,0 +1,41 @@
+{
+ "src_page": 101,
+ "qnum": "100",
+ "stem": "24세 남자가 3주전 감기를 심하게 앓은 뒤, 4일 전부터 하지 마비증세가 생겼다. 마비는 점점 심해져 현재는 보행이 불가능해졌다. 신경학적 검사에서 양측 하지에 통증과 온도 감각이 약간 감소하였고, 심부건 반사가 소실되 있다. 적절한 치료는?",
+ "options": [
+  "heparin",
+  "acyclovir",
+  "doxycycline",
+  "methylprednisolone",
+  "immunoglobulin"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 5\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n감염후 발생한 하지에서부터 올라오는 진행성 마비소견을 보입니다.\n전형적인 GBS내요 길랑바레증후군 Guillain-Barré syndrome\nGBS는 사례와 같이 선행하는 감염(주로감기)와 함께 심부건반사와 감각저하를 주소로합니다\n치료는 1차적으로 IVIG를 고른면되겠습니다.\n스테로이드는 효과가 없어요\n\n4] 오답선지 해설 By KMC :\n1) heparin : GBS치료가 아님\n2) acyclovir : GBS 치료가아님\n3) doxycycline : 클라미디아감염에쓰죠 GBS랑 무관\n4) methylprednisolone : GBS에서는 치료효과가 입증되지 않았습니다(없습니다)\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n원본족보 : 길랑바레 IVIG\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-100",
+ "answer_raw": "5",
+ "stem_raw": "24세 남자가 3주전 감기를 심하게 앓은 뒤, 4일 전부터 하지 마비증세가 생겼다. 마비는 점점 심해져 현재는 보행이 불가능해졌다. 신경학적 검사에서 양측 하지에 통증과 온도 감각이 약간 감소하였고, 심부건 반사가 소실되 있다. 적절한 치료는?",
+ "stem_clean": "24세 남자가 3주 전 감기를 심하게 앓은 뒤, 4일 전부터 하지 마비 증세가 생겼다. 마비는 점점 심해져 현재는 보행이 불가능해졌다. 신경학적 검사에서 양측 하지의 통증과 온도 감각이 약간 감소하였고, 심부건 반사가 소실되어 있다. 적절한 치료는?",
+ "options_raw": [
+  "heparin",
+  "acyclovir",
+  "doxycycline",
+  "methylprednisolone",
+  "immunoglobulin"
+ ],
+ "options_clean": [
+  "heparin",
+  "acyclovir",
+  "doxycycline",
+  "methylprednisolone",
+  "immunoglobulin"
+ ],
+ "rewrite": "ok"
+}

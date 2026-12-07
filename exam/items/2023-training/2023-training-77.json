@@ -1,0 +1,39 @@
+{
+ "src_page": 68,
+ "qnum": "77",
+ "stem": "56세 남자가 건강검진 후 심전도 이상소견으로 왔다. 불규칙한 맥박이나 호흡곤란은 없다. 2년 전부터 고혈압, 만성폐쇄폐질환으로 amlodipine 경구 복용, itratropium bromide를 하루 1회 흡입하고 있다. 혈압 112/72 mmHg, 맥박 76회/분, 호흡 14회/분, 체온 36.5℃이다. 심전도 <사진>이다. 조치는?",
+ "options": [
+  "경과 관찰",
+  "aspirin 추가",
+  "혈압약을 앤지오텐신수용체 차단제로 변경",
+  "혈압약을 베타차단제로 변경",
+  "itratropium bromide 흡입제 중단"
+ ],
+ "answer": "가",
+ "answer_source": "가답안 By KMC",
+ "explanation": "문제의 itratropium promide 는 오타로 생각되어집니다. iptratorpiu bromide 입니다. (copd 약제) 환자 심전도 V!,2 를 보면 RBBB를 확인할 수 있고 현재 혈압과 맥박은 안정적으로 관리되고 있으며, 호흡곤란이나 불규칙한 맥박이 없습니다. 따라서 증상이 없는 환자에서 혈압 맥박 모두 정상 범위 내에 있으므로, 경과 관찰을 하는 것이 주어진 선지중 적절하다고 볼 수 있겠습니다.\n[오답선지 해설] ㉯ Aspirin 추가: 일반적으로 심혈관 질환의 예방을 위해 사용되지만, 문제에서 특정 심혈관 위험 요인이나 질환을 가지고 있다고 하지 않았습니다. 조치로 적절하지 않습니다. ㉰ 혈압약을 앤지오텐신수용체 차단제로 변경: 암로디핀은 CCB로 변경할 명백한 이유가 없다면 현재 약물을 계속 사용하는 것이 좋습니다. ㉱ 혈압약을 베타차단제로 변경: COPD가 있는 환자에서는 BB가 호흡 문제를 악화시킬 수 있으므로 변경시 Risk Benefit 평가가 필요합니다. 따라서 조치로 적절하지 않습니다. ㉲ Ipratropium bromide 흡입제 중단: COPD 관리에 사용되며, 심전도에 이상소견이 관찰되지 않는 이상 현시점에서 중단할 이유가 없습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "심전도 <사진>"
+ ],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-77",
+ "answer_raw": "가",
+ "images": [
+  "exam/images/2023-training/p0068-1.webp"
+ ],
+ "stem_clean": "56세 남자가 건강검진 후 심전도 이상소견으로 왔다. 불규칙한 맥박이나 호흡곤란은 없다. 2년 전부터 고혈압, 만성폐쇄폐질환으로 amlodipine 경구 복용, itratropium bromide를 하루 1회 흡입하고 있다. 혈압 112/72 mmHg, 맥박 76회/분, 호흡 14회/분, 체온 36.5℃이다. 심전도 <사진>이다. 조치는?",
+ "options_clean": [
+  "경과 관찰",
+  "aspirin 추가",
+  "혈압약을 앤지오텐신수용체 차단제로 변경",
+  "혈압약을 베타차단제로 변경",
+  "itratropium bromide 흡입제 중단"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['amlodipine'] extra=[]"
+}

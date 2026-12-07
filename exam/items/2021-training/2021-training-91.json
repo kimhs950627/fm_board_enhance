@@ -1,0 +1,39 @@
+{
+ "src_page": 112,
+ "qnum": "91",
+ "stem": "45세 여자가 갑자기 발생한 오른쪽 상복부 통증으로 왔다. 발열 및 오한, 황달이 동반되어 있고, 혈압은 110/60 mmHg, 맥박수는 분당 90회, 호흡수는 분당 20회, 체온은 38.8도 였다. 매우 아파보였고 하는 말라있으며, 복부 초음파에서 담낭과 담관에 결석이 보이고 총담관이 확장된 소견을 보였다. 검사 소견은 다음과 같았으며, 입원 후 수액요법과 경험적 항생제 치료를 시작하였다. 다음 조치는?\nWBC 16,800/mm3, Hb 13.3 g/dL, Hct 40.1%, platelet 235,000/mm3\ntotal/direct bilirubin 11/9 mg/dL, AST/ALT 45/38 U/L,\nalkaline phosphatase 650 U/L",
+ "options": [
+  "observation",
+  "cholecystorrhaphy",
+  "laparoscopic cholecystectomy",
+  "ERCP with endoscopic sphincterotomy",
+  "percutaneous transhepatic cholangiogram"
+ ],
+ "answer": "4",
+ "answer_source": "답 변경(2023/01/27)",
+ "explanation": "[외과 / 소화기내과]\n급성 담낭염 (Acute cholecystitis) : 담석 (GB stone) - RUQ pain, N/V, bilirubin 증가, 오한, 발열\nUS 상에서 shadowing 확인됨. 체위에 따라 이동\n치료 : 무증상이면 경과 관찰, 증상/과거합병증, 3cm 이상, porcelain, wall thickening, APBDU 이면 수술\n약물 치료는 거의 안하긴 함 - UDCA\nCBD stone, choledocholithiasis\n- dx. : ERCP or MRCP - 진단 동시에 치료 가능\n**CBD stone 있는 경우, ERCP with endoscopic sphincterotomy 시행 후 cholecystectomy\n답. 3) laparoscopic cholecystectomy* => 4) ERCP with endoscopic sphincterotomy\n[2023/01/27 답 변경]\n*2020년 25번 문제와 비슷",
+ "explanation_source": "외과 / 소화기내과",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-91",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2021-training/p0112-1.webp"
+ ],
+ "stem_clean": "45세 여자가 갑자기 발생한 오른쪽 상복부 통증으로 왔다. 발열 및 오한, 황달이 동반되어 있고, 혈압은 110/60 mmHg, 맥박수는 분당 90회, 호흡수는 분당 20회, 체온은 38.8도 였다. 매우 아파보였고 하는 말라있으며, 복부 초음파에서 담낭과 담관에 결석이 보이고 총담관이 확장된 소견을 보였다. 검사 소견은 다음과 같았으며, 입원 후 수액요법과 경험적 항생제 치료를 시작하였다. 다음 조치는?\nWBC 16,800/mm3, Hb 13.3 g/dL, Hct 40.1%, platelet 235,000/mm3\ntotal/direct bilirubin 11/9 mg/dL, AST/ALT 45/38 U/L,\nalkaline phosphatase 650 U/L",
+ "options_clean": [
+  "observation",
+  "cholecystorrhaphy",
+  "laparoscopic cholecystectomy",
+  "ERCP with endoscopic sphincterotomy",
+  "percutaneous transhepatic cholangiogram"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['11', '13.3', '16800', '235000', '38'] extra=[]"
+}

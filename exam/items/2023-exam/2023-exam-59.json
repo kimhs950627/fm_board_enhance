@@ -1,0 +1,42 @@
+{
+ "src_page": 9,
+ "qnum": "59",
+ "stem": "30대 여자 손떨림으로 내원함, 뭐하거나 하면 더 떨린다 동그라미를 그려보라고 했을 때 다음과 같이 그렸다. 엄마도 비슷한 증상이라고 한다 현재 천식으로 천식치료 중이다 치료는?",
+ "options": [
+  "CCB",
+  "BB",
+  "Primidone"
+ ],
+ "answer": "4",
+ "answer_source": "답",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "손으로 그린 듯한 불규칙한 동심원 형태의 선 그림"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-59",
+ "answer_raw": "4",
+ "stem_raw": "30대 여자 손떨림으로 내원함, 뭐하거나 하면 더 떨린다 동그라미를 그려보라고 했을 때 다음과 같이 그렸다. 엄마도 비슷한 증상이라고 한다 현재 천식으로 천식치료 중이다 치료는?",
+ "stem_clean": "30대 여자가 손떨림으로 내원하였다. 무언가를 하면 더 떨린다. 동그라미를 그려보라고 했을 때 다음과 같이 그렸다. 엄마도 비슷한 증상이 있다고 한다. 현재 천식으로 천식 치료 중이다. 치료는?",
+ "options_raw": [
+  "CCB",
+  "BB",
+  "Primidone"
+ ],
+ "options_clean": [
+  "CCB",
+  "BB",
+  "Primidone"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam/p0009-page.webp"
+ ]
+}

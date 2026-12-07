@@ -1,0 +1,45 @@
+{
+ "src_page": 175,
+ "qnum": "109",
+ "stem": "39세 여자가 건강검진으로 시행한 식도 내시경 <사진>이다. 진단은?",
+ "options": [
+  "lipoma",
+  "hamartoma",
+  "polyp",
+  "angiodysplasia",
+  "ectopic pancreas"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "식도 내시경 사진, 점막에 붉은 돌기 모양 병변이 보임"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-109",
+ "images": [
+  "exam/images/2025-training-2/p0175-page.webp"
+ ],
+ "stem_raw": "39세 여자가 건강검진으로 시행한 식도 내시경 <사진>이다. 진단은?",
+ "stem_clean": "39세 여자가 건강검진으로 시행한 식도 내시경 사진이다. 진단은?",
+ "options_raw": [
+  "lipoma",
+  "hamartoma",
+  "polyp",
+  "angiodysplasia",
+  "ectopic pancreas"
+ ],
+ "options_clean": [
+  "lipoma",
+  "hamartoma",
+  "polyp",
+  "angiodysplasia",
+  "ectopic pancreas"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,38 @@
+{
+ "src_page": 81,
+ "qnum": null,
+ "stem": "23세 남자가 가슴 두근거림으로 왔다. 1년 전부터 감상샘항진증으로 메티마졸을 복용해오다 2주간 약물을 복용하지 않았다. 오늘 오전부터 심한 가슴 두근거림이 발생하였다. 혈압 135/86 mmHg, 맥박 195회/분, 호흡 16회/분, 체온 36.8°C 이다. 심전도 <사진>이다. 진단은?\n\nHR 195\n\nQRSD 78\nQT 260\nQTc 468\n\n-- AXIS --\nP 0\nQRS 86\nT 41\n\nStandard 12\nKNUH - KNUH (500-50000-30)\nNot confirmed",
+ "options": [
+  "동성빈맥",
+  "방실결절회귀빈맥",
+  "심방세동",
+  "심방조동",
+  "심실빈맥"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "12유도 심전도. 각 유도(I, II, III, aVR, aVL, aVF, V1-V6)의 파형과 하단에 Device: 031-EKG, Speed: 25 mm/sec, Limb: 10 mm/mV, Chest: 10 mm/mV, F 60~ 0.5-150 Hz W, PH090A, L P? 가 표시되어 있다."
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h6b128cc8",
+ "images": [
+  "exam/images/2025-training-1/p0081-2.webp"
+ ],
+ "stem_clean": "23세 남자가 가슴 두근거림으로 왔다. 1년 전부터 감상샘항진증으로 메티마졸을 복용해오다 2주간 약물을 복용하지 않았다. 오늘 오전부터 심한 가슴 두근거림이 발생하였다. 혈압 135/86 mmHg, 맥박 195회/분, 호흡 16회/분, 체온 36.8°C 이다. 심전도 <사진>이다. 진단은?\n\nHR 195\n\nQRSD 78\nQT 260\nQTc 468\n\n-- AXIS --\nP 0\nQRS 86\nT 41\n\nStandard 12\nKNUH - KNUH (500-50000-30)\nNot confirmed",
+ "options_clean": [
+  "동성빈맥",
+  "방실결절회귀빈맥",
+  "심방세동",
+  "심방조동",
+  "심실빈맥"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0', '12', '260', '30', '41'] extra=[]"
+}

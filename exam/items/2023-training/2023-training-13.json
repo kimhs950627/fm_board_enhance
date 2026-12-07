@@ -1,0 +1,40 @@
+{
+ "src_page": 11,
+ "qnum": "13",
+ "stem": "20세 남자가 오토바이 사고 후 무릎 통증으로 응급실로 왔다. 혈압 146/92 mmHg, 맥박 92회/분, 호흡 16회/분, 체온 36.5℃이다. 오른쪽 안쪽 무릎이 부어있고, 압통이 있다. 무릎 X선 <사진>이다. 진단은?",
+ "options": [
+  "Rt. patellar fracture",
+  "Rt. tibial bicondylar fracture",
+  "Rt. Zbular body linear fracture",
+  "Rt. tibial tuberosity avulsion fracture",
+  "Rt. lateral femoral condyle depressed fracture"
+ ],
+ "answer": "Rt. lateral femoral condyle depressed fracture",
+ "answer_source": "가답안 By KMC",
+ "explanation": "deep sulcus terminalis sign 이 있습니다.\n[오답선지 해설] ㉮ Rt. patellar fracture: 이것은 슬개골(무릎뼈) 골절을 의미합니다. 슬개골 골절은 보통 슬개골 자체에 국한되는 골절선을 보여야 합니다. ㉯ Rt. tibial bicondylar fracture: 경골 양측의 관절 부분에 해당하는 골절입니다. 경골의 양쪽이 분명하게 골절된 모습을 보여야 합니다. ㉰ Rt. Zbular body linear fracture: 이것은 경골의 골체에 선형 골절이 있는 경우를 가리킵니다. 선형 골절은 경골의 길이 방향으로 직선적인 골절선을 보여야 합니다. ㉱ Rt. tibial tuberosity avulsion fracture: 이것은 경골 돌기가 떨어져 나간 골절을 의미합니다. 이 부위는 무릎 아래 경골의 전면에서 볼 수 있어야 합니다. ㉲ Rt. lateral femoral condyle depressed fracture: 이것은 대퇴골 외측의 관절 부위가 하방으로 꺼진 골절을 의미합니다. 이는 대퇴골의 하단 부분에서 관절면이 아래로 파인 모습을 보여야 합니다.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "무릎 X선 사진",
+  "해당부위가 OS 동기가 알려준 Rt. lateral femral condyle depressed Fx (사진PDF참고)"
+ ],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-13",
+ "answer_raw": "Rt. lateral femoral condyle depressed fracture",
+ "images": [
+  "exam/images/2023-training/p0011-1.webp"
+ ],
+ "stem_clean": "20세 남자가 오토바이 사고 후 무릎 통증으로 응급실로 왔다. 혈압 146/92 mmHg, 맥박 92회/분, 호흡 16회/분, 체온 36.5℃이다. 오른쪽 안쪽 무릎이 부어있고, 압통이 있다. 무릎 X선 <사진>이다. 진단은?",
+ "options_clean": [
+  "Rt. patellar fracture",
+  "Rt. tibial bicondylar fracture",
+  "Rt. Zbular body linear fracture",
+  "Rt. tibial tuberosity avulsion fracture",
+  "Rt. lateral femoral condyle depressed fracture"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['zbular'] extra=['fibular']"
+}

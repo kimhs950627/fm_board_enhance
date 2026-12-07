@@ -1,0 +1,25 @@
+{
+ "src_page": 4,
+ "qnum": "84",
+ "stem": "남자 성기궤양 수포동반 재발",
+ "options": [],
+ "answer": "valacyclovir",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-84",
+ "answer_raw": "valacyclovir",
+ "stem_raw": "남자 성기궤양 수포동반 재발",
+ "stem_clean": "남자 성기 궤양, 수포 동반, 재발",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

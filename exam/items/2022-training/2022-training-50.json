@@ -1,0 +1,41 @@
+{
+ "src_page": 58,
+ "qnum": "50",
+ "stem": "57세 남자가 어제부터 '밖에서 누가 왔다 갔다 한다'며 불안해하고, 식은땀을 계속 흘린다고 한다. 20년 동안 매일 소주 3병을 마셨는데, 3일 전부터 몸살 기운이 있어 술을 마시지 않았다고 한다. 우선 투여할 약제는?",
+ "options": [
+  "naltrexone",
+  "propranolol",
+  "acamprosate",
+  "carbamazepine",
+  "chlordiazepoxide"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "알코올 중독 치료\n- 혐오조건화 Disulhram, Calcium carbamide\n보상 감소 Naltrexone (음주 시 좋은 느낌 차단)\n대체요법 Acamprosate (금주 시 좋지 않은 느낌 차단) - 신장 배설, 간 위험x\n- 금단 증상 종료 후 - 항갈망제 3-6개월 이상 처방 - naltrexone, acamprosate\nQ. 황홀감 때문에 술마시는 사람, 금단 증상 후 사용하기 좋은 약물? - Naltrexone\n알코올 금단 섬망\n- 환각, 의식혼탁 등 섬망\n- 주로 환시, 벌레 같은 생물체, 괴물 등의 환시\n- tx. : chlordiazepoxide, lorazepam IV - 망상/환각 haloperidol\n*노인, 간 기능 저하 환자 : lorazepam, oxazepam",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-50",
+ "answer_raw": "5",
+ "stem_raw": "57세 남자가 어제부터 '밖에서 누가 왔다 갔다 한다'며 불안해하고, 식은땀을 계속 흘린다고 한다. 20년 동안 매일 소주 3병을 마셨는데, 3일 전부터 몸살 기운이 있어 술을 마시지 않았다고 한다. 우선 투여할 약제는?",
+ "stem_clean": "57세 남자가 어제부터 '밖에서 누가 왔다 갔다 한다'며 불안해하고, 식은땀을 계속 흘린다고 한다. 20년 동안 매일 소주 3병을 마셨는데, 3일 전부터 몸살 기운이 있어 술을 마시지 않았다고 한다. 우선 투여할 약제는?",
+ "options_raw": [
+  "naltrexone",
+  "propranolol",
+  "acamprosate",
+  "carbamazepine",
+  "chlordiazepoxide"
+ ],
+ "options_clean": [
+  "naltrexone",
+  "propranolol",
+  "acamprosate",
+  "carbamazepine",
+  "chlordiazepoxide"
+ ],
+ "rewrite": "ok"
+}

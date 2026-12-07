@@ -1,0 +1,24 @@
+{
+ "src_page": 81,
+ "qnum": null,
+ "stem": "만성신부전으로 투석중인 환자. anemia.. lab은 만성빈혈..",
+ "options": [],
+ "answer": "epo",
+ "answer_source": "가답안",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h04b0c890",
+ "answer_raw": "epo",
+ "stem_clean": "만성신부전으로 투석중인 환자. anemia.. lab은 만성빈혈..",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['anemia'] extra=[]"
+}

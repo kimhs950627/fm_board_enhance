@@ -1,0 +1,44 @@
+{
+ "src_page": 129,
+ "qnum": "79",
+ "stem": "52세 남자가 건강검진에서 고혈압과 이상지질혈증이 확인되었다. 평소 잦은 음주와 흡연을 하고 있고, 최근 체중도 많이 증가했다. 현재까지 \"평소 질문된 식습관으로 인해 체중이 증가했는데 체중조절을 위해 스스로 어떻게 관리하고 있나요?\" 라고 물었다. BATHE 면담 기법 단계 어디에 해당하는가?",
+ "options": [
+  "background",
+  "affect",
+  "trouble",
+  "handling",
+  "empathy"
+ ],
+ "answer": "4",
+ "answer_source": "원문 표시",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-79",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2025-training-2/p0129-1.webp"
+ ],
+ "stem_raw": "52세 남자가 건강검진에서 고혈압과 이상지질혈증이 확인되었다. 평소 잦은 음주와 흡연을 하고 있고, 최근 체중도 많이 증가했다. 현재까지 \"평소 질문된 식습관으로 인해 체중이 증가했는데 체중조절을 위해 스스로 어떻게 관리하고 있나요?\" 라고 물었다. BATHE 면담 기법 단계 어디에 해당하는가?",
+ "stem_clean": "52세 남자가 건강검진에서 고혈압과 이상지질혈증이 확인되었다. 평소 잦은 음주와 흡연을 하고 있고, 최근 체중도 많이 증가했다. 현재까지 \"평소 질문된 식습관으로 인해 체중이 증가했는데 체중조절을 위해 스스로 어떻게 관리하고 있나요?\"라고 물었다. BATHE 면담 기법 단계 어디에 해당하는가?",
+ "options_raw": [
+  "background",
+  "affect",
+  "trouble",
+  "handling",
+  "empathy"
+ ],
+ "options_clean": [
+  "background",
+  "affect",
+  "trouble",
+  "handling",
+  "empathy"
+ ],
+ "rewrite": "ok"
+}

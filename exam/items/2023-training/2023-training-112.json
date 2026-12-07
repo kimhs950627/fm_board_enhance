@@ -1,0 +1,43 @@
+{
+ "src_page": 99,
+ "qnum": "112",
+ "stem": "11세 남아가 학교에서 국가예방접종인 파상풍/디프테리아 접종을 받으라는 안내를 받고 왔다. 5세 때, DTaP 5차 접종을 했다고 한다. 접종할 백신은?",
+ "options": [
+  "DT",
+  "Td",
+  "DTP",
+  "DTaP",
+  "Tdap"
+ ],
+ "answer": "마",
+ "answer_source": "가답안",
+ "explanation": "㉲ Tdap: 성인용 디프테리아-파상풍-백일해 백신으로, 11세 이상 청소년과 성인에서 추가 접종용으로 사용됩니다. DTaP 5차 접종 후 추가로 필요한 예방접종입니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-112",
+ "answer_raw": "마",
+ "stem_raw": "11세 남아가 학교에서 국가예방접종인 파상풍/디프테리아 접종을 받으라는 안내를 받고 왔다. 5세 때, DTaP 5차 접종을 했다고 한다. 접종할 백신은?",
+ "stem_clean": "11세 남아가 학교에서 국가예방접종인 파상풍/디프테리아 접종을 받으라는 안내를 받고 왔다. 5세 때 DTaP 5차 접종을 했다고 한다. 접종할 백신은?",
+ "options_raw": [
+  "DT",
+  "Td",
+  "DTP",
+  "DTaP",
+  "Tdap"
+ ],
+ "options_clean": [
+  "DT",
+  "Td",
+  "DTP",
+  "DTaP",
+  "Tdap"
+ ],
+ "rewrite": "ok"
+}

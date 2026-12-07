@@ -1,0 +1,39 @@
+{
+ "src_page": 30,
+ "qnum": "32",
+ "stem": "65세 남자가 열이 나서 왔다. 3일 전부터 열감이 있고 온몸이 떨렸으며, 하루 전 부터는 호흡곤란으로 숨쉬기가 어려웠다고 한다. 혈압 80/50 mmHg, 맥박 110회/분, 호흡 22회/분, 체온 38.5℃, 산소포화도 91%이다. 양폐야에서 흡기성 수포음이 들린다. 혈액검사 결과는 다음과 같다. 가슴 X선 <사진>이다. 조치는?\nHb 12.7 g/dL, WBC 16,430/mm3, Platelet 365,000/mm3\nBUN/Creatinine 26.0/0.99 mg/dL\nAST/ALT 29/35 IU/L\nLactate dehydrogenase 451 U/L (참고치 125-220)\nD-dimer 1,090 ng/mL (참고치 220-740)\nFibrinogen 490 mg/dL (참고치 233-496)\nFerritin 492 pg/mL (참고치 29-248)\nhs-CRP 12.6 mg/L (참고치 <0.05)\nSARS-CoV-2 RT-PCR Positive",
+ "options": [
+  "molnupiravir 경구 투여",
+  "nirmatrelvir/ritonavir 경구 투여",
+  "dexamethasone 정맥주사",
+  "ceftriaxone 정맥주사",
+  "regdanvimab 정맥주사"
+ ],
+ "answer": "IV 스테로이드",
+ "answer_source": "가답안 By KMC",
+ "explanation": "이 65세 남성은 현재 COVID-19 감염상태로 현재 severe 상태로 볼 수 있으며 우선적으로 스테로이드 치료를 시작하는것이 적절해 보입니다. Ceftriaxon은 2차세균감염 방지를 위한 예방적 치료로 사용할 수 있어보이며 카페논의에 따르면 regadanvimab은 적응증이 되지 않는것으로 생각되어지기때문에 우선적으로 중증치료인 스테로이드를 고르겠으며. 선지에는 없지만 가장 우선적으로 시행해야할 것은 O2 공급으로 생각되어집니다.\n\n[오답선지 해설] Molnupiravir (㉮): 경구 항바이러스제로, COVID-19 감염 초기 단계에서 중증으로의 진행을 방지하기 위해 사용됩니다. Nirmatrelvir/Ritonavir (㉯): 또 다른 경구 항바이러스제로, 특히 초기 감염에서 중증 질환을 예방하는데 효과적입니다. Dexamethasone (㉰): 정맥주사 스테로이드로, 중증 COVID-19 환자에서 염증 반응을 줄이고 사망률을 감소시키는데 사용됩니다. Ceftriaxone (㉱): 광범위 항생제로, 이 환자의 경우에는 2차 세균 감염의 가능성에 대비하여 사용할 수 있습니다. Regdanvimab (㉲): 정맥주사 항체 치료제로, COVID-19 감염 초기 단계에서 중증으로의 진행을 방지하기 위해 사용됩니다.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "가슴 X선 사진"
+ ],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-32",
+ "answer_raw": "IV 스테로이드",
+ "images": [
+  "exam/images/2023-training/p0030-1.webp"
+ ],
+ "stem_clean": "65세 남자가 열이 나서 왔다. 3일 전부터 열감이 있고 온몸이 떨렸으며, 하루 전 부터는 호흡곤란으로 숨쉬기가 어려웠다고 한다. 혈압 80/50 mmHg, 맥박 110회/분, 호흡 22회/분, 체온 38.5℃, 산소포화도 91%이다. 양폐야에서 흡기성 수포음이 들린다. 혈액검사 결과는 다음과 같다. 가슴 X선 <사진>이다. 조치는?\nHb 12.7 g/dL, WBC 16,430/mm3, Platelet 365,000/mm3\nBUN/Creatinine 26.0/0.99 mg/dL\nAST/ALT 29/35 IU/L\nLactate dehydrogenase 451 U/L (참고치 125-220)\nD-dimer 1,090 ng/mL (참고치 220-740)\nFibrinogen 490 mg/dL (참고치 233-496)\nFerritin 492 pg/mL (참고치 29-248)\nhs-CRP 12.6 mg/L (참고치 <0.05)\nSARS-CoV-2 RT-PCR Positive",
+ "options_clean": [
+  "molnupiravir 경구 투여",
+  "nirmatrelvir/ritonavir 경구 투여",
+  "dexamethasone 정맥주사",
+  "ceftriaxone 정맥주사",
+  "regdanvimab 정맥주사"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.05', '0.99', '1090', '12.6', '12.7'] extra=[]"
+}

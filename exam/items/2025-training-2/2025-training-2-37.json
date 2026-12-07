@@ -1,0 +1,45 @@
+{
+ "src_page": 56,
+ "qnum": "37",
+ "stem": "40세 남자가 여행부터 열나고 오한이 심해졌다. 기침과 콧물이 있고 침 삼킬 때 목이 아프다. 7살 아들이 5일 전 비슷한 증상을 보였고, 길랭-바레 증후군을 앓은 적이 있다. 혈압 120/80 mmHg, 맥박 78회/분, 호흡 20회/분, 체온 39.2℃이다. 혈액검사 결과는 다음과 같다. 가슴 X선 <사진>이다. 추가 검사는? Hb 12.8 g/dL, WBC 4,600/mm³ (Neutro 42%, Lympho 45%), platelet 167,000/mm³, BUN/Cr 7.0/0.6 mg/dL, AST/ALT 28/31 U/L, CRP 5 mg/L (참고치, <10)",
+ "options": [
+  "pneumococcal antigen",
+  "influenza A/B antigen",
+  "mycoplasma antibody",
+  "legionella antibody",
+  "Widal test"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "흉부 X선 사진"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-37",
+ "images": [
+  "exam/images/2025-training-2/p0056-page.webp"
+ ],
+ "stem_raw": "40세 남자가 여행부터 열나고 오한이 심해졌다. 기침과 콧물이 있고 침 삼킬 때 목이 아프다. 7살 아들이 5일 전 비슷한 증상을 보였고, 길랭-바레 증후군을 앓은 적이 있다. 혈압 120/80 mmHg, 맥박 78회/분, 호흡 20회/분, 체온 39.2℃이다. 혈액검사 결과는 다음과 같다. 가슴 X선 <사진>이다. 추가 검사는? Hb 12.8 g/dL, WBC 4,600/mm³ (Neutro 42%, Lympho 45%), platelet 167,000/mm³, BUN/Cr 7.0/0.6 mg/dL, AST/ALT 28/31 U/L, CRP 5 mg/L (참고치, <10)",
+ "stem_clean": "40세 남자가 여행 후 열이 나고 오한이 심해졌다. 기침과 콧물이 있으며 침을 삼킬 때 목이 아프다. 7세 아들이 5일 전 비슷한 증상을 보였고, 환자는 길랭-바레 증후군을 앓은 적이 있다. 혈압 120/80 mmHg, 맥박 78회/분, 호흡 20회/분, 체온 39.2℃이다. 혈액검사 결과는 다음과 같다. 가슴 X선 <사진>이다. 추가 검사는? Hb 12.8 g/dL, WBC 4,600/mm³ (Neutro 42%, Lympho 45%), platelet 167,000/mm³, BUN/Cr 7.0/0.6 mg/dL, AST/ALT 28/31 U/L, CRP 5 mg/L (참고치, <10)",
+ "options_raw": [
+  "pneumococcal antigen",
+  "influenza A/B antigen",
+  "mycoplasma antibody",
+  "legionella antibody",
+  "Widal test"
+ ],
+ "options_clean": [
+  "pneumococcal antigen",
+  "influenza A/B antigen",
+  "mycoplasma antibody",
+  "legionella antibody",
+  "Widal test"
+ ],
+ "rewrite": "ok"
+}

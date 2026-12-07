@@ -1,0 +1,25 @@
+{
+ "src_page": 6,
+ "qnum": "143",
+ "stem": "BPH 환자 기침하고, 주의해야할 약",
+ "options": [],
+ "answer": "슈도에페드린",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-143",
+ "answer_raw": "슈도에페드린",
+ "stem_raw": "BPH 환자 기침하고, 주의해야할 약",
+ "stem_clean": "BPH 환자가 기침할 때 주의해야 할 약물은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,41 @@
+{
+ "src_page": 20,
+ "qnum": "57",
+ "stem": "70대 할머니 양쪽 가슴통증과 호흡곤란으로 내원. 3개월 전 교통사고 후 뇌출혈로 인해 하지마비로 입원생활 하였음. 혈압 100/80 . 호흡수 110 청진상 특이소견 없음.",
+ "options": [
+  "폐렴",
+  "급성폐색전증",
+  "무기폐",
+  "공기기흉증(?기흉)",
+  "급성대동맥박리"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "CT 사진"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-57",
+ "answer_raw": "2",
+ "stem_clean": "70대 할머니 양쪽 가슴통증과 호흡곤란으로 내원. 3개월 전 교통사고 후 뇌출혈로 인해 하지마비로 입원생활 하였음. 혈압 100/80 . 호흡수 110 청진상 특이소견 없음.",
+ "options_clean": [
+  "폐렴",
+  "급성폐색전증",
+  "무기폐",
+  "공기기흉증(?기흉)",
+  "급성대동맥박리"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['mmhg']",
+ "images": [
+  "exam/images/2021-exam/p0020-page.webp"
+ ]
+}

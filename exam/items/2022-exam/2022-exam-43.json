@@ -1,0 +1,35 @@
+{
+ "src_page": 11,
+ "qnum": "43",
+ "stem": "동상 문제",
+ "options": [
+  "NSAID 투여",
+  "항생제"
+ ],
+ "answer": "NSAID 투여",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "uncertain_answer"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-43",
+ "answer_raw": "NSAID 투여",
+ "stem_raw": "동상 문제",
+ "stem_clean": "동상의 치료로 적절한 것은?",
+ "options_raw": [
+  "NSAID 투여",
+  "항생제"
+ ],
+ "options_clean": [
+  "NSAID 투여",
+  "항생제"
+ ],
+ "rewrite": "ok"
+}

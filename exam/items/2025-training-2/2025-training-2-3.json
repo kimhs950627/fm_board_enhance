@@ -1,0 +1,42 @@
+{
+ "src_page": 3,
+ "qnum": "3",
+ "stem": "44세 남자가 2개월 전부터 시작된 무기력감으로 왔다. 예후, 불면증이 함께 동반되었으며 기억력과 집중력도 떨어지고 의욕도 떨어진다고 한다. 3개월 전 직장에서 힘든 일을 겪으면서 우울증이 나타나기 시작했으며, 최근 남들 임상에 문제가 생기고 나서 더 증상이 심해졌다고 한다. 정신과도 곧갔다. 진단은? Beck Depression Inventory : 29 Beck Anxiety Inventory : 23",
+ "options": [
+  "우울장애",
+  "신체화장애",
+  "급성스트레스장애",
+  "외상후스트레스장애"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "손글씨로 '우울증'이라고 적힌 부분"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-3",
+ "images": [
+  "exam/images/2025-training-2/p0003-page.webp"
+ ],
+ "stem_raw": "44세 남자가 2개월 전부터 시작된 무기력감으로 왔다. 예후, 불면증이 함께 동반되었으며 기억력과 집중력도 떨어지고 의욕도 떨어진다고 한다. 3개월 전 직장에서 힘든 일을 겪으면서 우울증이 나타나기 시작했으며, 최근 남들 임상에 문제가 생기고 나서 더 증상이 심해졌다고 한다. 정신과도 곧갔다. 진단은? Beck Depression Inventory : 29 Beck Anxiety Inventory : 23",
+ "stem_clean": "44세 남자가 2개월 전부터 시작된 무기력감으로 내원하였다. 예후, 불면증이 함께 동반되었으며 기억력과 집중력도 떨어지고 의욕도 떨어진다고 한다. 3개월 전 직장에서 힘든 일을 겪으면서 우울증이 나타나기 시작했으며, 최근 남들 임상에 문제가 생기고 나서 더 증상이 심해졌다고 한다. 정신과도 곧 갔다. 진단은? Beck Depression Inventory: 29, Beck Anxiety Inventory: 23",
+ "options_raw": [
+  "우울장애",
+  "신체화장애",
+  "급성스트레스장애",
+  "외상후스트레스장애"
+ ],
+ "options_clean": [
+  "우울장애",
+  "신체화장애",
+  "급성스트레스장애",
+  "외상후스트레스장애"
+ ],
+ "rewrite": "ok"
+}

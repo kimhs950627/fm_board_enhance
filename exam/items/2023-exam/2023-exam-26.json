@@ -1,0 +1,30 @@
+{
+ "src_page": 44,
+ "qnum": "26",
+ "stem": "direct coombs test 양성이고 sphirocyte가 있는 환자..진단은? HS, autoimmune Hemolytic Anemia 등등 있었습니다. 비장이 커져있다는 hx 도 있었어요",
+ "options": [
+  "HS",
+  "autoimmune Hemolytic Anemia"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "복원"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-26",
+ "stem_clean": "direct coombs test 양성이고 sphirocyte가 있는 환자..진단은? HS, autoimmune Hemolytic Anemia 등등 있었습니다. 비장이 커져있다는 hx 도 있었어요",
+ "options_clean": [
+  "HS",
+  "autoimmune Hemolytic Anemia"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['anemia', 'autoimmune', 'hemolytic'] extra=['spherocyte']"
+}

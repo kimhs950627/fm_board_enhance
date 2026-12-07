@@ -1,0 +1,24 @@
+{
+ "src_page": 46,
+ "qnum": "81",
+ "stem": "pleural effusion 환자 다음 검사는? decubitus x-ray",
+ "options": [],
+ "answer": "decubitus x-ray",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-81",
+ "answer_raw": "decubitus x-ray",
+ "stem_clean": "pleural effusion 환자 다음 검사는? decubitus x-ray",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "option_count"
+}

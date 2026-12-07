@@ -1,0 +1,9 @@
+{
+ "id": "2021-training-02",
+ "division": "호흡기",
+ "topic": "총론",
+ "subtopic": "만성 기침 주요 감별진단",
+ "confidence": 0.75,
+ "reason": "만성 기침+객혈, 폐암 감별",
+ "reclassified": true
+}

@@ -1,0 +1,8 @@
+{
+ "id": "2022-training-ans-79",
+ "division": "심혈관",
+ "topic": "빈맥성 부정맥",
+ "subtopic": "심방세동 (Atrial fibrillation, AF, A.fib)",
+ "confidence": 0.6,
+ "reason": "심전도 진단 감별(SVT/VT/TdP/AF/AFL) 문항, 심방세동/조동 감별"
+}

@@ -1,0 +1,36 @@
+{
+ "src_page": 13,
+ "qnum": "110",
+ "stem": "10개월전 충수절제술 받고나서 복통 x-ray 소견에 장이 극심하게 부풀어있음",
+ "options": [
+  "코위관 감압",
+  "관장",
+  "개복술"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-110",
+ "stem_raw": "10개월전 충수절제술 받고나서 복통 x-ray 소견에 장이 극심하게 부풀어있음",
+ "stem_clean": "10개월 전 충수절제술을 받은 후 복통이 있으며, X-ray 소견상 장이 극심하게 부풀어 있음",
+ "options_raw": [
+  "코위관 감압",
+  "관장",
+  "개복술"
+ ],
+ "options_clean": [
+  "코위관 감압",
+  "관장",
+  "개복술"
+ ],
+ "rewrite": "ok"
+}

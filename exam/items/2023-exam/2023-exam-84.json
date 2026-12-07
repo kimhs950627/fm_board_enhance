@@ -1,0 +1,25 @@
+{
+ "src_page": 46,
+ "qnum": "84",
+ "stem": "무증상 임산부 도뇨관 요배양 검사에서 10^5 조치는? 경구항생제 주기",
+ "options": [],
+ "answer": "경구항생제 주기",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-84",
+ "answer_raw": "경구항생제 주기",
+ "stem_raw": "무증상 임산부 도뇨관 요배양 검사에서 10^5 조치는? 경구항생제 주기",
+ "stem_clean": "무증상 임산부의 도뇨관 요배양 검사에서 10^5 집락이 확인된 경우 적절한 조치는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

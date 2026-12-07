@@ -1,0 +1,30 @@
+{
+ "src_page": 6,
+ "qnum": "144",
+ "stem": "최근에 설거지 빡시게 한 병력과 함께 전형적인 주부습진 사진!",
+ "options": [],
+ "answer": "주부습진",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "전형적인 주부습진 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-144",
+ "answer_raw": "주부습진",
+ "stem_raw": "최근에 설거지 빡시게 한 병력과 함께 전형적인 주부습진 사진!",
+ "stem_clean": "최근에 설거지를 심하게 한 병력과 함께 전형적인 주부습진 소견을 보인다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2022-exam/p0006-page.webp"
+ ]
+}

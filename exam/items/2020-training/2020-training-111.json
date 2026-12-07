@@ -1,0 +1,37 @@
+{
+ "src_page": 140,
+ "qnum": "111",
+ "stem": "38세 여자가 2주 전부터 가슴이 두근거리고 땀이 많이 난다고 왔다. 3개월 전 여아를 정상 분만하였으며 모유 수유는 하지 않았고, 한 달 전부터 목 앞이 부었다고 한다. 혈압은 138/84 mmHg, 맥박수는 분당 118회, 호흡수는 분당 18회였고, 갑상선은 전체적으로 크게 만져지며 압통은 없었다. 검사 결과는 다음과 같다. 진단은?\nTSH < 0.01 mIU/L (참고치 0.34-4.25)\nT3 312 ng/dL (참고치 77-135), free T4 2.9 ng/dL (참고치 0.70-1.24)\nTSH receptor antibody 음성\nAnti-thyroid peroxidase antibody 85 IU/L (참고치 <35)\nThyroid scan: 섭취 감소",
+ "options": [
+  "Graves' disease",
+  "Riedel's thyroiditis",
+  "Subacute thyroiditis",
+  "Silent thyroiditis",
+  "Thyroid cancer"
+ ],
+ "answer": "4",
+ "answer_source": "해설",
+ "explanation": "[내분비내과]\n★ 두근거림: 심장 (생리적, PSVT, 조기심실수축 / 판막), 빈혈, 내분비 (크롬세포친화종, 갑상선항진증, 저혈당, 폐경후증후군)\nTSH 낮고, free T4 높고 > 갑상선중독증 (갑상선항진증)\nanti-TPO positive, anti TSH R negative, RAIU 감소 -> Multinodular goiter, toxic adenoma\n무통갑상샘염 (Painless thyroiditis) : 산후갑상샘염 (출산 후 3-6개월 사이) - 통증 없음, ESR 정상, anti-TPO (+), RAIU 감소 - 경과 관찰, beta-blocker (가슴 너무 뛸 때)\n아급성갑상샘염 (Subacute thyroiditis) : 심한 경부 통증, 압통, ESR 증가, anti-TPO (-) - aspirin, NSAIDs\ncf. Riedel fibrosing thyroiditis is a rare disease characterized by chronic inflammation and fibrosis of the thyroid gland.",
+ "explanation_source": "내분비내과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-111",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2020-training/p0140-1.webp"
+ ],
+ "stem_clean": "38세 여자가 2주 전부터 가슴이 두근거리고 땀이 많이 난다고 왔다. 3개월 전 여아를 정상 분만하였으며 모유 수유는 하지 않았고, 한 달 전부터 목 앞이 부었다고 한다. 혈압은 138/84 mmHg, 맥박수는 분당 118회, 호흡수는 분당 18회였고, 갑상선은 전체적으로 크게 만져지며 압통은 없었다. 검사 결과는 다음과 같다. 진단은?\nTSH < 0.01 mIU/L (참고치 0.34-4.25)\nT3 312 ng/dL (참고치 77-135), free T4 2.9 ng/dL (참고치 0.70-1.24)\nTSH receptor antibody 음성\nAnti-thyroid peroxidase antibody 85 IU/L (참고치 <35)\nThyroid scan: 섭취 감소",
+ "options_clean": [
+  "Graves' disease",
+  "Riedel's thyroiditis",
+  "Subacute thyroiditis",
+  "Silent thyroiditis",
+  "Thyroid cancer"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.01', '0.34', '0.70', '1.24', '135'] extra=[]"
+}

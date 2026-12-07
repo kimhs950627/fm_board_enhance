@@ -1,0 +1,31 @@
+{
+ "src_page": 10,
+ "qnum": "18",
+ "stem": "40세 남성, HTN, HL로 약을 먹고 있다. (항혈소판제는 없음) 검진내시경소견은 다음과 같다. \n다음중 해야할 조치는?",
+ "options": [
+  "경과관찰",
+  "위 절제술",
+  "생검",
+  "소작술"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-18",
+ "stem_clean": "40세 남성, HTN, HL로 약을 먹고 있다. (항혈소판제는 없음) 검진내시경소견은 다음과 같다. \n다음중 해야할 조치는?",
+ "options_clean": [
+  "경과관찰",
+  "위 절제술",
+  "생검",
+  "소작술"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['htn'] extra=[]"
+}

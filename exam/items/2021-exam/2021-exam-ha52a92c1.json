@@ -1,0 +1,35 @@
+{
+ "src_page": 18,
+ "qnum": null,
+ "stem": "55세 남자. 혼수상태로 응급실에 실려옴. 30분전 여관에서 발견. 방안에 술병과 약봉지 있었고. v/s stable. 외상혼적 없다. 포도당과 함께 투여해야할 약물은? (thiamine, naloxone, flumazenil, physostigmine, NAC중 3개 고르기)",
+ "options": [
+  "thiamine + flumazenil + NAC",
+  "thiamine + flumazenil + naloxone",
+  "thiamine + naloxone + NAC",
+  "flumazenil + naloxone + NAC",
+  "naloxone + flumazenil + physostigmine"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "thiamine-술\nflumazenil-BDZ\nnaloxone-opioid\nN-acetyl cystein-AAP\nphysostigmine-anticholinergics",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "no_answer"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-ha52a92c1",
+ "stem_clean": "55세 남자. 혼수상태로 응급실에 실려옴. 30분전 여관에서 발견. 방안에 술병과 약봉지 있었고. v/s stable. 외상혼적 없다. 포도당과 함께 투여해야할 약물은? (thiamine, naloxone, flumazenil, physostigmine, NAC중 3개 고르기)",
+ "options_clean": [
+  "thiamine + flumazenil + NAC",
+  "thiamine + flumazenil + naloxone",
+  "thiamine + naloxone + NAC",
+  "flumazenil + naloxone + NAC",
+  "naloxone + flumazenil + physostigmine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['stable'] extra=[]"
+}

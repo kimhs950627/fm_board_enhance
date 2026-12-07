@@ -1,0 +1,25 @@
+{
+ "src_page": 82,
+ "qnum": null,
+ "stem": "양성예측도 구하시오 a: 90, b: 60",
+ "options": [],
+ "answer": "6",
+ "answer_source": "원문 답",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h7966eaba",
+ "answer_raw": "60",
+ "stem_raw": "양성예측도 구하시오 a: 90, b: 60",
+ "stem_clean": "양성예측도를 구하시오. (a: 90, b: 60)",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,36 @@
+{
+ "src_page": 76,
+ "qnum": "87",
+ "stem": "임신 32주 여자가 어제부터 심한 질 소양감과 작열감이 생겨서 왔다. 냉도 많아진 느낌이지만, 냄새는 없었다. 임신 28주부터 당뇨병으로 혈당 조절 중이다. 회음부에 부종과 발적이 있고, 질벽 전반에 치즈처럼 희고 끈끈한 분비물이 관찰된다. 치료는?",
+ "options": [
+  "clindamycin 경구 투여",
+  "[uconazole 경구 투여",
+  "metronidazole 경구 투여",
+  "clotrimazole 국소 도포",
+  "hydrocortisone 국소 도포"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "질소양감/작열감/흰색 치즈같은분비물은 질칸디다증을 의심할수 있습니다. 치료는 플루코나졸이나, \"임산부에서 금기\" 입니다. 따라서 항진균제인 클로트리마졸을 국소도포합니다. 클로트리마졸은 질 칸디다증에 효과적이며, 특히 임신 중에도 안전하게 사용가능합니다.\n[오답선지 해설] ㉮ clindamycin 경구 투여: 클린다마이신은 세균성 질염 치료에 씁니다. ㉯ wuconazole 경구 투여: 임신 초기와 후기에 경구 플루코나졸 사용은 태아 기형과 관련이 있을 수 있어 임산부금기 ㉰ metronidazole 경구 투여: 메트로니다졸은 주로 세균성 질염이나 트리코모나스 질염에 사용합니다. ㉲ hydrocortisone 국소 도포: 스테로이드로, 가려움증을 일시적으로 완화할 수 있지만 감염 원인을 치료하지는 않습니다.\n[참고] 임신중에 경구 플루코나졸은 태아 TOF 발생 등 기형 유발 위험있어 금기. 국소도포제로 치료한다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "ocr"
+ ],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-87",
+ "answer_raw": "4",
+ "stem_clean": "임신 32주 여자가 어제부터 심한 질 소양감과 작열감이 생겨서 왔다. 냉도 많아진 느낌이지만, 냄새는 없었다. 임신 28주부터 당뇨병으로 혈당 조절 중이다. 회음부에 부종과 발적이 있고, 질벽 전반에 치즈처럼 희고 끈끈한 분비물이 관찰된다. 치료는?",
+ "options_clean": [
+  "clindamycin 경구 투여",
+  "[uconazole 경구 투여",
+  "metronidazole 경구 투여",
+  "clotrimazole 국소 도포",
+  "hydrocortisone 국소 도포"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['uconazole'] extra=['fluconazole']"
+}

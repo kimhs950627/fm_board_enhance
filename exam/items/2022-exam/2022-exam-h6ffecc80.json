@@ -1,0 +1,24 @@
+{
+ "src_page": 49,
+ "qnum": null,
+ "stem": "항암하는데 예방접종 2가지 고르기",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h6ffecc80",
+ "stem_raw": "항암하는데 예방접종 2가지 고르기",
+ "stem_clean": "항암 치료 중인 환자에게 예방접종이 필요한 2가지를 고르시오.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

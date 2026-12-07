@@ -1,0 +1,46 @@
+{
+ "src_page": 116,
+ "qnum": "94",
+ "stem": "90세 여자가 1주 전부터 시작된 복부 팽만감과 구토로 왔다. 고혈압과 치매로 약을 복용 중으로 40년 전 충수돌기 절제술을 받았다. 혈압은 155/90 mmHg, 맥박수는 분당 96회, 호흡수는 분당 16회, 체온 37.2도 였다. 진찰에서 복부에 여러 덩이가 촉진되었으며, 다음은 복부 X-선 <사진> 이다. 진단은?",
+ "options": [
+  "postoperative ileus",
+  "gallstone ileus",
+  "paralytic ileus",
+  "pancreatitis",
+  "malignant bowel obstruction"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": "[소화기내과]\n★ 구토 감별진단: 소아(날문협착증, 장중첩증), 신경(BPPV, 뇌수막염, 뇌출혈), 정신(신경성 폭식증), 감염(식중독, 급성 담낭염), 염증/폐색(위염, 위궤양, 십이지장 궤양, 위암)\n기계적 장폐색 mechanical ileus\n- 이전 복부 수술 이력, 조용한 기간 사이 두고 점점 강해지는 장음\n- AXR : step ladder sign cf. adynamic ileus : 같은 높이\n- tx. : 보존적 치료 (감압 NG tube, 수분 전해질 보충), 완전 폐색시에는 반드시 수술\n수술 필요한 경우 - strangulation, peritoneal irritation signs, incarcerated external hernia, midgut volvulus\ncf. 가스 아예 안보이면 완전 장폐색 의심\ncf. 커피콩 모양 종괴: 궤양성 담낭 담낭염\n=> old age, AXR 에서 air-fluid level 로 mechanical ileus 소견, post-op 소견이라 하기엔 40년 전이라 오래 되기도 했고, multiple mass 확인되는 것으로 미루어 보아 cancer 일 가능성 높음.",
+ "explanation_source": "원문",
+ "images_hint": [
+  "복부 X-선 사진 두 장"
+ ],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-94",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2021-training/p0116-page.webp"
+ ],
+ "stem_raw": "90세 여자가 1주 전부터 시작된 복부 팽만감과 구토로 왔다. 고혈압과 치매로 약을 복용 중으로 40년 전 충수돌기 절제술을 받았다. 혈압은 155/90 mmHg, 맥박수는 분당 96회, 호흡수는 분당 16회, 체온 37.2도 였다. 진찰에서 복부에 여러 덩이가 촉진되었으며, 다음은 복부 X-선 <사진> 이다. 진단은?",
+ "stem_clean": "90세 여자가 1주 전부터 시작된 복부 팽만감과 구토로 왔다. 고혈압과 치매로 약을 복용 중이며, 40년 전 충수돌기 절제술을 받았다. 혈압은 155/90 mmHg, 맥박수는 분당 96회, 호흡수는 분당 16회, 체온은 37.2도였다. 진찰에서 복부에 여러 덩이가 촉진되었으며, 다음은 복부 X-선 <사진>이다. 진단은?",
+ "options_raw": [
+  "postoperative ileus",
+  "gallstone ileus",
+  "paralytic ileus",
+  "pancreatitis",
+  "malignant bowel obstruction"
+ ],
+ "options_clean": [
+  "postoperative ileus",
+  "gallstone ileus",
+  "paralytic ileus",
+  "pancreatitis",
+  "malignant bowel obstruction"
+ ],
+ "rewrite": "ok"
+}

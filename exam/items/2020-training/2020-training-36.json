@@ -1,0 +1,44 @@
+{
+ "src_page": 43,
+ "qnum": "36",
+ "stem": "고혈압이 있는 60세 남자가 2일 전 입이 왼쪽으로 돌아갔다며 왔다. 우측 눈을 감지 못했고, 눈을 치켜들 때 우측 이마 주름이 없었다. 그 외 신경학적 이상 소견은 없었다. 치료제는?",
+ "options": [
+  "Aspirin",
+  "Warfarin",
+  "Prednisone",
+  "Propranolol",
+  "Ceftriaxone"
+ ],
+ "answer": "3",
+ "answer_source": "해설",
+ "explanation": "안면신경마비 (Facial nerve palsy) : 얼굴 근육 분포하는 뇌신경 이상에 의해 한쪽 얼굴 마비\n(1) 중추성 : 이마 주름은 보존 - CT, MR 로 뇌병변 확인 후 치료\n(2) 말초성, 벨 마비 : 감각저 중상 시작, 7일 이내 최고조, 귀 뒤쪽에서 통증, 마비된 쪽 맛 소실, 이마 안됨\n치료 - 스테로이드\ncf. 람세이 헌트 증후군 (Ramsay-Hunt syndrome) : 대상포진 바이러스, 귀 점막 수포 - 스테로이드, 항바이러스제\n답. 3) Prednisone",
+ "explanation_source": "이비인후과, 신경과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-36",
+ "answer_raw": "3",
+ "images": [
+  "exam/images/2020-training/p0043-1.webp"
+ ],
+ "stem_raw": "고혈압이 있는 60세 남자가 2일 전 입이 왼쪽으로 돌아갔다며 왔다. 우측 눈을 감지 못했고, 눈을 치켜들 때 우측 이마 주름이 없었다. 그 외 신경학적 이상 소견은 없었다. 치료제는?",
+ "stem_clean": "고혈압이 있는 60세 남자가 2일 전부터 입이 왼쪽으로 돌아갔다며 내원하였다. 우측 눈을 감지 못했고, 눈을 치켜들 때 우측 이마 주름이 없었다. 그 외 신경학적 이상 소견은 없었다. 치료제는?",
+ "options_raw": [
+  "Aspirin",
+  "Warfarin",
+  "Prednisone",
+  "Propranolol",
+  "Ceftriaxone"
+ ],
+ "options_clean": [
+  "Aspirin",
+  "Warfarin",
+  "Prednisone",
+  "Propranolol",
+  "Ceftriaxone"
+ ],
+ "rewrite": "ok"
+}

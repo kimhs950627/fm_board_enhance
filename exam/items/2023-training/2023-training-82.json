@@ -1,0 +1,41 @@
+{
+ "src_page": 73,
+ "qnum": "82",
+ "stem": "60세 남자가 체중조절을 위해 왔다. 키 168 cm, 몸무게 98 kg이다. 5년 전 당뇨병, 이상지질혈증으로 진단받았으나 처방약을 제대로 복용하지 않다가, 2년 전 협심증으로 시술받은 후 aspirin, clopidogrel, rosuvastatin/ezetimibe, glimepiride/metformin, bisoprolol을 규칙적으로 복용하고 있다. 담배는 하루 1갑씩 30년을 피우다 2년 전부터 금연 중이나 술은 주당 소주 4병 정도 마신다. 3개월 전 급성췌장염으로 입원치료를 받았다. 혈압 120/70 mmHg, 맥박 96회/분, 호흡 20회/분, 체온 36.7℃이다. 비만 치료제는?",
+ "options": [
+  "liraglutide",
+  "phentermine",
+  "phendimetrazine",
+  "naltrexone/bupropion",
+  "phentermine/topiramate"
+ ],
+ "answer": "㉱",
+ "answer_source": "가답안",
+ "explanation": "비만치료제 처방전, 각 치료제별 금기를 알고있는가를 물어보는 질문이라고 생각합니다. 주어진 환자는 당뇨병, 이상지질혈증, 그리고 과거 협심증 시술을 받은 병력이 있으며, 현재 여러 가지 심혈관계와 당뇨병 관련 약물을 복용하고 있습니다. 또한, 최근 급성췌장염을 경험했습니다. 교감신경흥분제제들은 협심증 질환병력이 있어 금기입니다 (나,다,마) 췌장염 hx가 있으면 DPP4는 금기입니다. SU또한 CV Risk있으면 금기입니다. 리라글루타이드는 췌장염 Hx가 있으면 주의가 필요합니다 최근연구에서 부프로피온/날트렉손은 협심증 hx가 있으면 주의가 필요합니다, 문제의 의도는 ㉱ 를 고르라는것으로 생각되어지고 개인적으로 답은 없다고 생각합니다. ㉮ Liraglutide: GLP-1 수용체 작용제로, 비만 치료에 효과적이며 당뇨병 관리에도 사용됩니다. 심혈관계 질환의 위험을 감소시키는 효과도 입증되었으므로 이 환자에게 적합할 수 있으나 Liraglutide는 급성 췌장염의 위험을 증가시킬 수 있어 Hx가 있는 환자에게 처방하지 않는것이 권장됩니다. ㉯ Phentermine: 식욕 억제제로 단기간 사용되며, 심혈관계에 부담을 줄 수 있어 협심증 및 심혈관 질환 병력이 있는 환자에게는 금기입니다. ㉰ Phendimetrazine: Phentermine과 비슷한 식욕 억제제로, 같은 이유로 심혈관 질환을 가진 환자에게는금기입니다. ㉱ Naltrexone/Bupropion: 식욕 억제와 보상 회로 조절 효과가 있으나, 최근연구에서 협심증이 있는 환자에서 \"주의\"가 필요한 약물이라고 알려져있습니다. 허나 문제출제년도(2023) 이전 을 고려하면,,, 의도자체는 ㉱를 고르라고 생각되어지는 문제이나 현시점(2024)에서는 답이 없는쪽에 가깝다고 생각합니다. ㉲ Phentermine/Topiramate: 또한 효과적인 체중 감소 약물이지만, 교감신경흥분제(phentermine) 성분이 포함되어 있어 협심증 병력 환자에게는 금기라고 볼 수 있겠습니다. 5] 참고할만한 카페 / 채팅방 논의 내용 : liraglutide는 췌장염 병력이 있어 완전 금기입니다 ㅅㅂ 3개월전 췌장염으로 입원까지 했었기 때문에 지금 쓰는건 바람직하지 않아보입니다. phenternine/phendimetrazine 같은 경우 심혈관계 병력이 있는 경우 안쓰는게 좋다고 합니다. 현재 담배는 끊었지만, 금연중이고 술은 먹고있으므로 naltrexone/bupropion 금연 금주도 도와주는 콘트라브가 가장 적절해보입니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-82",
+ "answer_raw": "㉱",
+ "stem_raw": "60세 남자가 체중조절을 위해 왔다. 키 168 cm, 몸무게 98 kg이다. 5년 전 당뇨병, 이상지질혈증으로 진단받았으나 처방약을 제대로 복용하지 않다가, 2년 전 협심증으로 시술받은 후 aspirin, clopidogrel, rosuvastatin/ezetimibe, glimepiride/metformin, bisoprolol을 규칙적으로 복용하고 있다. 담배는 하루 1갑씩 30년을 피우다 2년 전부터 금연 중이나 술은 주당 소주 4병 정도 마신다. 3개월 전 급성췌장염으로 입원치료를 받았다. 혈압 120/70 mmHg, 맥박 96회/분, 호흡 20회/분, 체온 36.7℃이다. 비만 치료제는?",
+ "stem_clean": "60세 남자가 체중조절을 위해 왔다. 키 168 cm, 몸무게 98 kg이다. 5년 전 당뇨병, 이상지질혈증으로 진단받았으나 처방약을 제대로 복용하지 않다가, 2년 전 협심증으로 시술받은 후 aspirin, clopidogrel, rosuvastatin/ezetimibe, glimepiride/metformin, bisoprolol을 규칙적으로 복용하고 있다. 담배는 하루 1갑씩 30년을 피우다 2년 전부터 금연 중이나 술은 주당 소주 4병 정도 마신다. 3개월 전 급성췌장염으로 입원치료를 받았다. 혈압 120/70 mmHg, 맥박 96회/분, 호흡 20회/분, 체온 36.7℃이다. 비만 치료제는?",
+ "options_raw": [
+  "liraglutide",
+  "phentermine",
+  "phendimetrazine",
+  "naltrexone/bupropion",
+  "phentermine/topiramate"
+ ],
+ "options_clean": [
+  "liraglutide",
+  "phentermine",
+  "phendimetrazine",
+  "naltrexone/bupropion",
+  "phentermine/topiramate"
+ ],
+ "rewrite": "ok"
+}

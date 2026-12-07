@@ -1,0 +1,41 @@
+{
+ "src_page": 67,
+ "qnum": null,
+ "stem": "55세 남자가 가슴 두근거림으로 왔다. 뇌 자기공명영상 촬영 중 갑자기 나타났으며 숨이 막히는 느낌이 들고 어지럽다가 죽을지도 모른다는 생각에 더 이상 견디지 못하고 중단하였다. 혈압 140/90 mmHg, 맥박 96회/분, 호흡 20회/분, 체온 36.5°C이다. 심음은 정상이며 심전도는 정상 리듬이 확인된다. 우선 투여할 치료제는?",
+ "options": [
+  "fluoxetine",
+  "buspirone",
+  "alprazolam",
+  "propranolol",
+  "risperidone"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h35fcde81",
+ "images": [],
+ "stem_raw": "55세 남자가 가슴 두근거림으로 왔다. 뇌 자기공명영상 촬영 중 갑자기 나타났으며 숨이 막히는 느낌이 들고 어지럽다가 죽을지도 모른다는 생각에 더 이상 견디지 못하고 중단하였다. 혈압 140/90 mmHg, 맥박 96회/분, 호흡 20회/분, 체온 36.5°C이다. 심음은 정상이며 심전도는 정상 리듬이 확인된다. 우선 투여할 치료제는?",
+ "stem_clean": "55세 남자가 가슴 두근거림으로 왔다. 뇌 자기공명영상 촬영 중 갑자기 나타났으며 숨이 막히는 느낌이 들고 어지럽다가 죽을지도 모른다는 생각에 더 이상 견디지 못하고 중단하였다. 혈압 140/90 mmHg, 맥박 96회/분, 호흡 20회/분, 체온 36.5°C이다. 심음은 정상이며 심전도는 정상 리듬이 확인된다. 우선 투여할 치료제는?",
+ "options_raw": [
+  "fluoxetine",
+  "buspirone",
+  "alprazolam",
+  "propranolol",
+  "risperidone"
+ ],
+ "options_clean": [
+  "fluoxetine",
+  "buspirone",
+  "alprazolam",
+  "propranolol",
+  "risperidone"
+ ],
+ "rewrite": "ok"
+}

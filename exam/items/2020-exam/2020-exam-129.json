@@ -1,0 +1,25 @@
+{
+ "src_page": 19,
+ "qnum": "129",
+ "stem": "매독 야르히... 1주간격 2회 더",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "ocr",
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-129",
+ "stem_raw": "매독 야르히... 1주간격 2회 더",
+ "stem_clean": "매독 야르히... 1주 간격으로 2회 더",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": 1,
+ "qnum": "2",
+ "stem": "갑상선 항진 약 먹고 인후통에 발열, 편도부음",
+ "options": [],
+ "answer": "약 끊고 항생제(무과립구증)",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-2",
+ "answer_raw": "약 끊고 항생제(무과립구증)",
+ "stem_raw": "갑상선 항진 약 먹고 인후통에 발열, 편도부음",
+ "stem_clean": "갑상선 항진 약 복용 후 인후통과 발열, 편도 부종이 발생한 환자이다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

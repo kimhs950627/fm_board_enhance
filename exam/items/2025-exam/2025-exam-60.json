@@ -1,0 +1,33 @@
+{
+ "src_page": 30,
+ "qnum": "60",
+ "stem": "78세 여자가 손이 “꼬이고 저린다”고 응급실에 왔다. 1주 전 외래에서 골밀도 검사상 T-score -3.1로 골다공증 진단을 받고 데노수맙(denosumab) 피하주사를 처음 맞았다. 주사 후 입 주위 저림과 손과 종아리에 쥐가 자주난다고 하였고 오늘 증상이 더 심해졌다고 한다. 혈액검사 결과는 다음과 같다 혈액검사 : Na 140 / Ca 6.6 / P 5.8 / 25(OH)VitD 12 추가적인 처치는?",
+ "options": [
+  "Estrogen",
+  "Raloxifene",
+  "Risedronate",
+  "Calcitonin",
+  "Vit D with Calcium"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-60",
+ "stem_clean": "78세 여자가 손이 “꼬이고 저린다”고 응급실에 왔다. 1주 전 외래에서 골밀도 검사상 T-score -3.1로 골다공증 진단을 받고 데노수맙(denosumab) 피하주사를 처음 맞았다. 주사 후 입 주위 저림과 손과 종아리에 쥐가 자주난다고 하였고 오늘 증상이 더 심해졌다고 한다. 혈액검사 결과는 다음과 같다 혈액검사 : Na 140 / Ca 6.6 / P 5.8 / 25(OH)VitD 12 추가적인 처치는?",
+ "options_clean": [
+  "Estrogen",
+  "Raloxifene",
+  "Risedronate",
+  "Calcitonin",
+  "Vit D with Calcium"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['12'] extra=['12.']"
+}

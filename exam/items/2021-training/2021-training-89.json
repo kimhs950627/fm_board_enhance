@@ -1,0 +1,37 @@
+{
+ "src_page": 111,
+ "qnum": "89",
+ "stem": "인플루엔자 유행시기에 전날 병원을 방문했던 환자가 influenza type A/H1N1 에 감염되었음이 확인되었다. 당시 진료한 35세 의료인은 현재 열, 기침, 콧물 등의 증상이 전혀 없고, 특이 병력도 없다. 올해 인플루엔자 예방접종을 아직 시행받지 않았다. 조치는?",
+ "options": [
+  "rimantadine",
+  "oseltamivir + live vaccine",
+  "oseltamivir + inactivated vaccine",
+  "amantadine + live vaccine",
+  "amantadine + inactivated vaccine"
+ ],
+ "answer": "3",
+ "answer_source": "원문",
+ "explanation": "[감염내과]\n인플루엔자 (Influenza) : A, B, C type - Type A 는 표면 항원인 H, N 에 의해 아형으로 분류\n증상: 전신적 증상 - 갑자기 시작되는 발열, 오한, 두통, 근육통 + 호흡기 증상 (마른기침, 콧물 등)\ncf. 전신 증상이 좋아지면 호흡기 증상이 두드러짐\n합병증: Pneumonia (S. pneumoniae), Reye syndrome (aspirin 투여시 빈도 증가)\n치료: 대증적 치료, antiviral therapy (amantadine (A만 효과적), rimantadine, zanamivir (A,B 모두), oseltamivir (A,B 모두))\n예방: Inactivated influenza vaccines - 계란 알레르기가 있으면 금기\nChemoprophylaxis (oseltamivir, zanamivir) - influenza A 예방에서 유효 - Live attenuated vaccine 과 투여할 때는 2주 후에 투약, inactivated vaccine 과는 additive 할 수 있음",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-89",
+ "answer_raw": "3",
+ "images": [
+  "exam/images/2021-training/p0111-1.webp"
+ ],
+ "stem_clean": "인플루엔자 유행시기에 전날 병원을 방문했던 환자가 influenza type A/H1N1 에 감염되었음이 확인되었다. 당시 진료한 35세 의료인은 현재 열, 기침, 콧물 등의 증상이 전혀 없고, 특이 병력도 없다. 올해 인플루엔자 예방접종을 아직 시행받지 않았다. 조치는?",
+ "options_clean": [
+  "rimantadine",
+  "oseltamivir + live vaccine",
+  "oseltamivir + inactivated vaccine",
+  "amantadine + live vaccine",
+  "amantadine + inactivated vaccine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['h1n1'] extra=['1']"
+}

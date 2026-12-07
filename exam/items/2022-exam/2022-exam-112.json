@@ -1,0 +1,24 @@
+{
+ "src_page": 5,
+ "qnum": "112",
+ "stem": "갑상선약 먹어도 TSH 7",
+ "options": [],
+ "answer": "증량",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-112",
+ "answer_raw": "증량",
+ "stem_clean": "갑상선약 먹어도 TSH 7",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['tsh'] extra=[]"
+}

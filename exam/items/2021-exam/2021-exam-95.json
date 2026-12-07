@@ -1,0 +1,48 @@
+{
+ "src_page": 27,
+ "qnum": "95",
+ "stem": "59세 남자환자 당뇨로 치료중인 환자로 서해부 가려움증으로 내원하였다. 피부병변에 대한 치료는?",
+ "options": [
+  "Clarithromycin 경구",
+  "Metronidazole 경구",
+  "Doxycycline 경구",
+  "Hydrocortisone 도포",
+  "Ketoconazole 도포"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "홍색음선 사진이 두장 같이 나왔고 왼쪽은 실제사진 , 오른쪽은 우드등사진상 산호색 보이는 병변. 17년도 사진과 매우유사함. 아마 동일 사진으로 추정됨"
+ ],
+ "flags": [
+  "option_order_uncertain"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-95",
+ "answer_raw": "1",
+ "stem_raw": "59세 남자환자 당뇨로 치료중인 환자로 서해부 가려움증으로 내원하였다. 피부병변에 대한 치료는?",
+ "stem_clean": "당뇨로 치료 중인 59세 남자 환자가 서해부 가려움증으로 내원하였다. 피부병변에 대한 치료는?",
+ "options_raw": [
+  "Clarithromycin 경구",
+  "Metronidazole 경구",
+  "Doxycycline 경구",
+  "Hydrocortisone 도포",
+  "Ketoconazole 도포"
+ ],
+ "options_clean": [
+  "Clarithromycin 경구",
+  "Metronidazole 경구",
+  "Doxycycline 경구",
+  "Hydrocortisone 도포",
+  "Ketoconazole 도포"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2021-exam/p0027-page.webp"
+ ]
+}

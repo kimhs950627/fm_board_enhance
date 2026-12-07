@@ -1,0 +1,39 @@
+{
+ "src_page": 23,
+ "qnum": "21",
+ "stem": "28세 남자가 건강검진에서 황달이 발견되어 왔다. 심하게 운동을 한 날은 약간 얼굴이 노랗게 보인다는 얘기를 가끔 듣는 것 외에 특이병력이나 불편한 증상은 없다. 진찰에서 배는 평탄하고 부드러웠으며, 만져지는 혹이나 통증 부위도 없었다. 다음은 건강검진 결과 및 식후 재검사 결과이다. 진단은?\n[공복 건강검진 결과] 백혈구 7,800 (PMN 56%)/mm3, 혈색소 17.3 g/dL, 혈소판 159,000/mm3, AST/ALT 23/17 U/L, 총빌리루빈/직접빌리루빈 3.0/0.8 mg/dL, 알칼리인산분해효소 74 U/L\n[식후 재검사 결과] AST/ALT 21/22 U/L, 총빌리루빈/직접빌리루빈 0.9/0.3 mg/dL, 알칼리인산분해효소 71 U/L",
+ "options": [
+  "Dubin-Johnson syndrome",
+  "Criggler-Najjar syndrome, type I",
+  "Criggler-Najjar syndrome, type II",
+  "Gilbert's syndrome",
+  "Rotor's syndrome"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "[소화기내과]\n★ 황달 감별진단: 간(급성 바이러스성 간염(A, B), 만성 간염, 알코올성 간염, 윌슨병, 길버트 증후군), 담도(췌두부암, 담도암, 담낭염)\n길버트 증후군(Gilbert's syndrome): 보통 20대, bilirubin conjugation 장애 - 24h 금식 후 Serum bil. 증가, 격한 운동, 스트레스, 감염, 과음 등 - 대개 3mg/dL 이하의 total bilirubin, LFT, Bx. 정상 - 경과 관찰, 예후 양호\n윌슨병(Wilson's disease): 간, 구리가 배설되지 못하고 침착, ceruloplasmin, 신경 증상 나타나면 예후 안 좋음, ATP7B - 간 질환, 신경 증상, 정신과적 이상, 눈 구리 침착 - 진단은 Ceruloplasmin 증가, 24h 구리 배설량 증가, 간내 구리 증가량, 분자 유전학적 - 치료는 구리 섭취 조절, 아연, 배설(d-penicillamine, Trientine)\n크리거나자르 증후군: 신생아에서 선천성 비폐쇄성 용혈성 황달 - 황달, 고빌리루빈, 출생 2주 이내 경직, 경련\n=> 젊은 남성, 특이 증상 없이 황달만, 빌 온 정상 -> 길버트\n*2020년 118번 비슷",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-21",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2021-training/p0023-1.webp"
+ ],
+ "stem_clean": "28세 남자가 건강검진에서 황달이 발견되어 왔다. 심하게 운동을 한 날은 약간 얼굴이 노랗게 보인다는 얘기를 가끔 듣는 것 외에 특이병력이나 불편한 증상은 없다. 진찰에서 배는 평탄하고 부드러웠으며, 만져지는 혹이나 통증 부위도 없었다. 다음은 건강검진 결과 및 식후 재검사 결과이다. 진단은?\n[공복 건강검진 결과] 백혈구 7,800 (PMN 56%)/mm3, 혈색소 17.3 g/dL, 혈소판 159,000/mm3, AST/ALT 23/17 U/L, 총빌리루빈/직접빌리루빈 3.0/0.8 mg/dL, 알칼리인산분해효소 74 U/L\n[식후 재검사 결과] AST/ALT 21/22 U/L, 총빌리루빈/직접빌리루빈 0.9/0.3 mg/dL, 알칼리인산분해효소 71 U/L",
+ "options_clean": [
+  "Dubin-Johnson syndrome",
+  "Criggler-Najjar syndrome, type I",
+  "Criggler-Najjar syndrome, type II",
+  "Gilbert's syndrome",
+  "Rotor's syndrome"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.3', '0.8', '0.9', '159000', '17'] extra=[]"
+}

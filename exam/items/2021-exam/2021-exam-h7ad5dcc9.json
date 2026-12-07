@@ -1,0 +1,26 @@
+{
+ "src_page": 5,
+ "qnum": null,
+ "stem": "유방 종괴 문제 2문제 (족보)",
+ "options": [],
+ "answer": "관내유두종, 갈락토실",
+ "answer_source": "원문표시",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "복수문항"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h7ad5dcc9",
+ "answer_raw": "관내유두종, 갈락토실",
+ "stem_raw": "유방 종괴 문제 2문제 (족보)",
+ "stem_clean": "유방 종괴 문제 2문제",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

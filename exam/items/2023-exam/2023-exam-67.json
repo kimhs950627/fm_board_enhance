@@ -1,0 +1,24 @@
+{
+ "src_page": 46,
+ "qnum": "67",
+ "stem": "양성갑상선 1.2cm 혹 처치는? 추적관찰",
+ "options": [],
+ "answer": "추적관찰",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-67",
+ "answer_raw": "추적관찰",
+ "stem_clean": "양성갑상선 1.2cm 혹 처치는? 추적관찰",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "option_count"
+}

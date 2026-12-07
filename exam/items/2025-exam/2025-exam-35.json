@@ -1,0 +1,42 @@
+{
+ "src_page": 18,
+ "qnum": "35",
+ "stem": "8세 여아. 아토피 피부염 병력이 있으며, 수개월 동안 밤마다 목을 심하게 긁었다. 최근 오른쪽 목 측면에 병변이 커져 내원. 발열은 없고 전신 증상 없음. 진찰에서 병변은 경계가 비교적 뚜렷한 갈색의 태선화된판으로 보이며, 표면에 긁은 자국이 섞여 있다. 체부와 사지에 유사 병변은 없다. 가장 가능성 높은 진단은?",
+ "options": [
+  "건선(Psoriasis vulgaris)",
+  "유사건선(Parapsoriasis)",
+  "모공홍색잔비늘증(Pityriasis rubra pilaris)",
+  "장미색잔비늘증(Pityriasis rosea)",
+  "만성단순태선(Lichen simplex chronicus)"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-35",
+ "stem_raw": "8세 여아. 아토피 피부염 병력이 있으며, 수개월 동안 밤마다 목을 심하게 긁었다. 최근 오른쪽 목 측면에 병변이 커져 내원. 발열은 없고 전신 증상 없음. 진찰에서 병변은 경계가 비교적 뚜렷한 갈색의 태선화된판으로 보이며, 표면에 긁은 자국이 섞여 있다. 체부와 사지에 유사 병변은 없다. 가장 가능성 높은 진단은?",
+ "stem_clean": "8세 여아. 아토피 피부염 병력이 있으며, 수개월 동안 밤마다 목을 심하게 긁었다. 최근 오른쪽 목 측면에 병변이 커져 내원하였다. 발열은 없고 전신 증상도 없다. 진찰에서 병변은 경계가 비교적 뚜렷한 갈색의 태선화된 판으로 보이며, 표면에 긁은 자국이 섞여 있다. 체부와 사지에 유사 병변은 없다. 가장 가능성 높은 진단은?",
+ "options_raw": [
+  "건선(Psoriasis vulgaris)",
+  "유사건선(Parapsoriasis)",
+  "모공홍색잔비늘증(Pityriasis rubra pilaris)",
+  "장미색잔비늘증(Pityriasis rosea)",
+  "만성단순태선(Lichen simplex chronicus)"
+ ],
+ "options_clean": [
+  "건선(Psoriasis vulgaris)",
+  "유사건선(Parapsoriasis)",
+  "모공홍색잔비늘증(Pityriasis rubra pilaris)",
+  "장미색잔비늘증(Pityriasis rosea)",
+  "만성단순태선(Lichen simplex chronicus)"
+ ],
+ "rewrite": "ok"
+}

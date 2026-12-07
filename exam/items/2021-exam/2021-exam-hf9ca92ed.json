@@ -1,0 +1,37 @@
+{
+ "src_page": 63,
+ "qnum": null,
+ "stem": "정신과 26세 남들앞에 나서지못하는 여성 발표도못하고 노래도못한다 1차치료제",
+ "options": [
+  "sertrarin",
+  "propranolol",
+  "mirtazapine",
+  "duloxetine",
+  "bupropion"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_qnum",
+  "fragment",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-hf9ca92ed",
+ "stem_clean": "정신과 26세 남들앞에 나서지못하는 여성 발표도못하고 노래도못한다 1차치료제",
+ "options_clean": [
+  "sertrarin",
+  "propranolol",
+  "mirtazapine",
+  "duloxetine",
+  "bupropion"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['sertrarin'] extra=['sertraline']"
+}

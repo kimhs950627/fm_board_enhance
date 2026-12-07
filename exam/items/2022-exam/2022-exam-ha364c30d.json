@@ -1,0 +1,25 @@
+{
+ "src_page": 48,
+ "qnum": null,
+ "stem": "#젊은 여성 객혈한다고 옴. 월경 시작하면 객혈 소량씩 나오고 월경 멈추면 멎는다.",
+ "options": [],
+ "answer": "폐 자궁내막증",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-ha364c30d",
+ "answer_raw": "폐 자궁내막증",
+ "stem_raw": "#젊은 여성 객혈한다고 옴. 월경 시작하면 객혈 소량씩 나오고 월경 멈추면 멎는다.",
+ "stem_clean": "젊은 여성이 객혈을 주소로 내원하였다. 월경이 시작되면 객혈이 소량씩 나오고 월경이 멈추면 멎는다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

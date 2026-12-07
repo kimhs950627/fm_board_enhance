@@ -1,0 +1,25 @@
+{
+ "src_page": 30,
+ "qnum": null,
+ "stem": "비만한 당뇨 여성 겨드랑이 살 점히는 부분 짐뚜르는 병변.",
+ "options": [],
+ "answer": "항진균제",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h99dab027",
+ "answer_raw": "항진균제",
+ "stem_raw": "비만한 당뇨 여성 겨드랑이 살 점히는 부분 짐뚜르는 병변.",
+ "stem_clean": "비만한 당뇨 여성의 겨드랑이 살이 접히는 부분에 짐뚜르는 병변이 있다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

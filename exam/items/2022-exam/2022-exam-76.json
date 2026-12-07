@@ -1,0 +1,43 @@
+{
+ "src_page": 42,
+ "qnum": "76",
+ "stem": "50대 남자 건강검진하러 왔다. 혈압 160/90, 소주 1병반 주 2-3회, 특이 과거력이나 가족력은 없다. 검사 결과는 다음과 같다. 다음중 필요한 처치는? FBS 122 TC/TG/HDL/LDL. 280/650/38/124",
+ "options": [
+  "경과관찰",
+  "statin",
+  "ezetimibe",
+  "omega",
+  "fibrates"
+ ],
+ "answer": "fibrates",
+ "answer_source": "작성자",
+ "explanation": "lab 다른 수치들도 있었으나 기억은 안나고 TG가 높아 fibrates 골랐습니다.",
+ "explanation_source": "작성자",
+ "images_hint": [],
+ "flags": [
+  "1교시"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-76",
+ "answer_raw": "fibrates",
+ "stem_raw": "50대 남자 건강검진하러 왔다. 혈압 160/90, 소주 1병반 주 2-3회, 특이 과거력이나 가족력은 없다. 검사 결과는 다음과 같다. 다음중 필요한 처치는? FBS 122 TC/TG/HDL/LDL. 280/650/38/124",
+ "stem_clean": "50대 남자가 건강검진을 위해 내원하였다. 혈압은 160/90 mmHg이고, 소주 1병 반을 주 2~3회 마신다. 특이 과거력이나 가족력은 없다. 검사 결과는 다음과 같다. 다음 중 필요한 처치는? FBS 122 mg/dL, TC/TG/HDL/LDL 280/650/38/124 mg/dL",
+ "options_raw": [
+  "경과관찰",
+  "statin",
+  "ezetimibe",
+  "omega",
+  "fibrates"
+ ],
+ "options_clean": [
+  "경과관찰",
+  "statin",
+  "ezetimibe",
+  "omega",
+  "fibrates"
+ ],
+ "rewrite": "ok"
+}

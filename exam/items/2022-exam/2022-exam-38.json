@@ -1,0 +1,25 @@
+{
+ "src_page": 2,
+ "qnum": "38",
+ "stem": "농구한다고 땀 흘린 청년 피부 병변",
+ "options": [],
+ "answer": "어루러기",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-38",
+ "answer_raw": "어루러기",
+ "stem_raw": "농구한다고 땀 흘린 청년 피부 병변",
+ "stem_clean": "농구를 하며 땀을 흘린 청년의 피부 병변",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

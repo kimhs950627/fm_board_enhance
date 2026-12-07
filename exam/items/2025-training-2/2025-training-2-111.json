@@ -1,0 +1,43 @@
+{
+ "src_page": 177,
+ "qnum": "111",
+ "stem": "52세 남자가 건강검진에서 혈압이 높다며 왔다. 현재 복용하는 약은 없다. 검사에서 측정한 혈압은 130/80 mmHg이다. 혈압 154/100 mmHg, 맥박 92회/분, 호흡 16회/분, 체온 36.3°C이다. 가슴 청진에서 심폐음과 호흡음은 정상이다. 검사 결과는 다음과 같다. 조치로는?",
+ "options": [
+  "ankle-brachial index",
+  "echocardiography",
+  "renal artery doppler ultrasound",
+  "abdominal computed tomography",
+  "24-hour ambulatory blood pressure monitoring"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-111",
+ "images": [
+  "exam/images/2025-training-2/p0177-1.webp"
+ ],
+ "stem_raw": "52세 남자가 건강검진에서 혈압이 높다며 왔다. 현재 복용하는 약은 없다. 검사에서 측정한 혈압은 130/80 mmHg이다. 혈압 154/100 mmHg, 맥박 92회/분, 호흡 16회/분, 체온 36.3°C이다. 가슴 청진에서 심폐음과 호흡음은 정상이다. 검사 결과는 다음과 같다. 조치로는?",
+ "stem_clean": "52세 남자가 건강검진에서 혈압이 높다며 왔다. 현재 복용하는 약은 없다. 검사에서 측정한 혈압은 130/80 mmHg이다. 혈압 154/100 mmHg, 맥박 92회/분, 호흡 16회/분, 체온 36.3°C이다. 가슴 청진에서 심폐음과 호흡음은 정상이다. 검사 결과는 다음과 같다. 조치로는?",
+ "options_raw": [
+  "ankle-brachial index",
+  "echocardiography",
+  "renal artery doppler ultrasound",
+  "abdominal computed tomography",
+  "24-hour ambulatory blood pressure monitoring"
+ ],
+ "options_clean": [
+  "ankle-brachial index",
+  "echocardiography",
+  "renal artery doppler ultrasound",
+  "abdominal computed tomography",
+  "24-hour ambulatory blood pressure monitoring"
+ ],
+ "rewrite": "ok"
+}

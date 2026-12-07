@@ -1,0 +1,9 @@
+{
+ "id": "2023-exam-77",
+ "division": "심혈관",
+ "topic": "고혈압",
+ "subtopic": "치료",
+ "confidence": 0.6,
+ "reason": "뇌출혈 후 labetalol 투약 중 저혈압/어지럼 → 항고혈압제 감량, 고혈압 치료 영역",
+ "reclassified": true
+}

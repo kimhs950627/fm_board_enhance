@@ -1,0 +1,44 @@
+{
+ "src_page": 8,
+ "qnum": "105",
+ "stem": "젊은 여자가 3개월간 10kg 감량 후 전체적으로 머리가 빠져 내원하였다. 가려움, 인설, 비듬? 등은 관찰되지 않았다. 처치는?",
+ "options": [
+  "경과관찰",
+  "항진균제도포??",
+  "Finasteride",
+  "Tetracycline??",
+  "국소스테로이드주사"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": "보기복원은 불완전합니다. 저는 휴지기탈모라 생각해서 1번 답으로 했어요.",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "incomplete_options",
+  "answer_uncertain"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-105",
+ "answer_raw": "1",
+ "stem_raw": "젊은 여자가 3개월간 10kg 감량 후 전체적으로 머리가 빠져 내원하였다. 가려움, 인설, 비듬? 등은 관찰되지 않았다. 처치는?",
+ "stem_clean": "젊은 여성이 3개월간 10kg 감량 후 전반적으로 머리가 빠져 내원하였다. 가려움, 인설, 비듬 등은 관찰되지 않았다. 처치는?",
+ "options_raw": [
+  "경과관찰",
+  "항진균제도포??",
+  "Finasteride",
+  "Tetracycline??",
+  "국소스테로이드주사"
+ ],
+ "options_clean": [
+  "경과관찰",
+  "항진균제 도포",
+  "Finasteride",
+  "Tetracycline",
+  "국소 스테로이드 주사"
+ ],
+ "rewrite": "ok"
+}

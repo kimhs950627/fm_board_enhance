@@ -1,0 +1,25 @@
+{
+ "src_page": 88,
+ "qnum": null,
+ "stem": "절박성요실금 설명 후 치료는?",
+ "options": [],
+ "answer": "페소테로딘",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h3db37e5b",
+ "answer_raw": "페소테로딘",
+ "stem_raw": "절박성요실금 설명 후 치료는?",
+ "stem_clean": "절박성 요실금의 설명 후 치료는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

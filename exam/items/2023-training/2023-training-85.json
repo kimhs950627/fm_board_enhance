@@ -1,0 +1,42 @@
+{
+ "src_page": 75,
+ "qnum": "85",
+ "stem": "60세 여자가 건강검진에서 혈청 지질 수치가 높아서 왔다. 30갑년의 현재 흡연자이다. 1년 전 당뇨병을 진단받고 메트포르민 500 mg을 복용 중이다. 12시간 공복 후 혈액검사 결과는 다음과 같다. 치료제는? glucose 113 mg/dL, HbA1c 6.4%, total cholesterol 235 mg/dL, triglyceride 108 mg/dL, HDL-C 46 mg/dL, LDL-C 167 mg/dL",
+ "options": [
+  "Zbrate",
+  "PCSK-9 inhibitor",
+  "달맞이꽃 종자유",
+  "omega-3 fatty acid",
+  "HMG-CoA reductase inhibitor"
+ ],
+ "answer": "마) 스타틴",
+ "answer_source": "가답안",
+ "explanation": "환자는 현재 DM 있는 HL환자로 TC 235 LDL 167로 높습니다. 또한 위험인자(흡연+, 55세이상여자) 및 DM이 있어 Strict 하게 조절 해야합니다 아마 LDL<70 타겟일겁니다. 자세한건 목표치 표 참고하세요 HMG-CoA reductase inhibitor : 스타틴이 답입니다. 오답선지 해설 By KMC : ㉮ Zbrate : TG 낮추기 위해 사용됩니다. 현재 108로 정상 범위. ㉯ PCSK-9 inhibitor : 물론 LDL을 낮출 수 있지만, 고위험군이나 기존 치료에 반응하지 않는 환자들에",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-85",
+ "answer_raw": "마) 스타틴",
+ "stem_raw": "60세 여자가 건강검진에서 혈청 지질 수치가 높아서 왔다. 30갑년의 현재 흡연자이다. 1년 전 당뇨병을 진단받고 메트포르민 500 mg을 복용 중이다. 12시간 공복 후 혈액검사 결과는 다음과 같다. 치료제는? glucose 113 mg/dL, HbA1c 6.4%, total cholesterol 235 mg/dL, triglyceride 108 mg/dL, HDL-C 46 mg/dL, LDL-C 167 mg/dL",
+ "stem_clean": "60세 여자가 건강검진에서 혈청 지질 수치가 높아서 왔다. 30갑년의 현재 흡연자이다. 1년 전 당뇨병을 진단받고 메트포르민 500 mg을 복용 중이다. 12시간 공복 후 혈액검사 결과는 다음과 같다. 치료제는? glucose 113 mg/dL, HbA1c 6.4%, total cholesterol 235 mg/dL, triglyceride 108 mg/dL, HDL-C 46 mg/dL, LDL-C 167 mg/dL",
+ "options_raw": [
+  "Zbrate",
+  "PCSK-9 inhibitor",
+  "달맞이꽃 종자유",
+  "omega-3 fatty acid",
+  "HMG-CoA reductase inhibitor"
+ ],
+ "options_clean": [
+  "Zbrate",
+  "PCSK-9 inhibitor",
+  "달맞이꽃 종자유",
+  "omega-3 fatty acid",
+  "HMG-CoA reductase inhibitor"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,41 @@
+{
+ "src_page": 72,
+ "qnum": "81",
+ "stem": "54세 남자가 혈당 조절이 잘 되지 않아서 왔다. 식사 때마다 소주를 반 병씩 마셨으며, 일주일에 3-4번은 저녁에 술자리를 갖는다고 한다. 본인도 술 때문에 혈당 조절이 잘 안되는 것 같다고 인정하였다. 의사가 “의지가 강하셔서 충분히 하실 수 있습니다”라고 말했다면, 이는 FRAMES 동기부여 상담의 어디에 해당하는가?",
+ "options": [
+  "feedback",
+  "responsibility",
+  "advice",
+  "empathy",
+  "self-efficacy"
+ ],
+ "answer": "㉲",
+ "answer_source": "가답안",
+ "explanation": "FRAMES 모델은 알코올 및 기타 약물 사용 문제를 가진 사람들을 대상으로 하는 동기 부여 상담 접근법입니다. FRAMES란 Feedback(피드백), Responsibility(책임), Advice(조언), Menu of options(메뉴선택), Empathy(공감), Self-efficacy(자기 효능감)의 약자이며 주어진 상황은 의사가 “의지가 강하셔서 충분히 하실 수 있습니다”라고 말한 것은 환자의 내적 능력과 자신감을 강조하는 것으로, Self-efficacy(자기 효능감) 부분에 해당합니다. 자기 효능감은 사람들이 자신의 행동 변화를 통제할 수 있다고 느낄 때 더 성공적으로 변화를 이루리라는 기대를 강화하는 것입니다. 따라서 답은 마)",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-81",
+ "answer_raw": "㉲",
+ "stem_raw": "54세 남자가 혈당 조절이 잘 되지 않아서 왔다. 식사 때마다 소주를 반 병씩 마셨으며, 일주일에 3-4번은 저녁에 술자리를 갖는다고 한다. 본인도 술 때문에 혈당 조절이 잘 안되는 것 같다고 인정하였다. 의사가 “의지가 강하셔서 충분히 하실 수 있습니다”라고 말했다면, 이는 FRAMES 동기부여 상담의 어디에 해당하는가?",
+ "stem_clean": "54세 남자가 혈당 조절이 잘 되지 않아서 왔다. 식사 때마다 소주를 반 병씩 마셨으며, 일주일에 3~4번은 저녁에 술자리를 갖는다고 한다. 본인도 술 때문에 혈당 조절이 잘 안 되는 것 같다고 인정하였다. 의사가 \"의지가 강하셔서 충분히 하실 수 있습니다\"라고 말했다면, 이는 FRAMES 동기부여 상담의 어디에 해당하는가?",
+ "options_raw": [
+  "feedback",
+  "responsibility",
+  "advice",
+  "empathy",
+  "self-efficacy"
+ ],
+ "options_clean": [
+  "feedback",
+  "responsibility",
+  "advice",
+  "empathy",
+  "self-efficacy"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,38 @@
+{
+ "src_page": 20,
+ "qnum": "16",
+ "stem": "33세 여자 ○[?]방울 통증으로 왔다. 질분비 3일전과 다르고 오늘 소변 줄이는 것이 어제부터 유방이 가득 차는 느낌과 함께 오늘 아침부터 잦은 유방에 통증이 심화되었다. 혈압 110/70 mmHg, 맥박 92회/분, 호흡 22회/분, 체온 36.9℃이다. 유방 검진에서 이상 유방에 발생한 멍울은 만져졌다. 혈액검사 결과는 다음과 같다. 진단은?\nHb 12.5 g/dL, WBC 8,500/mm³, platelet 200,000/mm³",
+ "options": [
+  "염증성",
+  "유방 출혈",
+  "유방염",
+  "유방 농양",
+  "칸디다증"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "ocr"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-16",
+ "images": [
+  "exam/images/2025-training-2/p0020-1.webp"
+ ],
+ "stem_clean": "33세 여자 ○[?]방울 통증으로 왔다. 질분비 3일전과 다르고 오늘 소변 줄이는 것이 어제부터 유방이 가득 차는 느낌과 함께 오늘 아침부터 잦은 유방에 통증이 심화되었다. 혈압 110/70 mmHg, 맥박 92회/분, 호흡 22회/분, 체온 36.9℃이다. 유방 검진에서 이상 유방에 발생한 멍울은 만져졌다. 혈액검사 결과는 다음과 같다. 진단은?\nHb 12.5 g/dL, WBC 8,500/mm³, platelet 200,000/mm³",
+ "options_clean": [
+  "염증성",
+  "유방 출혈",
+  "유방염",
+  "유방 농양",
+  "칸디다증"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['12.5', '200000', '8500', 'platelet', 'wbc'] extra=[]"
+}

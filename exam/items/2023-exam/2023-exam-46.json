@@ -1,0 +1,25 @@
+{
+ "src_page": 45,
+ "qnum": "46",
+ "stem": "일과성 고관절 활액막염 아기 지금은 증상이 없다 치료는? 저는 경과관찰 했네요",
+ "options": [],
+ "answer": "경과관찰",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-46",
+ "answer_raw": "경과관찰",
+ "stem_raw": "일과성 고관절 활액막염 아기 지금은 증상이 없다 치료는? 저는 경과관찰 했네요",
+ "stem_clean": "일과성 고관절 활액막염이 있는 아기에서 현재 증상이 없다면 치료는 무엇인가?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

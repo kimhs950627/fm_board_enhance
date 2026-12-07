@@ -1,0 +1,25 @@
+{
+ "src_page": 5,
+ "qnum": "105",
+ "stem": "객혈있고 흉부 CT에 동글동글 넓어져 있는 기관지 보임",
+ "options": [],
+ "answer": "기관지 확장증",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-105",
+ "answer_raw": "기관지 확장증",
+ "stem_raw": "객혈있고 흉부 CT에 동글동글 넓어져 있는 기관지 보임",
+ "stem_clean": "객혈이 있고 흉부 CT에서 동글동글하게 넓어진 기관지가 보임",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

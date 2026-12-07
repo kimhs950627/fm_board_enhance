@@ -1,0 +1,46 @@
+{
+ "src_page": 50,
+ "qnum": "43",
+ "stem": "65세 남자가 기침과 호흡곤란으로 왔다. 1년 전 소세포 폐암 진단 받고 항암치료 종료 후 추적 관찰 중이다. 흉통과 어깨 통증은 없었으며 전신 기력저하와 온 몸이 붓는다고 한다. 신체진찰에서 안구운동장애는 없으나 눈 주변이 부어 있고, 경정맥 확장이 관찰된다. 하지보다 상지에서 부종이 더 심하다. 신경학적 진찰에서 특이 소견은 없다. 흉부 X선 검사 <사진> 이다. 진단은?",
+ "options": [
+  "SIADH",
+  "SVC syndrome",
+  "Pancoast's syndrome",
+  "Paraneoplastic syndrome",
+  "Lambert-Eaton syndrome"
+ ],
+ "answer": "2",
+ "answer_source": "해설",
+ "explanation": "[종양내과] SVC syndrome - sx. : 호흡곤란, 청색증, 얼굴, 상지 부종, 안구 돌출 - 경정맥 확장, collateral veins 수 증가 - 증상은 대개 진행, 일부 곁정맥 순환 발달하면서 증상 완화 => LUL lesion, 종양으로 인한 압박 소견, SVC syndrome",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "흉부 X선 검사 사진"
+ ],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-43",
+ "answer_raw": "2",
+ "stem_raw": "65세 남자가 기침과 호흡곤란으로 왔다. 1년 전 소세포 폐암 진단 받고 항암치료 종료 후 추적 관찰 중이다. 흉통과 어깨 통증은 없었으며 전신 기력저하와 온 몸이 붓는다고 한다. 신체진찰에서 안구운동장애는 없으나 눈 주변이 부어 있고, 경정맥 확장이 관찰된다. 하지보다 상지에서 부종이 더 심하다. 신경학적 진찰에서 특이 소견은 없다. 흉부 X선 검사 <사진> 이다. 진단은?",
+ "stem_clean": "65세 남자가 기침과 호흡곤란으로 왔다. 1년 전 소세포 폐암 진단을 받고 항암치료 종료 후 추적 관찰 중이다. 흉통과 어깨 통증은 없었으며 전신 기력저하와 온몸이 붓는다고 한다. 신체진찰에서 안구운동장애는 없으나 눈 주변이 부어 있고, 경정맥 확장이 관찰된다. 하지보다 상지에서 부종이 더 심하다. 신경학적 진찰에서 특이 소견은 없다. 흉부 X선 검사는 <사진>과 같다. 진단은?",
+ "options_raw": [
+  "SIADH",
+  "SVC syndrome",
+  "Pancoast's syndrome",
+  "Paraneoplastic syndrome",
+  "Lambert-Eaton syndrome"
+ ],
+ "options_clean": [
+  "SIADH",
+  "SVC syndrome",
+  "Pancoast's syndrome",
+  "Paraneoplastic syndrome",
+  "Lambert-Eaton syndrome"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2022-training/p0050-page.webp"
+ ]
+}

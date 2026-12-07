@@ -1,0 +1,31 @@
+{
+ "src_page": 37,
+ "qnum": null,
+ "stem": "25세남자 갑자기 숨차고 호흡곤란 (CXR 왼쪽기흉사진). 9개월전에도 비슷한 증상 있어 치료받은적 있음. 치료는?",
+ "options": [],
+ "answer": "vats",
+ "answer_source": "원문",
+ "explanation": "흉강경폐기절제술",
+ "explanation_source": "원문",
+ "images_hint": [
+  "CXR 왼쪽기흉사진"
+ ],
+ "flags": [
+  "no_options",
+  "no_qnum",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h00a703b7",
+ "answer_raw": "vats",
+ "stem_clean": "25세남자 갑자기 숨차고 호흡곤란 (CXR 왼쪽기흉사진). 9개월전에도 비슷한 증상 있어 치료받은적 있음. 치료는?",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['cxr'] extra=[]",
+ "images": [
+  "exam/images/2021-exam/p0037-page.webp"
+ ]
+}

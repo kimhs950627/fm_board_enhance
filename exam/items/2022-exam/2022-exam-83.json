@@ -1,0 +1,41 @@
+{
+ "src_page": 56,
+ "qnum": "83",
+ "stem": "79세 남자, 가슴 답답함으로 내원하였다. 안정형협심증으로 ASA, statin 복용 중이다. 검사 상 EF 35%, 운동부하 검사 상 STD 3mm 확인되었다. 다음 조치는?",
+ "options": [
+  "현재 치료 유지",
+  "ASA, statin 증량?",
+  "clopidogrel 복용",
+  "propranolol 복용",
+  "관상동맥조영술"
+ ],
+ "answer": "5",
+ "answer_source": "원문 답",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-83",
+ "answer_raw": "5",
+ "stem_raw": "79세 남자, 가슴 답답함으로 내원하였다. 안정형협심증으로 ASA, statin 복용 중이다. 검사 상 EF 35%, 운동부하 검사 상 STD 3mm 확인되었다. 다음 조치는?",
+ "stem_clean": "79세 남자가 가슴 답답함으로 내원하였다. 안정형협심증으로 ASA, statin을 복용 중이다. 검사상 EF 35%, 운동부하 검사상 STD 3mm가 확인되었다. 다음 조치는?",
+ "options_raw": [
+  "현재 치료 유지",
+  "ASA, statin 증량?",
+  "clopidogrel 복용",
+  "propranolol 복용",
+  "관상동맥조영술"
+ ],
+ "options_clean": [
+  "현재 치료 유지",
+  "ASA, statin 증량",
+  "clopidogrel 복용",
+  "propranolol 복용",
+  "관상동맥조영술"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,32 @@
+{
+ "src_page": 8,
+ "qnum": "7",
+ "stem": "새로운 골다공증 치료제의 효능을 알아보기 위해 무작위 대조군 연구를 시행하였다. 척추 골절률이 치료군에서 5%, 대조군에서 10%였다. NNT 는?",
+ "options": [
+  "5",
+  "10",
+  "15",
+  "20"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "1] 가답안 By KMC : 20\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\nNNT를 구하는 문제입니다. Number to Treat\n한명의 긍정적인 결과를 얻기위해 할당자수로 ARR절대위험감소의 역수입니다.\n\nARR = 대조군risk-치료군risk = 0.10(10%)-0.05(5%) = 0.05\nNNT = 1/0.05 = 20\n\n즉, 골다공증 치료제를 사용하여 한 명의 추가적인 척추 골절을 예방하려면 20명의 환자를 치료해야합니다.\n\n4] 오답선지 해설 By KMC :\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n원본족보 : NNT문제, 답이같음\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-7",
+ "answer_raw": "4",
+ "stem_clean": "새로운 골다공증 치료제의 효능을 알아보기 위해 무작위 대조군 연구를 시행하였다. 척추 골절률이 치료군에서 5%, 대조군에서 10%였다. NNT 는?",
+ "options_clean": [
+  "5",
+  "10",
+  "15",
+  "20"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['nnt'] extra=[]"
+}

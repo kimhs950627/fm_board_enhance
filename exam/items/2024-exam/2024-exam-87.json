@@ -1,0 +1,37 @@
+{
+ "src_page": 59,
+ "qnum": "87",
+ "stem": "60세 남자, 시행한 대장내시경 상 distal T colon 0.8cm / sig. colon 1.5cm polyp 발견, 둘다 조직검사상 focal high grade dysplasia 를 일부 포함한 관상선종으로 나왔을 때 올바른 처치는?",
+ "options": [
+  "경과관찰",
+  "5년후 대장내시경",
+  "내시경적 제거",
+  "좌결장반절제술",
+  "전결장절제술"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "족보문제 가져왔습니다 High-Grade Dysplasia는 적극적인 처치인 내시경적 절제가 답이 되겠습니다.\n오답선지 해설: 1) 경과관찰, High-Grade는 제거해야합니다 2) 5년후 대장내시경, 마찬가지로 우선 제거후에 1년내 추적검사 4) 좌결장반절제술, diffuse일때 고려 5) 전결장절제술 : 가족성용종일때 고려",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2024-exam",
+ "id": "2024-exam-87",
+ "answer_raw": "3",
+ "images": [
+  "exam/images/2024-exam/p0059-1.webp"
+ ],
+ "stem_clean": "60세 남자, 시행한 대장내시경 상 distal T colon 0.8cm / sig. colon 1.5cm polyp 발견, 둘다 조직검사상 focal high grade dysplasia 를 일부 포함한 관상선종으로 나왔을 때 올바른 처치는?",
+ "options_clean": [
+  "경과관찰",
+  "5년후 대장내시경",
+  "내시경적 제거",
+  "좌결장반절제술",
+  "전결장절제술"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['colon', 'dysplasia', 'polyp', 'sig'] extra=['sigmoid', 'transverse']"
+}

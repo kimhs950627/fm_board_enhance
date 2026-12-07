@@ -1,0 +1,46 @@
+{
+ "src_page": 58,
+ "qnum": "44",
+ "stem": "52세 남자가 건강검진 상담을 위해 왔다. 건강검진에서 고혈압과 이상지질혈증이 확인되었다. 평소 잦은 음주와 흡연을 하고 있고, 최근 체중도 많이 증가했다. 환자에게 \"평소 잘못된 식습관으로 인해 체중이 증가했는데 체중조절을 위해 스스로 어떻게 관리하고 있나요?\" 라고 물었다. 해당하는 BATHE 면담 기법 단계는?",
+ "options": [
+  "Background",
+  "Affect",
+  "Trouble",
+  "Handling",
+  "Empathy"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "[가정의학과]\nBATHE (Background, Affect, Trouble, Handling, Empathy) 상담 기법\nBackground : \"당신에게 무슨 일이 있습니까?\" - 방문 배경 (사건)\nAffect : \"그것에 대해 어떻게 느끼십니까?\" - 감정\nTrouble : \"그 상황의 어떤 점이 당신을 가장 힘들게 합니까?\" - 갈등\nHandling : \"당신은 그 일을 어떻게 처리하고 계십니까?\" - 조절\nEmpathy : \"그것은 당신에게 아주 힘들었겠군요\" - 동정(공감)\n답. 4) Handling",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-44",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2021-training/p0058-1.webp"
+ ],
+ "stem_raw": "52세 남자가 건강검진 상담을 위해 왔다. 건강검진에서 고혈압과 이상지질혈증이 확인되었다. 평소 잦은 음주와 흡연을 하고 있고, 최근 체중도 많이 증가했다. 환자에게 \"평소 잘못된 식습관으로 인해 체중이 증가했는데 체중조절을 위해 스스로 어떻게 관리하고 있나요?\" 라고 물었다. 해당하는 BATHE 면담 기법 단계는?",
+ "stem_clean": "52세 남자가 건강검진 상담을 위해 왔다. 건강검진에서 고혈압과 이상지질혈증이 확인되었다. 평소 잦은 음주와 흡연을 하고 있고, 최근 체중도 많이 증가했다. 환자에게 \"평소 잘못된 식습관으로 인해 체중이 증가했는데 체중조절을 위해 스스로 어떻게 관리하고 있나요?\"라고 물었다. 해당하는 BATHE 면담 기법 단계는?",
+ "options_raw": [
+  "Background",
+  "Affect",
+  "Trouble",
+  "Handling",
+  "Empathy"
+ ],
+ "options_clean": [
+  "Background",
+  "Affect",
+  "Trouble",
+  "Handling",
+  "Empathy"
+ ],
+ "rewrite": "ok"
+}

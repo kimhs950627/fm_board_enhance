@@ -1,0 +1,41 @@
+{
+ "src_page": 42,
+ "qnum": "46",
+ "stem": "45세 여자가 6개월 전부터 시작된 발작적인 두통, 발한, 가슴 두근거림으로 왔다. 고혈압으로 투약 중이나 잘 조절되지 않는다고 한다. 혈압 170/100 mmHg이다. 검사는?",
+ "options": [
+  "TSH",
+  "renal doppler test",
+  "24hr urine cortisol",
+  "24hr urine metanephrine",
+  "1 mg dexamethasone suppression test"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "이 환자는 발작적인 두통, 발한, 가슴 두근거림이 있는 고혈압으로, 이러한 증상들은 갈색세포종(pheochromocytoma)을 포함한 몇 가지 상태에서 나타날 수 있습니다. 갈색세포종은 아드레날린과 노르아드레날린을 과도하게 분비하는 종양으로, 이로 인해 환자는 언급된 증상을 경험하고 혈압이 잘 조절되지 않을 수 있습니다. 물론 갑상선 항진증에서도 해당 증상이 나타날 수 있으나, \"발작적인 두통 과 불안정안 혈압\"은 주로 갈색세포종에서 나타납니다. 오답선지 해설: ㉮ TSH (갑상선 자극 호르몬): 갑상선 기능 문제를 확인하기 위한 검사입니다. 이 환자의 증상은 갑상선 기능 항진증과 관련 있을 수 있지만, 두통과 가슴 두근거림은 갈색세포종의 증상과 더 일치합니다. ㉯ Renal Doppler test: 신장 혈류와 관련된 문제, 예를 들어 신동맥 협착증을 확인하기 위한 검사입니다. 이는 또한 환자의 고혈압을 유발할 수 있지만, 발작적인 증상에 대한 설명은 되지 않습니다. ㉰ 24hr urine cortisol: 코르티솔 과다증을 확인하기 위한 검사입니다. 쿠싱 증후군에서 볼 수 있는 증상들을 평가하지만, 이 환자의 증상은 쿠싱 증후군의 전형적인 증상과는 일치하지 않습니다. ㉲ 1 mg dexamethasone suppression test: 코르티솔 분비 조절과 관련된 검사로, 쿠싱 증후군의 진단에 사용됩니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-46",
+ "answer_raw": "라 24hr urine metanephrine",
+ "stem_raw": "45세 여자가 6개월 전부터 시작된 발작적인 두통, 발한, 가슴 두근거림으로 왔다. 고혈압으로 투약 중이나 잘 조절되지 않는다고 한다. 혈압 170/100 mmHg이다. 검사는?",
+ "stem_clean": "45세 여자가 6개월 전부터 시작된 발작적인 두통, 발한, 가슴 두근거림으로 왔다. 고혈압으로 투약 중이나 잘 조절되지 않는다고 한다. 혈압은 170/100 mmHg이다. 검사는?",
+ "options_raw": [
+  "TSH",
+  "renal doppler test",
+  "24hr urine cortisol",
+  "24hr urine metanephrine",
+  "1 mg dexamethasone suppression test"
+ ],
+ "options_clean": [
+  "TSH",
+  "renal doppler test",
+  "24hr urine cortisol",
+  "24hr urine metanephrine",
+  "1 mg dexamethasone suppression test"
+ ],
+ "rewrite": "ok"
+}

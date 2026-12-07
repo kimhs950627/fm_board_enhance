@@ -1,0 +1,24 @@
+{
+ "src_page": 3,
+ "qnum": "62",
+ "stem": "X-ray barrel 느낌이고 COPD 같은 사람 진단 위한 검사?",
+ "options": [],
+ "answer": "폐기능검사",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-62",
+ "answer_raw": "폐기능검사",
+ "stem_clean": "X-ray barrel 느낌이고 COPD 같은 사람 진단 위한 검사?",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['copd', 'x-ray'] extra=[]"
+}

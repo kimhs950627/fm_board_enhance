@@ -1,0 +1,33 @@
+{
+ "src_page": 13,
+ "qnum": "68",
+ "stem": "1교시 68번. 34세 남자가 추울때 손이 파래진다고 내원하였다. 3년전부터 여름에는 괜찮으나 겨울에 심해졌고, 추운 곳에 가면 손끝이 파래졌다가 붉어지고 정상으로 돌아온다고 하였다. 손이 파래질 땐 저리고 통증이 있었다. 치료는?",
+ "options": [
+  "aspirin",
+  "NSAID",
+  "CCB",
+  "BB",
+  "테스토스테론"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-68",
+ "stem_clean": "1교시 68번. 34세 남자가 추울때 손이 파래진다고 내원하였다. 3년전부터 여름에는 괜찮으나 겨울에 심해졌고, 추운 곳에 가면 손끝이 파래졌다가 붉어지고 정상으로 돌아온다고 하였다. 손이 파래질 땐 저리고 통증이 있었다. 치료는?",
+ "options_clean": [
+  "aspirin",
+  "NSAID",
+  "CCB",
+  "BB",
+  "테스토스테론"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1', '68'] extra=[]"
+}

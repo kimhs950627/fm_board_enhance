@@ -1,0 +1,46 @@
+{
+ "src_page": 75,
+ "qnum": "62",
+ "stem": "17세 남자가 어제부터 시작된 호흡곤란, 기침으로 왔다. 한 달에 한번 정도 호흡곤란으로 잠을 자기 어렵다고 한다. 폐기능검사 결과는 아래와 같다. 치료는?",
+ "options": [
+  "흡입 항콜린제",
+  "저용량 흡입 스테로이드제",
+  "고용량 흡입 스테로이드제",
+  "지속성 경구 베타작용제",
+  "경구 스테로이드제"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "[호흡기내과]\n★ 호흡곤란 감별 진단: 호흡기(천식, COPD, 기흉, 기관지확장증, 폐색전증, 폐렴, ILD), 순환기(울혈성 심부전, 빈혈), 내분비(갑상선 항진증), 정신(공황장애, 과다환기증후군)\n* 폐기능 검사의 해석\n(1) Obstructive pattern (FEV1/FVC < 70%) : 천식, COPD, 기관지확장증, Bronchiolitis\n(2) Restrictive pattern (FVC < 80) : Idiopathic Pulmonary Fibrosis, Sarcoidosis\n천식(Asthma) : 호흡곤란, 기침, 쌕쌕거림- 밤중/새벽 증상악화로 검사에 걸- 진단 PFT (Obstructive)\na) FEV1 정상 - 과민성을 증명 - Methacholine test, PC20 (FEV1 을 20% 감소시키는 농도 측정\nb) FEV1 비정상 - 가역성을 증명 - beta2-agonist 흡입 후 FEV1 이 12% 이상 and 200mL 증가\n치료 : ICS, SABA - 단계 높아질 수록 ICS 추가, LABA 로 변경\n=> 문제에서 FEV1 < 70, 현재 천식 증상, 수면에 한달 1번 이상 -> low dose ICS\n답: 2) 저용량 흡입 스테로이드제 *FEV1/FVC < 70 은 아닌데, 천식 정녕는 맞음.. 답지도 예시당초 선식",
+ "explanation_source": "해설",
+ "images_hint": [
+  "Spirometry 검사 결과지 (FVC, FEV1, FEV1/FVC, FEF25-75%, FEF75-85%, PEF, FET100%, MVV 등의 PRE-BX, POST-BX 수치와 %CHG가 표로 정리됨)"
+ ],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-62",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2020-training/p0075-page.webp"
+ ],
+ "stem_raw": "17세 남자가 어제부터 시작된 호흡곤란, 기침으로 왔다. 한 달에 한번 정도 호흡곤란으로 잠을 자기 어렵다고 한다. 폐기능검사 결과는 아래와 같다. 치료는?",
+ "stem_clean": "17세 남자가 어제부터 시작된 호흡곤란과 기침으로 내원하였다. 한 달에 한 번 정도 호흡곤란으로 잠들기 어렵다고 한다. 폐기능검사 결과는 아래와 같다. 치료는 무엇인가?",
+ "options_raw": [
+  "흡입 항콜린제",
+  "저용량 흡입 스테로이드제",
+  "고용량 흡입 스테로이드제",
+  "지속성 경구 베타작용제",
+  "경구 스테로이드제"
+ ],
+ "options_clean": [
+  "흡입 항콜린제",
+  "저용량 흡입 스테로이드제",
+  "고용량 흡입 스테로이드제",
+  "지속성 경구 베타작용제",
+  "경구 스테로이드제"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,29 @@
+{
+ "src_page": 19,
+ "qnum": "99",
+ "stem": "34세남자 아세트아미노펜 30알먹고 응급실 내원. 구토를하였지만 의식은 있다. 활성탄(activated charcoal)이라는 단어로 나왔던걸같아요) 투여후 필요한 다음조치는?",
+ "options": [
+  "N acetylysteine"
+ ],
+ "answer": "N acetylysteine",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "incomplete_options",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-99",
+ "answer_raw": "N acetylysteine",
+ "stem_clean": "34세남자 아세트아미노펜 30알먹고 응급실 내원. 구토를하였지만 의식은 있다. 활성탄(activated charcoal)이라는 단어로 나왔던걸같아요) 투여후 필요한 다음조치는?",
+ "options_clean": [
+  "N acetylysteine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['acetylysteine'] extra=['n-acetylcysteine']"
+}

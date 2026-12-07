@@ -1,0 +1,25 @@
+{
+ "src_page": 1,
+ "qnum": "5",
+ "stem": "정형외과 내전 내회전시 통증",
+ "options": [],
+ "answer": "견갑 전방탈구",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-5",
+ "answer_raw": "견갑 전방탈구",
+ "stem_raw": "정형외과 내전 내회전시 통증",
+ "stem_clean": "정형외과: 내전 및 내회전 시 통증",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

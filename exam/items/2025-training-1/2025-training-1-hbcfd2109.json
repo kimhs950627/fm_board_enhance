@@ -1,0 +1,40 @@
+{
+ "src_page": 36,
+ "qnum": null,
+ "stem": "44세 여자가 건강검진에서 혈압이 높다고 왔다. 복용약은 없으며 흡연은 하지 않았고, 음주는 주 2회, 회당 맥주 1병 정도를 마신다. 부친이 심근경색으로 돌아가셨다. 키 164.5 cm, 몸무게 74.7 kg (BMI 27.6 kg/m²), 혈압 158/82 mmHg, 맥박 84회/분, 호흡 18회/분, 체온 36.5°C이다. 가슴 X-선은 정상이고, 혈액검사는 다음과 같다. 진단은? Hb 13.1 g/dL, Hct 40.1%, WBC 4,270/mm³, platelet 216,000/mm³, FBS 88 mg/dL, BUN/Cr 13.3/0.54 mg/dL, AST/ALT/GGT 22/17/60 U/L, Na⁺/K⁺/Cl⁻ 137/3.2/106 mEq/L, uric acid 3.9 mg/dL, Ca/P 8.9/2.9 mg/dL",
+ "options": [
+  "hyperparathyroidism",
+  "Cushing syndrome",
+  "pheochromocytoma",
+  "primary aldosteronism",
+  "renovascular disease"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-hbcfd2109",
+ "stem_raw": "44세 여자가 건강검진에서 혈압이 높다고 왔다. 복용약은 없으며 흡연은 하지 않았고, 음주는 주 2회, 회당 맥주 1병 정도를 마신다. 부친이 심근경색으로 돌아가셨다. 키 164.5 cm, 몸무게 74.7 kg (BMI 27.6 kg/m²), 혈압 158/82 mmHg, 맥박 84회/분, 호흡 18회/분, 체온 36.5°C이다. 가슴 X-선은 정상이고, 혈액검사는 다음과 같다. 진단은? Hb 13.1 g/dL, Hct 40.1%, WBC 4,270/mm³, platelet 216,000/mm³, FBS 88 mg/dL, BUN/Cr 13.3/0.54 mg/dL, AST/ALT/GGT 22/17/60 U/L, Na⁺/K⁺/Cl⁻ 137/3.2/106 mEq/L, uric acid 3.9 mg/dL, Ca/P 8.9/2.9 mg/dL",
+ "stem_clean": "44세 여자가 건강검진에서 혈압이 높다고 왔다. 복용약은 없으며 흡연은 하지 않았고, 음주는 주 2회, 회당 맥주 1병 정도를 마신다. 부친이 심근경색으로 돌아가셨다. 키 164.5 cm, 몸무게 74.7 kg (BMI 27.6 kg/m²), 혈압 158/82 mmHg, 맥박 84회/분, 호흡 18회/분, 체온 36.5°C이다. 가슴 X-선은 정상이고, 혈액검사는 다음과 같다. 진단은? Hb 13.1 g/dL, Hct 40.1%, WBC 4,270/mm³, platelet 216,000/mm³, FBS 88 mg/dL, BUN/Cr 13.3/0.54 mg/dL, AST/ALT/GGT 22/17/60 U/L, Na⁺/K⁺/Cl⁻ 137/3.2/106 mEq/L, uric acid 3.9 mg/dL, Ca/P 8.9/2.9 mg/dL",
+ "options_raw": [
+  "hyperparathyroidism",
+  "Cushing syndrome",
+  "pheochromocytoma",
+  "primary aldosteronism",
+  "renovascular disease"
+ ],
+ "options_clean": [
+  "hyperparathyroidism",
+  "Cushing syndrome",
+  "pheochromocytoma",
+  "primary aldosteronism",
+  "renovascular disease"
+ ],
+ "rewrite": "ok"
+}

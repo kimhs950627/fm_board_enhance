@@ -1,0 +1,38 @@
+{
+ "src_page": 34,
+ "qnum": null,
+ "stem": "60세 남자가 3일 전부터 시작된 발열로 왔다. 식욕부진, 오한, 구역, 구토가 동반되었다. 20년 전 당뇨병을 진단 받고 치료\n중이며 최근에는 혈당이 조절되지 않아 인슐린 사용 중이다. 혈압 140/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온\n38.5℃이다. 혈액검사 결과는 다음과 같다. 복부 컴퓨터단층촬영 <사진>이다. 조치는?\n\nHb 12.4g/dL, WBC 14,800/mm³, platelet 175,000/mm³\nAST/ALT/GGT 38/110/355 U/L,\ntotal/direct bilirubin 0.74/0.40 mg/dL",
+ "options": [
+  "내시경역행담췌관조영",
+  "도관경유동맥항암색전술",
+  "간 절제",
+  "고주파 열치료",
+  "경피적 배액"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "복부 CT 이미지 2장"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h40238e4e",
+ "images": [
+  "exam/images/2025-training-1/p0034-page.webp"
+ ],
+ "stem_clean": "60세 남자가 3일 전부터 시작된 발열로 왔다. 식욕부진, 오한, 구역, 구토가 동반되었다. 20년 전 당뇨병을 진단 받고 치료\n중이며 최근에는 혈당이 조절되지 않아 인슐린 사용 중이다. 혈압 140/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온\n38.5℃이다. 혈액검사 결과는 다음과 같다. 복부 컴퓨터단층촬영 <사진>이다. 조치는?\n\nHb 12.4g/dL, WBC 14,800/mm³, platelet 175,000/mm³\nAST/ALT/GGT 38/110/355 U/L,\ntotal/direct bilirubin 0.74/0.40 mg/dL",
+ "options_clean": [
+  "내시경역행담췌관조영",
+  "도관경유동맥항암색전술",
+  "간 절제",
+  "고주파 열치료",
+  "경피적 배액"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.40', '0.74', '110', '12.4', '14800'] extra=[]"
+}

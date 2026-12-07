@@ -1,0 +1,32 @@
+{
+ "src_page": 53,
+ "qnum": null,
+ "stem": "STEMI?로 NTG 복용 중 BP 저하",
+ "options": [
+  "다리올리기",
+  "N/S",
+  "atropine 투여"
+ ],
+ "answer": "atropine 투여",
+ "answer_source": "작성자 추정",
+ "explanation": "p268 기출문제집 설명 보니 atropine 인것 같은데 맞는 확실히는..",
+ "explanation_source": "기출문제집",
+ "images_hint": [],
+ "flags": [
+  "uncertain"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h0a9165d8",
+ "answer_raw": "atropine 투여",
+ "stem_clean": "STEMI?로 NTG 복용 중 BP 저하",
+ "options_clean": [
+  "다리올리기",
+  "N/S",
+  "atropine 투여"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['stemi'] extra=[]"
+}

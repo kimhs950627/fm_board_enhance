@@ -1,0 +1,24 @@
+{
+ "src_page": 12,
+ "qnum": null,
+ "stem": "족보문제. 50대 여환 우측 facial palsy로 내원. 우측 이마 주름이 잡히지 않는다. 치료는?",
+ "options": [],
+ "answer": "prednisone",
+ "answer_source": "필기",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-ha0e1c1f3",
+ "answer_raw": "prednisone",
+ "stem_clean": "족보문제. 50대 여환 우측 facial palsy로 내원. 우측 이마 주름이 잡히지 않는다. 치료는?",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['facial'] extra=[]"
+}

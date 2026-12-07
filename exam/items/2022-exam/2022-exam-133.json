@@ -1,0 +1,24 @@
+{
+ "src_page": 6,
+ "qnum": "133",
+ "stem": "당뇨약 glimepride 쓰다가 불규칙한 식사로 저혈당 와서 바꿔야 함",
+ "options": [],
+ "answer": "repaglinide",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-133",
+ "answer_raw": "repaglinide",
+ "stem_clean": "당뇨약 glimepride 쓰다가 불규칙한 식사로 저혈당 와서 바꿔야 함",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['glimepride'] extra=[]"
+}

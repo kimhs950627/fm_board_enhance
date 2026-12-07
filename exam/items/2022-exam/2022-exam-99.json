@@ -1,0 +1,41 @@
+{
+ "src_page": 59,
+ "qnum": "99",
+ "stem": "<1교시 99번> 38세여자 대변볼때 피가묻어나와서 내원.색은 선홍색 대변볼때 통증은 없었다. 대장내시경사진 주어짐. 진단은?",
+ "options": [
+  "치루",
+  "치핵",
+  "치열",
+  "항문탈출",
+  "항문주위농양"
+ ],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "대장내시경사진"
+ ],
+ "flags": [
+  "answer_uncertain"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-99",
+ "answer_raw": "2",
+ "stem_clean": "<1교시 99번> 38세여자 대변볼때 피가묻어나와서 내원.색은 선홍색 대변볼때 통증은 없었다. 대장내시경사진 주어짐. 진단은?",
+ "options_clean": [
+  "치루",
+  "치핵",
+  "치열",
+  "항문탈출",
+  "항문주위농양"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1', '99'] extra=[]",
+ "images": [
+  "exam/images/2022-exam/p0059-page.webp"
+ ]
+}

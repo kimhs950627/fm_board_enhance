@@ -1,0 +1,42 @@
+{
+ "src_page": 43,
+ "qnum": "87",
+ "stem": "63세 남자가 3일 전부터 발열과 기침, 가래가 있었고, 1일 전부터 좌측 흉통(숨쉴 때 악화)과 호흡곤란이 동반되어 내원하였다. 과거력 특이사항 없고, 간질환 병력은 없다. V/S: BT 39.1℃, HR 116/min, BP 118/72 mmHg, RR 24/min, SpO₂ 92% 흉부 X선에서 CPA Blunting과 함께 좌측 흉수가 관찰되었다 진행한 혈액검사와 흉막천자검사는 다음과 같다. 혈액검사 WBC 18,400/mm³ (호중구 90%), ESR 78 mm/hr, CRP 26 mg/dL AST/ALT 24/21 IU/L, ALP 78 IU/L Serum total protein 6.2 g/dL / Serum LDH 382 U/L 흉막천자 탁하고 노란색의 흉수 pH 7.08, Glucose 32 mg/dL, Total protein 4.3 g/dL Pleural LDH 520 U/L, WBC 54,000/mm³ (호중구 92% 림프구 8%) ADA 40 U/L 이 환자의 가장 가능성이 높은 진단은?",
+ "options": [
+  "농흉(empyema)",
+  "심부전",
+  "간성 물가슴증(hepatic hydrothorax)",
+  "요독성 흉막염",
+  "폐결핵에 의한 결핵성 흉막염"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-87",
+ "stem_raw": "63세 남자가 3일 전부터 발열과 기침, 가래가 있었고, 1일 전부터 좌측 흉통(숨쉴 때 악화)과 호흡곤란이 동반되어 내원하였다. 과거력 특이사항 없고, 간질환 병력은 없다. V/S: BT 39.1℃, HR 116/min, BP 118/72 mmHg, RR 24/min, SpO₂ 92% 흉부 X선에서 CPA Blunting과 함께 좌측 흉수가 관찰되었다 진행한 혈액검사와 흉막천자검사는 다음과 같다. 혈액검사 WBC 18,400/mm³ (호중구 90%), ESR 78 mm/hr, CRP 26 mg/dL AST/ALT 24/21 IU/L, ALP 78 IU/L Serum total protein 6.2 g/dL / Serum LDH 382 U/L 흉막천자 탁하고 노란색의 흉수 pH 7.08, Glucose 32 mg/dL, Total protein 4.3 g/dL Pleural LDH 520 U/L, WBC 54,000/mm³ (호중구 92% 림프구 8%) ADA 40 U/L 이 환자의 가장 가능성이 높은 진단은?",
+ "stem_clean": "63세 남자가 3일 전부터 발열과 기침, 가래가 있었고, 1일 전부터 좌측 흉통(숨쉴 때 악화)과 호흡곤란이 동반되어 내원하였다. 과거력상 특이사항 없고, 간질환 병력은 없다. V/S: BT 39.1℃, HR 116/min, BP 118/72 mmHg, RR 24/min, SpO₂ 92%. 흉부 X선에서 CPA blunting과 함께 좌측 흉수가 관찰되었다. 진행한 혈액검사와 흉막천자검사는 다음과 같다. 혈액검사: WBC 18,400/mm³ (호중구 90%), ESR 78 mm/hr, CRP 26 mg/dL, AST/ALT 24/21 IU/L, ALP 78 IU/L, Serum total protein 6.2 g/dL, Serum LDH 382 U/L. 흉막천자: 탁하고 노란색의 흉수, pH 7.08, Glucose 32 mg/dL, Total protein 4.3 g/dL, Pleural LDH 520 U/L, WBC 54,000/mm³ (호중구 92%, 림프구 8%), ADA 40 U/L. 이 환자의 가장 가능성이 높은 진단은?",
+ "options_raw": [
+  "농흉(empyema)",
+  "심부전",
+  "간성 물가슴증(hepatic hydrothorax)",
+  "요독성 흉막염",
+  "폐결핵에 의한 결핵성 흉막염"
+ ],
+ "options_clean": [
+  "농흉(empyema)",
+  "심부전",
+  "간성 물가슴증(hepatic hydrothorax)",
+  "요독성 흉막염",
+  "폐결핵에 의한 결핵성 흉막염"
+ ],
+ "rewrite": "ok"
+}

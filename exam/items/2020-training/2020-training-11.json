@@ -1,0 +1,43 @@
+{
+ "src_page": 11,
+ "qnum": "11",
+ "stem": "52세 남자가 5개월 전부터 양 발바닥이 화끈거리고 감각이 떨어졌다. 평소 주 4일 이상, 한 번에 소주 2-3병씩 마시고 안주는 별로 먹지 않았다. 1년 전 당뇨병을 진단 받고 메트포민을 복용하고 있다. 6개월 전부터 입맛이 감소하고 식사량이 줄어들며 체중은 4kg 줄었다. 3개월 전부터 몸이 힘들어 술을 완전히 끊었다. 2개월 전 당화혈색소는 5.7% 였다. 간호소치는 정상으로 회복되고 있다. 진단 검사는?",
+ "options": [
+  "Electrolyte",
+  "Ferritin",
+  "C-peptide",
+  "NCV",
+  "Vitamin B1, B12"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": "[내분비내과 / 신경과]\n알코올성 말초신경병: 발가락, 하지 부터 감각 저하 나타나 수개월~수년 지속 - 감각 저하, 근육 위축, 자율신경증상 - 비타민 결핍, 알코올 대사 물질 등으로 인한 신경 물질 손상 - 금주, 비타민B 보충, 재활\n검사 - 다발성 신경병증에 준하여 - 신경전도검사, 근전도검사\n=> Metformin 복용 - vit.B12 def. 가능성\nVitamin deficiency**\n- UC 로 설파살라진 복용 환자 결핍: vit B9 (folate)\n- 채식주의자 결핍: vit B12 (cobalamin), Zn\n- 음주: vit B1 결핍(thiamine) - Wernicke encephalopathy\n- metformin : vit B12 결핍\n- 결핵약: Isoniazid induced B6 deficiency (Pyridoxine)\n=> 음주, 메트포민 관련하여 vitamin 제제가 답일듯",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-11",
+ "answer_raw": "4",
+ "stem_raw": "52세 남자가 5개월 전부터 양 발바닥이 화끈거리고 감각이 떨어졌다. 평소 주 4일 이상, 한 번에 소주 2-3병씩 마시고 안주는 별로 먹지 않았다. 1년 전 당뇨병을 진단 받고 메트포민을 복용하고 있다. 6개월 전부터 입맛이 감소하고 식사량이 줄어들며 체중은 4kg 줄었다. 3개월 전부터 몸이 힘들어 술을 완전히 끊었다. 2개월 전 당화혈색소는 5.7% 였다. 간호소치는 정상으로 회복되고 있다. 진단 검사는?",
+ "stem_clean": "52세 남자가 5개월 전부터 양 발바닥이 화끈거리고 감각이 떨어졌다. 평소 주 4일 이상, 한 번에 소주 2-3병씩 마시고 안주는 별로 먹지 않았다. 1년 전 당뇨병을 진단받고 메트포민을 복용하고 있다. 6개월 전부터 입맛이 감소하고 식사량이 줄어들며 체중은 4kg 줄었다. 3개월 전부터 몸이 힘들어 술을 완전히 끊었다. 2개월 전 당화혈색소는 5.7%였다. 간수치는 정상으로 회복되고 있다. 진단 검사는?",
+ "options_raw": [
+  "Electrolyte",
+  "Ferritin",
+  "C-peptide",
+  "NCV",
+  "Vitamin B1, B12"
+ ],
+ "options_clean": [
+  "Electrolyte",
+  "Ferritin",
+  "C-peptide",
+  "NCV",
+  "Vitamin B1, B12"
+ ],
+ "rewrite": "ok"
+}

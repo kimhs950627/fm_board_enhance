@@ -1,0 +1,39 @@
+{
+ "src_page": 20,
+ "qnum": "19",
+ "stem": "40세 여자, 2.5cm thyroid nodule 로 내원\nTFT = 정상\n초음파 (사진) : partially cystic? 이며 Isoechghenic한 악성화 소견은 안보이는느낌\n해야할 것은?",
+ "options": [
+  "경과관찰",
+  "갑상선절제술",
+  "갑상선세침흡인검사",
+  "갑상선스캔",
+  "항갑상선제 치료"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 3\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n2cm 이상입다 K-Triad 3으로 간주합니다.\n저 뿐만 아니라 다른사람들도 US소견은 악성이 아닌것으로 간주했습니다.\n따라서 추가적인 병리학적 평가가 우선이겠지요 FNA가 답입니다.\n\n4] 오답선지 해설 By KMC :\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\nk-tirad 3이상으로 생각하고2cm보다 커서FNA로 찍었습니다.\n답 FNA인 듯\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "초음파 (사진) : partially cystic? 이며 Isoechghenic한 악성화 소견은 안보이는느낌"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-19",
+ "answer_raw": "3",
+ "stem_clean": "40세 여자, 2.5cm thyroid nodule 로 내원\nTFT = 정상\n초음파 (사진) : partially cystic? 이며 Isoechghenic한 악성화 소견은 안보이는느낌\n해야할 것은?",
+ "options_clean": [
+  "경과관찰",
+  "갑상선절제술",
+  "갑상선세침흡인검사",
+  "갑상선스캔",
+  "항갑상선제 치료"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['cystic', 'nodule', 'partially', 'tft', 'thyroid'] extra=[]",
+ "images": [
+  "exam/images/2024-exam-kmc/p0020-page.webp"
+ ]
+}

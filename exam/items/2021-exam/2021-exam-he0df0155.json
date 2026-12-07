@@ -1,0 +1,46 @@
+{
+ "src_page": 52,
+ "qnum": null,
+ "stem": "구강 통증 문제",
+ "options": [
+  "칸디다구내염",
+  "구강편평태선",
+  "아프타구내염",
+  "외"
+ ],
+ "answer": "아프타성 구내염",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "다발성 궤양 사진"
+ ],
+ "flags": [
+  "no_qnum",
+  "image"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-he0df0155",
+ "answer_raw": "아프타성 구내염",
+ "stem_raw": "구강 통증 문제",
+ "stem_clean": "구강 통증의 원인으로 고려할 수 있는 것은?",
+ "options_raw": [
+  "칸디다구내염",
+  "구강편평태선",
+  "아프타구내염",
+  "외"
+ ],
+ "options_clean": [
+  "칸디다구내염",
+  "구강편평태선",
+  "아프타구내염",
+  "외"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2021-exam/p0052-page.webp"
+ ]
+}

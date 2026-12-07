@@ -1,0 +1,48 @@
+{
+ "src_page": 118,
+ "qnum": "104",
+ "stem": "73세 남자가 대장 내시경 검사 다음날 식사 후 배가 아파서 왔다. 신체 진찰에서 좌하복부에 압통은 있었지만, 반발통은 없었다. 혈액 검사에서 WBC 8,900/mm3, hs-CRP 59.83 mg/L (참고치 <1.0 mg/L) 였다. 단순복부촬영과 복부 컴퓨터 단층촬영 <사진> 이다. 진단은?",
+ "options": [
+  "bowel perforation",
+  "mechanical obstruction",
+  "small bowel ileus",
+  "acute diverticulitis",
+  "inflammatory bowel disease"
+ ],
+ "answer": "4",
+ "answer_source": "정답",
+ "explanation": "[소화기내과]\n대장 게실염 diverticulitis\n- sx. : 심한 변비, 복통, 팽만감/종괴, Fever - 현저한 복부 압통, guarding (수술 필요)\n- 게실염 의심 : CT ; cf. CFS, colon study 금기 cf. 대장내시경은 급성기가 지난 후 시행을 권고, 6주 후\nCT 소견 - 게실 확인, 주위 지방 침윤 + 액체 저류, 대장벽 비후, 게실 주위 농양\n- tx. : 대장게실염 항생제 치료 \"CMA / CMT\" cf. 증상 사라질 때까지 경구 식이 제한\n1) 외래 : ciproVoxacin, metronidazole or amoxicillin/clavulanate\n2) 입원 : ceftriaxone, metronidazole / 단일로 piperacillin/tazobactam (타조신)\n3) 무증상 게실 : LSM - hber-enriched diet (고섬유식이)\ncf. 급성 복증 - perforation - Td, rTd+, muscle guarding - CXR free air -> 수술\n=> 내시경 이후 LLQ Td, air-Vuid level 로 diverticulitis (perfo 라기엔 rTd 저명하지 않고)\n답. 4) acute diverticulitis**",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "<사진>"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-104",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2022-training/p0118-1.webp"
+ ],
+ "stem_raw": "73세 남자가 대장 내시경 검사 다음날 식사 후 배가 아파서 왔다. 신체 진찰에서 좌하복부에 압통은 있었지만, 반발통은 없었다. 혈액 검사에서 WBC 8,900/mm3, hs-CRP 59.83 mg/L (참고치 <1.0 mg/L) 였다. 단순복부촬영과 복부 컴퓨터 단층촬영 <사진> 이다. 진단은?",
+ "stem_clean": "73세 남자가 대장 내시경 검사 다음날 식사 후 복통이 발생하여 내원하였다. 신체 진찰에서 좌하복부 압통은 있었으나 반발통은 없었다. 혈액 검사에서 WBC 8,900/mm3, hs-CRP 59.83 mg/L(참고치 <1.0 mg/L)였다. 단순복부촬영 및 복부 컴퓨터 단층촬영 <사진>이다. 진단은?",
+ "options_raw": [
+  "bowel perforation",
+  "mechanical obstruction",
+  "small bowel ileus",
+  "acute diverticulitis",
+  "inflammatory bowel disease"
+ ],
+ "options_clean": [
+  "bowel perforation",
+  "mechanical obstruction",
+  "small bowel ileus",
+  "acute diverticulitis",
+  "inflammatory bowel disease"
+ ],
+ "rewrite": "ok"
+}

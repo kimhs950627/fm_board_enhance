@@ -1,0 +1,35 @@
+{
+ "src_page": 21,
+ "qnum": "92",
+ "stem": "58세 남성 40갑년 흡연력 있음. 이전에 xray나 ct 결과 찾아볼수 없음. xray는 특이사항 보이지 않는데 ct 상 Rt. 쪽 SPN 다음 검사는?",
+ "options": [
+  "객담 cytology",
+  "객담 AFB",
+  "1개월후 xray",
+  "3개월 후 CT",
+  "PET SCAN"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "uncertain"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-92",
+ "stem_clean": "58세 남성 40갑년 흡연력 있음. 이전에 xray나 ct 결과 찾아볼수 없음. xray는 특이사항 보이지 않는데 ct 상 Rt. 쪽 SPN 다음 검사는?",
+ "options_clean": [
+  "객담 cytology",
+  "객담 AFB",
+  "1개월후 xray",
+  "3개월 후 CT",
+  "PET SCAN"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['xray'] extra=['x-ray']"
+}

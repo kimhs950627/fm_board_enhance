@@ -1,0 +1,9 @@
+{
+ "id": "2025-training-2-100",
+ "division": "소화기",
+ "topic": "위장관 주요 검사",
+ "subtopic": "위장관 주요 검사",
+ "confidence": 0.6,
+ "reason": "대장내시경 용종 발견 후 추적 대장내시경 간격 결정",
+ "reclassified": true
+}

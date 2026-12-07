@@ -1,0 +1,40 @@
+{
+ "src_page": 20,
+ "qnum": null,
+ "stem": "65세 남자가 2개월 전부터 전신 쇠약감이 있으며 왔다. 5 kg 체중감소가 있었고, 양측 눈꺼풀 등에 지속되는 통증도 있다. 움직이면 통증은 더 심해져 밤에 잠들기 어렵다. 가슴 X선 검사에서 눈꺼풀에 결절은 보이지 않는다. 혈액검사 결과는 다음과 같다. 진단은? Hb 10.2 g/dL, WBC 4,200/mm³, platelet 120,000/mm³, Na⁺/K⁺ 138/4.2 mEq/L, Ca 13.5 mg/dL, total protein/albumin 9.6/2.7 g/dL",
+ "options": [
+  "급성백혈병",
+  "다발골수종",
+  "T세포림프종",
+  "재생불량빈혈",
+  "만성질환에 의한 빈혈"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-hd1b98b20",
+ "stem_raw": "65세 남자가 2개월 전부터 전신 쇠약감이 있으며 왔다. 5 kg 체중감소가 있었고, 양측 눈꺼풀 등에 지속되는 통증도 있다. 움직이면 통증은 더 심해져 밤에 잠들기 어렵다. 가슴 X선 검사에서 눈꺼풀에 결절은 보이지 않는다. 혈액검사 결과는 다음과 같다. 진단은? Hb 10.2 g/dL, WBC 4,200/mm³, platelet 120,000/mm³, Na⁺/K⁺ 138/4.2 mEq/L, Ca 13.5 mg/dL, total protein/albumin 9.6/2.7 g/dL",
+ "stem_clean": "65세 남자가 2개월 전부터 전신 쇠약감을 느껴 내원하였다. 5 kg의 체중 감소가 있었고, 양측 눈꺼풀 등에 지속되는 통증도 있다. 움직이면 통증이 더 심해져 밤에 잠들기 어렵다. 가슴 X선 검사에서 눈꺼풀에 결절은 보이지 않는다. 혈액검사 결과는 다음과 같다. 진단은? Hb 10.2 g/dL, WBC 4,200/mm³, platelet 120,000/mm³, Na⁺/K⁺ 138/4.2 mEq/L, Ca 13.5 mg/dL, total protein/albumin 9.6/2.7 g/dL",
+ "options_raw": [
+  "급성백혈병",
+  "다발골수종",
+  "T세포림프종",
+  "재생불량빈혈",
+  "만성질환에 의한 빈혈"
+ ],
+ "options_clean": [
+  "급성백혈병",
+  "다발골수종",
+  "T세포림프종",
+  "재생불량빈혈",
+  "만성질환에 의한 빈혈"
+ ],
+ "rewrite": "ok"
+}

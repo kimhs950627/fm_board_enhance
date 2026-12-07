@@ -1,0 +1,37 @@
+{
+ "src_page": 11,
+ "qnum": "10",
+ "stem": "58세 여자가 1개월 전부터 목, 어깨, 엉덩이가 아프다며 왔다. 자고 나면 아침에 목이 뻣뻣하다고 한다. 팔다리의 감각과 근력은 정상이며, 심부건반사도 정상이다. 목과 허리의 X-선 검사 결과는 정상이다. 혈액 검사 결과는 다음과 같다. 진단은?\n백혈구 5,500/mm3, 혈색소 9.8 g/dL, 혈소판 600,000/mm3, 적혈구침강속도 60 mm/시간, 요산 6.0 mg/dL\n류마티스인자 음성",
+ "options": [
+  "Gouty arthritis",
+  "Behcet's syndrome",
+  "Rheumatoid arthritis",
+  "Polymyalgia rheumatica",
+  "Systemic lupus erythematosus"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": "[류마티스내과]\n통풍 (Gout) : 주로 남성, 1st MTP joint, 고요산혈증 - 요산 낮춤 (Allopurinol, Benzbromarone), 진통 (NSAIDs)\n베체트 (Behcet's) : 구강, 생식기, 눈 (앞포도막염), 피부, Pathergy test - 원인 모름 - 점막 침범 (topical glucocorticoid), 혈전 정맥염 (aspirin), 눈, CNS 는 systemic corticosteroid, azathioprine)\n류마티스성 관절염 (Rheumatoid arthritis) : 손목, MCP, PIP, swan-neck deformity (*홍추, 요추 침범x) - 말초건염 대칭적 침범, 윤활막의 염증 및 증식 - HLA-DRB1 - 6주 기간, joint 침범 개수, serology (RF, anti-CCP Ab), CRP/ESR - NSAIDs, 스테로이드, DMARDs (Methotrexate, Leflunomide, Hydroxychloroquine), anti-TNF agents (infliximab, adalimumab, etanercept)\n류마티스성 다발근통 (Polymyalgia rheumatica) : 주로 50세 이상 여성, 목, 어깨, 엉덩이, 대퇴부에 근육통 및 근육 뻣뻣함을 일으키는 염증성 자가면역질환. 원인 모름 - 목, 어깨, 팔, 등, 엉덩이, 대퇴부의 통증 '손발다리사지부 영향x' - ESR, CRP 증가, RF 는 증가하지 않음 - 스테로이드\n전신홍반루푸스 (Systemic lupus erythematosus) : 조직과 결합하는 자가면역항체, 면역복합체 의해 발생, 가임 여성 (에스트로겐 연관), 'DOPAMIN RASH' (Discoid rash, Oral ulcer, Photosensitivity, Arthritis, Mala rash, Immunologic, Neurologic, RENal, Antinuclear antibodies, Serositis, Hematologic disorder) - ANA, Anti-dsDNA, anti-Sm, antiphospholipid - 관절통, 나비 모양 발진 - NSAIDs, antimalarials (hydroxychloroquine, chloroquine) / 심하면 high-dose steroid, cyclophosphamide, mycophenolate mofetil",
+ "explanation_source": "류마티스내과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-10",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2020-training/p0011-1.webp"
+ ],
+ "stem_clean": "58세 여자가 1개월 전부터 목, 어깨, 엉덩이가 아프다며 왔다. 자고 나면 아침에 목이 뻣뻣하다고 한다. 팔다리의 감각과 근력은 정상이며, 심부건반사도 정상이다. 목과 허리의 X-선 검사 결과는 정상이다. 혈액 검사 결과는 다음과 같다. 진단은?\n백혈구 5,500/mm3, 혈색소 9.8 g/dL, 혈소판 600,000/mm3, 적혈구침강속도 60 mm/시간, 요산 6.0 mg/dL\n류마티스인자 음성",
+ "options_clean": [
+  "Gouty arthritis",
+  "Behcet's syndrome",
+  "Rheumatoid arthritis",
+  "Polymyalgia rheumatica",
+  "Systemic lupus erythematosus"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['5500', '6.0', '60', '600000', '9.8'] extra=[]"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "2023-exam-17",
+ "division": "혈액종양",
+ "topic": "빈혈",
+ "subtopic": "빈혈",
+ "confidence": 0.7,
+ "reason": "용혈성 빈혈 감별, direct Coombs 양성 → 자가면역용혈빈혈",
+ "reclassified": true
+}

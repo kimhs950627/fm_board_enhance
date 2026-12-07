@@ -1,0 +1,39 @@
+{
+ "src_page": 5,
+ "qnum": "10",
+ "stem": "64세 남자가 건강검진에서 시행한 안저검사에서 이상 소견이 있어 내원하였다. 당뇨약을 15년째 복용 중이며 최근 HbA1c 9.2%로 조절이 잘 되지 않는다. 2형 당뇨로 15년째 약을 먹고있는데 최근, HbA1c 9.1%로 조절이 불량하다. 측정한 시력은 우안 0.9, 좌안 0.9이며 안압은 정상이다. 다음 환자에게 가장 적절한 처치는?",
+ "options": [
+  "경과관찰",
+  "병망막광응고술 (PRP)",
+  "황반부 국소 레이저 광응고술",
+  "유리체내 VEGF주사",
+  "유리체 절제술"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-10",
+ "images": [
+  "exam/images/2025-exam/p0005-1.webp",
+  "exam/images/2025-exam/p0005-2.webp"
+ ],
+ "stem_clean": "64세 남자가 건강검진에서 시행한 안저검사에서 이상 소견이 있어 내원하였다. 당뇨약을 15년째 복용 중이며 최근 HbA1c 9.2%로 조절이 잘 되지 않는다. 2형 당뇨로 15년째 약을 먹고있는데 최근, HbA1c 9.1%로 조절이 불량하다. 측정한 시력은 우안 0.9, 좌안 0.9이며 안압은 정상이다. 다음 환자에게 가장 적절한 처치는?",
+ "options_clean": [
+  "경과관찰",
+  "병망막광응고술 (PRP)",
+  "황반부 국소 레이저 광응고술",
+  "유리체내 VEGF주사",
+  "유리체 절제술"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['9.2'] extra=['vegf']"
+}

@@ -1,0 +1,46 @@
+{
+ "src_page": 78,
+ "qnum": "68",
+ "stem": "60세 남자가 1주일 전부터 발생한 발열, 오한, 오심, 구토로 왔다. 당뇨병으로 인슐린 치료 중이었다. 혈액검사 결과와 복부 컴퓨터단층촬영 <사진> 이다. 진단은? Hb 12.4 g/dL, WBC 14,800/mm3, platelet 175,000/mm3 AST/ALT/ALP/GGT 38/110/225/355 U/L total bilirubin 0.74 mg/dL, direct bilirubin 0.40 mg/dL",
+ "options": [
+  "급성 담낭염",
+  "급성 담관염",
+  "급성 췌장염",
+  "간암",
+  "간농양"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "[소화기내과]\n간농양(Liver abscess) : 세균성 간농양(K. pneumoniae), 아메바성 간농양\n증상 - 발열, RUQ pain, guarding, tenderness, N/V 등 비특이적 증상; ALP elevation\n진단 - 영상학적 진단(US, CT)\n치료 - 경피적 또는 수술적 배농술이 가장 중요, 항생제 치료(Cephalosporine + Metronidazole, 2주\n경정맥)\n*2021 인트 124번, 2020 인트 07번 (2020년은 사진도 동일)",
+ "explanation_source": "원문",
+ "images_hint": [
+  "복부 CT 두 장 - 간 우엽에 저음영 병변"
+ ],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-68",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2022-training/p0078-1.webp"
+ ],
+ "stem_raw": "60세 남자가 1주일 전부터 발생한 발열, 오한, 오심, 구토로 왔다. 당뇨병으로 인슐린 치료 중이었다. 혈액검사 결과와 복부 컴퓨터단층촬영 <사진> 이다. 진단은? Hb 12.4 g/dL, WBC 14,800/mm3, platelet 175,000/mm3 AST/ALT/ALP/GGT 38/110/225/355 U/L total bilirubin 0.74 mg/dL, direct bilirubin 0.40 mg/dL",
+ "stem_clean": "60세 남자가 1주일 전부터 발생한 발열, 오한, 오심, 구토로 왔다. 당뇨병으로 인슐린 치료 중이었다. 혈액검사 결과와 복부 컴퓨터단층촬영 <사진>이다. 진단은? Hb 12.4 g/dL, WBC 14,800/mm3, platelet 175,000/mm3, AST/ALT/ALP/GGT 38/110/225/355 U/L, total bilirubin 0.74 mg/dL, direct bilirubin 0.40 mg/dL",
+ "options_raw": [
+  "급성 담낭염",
+  "급성 담관염",
+  "급성 췌장염",
+  "간암",
+  "간농양"
+ ],
+ "options_clean": [
+  "급성 담낭염",
+  "급성 담관염",
+  "급성 췌장염",
+  "간암",
+  "간농양"
+ ],
+ "rewrite": "ok"
+}

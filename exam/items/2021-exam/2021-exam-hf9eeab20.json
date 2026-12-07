@@ -1,0 +1,25 @@
+{
+ "src_page": 30,
+ "qnum": null,
+ "stem": "28주에 주기적진통있고.. 자궁경부 2cm 개대 내용 있었는데 저두 34주 미만이어서 자궁수축억제제 골랐어요 2번인가 3번 유산경험이 있는 환자였어요ㅜ 태반뒤로 혈종이 보이고..",
+ "options": [],
+ "answer": "자궁수축억제제",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-hf9eeab20",
+ "answer_raw": "자궁수축억제제",
+ "stem_raw": "28주에 주기적진통있고.. 자궁경부 2cm 개대 내용 있었는데 저두 34주 미만이어서 자궁수축억제제 골랐어요 2번인가 3번 유산경험이 있는 환자였어요ㅜ 태반뒤로 혈종이 보이고..",
+ "stem_clean": "28주에 주기적 진통이 있고 자궁경부가 2cm 개대되어 있었으며, 34주 미만이어서 자궁수축억제제를 선택하였다. 2번인가 3번의 유산 경험이 있는 환자였고, 태반 뒤로 혈종이 보였다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

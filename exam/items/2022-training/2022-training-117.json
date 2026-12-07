@@ -1,0 +1,34 @@
+{
+ "src_page": 135,
+ "qnum": "117",
+ "stem": "65세 남자가 복부 컴퓨터단층촬영에서 오른쪽 부신에 2cm 크기의 저음영 종괴가 우연히 발견되어 왔다. 복용 약물이나 동반 질환은 없다. 키 168cm, 몸무게 78kg. 혈압 132/82 mmHg, 맥박 86회/분, 호흡 16회/분, 체온 37.2도 이다. 혈액검사 결과는 다음과 같다. 조치는?\nPBS 98 mg/dL, Cr 0.9 mg/dL, Na+/K+/Cl- 140/4.5/98 meq/L\nmetanephrine 28 pg/mL (참고치 <100)\nfasting cortisol 9.5 ug/dL (참고치 5-25), plasma ACTH 42 pg/mL (참고치 6-76)\naldosterone 15.5 ng/dL (참고치 4-31), renin activity 정상\ndehydroepiandrosterone (DHEA) 382 ng/dL (참고치 180-1250)",
+ "options": [
+  "경과관찰",
+  "1개월 뒤 복부 자기공명영상촬영",
+  "3개월 뒤 복부 컴퓨터단층촬영",
+  "1년 뒤 호르몬 추적검사",
+  "오른쪽 부신절제"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "[내분비내과]\n부신 우연종 Adrenal incidentaloma\n- 복부 영상검사 상 우연히 발견된 부신 종괴, 대부분 비기능성, 양성\n- dx. : 호르몬 과다 선별검사\n**호르몬 검사 음성이면 - 경과 관찰 [2022 인트]\n=> 4cm 이하 크기, 호르몬 검사 모두 음성이므로 경과 관찰",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-117",
+ "answer_raw": "1",
+ "stem_clean": "65세 남자가 복부 컴퓨터단층촬영에서 오른쪽 부신에 2cm 크기의 저음영 종괴가 우연히 발견되어 왔다. 복용 약물이나 동반 질환은 없다. 키 168cm, 몸무게 78kg. 혈압 132/82 mmHg, 맥박 86회/분, 호흡 16회/분, 체온 37.2도 이다. 혈액검사 결과는 다음과 같다. 조치는?\nPBS 98 mg/dL, Cr 0.9 mg/dL, Na+/K+/Cl- 140/4.5/98 meq/L\nmetanephrine 28 pg/mL (참고치 <100)\nfasting cortisol 9.5 ug/dL (참고치 5-25), plasma ACTH 42 pg/mL (참고치 6-76)\naldosterone 15.5 ng/dL (참고치 4-31), renin activity 정상\ndehydroepiandrosterone (DHEA) 382 ng/dL (참고치 180-1250)",
+ "options_clean": [
+  "경과관찰",
+  "1개월 뒤 복부 자기공명영상촬영",
+  "3개월 뒤 복부 컴퓨터단층촬영",
+  "1년 뒤 호르몬 추적검사",
+  "오른쪽 부신절제"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.9', '100', '1250', '140', '15.5'] extra=[]"
+}

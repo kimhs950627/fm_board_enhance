@@ -1,0 +1,60 @@
+{
+ "src_page": 39,
+ "qnum": "111",
+ "stem": "30세 여자 3개월 전부터 음식 삼키기 힘들어 내원함. 고형식 유동식 음식 모두 삼키기 힘듬. 연하곤란은 점진적으로 진행했고 이제는 음식 아예 못삼킴. 2개월간 3키로? 체중감소 있었다. 다음은 식도조영술 사진이다. 진단은? 한가지",
+ "options": [
+  "Achalasia",
+  "Cervical web",
+  "Esophageal spasm",
+  "Esophageal web",
+  "Peptic stricture",
+  "Hiatal hernia",
+  "Neoplasm",
+  "Scleroderma(?)",
+  "Zenkers diverticulum"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": "보기가 총 10개였는데 더 기억이 안나서.. 답은 achalasia로 했습니다. 111번에 딸꾹질한다는 말도 있었던거같아요 / 저도 이문제 고민했는데 bird break정도까지 꽤창 된 전형적인 achalasia까지로는 안보였고, achalasia는 음식물을 모아뒀다가 역류하는 증상이 특징적이기도 한데 그런 언급이 없고 출제 나이대 다른긴 하지만 고형에서 유동으로 진행하는 삼킴장애(이번 출에서는 정확히 고형에서 유동이라 말이없었지만 점차 진행한다는 표현), 체중감소 두단서로 분문부위암, 식도암 고르는 문제 있었어서 neoplasm 선택했습니다!",
+ "explanation_source": "댓글",
+ "images_hint": [
+  "식도조영술 사진 (작성자: '이런 느낌의 사진이었습니다 .. 출처 구글..')"
+ ],
+ "flags": [
+  "options_incomplete",
+  "options_unusual"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-111",
+ "images": [
+  "exam/images/2022-exam/p0039-1.webp"
+ ],
+ "stem_raw": "30세 여자 3개월 전부터 음식 삼키기 힘들어 내원함. 고형식 유동식 음식 모두 삼키기 힘듬. 연하곤란은 점진적으로 진행했고 이제는 음식 아예 못삼킴. 2개월간 3키로? 체중감소 있었다. 다음은 식도조영술 사진이다. 진단은? 한가지",
+ "stem_clean": "30세 여자가 3개월 전부터 음식 삼키기 힘들어 내원하였다. 고형식과 유동식 모두 삼키기 힘들다. 연하곤란은 점진적으로 진행하여 이제는 음식을 전혀 삼키지 못한다. 2개월간 3kg의 체중감소가 있었다. 다음은 식도조영술 사진이다. 진단은? 한 가지",
+ "options_raw": [
+  "Achalasia",
+  "Cervical web",
+  "Esophageal spasm",
+  "Esophageal web",
+  "Peptic stricture",
+  "Hiatal hernia",
+  "Neoplasm",
+  "Scleroderma(?)",
+  "Zenkers diverticulum"
+ ],
+ "options_clean": [
+  "Achalasia",
+  "Cervical web",
+  "Esophageal spasm",
+  "Esophageal web",
+  "Peptic stricture",
+  "Hiatal hernia",
+  "Neoplasm",
+  "Scleroderma",
+  "Zenkers diverticulum"
+ ],
+ "rewrite": "ok"
+}

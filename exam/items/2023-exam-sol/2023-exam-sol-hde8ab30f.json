@@ -1,0 +1,24 @@
+{
+ "src_page": 90,
+ "qnum": null,
+ "stem": "흡연하는 중년 남자 PFT restrive pattern",
+ "options": [],
+ "answer": "IPF",
+ "answer_source": "전공의 카페",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-hde8ab30f",
+ "answer_raw": "IPF",
+ "stem_clean": "흡연하는 중년 남자 PFT restrive pattern",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['pattern', 'pft', 'restrive'] extra=[]"
+}

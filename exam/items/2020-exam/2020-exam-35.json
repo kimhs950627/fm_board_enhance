@@ -1,0 +1,40 @@
+{
+ "src_page": 3,
+ "qnum": "35",
+ "stem": "HIV 환자 수술중에 집도의가 수술기구에 찔려 혈액에 노출되었다.. 처치는?",
+ "options": [
+  "신속항체검사",
+  "2주뒤 ELISA",
+  "Western blot",
+  "ELISA 시행하고 즉시 항바이러스제 투여",
+  "ELISA 시행하고 결과 확인후 항바이러스제투여"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-35",
+ "stem_raw": "HIV 환자 수술중에 집도의가 수술기구에 찔려 혈액에 노출되었다.. 처치는?",
+ "stem_clean": "HIV 환자 수술 중 집도의가 수술기구에 찔려 혈액에 노출되었다. 처치는?",
+ "options_raw": [
+  "신속항체검사",
+  "2주뒤 ELISA",
+  "Western blot",
+  "ELISA 시행하고 즉시 항바이러스제 투여",
+  "ELISA 시행하고 결과 확인후 항바이러스제투여"
+ ],
+ "options_clean": [
+  "신속항체검사",
+  "2주 뒤 ELISA",
+  "Western blot",
+  "ELISA 시행하고 즉시 항바이러스제 투여",
+  "ELISA 시행하고 결과 확인 후 항바이러스제 투여"
+ ],
+ "rewrite": "ok"
+}

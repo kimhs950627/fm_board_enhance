@@ -1,0 +1,35 @@
+{
+ "src_page": 20,
+ "qnum": null,
+ "stem": "다형홍반 사진 주고 재발 예방법은?",
+ "options": [
+  "Valcyclovir"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "다형홍반 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-hddca2b82",
+ "stem_raw": "다형홍반 사진 주고 재발 예방법은?",
+ "stem_clean": "다형홍반 사진을 제시하였다. 재발 예방법은?",
+ "options_raw": [
+  "Valcyclovir"
+ ],
+ "options_clean": [
+  "Valcyclovir"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2020-exam/p0020-page.webp"
+ ]
+}

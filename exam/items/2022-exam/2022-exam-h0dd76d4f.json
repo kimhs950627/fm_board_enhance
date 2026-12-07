@@ -1,0 +1,26 @@
+{
+ "src_page": 44,
+ "qnum": null,
+ "stem": "휴리스틱 추론중 어떤것인지 물어보는 문제였는데, 얼마전 읽은 논문에 나온 증상이랑 환자랑 같은 케이스라고 철썩같이 믿는(지문 읽어보면 환자 히스토리에서 뻔한 다른 원인이 보이는데) 의사",
+ "options": [],
+ "answer": "anchoring",
+ "answer_source": "작성자 메모",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "recall"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h0dd76d4f",
+ "answer_raw": "anchoring",
+ "stem_raw": "휴리스틱 추론중 어떤것인지 물어보는 문제였는데, 얼마전 읽은 논문에 나온 증상이랑 환자랑 같은 케이스라고 철썩같이 믿는(지문 읽어보면 환자 히스토리에서 뻔한 다른 원인이 보이는데) 의사",
+ "stem_clean": "다음은 휴리스틱 추론에 관한 문제이다. 최근 읽은 논문에 나온 증상과 환자가 같은 사례라고 확신하는(지문을 읽어보면 환자 병력에서 뻔한 다른 원인이 보이는데도) 의사가 보이는 것은 무엇인가?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

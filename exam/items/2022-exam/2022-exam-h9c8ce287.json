@@ -1,0 +1,35 @@
+{
+ "src_page": 48,
+ "qnum": null,
+ "stem": "# 치매로 약 먹고 있는 할머니. 최근 공격성 심해져서 가족들이 힘들다. 치료? (족보..?)",
+ "options": [
+  "haloperidol",
+  "risperidone"
+ ],
+ "answer": "risperidone",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "split"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h9c8ce287",
+ "answer_raw": "risperidone",
+ "stem_raw": "# 치매로 약 먹고 있는 할머니. 최근 공격성 심해져서 가족들이 힘들다. 치료? (족보..?)",
+ "stem_clean": "치매로 약물을 복용 중인 할머니가 최근 공격성이 심해져 가족들이 힘들어하고 있다. 치료는?",
+ "options_raw": [
+  "haloperidol",
+  "risperidone"
+ ],
+ "options_clean": [
+  "haloperidol",
+  "risperidone"
+ ],
+ "rewrite": "ok"
+}

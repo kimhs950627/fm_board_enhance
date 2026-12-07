@@ -1,0 +1,42 @@
+{
+ "src_page": 4,
+ "qnum": "52",
+ "stem": "20대 여자가 월경이 없어서 내원하였다. 초경은 13살에 했고, 그때부터 주기와 양이 불규칙했다고 하며 턱 아래부터 배에 미세한 털이 있었다. 키 160cm, 몸무게 70kg이며 LH는 2배가량 상승해 있었고, FSH는 정상범위였다.(수치 안주고 이렇게 써 있었음.) 초음파에서 양측 난소에 1~3cm크기의 낭종들이 관찰되었다. 임신을 하기 위해서 복용해야 하는 약은?",
+ "options": [
+  "clomiphene",
+  "spironolactone",
+  "GnRH",
+  "metformin",
+  "medroxyprogesterone"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "option_uncertain"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-52",
+ "stem_raw": "20대 여자가 월경이 없어서 내원하였다. 초경은 13살에 했고, 그때부터 주기와 양이 불규칙했다고 하며 턱 아래부터 배에 미세한 털이 있었다. 키 160cm, 몸무게 70kg이며 LH는 2배가량 상승해 있었고, FSH는 정상범위였다.(수치 안주고 이렇게 써 있었음.) 초음파에서 양측 난소에 1~3cm크기의 낭종들이 관찰되었다. 임신을 하기 위해서 복용해야 하는 약은?",
+ "stem_clean": "20대 여자가 월경이 없어서 내원하였다. 초경은 13세에 했고, 그때부터 주기와 양이 불규칙했다고 하며 턱 아래부터 배에 미세한 털이 있었다. 키 160cm, 몸무게 70kg이며 LH는 2배가량 상승해 있었고, FSH는 정상범위였다. 초음파에서 양측 난소에 1~3cm 크기의 낭종들이 관찰되었다. 임신을 하기 위해서 복용해야 하는 약은?",
+ "options_raw": [
+  "clomiphene",
+  "spironolactone",
+  "GnRH",
+  "metformin",
+  "medroxyprogesterone"
+ ],
+ "options_clean": [
+  "clomiphene",
+  "spironolactone",
+  "GnRH",
+  "metformin",
+  "medroxyprogesterone"
+ ],
+ "rewrite": "ok"
+}

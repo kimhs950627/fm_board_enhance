@@ -1,0 +1,36 @@
+{
+ "src_page": 141,
+ "qnum": null,
+ "stem": "68세 여자가 전신쇠약과 의식혼탁으로 왔다. 혈압 120/80 mmHg, 체온 36.8도, 맥박수 분당 100회, 호흡수 분당 22회였다. 혈액검사 결과는 다음과 같다. 치료는?\nNa+/K+/Cl- 115/3.0/90 mEq/L\nserum osmolarity 240 mOsm\nurine Na+ 55 mEq/L",
+ "options": [
+  "0.9% saline 투여",
+  "half saline 투여",
+  "high sodium diet",
+  "hypertonic saline 투여",
+  "low protein diet"
+ ],
+ "answer": "4",
+ "answer_source": "해설 내 답",
+ "explanation": "[신장내과] 저나트륨혈증 (Hyponatremia) : Na < 135 - hypovolemia (renal loss), euvolemia (hypothyroidism, glucocorticoid def., SIADH), hypervolemia\n치료 : 중증 심하면 hypertonic saline (3%), hypovolemic 이면 N/S, euvolemic 이면 기저질환 치료, hypervolemic 이면 수분 제한\n저칼륨혈증 (Hypokalemia) : K < 3.5, 인슐린, 대사성 알칼리증, 중탄산염 - urine K, MAC/MAIk, HTN 유무; EKG U wave\n증상 : 근무력감, 피로, 근경련, 변비; 치료 : oral KCl\n답. 4) hypertonic saline 투여",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-h1938cd49",
+ "answer_raw": "4",
+ "stem_clean": "68세 여자가 전신쇠약과 의식혼탁으로 왔다. 혈압 120/80 mmHg, 체온 36.8도, 맥박수 분당 100회, 호흡수 분당 22회였다. 혈액검사 결과는 다음과 같다. 치료는?\nNa+/K+/Cl- 115/3.0/90 mEq/L\nserum osmolarity 240 mOsm\nurine Na+ 55 mEq/L",
+ "options_clean": [
+  "0.9% saline 투여",
+  "half saline 투여",
+  "high sodium diet",
+  "hypertonic saline 투여",
+  "low protein diet"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['115', '240', '3.0', '55', '90'] extra=[]"
+}

@@ -1,0 +1,40 @@
+{
+ "src_page": 39,
+ "qnum": "129",
+ "stem": "멕이면 계속 구토하는 영아, 배에 도토리모양 종괴가 촉지됨. CXR 사진 나옴.",
+ "options": [
+  "낭문비대협착증",
+  "장중첩증"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "CXR 사진"
+ ],
+ "flags": [
+  "incomplete_options",
+  "no_answer",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-129",
+ "stem_raw": "멕이면 계속 구토하는 영아, 배에 도토리모양 종괴가 촉지됨. CXR 사진 나옴.",
+ "stem_clean": "먹이면 계속 구토하는 영아에서 배에 도토리 모양 종괴가 촉지된다. CXR 사진이 제시되었다.",
+ "options_raw": [
+  "낭문비대협착증",
+  "장중첩증"
+ ],
+ "options_clean": [
+  "낭문비대협착증",
+  "장중첩증"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2021-exam/p0039-page.webp"
+ ]
+}

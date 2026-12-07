@@ -1,0 +1,37 @@
+{
+ "src_page": 47,
+ "qnum": null,
+ "stem": "#중년 남성 아저씨, 은행 달인물? 먹고 나서 입술 벗겨지고 노란 딱지?보이는 사진 제시.",
+ "options": [
+  "벗음입술염",
+  "접촉입술염",
+  "구석입술염"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "입술 벗겨지고 노란 딱지 보이는 사진"
+ ],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h8e5091ae",
+ "stem_raw": "#중년 남성 아저씨, 은행 달인물? 먹고 나서 입술 벗겨지고 노란 딱지?보이는 사진 제시.",
+ "stem_clean": "중년 남성이 은행 달인 물을 먹고 나서 입술이 벗겨지고 노란 딱지가 보이는 사진을 제시하였다.",
+ "options_raw": [
+  "벗음입술염",
+  "접촉입술염",
+  "구석입술염"
+ ],
+ "options_clean": [
+  "벗음입술염",
+  "접촉입술염",
+  "구석입술염"
+ ],
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조): 입술 벗겨지고 노란 딱지 보이는 사진"
+}

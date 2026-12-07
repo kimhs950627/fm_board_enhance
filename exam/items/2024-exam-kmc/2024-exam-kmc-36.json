@@ -1,0 +1,34 @@
+{
+ "src_page": 37,
+ "qnum": "36",
+ "stem": "typical한 gout 환자 문제\n2-3번째 발가락 아프다 나중에 1번 아프다\nLFT 100대, GFR 30\n치료제는?",
+ "options": [
+  "allopurinol",
+  "naproxen",
+  "prednisone",
+  "prebecinoid",
+  "pregabalin"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 3\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n2-3rd에서 1st (첫째 중족지)로 넣어가는 급성통풍발작의 치료를 묻는문제입니다.\n단 LFT 100대로 간기능이상(간독성) 및 eGFR 30대 신기능저하 (stage 3)을 고려해서 약제를 선택해야겠습니다.\n간독성 신독성없는 Steroid\n\n4] 오답선지 해설 By KMC :\n1.allopurinol : 급성통풍발작에 쓰는거 아닙니다., 간독성도있음\n2.naproxen : 가능은 합니다만 NSAIDs는 신기능저하때 따져보고 써야합니다\n3.prednisone : 스테로이드 써야죠\n4.prebecinoid : 요산배설을 촉진합니다 eGFR 낮으면 효과 감소 30미만금기\n5.pregabalin : 신경병증치료\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-36",
+ "answer_raw": "3",
+ "stem_clean": "typical한 gout 환자 문제\n2-3번째 발가락 아프다 나중에 1번 아프다\nLFT 100대, GFR 30\n치료제는?",
+ "options_clean": [
+  "allopurinol",
+  "naproxen",
+  "prednisone",
+  "prebecinoid",
+  "pregabalin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['gout'] extra=[]"
+}

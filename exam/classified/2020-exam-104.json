@@ -1,0 +1,9 @@
+{
+ "id": "2020-exam-104",
+ "division": "심혈관",
+ "topic": "만성 심부전(Chronic HF) 치료",
+ "subtopic": "비약물 치료",
+ "confidence": 0.6,
+ "reason": "MI 병력 + 심부전에서 furosemide 이뇨제 사용",
+ "reclassified": true
+}

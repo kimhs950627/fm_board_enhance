@@ -1,0 +1,25 @@
+{
+ "src_page": 89,
+ "qnum": null,
+ "stem": "소아 5일이상 발열, 결막충혈, 손발인설, 딸기혀",
+ "options": [],
+ "answer": "가와사키",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h1fa78c05",
+ "answer_raw": "가와사키",
+ "stem_raw": "소아 5일이상 발열, 결막충혈, 손발인설, 딸기혀",
+ "stem_clean": "소아에서 5일 이상 발열, 결막충혈, 손발의 인설, 딸기혀가 나타날 때 고려해야 할 것은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

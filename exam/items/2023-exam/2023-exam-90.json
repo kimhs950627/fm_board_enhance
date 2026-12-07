@@ -1,0 +1,37 @@
+{
+ "src_page": 46,
+ "qnum": "90",
+ "stem": "Milliary TB : 항결핵제",
+ "options": [
+  "아침 소변 dipstick 검사 ( 이거 담금띠? 검사 ? 였는데 이게 그거 맞겠죠? 죄송해외",
+  "8h urine protein 정량?",
+  "24시간 청소율?",
+  "무작위? 암때나? 여든 random한 시간 대의 spot urine protein /creatinine ratiO",
+  "아침 첫 소변 spot urine protein / creatinine ratiO"
+ ],
+ "answer": "항결핵제",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-90",
+ "answer_raw": "항결핵제",
+ "stem_raw": "Milliary TB : 항결핵제",
+ "stem_clean": "Milliary TB : 항결핵제",
+ "options_raw": [],
+ "options_clean": [
+  "아침 소변 dipstick 검사",
+  "8시간 소변 단백 정량",
+  "24시간 크레아티닌 청소율",
+  "무작위 시간대의 spot urine protein/creatinine ratio",
+  "아침 첫 소변 spot urine protein/creatinine ratio"
+ ],
+ "rewrite": "ok"
+}

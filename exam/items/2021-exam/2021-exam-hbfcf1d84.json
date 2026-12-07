@@ -1,0 +1,43 @@
+{
+ "src_page": 49,
+ "qnum": null,
+ "stem": "Una 10 / Uosm 700\n\n해뒤아할 처치는?",
+ "options": [
+  "0.9% 생리식염수",
+  "20알부민",
+  "5% 포도당",
+  "수혈",
+  "투석"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-hbfcf1d84",
+ "answer_raw": "1",
+ "stem_raw": "Una 10 / Uosm 700\n\n해뒤아할 처치는?",
+ "stem_clean": "Una 10 / Uosm 700일 때 해야 할 처치는?",
+ "options_raw": [
+  "0.9% 생리식염수",
+  "20알부민",
+  "5% 포도당",
+  "수혈",
+  "투석"
+ ],
+ "options_clean": [
+  "0.9% 생리식염수",
+  "20% 알부민",
+  "5% 포도당",
+  "수혈",
+  "투석"
+ ],
+ "rewrite": "ok"
+}

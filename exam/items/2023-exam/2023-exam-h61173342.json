@@ -1,0 +1,25 @@
+{
+ "src_page": 41,
+ "qnum": null,
+ "stem": "사회공포증+무대공포증에 대한 설명. 치료는? (보기에 베타블로커가 없엇음)",
+ "options": [],
+ "answer": "SSRI",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h61173342",
+ "answer_raw": "SSRI",
+ "stem_raw": "사회공포증+무대공포증에 대한 설명. 치료는? (보기에 베타블로커가 없엇음)",
+ "stem_clean": "사회공포증과 무대공포증에 대한 설명으로 옳은 것은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

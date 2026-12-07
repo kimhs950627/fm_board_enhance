@@ -1,0 +1,37 @@
+{
+ "src_page": 7,
+ "qnum": "90",
+ "stem": "38세남자 갑자기 발생한 심한 상복부 통증으로 내원, 최근 십이지장궤양으로 약물치료하였으며,  내원전일 과음했다. CXR주어짐(우측 간위로 free air보임), 조치는?",
+ "options": [
+  "PPI",
+  "morphine",
+  "흉관삽입 .",
+  "개복술"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-90",
+ "stem_raw": "38세남자 갑자기 발생한 심한 상복부 통증으로 내원, 최근 십이지장궤양으로 약물치료하였으며,  내원전일 과음했다. CXR주어짐(우측 간위로 free air보임), 조치는?",
+ "stem_clean": "38세 남자가 갑자기 발생한 심한 상복부 통증으로 내원하였다. 최근 십이지장궤양으로 약물치료를 받았으며, 내원 전날 과음하였다. CXR에서 우측 간위로 free air가 보인다. 조치는?",
+ "options_raw": [
+  "PPI",
+  "morphine",
+  "흉관삽입 .",
+  "개복술"
+ ],
+ "options_clean": [
+  "PPI",
+  "morphine",
+  "흉관삽입",
+  "개복술"
+ ],
+ "rewrite": "ok"
+}

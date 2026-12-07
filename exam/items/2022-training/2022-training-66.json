@@ -1,0 +1,41 @@
+{
+ "src_page": 75,
+ "qnum": "66",
+ "stem": "66세 여자가 alendronate 를 복용한 후 근육통과 열을 일시적으로 호소하였다. 혈압 120/80 mmHg, 맥박 64회/분, 호흡 14회/분, 체온 36.8도 이다. 심전도 <사진> 이다. 진단은?",
+ "options": [
+  "sinus tachycardia",
+  "premature atrial contractions",
+  "supraventricular tachycardia",
+  "complete bundle branch block",
+  "ventricular premature contractions"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "Premature atrial contractions, PACs\n- 심전도상 비정상 모양의 P파가 조기에 나타나거나 P-P간격, P-R간격이 늘어난다. QRS파형과 간격은 정상으로 나타난다. \n- 정상인에서도 흔히 나타나며 술, 담배, 카페인 류, 교감신경자극제, 피로, 긴장, 흥분, 수면부족, 심질환(심방비대, 심부전증, 심근경색 등 허혈성 심질환, 심막염 등), 기타 질환(전해질 불균형, 혈액의 알칼리화, 산소부족) 등에 의해 발생될 수 있다. \n- sx. : 대부분 증상이 없으며 간혹 가슴이 두근거림을 호소하는 경우가 있다. \n- tx. : 유발 질환이 없는 경우엔 대부분 치료는 필요 없다. 베라파밀이나 베타차단제가 사용될 수 있다.\n=> P파 1번 빠르게 나타남, QRS 정상 -> PAC\ncf. ventricular premature contractions (VPC) : P, QRS 모두 이상하게 크게 나타남",
+ "explanation_source": "원문",
+ "images_hint": [
+  "심전도 <사진>"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-66",
+ "answer_raw": "2",
+ "stem_clean": "66세 여자가 alendronate 를 복용한 후 근육통과 열을 일시적으로 호소하였다. 혈압 120/80 mmHg, 맥박 64회/분, 호흡 14회/분, 체온 36.8도 이다. 심전도 <사진> 이다. 진단은?",
+ "options_clean": [
+  "sinus tachycardia",
+  "premature atrial contractions",
+  "supraventricular tachycardia",
+  "complete bundle branch block",
+  "ventricular premature contractions"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['alendronate'] extra=[]",
+ "images": [
+  "exam/images/2022-training/p0075-page.webp"
+ ]
+}

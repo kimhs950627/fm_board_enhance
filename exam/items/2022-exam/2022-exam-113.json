@@ -1,0 +1,24 @@
+{
+ "src_page": 5,
+ "qnum": "113",
+ "stem": "COPD 어르신 자전거 부딪혀서 늑골골절 통증 심함",
+ "options": [],
+ "answer": "모르핀 투여",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-113",
+ "answer_raw": "모르핀 투여",
+ "stem_clean": "COPD 어르신 자전거 부딪혀서 늑골골절 통증 심함",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['copd'] extra=[]"
+}

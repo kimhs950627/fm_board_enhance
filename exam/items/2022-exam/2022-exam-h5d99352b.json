@@ -1,0 +1,25 @@
+{
+ "src_page": 52,
+ "qnum": null,
+ "stem": "고혈압환자, 다음에 시행해야 할 적절한 검사는? (족보유사) CBC, Electrolyte lab 있었고, 나머지는 정상, K level 만 2.XX? 였어요.",
+ "options": [],
+ "answer": "혈장 renin 활성도와 aldosterone 농도",
+ "answer_source": "작성자 추정",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_options",
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h5d99352b",
+ "answer_raw": "혈장 renin 활성도와 aldosterone 농도",
+ "stem_clean": "고혈압환자, 다음에 시행해야 할 적절한 검사는? (족보유사) CBC, Electrolyte lab 있었고, 나머지는 정상, K level 만 2.XX? 였어요.",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['electrolyte', 'lab', 'level'] extra=[]"
+}

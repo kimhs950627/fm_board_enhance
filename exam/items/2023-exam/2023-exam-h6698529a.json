@@ -1,0 +1,41 @@
+{
+ "src_page": 43,
+ "qnum": null,
+ "stem": "7세 여아가 1주 전부터 생긴 전신부종으로 왔다. 특이 과거력은 없었으나 2주 전 감기에 걸렸다가 치료받고 나았다고 한다. 혈액검사 및 소변검사 결과이다. 치료는? 혈액: BUN 7.0 mg/dL, Cr 0.68 mg/dL, protein 6.0 g/dL(참고치 6.5-8.0), albumin 2.4 g/dL(참고치 3.5-5.5), ANA (-), anti-dsDNA (-) 소변: 24-hour urine protein 4,433 mg/day (참고치 20-120)",
+ "options": [
+  "Rituximab",
+  "Levamisole",
+  "Prednisolone",
+  "Cycloserine",
+  "Cyclophosphamide"
+ ],
+ "answer": "3",
+ "answer_source": "원문",
+ "explanation": "전신 부종, 저알부민혈증, 심한 단백뇨; NS(신증후군)인데 소아에서는 먼저 MCD(최소변화콩팥병증) 의심 하에 신생검을 하지 않고 steroid를 사용해봄.",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h6698529a",
+ "answer_raw": "3",
+ "stem_raw": "7세 여아가 1주 전부터 생긴 전신부종으로 왔다. 특이 과거력은 없었으나 2주 전 감기에 걸렸다가 치료받고 나았다고 한다. 혈액검사 및 소변검사 결과이다. 치료는? 혈액: BUN 7.0 mg/dL, Cr 0.68 mg/dL, protein 6.0 g/dL(참고치 6.5-8.0), albumin 2.4 g/dL(참고치 3.5-5.5), ANA (-), anti-dsDNA (-) 소변: 24-hour urine protein 4,433 mg/day (참고치 20-120)",
+ "stem_clean": "7세 여아가 1주 전부터 생긴 전신부종으로 내원하였다. 특이 과거력은 없었으나 2주 전 감기에 걸렸다가 치료받고 나았다고 한다. 혈액검사 및 소변검사 결과는 다음과 같다. 치료는? 혈액: BUN 7.0 mg/dL, Cr 0.68 mg/dL, protein 6.0 g/dL(참고치 6.5-8.0), albumin 2.4 g/dL(참고치 3.5-5.5), ANA (-), anti-dsDNA (-) 소변: 24-hour urine protein 4,433 mg/day (참고치 20-120)",
+ "options_raw": [
+  "Rituximab",
+  "Levamisole",
+  "Prednisolone",
+  "Cycloserine",
+  "Cyclophosphamide"
+ ],
+ "options_clean": [
+  "Rituximab",
+  "Levamisole",
+  "Prednisolone",
+  "Cycloserine",
+  "Cyclophosphamide"
+ ],
+ "rewrite": "ok"
+}

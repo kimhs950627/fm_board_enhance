@@ -1,0 +1,41 @@
+{
+ "src_page": 41,
+ "qnum": "28",
+ "stem": "40대 남자 조현병으로 정신과 입원중. 1일 전부터 전신에 발진, 수포, 농, 구진 등 다양한 양상으로 보이는 피부병변 나타남. 진단은?",
+ "options": [
+  "Varicella",
+  "acne vulgaris 등 acne 들어간 진단명"
+ ],
+ "answer": "2",
+ "answer_source": "원문 답",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "아래와 비슷한 병변 사진 주어짐.",
+  "등에 붉은 반점이 퍼진 환자의 상반신 사진"
+ ],
+ "flags": [
+  "options_incomplete",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-28",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2021-exam/p0041-1.webp"
+ ],
+ "stem_raw": "40대 남자 조현병으로 정신과 입원중. 1일 전부터 전신에 발진, 수포, 농, 구진 등 다양한 양상으로 보이는 피부병변 나타남. 진단은?",
+ "stem_clean": "40대 남자로 조현병으로 정신과에 입원 중이다. 1일 전부터 전신에 발진, 수포, 농, 구진 등 다양한 양상의 피부 병변이 나타났다. 진단은?",
+ "options_raw": [
+  "Varicella",
+  "acne vulgaris 등 acne 들어간 진단명"
+ ],
+ "options_clean": [
+  "Varicella",
+  "acne vulgaris 등 acne가 들어간 진단명"
+ ],
+ "rewrite": "ok"
+}

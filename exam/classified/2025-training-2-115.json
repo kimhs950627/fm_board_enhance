@@ -1,0 +1,9 @@
+{
+ "id": "2025-training-2-115",
+ "division": "혈액종양",
+ "topic": "철결핍 및 기타 저증식성 빈혈",
+ "subtopic": "철결핍 및 기타 저증식성 빈혈",
+ "confidence": 0.6,
+ "reason": "MCV 감소, ferritin 저하의 소구성 저색소성 빈혈",
+ "reclassified": true
+}

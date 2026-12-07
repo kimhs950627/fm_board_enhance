@@ -1,0 +1,46 @@
+{
+ "src_page": 22,
+ "qnum": null,
+ "stem": "생후 70일 남아가 배꼽에 뭐가 만져진다며 왔다. 배꼽 <사진>이다. 치료는?",
+ "options": [
+  "경과 관찰",
+  "습윤 드레싱",
+  "도수 정복",
+  "항생제 투여",
+  "절제"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "생후 70일 남아의 배꼽 부위 사진 2장"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-hf55bc918",
+ "images": [
+  "exam/images/2025-training-1/p0022-1.webp",
+  "exam/images/2025-training-1/p0022-2.webp"
+ ],
+ "stem_raw": "생후 70일 남아가 배꼽에 뭐가 만져진다며 왔다. 배꼽 <사진>이다. 치료는?",
+ "stem_clean": "생후 70일 된 남아가 배꼽에 만져지는 것이 있다며 내원하였다. 배꼽 사진은 다음과 같다. 치료는?",
+ "options_raw": [
+  "경과 관찰",
+  "습윤 드레싱",
+  "도수 정복",
+  "항생제 투여",
+  "절제"
+ ],
+ "options_clean": [
+  "경과 관찰",
+  "습윤 드레싱",
+  "도수 정복",
+  "항생제 투여",
+  "절제"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "src_page": 7,
+ "qnum": "92",
+ "stem": "40~50세 남성, 복수와 하지 부종으로 내원하였다. 특이 과거력은 없으며( 불확실 ) 수년 전부터 매일 소주 2~3병씩 마시던 자로, 내원 4개월 전부터는 술을 마시지 않았다. 양측하지 모두 함요부종이었음. (숨차거나 다른 증상은 없었던 걸로 생각됩니다.) 복수 천자를 했으며 lab 시행하였다. 복수의 원인으로 생각 되는 것은 ? [lab] CBC : WBC 7,000 개 / PLT 200,000 개 / Hb 없음 Serum Protein  7.0   / Albumin 3.1     / LDH 없음 / BUN/Cr 도 없었던걸로 기억 AST/ALT/GGT  70/31/61   (AST 만 약간 상승) ALP 130  amylase 90   (정상범위 안나왔으나 췌장염 의심할 만큼 높지 않았음) Na/K/Cl    130 ? /2.9 ? /97   (mild hypoNatremia, mild hypoKalemia 였음) Urine S.G 1.312 / Urine albumin trace / Urine bilirubin 3+      (urine protein 결과가 없었음) [복수 lab] Albumin 1.5  ( serum 수치의 50% 가 안 되었음 ) LDH 도 낮았음 RBC 25 WBC 25  amylase 도 serum 보다 낮았던걸로 기억",
+ "options": [
+  "신증후군",
+  "문맥 고혈압",
+  "세균성 복막염",
+  "췌장염",
+  "심부전"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "> 전신질환에 의한 복수로 생각됨 단백뇨, 저알부민혈증 정도도 약하여 신증후군 아닌거 같았고, 복통도 없고 amylase 도 높지 않아 췌장염 배제 cardiomegaly 있었는지 기억안나는데 심부전이다라고 명확하게 찍을 근거가 없었던걸로 추정 술 만땅 먹었어서 간경화, 그로인한 문맥 고혈압으로 발생한 복수로 추정 (복부초음파 결과도 없었음)",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-92",
+ "stem_clean": "40~50세 남성, 복수와 하지 부종으로 내원하였다. 특이 과거력은 없으며( 불확실 ) 수년 전부터 매일 소주 2~3병씩 마시던 자로, 내원 4개월 전부터는 술을 마시지 않았다. 양측하지 모두 함요부종이었음. (숨차거나 다른 증상은 없었던 걸로 생각됩니다.) 복수 천자를 했으며 lab 시행하였다. 복수의 원인으로 생각 되는 것은 ? [lab] CBC : WBC 7,000 개 / PLT 200,000 개 / Hb 없음 Serum Protein  7.0   / Albumin 3.1     / LDH 없음 / BUN/Cr 도 없었던걸로 기억 AST/ALT/GGT  70/31/61   (AST 만 약간 상승) ALP 130  amylase 90   (정상범위 안나왔으나 췌장염 의심할 만큼 높지 않았음) Na/K/Cl    130 ? /2.9 ? /97   (mild hypoNatremia, mild hypoKalemia 였음) Urine S.G 1.312 / Urine albumin trace / Urine bilirubin 3+      (urine protein 결과가 없었음) [복수 lab] Albumin 1.5  ( serum 수치의 50% 가 안 되었음 ) LDH 도 낮았음 RBC 25 WBC 25  amylase 도 serum 보다 낮았던걸로 기억",
+ "options_clean": [
+  "신증후군",
+  "문맥 고혈압",
+  "세균성 복막염",
+  "췌장염",
+  "심부전"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['hypokalemia', 'hyponatremia', 'lab', 'mild'] extra=['25.']"
+}

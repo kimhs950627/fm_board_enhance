@@ -1,0 +1,46 @@
+{
+ "src_page": 57,
+ "qnum": null,
+ "stem": "D-dimer 640(정상치 제시) 치료는?",
+ "options": [
+  "아스피린",
+  "헤파린",
+  "아픽사반(답)",
+  "실로스타졸",
+  "기억 안남ㅠㅠ"
+ ],
+ "answer": "3",
+ "answer_source": "원문에 (답) 표시",
+ "explanation": "DVT인데 순간적으로 헷갈려서 아픽사반으로.. ㅜㅜ답 헤파린이죠??ㅎㅎ",
+ "explanation_source": "원문",
+ "images_hint": [
+  "복부 CT 영상 두 장. 왼쪽은 간 우엽에 저음영 병변이 있고, 오른쪽은 간 좌엽에 저음영 병변이 있음"
+ ],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-hcbd444f2",
+ "answer_raw": "3",
+ "images": [
+  "exam/images/2021-exam/p0057-1.webp"
+ ],
+ "stem_raw": "D-dimer 640(정상치 제시) 치료는?",
+ "stem_clean": "D-dimer 640(정상치 제시)일 때 치료는?",
+ "options_raw": [
+  "아스피린",
+  "헤파린",
+  "아픽사반(답)",
+  "실로스타졸",
+  "기억 안남ㅠㅠ"
+ ],
+ "options_clean": [
+  "아스피린",
+  "헤파린",
+  "아픽사반",
+  "실로스타졸",
+  "기억 안 남"
+ ],
+ "rewrite": "ok"
+}

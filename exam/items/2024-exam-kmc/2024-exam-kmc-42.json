@@ -1,0 +1,34 @@
+{
+ "src_page": 43,
+ "qnum": "42",
+ "stem": "20대 여자, 알프라졸람 다 털어먹고 응급실로 내원. 적절한 치료는?",
+ "options": [
+  "Thiamine",
+  "Flumazenil",
+  "Naloxone",
+  "N-Acetylcystein (NAC)",
+  "Physotigmine"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제: 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 2\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\nAlprazolma = BDZ로 과다복용시 중추신경억제 (졸음, 의식저하, 호흡억제, 혼수)등이 나타납니다\n아마 해당하는 증상을 젤을것 같구요\n호흡억제시 기도확보, 산소공급 필요합니다\nBDZ 해독제는 GABA-A Rc경쟁적 차단하는 Flumazenil 입니다.\n\n4] 오답선지 해설 By KMC :\n1. Thiamine - 알코올중독환자 베르니케뇌병증예방용이죠\n2. Flumazenil - BDZ 과다복용 해독제\n3. Naloxone : Opioid 과다복용 해독제\n4. N AcetylCystein : AAP 과다복용 해독제\n5 Physotigmine : 항콜린성(항히스타민, TCA등) 과다복용 해독제\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-42",
+ "answer_raw": "2",
+ "stem_clean": "20대 여자, 알프라졸람 다 털어먹고 응급실로 내원. 적절한 치료는?",
+ "options_clean": [
+  "Thiamine",
+  "Flumazenil",
+  "Naloxone",
+  "N-Acetylcystein (NAC)",
+  "Physotigmine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['n-acetylcystein', 'physotigmine'] extra=['n-acetylcysteine', 'physostigmine']"
+}

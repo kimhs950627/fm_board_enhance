@@ -1,0 +1,46 @@
+{
+ "src_page": 51,
+ "qnum": "116",
+ "stem": "2교시 116 R-type. 44세 남자가 소세포 폐암 진단, 필요한 예방접종은?(2개)",
+ "options": [
+  "A형 간염",
+  "B형 간염",
+  "수두",
+  "대상포진",
+  "수막알균",
+  "폐렴구균",
+  "장티푸스",
+  "인플루엔자",
+  "MMR",
+  "Td"
+ ],
+ "answer": "폐렴구균, 인플루엔자",
+ "answer_source": "가답안",
+ "explanation": "보기는 10개였고, 답은 폐렴구균, 인플루엔자로 하였습니다.",
+ "explanation_source": "필기",
+ "images_hint": [],
+ "flags": [
+  "options_unusual"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-116",
+ "answer_raw": "폐렴구균, 인플루엔자",
+ "stem_clean": "2교시 116 R-type. 44세 남자가 소세포 폐암 진단, 필요한 예방접종은?(2개)",
+ "options_clean": [
+  "A형 간염",
+  "B형 간염",
+  "수두",
+  "대상포진",
+  "수막알균",
+  "폐렴구균",
+  "장티푸스",
+  "인플루엔자",
+  "MMR",
+  "Td"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['116', 'r-type'] extra=[]"
+}

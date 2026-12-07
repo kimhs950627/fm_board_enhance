@@ -1,0 +1,40 @@
+{
+ "src_page": 143,
+ "qnum": "88",
+ "stem": "19세 남자가 소변 검사에서 단백뇨가 있다고 왔다. 현재 혈압은 정상이다. 혈압 120/80 mmHg, 맥박 70회/분, 호흡 20회/분, 체온 36.8°C이다. 검사 결과는 다음과 같다. 질환은? 혈액: Hb 14.9 g/dL, WBC 5,600/mm³, platelet 175,000/mm³, BUN/Cr 12/0.6 mg/dL, Na⁺/K⁺/Cl⁻ 136/4.0/109 mEq/L 소변: SG 1.018, glucose (-), protein (±), RBC 0-1/HPF, WBC 0-1/HPF, 보험 후 protein (2+), 24시간 단백 600 mg",
+ "options": [
+  "간질성신염의 증상 모두",
+  "급성신우신염의 증상 모두",
+  "비스테로이드소염제 증상 모두",
+  "연쇄구균감염신질환의 증상 모두"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-88",
+ "images": [
+  "exam/images/2025-training-2/p0143-1.webp"
+ ],
+ "stem_raw": "19세 남자가 소변 검사에서 단백뇨가 있다고 왔다. 현재 혈압은 정상이다. 혈압 120/80 mmHg, 맥박 70회/분, 호흡 20회/분, 체온 36.8°C이다. 검사 결과는 다음과 같다. 질환은? 혈액: Hb 14.9 g/dL, WBC 5,600/mm³, platelet 175,000/mm³, BUN/Cr 12/0.6 mg/dL, Na⁺/K⁺/Cl⁻ 136/4.0/109 mEq/L 소변: SG 1.018, glucose (-), protein (±), RBC 0-1/HPF, WBC 0-1/HPF, 보험 후 protein (2+), 24시간 단백 600 mg",
+ "stem_clean": "19세 남자가 소변 검사에서 단백뇨가 있다고 왔다. 현재 혈압은 정상이다. 혈압 120/80 mmHg, 맥박 70회/분, 호흡 20회/분, 체온 36.8°C이다. 검사 결과는 다음과 같다. 질환은? 혈액: Hb 14.9 g/dL, WBC 5,600/mm³, platelet 175,000/mm³, BUN/Cr 12/0.6 mg/dL, Na⁺/K⁺/Cl⁻ 136/4.0/109 mEq/L 소변: SG 1.018, glucose (-), protein (±), RBC 0-1/HPF, WBC 0-1/HPF, 보험 후 protein (2+), 24시간 단백 600 mg",
+ "options_raw": [
+  "간질성신염의 증상 모두",
+  "급성신우신염의 증상 모두",
+  "비스테로이드소염제 증상 모두",
+  "연쇄구균감염신질환의 증상 모두"
+ ],
+ "options_clean": [
+  "간질성신염의 증상 모두",
+  "급성신우신염의 증상 모두",
+  "비스테로이드소염제 증상 모두",
+  "연쇄구균감염신질환의 증상 모두"
+ ],
+ "rewrite": "ok"
+}

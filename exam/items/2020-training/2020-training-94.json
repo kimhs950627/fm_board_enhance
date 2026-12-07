@@ -1,0 +1,46 @@
+{
+ "src_page": 116,
+ "qnum": "94",
+ "stem": "20년간 매일 소주 2병씩 마신 50세 남자가 심한 구토로 입원하였다. 입원 3일째 식은 땀을 흘리며 불안해하고, 이상한 벌레가 다리에 기어다닌다며 잠는 시놓을 하다 금기야 병동을 뛰쳐나가려 하였다. 우선적으로 투여해야 할 약제는?",
+ "options": [
+  "Lorazepam",
+  "Naltrexone",
+  "Haloperidol",
+  "Propranolol",
+  "Carbamazepine"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "[정신건강의학과]\n섬망(Delirium): 단기간에 의식 혼탁(지남력 저하) + 주의집중력 저하 - 악화, 호전 반복, 밤에 악화\n(1) Haloperidol (1st), risperidone, olanzapine, quetiapine\n(2) Lorazepam (알코올 금단 섬망에서만)\ncf. 42번 문제 참고",
+ "explanation_source": "정신건강의학과",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-94",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2020-training/p0116-1.webp"
+ ],
+ "stem_raw": "20년간 매일 소주 2병씩 마신 50세 남자가 심한 구토로 입원하였다. 입원 3일째 식은 땀을 흘리며 불안해하고, 이상한 벌레가 다리에 기어다닌다며 잠는 시놓을 하다 금기야 병동을 뛰쳐나가려 하였다. 우선적으로 투여해야 할 약제는?",
+ "stem_clean": "20년간 매일 소주 2병씩 마신 50세 남자가 심한 구토로 입원하였다. 입원 3일째 식은땀을 흘리며 불안해하고, 이상한 벌레가 다리에 기어다닌다며 잠는 시늉을 하다가 결국 병동을 뛰쳐나가려 하였다. 우선적으로 투여해야 할 약제는?",
+ "options_raw": [
+  "Lorazepam",
+  "Naltrexone",
+  "Haloperidol",
+  "Propranolol",
+  "Carbamazepine"
+ ],
+ "options_clean": [
+  "Lorazepam",
+  "Naltrexone",
+  "Haloperidol",
+  "Propranolol",
+  "Carbamazepine"
+ ],
+ "rewrite": "ok"
+}

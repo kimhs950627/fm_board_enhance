@@ -1,0 +1,24 @@
+{
+ "src_page": 1,
+ "qnum": "15",
+ "stem": "NNT 구하는 문제 5% 차이나서",
+ "options": [],
+ "answer": "2",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-15",
+ "answer_raw": "20",
+ "stem_clean": "NNT 구하는 문제 5% 차이나서",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['nnt'] extra=[]"
+}

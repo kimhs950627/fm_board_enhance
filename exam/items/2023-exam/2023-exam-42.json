@@ -1,0 +1,24 @@
+{
+ "src_page": 45,
+ "qnum": "42",
+ "stem": "지방간 남자환자 weight reduction",
+ "options": [],
+ "answer": "weight reduction",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-42",
+ "answer_raw": "weight reduction",
+ "stem_clean": "지방간 남자환자 weight reduction",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['reduction', 'weight'] extra=[]"
+}

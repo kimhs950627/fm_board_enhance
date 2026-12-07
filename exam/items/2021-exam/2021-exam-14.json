@@ -1,0 +1,36 @@
+{
+ "src_page": 26,
+ "qnum": "14",
+ "stem": "methimazole 사용중 구강 궤양, 림프절 비대, 미열 등의 증상이 나타남 CBC상 Hb 11x , WBC 500 (55%중성구) 다음 대처는 ?",
+ "options": [
+  "aspirin",
+  "Prednisolone",
+  "MMZ 감량",
+  "MMZ 중단",
+  "PTU로 변경"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-14",
+ "images": [
+  "exam/images/2021-exam/p0026-1.webp"
+ ],
+ "stem_clean": "methimazole 사용중 구강 궤양, 림프절 비대, 미열 등의 증상이 나타남 CBC상 Hb 11x , WBC 500 (55%중성구) 다음 대처는 ?",
+ "options_clean": [
+  "aspirin",
+  "Prednisolone",
+  "MMZ 감량",
+  "MMZ 중단",
+  "PTU로 변경"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['ptu']"
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": 11,
+ "qnum": null,
+ "stem": "70세 남자가 운동시 발병하는 흉통으로 내원 휴식하면 5분이내로 흉통 호전됨. 5개월전 CABG시행했고 과거력으로 HTN, DM 주어짐.",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "incomplete",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-hacb8440c",
+ "stem_raw": "70세 남자가 운동시 발병하는 흉통으로 내원 휴식하면 5분이내로 흉통 호전됨. 5개월전 CABG시행했고 과거력으로 HTN, DM 주어짐.",
+ "stem_clean": "70세 남자가 운동 시 발생하는 흉통으로 내원하였다. 휴식하면 5분 이내에 흉통이 호전된다. 5개월 전 CABG를 시행하였고, 과거력으로 HTN, DM이 있다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

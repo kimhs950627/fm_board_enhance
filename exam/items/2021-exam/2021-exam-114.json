@@ -1,0 +1,25 @@
+{
+ "src_page": 26,
+ "qnum": "114",
+ "stem": "polymyalgia rheumatica의 치료",
+ "options": [],
+ "answer": "prednisolone",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_options",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-114",
+ "answer_raw": "prednisolone",
+ "stem_clean": "polymyalgia rheumatica의 치료",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['rheumatica']"
+}

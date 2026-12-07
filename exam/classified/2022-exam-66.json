@@ -1,0 +1,9 @@
+{
+ "id": "2022-exam-66",
+ "division": "혈액종양",
+ "topic": "거대적혈모구 빈혈 ⊂ 대적혈구 빈혈",
+ "subtopic": "거대적혈모구 빈혈 ⊂ 대적혈구 빈혈",
+ "confidence": 0.7,
+ "reason": "MTX/히드록시우레아로 인한 엽산 결핍성 빈혈 → folate 보충",
+ "reclassified": true
+}

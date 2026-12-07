@@ -1,0 +1,47 @@
+{
+ "src_page": 75,
+ "qnum": "60",
+ "stem": "60세 남자가 음료수병에 담긴 농약을 실수로 마시고 의식을 잃은 채 구급차에 실려왔다. 혈압 80/40 mmHg, 맥박수는 분당 34회, 호흡수는 분당 10회, 체온은 37.2도 이다. 입안에 침이 많이 고여 있으며 동공은 수축되어 있고 양측 가슴 청진에서는 거품소리가 들린다. 처치는?",
+ "options": [
+  "위세척",
+  "활성탄 투여",
+  "아트로핀 투여",
+  "프랄리독심 투여",
+  "플루마제닐 투여"
+ ],
+ "answer": "3",
+ "answer_source": "정답",
+ "explanation": "[응급의학과] 약물 중독의 증상\n- Acetaminophen : 간중상(AST, ALT 상승, 황달) - N-acetylcysteine\n- Amphetamine, Cocaine, Caffeine : 빈맥, 고혈압\n- Anticholinergics (암페타민, 디펜히드라민, 아트로핀 등) : 구강 점막 건조, 빈맥, 동공 산대, 요정체, 혼돈\n- Narcotics (헤로인, 코데인 등) : 혼수, 호흡 억제, 저혈압\n- Organophosphate (유기인계 농약) : 동공 축소, 침흘림, 눈물흘림\n- Paraquat (제초제, Gramoxone) : 혼수, 서맥, 폐 손상\n- Methanol : 중추신경계 억제, 시각 장애, 동공 확장\n해독제: Acetaminophen (N-acetylcysteine), Atropine (Physostigmine), Benzodiazepines (Flumazenil), Carbon monoxide (Oxygen), Iron (Deferoxamine), Lead (Calcium-EDTA), Methyl alcohol, ethylene (Ethyl alcohol), Opiates (Naloxone), Organophosphate (Atropine, Pralidoxime)\n* 위세척 (Gastric lavage): 독물 먹은 후 1시간 이내에 시행 시 효과적 - 산, 알칼리에서는 금기\n* 활성탄 (Activated charcoal) : 1차 약제, 4시간 이후는 효과 없음\n=> 점고인, 동공 수축으로 유기인계 농약 -> 아트로핀 or 프랄리독심\ncf. 프랄리독심은 아트로핀 투여 이후 근력 약화 발생시 투여 고려 가능\n(FM Board 는 atropine 이 주로 답으로 되어 있습니다)\n답. 3) 아트로핀 투여 or 4) 프랄리독심 투여",
+ "explanation_source": "응급의학과",
+ "images_hint": [],
+ "flags": [
+  "split",
+  "answer_ambiguous"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-60",
+ "answer_raw": "3",
+ "images": [
+  "exam/images/2021-training/p0075-1.webp"
+ ],
+ "stem_raw": "60세 남자가 음료수병에 담긴 농약을 실수로 마시고 의식을 잃은 채 구급차에 실려왔다. 혈압 80/40 mmHg, 맥박수는 분당 34회, 호흡수는 분당 10회, 체온은 37.2도 이다. 입안에 침이 많이 고여 있으며 동공은 수축되어 있고 양측 가슴 청진에서는 거품소리가 들린다. 처치는?",
+ "stem_clean": "60세 남자가 음료수병에 담긴 농약을 실수로 마시고 의식을 잃은 채 구급차에 실려왔다. 혈압 80/40 mmHg, 맥박수는 분당 34회, 호흡수는 분당 10회, 체온은 37.2도이다. 입안에 침이 많이 고여 있으며 동공은 수축되어 있고 양측 가슴 청진에서는 거품소리가 들린다. 처치는?",
+ "options_raw": [
+  "위세척",
+  "활성탄 투여",
+  "아트로핀 투여",
+  "프랄리독심 투여",
+  "플루마제닐 투여"
+ ],
+ "options_clean": [
+  "위세척",
+  "활성탄 투여",
+  "아트로핀 투여",
+  "프랄리독심 투여",
+  "플루마제닐 투여"
+ ],
+ "rewrite": "ok"
+}

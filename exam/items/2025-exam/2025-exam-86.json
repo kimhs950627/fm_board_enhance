@@ -1,0 +1,40 @@
+{
+ "src_page": 43,
+ "qnum": "86",
+ "stem": "10개월 남아가 8시간 전부터 반복적으로 “자지러지듯 울면서” 다리를 배 쪽으로 끌어당기는 증상으로 내원하였다. 증상은 5-10분간 심하게 울고 난 뒤 비교적 멀쩡해 보이는 무증상 기간이 반복된다. 구토가 동반되며, 보호자는 기저귀에 붉고 끈적한 점액 섞인 변이 묻어 있었다고 한다. 진찰에서 복부는 크게 팽만하지 않으나, 우상복부에서 소시지 모양의 종괴가 촉지된다. 초음파 검사결과는 다음과 같다. 진단은?",
+ "options": [
+  "장중첩증 (Intussusception)",
+  "비후성 유문협착증 (Hypertrophic pyloric stenosis)",
+  "급성 위장관염 (Acute gastroenteritis)",
+  "메켈게실 (Meckel diverticulum)"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-86",
+ "images": [
+  "exam/images/2025-exam/p0043-1.webp"
+ ],
+ "stem_raw": "10개월 남아가 8시간 전부터 반복적으로 “자지러지듯 울면서” 다리를 배 쪽으로 끌어당기는 증상으로 내원하였다. 증상은 5-10분간 심하게 울고 난 뒤 비교적 멀쩡해 보이는 무증상 기간이 반복된다. 구토가 동반되며, 보호자는 기저귀에 붉고 끈적한 점액 섞인 변이 묻어 있었다고 한다. 진찰에서 복부는 크게 팽만하지 않으나, 우상복부에서 소시지 모양의 종괴가 촉지된다. 초음파 검사결과는 다음과 같다. 진단은?",
+ "stem_clean": "10개월 남아가 8시간 전부터 반복적으로 자지러지듯 울면서 다리를 배 쪽으로 끌어당기는 증상으로 내원하였다. 증상은 5-10분간 심하게 울고 난 뒤 비교적 멀쩡해 보이는 무증상 기간이 반복된다. 구토가 동반되며, 보호자는 기저귀에 붉고 끈적한 점액 섞인 변이 묻어 있었다고 한다. 진찰에서 복부는 크게 팽만하지 않으나, 우상복부에서 소시지 모양의 종괴가 촉지된다. 초음파 검사 결과는 다음과 같다. 진단은?",
+ "options_raw": [
+  "장중첩증 (Intussusception)",
+  "비후성 유문협착증 (Hypertrophic pyloric stenosis)",
+  "급성 위장관염 (Acute gastroenteritis)",
+  "메켈게실 (Meckel diverticulum)"
+ ],
+ "options_clean": [
+  "장중첩증 (Intussusception)",
+  "비후성 유문협착증 (Hypertrophic pyloric stenosis)",
+  "급성 위장관염 (Acute gastroenteritis)",
+  "메켈게실 (Meckel diverticulum)"
+ ],
+ "rewrite": "ok"
+}

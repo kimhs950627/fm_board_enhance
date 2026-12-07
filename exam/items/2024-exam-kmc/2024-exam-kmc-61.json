@@ -1,0 +1,24 @@
+{
+ "src_page": 62,
+ "qnum": "61",
+ "stem": "미복원으로 점수없음, 호흡기파트 추정",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "unrecovered"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-61",
+ "stem_clean": "미복원으로 점수없음, 호흡기파트 추정",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "empty"
+}

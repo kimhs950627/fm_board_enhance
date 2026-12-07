@@ -1,0 +1,34 @@
+{
+ "src_page": 146,
+ "qnum": "128",
+ "stem": "15세 여자가 2개월 전부터 얼굴에 여드름이 생긴다고 왔다다. 최근 목, 가슴, 등에도 번진다고 한다. 치료는?",
+ "options": [
+  "ampicillin",
+  "ceftriaxone",
+  "ciproﬂoxacin",
+  "minocycline",
+  "TMP-SMX"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "[피부과]\n여드름 acne\n- tx. : 면포만 있으면 benzoyl peroxidase, 레티노이드 (*일광 화상, 임산부 금기), 아젤라산 / 염증성이면 항생제 (tetracyclin, erythromycin)\n- Acne conglobata : 남자, 중증 여드름 - 항생제는 초기 고용량 isotretinoin \n*소아 임산부는 erythromycin, clindamycin\n- 스테로이드 병터내주사 - 깊은 고름 물집, 결절의 크기 줄이기 위함 - 트리암시놀론\n- 광범위한 병터를 보이는 여드름에 쓰는 경구항생제로 테트라사이클린, 독시사이클린, 미노사이클린, 리메사이클린, 에리트로마이신, 아지트로마이신 등을 사용 [2022 인트]\n=> 나머지는 다 안맞는다, minocycline",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-128",
+ "answer_raw": "4",
+ "stem_clean": "15세 여자가 2개월 전부터 얼굴에 여드름이 생긴다고 왔다다. 최근 목, 가슴, 등에도 번진다고 한다. 치료는?",
+ "options_clean": [
+  "ampicillin",
+  "ceftriaxone",
+  "ciproﬂoxacin",
+  "minocycline",
+  "TMP-SMX"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['ciprofloxacin']"
+}

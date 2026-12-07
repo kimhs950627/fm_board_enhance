@@ -1,0 +1,43 @@
+{
+ "src_page": 46,
+ "qnum": "45",
+ "stem": "30대 남성. 자신을 신으로 모시라며 크게 말하고 2-3시간 정도 자면서 활동이 증가하여 내원. 이전에는 우울하여 방에만 있었다고 함. 갑상선 저하로 약물 치료 중(?). 치료는?",
+ "options": [
+  "Benzoptropine",
+  "carbamazepine",
+  "clonazepam",
+  "risperidone",
+  "clozapine"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n전형적인 조증상화 사례입니다. + 과거우울증상이 있었으나 양극성장애로 봐야겠습니다.\n급성조증상화의 1차치료제인 Risperidone을 골라야겠습니다. (특히 망상 과대 사고 등에 효과적)\n\n4] 오답선지 해설 By KMC :\n1. Benzoptropine : Anti Cholinergic, EPS치료에 사용\n2. carbamazepine : 항경련제, 양극성장애 조증치료에 쓰나, 급성조증에서는 선호도 떨어짐\n3. clonazepam : BDZ는 불안 및 경련완화, 급성 조증의 보조치료는 가능하나 1차치료제가 아님\n4. risperidone : 비정형 항정신병약물, 급성조증치료에 효과적\n5. clozapine : 급성조증치료에 쓰지 않음\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n(2,3,4 보기는 확실하고 1,5는 기억안납니다만 lithium, valprate는 없었고 거의 비정형 항정신병약물 위주였음)\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-45",
+ "answer_raw": "4",
+ "stem_raw": "30대 남성. 자신을 신으로 모시라며 크게 말하고 2-3시간 정도 자면서 활동이 증가하여 내원. 이전에는 우울하여 방에만 있었다고 함. 갑상선 저하로 약물 치료 중(?). 치료는?",
+ "stem_clean": "30대 남성이 자신을 신으로 모시라며 크게 말하고 2-3시간 정도 자면서 활동이 증가하여 내원하였다. 이전에는 우울하여 방에만 있었다고 한다. 갑상선 저하로 약물 치료 중(?). 치료는?",
+ "options_raw": [
+  "Benzoptropine",
+  "carbamazepine",
+  "clonazepam",
+  "risperidone",
+  "clozapine"
+ ],
+ "options_clean": [
+  "Benzoptropine",
+  "carbamazepine",
+  "clonazepam",
+  "risperidone",
+  "clozapine"
+ ],
+ "rewrite": "ok"
+}

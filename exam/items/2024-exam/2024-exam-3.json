@@ -1,0 +1,34 @@
+{
+ "src_page": 4,
+ "qnum": "3",
+ "stem": "원본족보 : 단주 원하는 간기능이상 환자. \n------------------------------------------------------\n유사족보문항 [2021 인트레이닝】\n54세 남자가 금주 상담을 위해 왔다. 1년 전 알코올성 간경 변으로 진단 받고 금주를 하닥 5개월 전부터 다시 식사 때마다 소주 한 병씩을 마셨 다고 한다. 금주를 시작하고 열흘 정도 지나 금단 증상은 없어졌다. 단주기간 동안 경험하는 좋지 않은 느낌을 차단하기 위한 약제는?",
+ "options": [
+  "Lorazepam",
+  "Naltrexone",
+  "Haloperidol",
+  "Acamprosate",
+  "chlordiazepoxide"
+ ],
+ "answer": "Acamprosate",
+ "answer_source": "해설",
+ "explanation": "정답이 아캄프로세이트로 살아있는 문제라서 족보에서 비슷한 문항을 가져왔습니다.\nAcamprosate는 단주생활을 유지하는동안 부정강화 (좋지않은느낌)를 차단합니다.\n또한 간에서 대사되지 않고 신장으로 배설되므로 간기능이상환자에게 적절합니다.\n4] 오답선지 해설 By KMC :\n1) Lorazepam : 금단증상이 있을때 사용\n2) Naltrexone : 긍정보상 차단\n3) Haloperidol : 금단도 없죠...\n4) Acamprosate : 감정적불편 및 부정강화 차단, 신장대사므로 간기능이상환자에게서 사용\n5) chlordiazepoxide : BDZ",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2024-exam",
+ "id": "2024-exam-3",
+ "answer_raw": "Acamprosate",
+ "stem_clean": "원본족보 : 단주 원하는 간기능이상 환자. \n------------------------------------------------------\n유사족보문항 [2021 인트레이닝】\n54세 남자가 금주 상담을 위해 왔다. 1년 전 알코올성 간경 변으로 진단 받고 금주를 하닥 5개월 전부터 다시 식사 때마다 소주 한 병씩을 마셨 다고 한다. 금주를 시작하고 열흘 정도 지나 금단 증상은 없어졌다. 단주기간 동안 경험하는 좋지 않은 느낌을 차단하기 위한 약제는?",
+ "options_clean": [
+  "Lorazepam",
+  "Naltrexone",
+  "Haloperidol",
+  "Acamprosate",
+  "chlordiazepoxide"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['2021'] extra=[]"
+}

@@ -1,0 +1,40 @@
+{
+ "src_page": 29,
+ "qnum": "58",
+ "stem": "32세 여자가 발열과 인후통으로 외래에 내원했다. 2개월 전 그레이브스병을 진단받고 methimazole(MTZ) 15 mg/day를 복용 중이다. 3일 전부터 콧물과 인후통이 있었고, 오늘 38.5℃ 로 열이 나면서 삼킬 때 통증이 심해졌다. V/S: BP 118/72 mmHg, HR 96/min, RR 18/min, T 38.5℃, SpO₂ 98%\n혈액검사 : Hb 14 PLT 134,000, CRP 3.2 WBC 1,220/μL(호중구%는 제시되지 않음).\n이 환자의 가장 적절한 초기 조치는?",
+ "options": [
+  "MTZ 용량을 증량하고 경과관찰한다",
+  "MTZ 용량을 감량하고 해열제를 처방한다.",
+  "MTZ는 유지하고 3일 뒤 CBC 재검 후 결정한다",
+  "MTZ를 중단하고 propylthiouracil(PTU)로 교체한다",
+  "MTZ를 중단하고 항생제 치료를 시행한다"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-58",
+ "stem_raw": "32세 여자가 발열과 인후통으로 외래에 내원했다. 2개월 전 그레이브스병을 진단받고 methimazole(MTZ) 15 mg/day를 복용 중이다. 3일 전부터 콧물과 인후통이 있었고, 오늘 38.5℃ 로 열이 나면서 삼킬 때 통증이 심해졌다. V/S: BP 118/72 mmHg, HR 96/min, RR 18/min, T 38.5℃, SpO₂ 98%\n혈액검사 : Hb 14 PLT 134,000, CRP 3.2 WBC 1,220/μL(호중구%는 제시되지 않음).\n이 환자의 가장 적절한 초기 조치는?",
+ "stem_clean": "32세 여자가 발열과 인후통으로 외래에 내원했다. 2개월 전 그레이브스병을 진단받고 methimazole(MTZ) 15 mg/day를 복용 중이다. 3일 전부터 콧물과 인후통이 있었고, 오늘 38.5℃로 열이 나면서 삼킬 때 통증이 심해졌다. V/S: BP 118/72 mmHg, HR 96/min, RR 18/min, T 38.5℃, SpO₂ 98%. 혈액검사: Hb 14, PLT 134,000, CRP 3.2, WBC 1,220/μL(호중구%는 제시되지 않음). 이 환자의 가장 적절한 초기 조치는?",
+ "options_raw": [
+  "MTZ 용량을 증량하고 경과관찰한다",
+  "MTZ 용량을 감량하고 해열제를 처방한다.",
+  "MTZ는 유지하고 3일 뒤 CBC 재검 후 결정한다",
+  "MTZ를 중단하고 propylthiouracil(PTU)로 교체한다",
+  "MTZ를 중단하고 항생제 치료를 시행한다"
+ ],
+ "options_clean": [
+  "MTZ 용량을 증량하고 경과관찰한다.",
+  "MTZ 용량을 감량하고 해열제를 처방한다.",
+  "MTZ는 유지하고 3일 뒤 CBC 재검 후 결정한다.",
+  "MTZ를 중단하고 propylthiouracil(PTU)로 교체한다.",
+  "MTZ를 중단하고 항생제 치료를 시행한다."
+ ],
+ "rewrite": "ok"
+}

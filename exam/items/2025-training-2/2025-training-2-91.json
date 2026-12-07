@@ -1,0 +1,43 @@
+{
+ "src_page": 146,
+ "qnum": "91",
+ "stem": "노인의 기억장애에서 임상생활 수행 능력 저하를 예방하는 방법은? (점)",
+ "options": [
+  "규칙적 운동",
+  "인지 강화 훈련",
+  "금연 및 절주",
+  "균형 있는 식사",
+  "사회적 활동"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-91",
+ "images": [
+  "exam/images/2025-training-2/p0146-1.webp"
+ ],
+ "stem_raw": "노인의 기억장애에서 임상생활 수행 능력 저하를 예방하는 방법은? (점)",
+ "stem_clean": "노인의 기억장애에서 임상생활 수행 능력 저하를 예방하는 방법은?",
+ "options_raw": [
+  "규칙적 운동",
+  "인지 강화 훈련",
+  "금연 및 절주",
+  "균형 있는 식사",
+  "사회적 활동"
+ ],
+ "options_clean": [
+  "규칙적 운동",
+  "인지 강화 훈련",
+  "금연 및 절주",
+  "균형 있는 식사",
+  "사회적 활동"
+ ],
+ "rewrite": "ok"
+}

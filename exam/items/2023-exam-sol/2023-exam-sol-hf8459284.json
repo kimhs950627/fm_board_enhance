@@ -1,0 +1,25 @@
+{
+ "src_page": 90,
+ "qnum": null,
+ "stem": "기흉 치료문제 (기흉크기가 작고 무증상)",
+ "options": [],
+ "answer": "흡인치료",
+ "answer_source": "전공의 카페",
+ "explanation": "기흉 문제 2개 나왔고, 하나는 진단 하나는 치료 문제였음.",
+ "explanation_source": "전공의 카페",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-hf8459284",
+ "answer_raw": "흡인치료",
+ "stem_raw": "기흉 치료문제 (기흉크기가 작고 무증상)",
+ "stem_clean": "기흉 치료문제 (기흉 크기가 작고 무증상)",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

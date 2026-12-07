@@ -1,0 +1,25 @@
+{
+ "src_page": 1,
+ "qnum": "19",
+ "stem": "스트레스, 시어머니 갈등시 아픔",
+ "options": [],
+ "answer": "신체 증상장애",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-19",
+ "answer_raw": "신체 증상장애",
+ "stem_raw": "스트레스, 시어머니 갈등시 아픔",
+ "stem_clean": "스트레스, 시어머니 갈등 시 아픔",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

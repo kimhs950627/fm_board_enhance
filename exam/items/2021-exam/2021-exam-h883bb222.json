@@ -1,0 +1,34 @@
+{
+ "src_page": 34,
+ "qnum": null,
+ "stem": "하지불안증후군 치료",
+ "options": [
+  "clonazepam",
+  "pramipexole"
+ ],
+ "answer": "pramipexole",
+ "answer_source": "원문추정",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h883bb222",
+ "answer_raw": "pramipexole",
+ "stem_raw": "하지불안증후군 치료",
+ "stem_clean": "하지불안증후군의 치료는?",
+ "options_raw": [
+  "clonazepam",
+  "pramipexole"
+ ],
+ "options_clean": [
+  "clonazepam",
+  "pramipexole"
+ ],
+ "rewrite": "ok"
+}

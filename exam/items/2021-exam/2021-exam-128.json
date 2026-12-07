@@ -1,0 +1,36 @@
+{
+ "src_page": 15,
+ "qnum": "128",
+ "stem": "38주에 분만한 신생아. 출생 당시 이상소견 없었음. 출생 5시간 후 잠자기 RR 40회, nasal flare 보이고, x-ray 상 경한? 두꺼워짐?(확확한 표현 기억나지 않음) lung fissure 보이고, 경한 심비대 관찰됨. 산소 주고 바로 회복됨. 진단은?",
+ "options": [
+  "유리막질환",
+  "일과성 빈호흡",
+  "기관지폐이형성증",
+  "호흡기 관련 진단명",
+  "호흡기 관련 진단명"
+ ],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-128",
+ "answer_raw": "2",
+ "stem_clean": "38주에 분만한 신생아. 출생 당시 이상소견 없었음. 출생 5시간 후 잠자기 RR 40회, nasal flare 보이고, x-ray 상 경한? 두꺼워짐?(확확한 표현 기억나지 않음) lung fissure 보이고, 경한 심비대 관찰됨. 산소 주고 바로 회복됨. 진단은?",
+ "options_clean": [
+  "유리막질환",
+  "일과성 빈호흡",
+  "기관지폐이형성증",
+  "호흡기 관련 진단명",
+  "호흡기 관련 진단명"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['fissure', 'flare', 'x-ray'] extra=[]"
+}

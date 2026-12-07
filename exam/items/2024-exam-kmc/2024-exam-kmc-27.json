@@ -1,0 +1,39 @@
+{
+ "src_page": 28,
+ "qnum": "27",
+ "stem": "70대 할머니? 당뇨 있는데 치료 하다 말았고 체중증가 우려하는데 치료약 고르는 문제. 162cm 75kg(?)\n\n혈액검사\nFBS 154 HgbA1c 7.4%(?) BUN/Cr ?/1.2\nAST/ALT/GGT 60/70/80 정도로 상승?",
+ "options": [
+  "metformin",
+  "acarbose",
+  "linagliptin",
+  "gimepiride",
+  "TZD",
+  "Empagliflozin"
+ ],
+ "answer": "6",
+ "answer_source": "가답안 by KMC",
+ "explanation": "정답 관련 의견\n[?제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 6 (1st) or 1 (2nd)\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n이게 우선 문제자체는 보기5개가 살아져있는데 톡방을 다시보니 SGLT2i가 있었다는 의견이 있어서 SGLT2i 추가후 서술해보겠습니다.\n\n체중증가를 우려하고있는 고령의 환자에서 간기능이상 약간, + 신기능저하도 없음(Cr1.2)므로 sGLT2i를 가감없지고려할수 있겠습니다 (6번)\n하나 6번이 없다는 가정하에 다시 한번더 해설해보겠습니다.\n\nAST ALT GGT 경미하게 상승해있으므로 간독성유발약제 피해야합니다. a1c 7.4니까 경구혈당강하제 먼저 쓰는게 좋을듯 합니다\n1.metformin : T2DM의 1차약제조, 간기능이 심각하게 손상된경우 금기지만 60정도의 경미한상태에서는 사용가능할듯 합니다\n2.acarbose : 식후혈당에 주로작용합니다, 1차제제도 아니죠 패스\n3.linagliptin : DPP4i 간기능이상에서 비교적 안전합니다, 단 마찬가지로 메트포민이 우선 고려됩니다\n4.gimepiride : SU, 인슐린분비촉진하여 혈당을 낮추나 체중증가리스크+저혈당리스크 있어서 배제\n5.TZD : 간에서 대사되므로 간기능이상이있는경우 주의해야겠습니다.\n6.Empagliflozin : SGLT2i 가 있다면 이게 가장먼저, 그다음 메트포민 고르는게 맞을듯 합니다.\n\n4] 오답선지 해설 By KMC :\n해설참고\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "options_unusual",
+  "복수정답"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-27",
+ "answer_raw": "6 (1st) or 1 (2nd)",
+ "stem_clean": "70대 할머니? 당뇨 있는데 치료 하다 말았고 체중증가 우려하는데 치료약 고르는 문제. 162cm 75kg(?)\n\n혈액검사\nFBS 154 HgbA1c 7.4%(?) BUN/Cr ?/1.2\nAST/ALT/GGT 60/70/80 정도로 상승?",
+ "options_clean": [
+  "metformin",
+  "acarbose",
+  "linagliptin",
+  "gimepiride",
+  "TZD",
+  "Empagliflozin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['gimepiride'] extra=['glimepiride']"
+}

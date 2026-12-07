@@ -1,0 +1,38 @@
+{
+ "src_page": 40,
+ "qnum": "24",
+ "stem": "매독치료 관련 문제였던걸로 기억하지만 매독 증상이 8개월 전에 있었는데 치료없이 넘어갔다고 했어요 자세히 기억나지 않네요.",
+ "options": [
+  "페니실린 1회",
+  "페니실린 3회",
+  "Aqueous penicillin"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "recalled",
+  "options_incomplete",
+  "answer_missing"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-24",
+ "stem_raw": "매독치료 관련 문제였던걸로 기억하지만 매독 증상이 8개월 전에 있었는데 치료없이 넘어갔다고 했어요 자세히 기억나지 않네요.",
+ "stem_clean": "매독 치료 관련 문제로, 매독 증상이 8개월 전에 있었으나 치료 없이 지나갔다고 하였다.",
+ "options_raw": [
+  "페니실린 1회",
+  "페니실린 3회",
+  "Aqueous penicillin"
+ ],
+ "options_clean": [
+  "페니실린 1회",
+  "페니실린 3회",
+  "Aqueous penicillin"
+ ],
+ "rewrite": "ok"
+}

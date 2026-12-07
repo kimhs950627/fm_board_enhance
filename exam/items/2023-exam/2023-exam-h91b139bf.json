@@ -1,0 +1,24 @@
+{
+ "src_page": 42,
+ "qnum": null,
+ "stem": "정맥주사pancytopenia lab, megaloblast, folate 감소, vitb12는 정상",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "incomplete",
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h91b139bf",
+ "stem_clean": "정맥주사pancytopenia lab, megaloblast, folate 감소, vitb12는 정상",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['12', 'lab'] extra=['b12', 'pancytopenia', 'vitamin']"
+}

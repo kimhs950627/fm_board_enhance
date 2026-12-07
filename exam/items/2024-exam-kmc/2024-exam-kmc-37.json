@@ -1,0 +1,41 @@
+{
+ "src_page": 38,
+ "qnum": "37",
+ "stem": "전통있는 족보 문제\nthyroidectomy 받은 환자가 손가락 끝과 입 주위 감각이상을 호소할 때 가장 먼저 시행할 검사는?",
+ "options": [
+  "갑상선기능검사",
+  "크레아티닌",
+  "PTH",
+  "Serum Ca",
+  "Serum K"
+ ],
+ "answer": "4",
+ "answer_source": "가답안 by KMC",
+ "explanation": "[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 4\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n3] 해설 By KMC :\n갑상선절제술후 부갑상선 기능저하로 인한 감각이상으로 생각되어집니다.\n따라서 감별하기 위한 검사를 고르는 문제이죠\n원족보는 답(Serum Ca)만 있어서 추가보기를 넣어보았습니다.\n4] 오답선지 해설 By KMC :\n1. 갑상선기능검사 : 상관없는 보기입니다.\n2. 크레아티닌 : Serum Ca 검사를 하고나서 저칼슘혈증의 원인이 신기능저하인지 알아보기위해 PTH와 함께 시행합니다.\n3. PTH : Serum Ca 검사를 하고나서 저칼슘혈증의 원인이 부갑상선의 기능저하인지 알아보기위해 Cr과 함께 시행합니다.\n4. Serum Ca : 저칼슘혈증이 증상 원인인지 확진하는 데 가장 먼저 시행하는 검사입니다.\n5. Serum K : 상관없는 보기입니다.\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-37",
+ "answer_raw": "4",
+ "stem_raw": "전통있는 족보 문제\nthyroidectomy 받은 환자가 손가락 끝과 입 주위 감각이상을 호소할 때 가장 먼저 시행할 검사는?",
+ "stem_clean": "갑상선절제술(thyroidectomy)을 받은 환자가 손가락 끝과 입 주위의 감각이상을 호소할 때 가장 먼저 시행할 검사는?",
+ "options_raw": [
+  "갑상선기능검사",
+  "크레아티닌",
+  "PTH",
+  "Serum Ca",
+  "Serum K"
+ ],
+ "options_clean": [
+  "갑상선기능검사",
+  "크레아티닌",
+  "PTH",
+  "Serum Ca",
+  "Serum K"
+ ],
+ "rewrite": "ok"
+}

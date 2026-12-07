@@ -1,0 +1,27 @@
+{
+ "src_page": 50,
+ "qnum": null,
+ "stem": "혈뇨. 10일 전 감기. C3 감소",
+ "options": [],
+ "answer": "PSGN",
+ "answer_source": "가답안",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "fragment",
+  "options_incomplete",
+  "보기없음"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-ha8882f42",
+ "answer_raw": "PSGN",
+ "stem_raw": "혈뇨. 10일 전 감기. C3 감소",
+ "stem_clean": "혈뇨. 10일 전 감기. C3 감소.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

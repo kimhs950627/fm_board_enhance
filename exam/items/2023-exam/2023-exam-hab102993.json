@@ -1,0 +1,30 @@
+{
+ "src_page": 50,
+ "qnum": null,
+ "stem": "임신 중에 쯔쯔가무시 걸려서 가피생긴거 보여줌",
+ "options": [],
+ "answer": "아지스로마이신",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "가피 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-hab102993",
+ "answer_raw": "아지스로마이신",
+ "stem_raw": "임신 중에 쯔쯔가무시 걸려서 가피생긴거 보여줌",
+ "stem_clean": "임신 중 쯔쯔가무시병에 걸려 가피가 생긴 소견을 보여주었다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam/p0050-page.webp"
+ ]
+}

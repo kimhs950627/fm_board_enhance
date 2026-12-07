@@ -1,0 +1,35 @@
+{
+ "src_page": 32,
+ "qnum": null,
+ "stem": "간부전 신부전 둘다있고\n\nast alt 200 대 cr 1.6",
+ "options": [
+  "vildagliptin",
+  "metformin",
+  "glimepiride",
+  "dapagliflozine",
+  "TZD"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_qnum"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h9a0d1f38",
+ "stem_clean": "간부전 신부전 둘다있고\n\nast alt 200 대 cr 1.6",
+ "options_clean": [
+  "vildagliptin",
+  "metformin",
+  "glimepiride",
+  "dapagliflozine",
+  "TZD"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['dapagliflozine'] extra=['dapagliflozin']"
+}

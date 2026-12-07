@@ -1,0 +1,23 @@
+{
+ "src_page": 19,
+ "qnum": "155",
+ "stem": "Eschar있는사진...doxycycline",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-155",
+ "stem_clean": "Eschar있는사진...doxycycline",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['doxycycline'] extra=[]"
+}

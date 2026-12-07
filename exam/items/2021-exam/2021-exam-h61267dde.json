@@ -1,0 +1,34 @@
+{
+ "src_page": 5,
+ "qnum": null,
+ "stem": "10개월전 유산한 여자, 배도 아프고 그때 꼭도 꾸고",
+ "options": [
+  "우울증",
+  "PTSD"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "incomplete_options",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h61267dde",
+ "stem_raw": "10개월전 유산한 여자, 배도 아프고 그때 꼭도 꾸고",
+ "stem_clean": "10개월 전 유산한 여성이 배가 아프고 그때 꿈을 꾼다.",
+ "options_raw": [
+  "우울증",
+  "PTSD"
+ ],
+ "options_clean": [
+  "우울증",
+  "PTSD"
+ ],
+ "rewrite": "ok"
+}

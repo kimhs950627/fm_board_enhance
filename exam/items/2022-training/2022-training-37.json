@@ -1,0 +1,41 @@
+{
+ "src_page": 43,
+ "qnum": "37",
+ "stem": "60세 남자가 2주 전부터 계단 오르거나 뛰면 앞 가슴에 통증이 생기고 왼쪽 어깨가 아프다고 한다. 바삐 걸으면 가끔 숨이 갑갑하고 가슴이 답답해진다고 한다. 2년마다 종합검진을 주기적으로 시행하는데 큰 이상은 없었다. 최근 어깨가 아파 근육이완제와 소염진통제를 복용 중이다. 심전도 소견은 정상이다. 관상동맥 CT <사진> 이다. 조치는?",
+ "options": [
+  "CABG",
+  "PCI",
+  "antiplatelet therapy",
+  "therapeutic life style change",
+  "enhanced external counterpulation"
+ ],
+ "answer": "2",
+ "answer_source": "해설",
+ "explanation": "[순환기내과] 관상동맥 질환\n- sx. : left substernal pain, 운동할 때 (SA), 쉴 때 (UA)\nangina sx. : (1) 흉통, 흉부 불편감 (2) 신체활동 스트레스 악화 (3) 휴식 및 NTG 로 완화 / 흉부, 팔 불편감\nunstable angina : 안정시 협심증 (20분 이상), 새로 발생한 협심증, 심해지는 협심증\n- dx. : EKG, 운동부하검사, Coronary CT, CAG *무릎 OA 등 부하검사 안되면 Coronary CT 등\nEKG - ST depression, transient ST elevation, T wave inversion\ninf. infarct : 2, 3, aVF / ant. infarct (m/c) : V3, V4 (2, 3, aVF reciprocal STD)\ncardiac marker : troponin 7-10일 (MI, pericarditis 감별 어려움), CK-MB 4-8hr, 24hr 최대\n=> coronary CT 에서 stenosis 확인, CAG 필요, single vessel 이므로 PCI",
+ "explanation_source": "원문",
+ "images_hint": [
+  "관상동맥 CT 사진"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-37",
+ "answer_raw": "2",
+ "stem_clean": "60세 남자가 2주 전부터 계단 오르거나 뛰면 앞 가슴에 통증이 생기고 왼쪽 어깨가 아프다고 한다. 바삐 걸으면 가끔 숨이 갑갑하고 가슴이 답답해진다고 한다. 2년마다 종합검진을 주기적으로 시행하는데 큰 이상은 없었다. 최근 어깨가 아파 근육이완제와 소염진통제를 복용 중이다. 심전도 소견은 정상이다. 관상동맥 CT <사진> 이다. 조치는?",
+ "options_clean": [
+  "CABG",
+  "PCI",
+  "antiplatelet therapy",
+  "therapeutic life style change",
+  "enhanced external counterpulation"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['antiplatelet', 'change', 'counterpulation', 'enhanced', 'external'] extra=[]",
+ "images": [
+  "exam/images/2022-training/p0043-page.webp"
+ ]
+}

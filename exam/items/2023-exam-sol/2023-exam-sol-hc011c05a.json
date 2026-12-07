@@ -1,0 +1,35 @@
+{
+ "src_page": 89,
+ "qnum": null,
+ "stem": "자궁경부에 다발성 물집보이는 39주 산모, 양막파수",
+ "options": [
+  "응급 재왕절개술",
+  "유도 분만",
+  "acyclovir 투약"
+ ],
+ "answer": "제왕절개",
+ "answer_source": "원문",
+ "explanation": "자궁경부에 '통증이 있는' 다수의 작은 수포들이 있다고 했고 HSV 문제였고 보기에는 응급 재왕절개술, 유도 분만, acyclovir 투약, .. 있습니다. 자궁경부 아니고 질? 외음부? 였던 거 같아요",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-hc011c05a",
+ "answer_raw": "제왕절개",
+ "stem_raw": "자궁경부에 다발성 물집보이는 39주 산모, 양막파수",
+ "stem_clean": "자궁경부에 다발성 물집이 보이는 39주 산모가 양막파수를 보였다.",
+ "options_raw": [
+  "응급 재왕절개술",
+  "유도 분만",
+  "acyclovir 투약"
+ ],
+ "options_clean": [
+  "응급 재왕절개술",
+  "유도 분만",
+  "acyclovir 투약"
+ ],
+ "rewrite": "ok"
+}

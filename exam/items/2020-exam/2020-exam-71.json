@@ -1,0 +1,33 @@
+{
+ "src_page": 5,
+ "qnum": "71",
+ "stem": "29세 여자가 지하철타는게 불안했고, 시장. 교회에 가는게 두려웠다. 가능한질환은?",
+ "options": [
+  "사회공포증",
+  "광장공포증"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-71",
+ "stem_raw": "29세 여자가 지하철타는게 불안했고, 시장. 교회에 가는게 두려웠다. 가능한질환은?",
+ "stem_clean": "29세 여자가 지하철 타는 것이 불안했고, 시장이나 교회에 가는 것이 두려웠다. 가능한 질환은?",
+ "options_raw": [
+  "사회공포증",
+  "광장공포증"
+ ],
+ "options_clean": [
+  "사회공포증",
+  "광장공포증"
+ ],
+ "rewrite": "ok"
+}

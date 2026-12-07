@@ -1,0 +1,9 @@
+{
+ "id": "2020-exam-25",
+ "division": "소화기",
+ "topic": "식도 질환(GERD)",
+ "subtopic": "식도 질환(GERD)",
+ "confidence": 0.85,
+ "reason": "R형 GERD, PPI+prokinetics 치료",
+ "reclassified": true
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": 1,
+ "qnum": "7",
+ "stem": "전완이랑 약지 저리고 스펄링, 틴넬 음성",
+ "options": [],
+ "answer": "흉곽탈출증후군",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-7",
+ "answer_raw": "흉곽탈출증후군",
+ "stem_raw": "전완이랑 약지 저리고 스펄링, 틴넬 음성",
+ "stem_clean": "전완과 약지가 저리고 스펄링 검사, 틴넬 검사 음성",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

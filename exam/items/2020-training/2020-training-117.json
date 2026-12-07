@@ -1,0 +1,48 @@
+{
+ "src_page": 145,
+ "qnum": "117",
+ "stem": "37세 남자가 2일 전부터 오른쪽 배꼽 주위가 아파서 왔다. 어제부터 구역이 동반되었고 설사나 배뇨관련 증상은 없다. 혈압 120/76 mmHg, 맥박수 분당 90회, 호흡수 분당 22회, 체온은 37.3도 이다. 장음은 저하되었고, 복부 압통과 갈비척추각 압통은 명확하지 않다. 혈액 및 소변 검사 결과와 복부 X-선 <사진>은 아래와 같다. 진단은? 혈액: Hb 14.9 g/dL, WBC 11,600/mm3 (neutrophil 62%, lymphocyte 35%), platelet 175,000/mm3, BUN/Cr 14/0.8 mg/dL, Na/K/Cl 136/4.0/109 mEq/L 소변 : SG 1.018, protein (+), RBC 5-10/HPF, WBC 3-4/HPF",
+ "options": [
+  "요관결석",
+  "신우신염",
+  "급성게실염",
+  "급성담낭염",
+  "급성췌장염"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "[비뇨의학과] => 배꼽 우측 통증, WBC 증가, UA blood+, WBC+, CVAT 명확치 않음, Td 명확치 않음 요로결석 ureter stone - sx. : flank pain, CAVT+ - 복통 호소 환자 체크 - '대동맥류' 반드시 감별 cf. 사슴뿔 결석 staghorn calculi - 혈뇨, 감염으로 인한 증상으로 발견 - dx. : non-contrast helical CT, UA - KUB, IVP - tx. : pain control (NSAIDs, codeine), ESWL (2cm 미만, 하극 요배는 1cm), 요관 내시경, 경피적 신절석술 (사슴뿔 결석) cf. 4mm 미만 결석은 80% 자연 배출 / 8mm 이상 결석은 자연 배출 낮아짐",
+ "explanation_source": "2022 FM Board Review",
+ "images_hint": [
+  "복부 X-선 사진"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-117",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2020-training/p0145-page.webp"
+ ],
+ "stem_raw": "37세 남자가 2일 전부터 오른쪽 배꼽 주위가 아파서 왔다. 어제부터 구역이 동반되었고 설사나 배뇨관련 증상은 없다. 혈압 120/76 mmHg, 맥박수 분당 90회, 호흡수 분당 22회, 체온은 37.3도 이다. 장음은 저하되었고, 복부 압통과 갈비척추각 압통은 명확하지 않다. 혈액 및 소변 검사 결과와 복부 X-선 <사진>은 아래와 같다. 진단은? 혈액: Hb 14.9 g/dL, WBC 11,600/mm3 (neutrophil 62%, lymphocyte 35%), platelet 175,000/mm3, BUN/Cr 14/0.8 mg/dL, Na/K/Cl 136/4.0/109 mEq/L 소변 : SG 1.018, protein (+), RBC 5-10/HPF, WBC 3-4/HPF",
+ "stem_clean": "37세 남자가 2일 전부터 오른쪽 배꼽 주위가 아파서 왔다. 어제부터 구역이 동반되었고 설사나 배뇨 관련 증상은 없다. 혈압 120/76 mmHg, 맥박수 분당 90회, 호흡수 분당 22회, 체온은 37.3도이다. 장음은 저하되었고, 복부 압통과 갈비척추각 압통은 명확하지 않다. 혈액 및 소변 검사 결과와 복부 X-선 <사진>은 아래와 같다. 진단은? 혈액: Hb 14.9 g/dL, WBC 11,600/mm3 (neutrophil 62%, lymphocyte 35%), platelet 175,000/mm3, BUN/Cr 14/0.8 mg/dL, Na/K/Cl 136/4.0/109 mEq/L 소변: SG 1.018, protein (+), RBC 5-10/HPF, WBC 3-4/HPF",
+ "options_raw": [
+  "요관결석",
+  "신우신염",
+  "급성게실염",
+  "급성담낭염",
+  "급성췌장염"
+ ],
+ "options_clean": [
+  "요관결석",
+  "신우신염",
+  "급성게실염",
+  "급성담낭염",
+  "급성췌장염"
+ ],
+ "rewrite": "ok"
+}

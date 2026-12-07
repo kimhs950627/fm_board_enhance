@@ -1,0 +1,41 @@
+{
+ "src_page": 78,
+ "qnum": "89",
+ "stem": "57세 여자가 2주 전부터 말이 어눌해지고 발음이 부자연스럽다며 왔다. 최근 팔에 힘이 빠져 핸드폰을 떨어뜨리곤 했는데 점점 빈도가 심해졌다. 진료 도중 말이 느려지고 집중하지 못하였다. 혈압 126/76 mmHg, 맥박 84회/분, 호흡 19회/분, 체온 36.7℃ 이다. 신경학적진찰 소견은 아래와 같다. 조치는? 1. MSE : alert, orientation (+) : time, place, person 2. CNE : isocoric prompt pupil with light reflex full EOM nystagmus : - facial sensory : intact facial motor : intact 3. Motor power Rt. III Lt. V 4. Sensory : pain, touch - symmetric intact Rt. 100Lt. 100 5. Cerebellar function test : abnormal finger to nose test(-)",
+ "options": [
+  "aspirin",
+  "IV normal saline",
+  "brain MRI",
+  "CSF 검사",
+  "carotid sonography"
+ ],
+ "answer": "다",
+ "answer_source": "가답안",
+ "explanation": "환자가 2주전부터 말이 어눌해지고 발음이 부정확해지는 증상 + 근력저하를 호소하고있습니다 신경학적증상이 점진적으로 진행되는데 현재 소뇌기능이상이 없으므로 원인은 소뇌성이라기보단 중추신경계의 다른원인이라고 보아야 할 것입니다. 뇌졸중 혹은 뇌종양같은 병변을 생각할수 있겠죠 따라서 뇌경색등을 확인하기위한 Brain MRI를 답으로 고를수 있겠습니다. 4] 오답선지 해설 By KMC : ㉮ aspirin: 뇌졸중 예방에 사용할수 있으나 현재는 원인 w/u이 필요합니다. ㉯ IV normal saline: 전해질 보충..... ㉱ CSF 검사: 뇌염, 수막염 등 감염성 원인을 배제할 때 사용합니다. ㉲ carotid sonography: 경동맥 협착으로 인한 허혈성 뇌졸중의 위험을 평가할 수 있으나, risk 판별이지 증상이 나타난이후에는 의미가 없을듯 보입니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-89",
+ "answer_raw": "다",
+ "stem_raw": "57세 여자가 2주 전부터 말이 어눌해지고 발음이 부자연스럽다며 왔다. 최근 팔에 힘이 빠져 핸드폰을 떨어뜨리곤 했는데 점점 빈도가 심해졌다. 진료 도중 말이 느려지고 집중하지 못하였다. 혈압 126/76 mmHg, 맥박 84회/분, 호흡 19회/분, 체온 36.7℃ 이다. 신경학적진찰 소견은 아래와 같다. 조치는? 1. MSE : alert, orientation (+) : time, place, person 2. CNE : isocoric prompt pupil with light reflex full EOM nystagmus : - facial sensory : intact facial motor : intact 3. Motor power Rt. III Lt. V 4. Sensory : pain, touch - symmetric intact Rt. 100Lt. 100 5. Cerebellar function test : abnormal finger to nose test(-)",
+ "stem_clean": "57세 여자가 2주 전부터 말이 어눌해지고 발음이 부자연스럽다며 왔다. 최근 팔에 힘이 빠져 핸드폰을 떨어뜨리곤 했는데 점점 빈도가 심해졌다. 진료 도중 말이 느려지고 집중하지 못하였다. 혈압 126/76 mmHg, 맥박 84회/분, 호흡 19회/분, 체온 36.7℃이다. 신경학적 진찰 소견은 아래와 같다. 조치는? 1. MSE: alert, orientation (+) : time, place, person 2. CNE: isocoric prompt pupil with light reflex, full EOM, nystagmus: - facial sensory: intact, facial motor: intact 3. Motor power Rt. III, Lt. V 4. Sensory: pain, touch - symmetric intact, Rt. 100, Lt. 100 5. Cerebellar function test: abnormal, finger to nose test (-)",
+ "options_raw": [
+  "aspirin",
+  "IV normal saline",
+  "brain MRI",
+  "CSF 검사",
+  "carotid sonography"
+ ],
+ "options_clean": [
+  "aspirin",
+  "IV normal saline",
+  "brain MRI",
+  "CSF 검사",
+  "carotid sonography"
+ ],
+ "rewrite": "ok"
+}

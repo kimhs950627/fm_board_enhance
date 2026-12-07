@@ -1,0 +1,37 @@
+{
+ "src_page": 92,
+ "qnum": null,
+ "stem": "식사 후 턱 통증 호소, 재발 자주, 압통은 없다",
+ "options": [
+  "급성침샘염",
+  "타석증",
+  "볼거리"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "ocr",
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h4170122d",
+ "stem_raw": "식사 후 턱 통증 호소, 재발 자주, 압통은 없다",
+ "stem_clean": "식사 후 턱 통증을 호소하며 재발이 잦고 압통은 없다.",
+ "options_raw": [
+  "급성침샘염",
+  "타석증",
+  "볼거리"
+ ],
+ "options_clean": [
+  "급성 침샘염",
+  "타석증",
+  "볼거리"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": 5,
+ "qnum": "67",
+ "stem": "60세 할머니 불면, 우울증, 체중감소. 기타 특이소견 없음. 쓸 약은?",
+ "options": [],
+ "answer": "Mirtazapine",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-67",
+ "answer_raw": "Mirtazapine",
+ "stem_raw": "60세 할머니 불면, 우울증, 체중감소. 기타 특이소견 없음. 쓸 약은?",
+ "stem_clean": "60세 여성이 불면, 우울증, 체중감소를 보인다. 기타 특이소견은 없다. 사용할 약물은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,35 @@
+{
+ "src_page": 30,
+ "qnum": null,
+ "stem": "80세 여 3일전부터 몸살, 우측 옆구리 통증으로 한의원에서 침맞았으나 증상 호전없이 내원. 고혈압 갑상선저하증 골다공증으로 프로프라놀롤 레보티록신 데노수맙 칼슘-비타D 복합제 복용중. BT 37.8 우측폐하부 호흡음감소, 우측 cva t -> 기흉? CXR AP Lat. (저는 특이소견 안보였네요..) 혈액검사 crp8정대 나머지 정상 (wbc 도 괜찮았던거 같은데 확실하진 않네요..) 소변검사 blood 3+, wbc 3+, rbc wbc many/hpf",
+ "options": [
+  "ampicillin+sulbacillin",
+  "imipenem",
+  "ceftriaxone",
+  "ciprofloxacin",
+  "bactrim"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h88fa44c5",
+ "stem_clean": "80세 여 3일전부터 몸살, 우측 옆구리 통증으로 한의원에서 침맞았으나 증상 호전없이 내원. 고혈압 갑상선저하증 골다공증으로 프로프라놀롤 레보티록신 데노수맙 칼슘-비타D 복합제 복용중. BT 37.8 우측폐하부 호흡음감소, 우측 cva t -> 기흉? CXR AP Lat. (저는 특이소견 안보였네요..) 혈액검사 crp8정대 나머지 정상 (wbc 도 괜찮았던거 같은데 확실하진 않네요..) 소변검사 blood 3+, wbc 3+, rbc wbc many/hpf",
+ "options_clean": [
+  "ampicillin+sulbacillin",
+  "imipenem",
+  "ceftriaxone",
+  "ciprofloxacin",
+  "bactrim"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['hpf', 'lat', 'sulbacillin'] extra=['crp', 'sulbactam']"
+}

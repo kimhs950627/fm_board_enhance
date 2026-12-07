@@ -1,0 +1,38 @@
+{
+ "src_page": 145,
+ "qnum": "90",
+ "stem": "51세 여자가 허리와 양정이가 아파서 왔다. 요즘은 6개월 전부터 시작되었다고 한다. 자주 피로하며, 자다도 자주 깨는 편이고, 잠들기도 힘들다. 온몸 추위를 많이 타고, 얼굴이 130/80 mmHg, 맥박 82회/분, 호흡 20회/분, 체온 36.9℃이다. 관절 부위는 없으나, 영양의 상태와 무관하게 검사에 있다. 근력은 정상이다. 혈액검사 결과는 다음과 같다. 진단은?\n\nHb 12.5 g/dL, WBC 5,820/mm³ (Neutro 64.0%), platelet 205,000/mm³, FBS 72 mg/dL, HbA1c 4.9%, BUN/Cr 13.0/0.6 mg/dL, Na⁺/K⁺/Cl⁻ 140/4.1/104 mEq/L, AST/ALT/GGT 12/19/23 U/L, ALP 90 U/L, total/direct bilirubin 1.0/0.2 mg/dL, T-C/TG/HDL-C/LDL-C 240/52/86/138 mg/dL, ESR 12 mm/hr, CRP 1.7 mg/L (참고치, <10)",
+ "options": [
+  "난소기능상실증",
+  "갑상샘기능저하증",
+  "류마티스관절염",
+  "부신기능저하증",
+  "섬유근육통"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "ocr"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-90",
+ "images": [
+  "exam/images/2025-training-2/p0145-1.webp"
+ ],
+ "stem_clean": "51세 여자가 허리와 양정이가 아파서 왔다. 요즘은 6개월 전부터 시작되었다고 한다. 자주 피로하며, 자다도 자주 깨는 편이고, 잠들기도 힘들다. 온몸 추위를 많이 타고, 얼굴이 130/80 mmHg, 맥박 82회/분, 호흡 20회/분, 체온 36.9℃이다. 관절 부위는 없으나, 영양의 상태와 무관하게 검사에 있다. 근력은 정상이다. 혈액검사 결과는 다음과 같다. 진단은?\n\nHb 12.5 g/dL, WBC 5,820/mm³ (Neutro 64.0%), platelet 205,000/mm³, FBS 72 mg/dL, HbA1c 4.9%, BUN/Cr 13.0/0.6 mg/dL, Na⁺/K⁺/Cl⁻ 140/4.1/104 mEq/L, AST/ALT/GGT 12/19/23 U/L, ALP 90 U/L, total/direct bilirubin 1.0/0.2 mg/dL, T-C/TG/HDL-C/LDL-C 240/52/86/138 mg/dL, ESR 12 mm/hr, CRP 1.7 mg/L (참고치, <10)",
+ "options_clean": [
+  "난소기능상실증",
+  "갑상샘기능저하증",
+  "류마티스관절염",
+  "부신기능저하증",
+  "섬유근육통"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.2', '0.6', '1.0', '1.7', '10'] extra=[]"
+}

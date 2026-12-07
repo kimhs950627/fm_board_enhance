@@ -1,0 +1,9 @@
+{
+ "id": "2021-training-125",
+ "division": "소화기",
+ "topic": "급성 복증 (Acute abdomen)",
+ "subtopic": "급성 복증 (Acute abdomen)",
+ "confidence": 0.6,
+ "reason": "우하복부 통증, 충수돌기염 감별",
+ "reclassified": true
+}

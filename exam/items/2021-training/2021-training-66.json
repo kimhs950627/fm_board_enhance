@@ -1,0 +1,46 @@
+{
+ "src_page": 81,
+ "qnum": "66",
+ "stem": "68세 남자가 걸을 때 우측 장딴지가 조이듯이 아프다며 왔다. 고혈압, 당뇨병, 이상지질혈증으로 약물치료 중이며, 하루 1갑씩 50년간 흡연 중이라고 한다. 통증은 5분 정도 서서 쉬면 사라진다. 조치는?",
+ "options": [
+  "clopidogrel 투여",
+  "vitamin E 투여",
+  "pentoxifylline 투여",
+  "압박 스타킹 착용",
+  "주사 경화요법"
+ ],
+ "answer": "1",
+ "answer_source": "정답",
+ "explanation": "급성 동맥 폐쇄 (Acute arterial occlusion) - sx. : 6P sign - 통증 pain, pallor, paresthesia, paralysis, pulselessness, poikilothermia *간헐적 파행 (intermittent claudication) : 운동하는 동안 또는 직후에 muscle 의 exertional ischemia, m/c 장딴지 calf - dx. : Hx, P/e (femoral artery m/c), preoperative arteriography - tx. : anticoagulants (heparin), fibrinolytics, vasodilators / 수술적 치료 (색전제거술) 정맥부전증 (Venous insufficiency), 정맥류 (Varicose vein) : Primary venous valvular incompetence m/c 피부 정맥이 돌출되어 구불구불, 걸으면 심해짐, 오전보다 오후에 심해짐, 부종/통증 동반 가능 진단 : Doppler USG, Brodie-Trendelenburg test 치료 : 보존적 치료 (주기적 다리 올려줌, 오래 서지 않도록, External compression stocking), 수술 (정맥절개술 (phlebotomy), 정맥발거술 (stripping, 증상 있는 GSV 제거) cf. pentoxifylline : 말초 혈류 개선 cf. 림프부종 (Lymphedema) : 코끼리 다리를 연상시키는 두껍고 거친 피부, 색소 침착, 오목부종, 피부궤양 cf. 버거씨병 - 젊은 남성, medium sized a., 정맥 침범 가능, calcification 드물 - 금연, antibiotics => intermittent claudication - clopidogrel",
+ "explanation_source": "외과",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-66",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2021-training/p0081-1.webp"
+ ],
+ "stem_raw": "68세 남자가 걸을 때 우측 장딴지가 조이듯이 아프다며 왔다. 고혈압, 당뇨병, 이상지질혈증으로 약물치료 중이며, 하루 1갑씩 50년간 흡연 중이라고 한다. 통증은 5분 정도 서서 쉬면 사라진다. 조치는?",
+ "stem_clean": "68세 남자가 걸을 때 우측 장딴지가 조이듯이 아프다며 왔다. 고혈압, 당뇨병, 이상지질혈증으로 약물치료 중이며, 하루 1갑씩 50년간 흡연 중이라고 한다. 통증은 5분 정도 서서 쉬면 사라진다. 조치는?",
+ "options_raw": [
+  "clopidogrel 투여",
+  "vitamin E 투여",
+  "pentoxifylline 투여",
+  "압박 스타킹 착용",
+  "주사 경화요법"
+ ],
+ "options_clean": [
+  "clopidogrel 투여",
+  "vitamin E 투여",
+  "pentoxifylline 투여",
+  "압박 스타킹 착용",
+  "주사 경화요법"
+ ],
+ "rewrite": "ok"
+}

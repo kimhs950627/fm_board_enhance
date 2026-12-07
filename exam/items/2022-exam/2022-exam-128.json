@@ -1,0 +1,25 @@
+{
+ "src_page": 6,
+ "qnum": "128",
+ "stem": "갑상선 절제후 저림, 검사할 전해질?",
+ "options": [],
+ "answer": "Ca",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-128",
+ "answer_raw": "Ca",
+ "stem_raw": "갑상선 절제후 저림, 검사할 전해질?",
+ "stem_clean": "갑상선 절제 후 저림이 있을 때 검사할 전해질은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": 5,
+ "qnum": "103",
+ "stem": "고혈압, 당뇨 죄다 다른 내과로 쏴버리는 의사",
+ "options": [],
+ "answer": "포괄성",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-103",
+ "answer_raw": "포괄성",
+ "stem_raw": "고혈압, 당뇨 죄다 다른 내과로 쏴버리는 의사",
+ "stem_clean": "고혈압과 당뇨를 모두 다른 내과로 전원하는 의사",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

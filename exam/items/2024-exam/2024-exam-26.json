@@ -1,0 +1,34 @@
+{
+ "src_page": 19,
+ "qnum": "26",
+ "stem": "30대 남자 한달간 목이 마르고 소변 자주 봄. 172cm 66kg에서 살이 빠져59kg가 됨. 당뇨 치료제 선택 혈액검사 FBS 354, HgbalA1c 8.8% BUN/Cr 31/1.3 C-peptide 0.1 (정상치 주어짐) 뇨검사 Glucose(3+) Protein(-) Ketone(2+)",
+ "options": [
+  "insulin",
+  "metformin",
+  "linagliptin",
+  "dapagliZozin",
+  "liraglutide"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "C-peptide 가 감소되어있습니다, 심한 베타세포 기능저하 상태로 제 1형당뇨를 시사합니다. 인슐린이 감소되니까 지방대사가 활성화되어 소변에서 케톤체가 검출되겠습니다. Bun/Cr은 경미하게 떴는데 아마 탈수 및 고혈당 때문일듯하구요 1형당뇨 치료는 인슐린입니다. 1. insulin : 즉각적인 보충이 필요합니다 2. metformin : t2dm에서 먼저쓰죠 pass 3. linagliptin : DPP4i 인데 인슐린 분비를 자극하나, C 0.1 이란소리는 인슐린 분비능력자체가 감소해 서 의미가 없습니다. 4. dapaglirozin : T1DM 금기 5. liraglutide : 단독으로 효과없음",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2024-exam",
+ "id": "2024-exam-26",
+ "answer_raw": "1",
+ "stem_clean": "30대 남자 한달간 목이 마르고 소변 자주 봄. 172cm 66kg에서 살이 빠져59kg가 됨. 당뇨 치료제 선택 혈액검사 FBS 354, HgbalA1c 8.8% BUN/Cr 31/1.3 C-peptide 0.1 (정상치 주어짐) 뇨검사 Glucose(3+) Protein(-) Ketone(2+)",
+ "options_clean": [
+  "insulin",
+  "metformin",
+  "linagliptin",
+  "dapagliZozin",
+  "liraglutide"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['dapaglizozin', 'hgbala1c'] extra=['dapagliflozin', 'hba1c']"
+}

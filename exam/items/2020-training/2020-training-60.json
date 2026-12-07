@@ -1,0 +1,44 @@
+{
+ "src_page": 72,
+ "qnum": "60",
+ "stem": "가임기 여성이 신경관 결손을 예방하기 위해 섭취해야 하는 엽산의 하루 최소 권장용량은?",
+ "options": [
+  "0.1 mg",
+  "0.4 mg",
+  "1 mg",
+  "2 mg",
+  "4 mg"
+ ],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": "USPSTF는 \"의사는 가임여성에게 엽산보충제(400~800mcg)를 매일 복용하도록 권고해야 하며, 보충제 복용 효과가 가장 잘 나타나는 임신하기 최소 1개월 전에 시작하고 임신 2~3개월간 지속하라\" 고 설명했다",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-60",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2020-training/p0072-1.webp"
+ ],
+ "stem_raw": "가임기 여성이 신경관 결손을 예방하기 위해 섭취해야 하는 엽산의 하루 최소 권장용량은?",
+ "stem_clean": "가임기 여성이 신경관 결손을 예방하기 위해 섭취해야 하는 엽산의 하루 최소 권장용량은?",
+ "options_raw": [
+  "0.1 mg",
+  "0.4 mg",
+  "1 mg",
+  "2 mg",
+  "4 mg"
+ ],
+ "options_clean": [
+  "0.1 mg",
+  "0.4 mg",
+  "1 mg",
+  "2 mg",
+  "4 mg"
+ ],
+ "rewrite": "ok"
+}

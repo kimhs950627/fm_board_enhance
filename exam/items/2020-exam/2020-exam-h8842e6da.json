@@ -1,0 +1,24 @@
+{
+ "src_page": 20,
+ "qnum": null,
+ "stem": "뚱뚱한 여자, 체중 증가 걱정, 편두통 예방약?(2012년 동일)",
+ "options": [],
+ "answer": "Topiramate",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-h8842e6da",
+ "answer_raw": "Topiramate",
+ "stem_clean": "뚱뚱한 여자, 체중 증가 걱정, 편두통 예방약?(2012년 동일)",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['2012'] extra=[]"
+}

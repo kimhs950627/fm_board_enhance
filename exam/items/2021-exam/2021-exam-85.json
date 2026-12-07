@@ -1,0 +1,36 @@
+{
+ "src_page": 48,
+ "qnum": "85",
+ "stem": "55세 여자 반복된 구토 설사 주소로 내원함. 내원 3일전 해산물 먹음 , 피부 건조 허 말라 있음. CBC : Hb ,PLT, WBC 모두 wnl BUN/Cr 70/1.6 둘다 상승 Na/K/Cl 125 4.5 ? glucose 100엔저리.. Una 10 / Uosm 700 해야 할 처치는?",
+ "options": [
+  "0.9% 생리식염수",
+  "20알부민",
+  "5% 포도당",
+  "수혈",
+  "투석"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-85",
+ "answer_raw": "1",
+ "stem_clean": "55세 여자 반복된 구토 설사 주소로 내원함. 내원 3일전 해산물 먹음 , 피부 건조 허 말라 있음. CBC : Hb ,PLT, WBC 모두 wnl BUN/Cr 70/1.6 둘다 상승 Na/K/Cl 125 4.5 ? glucose 100엔저리.. Una 10 / Uosm 700 해야 할 처치는?",
+ "options_clean": [
+  "0.9% 생리식염수",
+  "20알부민",
+  "5% 포도당",
+  "수혈",
+  "투석"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['cbc', 'glucose', 'una', 'uosm', 'wbc'] extra=[]"
+}

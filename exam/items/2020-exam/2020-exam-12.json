@@ -1,0 +1,34 @@
+{
+ "src_page": 1,
+ "qnum": "12",
+ "stem": "외래 순응도 확인하기에 간편한 방법은?",
+ "options": [
+  "외래일에 잘 맞춰서 오는지",
+  "약물 농도 측정",
+  "약 복용력 확인"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-12",
+ "stem_raw": "외래 순응도 확인하기에 간편한 방법은?",
+ "stem_clean": "외래 순응도를 확인하기에 간편한 방법은?",
+ "options_raw": [
+  "외래일에 잘 맞춰서 오는지",
+  "약물 농도 측정",
+  "약 복용력 확인"
+ ],
+ "options_clean": [
+  "외래일에 잘 맞춰서 오는지",
+  "약물 농도 측정",
+  "약 복용력 확인"
+ ],
+ "rewrite": "ok"
+}

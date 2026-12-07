@@ -1,0 +1,34 @@
+{
+ "src_page": 62,
+ "qnum": "71",
+ "stem": "2교시 71번: 출생 1개월된 남아가 2일전부터 급속도로 악화되는 기침과 호흡곤란으로 내원하였다. 환아는 출생 후 기흉으로 흉관삽입치료 후 2주전 퇴원하였다. 신체진찰 상 청색증과 빈호흡 관찰되었고 청진상 수포음이 들렸으며, 가슴 xray 상 폐음영이 증가된 소견이 관찰되었다. 의심되는 원인균은 무엇인가?",
+ "options": [
+  "H. influenzae",
+  "K. pneumoniae",
+  "S. aureus",
+  "S. pyogenes",
+  "S. pneumoniae"
+ ],
+ "answer": "S. aureus",
+ "answer_source": "원문 표시(답)",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-71",
+ "answer_raw": "S. aureus",
+ "stem_clean": "2교시 71번: 출생 1개월된 남아가 2일전부터 급속도로 악화되는 기침과 호흡곤란으로 내원하였다. 환아는 출생 후 기흉으로 흉관삽입치료 후 2주전 퇴원하였다. 신체진찰 상 청색증과 빈호흡 관찰되었고 청진상 수포음이 들렸으며, 가슴 xray 상 폐음영이 증가된 소견이 관찰되었다. 의심되는 원인균은 무엇인가?",
+ "options_clean": [
+  "H. influenzae",
+  "K. pneumoniae",
+  "S. aureus",
+  "S. pyogenes",
+  "S. pneumoniae"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['71', 'xray'] extra=['x-ray']"
+}

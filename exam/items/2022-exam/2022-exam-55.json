@@ -1,0 +1,30 @@
+{
+ "src_page": 3,
+ "qnum": "55",
+ "stem": "뇌경색 사진 족보랑 거의 비슷한 사진",
+ "options": [],
+ "answer": "aspirin 단독",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "뇌경색 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-55",
+ "answer_raw": "aspirin 단독",
+ "stem_raw": "뇌경색 사진 족보랑 거의 비슷한 사진",
+ "stem_clean": "뇌경색 사진이 족보와 거의 비슷한 사진",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2022-exam/p0003-page.webp"
+ ]
+}

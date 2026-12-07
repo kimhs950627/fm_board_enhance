@@ -1,0 +1,43 @@
+{
+ "src_page": 30,
+ "qnum": "101",
+ "stem": "전일 술 많이 마시고 토함. 토혈로 내원하여 상부위장관내시경 시행.",
+ "options": [
+  "식도암",
+  "식도염",
+  "말로리 바이스"
+ ],
+ "answer": "1",
+ "answer_source": "응시자 메모",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "식도하부 세로로 열상 같은 병변 (족보의 사진과 거의 비슷)"
+ ],
+ "flags": [
+  "split",
+  "uncertain_answer"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-101",
+ "answer_raw": "1",
+ "stem_raw": "전일 술 많이 마시고 토함. 토혈로 내원하여 상부위장관내시경 시행.",
+ "stem_clean": "전날 술을 많이 마시고 토한 후 토혈로 내원하여 상부위장관내시경을 시행하였다.",
+ "options_raw": [
+  "식도암",
+  "식도염",
+  "말로리 바이스"
+ ],
+ "options_clean": [
+  "식도암",
+  "식도염",
+  "말로리 바이스"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2022-exam/p0030-page.webp"
+ ]
+}

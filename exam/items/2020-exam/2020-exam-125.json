@@ -1,0 +1,24 @@
+{
+ "src_page": 19,
+ "qnum": "125",
+ "stem": "Ibs 복통 무른변 imipramine",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-125",
+ "stem_raw": "Ibs 복통 무른변 imipramine",
+ "stem_clean": "과민성 대장 증후군(IBS)으로 인한 복통과 무른 변에 이미프라민(imipramine)을 사용하는 경우는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

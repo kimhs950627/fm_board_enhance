@@ -1,0 +1,46 @@
+{
+ "src_page": 98,
+ "qnum": "86",
+ "stem": "68세 여자가 수개월 전부터 오른쪽 손가락과 왼쪽 팔목에 변형이 생기고, 통증은 없다. 오래 걸으면 왼쪽 무릎이 아프다. 손 <사진> 과 손가락 및 무릎 X-선 <사진> 이다. 진단은?",
+ "options": [
+  "퇴행관절염",
+  "통풍관절염",
+  "재발류머티즘",
+  "류머티스관절염",
+  "류머티스다발근통"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": "골관절염 osteoarthritis\n- sx. : 조조강직 30분 이내, 붓거나 뻣뻣하지는 않음, 오래 사용\n- tx. : NSAIDs (가이드라인), acetaminophen (교과서) - celecoxib / COX-2 기타 + PPI\n** RA (PIP, MCP), OA (DIP, 관절부하)\n- 골절 이후 OA 가능성 올라감\n- 계단 올라갈 때는 정상인 다리 먼저, 내려올 때는 이환된 다리 + 지팡이 먼저\n반응성 관절염 reactive arthritis - 비뇨, 위장관 감염 2-4주 뒤, 무릎, 발목 등 하지의 큰 관절에 염증\n- 관절 외 증상 : 안구, 피부 및 점막 증상 - 관절염, 요도염, 결막염\n감염 관절염 septic arthritis - 90% 단측, 무릎\n- sx. : 열, 통증, 종창, 근수축 \n- dx. : 관절 천자 - Turbid, serosanguineous WBC > 50k, crystal 확인\n- tx. : 경험적 항생제 - ceftriaxone, IV vanco\n류마티스성 다발근통 Polymyalgia rheumatica, PMR\n- 목, 어깨, 고관절 통증 - Temporal arteritis\n- dx. : ESR, CRP 증가\n- tx. : Prednisone - NSAIDs 는 효과 없다\n=> 2, 3, 4, 5 에 해당하는 소견 없고 연령 및 x-ray 고려했을 때 퇴행관절염염\n답. 1) 퇴행관절염",
+ "explanation_source": "원문",
+ "images_hint": [
+  "손 사진과 손 X-선 사진, 무릎 X-선 사진"
+ ],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-86",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2022-training/p0098-1.webp"
+ ],
+ "stem_raw": "68세 여자가 수개월 전부터 오른쪽 손가락과 왼쪽 팔목에 변형이 생기고, 통증은 없다. 오래 걸으면 왼쪽 무릎이 아프다. 손 <사진> 과 손가락 및 무릎 X-선 <사진> 이다. 진단은?",
+ "stem_clean": "68세 여자가 수개월 전부터 오른쪽 손가락과 왼쪽 팔목에 변형이 생겼고, 통증은 없다. 오래 걸으면 왼쪽 무릎이 아프다. 손 사진과 손가락 및 무릎 X-선 사진이다. 진단은?",
+ "options_raw": [
+  "퇴행관절염",
+  "통풍관절염",
+  "재발류머티즘",
+  "류머티스관절염",
+  "류머티스다발근통"
+ ],
+ "options_clean": [
+  "퇴행관절염",
+  "통풍관절염",
+  "재발류머티즘",
+  "류머티스관절염",
+  "류머티스다발근통"
+ ],
+ "rewrite": "ok"
+}

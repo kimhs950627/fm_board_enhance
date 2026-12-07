@@ -1,0 +1,24 @@
+{
+ "src_page": 41,
+ "qnum": "29",
+ "stem": "2교시 29번 — 콘택트렌즈를 끼고 잠들었다. 일어난 뒤 안구 통증. 검사상 결막파손. 앞방농성변화 있다. 치료로 맞는것은?",
+ "options": [],
+ "answer": "국소항생제",
+ "answer_source": "원문표기",
+ "explanation": "2교시 29번 거대유두결막염 소견이었고 보기에 steroid 점안있었어요. 전그거답했습니다.ㅠ.ㅠㅎ steroid 넘쓰면슈도모나스등 infection생길수있는데 그증거는안보여서요.. / 거대결막 소견이 제시되지 않았고 각막쪽에 화농성 변화가 있다고 명시되어 있어서 항생제 답했습니다. KMLE 보면 pseudomonas가 세균성으로는 m/c라고 나오더라구요.",
+ "explanation_source": "댓글",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-29",
+ "answer_raw": "국소항생제",
+ "stem_clean": "2교시 29번 — 콘택트렌즈를 끼고 잠들었다. 일어난 뒤 안구 통증. 검사상 결막파손. 앞방농성변화 있다. 치료로 맞는것은?",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['2', '29'] extra=[]"
+}

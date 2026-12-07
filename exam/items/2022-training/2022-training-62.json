@@ -1,0 +1,48 @@
+{
+ "src_page": 70,
+ "qnum": "62",
+ "stem": "35세 여자가 4일 전부터 발에 <사진>과 같은 병변이 생겨서 왔다. 3주 전부터 발열, 오한과 근육통이 있다. 신체검사에서 심잡음이 청진되었다. 원인균은?",
+ "options": [
+  "Enterococci",
+  "Candida spp.",
+  "Diphtheroids",
+  "Haemophilus spp.",
+  "Staphylococci"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "[순환기내과]\n감염 심내막염 infective endocarditis\n- sx. : 발열 + 심장 증상\n- Prosthetic valve endocarditis (PVE) - S. epidermidis (수술 후 2개월 이내), Coagulase\nnegative Staphylococci (2-12개월), Streptococci (1년 이후)\n- 지역사회 m/c : 사슬알균\n- dx. : 혈액배양, 심초음파** - TTE (TEE 는 TTE negative 더라도 의심일 경우)\nEKG - upward concavity (U), V2-6 ST elevation\n- tx. : 항생제 - 호전 없거나 심부전, 합병증 있으면 수술\n=> 열, 심잡음, 발가락 Osler's node, 발바닥 Janeway lesion -> 심내막염 / 지역사회 사슬알균 m/c",
+ "explanation_source": "원문",
+ "images_hint": [
+  "발에 <사진>과 같은 병변"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-62",
+ "answer_raw": "5",
+ "stem_raw": "35세 여자가 4일 전부터 발에 <사진>과 같은 병변이 생겨서 왔다. 3주 전부터 발열, 오한과 근육통이 있다. 신체검사에서 심잡음이 청진되었다. 원인균은?",
+ "stem_clean": "35세 여자가 4일 전부터 발에 <사진>과 같은 병변이 생겨 내원하였다. 3주 전부터 발열, 오한과 근육통이 있다. 신체검사에서 심잡음이 청진되었다. 원인균은?",
+ "options_raw": [
+  "Enterococci",
+  "Candida spp.",
+  "Diphtheroids",
+  "Haemophilus spp.",
+  "Staphylococci"
+ ],
+ "options_clean": [
+  "Enterococci",
+  "Candida spp.",
+  "Diphtheroids",
+  "Haemophilus spp.",
+  "Staphylococci"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2022-training/p0070-page.webp"
+ ]
+}

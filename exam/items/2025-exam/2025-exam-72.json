@@ -1,0 +1,42 @@
+{
+ "src_page": 36,
+ "qnum": "72",
+ "stem": "62세 남자가 12시간 전부터 시작된 등으로 방사되는 명치통과 구토로 내원하였다. 1주 전부터 기름진 음식을 먹으면 우상복부 불편감이 있었고, 공막이 노랗다.\nV/S : 38.6℃, HR 118/min, BP 92/58 mmHg, RR 22/min\nP/Ex : 상복부 압통, 우상복부 압통, 경미한 반발 압통\n혈액검사 : Lipase 1,800 / WBC 16,500 / AST 280 / ALT 310 / ALP 420 / GGT 680 / Total bilirubin 5.6 mg/dL (Direct 4.3 mg/dL)\n가장 적절한 처치는?",
+ "options": [
+  "금식 및 수액치료",
+  "응급 ERCP",
+  "응급 복강경 담낭절제술",
+  "체외충격파 쇄석술",
+  "MRCP로 추가 평가 후 치료 결정"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-72",
+ "stem_raw": "62세 남자가 12시간 전부터 시작된 등으로 방사되는 명치통과 구토로 내원하였다. 1주 전부터 기름진 음식을 먹으면 우상복부 불편감이 있었고, 공막이 노랗다.\nV/S : 38.6℃, HR 118/min, BP 92/58 mmHg, RR 22/min\nP/Ex : 상복부 압통, 우상복부 압통, 경미한 반발 압통\n혈액검사 : Lipase 1,800 / WBC 16,500 / AST 280 / ALT 310 / ALP 420 / GGT 680 / Total bilirubin 5.6 mg/dL (Direct 4.3 mg/dL)\n가장 적절한 처치는?",
+ "stem_clean": "62세 남자가 12시간 전부터 시작된 등으로 방사되는 명치통과 구토로 내원하였다. 1주 전부터 기름진 음식을 먹으면 우상복부 불편감이 있었고, 공막이 노랗다.\nV/S : 38.6℃, HR 118/min, BP 92/58 mmHg, RR 22/min\nP/Ex : 상복부 압통, 우상복부 압통, 경미한 반발 압통\n혈액검사 : Lipase 1,800 / WBC 16,500 / AST 280 / ALT 310 / ALP 420 / GGT 680 / Total bilirubin 5.6 mg/dL (Direct 4.3 mg/dL)\n가장 적절한 처치는?",
+ "options_raw": [
+  "금식 및 수액치료",
+  "응급 ERCP",
+  "응급 복강경 담낭절제술",
+  "체외충격파 쇄석술",
+  "MRCP로 추가 평가 후 치료 결정"
+ ],
+ "options_clean": [
+  "금식 및 수액치료",
+  "응급 ERCP",
+  "응급 복강경 담낭절제술",
+  "체외충격파 쇄석술",
+  "MRCP로 추가 평가 후 치료 결정"
+ ],
+ "rewrite": "ok"
+}

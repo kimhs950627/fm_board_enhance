@@ -1,0 +1,25 @@
+{
+ "src_page": 6,
+ "qnum": "134",
+ "stem": "가족의 기능을 이해하고 스트레스에 가족이 어떻게 반응하는지 아는 단계",
+ "options": [],
+ "answer": "3",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-134",
+ "answer_raw": "3단계, 함께 느끼고 지지해주는 단계",
+ "stem_raw": "가족의 기능을 이해하고 스트레스에 가족이 어떻게 반응하는지 아는 단계",
+ "stem_clean": "가족의 기능을 이해하고 스트레스에 가족이 어떻게 반응하는지 아는 단계",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

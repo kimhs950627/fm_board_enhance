@@ -1,0 +1,33 @@
+{
+ "src_page": 11,
+ "qnum": "47",
+ "stem": "정신병원 수감 자 수두로 acyclovir 투여 후 폐렴 치료",
+ "options": [
+  "cepha +AG",
+  "meropenem + quinolone"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-47",
+ "stem_raw": "정신병원 수감 자 수두로 acyclovir 투여 후 폐렴 치료",
+ "stem_clean": "정신병원에 수감된 환자가 수두로 acyclovir 투여 후 폐렴이 발생하였다.",
+ "options_raw": [
+  "cepha +AG",
+  "meropenem + quinolone"
+ ],
+ "options_clean": [
+  "cepha + AG",
+  "meropenem + quinolone"
+ ],
+ "rewrite": "ok"
+}

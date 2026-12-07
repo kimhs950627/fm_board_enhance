@@ -1,0 +1,24 @@
+{
+ "src_page": 18,
+ "qnum": "63",
+ "stem": "금연대개 당장이라도 준비기",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-63",
+ "stem_raw": "금연대개 당장이라도 준비기",
+ "stem_clean": "금연을 결심한 환자가 당장이라도 준비할 수 있는 것은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,24 @@
+{
+ "src_page": 90,
+ "qnum": null,
+ "stem": "지병많은 사람 천식 테오필린 농도 감시 필요한 문제",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h0fd860f9",
+ "stem_raw": "지병많은 사람 천식 테오필린 농도 감시 필요한 문제",
+ "stem_clean": "지병이 많은 사람에서 천식 치료제인 테오필린의 혈중 농도 감시가 필요한 이유는 무엇인가?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

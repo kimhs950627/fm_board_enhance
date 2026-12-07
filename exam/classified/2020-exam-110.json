@@ -1,0 +1,9 @@
+{
+ "id": "2020-exam-110",
+ "division": "정형외과",
+ "topic": "척추",
+ "subtopic": "척추측만증",
+ "confidence": 0.75,
+ "reason": "Cobb angle 18도 측정은 척추측만증 평가",
+ "reclassified": true
+}

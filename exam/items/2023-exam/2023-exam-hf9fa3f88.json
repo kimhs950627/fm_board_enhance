@@ -1,0 +1,25 @@
+{
+ "src_page": 20,
+ "qnum": null,
+ "stem": "어떤 검사를 받았는데 검사상 양성으로 나왔을때 진짜 병 있을 확률?",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_options",
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-hf9fa3f88",
+ "stem_raw": "어떤 검사를 받았는데 검사상 양성으로 나왔을때 진짜 병 있을 확률?",
+ "stem_clean": "어떤 검사를 받았는데 검사상 양성으로 나왔을 때 실제로 질병이 있을 확률은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

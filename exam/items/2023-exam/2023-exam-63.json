@@ -1,0 +1,42 @@
+{
+ "src_page": 10,
+ "qnum": "63",
+ "stem": "20세 여자가 두통으로 왔다. 두통은 생리 직전 자주 발생하고 한 쪽 머리에 박동성으로 발생하였다. 아세트아미노펜을 복용해도 호전이 없었다. 예방적으로 사용할 수 있는 약은?",
+ "options": [
+  "lithium",
+  "phenytoin",
+  "propranolol",
+  "phenytoin",
+  "carbamazepine"
+ ],
+ "answer": "3",
+ "answer_source": "답",
+ "explanation": "생리 직전 자주 발생, 한 쪽 머리에 박동성 -> 편두통 가능성. 편두통 예방 약물은 1427쪽 표3에 나와 있습니다. (b-blocker/ valproic acid, topiramate/ amitriptyline, venlafaxine)",
+ "explanation_source": "가정의학 개정5판 교과서 1425-1427쪽",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-63",
+ "answer_raw": "3",
+ "images": [],
+ "stem_raw": "20세 여자가 두통으로 왔다. 두통은 생리 직전 자주 발생하고 한 쪽 머리에 박동성으로 발생하였다. 아세트아미노펜을 복용해도 호전이 없었다. 예방적으로 사용할 수 있는 약은?",
+ "stem_clean": "20세 여자가 두통으로 왔다. 두통은 생리 직전 자주 발생하고 한쪽 머리에 박동성으로 발생하였다. 아세트아미노펜을 복용해도 호전이 없었다. 예방적으로 사용할 수 있는 약은?",
+ "options_raw": [
+  "lithium",
+  "phenytoin",
+  "propranolol",
+  "phenytoin",
+  "carbamazepine"
+ ],
+ "options_clean": [
+  "lithium",
+  "phenytoin",
+  "propranolol",
+  "phenytoin",
+  "carbamazepine"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,41 @@
+{
+ "src_page": 57,
+ "qnum": null,
+ "stem": "55세 여자가 오른쪽 어깨가 아파서 왔다. 통증은 수개월 전부터 시작되었고, 밤에 더 심하다. 통증이 시작되기 3개월 전 신근경색으로 시술을 받았으며, 최근까지 운동을 못하고 있다. 어깨를 다친 적은 없는데, 어깨 관절의 능동과 수동 운동 범위 제한이 있다. 진단은?",
+ "options": [
+  "calcific tendinitis",
+  "bicipital tendinitis",
+  "adhesive capsulitis",
+  "subacromial bursitis",
+  "impingement syndrome"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h63dbaa8c",
+ "images": [],
+ "stem_raw": "55세 여자가 오른쪽 어깨가 아파서 왔다. 통증은 수개월 전부터 시작되었고, 밤에 더 심하다. 통증이 시작되기 3개월 전 신근경색으로 시술을 받았으며, 최근까지 운동을 못하고 있다. 어깨를 다친 적은 없는데, 어깨 관절의 능동과 수동 운동 범위 제한이 있다. 진단은?",
+ "stem_clean": "55세 여자가 오른쪽 어깨 통증을 주소로 내원하였다. 통증은 수개월 전부터 시작되었고 밤에 더 심하다. 통증이 시작되기 3개월 전 신근경색으로 시술을 받았으며, 최근까지 운동을 못하고 있다. 어깨를 다친 적은 없는데, 어깨 관절의 능동 및 수동 운동 범위 제한이 있다. 진단은?",
+ "options_raw": [
+  "calcific tendinitis",
+  "bicipital tendinitis",
+  "adhesive capsulitis",
+  "subacromial bursitis",
+  "impingement syndrome"
+ ],
+ "options_clean": [
+  "calcific tendinitis",
+  "bicipital tendinitis",
+  "adhesive capsulitis",
+  "subacromial bursitis",
+  "impingement syndrome"
+ ],
+ "rewrite": "ok"
+}

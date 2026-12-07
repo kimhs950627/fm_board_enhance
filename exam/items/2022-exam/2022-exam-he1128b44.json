@@ -1,0 +1,34 @@
+{
+ "src_page": 50,
+ "qnum": null,
+ "stem": "영화보다가도 실신",
+ "options": [
+  "기립경",
+  "24시간 심전도"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "fragment",
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-he1128b44",
+ "stem_raw": "영화보다가도 실신",
+ "stem_clean": "영화를 보다가도 실신하는 경우, 다음 중 고려해야 할 검사는 무엇인가?",
+ "options_raw": [
+  "기립경",
+  "24시간 심전도"
+ ],
+ "options_clean": [
+  "기립경 검사",
+  "24시간 심전도 검사"
+ ],
+ "rewrite": "ok"
+}

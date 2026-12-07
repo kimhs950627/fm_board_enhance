@@ -1,0 +1,36 @@
+{
+ "src_page": 27,
+ "qnum": "94",
+ "stem": "1교시 94번(99번인가..?) 30대 여자환자 변을 볼때 피가 묻어나서 내원. 통증은 없다. 대장내시경 주어짐. 굳이.. 찾아오자면 이런느낌인데 ㅠㅠ 잘모르겠습니다.",
+ "options": [
+  "치핵",
+  "치루",
+  "치열",
+  "항문주위농양",
+  "항문탈출"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-94",
+ "images": [
+  "exam/images/2022-exam/p0027-1.webp"
+ ],
+ "stem_clean": "1교시 94번(99번인가..?) 30대 여자환자 변을 볼때 피가 묻어나서 내원. 통증은 없다. 대장내시경 주어짐. 굳이.. 찾아오자면 이런느낌인데 ㅠㅠ 잘모르겠습니다.",
+ "options_clean": [
+  "치핵",
+  "치루",
+  "치열",
+  "항문주위농양",
+  "항문탈출"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1', '94', '99'] extra=[]"
+}

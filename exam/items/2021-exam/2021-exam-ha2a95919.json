@@ -1,0 +1,35 @@
+{
+ "src_page": 31,
+ "qnum": null,
+ "stem": "50대 여전대 갑자기 머리랑 눈이 아프고 시력이 급강하해서 왔는데 안압 측정했더니 27/25쯤 나왔던 문제 동공도 확장되 있엇고",
+ "options": [
+  "Cyclosporine",
+  "Fluorometholone",
+  "pilocarpine"
+ ],
+ "answer": "pilocarpine",
+ "answer_source": "원문",
+ "explanation": "급성 폐쇄각 녹내장 치료",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-ha2a95919",
+ "answer_raw": "pilocarpine",
+ "stem_raw": "50대 여전대 갑자기 머리랑 눈이 아프고 시력이 급강하해서 왔는데 안압 측정했더니 27/25쯤 나왔던 문제 동공도 확장되 있엇고",
+ "stem_clean": "50대 여성이 갑자기 머리와 눈이 아프고 시력이 급격히 저하되어 내원하였는데, 안압을 측정하였더니 27/25 정도였고 동공도 확장되어 있었다.",
+ "options_raw": [
+  "Cyclosporine",
+  "Fluorometholone",
+  "pilocarpine"
+ ],
+ "options_clean": [
+  "Cyclosporine",
+  "Fluorometholone",
+  "pilocarpine"
+ ],
+ "rewrite": "ok"
+}

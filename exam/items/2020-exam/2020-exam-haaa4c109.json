@@ -1,0 +1,24 @@
+{
+ "src_page": 20,
+ "qnum": null,
+ "stem": "12시간 된 왼쪽 큰 뇌경색-혈압유지?",
+ "options": [],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-haaa4c109",
+ "stem_raw": "12시간 된 왼쪽 큰 뇌경색-혈압유지?",
+ "stem_clean": "12시간 경과한 왼쪽 큰 뇌경색에서 혈압 유지는 어떻게 하는가?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

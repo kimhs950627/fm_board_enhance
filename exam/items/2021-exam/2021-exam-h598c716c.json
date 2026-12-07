@@ -1,0 +1,37 @@
+{
+ "src_page": 32,
+ "qnum": null,
+ "stem": "26세 간호사 1개월전? TST 음성이었음\n결핵 환자 접촉한 뒤 다시 시행한 TST 양성 나옴 cxr은 정상이고 증상 없음",
+ "options": [
+  "6개월 isoniazide",
+  "3개월 rifampin",
+  "3개월 isoniazid, rifampin"
+ ],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "incomplete_options"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h598c716c",
+ "answer_raw": "2",
+ "stem_raw": "26세 간호사 1개월전? TST 음성이었음\n결핵 환자 접촉한 뒤 다시 시행한 TST 양성 나옴 cxr은 정상이고 증상 없음",
+ "stem_clean": "26세 간호사가 1개월 전 TST 음성이었으나 결핵 환자와 접촉한 뒤 다시 시행한 TST에서 양성이 나왔다. 흉부 X선은 정상이고 증상은 없다.",
+ "options_raw": [
+  "6개월 isoniazide",
+  "3개월 rifampin",
+  "3개월 isoniazid, rifampin"
+ ],
+ "options_clean": [
+  "6개월 isoniazide",
+  "3개월 rifampin",
+  "3개월 isoniazid, rifampin"
+ ],
+ "rewrite": "ok"
+}

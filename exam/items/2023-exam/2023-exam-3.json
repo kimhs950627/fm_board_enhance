@@ -1,0 +1,46 @@
+{
+ "src_page": 21,
+ "qnum": "3",
+ "stem": "27세 여자가 직장 건강 검진에서 tuberculin skin test 18mm 나옴 작년 검진에서는 tuberculin skin test 5mm 나옴 이 여자는 호흡기내과에서 근무하는 간호사이고, 호흡기 증상 없었음 V/S 120/80-?-16-36.5℃ X-ray 사진 첨부 조치는?",
+ "options": [
+  "경과관찰(확실하지 않음)",
+  "isoniazid 치료",
+  "3개월 후 chest X-ray",
+  "3개월 후 tuberculin skin test",
+  "isoniazid, rifampin, ethambutol, pyrazinamide 치료"
+ ],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": "결핵 진료지침 4판의 LTBI 치료는 1) 이소니아지드 단독요법 2) 리팜핀 단독요법 3) 이소니아지드/리팜핀 병합 요법 4) 12회 간헐적 이소니아지드/리파펜틴 병합 요법 이 중 문제의 보기와 일치하는 것은 isoniazid 치료입니다.",
+ "explanation_source": "결핵 진료지침 4판",
+ "images_hint": [
+  "X-ray 사진 첨부"
+ ],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-3",
+ "answer_raw": "2",
+ "stem_raw": "27세 여자가 직장 건강 검진에서 tuberculin skin test 18mm 나옴 작년 검진에서는 tuberculin skin test 5mm 나옴 이 여자는 호흡기내과에서 근무하는 간호사이고, 호흡기 증상 없었음 V/S 120/80-?-16-36.5℃ X-ray 사진 첨부 조치는?",
+ "stem_clean": "27세 여자가 직장 건강 검진에서 tuberculin skin test 18mm가 나왔고, 작년 검진에서는 tuberculin skin test 5mm가 나왔다. 이 여자는 호흡기내과에서 근무하는 간호사이며, 호흡기 증상은 없었다. V/S 120/80-?-16-36.5℃, X-ray 사진 첨부. 조치는?",
+ "options_raw": [
+  "경과관찰(확실하지 않음)",
+  "isoniazid 치료",
+  "3개월 후 chest X-ray",
+  "3개월 후 tuberculin skin test",
+  "isoniazid, rifampin, ethambutol, pyrazinamide 치료"
+ ],
+ "options_clean": [
+  "경과관찰(확실하지 않음)",
+  "isoniazid 치료",
+  "3개월 후 chest X-ray",
+  "3개월 후 tuberculin skin test",
+  "isoniazid, rifampin, ethambutol, pyrazinamide 치료"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam/p0021-page.webp"
+ ]
+}

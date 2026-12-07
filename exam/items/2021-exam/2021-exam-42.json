@@ -1,0 +1,39 @@
+{
+ "src_page": 55,
+ "qnum": "42",
+ "stem": "67에 40갑년 환자 고혈압 당뇨 고지혈증 치료 중임 특변한 증상은 없지만 CXR 과 chest CT 보여준 뒤 위에 W/U을 묻는 문제 였습니다 CT에서 nodule이 오른쪽 뒤쪽 pheripheral 부위에 결절이 있는 영상",
+ "options": [
+  "경피세침흡인조직검사?)",
+  "기관지내시경적생검",
+  "초음파유도하기관지내경생검",
+  "EBUS"
+ ],
+ "answer": "경피세침흡인조직검사",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "CT에서 nodule이 오른쪽 뒤쪽 pheripheral 부위에 결절이 있는 영상"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-42",
+ "answer_raw": "경피세침흡인조직검사",
+ "stem_clean": "67에 40갑년 환자 고혈압 당뇨 고지혈증 치료 중임 특변한 증상은 없지만 CXR 과 chest CT 보여준 뒤 위에 W/U을 묻는 문제 였습니다 CT에서 nodule이 오른쪽 뒤쪽 pheripheral 부위에 결절이 있는 영상",
+ "options_clean": [
+  "경피세침흡인조직검사?)",
+  "기관지내시경적생검",
+  "초음파유도하기관지내경생검",
+  "EBUS"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['cxr', 'pheripheral'] extra=[]",
+ "images": [
+  "exam/images/2021-exam/p0055-page.webp"
+ ]
+}

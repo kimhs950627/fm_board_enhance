@@ -1,0 +1,30 @@
+{
+ "src_page": 14,
+ "qnum": null,
+ "stem": "fT4 1.14 ng/dL (참고치, 0.8-1.7)",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "말초혈액 도말 사진, 다수의 적혈구와 소수의 거대혈소판 및 백혈구가 관찰됨"
+ ],
+ "flags": [
+  "options_incomplete",
+  "split"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-h7f09541e",
+ "images": [
+  "exam/images/2025-training-2/p0014-page.webp"
+ ],
+ "stem_raw": "fT4 1.14 ng/dL (참고치, 0.8-1.7)",
+ "stem_clean": "fT4 1.14 ng/dL (참고치, 0.8-1.7)",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

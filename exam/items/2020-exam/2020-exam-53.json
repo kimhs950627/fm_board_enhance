@@ -1,0 +1,45 @@
+{
+ "src_page": 13,
+ "qnum": "53",
+ "stem": "54세 남자환자 1개월전부터 시작된 두근거림으로 내원함. 10년전부터 고혈압, 당뇨, 만성폐쇄성폐질환으로 치료중이다. (EKG상 A. fib) 치료는?",
+ "options": [
+  "Aspirin",
+  "Warfarin",
+  "Adenosin",
+  "Propranolol",
+  "DC cardioversion"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "EKG상 A. fib"
+ ],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-53",
+ "stem_raw": "54세 남자환자 1개월전부터 시작된 두근거림으로 내원함. 10년전부터 고혈압, 당뇨, 만성폐쇄성폐질환으로 치료중이다. (EKG상 A. fib) 치료는?",
+ "stem_clean": "54세 남자 환자가 1개월 전부터 시작된 두근거림으로 내원하였다. 10년 전부터 고혈압, 당뇨, 만성폐쇄성폐질환으로 치료 중이다. (EKG상 A. fib) 치료는?",
+ "options_raw": [
+  "Aspirin",
+  "Warfarin",
+  "Adenosin",
+  "Propranolol",
+  "DC cardioversion"
+ ],
+ "options_clean": [
+  "Aspirin",
+  "Warfarin",
+  "Adenosin",
+  "Propranolol",
+  "DC cardioversion"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2020-exam/p0013-page.webp"
+ ]
+}

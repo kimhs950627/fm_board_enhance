@@ -1,0 +1,46 @@
+{
+ "src_page": 67,
+ "qnum": "57",
+ "stem": "34세 여자가 양 손가락이 저린다고 왔다. 겨울에 찬 공기에 노출되면 손끝이 창백해지며 감각이 무디어진다고 하고, 증상은 1시간 정도 지속된다. 치료제는?",
+ "options": [
+  "Sildenafil",
+  "Clopidogrel",
+  "Rivaroxaban",
+  "Nifedipine SR",
+  "Ginkgo biloba extract"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "레이노 증후군(Raynaud's phenomenon) : 추위, 스트레스에 의해 말초혈관이 수축, 혈액 순환 장애\n'창백>청색>홍반'\n전신경화증(Systemic sclerosis) : 결합조직이 축적되어 피부가 딱딱, 두꺼워짐\n레이노 있음, 경화는 항상 손가락, 손부터 시작, 폐/신장 질환\n진단: anti-topoisomerase\n치료 : 레이노 현상 치료 - 따뜻, CCB (Nifedipine, Amlodipine, Diltiazem), ARB\ncf. Ginkgo biloba extract : 은행잎 추출물 - '기억력 개선'과 '혈행 개선' 두 가지에 도움을 줄 수 있음을 인정받았다.",
+ "explanation_source": "류마티스내과",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-57",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2020-training/p0067-1.webp"
+ ],
+ "stem_raw": "34세 여자가 양 손가락이 저린다고 왔다. 겨울에 찬 공기에 노출되면 손끝이 창백해지며 감각이 무디어진다고 하고, 증상은 1시간 정도 지속된다. 치료제는?",
+ "stem_clean": "34세 여자가 양 손가락이 저린다고 왔다. 겨울에 찬 공기에 노출되면 손끝이 창백해지며 감각이 무디어진다고 하고, 증상은 1시간 정도 지속된다. 치료제는?",
+ "options_raw": [
+  "Sildenafil",
+  "Clopidogrel",
+  "Rivaroxaban",
+  "Nifedipine SR",
+  "Ginkgo biloba extract"
+ ],
+ "options_clean": [
+  "Sildenafil",
+  "Clopidogrel",
+  "Rivaroxaban",
+  "Nifedipine SR",
+  "Ginkgo biloba extract"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,24 @@
+{
+ "src_page": 13,
+ "qnum": "60",
+ "stem": "정신과 134페이지 1번 2016족보 문제와 동일합니다.",
+ "options": [],
+ "answer": "가성치매",
+ "answer_source": "원문",
+ "explanation": "화초키우기, 면담시 눈물, MMSE 24동일하였고 가성치매 답으로 하였습니다.",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-60",
+ "answer_raw": "가성치매",
+ "stem_clean": "정신과 134페이지 1번 2016족보 문제와 동일합니다.",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "empty"
+}

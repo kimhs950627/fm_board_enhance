@@ -1,0 +1,25 @@
+{
+ "src_page": 91,
+ "qnum": null,
+ "stem": "루푸스 증상 주고 적절한 선별검사는?",
+ "options": [],
+ "answer": "ANA",
+ "answer_source": "전공의 카페",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-hd860e949",
+ "answer_raw": "ANA",
+ "stem_raw": "루푸스 증상 주고 적절한 선별검사는?",
+ "stem_clean": "루푸스 증상이 있는 환자에서 적절한 선별검사는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

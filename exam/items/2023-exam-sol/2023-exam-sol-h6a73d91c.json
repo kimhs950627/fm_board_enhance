@@ -1,0 +1,40 @@
+{
+ "src_page": 80,
+ "qnum": null,
+ "stem": "임산부 재발하는 APN, 지속적으로 쓸수 있는 예방적 항생제는?",
+ "options": [
+  "sulfonamide",
+  "levofloxacin",
+  "cephalexin",
+  "clindamycin",
+  "metronidazole"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h6a73d91c",
+ "stem_raw": "임산부 재발하는 APN, 지속적으로 쓸수 있는 예방적 항생제는?",
+ "stem_clean": "임산부에서 재발하는 급성 신우신염(APN)에 지속적으로 사용할 수 있는 예방적 항생제는?",
+ "options_raw": [
+  "sulfonamide",
+  "levofloxacin",
+  "cephalexin",
+  "clindamycin",
+  "metronidazole"
+ ],
+ "options_clean": [
+  "sulfonamide",
+  "levofloxacin",
+  "cephalexin",
+  "clindamycin",
+  "metronidazole"
+ ],
+ "rewrite": "ok"
+}

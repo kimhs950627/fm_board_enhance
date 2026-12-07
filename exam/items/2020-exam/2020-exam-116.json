@@ -1,0 +1,26 @@
+{
+ "src_page": 9,
+ "qnum": "116",
+ "stem": "?세 소아 최근 상기도 감염력 있고 몸에 멍이 많이 들어서 왔다. Hb 정상, PLT 48000일 때 알맞은 처치는?",
+ "options": [],
+ "answer": "경과관찰",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_options",
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-116",
+ "answer_raw": "경과관찰",
+ "stem_raw": "?세 소아 최근 상기도 감염력 있고 몸에 멍이 많이 들어서 왔다. Hb 정상, PLT 48000일 때 알맞은 처치는?",
+ "stem_clean": "세 소아가 최근 상기도 감염력이 있고 몸에 멍이 많이 들어서 왔다. Hb 정상, PLT 48000일 때 알맞은 처치는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

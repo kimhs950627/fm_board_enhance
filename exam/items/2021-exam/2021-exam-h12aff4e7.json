@@ -1,0 +1,37 @@
+{
+ "src_page": 10,
+ "qnum": null,
+ "stem": "76세 남자가 위내시경 소견으로 내원하였다. (음주력, 약 복용력, 위내시경 사진 제시) 음주력 : 5주에 막걸리 2병 <- 숫자는 정확한데 주, 병은 어림돗합니다. 약 복용력 : 고혈압 약 복용 중 <- 정확한 약 이름이나 복용량은 제시하지 않았던 걸로 기억합니다. 위내시경 사진 : 3권 소화기 12, 13p에 나온 식도칸다다증 사진과 좀 다른 모양이지만 구글 등 검색해서 나오는 식도칸다다증 사진들 중 일부와 유사했습니다. 치료는?",
+ "options": [
+  "acyclovir",
+  "fluconazole"
+ ],
+ "answer": "fluconazole",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "위내시경 사진"
+ ],
+ "flags": [
+  "incomplete_options",
+  "options_incomplete",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h12aff4e7",
+ "answer_raw": "fluconazole",
+ "stem_clean": "76세 남자가 위내시경 소견으로 내원하였다. (음주력, 약 복용력, 위내시경 사진 제시) 음주력 : 5주에 막걸리 2병 <- 숫자는 정확한데 주, 병은 어림돗합니다. 약 복용력 : 고혈압 약 복용 중 <- 정확한 약 이름이나 복용량은 제시하지 않았던 걸로 기억합니다. 위내시경 사진 : 3권 소화기 12, 13p에 나온 식도칸다다증 사진과 좀 다른 모양이지만 구글 등 검색해서 나오는 식도칸다다증 사진들 중 일부와 유사했습니다. 치료는?",
+ "options_clean": [
+  "acyclovir",
+  "fluconazole"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['12', '13', '3'] extra=[]",
+ "images": [
+  "exam/images/2021-exam/p0010-page.webp"
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "id": "2020-training-109",
+ "division": "피부과",
+ "topic": "홍반 및 두드러기",
+ "subtopic": "다형홍반 (Erythema multiforme)",
+ "confidence": 0.85,
+ "reason": "동심원 홍반, 표적병변 = 다형홍반, 관련질환 감별",
+ "reclassified": true
+}

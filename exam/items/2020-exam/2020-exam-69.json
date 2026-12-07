@@ -1,0 +1,40 @@
+{
+ "src_page": 14,
+ "qnum": "69",
+ "stem": "55세 남성의 폐기능검사 걸과이다. 진단은? FEV1/FVC (60%) FVC (3.2리터 88%) FEV1 (1.56리터 61%)",
+ "options": [
+  "진폐증",
+  "사코이드증",
+  "간질성폐질환",
+  "COPD",
+  "섬유증?"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-69",
+ "stem_raw": "55세 남성의 폐기능검사 걸과이다. 진단은? FEV1/FVC (60%) FVC (3.2리터 88%) FEV1 (1.56리터 61%)",
+ "stem_clean": "55세 남성의 폐기능검사 결과이다. 진단은? FEV1/FVC 60%, FVC 3.2리터(88%), FEV1 1.56리터(61%)",
+ "options_raw": [
+  "진폐증",
+  "사코이드증",
+  "간질성폐질환",
+  "COPD",
+  "섬유증?"
+ ],
+ "options_clean": [
+  "진폐증",
+  "사코이드증",
+  "간질성폐질환",
+  "COPD",
+  "섬유증"
+ ],
+ "rewrite": "ok"
+}

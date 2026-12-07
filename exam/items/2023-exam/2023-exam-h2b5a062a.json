@@ -1,0 +1,36 @@
+{
+ "src_page": 40,
+ "qnum": null,
+ "stem": "중년 남환 입원치료 중에 발생한 등에 병변(테두리가 빨갛고 가운데는 하얀) 가렵다",
+ "options": [
+  "몸백선증",
+  "다형홍반"
+ ],
+ "answer": "몸백선증",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "번호미상",
+  "번호추정"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h2b5a062a",
+ "answer_raw": "몸백선증",
+ "stem_raw": "중년 남환 입원치료 중에 발생한 등에 병변(테두리가 빨갛고 가운데는 하얀) 가렵다",
+ "stem_clean": "중년 남자 환자가 입원 치료 중 등에 테두리가 빨갛고 가운데가 하얀 병변이 발생하여 가렵다.",
+ "options_raw": [
+  "몸백선증",
+  "다형홍반"
+ ],
+ "options_clean": [
+  "몸백선증",
+  "다형홍반"
+ ],
+ "rewrite": "ok"
+}

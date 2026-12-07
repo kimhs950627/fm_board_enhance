@@ -1,0 +1,32 @@
+{
+ "src_page": 43,
+ "qnum": null,
+ "stem": "전신이 다 아프고 기력이 없는 할머니 x-ray skull 사진, 골반 사진 a/g ratio 역전된거 해야 할 검사는?",
+ "options": [
+  "소변 단백질전기영동"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "x-ray skull 사진, 골반 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-hd433ea01",
+ "stem_clean": "전신이 다 아프고 기력이 없는 할머니 x-ray skull 사진, 골반 사진 a/g ratio 역전된거 해야 할 검사는?",
+ "options_clean": [
+  "소변 단백질전기영동"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['x-ray'] extra=[]",
+ "images": [
+  "exam/images/2023-exam/p0043-page.webp"
+ ]
+}

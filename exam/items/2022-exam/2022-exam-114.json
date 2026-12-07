@@ -1,0 +1,25 @@
+{
+ "src_page": 5,
+ "qnum": "114",
+ "stem": "난소암 환자 흉수 빼줘도 몇 시간 뒤에 다시 차는 문제",
+ "options": [],
+ "answer": "재팽창성 폐부종",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-114",
+ "answer_raw": "재팽창성 폐부종",
+ "stem_raw": "난소암 환자 흉수 빼줘도 몇 시간 뒤에 다시 차는 문제",
+ "stem_clean": "난소암 환자에서 흉수를 배액해도 몇 시간 뒤에 다시 차는 문제는 무엇인가?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

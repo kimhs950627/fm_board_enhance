@@ -1,0 +1,25 @@
+{
+ "src_page": 47,
+ "qnum": "136",
+ "stem": "재발성 다발성 궤양 : gastrin 측정",
+ "options": [],
+ "answer": "gastrin 측정",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-136",
+ "answer_raw": "gastrin 측정",
+ "stem_raw": "재발성 다발성 궤양 : gastrin 측정",
+ "stem_clean": "재발성 다발성 궤양: gastrin 측정",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

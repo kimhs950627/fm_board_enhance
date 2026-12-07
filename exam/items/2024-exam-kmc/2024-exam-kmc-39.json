@@ -1,0 +1,34 @@
+{
+ "src_page": 40,
+ "qnum": "39",
+ "stem": "3일간의 구토로 내원. 누웠을 때BP 110/80, 일어섰을 때BP 90/60. lab 상metabolic alkalosis, AKI, Na 127, K 3.1, Urine Na 10?, Urine K 15? 소견. 해야 할 처치는?",
+ "options": [
+  "0.45% saline",
+  "0.9% saline",
+  "3% saline",
+  "KCl",
+  "5dw with KCl"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1) 가답안 By KMC : 2\n2) 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3) 해설 By KMC : 4,5번은 제가 만든선지입니다\nPreRenal AKI with Metabolic Alkalosis d/t Nausea 정도로봅힙니다.\n3일간 구토를 합니다. 위산(HCl)이 일부 제거되고 이는 Metabolic Alkalosis를 유발할 수 있겠습니다\n다\n기립성 저혈압은 체액량 감소(당연히 구토때문) 때문에 일어났다고 봐야겠습니다.\nHypo Na는 3일내내 구토를 하니까 전체체액량이 실제로 감소했을테고 저혈량때문에 ADH분비가\n일어나니 물만 재흡수되어 Hypotonic HypoNatremia를 유발했겠습니다.\nHypoK의 경우, 저혈량때 신장에서 RAAS가 활성화되었을테고 알도스테론증가하여 신장원위세뇨관\n에서 Na재흡수/ K 배출이 일어났을테고 이로인해서 생기는 K의 소실과 구토과정에서 HCl을 일으\n니 이온평형과정에서 H가 나가면서 대신에 K가들어갑니다. 따라서 K소실은 복합적으로 일어났을\n테고 Urin Na 10 (20보다작죠? Urin Osm도 꽤다면 500이상일겁니다) 또한 Hypovolemic 한 상\n황에서 나타난 PreRenal AKI로 봐야겠습니다.\n\n따라서 치료는 우선적으로는 저혈량을 교정하기위한 등장성 0.9NS 이후 저칼륨교정을위한 KCl 투\n여가 차례로 이루어져야겠습니다.\n\n4] 오답선지 해설 By KMC :\n1) 0.45% saline : 저혈량, 알칼리에서는 나트륨 충분히 줘야합니다.\n2) 0.9% saline : KCl이 누락되었있간헌데요 우선적으로는 혈량교정하는게 맞습니다 4번보기가 KCl\nwith Saline이면 4번이 답일듯합니다.\n3) 3% saline : 중증 <120 or 혼수등 이 있으면 급성교정하나 현재는 127 이므로 0.9ns 입니다\n4) KCl : KCl 교정도 중요하텐데 혈량교정이 먼저입니다. 다만 KCl with Saline 이면 4번이 답입니다\n5) 5dw with KCl : 단순포도당은 체액량확보에 비효율적입니다. 특히 탈수상태는 저혈량상태를 교\n정해야해서 등장성용액을줘야해요\n\n5) 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6) 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-39",
+ "answer_raw": "2",
+ "stem_clean": "3일간의 구토로 내원. 누웠을 때BP 110/80, 일어섰을 때BP 90/60. lab 상metabolic alkalosis, AKI, Na 127, K 3.1, Urine Na 10?, Urine K 15? 소견. 해야 할 처치는?",
+ "options_clean": [
+  "0.45% saline",
+  "0.9% saline",
+  "3% saline",
+  "KCl",
+  "5dw with KCl"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['60.', 'aki', 'alkalosis', 'lab', 'urine'] extra=['60', 'mmhg']"
+}

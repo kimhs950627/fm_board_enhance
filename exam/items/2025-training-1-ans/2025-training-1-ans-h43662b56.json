@@ -1,0 +1,36 @@
+{
+ "src_page": 27,
+ "qnum": null,
+ "stem": "75세 남자가 3일 전부터 하루 10차례 정도 설사가 있고, 소변이 나오지 않는다며 왔다. 혈압 90/60 mmHg, 맥박 120회/분, 호흡 24회/분, 체온 36.8°C이다. 도뇨관 삽입을 하였을 때 저항이 없이 잘 들어갔고, 방광 내 소변은 없다. 혈액검사 결과는 다음과 같다. 적절한 수액은?\n\nHb 12.6 g/dL, BUN/Cr 83/4.2 mg/dL,\nNa⁺/K⁺/Cl⁻ 136/3.8/98 mEq/L,\nCa/P 9.3/4.0 mg/dL",
+ "options": [
+  "0.9% 식염수",
+  "5% 포도당",
+  "25% 알부민",
+  "하트만용액",
+  "링거젖산용액"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-h43662b56",
+ "images": [
+  "exam/images/2025-training-1-ans/p0027-page.webp"
+ ],
+ "stem_clean": "75세 남자가 3일 전부터 하루 10차례 정도 설사가 있고, 소변이 나오지 않는다며 왔다. 혈압 90/60 mmHg, 맥박 120회/분, 호흡 24회/분, 체온 36.8°C이다. 도뇨관 삽입을 하였을 때 저항이 없이 잘 들어갔고, 방광 내 소변은 없다. 혈액검사 결과는 다음과 같다. 적절한 수액은?\n\nHb 12.6 g/dL, BUN/Cr 83/4.2 mg/dL,\nNa⁺/K⁺/Cl⁻ 136/3.8/98 mEq/L,\nCa/P 9.3/4.0 mg/dL",
+ "options_clean": [
+  "0.9% 식염수",
+  "5% 포도당",
+  "25% 알부민",
+  "하트만용액",
+  "링거젖산용액"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['12.6', '136', '3.8', '4.0', '4.2'] extra=[]"
+}

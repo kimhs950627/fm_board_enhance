@@ -1,0 +1,36 @@
+{
+ "src_page": 101,
+ "qnum": "81",
+ "stem": "48세 여자가 우연히 발견된 목 부위의 종괴로 왔다. 신체검사에서 오른쪽 갑상선에 1.5cm 정도의 단단한 결절이 만져졌다. 갑상선 검사 결과는 다음과 같다. 다음 검사는?\nTSH 3.33 uIU/mL (참고치 0.35-4.25), T3 12 ng/dL (참고치 60-181),\nfree T4 0.95 ng/dL (참고치 0.83-1.76)",
+ "options": [
+  "경부 CT",
+  "갑상선 스캔",
+  "갑상선 초음파",
+  "갑상선 자가항체검사",
+  "갑상선 흡인세포 검사"
+ ],
+ "answer": "3",
+ "answer_source": "해설",
+ "explanation": "[내분비내과]\n단일 갑상선 결절 (Solitary thyroid nodule)\n진단: TSH 1st - TSH 검소시 갑상선 스캔 - 열결절이면 악성 아니므로 FNA 불필요\nTSH 정상 또는 스캔에서 열결절 아니면 초음파\n* 해리스 19th 에서는 초음파 먼저로 바뀜\n답: 3) 갑상선 초음파",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-81",
+ "answer_raw": "3",
+ "stem_clean": "48세 여자가 우연히 발견된 목 부위의 종괴로 왔다. 신체검사에서 오른쪽 갑상선에 1.5cm 정도의 단단한 결절이 만져졌다. 갑상선 검사 결과는 다음과 같다. 다음 검사는?\nTSH 3.33 uIU/mL (참고치 0.35-4.25), T3 12 ng/dL (참고치 60-181),\nfree T4 0.95 ng/dL (참고치 0.83-1.76)",
+ "options_clean": [
+  "경부 CT",
+  "갑상선 스캔",
+  "갑상선 초음파",
+  "갑상선 자가항체검사",
+  "갑상선 흡인세포 검사"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.35', '0.83', '0.95', '1.76', '12'] extra=[]"
+}

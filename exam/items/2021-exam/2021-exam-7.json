@@ -1,0 +1,41 @@
+{
+ "src_page": 49,
+ "qnum": "7",
+ "stem": "당뇨환자들을 위한 새로운 항혈전제가 개발되어 효과를 검사하려고 한다. 환자대조군 연구에서 뇌출혈 발생률이 시험군에서 8%, 대조군에서 4%였다. 이때 NNH (Number needed to harm)은?",
+ "options": [
+  "10",
+  "20",
+  "25",
+  "50",
+  "100"
+ ],
+ "answer": "다",
+ "answer_source": "정답",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-7",
+ "answer_raw": "다",
+ "stem_raw": "당뇨환자들을 위한 새로운 항혈전제가 개발되어 효과를 검사하려고 한다. 환자대조군 연구에서 뇌출혈 발생률이 시험군에서 8%, 대조군에서 4%였다. 이때 NNH (Number needed to harm)은?",
+ "stem_clean": "당뇨 환자를 위한 새로운 항혈전제가 개발되어 효과를 검사하려고 한다. 환자대조군 연구에서 뇌출혈 발생률이 시험군에서 8%, 대조군에서 4%였다. 이때 NNH(Number needed to harm)는?",
+ "options_raw": [
+  "10",
+  "20",
+  "25",
+  "50",
+  "100"
+ ],
+ "options_clean": [
+  "10",
+  "20",
+  "25",
+  "50",
+  "100"
+ ],
+ "rewrite": "ok"
+}

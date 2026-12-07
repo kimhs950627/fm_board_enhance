@@ -1,0 +1,39 @@
+{
+ "src_page": 82,
+ "qnum": "81",
+ "stem": "52세 남자 최근 8kg정도 체중감소를 호소하여 시행한 건강검진상 다음과 같은소견을 보였다. CT소견은 다음과 같다면 의심할 수 있는 진단은?\n\n<혈액검사>\nCBC 4950/mm3 12.6 g/dL 190k/mm3\nT.bil/D.bil 1.2/0.9 mg/dL,\nAST/ALT 46/68 IU/L,\nALP/GGT 220/130 IU/L, albumin 3.8 g/dL\nPT INR 1.08, BUN/Cr 21/0.7 mg/dL HBsAg\n(+), anti-HBs (-), Anti-HCV (-)\n[그림: 간 부위 CT 영상]",
+ "options": [
+  "CholangioCarcinoma",
+  "Hepatocellular carcinoma",
+  "Liver Cirrhosis",
+  "Hepatic Hemangioma",
+  "Focal Nodular Hyperplasia"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n최근 체중감소 그리고 복부CT에서 관찰되는 동맥기 조영증강+ 문맥기 Washed out 소견은 전형적인 HCC 소견입니다. 2번을 고르시면 되겠습니다. (사진은 내과전문의족보사진입니다)\n\n4] 오답선지 해설 By KMC :\n1. CholangioCarcinoma : Washout이 없죠 배제합니다.\n3. Liver Cirrhosis : 간기능수치 (Albumin, INR)비교적 양호합니다. 또한 비장비대를 즐듭합니다.\n4. Hepatic Hemangioma : 말초부터 조영증강이 퍼지겠습니다 Washout도 보통 없습니다 HCC배제하고 고를이유는 없어보입니다.\n5. Focal Nodular Hyperplasia : 균일한 조영증강을 보여주겠습니다.\n\n5] 채팅방 복기내용\n체중감소 있는 환자였고 LFT AFP 상승있었던 것 같습니다. Liver CT Phase 2개주고 liver mass 감별하는 문제였습니다. 보기는 HCC Hemangioma등이 있었습니다.\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "간 부위 CT 영상"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-81",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2024-exam-kmc/p0082-1.webp"
+ ],
+ "stem_clean": "52세 남자 최근 8kg정도 체중감소를 호소하여 시행한 건강검진상 다음과 같은소견을 보였다. CT소견은 다음과 같다면 의심할 수 있는 진단은?\n\n<혈액검사>\nCBC 4950/mm3 12.6 g/dL 190k/mm3\nT.bil/D.bil 1.2/0.9 mg/dL,\nAST/ALT 46/68 IU/L,\nALP/GGT 220/130 IU/L, albumin 3.8 g/dL\nPT INR 1.08, BUN/Cr 21/0.7 mg/dL HBsAg\n(+), anti-HBs (-), Anti-HCV (-)\n[그림: 간 부위 CT 영상]",
+ "options_clean": [
+  "CholangioCarcinoma",
+  "Hepatocellular carcinoma",
+  "Liver Cirrhosis",
+  "Hepatic Hemangioma",
+  "Focal Nodular Hyperplasia"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.7', '0.9', '1.08', '1.2', '12.6'] extra=[]"
+}

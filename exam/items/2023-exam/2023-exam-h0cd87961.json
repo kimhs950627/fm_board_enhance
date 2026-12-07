@@ -1,0 +1,25 @@
+{
+ "src_page": 48,
+ "qnum": null,
+ "stem": "안압상승+녹내장안저검사소견",
+ "options": [],
+ "answer": "시야검사",
+ "answer_source": "복기",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h0cd87961",
+ "answer_raw": "시야검사",
+ "stem_raw": "안압상승+녹내장안저검사소견",
+ "stem_clean": "안압 상승과 녹내장 안저검사 소견이 있을 때",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

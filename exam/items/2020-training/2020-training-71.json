@@ -1,0 +1,39 @@
+{
+ "src_page": 85,
+ "qnum": "71",
+ "stem": "35세 남자가 6개월 동안 체중이 10 kg 감소했다. 구역, 식욕부진, 소화불량이 있다. 담배는 하루 한 갑씩 피운다. 술은 주 3회, 회당 소주 1병 정도 마신다. 상복부에 경미한 압통이 있다. 혈액검사는 아래와 같다. 검사는?\nWBC 5,200/mm3, Hb 11.0 g/dL, platelet 380,000/mm3\nserum creatinine 0.7 mg/dL, fasting blood glucose 87 mg/dL, AST/ALT 27/20 U/K\nNa/K 146/3.6 mEq/L, TSH 3.4 mIU/L (참고치 0.34-4.25), free T4 1.21 ng/dL (참고치 0.7-1.24)",
+ "options": [
+  "상부 위장관 내시경",
+  "복부 초음파",
+  "심장 초음파",
+  "뇌 자기공명영상",
+  "흉부 컴퓨터단층촬영"
+ ],
+ "answer": "1",
+ "answer_source": "수정답",
+ "explanation": "[소화기내과]\n★ 체중감소 감별진단: 호흡기(폐결핵, COPD, 폐암), 내분비(DM, 갑상선항진증, 크룹세포친화증), 소화기(위암, 대장암, 단장증후군, 기생충감염), 정신(우울증, 신경성 식욕부진)\n갑상선항진증X, DM x - 소화기 증상 위주이므로 소화기 체크 해야 함(위암 등)\n답. 1) 상부 위장관 내시경(2)번이 답이라는 의견도 있었습니다)[답 수정 2023/02/04]",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-71",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2020-training/p0085-1.webp"
+ ],
+ "stem_clean": "35세 남자가 6개월 동안 체중이 10 kg 감소했다. 구역, 식욕부진, 소화불량이 있다. 담배는 하루 한 갑씩 피운다. 술은 주 3회, 회당 소주 1병 정도 마신다. 상복부에 경미한 압통이 있다. 혈액검사는 아래와 같다. 검사는?\nWBC 5,200/mm3, Hb 11.0 g/dL, platelet 380,000/mm3\nserum creatinine 0.7 mg/dL, fasting blood glucose 87 mg/dL, AST/ALT 27/20 U/K\nNa/K 146/3.6 mEq/L, TSH 3.4 mIU/L (참고치 0.34-4.25), free T4 1.21 ng/dL (참고치 0.7-1.24)",
+ "options_clean": [
+  "상부 위장관 내시경",
+  "복부 초음파",
+  "심장 초음파",
+  "뇌 자기공명영상",
+  "흉부 컴퓨터단층촬영"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.34', '0.7', '1.21', '1.24', '11.0'] extra=[]"
+}

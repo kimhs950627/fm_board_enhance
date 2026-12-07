@@ -1,0 +1,40 @@
+{
+ "src_page": 45,
+ "qnum": null,
+ "stem": "동상 입은 환자. 수포가 생겼다. 따뜻한 곳에 가서 녹였다니 통증이 발생하였다. 해야 할 처치는?",
+ "options": [
+  "수포를 터뜨린다",
+  "NSAIDs를 준다",
+  "두 손을 비빈다 or 주무른다",
+  "항생제"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "recall",
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h89729a36",
+ "stem_raw": "동상 입은 환자. 수포가 생겼다. 따뜻한 곳에 가서 녹였다니 통증이 발생하였다. 해야 할 처치는?",
+ "stem_clean": "동상을 입은 환자에서 수포가 생겼다. 따뜻한 곳에서 녹였더니 통증이 발생하였다. 이때 해야 할 처치는?",
+ "options_raw": [
+  "수포를 터뜨린다",
+  "NSAIDs를 준다",
+  "두 손을 비빈다 or 주무른다",
+  "항생제"
+ ],
+ "options_clean": [
+  "수포를 터뜨린다",
+  "NSAIDs를 준다",
+  "두 손을 비비거나 주무른다",
+  "항생제를 준다"
+ ],
+ "rewrite": "ok"
+}

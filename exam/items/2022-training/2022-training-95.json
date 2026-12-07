@@ -1,0 +1,41 @@
+{
+ "src_page": 108,
+ "qnum": "95",
+ "stem": "28세 남자가 신체검사에서 HIV 항체 양성이 나와 찾아왔다. 유학 중 6개월 전부터 동거 여성과 자주 성관계를 가졌다고 한다. 신체 진찰에서 목 부위에 통증이 없는 림프절이 만져졌다. 조치는?",
+ "options": [
+  "여성의 HIV 검사",
+  "HIV RNA 정량 검사",
+  "HIV western blot 검사",
+  "CD4+ T cell 검사",
+  "HIV 감염 신고"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "[감염내과]\nHIV\n- AIDS 정의 : CD4+ T cell < 200/uL ; 성접촉, 모유\n- sx. : 독감 비슷한 증상 -> 무증상기 (무증상기에도 HIV 증식 및 CD4+ 감소는 계속 나타남)\n- dx. : EIA, 입자응고법, Western blot, 간접형광항체\n*HIV 항체 검사가 가장 흔함 - EIA -> EIA -> WB (확진)\n- EIA 반복 검사 또는 western blot\n- tx. : 고강도 항레트로바이러스 치료 (HAART, 칵테일 치료)\n- 예방적 화학요법 : zidovudine + lamivudine + lopinavir/ritonavir 4주 - 노출 후 수시간, 고위험군, ELISA 검사 같이\n=> HIV 는 항체 2회, 확진은 WB (문제 정보보라면 ELISA 1회 더 해야 겠지만 없음...)",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-95",
+ "answer_raw": "3",
+ "stem_raw": "28세 남자가 신체검사에서 HIV 항체 양성이 나와 찾아왔다. 유학 중 6개월 전부터 동거 여성과 자주 성관계를 가졌다고 한다. 신체 진찰에서 목 부위에 통증이 없는 림프절이 만져졌다. 조치는?",
+ "stem_clean": "28세 남자가 신체검사에서 HIV 항체 양성이 나와 찾아왔다. 유학 중 6개월 전부터 동거 여성과 자주 성관계를 가졌다고 한다. 신체 진찰에서 목 부위에 통증이 없는 림프절이 만져졌다. 조치는?",
+ "options_raw": [
+  "여성의 HIV 검사",
+  "HIV RNA 정량 검사",
+  "HIV western blot 검사",
+  "CD4+ T cell 검사",
+  "HIV 감염 신고"
+ ],
+ "options_clean": [
+  "여성의 HIV 검사",
+  "HIV RNA 정량 검사",
+  "HIV western blot 검사",
+  "CD4+ T cell 검사",
+  "HIV 감염 신고"
+ ],
+ "rewrite": "ok"
+}

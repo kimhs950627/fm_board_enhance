@@ -1,0 +1,32 @@
+{
+ "src_page": 48,
+ "qnum": null,
+ "stem": "요폐 일으키는 약물? 문제는 어떤 남자가 얼마전에 미열이랑 기침 콧물 등등 URI 증상이 있어서 약을 복용했는데 복용한 약 중에 요폐색을 일으킬 수 있는 약물은?",
+ "options": [
+  "naproxen",
+  "pseudoephedrine",
+  "levodropropizine",
+  "loratadine"
+ ],
+ "answer": "pseudoephedrine",
+ "answer_source": "복기",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h495b69ca",
+ "answer_raw": "pseudoephedrine",
+ "stem_clean": "요폐 일으키는 약물? 문제는 어떤 남자가 얼마전에 미열이랑 기침 콧물 등등 URI 증상이 있어서 약을 복용했는데 복용한 약 중에 요폐색을 일으킬 수 있는 약물은?",
+ "options_clean": [
+  "naproxen",
+  "pseudoephedrine",
+  "levodropropizine",
+  "loratadine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['uri'] extra=[]"
+}

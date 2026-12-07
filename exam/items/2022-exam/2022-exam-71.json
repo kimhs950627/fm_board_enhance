@@ -1,0 +1,25 @@
+{
+ "src_page": 3,
+ "qnum": "71",
+ "stem": "모르핀 투여하는 사람 중독증상",
+ "options": [],
+ "answer": "naloxone",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-71",
+ "answer_raw": "naloxone",
+ "stem_raw": "모르핀 투여하는 사람 중독증상",
+ "stem_clean": "모르핀을 투여 중인 환자에서 나타나는 중독 증상은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

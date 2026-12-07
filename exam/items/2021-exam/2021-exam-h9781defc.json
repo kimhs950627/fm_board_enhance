@@ -1,0 +1,33 @@
+{
+ "src_page": 23,
+ "qnum": null,
+ "stem": "46세 남자가 만성B형 간염으로 치료받는 중이다. 소화장애, 체중감소는 없으며 초음파 상 경도의 지방간 소견 보인다. HbA1c 8%, AST/ALT 220/240, AFP 3.4. 적절한 치료는?",
+ "options": [
+  "gliclazide",
+  "metformin",
+  "vildagliptin",
+  "pioglitazone",
+  "insuli"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h9781defc",
+ "stem_clean": "46세 남자가 만성B형 간염으로 치료받는 중이다. 소화장애, 체중감소는 없으며 초음파 상 경도의 지방간 소견 보인다. HbA1c 8%, AST/ALT 220/240, AFP 3.4. 적절한 치료는?",
+ "options_clean": [
+  "gliclazide",
+  "metformin",
+  "vildagliptin",
+  "pioglitazone",
+  "insuli"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['3.4.', 'insuli'] extra=['3.4', 'insulin']"
+}

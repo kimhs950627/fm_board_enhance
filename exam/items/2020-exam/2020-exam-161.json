@@ -1,0 +1,25 @@
+{
+ "src_page": 19,
+ "qnum": "161",
+ "stem": "acute bronchiolitis",
+ "options": [],
+ "answer": "가습산소",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-161",
+ "answer_raw": "가습산소",
+ "stem_raw": "acute bronchiolitis",
+ "stem_clean": "급성 세기관지염(acute bronchiolitis)",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

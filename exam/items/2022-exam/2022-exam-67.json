@@ -1,0 +1,24 @@
+{
+ "src_page": 3,
+ "qnum": "67",
+ "stem": "술먹고 상태 안 좋아진거 1",
+ "options": [],
+ "answer": "lorazepam",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-67",
+ "answer_raw": "lorazepam",
+ "stem_clean": "술먹고 상태 안 좋아진거 1",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1'] extra=[]"
+}

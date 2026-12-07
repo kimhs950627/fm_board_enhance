@@ -1,0 +1,34 @@
+{
+ "src_page": 60,
+ "qnum": null,
+ "stem": "임신 10주 산모 임신 후 첫 검진하러 오심. 해야할 검사?",
+ "options": [
+  "임신당뇨검사",
+  "QUAD 등등"
+ ],
+ "answer": "Pap smear",
+ "answer_source": "가답안",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h0057a47f",
+ "answer_raw": "Pap smear",
+ "stem_raw": "임신 10주 산모 임신 후 첫 검진하러 오심. 해야할 검사?",
+ "stem_clean": "임신 10주 산모가 임신 후 첫 검진을 위해 내원하였다. 시행해야 할 검사는?",
+ "options_raw": [
+  "임신당뇨검사",
+  "QUAD 등등"
+ ],
+ "options_clean": [
+  "임신당뇨검사",
+  "QUAD 검사"
+ ],
+ "rewrite": "ok"
+}

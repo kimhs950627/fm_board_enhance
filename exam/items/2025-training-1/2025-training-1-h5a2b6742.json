@@ -1,0 +1,47 @@
+{
+ "src_page": 65,
+ "qnum": null,
+ "stem": "68세 여자가 5일 전부터 감자기 왼쪽 팔이 붓고 아프며 열과 오한이 있다며 왔다. 10년 전 왼쪽 유방암으로 유방절제술과 림프절절제술을 받았다. 혈압 130/64 mmHg, 맥박 68회/분, 호흡 14회/분, 체온 37.8°C이다. 왼쪽 팔에 국소적 열감이 있고, 누를 때 아프다고 하며, 함몰은 없다. 양팔 <사진>이다. 혈액검사 결과는 다음과 같다. 진단은? WBC 11,000/mm³, ESR 45 mm/hr, hs-CRP 1.89 mg/dL (참고치, <1.0)",
+ "options": [
+  "erysipelas",
+  "lymphangitis",
+  "thrombophlebitis",
+  "cellulitis",
+  "necrotizing fasciitis"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "양팔과 상체 전면 사진. 오른쪽 가슴에 파란 사각형으로 가림 처리됨. 왼쪽 팔이 붓고 붉음",
+  "위와 동일한 사진"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h5a2b6742",
+ "images": [
+  "exam/images/2025-training-1/p0065-1.webp",
+  "exam/images/2025-training-1/p0065-2.webp"
+ ],
+ "stem_raw": "68세 여자가 5일 전부터 감자기 왼쪽 팔이 붓고 아프며 열과 오한이 있다며 왔다. 10년 전 왼쪽 유방암으로 유방절제술과 림프절절제술을 받았다. 혈압 130/64 mmHg, 맥박 68회/분, 호흡 14회/분, 체온 37.8°C이다. 왼쪽 팔에 국소적 열감이 있고, 누를 때 아프다고 하며, 함몰은 없다. 양팔 <사진>이다. 혈액검사 결과는 다음과 같다. 진단은? WBC 11,000/mm³, ESR 45 mm/hr, hs-CRP 1.89 mg/dL (참고치, <1.0)",
+ "stem_clean": "68세 여자가 5일 전부터 갑자기 왼쪽 팔이 붓고 아프며 열과 오한이 있다며 왔다. 10년 전 왼쪽 유방암으로 유방절제술과 림프절절제술을 받았다. 혈압 130/64 mmHg, 맥박 68회/분, 호흡 14회/분, 체온 37.8°C이다. 왼쪽 팔에 국소적 열감이 있고, 누를 때 아프다고 하며, 함몰은 없다. 양팔 <사진>이다. 혈액검사 결과는 다음과 같다. 진단은? WBC 11,000/mm³, ESR 45 mm/hr, hs-CRP 1.89 mg/dL (참고치, <1.0)",
+ "options_raw": [
+  "erysipelas",
+  "lymphangitis",
+  "thrombophlebitis",
+  "cellulitis",
+  "necrotizing fasciitis"
+ ],
+ "options_clean": [
+  "erysipelas",
+  "lymphangitis",
+  "thrombophlebitis",
+  "cellulitis",
+  "necrotizing fasciitis"
+ ],
+ "rewrite": "ok"
+}

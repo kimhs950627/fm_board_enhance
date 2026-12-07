@@ -1,0 +1,41 @@
+{
+ "src_page": 79,
+ "qnum": "90",
+ "stem": "32세 남자가 심한 복통과 설사로 응급실로 왔다. 2달 전부터 식사만 하면 좌하복부\nNumeric rating scale 9점의 쥐어짜는 듯한 통증과 식사 4-6시간 뒤 물설사가 계속\n반복되었다. 통증으로 식사량이 많이 줄어 한 달 동안 체중이 20 kg 줄었다. 4년 전 원\n인미상의 소장 파열로 수술 받은 적 있다. 혈압 134/78 mmHg, 맥박 112회/분, 호흡\n14회/분, 체온 36.6℃이다. 좌하복부 강한 압통이 있고 반발압통은 없다. 검사 결과는\n다음과 같다. 복부 컴퓨터단층촬영 <사진1,2>이다. 진단은?\n혈액: Hb 12.0 g/dl, Hct 36.4, WBC 8300/mm3, Platelet 354,000/mm3,\nBUN/Cr 10.3/0.90 mg/dL, Na+/K+/Cl-139/4.4/102 mEq/L,\nalbumin 3.2 mg/dL (참고치 4.0–5.0), AST/ALT 10/9 U/L,\nESR 72 mm/h (참고치 1-20), hs-CRP 8.71 mg/L (참고치 <1.0),\nANA negative,\nASCA (anti-Saccharomyces cerevisiae antibody) IgA negative,\nASCA IgG positive 30.0 U/mL,\nP-ANCA (MPO Ab) <0.1 IU/mL, C-ANCA (PR-3 Ab) <0.1 IU/mL,\nprocalcitonin 0.05 ng/mL, IGRA TB test negative\n대변: calprotectin 757.0 mg/kg",
+ "options": [
+  "크론병",
+  "게실염",
+  "세균장염",
+  "궤양대장염",
+  "충수염 천공과 충수주위 농양"
+ ],
+ "answer": "가",
+ "answer_source": "가답안",
+ "explanation": "3] 해설 By KMC :\n환자 혈액검사에서 ESR과 hs-CRP 증가 및 대변 검사에서 calprotectin이 높게 나타나는건 장의 염증\n을 시사하므로 염증성 장질환의 대표적인 2개 궤양성대장염과 크론병을 생각해 볼 수 있습니다.\nCT이미지를 보면 복부의 특정부분에 비후.를 보이고 있고 가장중요한 ASCA + 양상은 크론병에서 흔\n히 볼 수 있습니다. 특히 p-ANCA 음성인부분도 크론임을 시사하죠 (ANCA양성은 주로 UC)\n따라서 크론인 가를 고르면되겠습니다.\n4] 오답선지 해설 By KMC :\n㉯ 게실염: 주로 장의 게실에 염증이 발생하여 통증이 발생하는 질환이지만, 설사나 체중 감소 같은 전\n신적인 증상이 동반되지는 않습니다.\n㉰ 세균장염: 세균성 장염은 급성 설사와 복통을 일으킬 수 있지만, 대개 일시적이고 만성적 경과를 보\n이지 않습니다. 또한 ESR, CRP 상승이 크지 않고 Calprotectin은 높지 않습니다\n㉱ 궤양대장염: UC 는 주로 대장 이나 직장에 국한됩니다. 또한 p-ANCA가 양성인 경우가 많습니다.\n㉲ 충수염 천공과 충수주위 농양: 충수염은 주로 우하복부 통증이 있으며, CT 소견에서 충수 주위의 농\n양이 나타나야 하지만, 현재 CT는 충수염소견은 아닌듯 보이네요\\",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "복부 컴퓨터단층촬영 <사진1,2>"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-90",
+ "answer_raw": "가",
+ "stem_clean": "32세 남자가 심한 복통과 설사로 응급실로 왔다. 2달 전부터 식사만 하면 좌하복부\nNumeric rating scale 9점의 쥐어짜는 듯한 통증과 식사 4-6시간 뒤 물설사가 계속\n반복되었다. 통증으로 식사량이 많이 줄어 한 달 동안 체중이 20 kg 줄었다. 4년 전 원\n인미상의 소장 파열로 수술 받은 적 있다. 혈압 134/78 mmHg, 맥박 112회/분, 호흡\n14회/분, 체온 36.6℃이다. 좌하복부 강한 압통이 있고 반발압통은 없다. 검사 결과는\n다음과 같다. 복부 컴퓨터단층촬영 <사진1,2>이다. 진단은?\n혈액: Hb 12.0 g/dl, Hct 36.4, WBC 8300/mm3, Platelet 354,000/mm3,\nBUN/Cr 10.3/0.90 mg/dL, Na+/K+/Cl-139/4.4/102 mEq/L,\nalbumin 3.2 mg/dL (참고치 4.0–5.0), AST/ALT 10/9 U/L,\nESR 72 mm/h (참고치 1-20), hs-CRP 8.71 mg/L (참고치 <1.0),\nANA negative,\nASCA (anti-Saccharomyces cerevisiae antibody) IgA negative,\nASCA IgG positive 30.0 U/mL,\nP-ANCA (MPO Ab) <0.1 IU/mL, C-ANCA (PR-3 Ab) <0.1 IU/mL,\nprocalcitonin 0.05 ng/mL, IGRA TB test negative\n대변: calprotectin 757.0 mg/kg",
+ "options_clean": [
+  "크론병",
+  "게실염",
+  "세균장염",
+  "궤양대장염",
+  "충수염 천공과 충수주위 농양"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['cl-139'] extra=['139']",
+ "images": [
+  "exam/images/2023-training/p0079-page.webp"
+ ]
+}

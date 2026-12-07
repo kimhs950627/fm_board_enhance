@@ -1,0 +1,37 @@
+{
+ "src_page": 19,
+ "qnum": "37",
+ "stem": "57세 남자가 수개월간 서서히 악화되는 배뇨지연으로 내원했다. 혈청 PSA 4.25ng/mL, PSA velocity 1.0ng/mL/yr. 로 현재 배뇨통이나 발열은 없다. 다음으로 가장 적절한 조치는?",
+ "options": [
+  "1년후 DRE만 추적",
+  "6개월후 PSA만 재검",
+  "Free PSA % 측정후 12개월 뒤 재평가",
+  "경직장 초음파 유도하 전립선 생검"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-37",
+ "stem_raw": "57세 남자가 수개월간 서서히 악화되는 배뇨지연으로 내원했다. 혈청 PSA 4.25ng/mL, PSA velocity 1.0ng/mL/yr. 로 현재 배뇨통이나 발열은 없다. 다음으로 가장 적절한 조치는?",
+ "stem_clean": "57세 남자가 수개월간 서서히 악화되는 배뇨지연으로 내원했다. 혈청 PSA 4.25ng/mL, PSA velocity 1.0ng/mL/yr이며 현재 배뇨통이나 발열은 없다. 다음으로 가장 적절한 조치는?",
+ "options_raw": [
+  "1년후 DRE만 추적",
+  "6개월후 PSA만 재검",
+  "Free PSA % 측정후 12개월 뒤 재평가",
+  "경직장 초음파 유도하 전립선 생검"
+ ],
+ "options_clean": [
+  "1년 후 DRE만 추적",
+  "6개월 후 PSA만 재검",
+  "Free PSA % 측정 후 12개월 뒤 재평가",
+  "경직장 초음파 유도하 전립선 생검"
+ ],
+ "rewrite": "ok"
+}

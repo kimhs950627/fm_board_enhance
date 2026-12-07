@@ -1,0 +1,34 @@
+{
+ "src_page": 51,
+ "qnum": null,
+ "stem": "RA로 MTX steroid 사용하는 Osteoporosis 환자 치료는?",
+ "options": [
+  "---sumab",
+  "romosozumab",
+  "랄록시펜",
+  "이반드로네이트",
+  "알렌드로네이트(?)"
+ ],
+ "answer": "alendronate",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h286f1e6b",
+ "answer_raw": "alendronate",
+ "stem_clean": "RA로 MTX steroid 사용하는 Osteoporosis 환자 치료는?",
+ "options_clean": [
+  "---sumab",
+  "romosozumab",
+  "랄록시펜",
+  "이반드로네이트",
+  "알렌드로네이트(?)"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['mtx', 'osteoporosis', 'romosozumab', 'steroid'] extra=[]"
+}

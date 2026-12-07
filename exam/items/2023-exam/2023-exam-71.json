@@ -1,0 +1,29 @@
+{
+ "src_page": 46,
+ "qnum": "71",
+ "stem": "양성예측도 문제 (친절하게 a,b,c,d 수치와 표가 그려져있었습니다) 60프로",
+ "options": [],
+ "answer": "6",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "a,b,c,d 수치와 표"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-71",
+ "answer_raw": "60프로",
+ "stem_clean": "양성예측도 문제 (친절하게 a,b,c,d 수치와 표가 그려져있었습니다) 60프로",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['60'] extra=[]",
+ "images": [
+  "exam/images/2023-exam-sol/p0086-page.webp"
+ ]
+}

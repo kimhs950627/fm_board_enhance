@@ -1,0 +1,25 @@
+{
+ "src_page": 47,
+ "qnum": "124",
+ "stem": "분리불안장애 아기 진단내리기",
+ "options": [],
+ "answer": "분리불안장애",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-124",
+ "answer_raw": "분리불안장애",
+ "stem_raw": "분리불안장애 아기 진단내리기",
+ "stem_clean": "분리불안장애 아기 진단내리기",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

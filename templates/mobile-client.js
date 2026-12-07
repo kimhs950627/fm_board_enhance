@@ -1,0 +1,300 @@
+/* fm_board_enhance — 폰 교재 클라이언트
+ * items.json 을 받아 문제를 그리고, 모드(전체·연도별·과목별·랜덤N)를 처리한다.
+ * 정답·해설은 접힌 상태로 두고, 고른 보기만 즉시 채점한다.
+ */
+(function () {
+  "use strict";
+
+  const STATE_KEY = "fm_mobile_v1";
+  let state = {};
+  try { state = JSON.parse(localStorage.getItem(STATE_KEY) || "{}"); } catch (e) { state = {}; }
+  state.ans = state.ans || {};
+  const save = () => { try { localStorage.setItem(STATE_KEY, JSON.stringify(state)); } catch (e) {} };
+
+  let ITEMS = [];
+  const byId = new Map();
+
+  const $ = (s, r) => (r || document).querySelector(s);
+  const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+
+  function esc(v) {
+    return String(v == null ? "" : v)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  /* ---------- 탭 ---------- */
+  const TITLES = { concept: "개념", quiz: "문제", wrong: "오답", search: "검색" };
+  function showPanel(name) {
+    $$(".panel").forEach(p => p.classList.toggle("on", p.id === "panel-" + name));
+    $$(".tab").forEach(t => t.setAttribute("aria-selected", String(t.dataset.panel === name)));
+    $("#mobTitle").textContent = TITLES[name] || "";
+    if (name !== "quiz") $("#mobProgress").textContent = "";
+    if (name === "wrong") renderWrong();
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------- 개념 탭 ---------- */
+  function showDivision(div) {
+    $$(".concept-block").forEach(b => { b.hidden = b.dataset.div !== div; });
+    $("#divList").hidden = true;
+    $("#divSearch").parentNode.hidden = true;
+    $("#conceptBody").innerHTML = '<button class="chip" id="backDiv">← 대단원 목록</button>';
+    $("#backDiv").onclick = () => {
+      $("#conceptBody").innerHTML = "";
+      $("#divList").hidden = false;
+      $("#divSearch").parentNode.hidden = false;
+      $("#mobTitle").textContent = "개념";
+    };
+    $("#mobTitle").textContent = div;
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------- 문제 렌더 ---------- */
+  const KIND_SHORT = k => (k === "전문의시험" ? "기출" : "인트");
+
+  function optionHtml(it) {
+    const opts = it.options || [];
+    const m = String(it.answer || "").match(/(\d)/);
+    const ansIdx = m ? Number(m[1]) - 1 : -1;
+    return opts.map((o, i) => {
+      const corr = i === ansIdx ? " data-correct" : "";
+      return '<button class="opt" data-opt="' + (i + 1) + '"' + corr + '>' +
+        '<span class="on">' + (i + 1) + '</span>' +
+        '<span class="ot">' + esc(o) + '</span></button>';
+    }).join("");
+  }
+
+  function itemHtml(it) {
+    const badge = esc(it.div) + (it.sub ? " · " + esc(it.sub) : (it.topic && it.topic !== "기타" ? " · " + esc(it.topic) : ""));
+    const imgs = (it.images || []).map(src =>
+      '<img class="qimg" src="' + esc(src) + '" alt="문제 그림" loading="lazy">').join("");
+    const hasAns = Boolean(String(it.answer || "").trim());
+    const expl = it.explanation || "";
+    return '<article class="q" id="' + esc(it.id) + '"' +
+      ' data-id="' + esc(it.id) + '"' +
+      ' data-div="' + esc(it.div) + '"' +
+      ' data-kind="' + esc(it.kind) + '"' +
+      ' data-year="' + esc(it.year) + '">' +
+      '<div class="qhead"><span class="qbadge">' + badge + '</span>' +
+      '<span class="qno">' + esc(it.qnum || "") + '</span></div>' +
+      '<p class="stem">' + esc(it.stem) + '</p>' +
+      (imgs ? '<div class="qimgs">' + imgs + '</div>' : "") +
+      (it.imageNote ? '<p class="imgnote">' + esc(it.imageNote) + '</p>' : "") +
+      '<div class="opts">' + optionHtml(it) + '</div>' +
+      '<div class="qfoot"><span class="src">' + esc(it.year) + " / " + esc(it.kind) + '</span>' +
+      (it.flags && it.flags.length ? '<span class="flag">' + esc(it.flags.join(",")) + '</span>' : "") +
+      '</div>' +
+      '<details class="reveal"><summary>정답' + (expl ? " · 해설" : "") + '</summary>' +
+      '<div class="ansbox"><p class="ans">정답 <b>' + (hasAns ? esc(it.answer) : "원문에 없음") + '</b></p>' +
+      (expl
+        ? '<div class="expl"><div class="explhead">해설 <span class="exsrc">' + esc(it.exsrc || "원문") + '</span></div><p>' + esc(expl).replace(/\n/g, "<br>") + '</p></div>'
+        : '<p class="noexpl">해설 없음</p>') +
+      '</div></details></article>';
+  }
+
+  /* ---------- 필터/모드 ---------- */
+  let kindFilter = "*", divFilter = "*", yearFilter = "*", mode = "all", randomSet = null;
+
+  function cards() { return $$("#quizList .q"); }
+
+  function matches(q) {
+    return (kindFilter === "*" || q.dataset.kind === kindFilter) &&
+           (divFilter === "*" || q.dataset.div === divFilter) &&
+           (yearFilter === "*" || q.dataset.year === yearFilter);
+  }
+
+  function applyView() {
+    let shown = cards().filter(matches);
+    if (mode === "random" && randomSet) shown = shown.filter(q => randomSet.has(q.dataset.id));
+    const set = new Set(shown);
+    cards().forEach(q => { q.hidden = !set.has(q); });
+    $("#quizCount").textContent = shown.length + "문항";
+    $("#mobProgress").textContent = shown.length ? shown.length + "문항" : "";
+  }
+
+  function buildFilters() {
+    const cs = cards();
+    const divs = Array.from(new Set(cs.map(q => q.dataset.div))).sort((a, b) => a.localeCompare(b, "ko"));
+    const years = Array.from(new Set(cs.map(q => q.dataset.year + "|" + q.dataset.kind)))
+      .sort((a, b) => b.localeCompare(a));
+    $("#divFilters").innerHTML = '<button class="chip on" data-div="*">대단원 전체</button>' +
+      divs.map(d => '<button class="chip" data-div="' + esc(d) + '">' + esc(d) + '</button>').join("");
+    $("#yearFilters").innerHTML = '<button class="chip on" data-year="*">전체 연도</button>' +
+      years.map(y => {
+        const p = y.split("|");
+        return '<button class="chip" data-year="' + esc(p[0]) + '" data-ykind="' + esc(p[1]) + '">' +
+          esc(p[0]) + " " + KIND_SHORT(p[1]) + "</button>";
+      }).join("");
+  }
+
+  function setMode(m) {
+    mode = m; randomSet = null;
+    $$("#quizModes .mode").forEach(b => b.classList.toggle("on", b.dataset.mode === m));
+    $("#yearFilters").hidden = m !== "year";
+    $("#divFilters").hidden = m !== "subject";
+    $("#randomBar").hidden = m !== "random";
+    $("#kindFilters").hidden = m === "random";
+    if (m === "random") { $("#yearFilters").hidden = true; $("#divFilters").hidden = true; }
+    if (m === "year" || m === "subject" || m === "random") { yearFilter = "*"; divFilter = "*"; }
+    if (m === "random") {
+      kindFilter = "*";
+      $$("#kindFilters .chip").forEach(x => x.classList.toggle("on", x.dataset.kind === "*"));
+      runRandom();
+      return;
+    }
+    applyView();
+  }
+
+  function runRandom() {
+    const pool = cards().filter(matches);
+    if (!pool.length) { $("#quizCount").textContent = "0문항"; return; }
+    const input = $("#randN");
+    const n = Math.max(1, Math.min(Number(input.value) || 20, pool.length));
+    input.value = n;
+    const arr = pool.slice();
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const t = arr[i]; arr[i] = arr[j]; arr[j] = t;
+    }
+    const picked = arr.slice(0, n);
+    const list = $("#quizList");
+    picked.forEach(q => list.insertBefore(q, list.firstChild));
+    picked.reverse().forEach(q => list.insertBefore(q, list.firstChild));
+    randomSet = new Set(picked.map(q => q.dataset.id));
+    applyView();
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------- 채점 ---------- */
+  function onOptClick(e) {
+    const btn = e.target.closest(".opt");
+    if (!btn) return;
+    const card = btn.closest(".q");
+    const id = card.dataset.id;
+    const correctBtn = card.querySelector('.opt[data-correct]');
+    const isCorrect = Boolean(correctBtn) && btn === correctBtn;
+    card.querySelectorAll(".opt").forEach(o => o.classList.remove("picked", "wrong", "is-correct"));
+    btn.classList.add("picked");
+    if (!isCorrect) btn.classList.add("wrong");
+    if (correctBtn) correctBtn.classList.add("is-correct");
+    state.ans[id] = { picked: btn.dataset.opt, correct: isCorrect };
+    save();
+    const rev = card.querySelector("details.reveal");
+    if (rev) rev.open = true;
+  }
+
+  function restore() {
+    Object.keys(state.ans).forEach(id => {
+      const card = document.getElementById(id);
+      if (!card) return;
+      const a = state.ans[id];
+      const btn = card.querySelector('.opt[data-opt="' + a.picked + '"]');
+      const correctBtn = card.querySelector('.opt[data-correct]');
+      if (btn) btn.classList.add("picked");
+      if (btn && !a.correct) btn.classList.add("wrong");
+      if (correctBtn) correctBtn.classList.add("is-correct");
+    });
+  }
+
+  /* ---------- 오답 ---------- */
+  function renderWrong() {
+    const box = $("#wrongList");
+    const wrong = cards().filter(q => {
+      const a = state.ans[q.dataset.id];
+      return a && !a.correct;
+    });
+    if (!wrong.length) { box.innerHTML = '<div class="empty-state">아직 틀린 문항이 없습니다.</div>'; return; }
+    box.innerHTML = '<p style="font-size:13px;color:var(--color-text-3);margin:0 0 12px">' +
+      wrong.length + '문항 · 누르면 문제 탭에서 그 문항으로 갑니다</p>' +
+      wrong.map(q => {
+        const badge = q.querySelector(".qbadge").textContent;
+        const stem = q.querySelector(".stem").textContent;
+        return '<button class="divcard" data-jump="' + q.dataset.id + '" style="width:100%;text-align:left">' +
+          '<p style="margin:0 0 4px;font-size:11.5px;color:var(--color-accent-strong)">' + esc(badge) + "</p>" +
+          '<p style="margin:0;font-size:14px;line-height:1.5">' + esc(stem).slice(0, 100) + "…</p></button>";
+      }).join("");
+  }
+
+  function jumpTo(id) {
+    showPanel("quiz");
+    const q = document.getElementById(id);
+    if (q) q.scrollIntoView({ block: "start", behavior: "smooth" });
+  }
+
+  /* ---------- 검색 ---------- */
+  function doSearch(term) {
+    const box = $("#searchList");
+    const q = term.trim().toLowerCase();
+    if (q.length < 2) { box.innerHTML = ""; return; }
+    const hits = cards().filter(c =>
+      (c.dataset.id + " " + c.textContent).toLowerCase().includes(q));
+    box.innerHTML = hits.length
+      ? hits.slice(0, 80).map(c => {
+          const badge = c.querySelector(".qbadge").textContent;
+          const stem = c.querySelector(".stem").textContent;
+          return '<button class="divcard" data-jump="' + c.dataset.id + '" style="width:100%;text-align:left">' +
+            '<p style="margin:0 0 4px;font-size:11.5px;color:var(--color-accent-strong)">' + esc(badge) + "</p>" +
+            '<p style="margin:0;font-size:14px;line-height:1.5">' + esc(stem).slice(0, 110) + "</p></button>";
+        }).join("")
+      : '<div class="empty-state">결과 없음</div>';
+  }
+
+  /* ---------- 부트 ---------- */
+  function bind() {
+    $$(".tab").forEach(t => t.onclick = () => showPanel(t.dataset.panel));
+    $$("[data-goto]").forEach(b => b.onclick = () => showDivision(b.dataset.goto));
+    $("#divSearch").oninput = e => {
+      const q = e.target.value.trim();
+      $$("#divList .divcard").forEach(c => {
+        c.hidden = Boolean(q) && !c.querySelector("h3").textContent.includes(q);
+      });
+    };
+    $$("#quizModes .mode").forEach(b => b.onclick = () => setMode(b.dataset.mode));
+    $("#randGo").onclick = runRandom;
+    $("#randN").onchange = runRandom;
+    $("#quizList").addEventListener("click", onOptClick);
+    $$("#kindFilters .chip").forEach(c => c.onclick = () => {
+      kindFilter = c.dataset.kind;
+      $$("#kindFilters .chip").forEach(x => x.classList.toggle("on", x === c));
+      applyView();
+    });
+    document.addEventListener("click", e => {
+      const d = e.target.closest("#divFilters .chip");
+      if (d) {
+        divFilter = d.dataset.div;
+        $$("#divFilters .chip").forEach(x => x.classList.toggle("on", x === d));
+        applyView();
+      }
+      const y = e.target.closest("#yearFilters .chip");
+      if (y) {
+        yearFilter = y.dataset.year;
+        kindFilter = y.dataset.ykind || "*";
+        $$("#yearFilters .chip").forEach(x => x.classList.toggle("on", x === y));
+        applyView();
+      }
+      const j = e.target.closest("[data-jump]");
+      if (j) jumpTo(j.dataset.jump);
+    });
+    $("#qSearch").oninput = e => doSearch(e.target.value);
+  }
+
+  async function boot() {
+    bind();
+    try {
+      const res = await fetch("items.json");
+      ITEMS = await res.json();
+    } catch (e) {
+      $("#quizList").innerHTML = '<div class="empty-state">items.json 을 불러오지 못했습니다.</div>';
+      return;
+    }
+    ITEMS.forEach(it => byId.set(it.id, it));
+    $("#quizList").innerHTML = ITEMS.map(itemHtml).join("");
+    buildFilters();
+    restore();
+    setMode("all");
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();

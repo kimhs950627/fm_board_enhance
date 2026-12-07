@@ -1,0 +1,34 @@
+{
+ "src_page": 107,
+ "qnum": "120",
+ "stem": "37세 임산부가 2일 전부터 발생한 발열과 어지럼증으로 왔다. 신체검사에서 체온은 38.5℃였고, 결막에 경미한 황달과 사지에 출혈성 자반이 관찰되었다. 혈액검사는 다음과 같다. 진단은?\nHb 8.2 g/dL, WBC 4,600/mm3, platelet 23,000/mm3, reticulocyte 5%, BUN/Cr 48/2.8 mg/dL, total/direct bilirubin 4.0/0.7 mg/dL, LDH 1,000 U/L, PT 12.8 sec (참고치 12.7-15.4), aPTT 32.8 sec (참고치 26.3-39.4)",
+ "options": [
+  "sideroblastic anemia",
+  "iron deficiency anemia",
+  "idiopathic thrombocytopenic purpura",
+  "thrombotic thrombocytopenic purpura",
+  "disseminated intravascular coagulation"
+ ],
+ "answer": "라) TTP",
+ "answer_source": "가답안",
+ "explanation": "LDH 1000이상, Reticulocyte 5% 이상이므로 용혈성 빈혈입니다.\n혈소판감소가 있네요\n신기능장에, BUN/Cr 48/2.8\n신경학적증상 (어지러움)\n발열\nTTP의 전형적인 증상 5가지를 다보여주네요 (의식변화, 혈소판감소증, 신기능저하, 용혈성빈혈, 발열)\n[오답선지 해설] ㉮ Sideroblastic anemia: 철 대사 이상으로 인해 골수에서 정상적인 적혈구를 생성하지못해 생기는 빈혈입니다.\n㉯ Iron deficiency anemia: 철 결핍성 빈혈은 페리틴이나 TIBC랩을 주겠죠?\n㉰ Idiopathic thrombocytopenic purpura (ITP): ITP는 자가면역성으로 보통 혈소판 감소증을 동반하지만, 발열, 신경학적 증상, LDH상승, 용혈성 빈혈 등은 나타나지 않습니다.\n㉲ Disseminated intravascular coagulation (DIC): DIC에서는 혈소판 감소와 용혈성 빈혈이 나타날 수 있으나, 보통 DIC는 PT와 aPTT가 연장됩니다. 아직 PT/aPTT는 정상범위입니다.\n[참고할만한 카페 / 채팅방 논의 내용] 임산부, 몇주인지는 안알려줌.(아마의식이 없는듯?)\nTTP 증상 (자반, 혈소판감소, 혈전) + MAHA로 인한 빈혈, indirect bil상승, 황달 LDH상승, 발열, renal failure\n안타까운상황입니다 답>라\n아직 DIC까진 안간거 같습니다 PT, aPPT 정상범위",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-120",
+ "answer_raw": "라) TTP",
+ "stem_clean": "37세 임산부가 2일 전부터 발생한 발열과 어지럼증으로 왔다. 신체검사에서 체온은 38.5℃였고, 결막에 경미한 황달과 사지에 출혈성 자반이 관찰되었다. 혈액검사는 다음과 같다. 진단은?\nHb 8.2 g/dL, WBC 4,600/mm3, platelet 23,000/mm3, reticulocyte 5%, BUN/Cr 48/2.8 mg/dL, total/direct bilirubin 4.0/0.7 mg/dL, LDH 1,000 U/L, PT 12.8 sec (참고치 12.7-15.4), aPTT 32.8 sec (참고치 26.3-39.4)",
+ "options_clean": [
+  "sideroblastic anemia",
+  "iron deficiency anemia",
+  "idiopathic thrombocytopenic purpura",
+  "thrombotic thrombocytopenic purpura",
+  "disseminated intravascular coagulation"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.7', '1000', '12.7', '12.8', '15.4'] extra=[]"
+}

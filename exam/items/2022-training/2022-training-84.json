@@ -1,0 +1,46 @@
+{
+ "src_page": 95,
+ "qnum": "84",
+ "stem": "60세 남자가 1개월 전 왼쪽 앞발을 굴곡한 자세로 미끄러운 타일 바닥에 넘어진 후 발가락이 계속 아프다며 왔다. 걸을 때나 발가락을 쭉 뻗으면 아프다고 한다. 엄지발가락에 부종이 약간 있으나 능동 운동이나 수동 운동으로 통증은 유발되지 않는다. 발 X-선 <사진> 이다. 진단은?",
+ "options": [
+  "gout",
+  "sprain",
+  "hallux valgus",
+  "fatigue fracture",
+  "metatarsal bone fracture"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "[정형외과]\n무지외반증 hallux valgus\n무지 외반각은 제 1 중족골과 근위 지골의 장축이 이루는 각으로 정상은 15도 이내이며 이 두 뼈가 만나 이루는 각이 커질수록 변형이 심해지는 것을 의미.\n보통 20도 이하를 경증, 20-40도를 중등도, 40도 이상을 중증이라고 정의.\n=> 과거력 상으로는 sprain 에 가까우며, x-ray 소견 자체는 무지외반증이 맞는 것 같습니다. 문제를 애매하게 했는데 x-ray 소견에 따라서 무지외반증으로 하겠습니다 (본인 생각대로 답을 찍으시면 될거 같습니다)\n답: 3) hallux valgus 또는 2) sprain",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "발의 전후면 및 측면 X-ray 사진 두 장"
+ ],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-84",
+ "answer_raw": "3",
+ "stem_raw": "60세 남자가 1개월 전 왼쪽 앞발을 굴곡한 자세로 미끄러운 타일 바닥에 넘어진 후 발가락이 계속 아프다며 왔다. 걸을 때나 발가락을 쭉 뻗으면 아프다고 한다. 엄지발가락에 부종이 약간 있으나 능동 운동이나 수동 운동으로 통증은 유발되지 않는다. 발 X-선 <사진> 이다. 진단은?",
+ "stem_clean": "60세 남자가 1개월 전 왼쪽 앞발을 굴곡한 자세로 미끄러운 타일 바닥에 넘어진 후 발가락이 계속 아프다며 왔다. 걸을 때나 발가락을 쭉 뻗으면 아프다고 한다. 엄지발가락에 부종이 약간 있으나 능동 운동이나 수동 운동으로 통증은 유발되지 않는다. 발 X-선 사진은 다음과 같다. 진단은?",
+ "options_raw": [
+  "gout",
+  "sprain",
+  "hallux valgus",
+  "fatigue fracture",
+  "metatarsal bone fracture"
+ ],
+ "options_clean": [
+  "gout",
+  "sprain",
+  "hallux valgus",
+  "fatigue fracture",
+  "metatarsal bone fracture"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2022-training/p0095-page.webp"
+ ]
+}

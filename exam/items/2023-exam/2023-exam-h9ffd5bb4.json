@@ -1,0 +1,36 @@
+{
+ "src_page": 41,
+ "qnum": null,
+ "stem": "뇌경색 발생 6시간 지남 치료는?",
+ "options": [
+  "아스피린+클로피도그렐",
+  "다비가트란",
+  "t-PA"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "보기에 그냥 아스피린단독은 없었음..",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "번호미상"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h9ffd5bb4",
+ "stem_raw": "뇌경색 발생 6시간 지남 치료는?",
+ "stem_clean": "뇌경색 발생 후 6시간이 지난 경우의 치료는?",
+ "options_raw": [
+  "아스피린+클로피도그렐",
+  "다비가트란",
+  "t-PA"
+ ],
+ "options_clean": [
+  "아스피린+클로피도그렐",
+  "다비가트란",
+  "t-PA"
+ ],
+ "rewrite": "ok"
+}

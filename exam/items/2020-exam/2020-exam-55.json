@@ -1,0 +1,33 @@
+{
+ "src_page": 5,
+ "qnum": "55",
+ "stem": "이상지질혈증으로 atorvastatin 복용 중. ASL ALT 72/80, GGT 42, BMI 24,  술 일주일 2회",
+ "options": [
+  "atorvastatin감량?",
+  "atorvastatin유지",
+  "rosuvastatin변경",
+  "ezetimibe 변경",
+  "fibronate __"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-55",
+ "stem_clean": "이상지질혈증으로 atorvastatin 복용 중. ASL ALT 72/80, GGT 42, BMI 24,  술 일주일 2회",
+ "options_clean": [
+  "atorvastatin감량?",
+  "atorvastatin유지",
+  "rosuvastatin변경",
+  "ezetimibe 변경",
+  "fibronate __"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['asl', 'ezetimibe', 'fibronate'] extra=['ast']"
+}

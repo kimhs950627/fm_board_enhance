@@ -1,0 +1,33 @@
+{
+ "src_page": 39,
+ "qnum": "77",
+ "stem": "85세 할아버지 1일전부터 소변이 나오지않아 내원. 5일전에는 발열과 근육통만 있었는데 지금은 회음부 온열감과 통증. 도뇨관 넣으니 소변 900cc나옴. 조치는? BUN/cr 35/1.4 / crp 29 total PSA 53 / free PSA 3 / freePSA /total PSA ratio 0.06",
+ "options": [
+  "경과관찰",
+  "경험적항생제",
+  "경피방광창냄술",
+  "경요도전립샘절제술",
+  "근치 전립샘절제술"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-77",
+ "stem_clean": "85세 할아버지 1일전부터 소변이 나오지않아 내원. 5일전에는 발열과 근육통만 있었는데 지금은 회음부 온열감과 통증. 도뇨관 넣으니 소변 900cc나옴. 조치는? BUN/cr 35/1.4 / crp 29 total PSA 53 / free PSA 3 / freePSA /total PSA ratio 0.06",
+ "options_clean": [
+  "경과관찰",
+  "경험적항생제",
+  "경피방광창냄술",
+  "경요도전립샘절제술",
+  "근치 전립샘절제술"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['freepsa'] extra=[]"
+}

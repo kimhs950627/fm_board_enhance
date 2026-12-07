@@ -1,0 +1,37 @@
+{
+ "src_page": 43,
+ "qnum": "16",
+ "stem": "36/F 2주전 목통증. 미열. 체중감소. v/s stable(열 없음) Tsh 0.01 ft4 2.8 esr 65 rate 88회 Tpo ab (+) Tsh r Ab(-) Thyroglobulin Ab(-)",
+ "options": [
+  "naproxen",
+  "propranolol",
+  "Metronidazole",
+  "Levothyroxine",
+  "Propylthiouracil"
+ ],
+ "answer": "1",
+ "answer_source": "원문 답(불확실)",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-16",
+ "answer_raw": "1?",
+ "images": [
+  "exam/images/2021-exam/p0043-1.webp"
+ ],
+ "stem_clean": "36/F 2주전 목통증. 미열. 체중감소. v/s stable(열 없음) Tsh 0.01 ft4 2.8 esr 65 rate 88회 Tpo ab (+) Tsh r Ab(-) Thyroglobulin Ab(-)",
+ "options_clean": [
+  "naproxen",
+  "propranolol",
+  "Metronidazole",
+  "Levothyroxine",
+  "Propylthiouracil"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['rate', 'stable'] extra=['receptor']"
+}

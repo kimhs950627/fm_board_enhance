@@ -1,0 +1,44 @@
+{
+ "src_page": 50,
+ "qnum": "41",
+ "stem": "8세된 여아가 자전거를 타다 넘어지며 철조망에 긁혀서 다리에 열상이 생겼다. 상처는 비교적 깨끗하였고 2년 전 DTaP 추가 접종을 받았다고 한다. 파상풍 예방 및 치료를 위한 처치는?",
+ "options": [
+  "Td 투여",
+  "TIG 투여",
+  "TIG 와 Td 투여",
+  "DTaP 투여",
+  "깨끗이 씻고 상처소독"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": "[감염내과, 소아청소년과]\n파상풍 : Clostridium tetani - 소독하지 않은 기구로 손상, 목/턱 근육 경직\n회복된 이후에도 면역 획득 되지 않으므로 능동 면역 필요\n** 예방주사: (1) 깨끗하고 작은 상처 - 3회 미만일 경우 TT or Td 만 주사, 3회 이상이면 필요x\n(2) 기타 다른 상처 - 3회 미만일 경우 TT or TD & TIG 접종, 3회 이상이면 필요x\n소아 - 2, 4, 6개월, 15개월, 만4-6세\n항생제: Metronidazole, Penicillin - tetanus 에 걸린 경우에만 사용\n=> 상처 비교적 깨끗, 8세면 다 맞은 상태 - 조치 필요 없음",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-41",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2020-training/p0050-1.webp"
+ ],
+ "stem_raw": "8세된 여아가 자전거를 타다 넘어지며 철조망에 긁혀서 다리에 열상이 생겼다. 상처는 비교적 깨끗하였고 2년 전 DTaP 추가 접종을 받았다고 한다. 파상풍 예방 및 치료를 위한 처치는?",
+ "stem_clean": "8세 여아가 자전거를 타다 넘어지며 철조망에 긁혀 다리에 열상이 생겼다. 상처는 비교적 깨끗하였고 2년 전 DTaP 추가 접종을 받았다고 한다. 파상풍 예방 및 치료를 위한 처치는?",
+ "options_raw": [
+  "Td 투여",
+  "TIG 투여",
+  "TIG 와 Td 투여",
+  "DTaP 투여",
+  "깨끗이 씻고 상처소독"
+ ],
+ "options_clean": [
+  "Td 투여",
+  "TIG 투여",
+  "TIG와 Td 투여",
+  "DTaP 투여",
+  "깨끗이 씻고 상처 소독"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,48 @@
+{
+ "src_page": 48,
+ "qnum": "41",
+ "stem": "50세 남자가 현기증과 실신이 있어 왔다. 혈압 100/70 mmHg, 맥박 30회/분이다. 심전도 <사진> 이다. 조치는?",
+ "options": [
+  "제세동",
+  "아트로핀 주사",
+  "칼슘통로차단제 투여",
+  "경동맥 마사지",
+  "심박동기 삽입"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "[순환기내과]\n실신 syncope\n- 일시적인 의식소실, 보통 넘어지고, 보통 특별한 치료 없이 완전 회복\n- 원인 : (1) cardiogenic (쓰러지기전 부정맥) -> Holter, cardiac echo \n(2) vasovagal (쓰러지기전 메스꺼움, 깜깜) -> tilt\n(3) 기타 : 기립실신, neurologic\n서맥형 부정맥 - 동서맥 sinus bradycardia : HR < 60 - 고령, 약제제\n동기능부전증후군 sick sinus syndrome\n- 동결절의 자동능이나 동방 전도에 장애 - 심박출량 감소에 의한 증상 (실신, 현기증, 운동시 호흡곤란)\n동반\n+ EKG 지속성 동서맥 (sinus bradycardia), 동정지, 동방차단, 빈맥-서맥 증후군\n- dx. : 24시간 심전도 검사 (Holter)\n- tx. : 증상 있으면 pacemaker\n=> SSS, 증상 있으므로 pacemaker\n답. 5) 심박동기 삽입",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "심전도 <사진>"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-41",
+ "answer_raw": "5",
+ "stem_raw": "50세 남자가 현기증과 실신이 있어 왔다. 혈압 100/70 mmHg, 맥박 30회/분이다. 심전도 <사진> 이다. 조치는?",
+ "stem_clean": "50세 남자가 현기증과 실신을 호소해 왔다. 혈압 100/70 mmHg, 맥박 30회/분이다. 심전도는 <사진>과 같다. 조치는?",
+ "options_raw": [
+  "제세동",
+  "아트로핀 주사",
+  "칼슘통로차단제 투여",
+  "경동맥 마사지",
+  "심박동기 삽입"
+ ],
+ "options_clean": [
+  "제세동",
+  "아트로핀 주사",
+  "칼슘통로차단제 투여",
+  "경동맥 마사지",
+  "심박동기 삽입"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2022-training/p0048-page.webp"
+ ]
+}

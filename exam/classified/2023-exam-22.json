@@ -1,0 +1,9 @@
+{
+ "id": "2023-exam-22",
+ "division": "혈액종양",
+ "topic": "혈소판 및 혈관벽 질환",
+ "subtopic": "혈소판 및 혈관벽 질환",
+ "confidence": 0.7,
+ "reason": "고립성 혈소판감소, 말초혈액도말검사로 위혈소판감소 감별",
+ "reclassified": true
+}

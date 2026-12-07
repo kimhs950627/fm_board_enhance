@@ -1,0 +1,46 @@
+{
+ "src_page": 135,
+ "qnum": "109",
+ "stem": "75세 남자가 수개월 전부터 점차 악화되는 등 통증으로 왔다. 약물치료에도 호전이 전혀 없어 시행한 척추 자기공명영상 <사진> 이다. 진단은?",
+ "options": [
+  "spinal stenosis",
+  "multiple myeloma",
+  "tuberculous spondylitis",
+  "herniated intervertebral disc",
+  "malignant spinal metastasis"
+ ],
+ "answer": "5",
+ "answer_source": "가답안(2023/02/04 답 변경)",
+ "explanation": "[정형외과]\n=> MRI 만 보고 푸는 문제, spinal cord 및 bone 에 multiple 하게 침범한 mass-like lesion 을 확인할 수 있음\ncf. 골종양(Bone tumor) : 척소냐기 호발 - 골육종(Osteosarcoma), 골연골종(Osteochondroma), 유잉육종(Ewing's sarcoma) ; 30대 이후 - 거대세포종(Giant cell tumor), 연골육종(Chondrosarcoma) ; 50대 이후 - 전이성 골종양, 골수종(myeloma)\n답. 3) tuberculous spondylitis [2023/01/27 답 변경 => 5) malignant spinal metastasis [2023/02/04 답 변경]\ncf. 2022 FM Board review 6권 정형외과 p.4\n*02/04 답 변경 사유 - tb 보다는 malignant 가 multiple 하게 spread 될 수 있다는 의견이 있습 니다.\n아직도 영상만 보고 답 고르기는 어려우므로, 3번 또는 5번 중 분이 생각하시는 방향으로 결정하시면 될 것 같습니다.",
+ "explanation_source": "원문",
+ "images_hint": [
+  "경추 MRI 사진"
+ ],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-109",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2021-training/p0135-page.webp"
+ ],
+ "stem_raw": "75세 남자가 수개월 전부터 점차 악화되는 등 통증으로 왔다. 약물치료에도 호전이 전혀 없어 시행한 척추 자기공명영상 <사진> 이다. 진단은?",
+ "stem_clean": "75세 남자가 수개월 전부터 점차 악화되는 등 통증으로 왔다. 약물치료에도 호전이 전혀 없어 시행한 척추 자기공명영상 <사진>이다. 진단은?",
+ "options_raw": [
+  "spinal stenosis",
+  "multiple myeloma",
+  "tuberculous spondylitis",
+  "herniated intervertebral disc",
+  "malignant spinal metastasis"
+ ],
+ "options_clean": [
+  "spinal stenosis",
+  "multiple myeloma",
+  "tuberculous spondylitis",
+  "herniated intervertebral disc",
+  "malignant spinal metastasis"
+ ],
+ "rewrite": "ok"
+}

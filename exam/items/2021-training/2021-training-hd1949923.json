@@ -1,0 +1,41 @@
+{
+ "src_page": 141,
+ "qnum": null,
+ "stem": "68세 여자가 다리에 불편한 감각으로 잠들기 어렵다고 왔다. 수면 중 다리 속 침속이 무거운 느낌이 들어서 깨고, 다리를 움직이면 나아졌다. 낮에는 증상이 나타나지 않았다. 치료제는?",
+ "options": [
+  "amitriptyline",
+  "gabapentin",
+  "clonazepam",
+  "pramipexole",
+  "carbamazepine"
+ ],
+ "answer": "4",
+ "answer_source": "해설 내 답",
+ "explanation": "[정신건강의학과] 하지불안증후군 (Restless leg syndrome, RLS) : 수면 직전 or 수면 중 하지에 근질거리는 이상감각, 초조함\ntx. IDA 교정, Pramipexole, Ropinirole, L-dopa\n답. 4) pramipexole",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-hd1949923",
+ "answer_raw": "4",
+ "stem_raw": "68세 여자가 다리에 불편한 감각으로 잠들기 어렵다고 왔다. 수면 중 다리 속 침속이 무거운 느낌이 들어서 깨고, 다리를 움직이면 나아졌다. 낮에는 증상이 나타나지 않았다. 치료제는?",
+ "stem_clean": "68세 여자가 다리에 불편한 감각 때문에 잠들기 어렵다고 왔다. 수면 중 다리 속이 침침하고 무거운 느낌이 들어 깨며, 다리를 움직이면 나아진다. 낮에는 증상이 나타나지 않았다. 치료제는?",
+ "options_raw": [
+  "amitriptyline",
+  "gabapentin",
+  "clonazepam",
+  "pramipexole",
+  "carbamazepine"
+ ],
+ "options_clean": [
+  "amitriptyline",
+  "gabapentin",
+  "clonazepam",
+  "pramipexole",
+  "carbamazepine"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,37 @@
+{
+ "src_page": 36,
+ "qnum": "71",
+ "stem": "68세 여환. 온 몸에 가려움 동반한 발진 주소로 내원. 고혈압, 당뇨, 뇌졸중 치료 중이며 6개월 전부터 요양원에서 지내고 있음. VS stable. 손의 병변과 병변에서 채취한 검체의 현미경 사진이다. 치료는?",
+ "options": [
+  "tretinoin",
+  "mupirocin",
+  "permethrin",
+  "clomitazole",
+  "clidamycin"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-71",
+ "images": [
+  "exam/images/2025-exam/p0036-1.webp",
+  "exam/images/2025-exam/p0036-2.webp"
+ ],
+ "stem_clean": "68세 여환. 온 몸에 가려움 동반한 발진 주소로 내원. 고혈압, 당뇨, 뇌졸중 치료 중이며 6개월 전부터 요양원에서 지내고 있음. VS stable. 손의 병변과 병변에서 채취한 검체의 현미경 사진이다. 치료는?",
+ "options_clean": [
+  "tretinoin",
+  "mupirocin",
+  "permethrin",
+  "clomitazole",
+  "clidamycin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['stable'] extra=[]"
+}

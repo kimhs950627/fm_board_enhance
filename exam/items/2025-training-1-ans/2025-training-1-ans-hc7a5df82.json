@@ -1,0 +1,48 @@
+{
+ "src_page": 9,
+ "qnum": null,
+ "stem": "60세 남자가 2주 전부터 계단 오르거나 뛰면 앞 가슴에 통증이 생기고 왼쪽 어깨가 아프다고 왔다. 바쁘 걸으면 가끔 숨이\n간당하고 가슴이 답답해진다고 한다. 2년마다 종합검진을 주기적으로 시행하는데 큰 이상은 없었다. 최근 어깨가 아파 근\n육이완제와 소염진통제를 복용 중이다. 관상동맥 컴퓨터단층촬영 <사진 1>과 심첨도 <사진 2>이다. 조치는?",
+ "options": [
+  "PCI",
+  "CABG",
+  "antiplatelet therapy",
+  "therapeutic lifestyle change",
+  "enhanced external counterpulsation"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "관상동맥 3D 재구성 영상, 상단에 H, 좌측에 L, 우측에 R, 하단에 F 표시, 우측 하단에 TERARECON 로고",
+  "심장 CT 단면 영상, 노란색 원으로 혈관 부위를 표시, 우측 하단에 TERARECON 로고",
+  "12유도 심전도, I, II, III, aVR, aVL, aVF, V1, V2, V3, V4, V5, V6 유도와 하단의 II 리듬 스트립"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-hc7a5df82",
+ "images": [
+  "exam/images/2025-training-1-ans/p0009-1.webp",
+  "exam/images/2025-training-1-ans/p0009-2.webp"
+ ],
+ "stem_raw": "60세 남자가 2주 전부터 계단 오르거나 뛰면 앞 가슴에 통증이 생기고 왼쪽 어깨가 아프다고 왔다. 바쁘 걸으면 가끔 숨이\n간당하고 가슴이 답답해진다고 한다. 2년마다 종합검진을 주기적으로 시행하는데 큰 이상은 없었다. 최근 어깨가 아파 근\n육이완제와 소염진통제를 복용 중이다. 관상동맥 컴퓨터단층촬영 <사진 1>과 심첨도 <사진 2>이다. 조치는?",
+ "stem_clean": "60세 남자가 2주 전부터 계단을 오르거나 뛰면 앞가슴에 통증이 생기고 왼쪽 어깨가 아프다고 왔다. 빨리 걸으면 가끔 숨이 가쁘고 가슴이 답답해진다고 한다. 2년마다 종합검진을 주기적으로 시행하는데 큰 이상은 없었다. 최근 어깨가 아파 근육이완제와 소염진통제를 복용 중이다. 관상동맥 컴퓨터단층촬영 <사진 1>과 심첨도 <사진 2>이다. 조치는?",
+ "options_raw": [
+  "PCI",
+  "CABG",
+  "antiplatelet therapy",
+  "therapeutic lifestyle change",
+  "enhanced external counterpulsation"
+ ],
+ "options_clean": [
+  "PCI",
+  "CABG",
+  "antiplatelet therapy",
+  "therapeutic lifestyle change",
+  "enhanced external counterpulsation"
+ ],
+ "rewrite": "ok"
+}

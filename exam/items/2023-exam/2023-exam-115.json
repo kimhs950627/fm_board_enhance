@@ -1,0 +1,42 @@
+{
+ "src_page": 18,
+ "qnum": "115",
+ "stem": "64세 남자 계단을 오를때 숨이 차서 내원. 위암으로 위전절제술한 과거력 있음. 수축기 심잡음이 들림 Hb 8.2g/dL, MCV 105fl, reticulocyte 2%, Vit B12 200 진단을 위해 추가적으로 해야 하는 검사는?",
+ "options": [
+  "haptoglobin",
+  "hemosiderin",
+  "ferritin",
+  "folate",
+  "methylmalonic acid"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "answer_missing"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-115",
+ "stem_raw": "64세 남자 계단을 오를때 숨이 차서 내원. 위암으로 위전절제술한 과거력 있음. 수축기 심잡음이 들림 Hb 8.2g/dL, MCV 105fl, reticulocyte 2%, Vit B12 200 진단을 위해 추가적으로 해야 하는 검사는?",
+ "stem_clean": "64세 남자가 계단을 오를 때 숨이 차서 내원하였다. 위암으로 위전절제술을 받은 과거력이 있다. 수축기 심잡음이 들린다. Hb 8.2g/dL, MCV 105fL, reticulocyte 2%, Vit B12 200이다. 진단을 위해 추가적으로 해야 하는 검사는?",
+ "options_raw": [
+  "haptoglobin",
+  "hemosiderin",
+  "ferritin",
+  "folate",
+  "methylmalonic acid"
+ ],
+ "options_clean": [
+  "haptoglobin",
+  "hemosiderin",
+  "ferritin",
+  "folate",
+  "methylmalonic acid"
+ ],
+ "rewrite": "ok"
+}

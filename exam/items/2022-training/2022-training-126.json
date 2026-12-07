@@ -1,0 +1,34 @@
+{
+ "src_page": 144,
+ "qnum": "126",
+ "stem": "70세 남자가 낙상평가를 위해 왔다. 최근 1년간 한 번 낙상이 있었다고 한다. 보행과 균형에 대한 평가로 쓰일 수 있는 방법은?",
+ "options": [
+  "Thompson test",
+  "ﬁnger to nose test",
+  "timed-up-and-go test",
+  "Hawkin's-Kennedy test",
+  "get up and sit down test"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "*ADL - 목욕하기 세수하기 옷 입기 / 화장실 사용 대소변 조절 / 이동하기 식사하기\n- ADL 먼저 나빠지는 것 - 목욕하기**\n- 시계 그리기 검사, MMSE\n- 도구적 일상생활 수행 능력 IADL - 몸단장, 집안일, 식사 준비, 약먹기, 금전관리, 전화사용\n- Timed Get Up and Go - 의자에서 일어나 3미터 걸은 뒤, 다시 돌아와 의자에 앉는데 걸리는 시간 - 10초 이내 수행하면 이동성 손상x\n답. 3) timed-up-and-go test",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-126",
+ "answer_raw": "3",
+ "stem_clean": "70세 남자가 낙상평가를 위해 왔다. 최근 1년간 한 번 낙상이 있었다고 한다. 보행과 균형에 대한 평가로 쓰일 수 있는 방법은?",
+ "options_clean": [
+  "Thompson test",
+  "ﬁnger to nose test",
+  "timed-up-and-go test",
+  "Hawkin's-Kennedy test",
+  "get up and sit down test"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['finger']"
+}

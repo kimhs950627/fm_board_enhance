@@ -1,0 +1,36 @@
+{
+ "src_page": 116,
+ "qnum": "103",
+ "stem": "12세 여아가 다리에 붉은색의 다양한 크기의 붉은색 발진이 생겨서 왔다. 복통과 설사가 있으며, 발목 통증도 호소하였다. 최근에 감기약을 복용하였다. 혈액검사 결과는 다음과 같다. 진단은?\nWBC 10,000/mm3, Hb 12 g/dL, Platelet 200,000/mm3\nESR 30 mm/hr (참고치 0-20), CRP 4 mg/L,\nBUN/Cr 20.8/1.5 mg/dL, IgA 405 mg/dL (참고치 113-563)",
+ "options": [
+  "dermatomyositis",
+  "Henoch-Schonlein purpura",
+  "systemic lupus erythematosus",
+  "immune thrombocytopenic purpura",
+  "thrombotic thrombocytopenic purpura"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "[감염내과 / 소아청소년과]\nHenoch-Schonlein purpura (헤노흐-쉔라인 자반병) : 전신성 혈관염, 상기도 감염 선행 - 피부 자반증, 복통, 관절증상, 신증상 - IgA 50% 정도 증가 - 치료는 대증치료, Prednisone (관절통, 복부 통증 완화)\n; Hematuria, Skin, Purpura, Pain (abdomen, joints)\ncf. Idiopathic thrombocytopenic purpura (ITP) : 어린 아이, 바이러스 감염 - 출혈, 자반, 신비대x, 림프비대x, PLT 만 감소 - 치료는 prednisolone, IVIG, splenectomy\nThrombotic thrombocytopenic purpura (TTP) : 혈소판 감소, 보라색 발진, 빈혈, 단백뇨, 혈뇨 ; AKI 동반되기도 - PLT 감소, PBS - 원인 질환 치료, 혈장 교환술, Prednisone, splenectomy\n피부근염 (Dermatomyositis) : 근력 저하에 앞서 매우 특징적인 피부 발진이 먼저 - 윗눈꺼풀의 붓기와 함께 자주색을 띠는 헬리오트로프 발진(heliotrope rash)과, 얼굴이나 가슴의 붉은 발진, 주먹을 쥐었을 때 손등 부위의 홍반과 피부가 보랏빛이 되면서 벗겨지는 고트론 징후(Gottron sign)\n=> ESR, Cr mild elevation, purpra, abd. pain, ankle pain, 감기약 - HSP",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-103",
+ "answer_raw": "2",
+ "stem_clean": "12세 여아가 다리에 붉은색의 다양한 크기의 붉은색 발진이 생겨서 왔다. 복통과 설사가 있으며, 발목 통증도 호소하였다. 최근에 감기약을 복용하였다. 혈액검사 결과는 다음과 같다. 진단은?\nWBC 10,000/mm3, Hb 12 g/dL, Platelet 200,000/mm3\nESR 30 mm/hr (참고치 0-20), CRP 4 mg/L,\nBUN/Cr 20.8/1.5 mg/dL, IgA 405 mg/dL (참고치 113-563)",
+ "options_clean": [
+  "dermatomyositis",
+  "Henoch-Schonlein purpura",
+  "systemic lupus erythematosus",
+  "immune thrombocytopenic purpura",
+  "thrombotic thrombocytopenic purpura"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0', '1.5', '10000', '113', '20'] extra=[]"
+}

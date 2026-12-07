@@ -1,0 +1,39 @@
+{
+ "src_page": 121,
+ "qnum": "99",
+ "stem": "68세 남자가 숨이 차서 왔다. 40갑년의 흡연력으로, 10년 전 만성폐쇄성폐질환이 의심된다고 들었으나 특별한 치료는 받지 않았다. 혈액검사 결과는 아래와 같다. 조치는?\n혈액검사 : WBC 11,800/mm3, Hb 15.5 g/dL, Hct 42.0%, platelet 297,000/mm3\n동맥혈가스분석 : pH 7.309, PaCO2 63.0 mmHg, PaO2 65.5 mmHg, HCO3- 34.0 mmol/L",
+ "options": [
+  "IV steroid",
+  "IV antibiotics",
+  "short acting beta-2 agonist",
+  "mechanical ventilator",
+  "pulmonary rehabilitation"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": "[호흡기내과]\n만성폐쇄성폐질환 (COPD) : 폐기종, 만성 기관지염, small airway disease - 흡연, 기도 과민성\n증상 : 기침, 객담, exertional dyspnea, 흡연자 - Barrel chest\n진단 : PFT (확장제 흡입 후 FEV1/FVC < 70% 이면 비가역적 기도폐쇄), CXR 에서 increased lung volume\n치료 : 금연, 기관지확장제, 흡입형 스테로이드, 산소, 폐렴구균백신\nFEV<50% or 급성악화 2번 이상: ICS+LABA FEV>50% and 급성악화 1번 평가: SAMA or LAMA\n급성 악화에서: O2 (sat>90 유지), 속효성 기관지 확장제, 항생제, 경구 스테로이드\nCOPD 의 급성 악화 (Acute exacerbation of COPD) : 원인 infection m/c, arrhythmia, pneumothorax, pulmonary thromboembolism\n치료 : short acting bronchodilators, antibiotics, oral glucocorticoid, O2 (m/l, sat > 90%, PaO2 60-65 유지),\nMechanical ventilation (NIPPV, 적응증 PaCO2 > 45mmHg or pH < 7.35)\n기계 환기 (Mechanical ventilator) : 적응증 - 저산소혈증과 동반된 급성 호흡부전, 고탄산형 환기부전\n(1) Hypoxemic respiratory failure : FiO2 > 0.6 임에도 불구하고 SaO2 < 90%\n(2) Hypercarbic respiratory failure : PCO2 > 50mmHg, pH < 7.30\nMechanical ventilation (MV) 적용 기준 PaO2 < 55mmHg or pH < 7.30",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-99",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2021-training/p0121-1.webp"
+ ],
+ "stem_clean": "68세 남자가 숨이 차서 왔다. 40갑년의 흡연력으로, 10년 전 만성폐쇄성폐질환이 의심된다고 들었으나 특별한 치료는 받지 않았다. 혈액검사 결과는 아래와 같다. 조치는?\n혈액검사 : WBC 11,800/mm3, Hb 15.5 g/dL, Hct 42.0%, platelet 297,000/mm3\n동맥혈가스분석 : pH 7.309, PaCO2 63.0 mmHg, PaO2 65.5 mmHg, HCO3- 34.0 mmol/L",
+ "options_clean": [
+  "IV steroid",
+  "IV antibiotics",
+  "short acting beta-2 agonist",
+  "mechanical ventilator",
+  "pulmonary rehabilitation"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['11800', '15.5', '297000', '34.0', '42.0'] extra=[]"
+}

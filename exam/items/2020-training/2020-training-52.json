@@ -1,0 +1,56 @@
+{
+ "src_page": 62,
+ "qnum": "52",
+ "stem": "38세 여자가 어지럼다 왔다. 혈액 검사 결과는 다음과 같다. 한 가지를 고르시오.\nRBC 2,510,000/mm3, Hb 7.5 g/dL, Hct 24%, MCV 90 fL, MCH 30 pg, MCHC 33%\nWBC 8,900/mm3 (neutrophil 62%, eosinophil 5%, basophil 1%, monocyte 10%, lymphocyte 22%)\nplatelet 437,000/mm3, reticulocyte 18.7%, ferritin 40 ng/L, LDH 887 IU/L (참고치 80-200)\ndirect Coombs test 양성",
+ "options": [
+  "거대적아구성빈혈",
+  "골수이형성증후군",
+  "급성골수구성백혈병",
+  "급성림프구성백혈병",
+  "급성출혈성빈혈",
+  "불응성빈혈",
+  "유전성구상적혈구증",
+  "자가면역성용혈성빈혈",
+  "재생불량성빈혈",
+  "적아구증",
+  "지중해빈혈",
+  "철결핍빈혈",
+  "철적모구성빈혈"
+ ],
+ "answer": "8",
+ "answer_source": "가답안",
+ "explanation": "[혈액내과]\n★ 어지러움: 발초성(BPPV, 전정신경염(감염), 메니에르병(물찬), 중추성(소뇌경색), 기질성(기립성, 저혈당/빈혈)\n빈혈의 초기 접근: MCV, reticulocyte count\nHb 7.5 -> anemia ; MCV normal range ; reticulocyte 18.75 > 2.5 -> 용혈 또는 실혈 ; direct Coombs test (+) -> 혼자 RBC 에 IgG 나 보체 부착되어 있으면 응집 발생\n용혈성 빈혈(Hemolytic anemia) : RPI > 2.5\n자가면역 용혈성 빈혈(Autoimmune hemolytic anemia, AIHA) : RBC Ag 에 대한 자가 항체, 약물 등으로 RBC 파괴 - Coomb's test 양성 - 치료는 Prednisone (+Rituximab), 약물 안되면 splenectomy",
+ "explanation_source": "혈액내과",
+ "images_hint": [],
+ "flags": [
+  "duplicate_page_63",
+  "options_unusual"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-52",
+ "answer_raw": "8",
+ "images": [
+  "exam/images/2020-training/p0062-1.webp"
+ ],
+ "stem_clean": "38세 여자가 어지럼다 왔다. 혈액 검사 결과는 다음과 같다. 한 가지를 고르시오.\nRBC 2,510,000/mm3, Hb 7.5 g/dL, Hct 24%, MCV 90 fL, MCH 30 pg, MCHC 33%\nWBC 8,900/mm3 (neutrophil 62%, eosinophil 5%, basophil 1%, monocyte 10%, lymphocyte 22%)\nplatelet 437,000/mm3, reticulocyte 18.7%, ferritin 40 ng/L, LDH 887 IU/L (참고치 80-200)\ndirect Coombs test 양성",
+ "options_clean": [
+  "거대적아구성빈혈",
+  "골수이형성증후군",
+  "급성골수구성백혈병",
+  "급성림프구성백혈병",
+  "급성출혈성빈혈",
+  "불응성빈혈",
+  "유전성구상적혈구증",
+  "자가면역성용혈성빈혈",
+  "재생불량성빈혈",
+  "적아구증",
+  "지중해빈혈",
+  "철결핍빈혈",
+  "철적모구성빈혈"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1', '10', '18.7', '200', '22'] extra=[]"
+}

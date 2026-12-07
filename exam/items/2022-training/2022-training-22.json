@@ -1,0 +1,41 @@
+{
+ "src_page": 26,
+ "qnum": "22",
+ "stem": "52세 남자가 속쓰림과 소화불량으로 왔다. 식도위내시경에서 십이지장 궤양과 CLO test 양성을 확인하였고, 2주일간 제균요법을 시행하였다. 제균 치료 확인 검사시기와 방법은?",
+ "options": [
+  "1주 후 UBT",
+  "2주 후 CLO test",
+  "2주 후 UBT",
+  "4주 후 CLO test",
+  "4주 후 UBT"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "[소화기내과] 소화성 궤양 PUD peptic ulcer disease\n- 활동성 염증에 의해 위장, 십이지장의 점막, 점막하층 손상\n- sx. : 공복시 속쓰림, 음식물 섭취에 의해 완화되는 명치끝 통증 - 궤양, 천공, 구역, 구토, 흑색변\n- tx. : PPI, H2RA, P-CAB\n1) Aspirin, NSAIDs - 중단할 수 없을 때는 PPI / 중단 가능하면 PPI + H2 RA\n2) H.pylori - \"PAC\" Amoxicillin, Clarithromycin, PPI / 2제 PPI + BIS + MET + TET\n- 제균 확인 검사 : UBT** (4-8주, PPI 2주 중단, 항생제 4주 중단), 내시경 필요한 경우 CLO test, 조직검사 가능 - 영유아는 분변항원검사 가능 / 혈청검사는 부적절\ncf. 십이지장 궤양은 일반적으로 f/u EGD 안함\n=> 교과서적인 f/u 은 UBT, 4-8주 후, 보기에서 가능한 것은 5번\n*2020 인트레이닝 67번 비슷",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-22",
+ "answer_raw": "5",
+ "stem_raw": "52세 남자가 속쓰림과 소화불량으로 왔다. 식도위내시경에서 십이지장 궤양과 CLO test 양성을 확인하였고, 2주일간 제균요법을 시행하였다. 제균 치료 확인 검사시기와 방법은?",
+ "stem_clean": "52세 남자가 속쓰림과 소화불량으로 왔다. 식도위내시경에서 십이지장 궤양과 CLO test 양성을 확인하였고, 2주일간 제균요법을 시행하였다. 제균 치료 확인 검사 시기와 방법은?",
+ "options_raw": [
+  "1주 후 UBT",
+  "2주 후 CLO test",
+  "2주 후 UBT",
+  "4주 후 CLO test",
+  "4주 후 UBT"
+ ],
+ "options_clean": [
+  "1주 후 UBT",
+  "2주 후 CLO test",
+  "2주 후 UBT",
+  "4주 후 CLO test",
+  "4주 후 UBT"
+ ],
+ "rewrite": "ok"
+}

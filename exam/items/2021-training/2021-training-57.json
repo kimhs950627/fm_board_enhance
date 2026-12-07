@@ -1,0 +1,41 @@
+{
+ "src_page": 71,
+ "qnum": "57",
+ "stem": "20세 여자가 1년 전부터 반복되는 기침, 코막힘, 두통, 안면 통증으로 왔다. 타병원에서 시행한 PFT 에서 fEV1=80.1% 였고, 기관지확장제에 6.4% 호전을 보였다. 부비동 X-선 <사진>은 다음과 같다. 부비동 컴퓨터단층촬영에서 부비강내 용종이 보였다. 적절한 조치는?",
+ "options": [
+  "항히스타민제 복용",
+  "항생제 비강내 투여",
+  "항히스타민제 비강내 투여",
+  "스테로이드제 비강내 투여",
+  "부비동 내시경 수술"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "[이비인후과] 급성 부비동염 (Acute sinusitis) : 대부분 바이러스 감염, 알레르기 비염 선생, 이후 이차적 세균 감염, m/c S. pneumoniae - 통증, 비루, 비폐색, 발열 - x-ray 에서 air-fluid level, 동점막 비후 소견\n- Tx. : Antibiotics (Amoxicillin, 반응 안하면 augmentin, 혐기성 의심시 metronidazole, clindamycin), 점막수축제 (pseudoephedrine) cf. Pseudoephedrine 은 3-5일만 사용, 5일 이상 사용시 rhinitis medicamentosa)\n만성 부비동염 (Chronic sinusitis) : 화농성 비루 m/c, 전신적 증상 및 통증을 동반하지 않음 - x-ray, CT (진단 및 치료에 반드시 필요) - 항생제, CT 로 병변이 확인된 경우 부비동 내시경시술",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "부비동 X-선 사진. 원형으로 확대된 부비동 부위가 보이며, 좌측에 'R' 표시가 있음"
+ ],
+ "flags": [
+  "cross_page"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-57",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2021-training/p0071-page.webp"
+ ],
+ "stem_clean": "20세 여자가 1년 전부터 반복되는 기침, 코막힘, 두통, 안면 통증으로 왔다. 타병원에서 시행한 PFT 에서 fEV1=80.1% 였고, 기관지확장제에 6.4% 호전을 보였다. 부비동 X-선 <사진>은 다음과 같다. 부비동 컴퓨터단층촬영에서 부비강내 용종이 보였다. 적절한 조치는?",
+ "options_clean": [
+  "항히스타민제 복용",
+  "항생제 비강내 투여",
+  "항히스타민제 비강내 투여",
+  "스테로이드제 비강내 투여",
+  "부비동 내시경 수술"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['pft'] extra=[]"
+}

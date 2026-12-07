@@ -1,0 +1,36 @@
+{
+ "src_page": 19,
+ "qnum": "36",
+ "stem": "50대 남자 5일간 지속되는 딸꾹질로 내원, 이전에 위암으로 subtotal gastrectomy 시행한 병력 존재. 과음, 과식하면 나타난다고 하며 한달에 몇 번씩 (1-2번) 재발한다고 함. 치료는?",
+ "options": [
+  "금식",
+  "발프로에이트",
+  "다이아제팜",
+  "오메프라졸",
+  "클로르프로마진"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-36",
+ "images": [
+  "exam/images/2025-exam/p0019-1.webp"
+ ],
+ "stem_clean": "50대 남자 5일간 지속되는 딸꾹질로 내원, 이전에 위암으로 subtotal gastrectomy 시행한 병력 존재. 과음, 과식하면 나타난다고 하며 한달에 몇 번씩 (1-2번) 재발한다고 함. 치료는?",
+ "options_clean": [
+  "금식",
+  "발프로에이트",
+  "다이아제팜",
+  "오메프라졸",
+  "클로르프로마진"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['gastrectomy'] extra=[]"
+}

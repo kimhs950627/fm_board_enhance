@@ -1,0 +1,43 @@
+{
+ "src_page": 53,
+ "qnum": "44",
+ "stem": "28세 남자가 등에 혹이 만져진다고 왔다. 등에 직경 3cm 의 반구형 돌출 병변은 촉진 시 말랑말랑하고 하부 조직으로부터 가동성이 있었다. 중심부에는 면포와 같은 개구부가 있어 압박을 가하여 짜 보았더니 악취가 심한 치즈 모양의 물질이 나왔다. 적절한 진단은?",
+ "options": [
+  "Bowen 병",
+  "표피낭종 (epidermal cyst)",
+  "피부섬유종 (dermatofibroma)",
+  "지루각화증 (seborrheic keratosis)",
+  "에크린땀샘낭종 (eccrine hidrocystoma)"
+ ],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": "표피낭종 (epidermal cyst) : 외상, 마찰 자주 받는 부위, 퀴놀/귀/사타구니 등 어디서나\n0.5~5cm, 반구형 종괴, 말랑말랑, 악취가 나는 치즈 모양 지방질, 연화된 각질\n치료: 낭종적출술, 크거나 염증 반복되면 수술 고려\ncf. 피부섬유종 (dermatofibroma) : 붉은색에서 갈색을 띠는 작은 돌기 - 성인, 단단 - 수술적 방법 (단순 절제), 증상 없다면 봐도 된다\n지루각화증 (seborrheic keratosis) : '검버섯' 갈색이나 검정색의 해롭지 않은 피부 종양, 노령\n에크린땀샘낭종 (eccrine hidrocystoma) : 중년 여성, 여름, 땀 흘릴 때 눈 주변 - 레이저, 보톡스 등\n보웬병 : 상피내 편평세포암, 등근 모양의 경계를 보이는 선명한 홍갈색 내지 갈색의 국소적 병변을 보이는 질환, 고령, 남성",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-44",
+ "answer_raw": "2",
+ "stem_raw": "28세 남자가 등에 혹이 만져진다고 왔다. 등에 직경 3cm 의 반구형 돌출 병변은 촉진 시 말랑말랑하고 하부 조직으로부터 가동성이 있었다. 중심부에는 면포와 같은 개구부가 있어 압박을 가하여 짜 보았더니 악취가 심한 치즈 모양의 물질이 나왔다. 적절한 진단은?",
+ "stem_clean": "28세 남자가 등에 혹이 만져진다고 왔다. 등에 직경 3cm의 반구형 돌출 병변은 촉진 시 말랑말랑하고 하부 조직으로부터 가동성이 있었다. 중심부에는 면포와 같은 개구부가 있어 압박을 가하여 짜 보았더니 악취가 심한 치즈 모양의 물질이 나왔다. 적절한 진단은?",
+ "options_raw": [
+  "Bowen 병",
+  "표피낭종 (epidermal cyst)",
+  "피부섬유종 (dermatofibroma)",
+  "지루각화증 (seborrheic keratosis)",
+  "에크린땀샘낭종 (eccrine hidrocystoma)"
+ ],
+ "options_clean": [
+  "Bowen 병",
+  "표피낭종 (epidermal cyst)",
+  "피부섬유종 (dermatofibroma)",
+  "지루각화증 (seborrheic keratosis)",
+  "에크린땀샘낭종 (eccrine hidrocystoma)"
+ ],
+ "rewrite": "ok"
+}

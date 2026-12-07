@@ -1,0 +1,23 @@
+{
+ "src_page": 20,
+ "qnum": null,
+ "stem": "Lt hemineglect 발생, 병변 Rt parietal",
+ "options": [],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-h8617cf0c",
+ "stem_clean": "Lt hemineglect 발생, 병변 Rt parietal",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['parietal'] extra=[]"
+}

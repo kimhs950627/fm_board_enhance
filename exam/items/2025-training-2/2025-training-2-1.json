@@ -1,0 +1,44 @@
+{
+ "src_page": 1,
+ "qnum": "1",
+ "stem": "28세 여자가 피로하다고 왔다. 최근 2개월 동안 체중이 4 kg 증가했다. 술과 담배는 하지 않는다. 1년 전 회사에서 시행한 건강검진과 이상소견은 없었다고 한다. 어머지가 갑상녀로 약물 치료 중이다. 키 163 cm, 몸무게 53 kg, 혈압 107/60 mmHg, 맥박 80회/분, 호흡 16회/분, 체온 36.5°C이다. 혈액검사 결과는 다음과 같다. 진단은? Hb 12.8 g/dL, WBC 7,550/mm³, platelet 226,000/mm³, FBS 98 mg/dL, BUN/Cr 6.0/0.53 mg/dL, AST/ALT/GPT 108/91/97 U/L, ALP 123 U/L, T-C 234 mg/dL, ESR 17 mm/hr, TSH 5.2 mIU/L (참고치, 0.34~4.25), fT4 0.71 ng/dL (참고치 0.8~1.7) T3 97.9 ng/dL (참고치, 76-190), TSI 1.2 IU/L (참고치, 0-1.0), anti-TPO Ab 1952.0 Ab IU/L (참고치, <35), anti-thyroglobulin Ab 169.8 IU/mL (참고치, <40)",
+ "options": [
+  "무증상갑상선",
+  "그레이브스병",
+  "아급성갑상선염",
+  "하시모토갑상선염",
+  "중독성다결절갑상선종"
+ ],
+ "answer": "라",
+ "answer_source": "가답안",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-1",
+ "answer_raw": "라",
+ "images": [
+  "exam/images/2025-training-2/p0001-1.webp"
+ ],
+ "stem_raw": "28세 여자가 피로하다고 왔다. 최근 2개월 동안 체중이 4 kg 증가했다. 술과 담배는 하지 않는다. 1년 전 회사에서 시행한 건강검진과 이상소견은 없었다고 한다. 어머지가 갑상녀로 약물 치료 중이다. 키 163 cm, 몸무게 53 kg, 혈압 107/60 mmHg, 맥박 80회/분, 호흡 16회/분, 체온 36.5°C이다. 혈액검사 결과는 다음과 같다. 진단은? Hb 12.8 g/dL, WBC 7,550/mm³, platelet 226,000/mm³, FBS 98 mg/dL, BUN/Cr 6.0/0.53 mg/dL, AST/ALT/GPT 108/91/97 U/L, ALP 123 U/L, T-C 234 mg/dL, ESR 17 mm/hr, TSH 5.2 mIU/L (참고치, 0.34~4.25), fT4 0.71 ng/dL (참고치 0.8~1.7) T3 97.9 ng/dL (참고치, 76-190), TSI 1.2 IU/L (참고치, 0-1.0), anti-TPO Ab 1952.0 Ab IU/L (참고치, <35), anti-thyroglobulin Ab 169.8 IU/mL (참고치, <40)",
+ "stem_clean": "28세 여자가 피로를 주소로 내원하였다. 최근 2개월 동안 체중이 4 kg 증가하였다. 술과 담배는 하지 않는다. 1년 전 회사에서 시행한 건강검진에서 이상소견은 없었다고 한다. 어머니가 갑상선 질환으로 약물 치료 중이다. 키 163 cm, 몸무게 53 kg, 혈압 107/60 mmHg, 맥박 80회/분, 호흡 16회/분, 체온 36.5°C이다. 혈액검사 결과는 다음과 같다. 진단은? Hb 12.8 g/dL, WBC 7,550/mm³, platelet 226,000/mm³, FBS 98 mg/dL, BUN/Cr 6.0/0.53 mg/dL, AST/ALT/GPT 108/91/97 U/L, ALP 123 U/L, T-C 234 mg/dL, ESR 17 mm/hr, TSH 5.2 mIU/L (참고치 0.34~4.25), fT4 0.71 ng/dL (참고치 0.8~1.7), T3 97.9 ng/dL (참고치 76~190), TSI 1.2 IU/L (참고치 0~1.0), anti-TPO Ab 1952.0 Ab IU/L (참고치 <35), anti-thyroglobulin Ab 169.8 IU/mL (참고치 <40)",
+ "options_raw": [
+  "무증상갑상선",
+  "그레이브스병",
+  "아급성갑상선염",
+  "하시모토갑상선염",
+  "중독성다결절갑상선종"
+ ],
+ "options_clean": [
+  "무증상 갑상선",
+  "그레이브스병",
+  "아급성 갑상선염",
+  "하시모토 갑상선염",
+  "중독성 다결절 갑상선종"
+ ],
+ "rewrite": "ok"
+}

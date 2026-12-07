@@ -1,0 +1,38 @@
+{
+ "src_page": 8,
+ "qnum": null,
+ "stem": "40세 남자가 어제부터 열이 나고 온몸이 아프다며 왔다. 기침과 콧물이 있고 침 삼킬 때 목이 아프다. 7살 아들이 5일 전 비슷한 증상이 있었고, 감기약 복용 후 호전 중이다. 혈압 120/80 mmHg, 맥박 78회/분, 호흡 20회/분, 체온 39.2°C이다. 혈액검사 결과는 다음과 같다. 가슴 X선 <사진>이다. 추가 검사는?\nHb 12.8 g/dL, WBC 4,600/mm³ (Neutro 42%, Lympho 45%),\nplatelet 167,000/mm³,\nBUN/Cr 7.0/0.6 mg/dL,\nAST/ALT 28/31 U/L,\nCRP 5 mg/L (참고치, <10)",
+ "options": [
+  "pneumococcal antigen",
+  "influenza A/B antigen",
+  "mycoplasma antibody",
+  "legionella antibody",
+  "Widal test"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "흉부 X선 사진"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-hdaef6844",
+ "images": [
+  "exam/images/2025-training-1-ans/p0008-2.webp"
+ ],
+ "stem_clean": "40세 남자가 어제부터 열이 나고 온몸이 아프다며 왔다. 기침과 콧물이 있고 침 삼킬 때 목이 아프다. 7살 아들이 5일 전 비슷한 증상이 있었고, 감기약 복용 후 호전 중이다. 혈압 120/80 mmHg, 맥박 78회/분, 호흡 20회/분, 체온 39.2°C이다. 혈액검사 결과는 다음과 같다. 가슴 X선 <사진>이다. 추가 검사는?\nHb 12.8 g/dL, WBC 4,600/mm³ (Neutro 42%, Lympho 45%),\nplatelet 167,000/mm³,\nBUN/Cr 7.0/0.6 mg/dL,\nAST/ALT 28/31 U/L,\nCRP 5 mg/L (참고치, <10)",
+ "options_clean": [
+  "pneumococcal antigen",
+  "influenza A/B antigen",
+  "mycoplasma antibody",
+  "legionella antibody",
+  "Widal test"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.6', '10', '12.8', '167000', '28'] extra=[]"
+}

@@ -1,0 +1,35 @@
+{
+ "src_page": 89,
+ "qnum": null,
+ "stem": "임신 30주 태아 하위10퍼센타일, 비수축검사 포함 검사들 모두 정상",
+ "options": [
+  "경과관찰",
+  "3주마다 초음파",
+  "제왕절개"
+ ],
+ "answer": "경과관찰",
+ "answer_source": "원문",
+ "explanation": "저는 경과관찰 했네요",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-he97f3b4e",
+ "answer_raw": "경과관찰",
+ "stem_raw": "임신 30주 태아 하위10퍼센타일, 비수축검사 포함 검사들 모두 정상",
+ "stem_clean": "임신 30주 태아가 하위 10퍼센타일에 해당하고, 비수축검사를 포함한 검사들이 모두 정상이다.",
+ "options_raw": [
+  "경과관찰",
+  "3주마다 초음파",
+  "제왕절개"
+ ],
+ "options_clean": [
+  "경과관찰",
+  "3주마다 초음파",
+  "제왕절개"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,23 @@
+{
+ "src_page": 19,
+ "qnum": "104",
+ "stem": "Mi+심부전 furosemide",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-104",
+ "stem_clean": "Mi+심부전 furosemide",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['furosemide'] extra=[]"
+}

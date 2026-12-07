@@ -1,0 +1,45 @@
+{
+ "src_page": 20,
+ "qnum": "38",
+ "stem": "30세 남자가 빙판길에서 넘어져 좌측 흉부를 부딪힌 뒤부터 흉통과 호흡곤란이 심해져 응급실로 내원했다. 내원 시 의식은 명료하며 활력징후는 BP 105/76 mmHg, HR 118/min, RR 32/min, SpO₂ 86%(room air)이다. 좌측 흉부에 압통이 있고, 청진에서 좌측 호흡음이 현저히 감소되어 있다. 경정맥 팽창이 관찰된다. 다음 중 가장 적절한 즉각적 처치는?",
+ "options": [
+  "산소 투여하면서 경과관찰",
+  "흉곽천자(needle decompression)",
+  "수술적 치료(개흉술)",
+  "흉관삽입(tube thoracostomy)",
+  "흉부 전산화단층촬영(CT)"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-38",
+ "images": [
+  "exam/images/2025-exam/p0020-1.webp"
+ ],
+ "stem_raw": "30세 남자가 빙판길에서 넘어져 좌측 흉부를 부딪힌 뒤부터 흉통과 호흡곤란이 심해져 응급실로 내원했다. 내원 시 의식은 명료하며 활력징후는 BP 105/76 mmHg, HR 118/min, RR 32/min, SpO₂ 86%(room air)이다. 좌측 흉부에 압통이 있고, 청진에서 좌측 호흡음이 현저히 감소되어 있다. 경정맥 팽창이 관찰된다. 다음 중 가장 적절한 즉각적 처치는?",
+ "stem_clean": "30세 남자가 빙판길에서 넘어져 좌측 흉부를 부딪힌 뒤부터 흉통과 호흡곤란이 심해져 응급실로 내원했다. 내원 시 의식은 명료하며 활력징후는 BP 105/76 mmHg, HR 118/min, RR 32/min, SpO₂ 86%(room air)이다. 좌측 흉부에 압통이 있고, 청진에서 좌측 호흡음이 현저히 감소되어 있다. 경정맥 팽창이 관찰된다. 다음 중 가장 적절한 즉각적 처치는?",
+ "options_raw": [
+  "산소 투여하면서 경과관찰",
+  "흉곽천자(needle decompression)",
+  "수술적 치료(개흉술)",
+  "흉관삽입(tube thoracostomy)",
+  "흉부 전산화단층촬영(CT)"
+ ],
+ "options_clean": [
+  "산소 투여하면서 경과관찰",
+  "흉곽천자(needle decompression)",
+  "수술적 치료(개흉술)",
+  "흉관삽입(tube thoracostomy)",
+  "흉부 전산화단층촬영(CT)"
+ ],
+ "rewrite": "ok"
+}

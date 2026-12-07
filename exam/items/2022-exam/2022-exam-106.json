@@ -1,0 +1,43 @@
+{
+ "src_page": 34,
+ "qnum": "106",
+ "stem": "30대 남자. 의식소실로 내원. 과거 무서운 영화보다가 실신했던 적 있음. 심전도 및 다른 검사 결과 정상. 검사는?(R형, 2개)",
+ "options": [
+  "holter monitoring",
+  "tilt test",
+  "EEG",
+  "Echocardiography",
+  "treadmill test 등"
+ ],
+ "answer": "tilt test, Echo",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "uncertain"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-106",
+ "answer_raw": "tilt test, Echo",
+ "stem_raw": "30대 남자. 의식소실로 내원. 과거 무서운 영화보다가 실신했던 적 있음. 심전도 및 다른 검사 결과 정상. 검사는?(R형, 2개)",
+ "stem_clean": "30대 남자가 의식소실로 내원하였다. 과거 무서운 영화를 보다가 실신한 적이 있다. 심전도 및 다른 검사 결과는 정상이었다. 추가로 시행할 검사는? (2개)",
+ "options_raw": [
+  "holter monitoring",
+  "tilt test",
+  "EEG",
+  "Echocardiography",
+  "treadmill test 등"
+ ],
+ "options_clean": [
+  "Holter monitoring",
+  "Tilt test",
+  "EEG",
+  "Echocardiography",
+  "Treadmill test"
+ ],
+ "rewrite": "ok"
+}

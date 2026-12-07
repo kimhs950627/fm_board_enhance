@@ -1,0 +1,40 @@
+{
+ "src_page": 38,
+ "qnum": "75",
+ "stem": "58세 남자가 수개월 전부터 점차 악화되는 운동 시 호흡곤란과 마른기침으로 내원하였다. 과거력에서 광산에서 20년간 근무후 최근에는 채소밭 일을 하고 있다. 흡연력 30갑년. 양측 폐기저부에서 미세 수포음청진 CXR에서 흉막판(pleural plaques) 석회화 소견이 관찰된다. 이 환자에서 가장 가능성이 높은 진단은?",
+ "options": [
+  "규폐증(Silicosis)",
+  "진폐증(pneumoconiosis)",
+  "폐암",
+  "석면폐증(Asbestosis)",
+  "과민성 폐렴 (hypersensitivity pneumonitis)"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-75",
+ "stem_raw": "58세 남자가 수개월 전부터 점차 악화되는 운동 시 호흡곤란과 마른기침으로 내원하였다. 과거력에서 광산에서 20년간 근무후 최근에는 채소밭 일을 하고 있다. 흡연력 30갑년. 양측 폐기저부에서 미세 수포음청진 CXR에서 흉막판(pleural plaques) 석회화 소견이 관찰된다. 이 환자에서 가장 가능성이 높은 진단은?",
+ "stem_clean": "58세 남자가 수개월 전부터 점차 악화되는 운동 시 호흡곤란과 마른기침으로 내원하였다. 과거력에서 광산에서 20년간 근무한 후 최근에는 채소밭 일을 하고 있다. 흡연력 30갑년. 양측 폐기저부에서 미세 수포음이 청진되고, CXR에서 흉막판(pleural plaques) 석회화 소견이 관찰된다. 이 환자에서 가장 가능성이 높은 진단은?",
+ "options_raw": [
+  "규폐증(Silicosis)",
+  "진폐증(pneumoconiosis)",
+  "폐암",
+  "석면폐증(Asbestosis)",
+  "과민성 폐렴 (hypersensitivity pneumonitis)"
+ ],
+ "options_clean": [
+  "규폐증(Silicosis)",
+  "진폐증(pneumoconiosis)",
+  "폐암",
+  "석면폐증(Asbestosis)",
+  "과민성 폐렴(hypersensitivity pneumonitis)"
+ ],
+ "rewrite": "ok"
+}

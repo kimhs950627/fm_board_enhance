@@ -1,0 +1,25 @@
+{
+ "src_page": 2,
+ "qnum": "33",
+ "stem": "검사 다 정상인데 관절아픈 여자",
+ "options": [],
+ "answer": "섬유근통",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-33",
+ "answer_raw": "섬유근통",
+ "stem_raw": "검사 다 정상인데 관절아픈 여자",
+ "stem_clean": "검사 결과가 모두 정상인데 관절 통증을 호소하는 여자",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

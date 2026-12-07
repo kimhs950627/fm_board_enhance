@@ -1,0 +1,46 @@
+{
+ "src_page": 102,
+ "qnum": "82",
+ "stem": "38세 남자가 허리와 발바닥 통증으로 왔다. 6개월 전부터 왼쪽 발바닥이 아프기 시작했고, 5개월 전부터 허리도 아프다고 한다. 아침에 일어나면 허리가 뻣뻣하여 움직이기 힘들고, 허리 통증은 1시간 이상 지속되거나 어느 정도 활동을 하면 증상이 좋아진다고 한다. 혈압 120/70 mmHg, 맥박 76회/분, 호흡 20회/분, 체온 36.5도 이다. HLA-B27 양성이며, 골반 X-선 검사 <사진> 이다. 치료는?",
+ "options": [
+  "Aceclofenac",
+  "Sulfasalazine",
+  "Adalimumab",
+  "Methotrexate",
+  "Prednisolone"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": "[류마티스내과]\n허리, 발바닥 통증, HLA-B27 (+) > 강직성 척추염\ncf. HLA-B27 : AS, 소아 류마티스 관절염, 반응성 관절염, 단독 급성 앞포도막염\n강직성 척추염 (Ankylosing spondylitis, AS) : 10-20대 젊은 남성 호발, HLA-B27(+), x-ray 에서 sacroiliitis, bamboo spine\nSchober test (+), Chest expansion test\n증상 양상 : 40세 이전, 서서히, 운동에 의해 호전, 휴식에 의해 호전되지 않음, 급성 앞포도막염\n치료 : 자세, 운동법위 유지하는 운동치료가 기본, NSAIDs (Ibuprofen, Indomethacin, Naproxen, Piroxicam), Anti-TNF-a therapy (Infliximab, Etanercept, Adalimumab), Sulfasalazine (말초관절염 있는 경우, DMARDS - MTX)\nSulfasalazine 은 말초관절염이 있는 경우에만 효과적인 것으로 알려져 있음.",
+ "explanation_source": "원문",
+ "images_hint": [
+  "골반 전후방 X-선 사진"
+ ],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-82",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2020-training/p0102-page.webp"
+ ],
+ "stem_raw": "38세 남자가 허리와 발바닥 통증으로 왔다. 6개월 전부터 왼쪽 발바닥이 아프기 시작했고, 5개월 전부터 허리도 아프다고 한다. 아침에 일어나면 허리가 뻣뻣하여 움직이기 힘들고, 허리 통증은 1시간 이상 지속되거나 어느 정도 활동을 하면 증상이 좋아진다고 한다. 혈압 120/70 mmHg, 맥박 76회/분, 호흡 20회/분, 체온 36.5도 이다. HLA-B27 양성이며, 골반 X-선 검사 <사진> 이다. 치료는?",
+ "stem_clean": "38세 남자가 허리와 발바닥 통증으로 왔다. 6개월 전부터 왼쪽 발바닥이 아프기 시작했고, 5개월 전부터 허리도 아프다고 한다. 아침에 일어나면 허리가 뻣뻣하여 움직이기 힘들고, 허리 통증은 1시간 이상 지속되거나 어느 정도 활동을 하면 증상이 좋아진다고 한다. 혈압 120/70 mmHg, 맥박 76회/분, 호흡 20회/분, 체온 36.5도이다. HLA-B27 양성이며, 골반 X-선 검사는 <사진>과 같다. 치료는?",
+ "options_raw": [
+  "Aceclofenac",
+  "Sulfasalazine",
+  "Adalimumab",
+  "Methotrexate",
+  "Prednisolone"
+ ],
+ "options_clean": [
+  "Aceclofenac",
+  "Sulfasalazine",
+  "Adalimumab",
+  "Methotrexate",
+  "Prednisolone"
+ ],
+ "rewrite": "ok"
+}

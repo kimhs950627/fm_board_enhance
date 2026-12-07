@@ -1,0 +1,25 @@
+{
+ "src_page": 3,
+ "qnum": "70",
+ "stem": "담배 의존도 확인하는 질문",
+ "options": [],
+ "answer": "아침 첫 담배 언제 피냐",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-70",
+ "answer_raw": "아침 첫 담배 언제 피냐",
+ "stem_raw": "담배 의존도 확인하는 질문",
+ "stem_clean": "담배 의존도를 확인하는 질문은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

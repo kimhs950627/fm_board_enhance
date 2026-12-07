@@ -1,0 +1,30 @@
+{
+ "src_page": 1,
+ "qnum": "6",
+ "stem": "팔 부러져 있는 x-ray 사진 있고 발생 가능한 가장 심각한 합병증?",
+ "options": [],
+ "answer": "Volkman 씨 병",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "x-ray 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-6",
+ "answer_raw": "Volkman 씨 병",
+ "stem_raw": "팔 부러져 있는 x-ray 사진 있고 발생 가능한 가장 심각한 합병증?",
+ "stem_clean": "팔 골절이 보이는 X-ray 사진에서 발생 가능한 가장 심각한 합병증은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2022-exam/p0001-page.webp"
+ ]
+}

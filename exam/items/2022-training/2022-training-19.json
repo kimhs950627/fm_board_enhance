@@ -1,0 +1,34 @@
+{
+ "src_page": 22,
+ "qnum": "19",
+ "stem": "35세 여자가 어제부터 열이 난다며 왔다. 오른쪽 옆구리 통증이 있고, 어지럼, 오심과 구토가 심하다. 평소에 피곤할 때마다 간헐적으로 배뇨통과 잔뇨감이 있었으나 쉬면 괜찮아지곤 해서 그냥 지냈다고 한다. 혈압 100/70 mmHg, 맥박 92회/분, 호흡 18회/분, 체온 39.5도 이다. 오른쪽 늑골척추각 압통이 있다. 검사 결과는 아래와 같다. 치료는?\n혈액: 백혈구 12,400/mm3, 혈색소 11.9 g/dL, 혈소판 410,000/mm3\n총빌리루빈/직접빌리루빈 1.23/0.74 mg/dL\n혈액요소질소/크레아티닌 21/1.3 mg/dL\n소변: 잠혈 (-), 단백질 (+-), 아질산염 (+)\n백혈구 50-60/고배율시야, 적혈구 3-5/고배율시야",
+ "options": [
+  "ampicillin 경구투여",
+  "ceftriaxone 정맥주사",
+  "vancomycin 정맥주사",
+  "cefpodoxime 경구투여",
+  "ciprofloxacin 경구투여"
+ ],
+ "answer": "5",
+ "answer_source": "원문 정답",
+ "explanation": "[신장내과 / 비뇨의학과]\n요로 감염 (Urinary tract infection, UTI) : E.coli 가 가장 많음\n증상 : 'FUND' Frequency, Urgency, Nocturia, Dysuria, hesitancy, gross hematuria\n+ 급성 깔때기콩팥염 (APN) 의 경우 고열, 오한, CVA tenderness\ncf. 무증상 세균뇨 (Asymptomatic bacteriuria) : 소변 검사 상 세균뇨 + 증상이 전혀 없는 환자, 주로 임산부, 노인 - 치료하지 않는 것이 원칙\n* 무증상 세균뇨의 치료 적응증 : 임신, Urologic intervention 받을 환자\n급성 깔때기콩팥염 (Acute pyelonephritis, APN, 급성 신우신염) : 원인 E.coli, 상행성 감염, 여성\n증상 : 고열, 오한, 측복부 동통, 방광염 증상\ncf. Acute cystitis 와 달리 발열, 오한 등 전신 증상이 있다\n검사 : 소변 배양 검사, Tc-DMSA\n합병증 : 기종성 신우신염 (Emphysematous pyelonephritis, DM 환자), 콩팥 농양\n치료 : 1차 약제 Fluoroquinolone (oral ciproVoxacin 7일, 내성 많아 요새 잘 안씀), 2차 약제 (TMP-SMX, Bactrim 14일, 내성 확인 안하고 쓰는 경우 ceftriaxone IV)",
+ "explanation_source": "신장내과 / 비뇨의학과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-19",
+ "answer_raw": "5",
+ "stem_clean": "35세 여자가 어제부터 열이 난다며 왔다. 오른쪽 옆구리 통증이 있고, 어지럼, 오심과 구토가 심하다. 평소에 피곤할 때마다 간헐적으로 배뇨통과 잔뇨감이 있었으나 쉬면 괜찮아지곤 해서 그냥 지냈다고 한다. 혈압 100/70 mmHg, 맥박 92회/분, 호흡 18회/분, 체온 39.5도 이다. 오른쪽 늑골척추각 압통이 있다. 검사 결과는 아래와 같다. 치료는?\n혈액: 백혈구 12,400/mm3, 혈색소 11.9 g/dL, 혈소판 410,000/mm3\n총빌리루빈/직접빌리루빈 1.23/0.74 mg/dL\n혈액요소질소/크레아티닌 21/1.3 mg/dL\n소변: 잠혈 (-), 단백질 (+-), 아질산염 (+)\n백혈구 50-60/고배율시야, 적혈구 3-5/고배율시야",
+ "options_clean": [
+  "ampicillin 경구투여",
+  "ceftriaxone 정맥주사",
+  "vancomycin 정맥주사",
+  "cefpodoxime 경구투여",
+  "ciprofloxacin 경구투여"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.74', '1.23', '1.3', '11.9', '12400'] extra=[]"
+}

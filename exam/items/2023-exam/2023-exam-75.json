@@ -1,0 +1,29 @@
+{
+ "src_page": 46,
+ "qnum": "75",
+ "stem": "건선 사진, 악화요인은? 외상",
+ "options": [],
+ "answer": "외상",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "건선 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-75",
+ "answer_raw": "외상",
+ "stem_clean": "건선 사진, 악화요인은? 외상",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "option_count",
+ "images": [
+  "exam/images/2023-exam-sol/p0086-page.webp"
+ ]
+}

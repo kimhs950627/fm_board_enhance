@@ -1,0 +1,31 @@
+{
+ "src_page": 60,
+ "qnum": null,
+ "stem": "18세 남자가 식빵에 젬을 발라먹다가 갑자기 호흡곤란 생기고 응급실 방문했고 혈압 90/60으로 떨어졌다가 다시 혈압이 정상으로 돌아왔다. 앞으로 이 사람이 휴대하고 다녀야 할 것은?",
+ "options": [
+  "에피네프린 주사"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-hfaa86f05",
+ "stem_raw": "18세 남자가 식빵에 젬을 발라먹다가 갑자기 호흡곤란 생기고 응급실 방문했고 혈압 90/60으로 떨어졌다가 다시 혈압이 정상으로 돌아왔다. 앞으로 이 사람이 휴대하고 다녀야 할 것은?",
+ "stem_clean": "18세 남자가 식빵에 잼을 발라 먹다가 갑자기 호흡곤란이 생겨 응급실에 방문하였고, 혈압이 90/60으로 떨어졌다가 다시 정상으로 돌아왔다. 앞으로 이 사람이 휴대하고 다녀야 할 것은?",
+ "options_raw": [
+  "에피네프린 주사"
+ ],
+ "options_clean": [
+  "에피네프린 주사"
+ ],
+ "rewrite": "ok"
+}

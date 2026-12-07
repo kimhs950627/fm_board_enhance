@@ -1,0 +1,46 @@
+{
+ "src_page": 36,
+ "qnum": "32",
+ "stem": "26세 여자가 스키를 타고 내려오다 넘어진 후 오른쪽 무릎에 심한 통증을 느껴 걸을 수 없었다. 오른쪽 무릎 관절에 부종이 있으며, Lachman 검사는 양성이다. 손상받은 구조물은?",
+ "options": [
+  "Lateral collateral ligament",
+  "Medial collateral ligament",
+  "Anterior cruciate ligament",
+  "Posterior cruciate ligament",
+  "Patella"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "[정형외과] 무릎 손상\nMCL injury (내측측부인대 손상): 앉았다 젖고 일어날 때, 안쪽으로 꺾이는 것이 느껴짐 - Valgus stress test (Valgus 하서 20-30도 넘게 움직이면 양성)\nACL injury (전방십자인대 손상): Lachman's test (힌손 femur, 힌손 tibia 잡고 돌림), Anterior drawer test (무릎 굽힌 상태에서 검사자 방향으로 당김)\nMeniscus injury (반월상연골 손상): 계단 견다가 갑자기 힘 풀림 - McMurray test (무릎 아래 돌리면서 click 이면 양성), Apley's compression test (환자 눕히고 무릎 굽힌다음 경골 회외전, 통증시 양성)",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-32",
+ "answer_raw": "3",
+ "images": [
+  "exam/images/2020-training/p0036-1.webp"
+ ],
+ "stem_raw": "26세 여자가 스키를 타고 내려오다 넘어진 후 오른쪽 무릎에 심한 통증을 느껴 걸을 수 없었다. 오른쪽 무릎 관절에 부종이 있으며, Lachman 검사는 양성이다. 손상받은 구조물은?",
+ "stem_clean": "26세 여자가 스키를 타고 내려오다 넘어진 후 오른쪽 무릎에 심한 통증을 느껴 걸을 수 없었다. 오른쪽 무릎 관절에 부종이 있으며, Lachman 검사는 양성이다. 손상받은 구조물은?",
+ "options_raw": [
+  "Lateral collateral ligament",
+  "Medial collateral ligament",
+  "Anterior cruciate ligament",
+  "Posterior cruciate ligament",
+  "Patella"
+ ],
+ "options_clean": [
+  "Lateral collateral ligament",
+  "Medial collateral ligament",
+  "Anterior cruciate ligament",
+  "Posterior cruciate ligament",
+  "Patella"
+ ],
+ "rewrite": "ok"
+}

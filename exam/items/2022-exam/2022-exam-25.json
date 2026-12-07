@@ -1,0 +1,47 @@
+{
+ "src_page": 55,
+ "qnum": "25",
+ "stem": "35세 여자가 황녹색 분비물을 주소로 내원하였다. 현미경상 편모가 달린 타원형 물체가 관찰되었다 치료는?",
+ "options": [
+  "doxycycline",
+  "ciprofloxacin",
+  "metronidazole",
+  "?",
+  "?"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "붉게 발적된 자궁경부 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-25",
+ "stem_raw": "35세 여자가 황녹색 분비물을 주소로 내원하였다. 현미경상 편모가 달린 타원형 물체가 관찰되었다 치료는?",
+ "stem_clean": "35세 여자가 황녹색 분비물을 주소로 내원하였다. 현미경상 편모가 달린 타원형 물체가 관찰되었다. 치료는?",
+ "options_raw": [
+  "doxycycline",
+  "ciprofloxacin",
+  "metronidazole",
+  "?",
+  "?"
+ ],
+ "options_clean": [
+  "doxycycline",
+  "ciprofloxacin",
+  "metronidazole",
+  "?",
+  "?"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2022-exam/p0055-page.webp"
+ ]
+}

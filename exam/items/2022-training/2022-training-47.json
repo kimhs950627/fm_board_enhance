@@ -1,0 +1,34 @@
+{
+ "src_page": 55,
+ "qnum": "47",
+ "stem": "60세 여자가 손발 끝이 저리고 무디면서 전신 무기력감이 심해져 왔다. 16년 전 위암을 진단 받고 위전절제술을 시행 받았다. 혈액검사 결과는 다음과 같다. 조치는?\nWBC 3,900/mm3, Hb 8.8 g/dL, Hematocrit 28%, MCV 112 fL (참고치 79-93.3), Platelet 140,000/mm3",
+ "options": [
+  "transfusion",
+  "iron 투여",
+  "decitabine 투여",
+  "cyanocobalamin 투여",
+  "erythropoietin 투여"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "[혈액내과]\n거대적혈모구 빈혈 (Megaloblastic anemia) : folic acid (vit.B9), cobalamin (vit.B12) 부족\nfolic acid def. (섭취부족, 산양젖, 신경학적 증상o), cobalamin def. (채식주의자, 위절제술, 신경학적 증상x)\n임상 양상 : 설염 glossitis, sore tongue ; PBS - Hypersegmented neutrophil\n치료 : cobalamin 먼저 투여, folate",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-47",
+ "answer_raw": "5",
+ "stem_clean": "60세 여자가 손발 끝이 저리고 무디면서 전신 무기력감이 심해져 왔다. 16년 전 위암을 진단 받고 위전절제술을 시행 받았다. 혈액검사 결과는 다음과 같다. 조치는?\nWBC 3,900/mm3, Hb 8.8 g/dL, Hematocrit 28%, MCV 112 fL (참고치 79-93.3), Platelet 140,000/mm3",
+ "options_clean": [
+  "transfusion",
+  "iron 투여",
+  "decitabine 투여",
+  "cyanocobalamin 투여",
+  "erythropoietin 투여"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['112', '140000', '28', '3900', '79'] extra=[]"
+}

@@ -1,0 +1,45 @@
+{
+ "src_page": 39,
+ "qnum": null,
+ "stem": "여자노인. 손 관절이 아프고 pip dip에 결절이 있다고 문제에 나왔고 손을 많이 쓰면 악화된다는 히스토리가 있었습니다",
+ "options": [
+  "cppd",
+  "관절염",
+  "RA",
+  "gout"
+ ],
+ "answer": "골관절염",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "손 x ray 사진"
+ ],
+ "flags": [
+  "번호미상"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h3ab84853",
+ "answer_raw": "골관절염",
+ "stem_raw": "여자노인. 손 관절이 아프고 pip dip에 결절이 있다고 문제에 나왔고 손을 많이 쓰면 악화된다는 히스토리가 있었습니다",
+ "stem_clean": "여자 노인. 손 관절이 아프고 PIP, DIP에 결절이 있으며 손을 많이 쓰면 악화된다.",
+ "options_raw": [
+  "cppd",
+  "관절염",
+  "RA",
+  "gout"
+ ],
+ "options_clean": [
+  "CPPD",
+  "관절염",
+  "RA",
+  "gout"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam/p0039-page.webp"
+ ]
+}

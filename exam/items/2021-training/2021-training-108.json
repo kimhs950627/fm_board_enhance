@@ -1,0 +1,46 @@
+{
+ "src_page": 133,
+ "qnum": "108",
+ "stem": "65세 남자가 발열, 오한, 기침, 가래로 왔다. 지난 주에 독감으로 2일간 oseltamivir를 복용했다고 한다. 혈압은 150/90 mmHg, 맥박수는 분당 90회, 호흡수는 분당 24회, 체온은 38.3도 였으며, 우측 폐 하부에서 흡기시에 '빠지직' 소리가 들렸다. 흉부 X-선 <사진> 이다. 원인균은?",
+ "options": [
+  "S. aureus",
+  "H. influenza",
+  "S. pneumoniae",
+  "M. tuberculosis",
+  "M. pneumoniae"
+ ],
+ "answer": "3",
+ "answer_source": "정답",
+ "explanation": "폐렴 pneumonia\n- 폐실질의 염증 - 대엽성, 기관지, 간질성 / 지역사회획득, 병원내 (72hr)\n- 폐렴구균 (S. pneumoniae) 이 절반. 우리나라 결핵 감염 / 40세 이전은 '비정형 폐렴'\n- sx. : 기침, 열, 객담, 흉막성 흉통, 호흡곤란\n- 입원 기준 - CURB-65 - Confusion, blood Urea > 19, RR > 30, BP < 90/60, age >= 65\n- tx. : beta-lactam + macrolide / respiratory quinolone 'BMQ' [2022 인트]\n흡인성 폐렴 - metronidazole / pip/tazo / Imipenem\n답. 3) S. pneumoniae",
+ "explanation_source": "원문 해설",
+ "images_hint": [
+  "흉부 X-선 사진"
+ ],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-108",
+ "answer_raw": "3",
+ "images": [
+  "exam/images/2021-training/p0133-page.webp"
+ ],
+ "stem_raw": "65세 남자가 발열, 오한, 기침, 가래로 왔다. 지난 주에 독감으로 2일간 oseltamivir를 복용했다고 한다. 혈압은 150/90 mmHg, 맥박수는 분당 90회, 호흡수는 분당 24회, 체온은 38.3도 였으며, 우측 폐 하부에서 흡기시에 '빠지직' 소리가 들렸다. 흉부 X-선 <사진> 이다. 원인균은?",
+ "stem_clean": "65세 남자가 발열, 오한, 기침, 가래로 왔다. 지난 주에 독감으로 2일간 oseltamivir를 복용했다고 한다. 혈압은 150/90 mmHg, 맥박수는 분당 90회, 호흡수는 분당 24회, 체온은 38.3도였으며, 우측 폐 하부에서 흡기 시에 '빠지직' 소리가 들렸다. 흉부 X-선은 <사진>과 같다. 원인균은?",
+ "options_raw": [
+  "S. aureus",
+  "H. influenza",
+  "S. pneumoniae",
+  "M. tuberculosis",
+  "M. pneumoniae"
+ ],
+ "options_clean": [
+  "S. aureus",
+  "H. influenza",
+  "S. pneumoniae",
+  "M. tuberculosis",
+  "M. pneumoniae"
+ ],
+ "rewrite": "ok"
+}

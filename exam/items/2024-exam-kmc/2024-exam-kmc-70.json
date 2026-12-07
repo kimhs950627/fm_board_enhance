@@ -1,0 +1,29 @@
+{
+ "src_page": 71,
+ "qnum": "70",
+ "stem": "미복원 [0점] 미복원으로 점수없음, 호흡기파트 추정",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "워터마크 'KMC 2025.02'가 대각선으로 표시된 빈 표"
+ ],
+ "flags": [
+  "options_incomplete",
+  "미복원"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-70",
+ "stem_clean": "미복원 [0점] 미복원으로 점수없음, 호흡기파트 추정",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "empty",
+ "images": [
+  "exam/images/2024-exam-kmc/p0071-page.webp"
+ ]
+}

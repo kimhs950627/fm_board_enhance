@@ -1,0 +1,29 @@
+{
+ "src_page": 47,
+ "qnum": "130",
+ "stem": "고혈압 잘 관리하다가 갑자기 관리 안되는 여환 효율성 있게 확인하는 방법은?",
+ "options": [
+  "남은 약 모두 가져오기",
+  "과거 외래 부도 확인"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "아무도 정답을 모르는 문제",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-130",
+ "stem_clean": "고혈압 잘 관리하다가 갑자기 관리 안되는 여환 효율성 있게 확인하는 방법은?",
+ "options_clean": [
+  "남은 약 모두 가져오기",
+  "과거 외래 부도 확인"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['no-show']"
+}

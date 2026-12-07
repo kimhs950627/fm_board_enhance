@@ -1,0 +1,43 @@
+{
+ "src_page": 53,
+ "qnum": null,
+ "stem": "35세 남 버스운전기사 낮에 졸려 내원 수면시간은 부족하지만 밤에 가위 눌리고 힘이 빠짐. 치료는?",
+ "options": [
+  "Pemolin",
+  "Modafinil",
+  "Gabapentin",
+  "Imipramine",
+  "Valproic acid"
+ ],
+ "answer": "Modafinil",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_qnum"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h055c724d",
+ "answer_raw": "Modafinil",
+ "stem_raw": "35세 남 버스운전기사 낮에 졸려 내원 수면시간은 부족하지만 밤에 가위 눌리고 힘이 빠짐. 치료는?",
+ "stem_clean": "35세 남성 버스 운전기사가 낮에 졸려 내원하였다. 수면 시간은 부족하지만 밤에 가위 눌림과 힘이 빠지는 증상이 있다. 치료는?",
+ "options_raw": [
+  "Pemolin",
+  "Modafinil",
+  "Gabapentin",
+  "Imipramine",
+  "Valproic acid"
+ ],
+ "options_clean": [
+  "Pemolin",
+  "Modafinil",
+  "Gabapentin",
+  "Imipramine",
+  "Valproic acid"
+ ],
+ "rewrite": "ok"
+}

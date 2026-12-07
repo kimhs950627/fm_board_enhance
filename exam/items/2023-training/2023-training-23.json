@@ -1,0 +1,39 @@
+{
+ "src_page": 20,
+ "qnum": "23",
+ "stem": "37세 남자가 1주일 전부터 한쪽 머리가 아프다며 찾아왔다. 어제부터 구역, 구토, 발열이 동반되었다. 구토로 기운이 없어 걷기도 힘들며, 물건을 집을 때도 힘이 빠졌다. 최근 주변 이웃과 다툼이 잦아지고, 욕설도 심했다고 한다. 혈압 116/80 mmHg, 맥박 72회/분, 호흡 20회/분, 체온 37.9℃이다. 신경학적 검사에서 상하지 근력은 III/V이며 감각저하는 없다. 혈액검사 결과는 다음과 같다. 뇌 자기공명영상 <사진>이다. 진단은?\nHb 11.9 g/dL, WBC 12,000/mm3, Platelet 545,000/mm3,\nAST/ALT/GGT 22/14/114 U/L, BUN/Cr 16.4/0.93 mg/dL,\nGlucose 120 mg/dL, Total Cholesterol 279 mg/dL, ESR 100 mm/hr,\nhs-CRP 54.6 mg/L, HBs Ag/Ab(-/-), HCV Ab(+), HIV Ab(+),\nHIV RNA <20 copies/mL, T4 32.0%, T8 27.0% / T-cell subset 1.19",
+ "options": [
+  "cerebral infarction",
+  "brain tumor",
+  "cerebral abscess",
+  "subdural empyema",
+  "bacterial meningitis"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "환자의 랩을 보면 현재 HIV Ab(+) 로 AIDS 감염상태입니다. 이는 면역 체계에 영향을 미치며, 이로 인해 더 취약한 면역상태에서 기회감염 (본선지에서는 뇌내 감염)이 발생할 수 있습니다. 또한, HCV 양성 결과는 다른 감염 위험을 증가시킬 수 있습니다.\nMRI는 subdural 보다는 단순 cerebral abscess 로 생각되어집니다.\n4] 오답선지 해설 By KMC :\n㉮ 뇌경색(cerebral infarction): 혈액공급이 차단되어 뇌 조직이 손상되는 상태입니다.\n㉯ 뇌종양(brain tumor): 증상이 종양의 성장과 압력에 의해 발생할 수 있습니다.\n㉰ 뇌농양(cerebral abscess): 감염이 뇌 내에 국한되어 발생하는 농양입니다.\n㉱ 경막하 농양(subdural empyema): 뇌와 두개골 사이의 공간에 감염이 발생하는 상태입니다.\n㉲ 세균성 뇌막염(bacterial meningitis): 뇌막의 염증을 일으키는 감염입니다.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "뇌 자기공명영상 <사진>"
+ ],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-23",
+ "answer_raw": "3",
+ "images": [
+  "exam/images/2023-training/p0020-1.webp"
+ ],
+ "stem_clean": "37세 남자가 1주일 전부터 한쪽 머리가 아프다며 찾아왔다. 어제부터 구역, 구토, 발열이 동반되었다. 구토로 기운이 없어 걷기도 힘들며, 물건을 집을 때도 힘이 빠졌다. 최근 주변 이웃과 다툼이 잦아지고, 욕설도 심했다고 한다. 혈압 116/80 mmHg, 맥박 72회/분, 호흡 20회/분, 체온 37.9℃이다. 신경학적 검사에서 상하지 근력은 III/V이며 감각저하는 없다. 혈액검사 결과는 다음과 같다. 뇌 자기공명영상 <사진>이다. 진단은?\nHb 11.9 g/dL, WBC 12,000/mm3, Platelet 545,000/mm3,\nAST/ALT/GGT 22/14/114 U/L, BUN/Cr 16.4/0.93 mg/dL,\nGlucose 120 mg/dL, Total Cholesterol 279 mg/dL, ESR 100 mm/hr,\nhs-CRP 54.6 mg/L, HBs Ag/Ab(-/-), HCV Ab(+), HIV Ab(+),\nHIV RNA <20 copies/mL, T4 32.0%, T8 27.0% / T-cell subset 1.19",
+ "options_clean": [
+  "cerebral infarction",
+  "brain tumor",
+  "cerebral abscess",
+  "subdural empyema",
+  "bacterial meningitis"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.93', '1.19', '100', '11.9', '114'] extra=[]"
+}

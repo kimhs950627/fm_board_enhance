@@ -1,0 +1,36 @@
+{
+ "src_page": 4,
+ "qnum": "17",
+ "stem": "25?/M, 운동시 호흡곤란으로 내원, 용혈질환이나 호흡기질환의 가족력 없음 흉부 xray 정상 Hb 7점대? WBC wnl PLT wnl e' wnl AST/ALT 200대 LDH 100 T.bil/D.bil 7.0/0.8 PBS: spherocyte + osmotic fragility test + direct Coombs +",
+ "options": [
+  "G6PD deficiency",
+  "hereditary spherocytosis",
+  "autoimmune hemolytic anemia",
+  "paroxysmal nocturnal hematuria",
+  "sickle cell anemia"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "답만 있음\nGraclee ᄎ\n가족력 없고 direct coombs test positive라 autoimmune hemolytic anemia가 맞는 것 같아요",
+ "explanation_source": "전공의 카페",
+ "images_hint": [],
+ "flags": [
+  "no_answer"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-17",
+ "stem_clean": "25?/M, 운동시 호흡곤란으로 내원, 용혈질환이나 호흡기질환의 가족력 없음 흉부 xray 정상 Hb 7점대? WBC wnl PLT wnl e' wnl AST/ALT 200대 LDH 100 T.bil/D.bil 7.0/0.8 PBS: spherocyte + osmotic fragility test + direct Coombs +",
+ "options_clean": [
+  "G6PD deficiency",
+  "hereditary spherocytosis",
+  "autoimmune hemolytic anemia",
+  "paroxysmal nocturnal hematuria",
+  "sickle cell anemia"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['direct', 'fragility', 'osmotic', 'pbs', 'spherocyte'] extra=[]",
+ "answer_raw": "3"
+}

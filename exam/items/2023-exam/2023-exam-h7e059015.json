@@ -1,0 +1,40 @@
+{
+ "src_page": 41,
+ "qnum": null,
+ "stem": "2년전 대동맥 수술하고 거의 집에서만 지낸 할아버지. 몇일전부터 기침, 식욕부진, 기력저하, 발열..",
+ "options": [
+  "폐렴",
+  "폐결핵"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "엑스레이사진(우측 폐에 rul, rll? hazziness)"
+ ],
+ "flags": [
+  "options_incomplete",
+  "번호미상",
+  "보기불완전"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h7e059015",
+ "stem_raw": "2년전 대동맥 수술하고 거의 집에서만 지낸 할아버지. 몇일전부터 기침, 식욕부진, 기력저하, 발열..",
+ "stem_clean": "2년 전 대동맥 수술을 받고 거의 집에서만 지내는 할아버지가 며칠 전부터 기침, 식욕부진, 기력저하, 발열을 보인다.",
+ "options_raw": [
+  "폐렴",
+  "폐결핵"
+ ],
+ "options_clean": [
+  "폐렴",
+  "폐결핵"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam/p0041-page.webp"
+ ]
+}

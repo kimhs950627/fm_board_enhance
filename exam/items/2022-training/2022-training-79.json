@@ -1,0 +1,39 @@
+{
+ "src_page": 91,
+ "qnum": "79",
+ "stem": "60세 남자가 건강검진 심전도에 이상 소견이 있다며 왔다. 다음은 내원 당일 시행한 심전도 <사진> 이다. 진단은?",
+ "options": [
+  "Supraventricular tachcardia",
+  "Ventricular tachycardia",
+  "Torsades de pointes",
+  "Atrial ﬁbrillation",
+  "Atrial ﬂutter"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": "[순환기내과]\n심방조동 AFL Atrial Vutter\n- 전형적인 톱날모양 P파, 심방 200-400회분\ncf. PSVT 감별 : 2:1 or 4:1 전도 -> AFL\n- dx. : 진단되면 - 심장의 구조적 문제 파악 위해 심초음파\n- tx. : v/s unstable 이면 DC cardioversion 50J, RFCA 효과 좋다",
+ "explanation_source": "원문",
+ "images_hint": [
+  "심전도 <사진>"
+ ],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-79",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2022-training/p0091-1.webp"
+ ],
+ "stem_clean": "60세 남자가 건강검진 심전도에 이상 소견이 있다며 왔다. 다음은 내원 당일 시행한 심전도 <사진> 이다. 진단은?",
+ "options_clean": [
+  "Supraventricular tachcardia",
+  "Ventricular tachycardia",
+  "Torsades de pointes",
+  "Atrial ﬁbrillation",
+  "Atrial ﬂutter"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['tachcardia'] extra=['fibrillation', 'flutter']"
+}

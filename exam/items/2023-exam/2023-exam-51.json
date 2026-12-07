@@ -1,0 +1,39 @@
+{
+ "src_page": 30,
+ "qnum": "51",
+ "stem": "위궤양 내시경상 보였으며 CLO 양성으로 제균치료 및 PPI투여후 내시경 F.U함 (내시경상 궤양없어짐) 조치는?",
+ "options": [
+  "경과관찰",
+  "조직검사",
+  "요소호기검사",
+  "위장관조영술",
+  "조영증강CT"
+ ],
+ "answer": "2",
+ "answer_source": "원문 의견",
+ "explanation": "2번이 대세인듯",
+ "explanation_source": "원문 의견",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-51",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2023-exam/p0030-1.webp"
+ ],
+ "stem_clean": "위궤양 내시경상 보였으며 CLO 양성으로 제균치료 및 PPI투여후 내시경 F.U함 (내시경상 궤양없어짐) 조치는?",
+ "options_clean": [
+  "경과관찰",
+  "조직검사",
+  "요소호기검사",
+  "위장관조영술",
+  "조영증강CT"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['ppi']"
+}

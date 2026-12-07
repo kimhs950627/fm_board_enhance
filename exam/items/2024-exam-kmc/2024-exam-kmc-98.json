@@ -1,0 +1,39 @@
+{
+ "src_page": 99,
+ "qnum": "98",
+ "stem": "코로나 선별진료소에서 근무하던 젊은 남자. 몇일 전부터 손등 가려움, 발진으로 내원하였다. 진단을 위한 검사는?",
+ "options": [
+  "피부 단자 검사",
+  "Tzanck test",
+  "혈청IgE 검사",
+  "첩포 검사",
+  "KOH 검사"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "1] 가답안 By KMC : 4\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n선별검사소에서 쓰는 손소독제, 장갑(라텍스) 등으로 인한 접촉피부염사례로 보입니다.\n따라서 접촉성피부염 진단을 위한 표준검사인 Patch Test(첩포검사) 4번을 고르는게 맞겠습니다.\n\n4] 오답선지 해설 By KMC :\n1) 피부 단자 검사 : 제 1형 알레르기 검사에 씁니다. (꽃가루, 음식 알러지등)\n2) Tzanck test : HSV, VSV 감별용\n3) 혈청IgE 검사 : 아토피나 천식 알레르기 비염 살펴볼때 검사할만하죠\n5) KOH 검사 : 진균감염이 있으면 고려하겠습니다만 아닙니다.\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n코로나 첩포// 발진, 발적 등 있는 접촉성피부염 양상의 손등 사진 주고\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "손등에 붉은 발진이 있는 사진"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-98",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2024-exam-kmc/p0099-1.webp"
+ ],
+ "stem_clean": "코로나 선별진료소에서 근무하던 젊은 남자. 몇일 전부터 손등 가려움, 발진으로 내원하였다. 진단을 위한 검사는?",
+ "options_clean": [
+  "피부 단자 검사",
+  "Tzanck test",
+  "혈청IgE 검사",
+  "첩포 검사",
+  "KOH 검사"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['ige']"
+}

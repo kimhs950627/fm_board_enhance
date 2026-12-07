@@ -1,0 +1,25 @@
+{
+ "src_page": 47,
+ "qnum": "129",
+ "stem": "편두통 예방약물은? BB",
+ "options": [],
+ "answer": "BB",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-129",
+ "answer_raw": "BB",
+ "stem_raw": "편두통 예방약물은? BB",
+ "stem_clean": "편두통 예방약물은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,37 @@
+{
+ "src_page": 15,
+ "qnum": null,
+ "stem": "66세 여자가 건강검진에서 갑상샘결절이 발견되었다. 현재 특별한 증상은 없다. 혈압 125/68 mmHg, 맥박 83회/분, 호흡 14회/분, 체온 36.5°C이다. 혈액검사는 다음과 같다. 갑상샘 초음파 <사진>이다. 조치는?\nT3 0.83 ng/mL (참고치, 0.64-1.52), fT4 1.01 ng/dL (참고치, 0.71-1.48), TSH 1.65 uIU/mL (참고치, 0.35-4.93)",
+ "options": [
+  "excisional biopsy",
+  "fine needle aspiration",
+  "thyroid scan and thyroid function test follow up",
+  "thyroid sonography follow up",
+  "left hemithyroidectomy"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "갑상샘 초음파 사진"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-hbba2c0bf",
+ "images": [],
+ "stem_clean": "66세 여자가 건강검진에서 갑상샘결절이 발견되었다. 현재 특별한 증상은 없다. 혈압 125/68 mmHg, 맥박 83회/분, 호흡 14회/분, 체온 36.5°C이다. 혈액검사는 다음과 같다. 갑상샘 초음파 <사진>이다. 조치는?\nT3 0.83 ng/mL (참고치, 0.64-1.52), fT4 1.01 ng/dL (참고치, 0.71-1.48), TSH 1.65 uIU/mL (참고치, 0.35-4.93)",
+ "options_clean": [
+  "excisional biopsy",
+  "fine needle aspiration",
+  "thyroid scan and thyroid function test follow up",
+  "thyroid sonography follow up",
+  "left hemithyroidectomy"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.35', '0.64', '0.71', '0.83', '1.01'] extra=[]",
+ "image_note": "그림(원문 참조): 갑상샘 초음파 사진"
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": 2,
+ "qnum": "28",
+ "stem": "K 2점대로 낮음 검사는",
+ "options": [],
+ "answer": "(일차성 알도스테론증 의심하고)레닌/알도 비",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-28",
+ "answer_raw": "(일차성 알도스테론증 의심하고)레닌/알도 비",
+ "stem_raw": "K 2점대로 낮음 검사는",
+ "stem_clean": "K 수치가 2점대로 낮은 경우 시행하는 검사는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

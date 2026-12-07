@@ -1,0 +1,25 @@
+{
+ "src_page": 13,
+ "qnum": "80",
+ "stem": "흉통내원한사람 ekg로 inferolateral로 st상승해있었다서술됨 폐부종소견서술됨 몰핀 아스피린 산소 등등 해서 v/s어느정도 stable, spo2 91% 다음 처치는",
+ "options": [],
+ "answer": "furosemide",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_options",
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-80",
+ "answer_raw": "furosemide",
+ "stem_clean": "흉통내원한사람 ekg로 inferolateral로 st상승해있었다서술됨 폐부종소견서술됨 몰핀 아스피린 산소 등등 해서 v/s어느정도 stable, spo2 91% 다음 처치는",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['spo2', 'stable'] extra=['2', 'inferolateral']"
+}

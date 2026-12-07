@@ -1,0 +1,33 @@
+{
+ "src_page": 5,
+ "qnum": null,
+ "stem": "2차성 고혈압 의심시 필요한 검사 고르기",
+ "options": [
+  "원발성 알도스테론증 Hx. (3가지) 혈장 레닌, 혈장 알도스테론, saline loading test",
+  "갈색세포종 Hx. (2가지) 메타네프린 검사"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-hf95374fb",
+ "stem_raw": "2차성 고혈압 의심시 필요한 검사 고르기",
+ "stem_clean": "2차성 고혈압이 의심될 때 필요한 검사를 고르시오.",
+ "options_raw": [
+  "원발성 알도스테론증 Hx. (3가지) 혈장 레닌, 혈장 알도스테론, saline loading test",
+  "갈색세포종 Hx. (2가지) 메타네프린 검사"
+ ],
+ "options_clean": [
+  "원발성 알도스테론증 의심 시(3가지): 혈장 레닌, 혈장 알도스테론, saline loading test",
+  "갈색세포종 의심 시(2가지): 메타네프린 검사"
+ ],
+ "rewrite": "ok"
+}

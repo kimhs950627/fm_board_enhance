@@ -1,0 +1,46 @@
+{
+ "src_page": 26,
+ "qnum": "22",
+ "stem": "48세 여자가 객혈로 왔다. 5일 전부터 기침과 가래로 약물치료 중이다. 최근 3년간 4차례 폐렴을 앓았다고 하며, 평소에도 기침과 가래가 자주 있었다. 흉부 X-선 <사진>이다. 다음 시행할 검사는?",
+ "options": [
+  "폐혈관조영술",
+  "기관지내시경",
+  "객담 세포검사",
+  "객담 결핵균도말검사",
+  "흉부 컴퓨터단층촬영"
+ ],
+ "answer": "5",
+ "answer_source": "원문 답",
+ "explanation": "기관지확장증 bronchiectasis\n- 기관지 내경이 비가역적으로 넓어진, 괴사성 염증이 특징\n- 대량 객혈: 비후된 기관지 동맥 - 항생제, 안정 등으로 호전 안되면 수술적 절제, 기관지 동맥 색전술 고려\n- sx. : 진한 객담 + 지속적 기침, 콧부지 / 흉염력\n- dx. : HRCT (확진)***, CXR (말짐된 기관지 음영 증가, 무기폐, 낭성), sputum study, PFT, bronchoscopy - 벽 두꺼운 낭성 병변, 수포음, CXR 흉막, 기관지벽 비후\n- tx. : 금성기 항생제 치료, mucolytics, 항염증제제 / 기침 억제, 출혈 있는 부위로 늘고, 삼관은 없는 부위로 / 흉부 물리치료 / 기관지동맥색전증 bronchial artery embolization\n인플루엔자, 폐렴구균 접종 cf. H. influenza, 녹농균\n금성기 치료 후 처치 - 호흡 재활\n- 경험적 항생제 : ampicillin, amoxicillin, trimethoprim-sulfamethoxazole, cefaclor\n- P. aeruginosa : quinolone (levofloxacin), 3rd cepha\ncf. steroid 는 우선처치로 적절하지 않다",
+ "explanation_source": "원문",
+ "images_hint": [
+  "흉부 X-선 사진"
+ ],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-22",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2021-training/p0026-page.webp"
+ ],
+ "stem_raw": "48세 여자가 객혈로 왔다. 5일 전부터 기침과 가래로 약물치료 중이다. 최근 3년간 4차례 폐렴을 앓았다고 하며, 평소에도 기침과 가래가 자주 있었다. 흉부 X-선 <사진>이다. 다음 시행할 검사는?",
+ "stem_clean": "48세 여자가 객혈로 왔다. 5일 전부터 기침과 가래로 약물치료 중이다. 최근 3년간 4차례 폐렴을 앓았다고 하며, 평소에도 기침과 가래가 자주 있었다. 흉부 X-선 사진은 <사진>과 같다. 다음으로 시행할 검사는?",
+ "options_raw": [
+  "폐혈관조영술",
+  "기관지내시경",
+  "객담 세포검사",
+  "객담 결핵균도말검사",
+  "흉부 컴퓨터단층촬영"
+ ],
+ "options_clean": [
+  "폐혈관조영술",
+  "기관지내시경",
+  "객담 세포검사",
+  "객담 결핵균도말검사",
+  "흉부 컴퓨터단층촬영"
+ ],
+ "rewrite": "ok"
+}

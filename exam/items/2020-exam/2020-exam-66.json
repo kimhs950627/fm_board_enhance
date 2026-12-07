@@ -1,0 +1,40 @@
+{
+ "src_page": 5,
+ "qnum": "66",
+ "stem": "50세 여자 major depression으로 fluoxetin 20mg daily 복용중. 10일간 복용했으나 증상 호전 없다. 올바른 것은?",
+ "options": [
+  "fluoxetin 증량",
+  "혈중 약물 농도 측정",
+  "치료 유지",
+  "TCA로 변경",
+  "levothyroxin 복용"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-66",
+ "stem_raw": "50세 여자 major depression으로 fluoxetin 20mg daily 복용중. 10일간 복용했으나 증상 호전 없다. 올바른 것은?",
+ "stem_clean": "50세 여자가 major depression으로 fluoxetin 20mg daily 복용 중이다. 10일간 복용했으나 증상 호전이 없다. 올바른 것은?",
+ "options_raw": [
+  "fluoxetin 증량",
+  "혈중 약물 농도 측정",
+  "치료 유지",
+  "TCA로 변경",
+  "levothyroxin 복용"
+ ],
+ "options_clean": [
+  "fluoxetin 증량",
+  "혈중 약물 농도 측정",
+  "치료 유지",
+  "TCA로 변경",
+  "levothyroxin 복용"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,31 @@
+{
+ "src_page": 43,
+ "qnum": null,
+ "stem": "??세 소아. 자다가 누군가와 대화하는것 처럼 말하고, 일어나서 걸어다니다 현관에 걸려 넘어지기도 함. 진단은?",
+ "options": [
+  "기면증",
+  "몽유병",
+  "렘수면장애",
+  "????"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h5c04eeb4",
+ "stem_clean": "??세 소아. 자다가 누군가와 대화하는것 처럼 말하고, 일어나서 걸어다니다 현관에 걸려 넘어지기도 함. 진단은?",
+ "options_clean": [
+  "기면증",
+  "몽유병",
+  "렘수면장애",
+  "????"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "option_count"
+}

@@ -1,0 +1,30 @@
+{
+ "src_page": 67,
+ "qnum": null,
+ "stem": "70세 여자 천식으로 치료중인 사람으로 현재 지역사회에 인플루엔자 유행인데 해쉬야할것?",
+ "options": [
+  "경과관찰",
+  "예방적 항바이러스제 oseltamivir투여"
+ ],
+ "answer": "예방적 항바이러스제 oseltamivir투여",
+ "answer_source": "원문 표시",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-he24abbbc",
+ "answer_raw": "예방적 항바이러스제 oseltamivir투여",
+ "stem_clean": "70세 여자 천식으로 치료중인 사람으로 현재 지역사회에 인플루엔자 유행인데 해쉬야할것?",
+ "options_clean": [
+  "경과관찰",
+  "예방적 항바이러스제 oseltamivir투여"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['oseltamivir']"
+}

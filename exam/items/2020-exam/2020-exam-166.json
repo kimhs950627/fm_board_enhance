@@ -1,0 +1,24 @@
+{
+ "src_page": 19,
+ "qnum": "166",
+ "stem": "발목염좌 수일간압박붕대",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-166",
+ "stem_raw": "발목염좌 수일간압박붕대",
+ "stem_clean": "발목염좌 수일간 압박붕대",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

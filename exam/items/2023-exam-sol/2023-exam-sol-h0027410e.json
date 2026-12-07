@@ -1,0 +1,32 @@
+{
+ "src_page": 43,
+ "qnum": null,
+ "stem": "의사가 자율성을 침해하면서 좋은쪽으로 간섭하는것",
+ "options": [
+  "온정적 간섭주의"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "저는 온정적 간섭주의로 했어요~",
+ "explanation_source": "원문 의견",
+ "images_hint": [],
+ "flags": [
+  "answer_missing",
+  "options_incomplete",
+  "qnum_missing"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h0027410e",
+ "stem_raw": "의사가 자율성을 침해하면서 좋은쪽으로 간섭하는것",
+ "stem_clean": "의사가 환자의 자율성을 침해하면서 환자에게 이로운 방향으로 간섭하는 것",
+ "options_raw": [
+  "온정적 간섭주의"
+ ],
+ "options_clean": [
+  "온정적 간섭주의"
+ ],
+ "rewrite": "ok"
+}

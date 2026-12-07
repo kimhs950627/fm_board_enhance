@@ -1,0 +1,25 @@
+{
+ "src_page": 42,
+ "qnum": null,
+ "stem": "광산촌 가서 개원한 의사. 다양한 호흡기 질환을 볼것에 열심히 할려고 한다.. 일차의료 특성은?",
+ "options": [],
+ "answer": "포괄성",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h32892260",
+ "answer_raw": "포괄성",
+ "stem_raw": "광산촌 가서 개원한 의사. 다양한 호흡기 질환을 볼것에 열심히 할려고 한다.. 일차의료 특성은?",
+ "stem_clean": "광산촌에 가서 개원한 의사가 다양한 호흡기 질환을 진료하려고 열심히 노력하고 있다. 일차의료의 특성은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

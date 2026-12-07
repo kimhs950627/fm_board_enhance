@@ -1,0 +1,24 @@
+{
+ "src_page": 49,
+ "qnum": null,
+ "stem": "# 자폐 스펙트럼 장애 (족보보다 iq 등 정보가 더 많았습니다..!)",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h72d54aac",
+ "stem_raw": "# 자폐 스펙트럼 장애 (족보보다 iq 등 정보가 더 많았습니다..!)",
+ "stem_clean": "자폐 스펙트럼 장애",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

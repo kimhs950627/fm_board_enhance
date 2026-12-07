@@ -1,0 +1,37 @@
+{
+ "src_page": 52,
+ "qnum": null,
+ "stem": "30세 여 숨차 내원 심박출량30퍼. 치료는? kerley line도 보였던 xray 같아요",
+ "options": [
+  "Digoxin",
+  "torsemide"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "심장커져있는 cxr 사진"
+ ],
+ "flags": [
+  "fragment",
+  "incomplete_options",
+  "no_qnum",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-hf0662acc",
+ "stem_clean": "30세 여 숨차 내원 심박출량30퍼. 치료는? kerley line도 보였던 xray 같아요",
+ "options_clean": [
+  "Digoxin",
+  "torsemide"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['kerley', 'xray'] extra=[]",
+ "images": [
+  "exam/images/2021-exam/p0052-page.webp"
+ ]
+}

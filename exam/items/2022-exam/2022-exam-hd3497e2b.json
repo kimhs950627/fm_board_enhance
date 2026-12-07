@@ -1,0 +1,33 @@
+{
+ "src_page": 59,
+ "qnum": null,
+ "stem": "15주 혈압 140/110, 오늘 혈압 160/110, 단백뇨(+) 처방은?",
+ "options": [
+  "임신중단 권유",
+  "arb 처방",
+  "acei 처방",
+  "dichlozid 처방",
+  "mgso4 처방"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-hd3497e2b",
+ "stem_clean": "15주 혈압 140/110, 오늘 혈압 160/110, 단백뇨(+) 처방은?",
+ "options_clean": [
+  "임신중단 권유",
+  "arb 처방",
+  "acei 처방",
+  "dichlozid 처방",
+  "mgso4 처방"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['mmhg']"
+}

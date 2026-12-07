@@ -1,0 +1,25 @@
+{
+ "src_page": 6,
+ "qnum": "138",
+ "stem": "FVC 80%, FEV1/FVC 60%였나 암튼 감소 되있고 쌕쌕거리는 사람",
+ "options": [],
+ "answer": "기관지 확장제 반응검사(천식 의심)",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-138",
+ "answer_raw": "기관지 확장제 반응검사(천식 의심)",
+ "stem_raw": "FVC 80%, FEV1/FVC 60%였나 암튼 감소 되있고 쌕쌕거리는 사람",
+ "stem_clean": "FVC 80%, FEV1/FVC 60%로 감소되어 있고 쌕쌕거리는 환자",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

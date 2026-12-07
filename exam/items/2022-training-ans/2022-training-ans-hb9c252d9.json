@@ -1,0 +1,44 @@
+{
+ "src_page": 43,
+ "qnum": null,
+ "stem": "급성 통풍 이후, 통증은 가라 앉음, 치료 어떤거?",
+ "options": [
+  "naproxen",
+  "colchicine",
+  "allopurinol",
+  "prednisolone",
+  "acetaminophen"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": "=> 1st MTP joint pain, 급성이므로 증상 조절, Cr 높아서 NSAIDs 불가, glucocorticoid 사용",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "답안",
+ "slug": "2022-training-ans",
+ "id": "2022-training-ans-hb9c252d9",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2022-training-ans/p0043-1.webp"
+ ],
+ "stem_raw": "급성 통풍 이후, 통증은 가라 앉음, 치료 어떤거?",
+ "stem_clean": "급성 통풍 발작 후 통증이 가라앉은 경우, 치료는 무엇인가?",
+ "options_raw": [
+  "naproxen",
+  "colchicine",
+  "allopurinol",
+  "prednisolone",
+  "acetaminophen"
+ ],
+ "options_clean": [
+  "naproxen",
+  "colchicine",
+  "allopurinol",
+  "prednisolone",
+  "acetaminophen"
+ ],
+ "rewrite": "ok"
+}

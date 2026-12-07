@@ -1,0 +1,31 @@
+{
+ "src_page": 4,
+ "qnum": null,
+ "stem": "안저사진주고 진단 맞추기",
+ "options": [],
+ "answer": "증식성 당뇨 망막병증인듯",
+ "answer_source": "원문추정",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "안저사진"
+ ],
+ "flags": [
+  "options_incomplete",
+  "추정"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-hc760349f",
+ "answer_raw": "증식성 당뇨 망막병증인듯",
+ "stem_raw": "안저사진주고 진단 맞추기",
+ "stem_clean": "안저 사진을 제시하고 진단을 고르시오.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2021-exam/p0004-page.webp"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "src_page": 46,
+ "qnum": "32",
+ "stem": "28세 여자가 구역, 구토, 우상복부 통증으로 왔다. 최근 갑바이러스에 감염 예방을 다녀온 교포로 비슷한 증상을 보인다고 한 다. 혈압 140/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 38.5℃이다. 환자가 노출게 보인다. 예방접종 경력은 다음 과 같다. 진단은? Hb 11.5 g/dL, WBC 8,230/mm³, platelet 140,000/mm³, AST/ALT 526/730 U/L, total/direct bilirubin 3.8/2.5 mg/dL",
+ "options": [
+  "아데노바이러스",
+  "리노바이러스",
+  "A형간염바이러스",
+  "E형간염바이러스",
+  "헤르페스바이러스"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "ocr"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-32",
+ "images": [
+  "exam/images/2025-training-2/p0046-1.webp"
+ ],
+ "stem_raw": "28세 여자가 구역, 구토, 우상복부 통증으로 왔다. 최근 갑바이러스에 감염 예방을 다녀온 교포로 비슷한 증상을 보인다고 한 다. 혈압 140/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 38.5℃이다. 환자가 노출게 보인다. 예방접종 경력은 다음 과 같다. 진단은? Hb 11.5 g/dL, WBC 8,230/mm³, platelet 140,000/mm³, AST/ALT 526/730 U/L, total/direct bilirubin 3.8/2.5 mg/dL",
+ "stem_clean": "28세 여자가 구역, 구토, 우상복부 통증으로 왔다. 최근 갑바이러스 감염 예방을 다녀온 교포로 비슷한 증상을 보인다고 한다. 혈압 140/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 38.5℃이다. 환자가 노출게 보인다. 예방접종 경력은 다음과 같다. 진단은? Hb 11.5 g/dL, WBC 8,230/mm³, platelet 140,000/mm³, AST/ALT 526/730 U/L, total/direct bilirubin 3.8/2.5 mg/dL",
+ "options_raw": [
+  "아데노바이러스",
+  "리노바이러스",
+  "A형간염바이러스",
+  "E형간염바이러스",
+  "헤르페스바이러스"
+ ],
+ "options_clean": [
+  "아데노바이러스",
+  "리노바이러스",
+  "A형간염바이러스",
+  "E형간염바이러스",
+  "헤르페스바이러스"
+ ],
+ "rewrite": "ok"
+}

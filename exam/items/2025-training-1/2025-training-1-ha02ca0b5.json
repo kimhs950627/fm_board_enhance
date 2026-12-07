@@ -1,0 +1,48 @@
+{
+ "src_page": 55,
+ "qnum": null,
+ "stem": "70세 여자가 1개월 전에 발생한 식욕저하, 보행 시 숨참, 가슴 두근거림과 기력저하로 왔다. 구역은 있으나 구토, 어지럼은 없다. 경부 병변, 안구 돌출, 다리부종, 피부변화는 없다. 키 150cm, 몸무게 55 kg로 체중변화는 없었다. 혈압 110/68 mmHg, 맥박 22회/분, 체온 36°C이다. 혈액검사 결과는 다음과 같다. 6개월 전 목소리가 자주 쉬어 시행한 후두경 검사 <사진1, 2>와 목 초음파 <사진3> 이다. 검사는? Hb 11.4 g/dL, Hct 34.4%, WBC 8,300/mm³, platelet 388,000/mm³, FBS 102 mg/dL, BUN/Cr 27.8/0.75 mg/dL, AST/ALT/GGT 48/44U/L, total/direct bilirubin 0.5/0.1 mg/dL, Na⁺/K⁺/Cl⁻ 140/4.7/100 mEq/L, TC/TG/HDL-C/LDL-C 152/106/57/74 mg/dL, ESR 70 mm/hr, CRP 1.29 mg/L (참고치, <10), fT4 4.70 ng/dL (참고치, 0.7-1.24), TSH < 0.008 uIU/mL (참고치, 0.34-4.25), anti-thyroglobulin Ab < 11 IU/mL (참고치, <40), anti-TPO Ab < 5 U/ml (참고치, <35), thyrotropin receptor antibody < 0.6 mIU/mL (참고치, ≤ 1.75)",
+ "options": [
+  "TSH, Free T4 재검사",
+  "Free T3",
+  "항 TSH 재검사",
+  "감상선 초음파 재검사",
+  "감상선스캔"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "후두 내시경 사진 - 성대와 후두 구조가 보이는 두 개의 원형 이미지",
+  "갑상선 초음파 사진 - 낭성 병변과 측정 부위가 표시된 초음파 영상"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-ha02ca0b5",
+ "images": [
+  "exam/images/2025-training-1/p0055-page.webp"
+ ],
+ "stem_raw": "70세 여자가 1개월 전에 발생한 식욕저하, 보행 시 숨참, 가슴 두근거림과 기력저하로 왔다. 구역은 있으나 구토, 어지럼은 없다. 경부 병변, 안구 돌출, 다리부종, 피부변화는 없다. 키 150cm, 몸무게 55 kg로 체중변화는 없었다. 혈압 110/68 mmHg, 맥박 22회/분, 체온 36°C이다. 혈액검사 결과는 다음과 같다. 6개월 전 목소리가 자주 쉬어 시행한 후두경 검사 <사진1, 2>와 목 초음파 <사진3> 이다. 검사는? Hb 11.4 g/dL, Hct 34.4%, WBC 8,300/mm³, platelet 388,000/mm³, FBS 102 mg/dL, BUN/Cr 27.8/0.75 mg/dL, AST/ALT/GGT 48/44U/L, total/direct bilirubin 0.5/0.1 mg/dL, Na⁺/K⁺/Cl⁻ 140/4.7/100 mEq/L, TC/TG/HDL-C/LDL-C 152/106/57/74 mg/dL, ESR 70 mm/hr, CRP 1.29 mg/L (참고치, <10), fT4 4.70 ng/dL (참고치, 0.7-1.24), TSH < 0.008 uIU/mL (참고치, 0.34-4.25), anti-thyroglobulin Ab < 11 IU/mL (참고치, <40), anti-TPO Ab < 5 U/ml (참고치, <35), thyrotropin receptor antibody < 0.6 mIU/mL (참고치, ≤ 1.75)",
+ "stem_clean": "70세 여자가 1개월 전에 발생한 식욕저하, 보행 시 숨참, 가슴 두근거림과 기력저하로 왔다. 구역은 있으나 구토, 어지럼은 없다. 경부 병변, 안구 돌출, 다리부종, 피부변화는 없다. 키 150cm, 몸무게 55kg로 체중변화는 없었다. 혈압 110/68 mmHg, 맥박 22회/분, 체온 36°C이다. 혈액검사 결과는 다음과 같다. 6개월 전 목소리가 자주 쉬어 시행한 후두경 검사 <사진1, 2>와 목 초음파 <사진3>이다. 검사는? Hb 11.4 g/dL, Hct 34.4%, WBC 8,300/mm³, platelet 388,000/mm³, FBS 102 mg/dL, BUN/Cr 27.8/0.75 mg/dL, AST/ALT/GGT 48/44 U/L, total/direct bilirubin 0.5/0.1 mg/dL, Na⁺/K⁺/Cl⁻ 140/4.7/100 mEq/L, TC/TG/HDL-C/LDL-C 152/106/57/74 mg/dL, ESR 70 mm/hr, CRP 1.29 mg/L (참고치, <10), fT4 4.70 ng/dL (참고치, 0.7-1.24), TSH < 0.008 uIU/mL (참고치, 0.34-4.25), anti-thyroglobulin Ab < 11 IU/mL (참고치, <40), anti-TPO Ab < 5 U/mL (참고치, <35), thyrotropin receptor antibody < 0.6 mIU/mL (참고치, ≤ 1.75)",
+ "options_raw": [
+  "TSH, Free T4 재검사",
+  "Free T3",
+  "항 TSH 재검사",
+  "감상선 초음파 재검사",
+  "감상선스캔"
+ ],
+ "options_clean": [
+  "TSH, Free T4 재검사",
+  "Free T3",
+  "항 TSH 재검사",
+  "감상선 초음파 재검사",
+  "감상선스캔"
+ ],
+ "rewrite": "ok"
+}

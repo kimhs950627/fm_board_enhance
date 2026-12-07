@@ -1,0 +1,33 @@
+{
+ "src_page": 13,
+ "qnum": null,
+ "stem": "난소암으로 치료중이고 흉수차서 2리터 가량 흉수뽑았는데 호흡곤란 더 심해짐. 진단은?",
+ "options": [
+  "과팽창폐부종",
+  "늑막유착"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h1d85be30",
+ "stem_raw": "난소암으로 치료중이고 흉수차서 2리터 가량 흉수뽑았는데 호흡곤란 더 심해짐. 진단은?",
+ "stem_clean": "난소암으로 치료 중이며 흉수가 차서 2리터 가량 흉수를 뽑았는데 호흡곤란이 더 심해졌다. 진단은?",
+ "options_raw": [
+  "과팽창폐부종",
+  "늑막유착"
+ ],
+ "options_clean": [
+  "과팽창폐부종",
+  "늑막유착"
+ ],
+ "rewrite": "ok"
+}

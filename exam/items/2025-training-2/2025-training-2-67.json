@@ -1,0 +1,39 @@
+{
+ "src_page": 111,
+ "qnum": "67",
+ "stem": "59세 남자가 3개월 전부터 기운이 없고 어지럽다. 3개월 전부터 단냉, 야식증가증, 전립선배뇨증으로 배뇨곤란, 배뇨곤란, 소변마려움, 발기부전, 성욕감퇴를 호소 중이다. 10년 전 위암으로 아전절제술을, 8년 전 담낭절제술을 받았다. 키 170.5 cm, 몸무게 68.8 kg으로 최근 체중 변화는 없으며, 흡연력은 주 1회 정도이다. 혈압 110/82 mmHg, 맥박 78회/분, 호흡 16회/분, 체온 36.8°C이다. 말초와 소변검사 결과는 다음과 같다. 괄련은?\n\n[표]\n혈액: Hb 14.6 g/dL, WBC 9,430/mm³,\nplatelet 182,000/mm³, RDW 13.1%,\nMCV 92.7 fL, MCH 31.2 pg/cell, MCHC 33.6 g/dL,\nFBS 123 mg/dL, HbA1c 6.7%,\nBUN/Cr 23.5/1.16 mg/dL (eGFR 64.5 mL/min/1.73m²),\nNa⁺/K⁺/Cl⁻ 136/4.6/105 mEq/L,\ntotal protein/albumin 7.6/4.5 g/dL,\nAST/ALT/GGT 35/27/25 U/L,\nT-Chol/LDL-C/LDL-C 117/40/56 mg/dL,\nCK 884 U/L (정상치, 39-238),\n25-(OH) vitamin D 46.8 ng/mL (정상치, 30-100),\nfT4 1.20 ng/dL (정상치, 0.7-1.27),\nTSH 4.02 mIU/L (정상치, 0.34-4.25)\nferritin 90.19 ng/mL (정상치, 29-248),\niron 116 (정상치, 41-141),\nTIBC 317 μg/dL (정상치, 300-360),\n소변: glucose (-), protein (+), RBC 0-2/HPF, WBC 0-1/HPF,\nspot urine Albumin/Cr ratio 122.93 mg/g",
+ "options": [
+  "갑상샘암",
+  "뇌경 색증",
+  "갑상샘機能低下증",
+  "뇌 갑상샘기능 저하",
+  "뇌 마세포반근"
+ ],
+ "answer": "3",
+ "answer_source": "원문 체크",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-67",
+ "answer_raw": "3",
+ "images": [
+  "exam/images/2025-training-2/p0111-1.webp"
+ ],
+ "stem_clean": "59세 남자가 3개월 전부터 기운이 없고 어지럽다. 3개월 전부터 단냉, 야식증가증, 전립선배뇨증으로 배뇨곤란, 배뇨곤란, 소변마려움, 발기부전, 성욕감퇴를 호소 중이다. 10년 전 위암으로 아전절제술을, 8년 전 담낭절제술을 받았다. 키 170.5 cm, 몸무게 68.8 kg으로 최근 체중 변화는 없으며, 흡연력은 주 1회 정도이다. 혈압 110/82 mmHg, 맥박 78회/분, 호흡 16회/분, 체온 36.8°C이다. 말초와 소변검사 결과는 다음과 같다. 괄련은?\n\n[표]\n혈액: Hb 14.6 g/dL, WBC 9,430/mm³,\nplatelet 182,000/mm³, RDW 13.1%,\nMCV 92.7 fL, MCH 31.2 pg/cell, MCHC 33.6 g/dL,\nFBS 123 mg/dL, HbA1c 6.7%,\nBUN/Cr 23.5/1.16 mg/dL (eGFR 64.5 mL/min/1.73m²),\nNa⁺/K⁺/Cl⁻ 136/4.6/105 mEq/L,\ntotal protein/albumin 7.6/4.5 g/dL,\nAST/ALT/GGT 35/27/25 U/L,\nT-Chol/LDL-C/LDL-C 117/40/56 mg/dL,\nCK 884 U/L (정상치, 39-238),\n25-(OH) vitamin D 46.8 ng/mL (정상치, 30-100),\nfT4 1.20 ng/dL (정상치, 0.7-1.27),\nTSH 4.02 mIU/L (정상치, 0.34-4.25)\nferritin 90.19 ng/mL (정상치, 29-248),\niron 116 (정상치, 41-141),\nTIBC 317 μg/dL (정상치, 300-360),\n소변: glucose (-), protein (+), RBC 0-2/HPF, WBC 0-1/HPF,\nspot urine Albumin/Cr ratio 122.93 mg/g",
+ "options_clean": [
+  "갑상샘암",
+  "뇌경 색증",
+  "갑상샘機能低下증",
+  "뇌 갑상샘기능 저하",
+  "뇌 마세포반근"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0', '0.34', '0.7', '1.16', '1.20'] extra=[]"
+}

@@ -1,0 +1,36 @@
+{
+ "src_page": 33,
+ "qnum": null,
+ "stem": "52세 남자가 건강검진에서 혈압이 높다며 왔다. 현재 복용하는 약은 없다. 집에서 측정한 혈압은 130/80 mmHg이다. 혈압 154/100 mmHg, 맥박 92회/분, 호흡 16회/분, 체온 36.3°C이다. 가슴 청진에서 심음과 호흡음은 정상이다. 검사 결과는 다음과 같다. 조치는?\n\n혈액 : Hb 13.2 g/dL, Hct 39.6 %, WBC 6,900/mm³,\n        platelet 235,000/mm³,\n        BUN/Cr 15/0.7 mg/dL, Na⁺/K⁺/Cl⁻ 145/4.2/102 mEq/L\n소변 : SG 1.020, glucose (-), protein (-),\n        RBC 0-1/HPF, WBC 0-1/HPF",
+ "options": [
+  "ankle-brachial index",
+  "echocardiography",
+  "renal artery doppler ultrasound",
+  "abdominal computed tomography",
+  "24-hour ambulatory blood pressure monitoring"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-hf359bda3",
+ "images": [
+  "exam/images/2025-training-1/p0033-1.webp"
+ ],
+ "stem_clean": "52세 남자가 건강검진에서 혈압이 높다며 왔다. 현재 복용하는 약은 없다. 집에서 측정한 혈압은 130/80 mmHg이다. 혈압 154/100 mmHg, 맥박 92회/분, 호흡 16회/분, 체온 36.3°C이다. 가슴 청진에서 심음과 호흡음은 정상이다. 검사 결과는 다음과 같다. 조치는?\n\n혈액 : Hb 13.2 g/dL, Hct 39.6 %, WBC 6,900/mm³,\n        platelet 235,000/mm³,\n        BUN/Cr 15/0.7 mg/dL, Na⁺/K⁺/Cl⁻ 145/4.2/102 mEq/L\n소변 : SG 1.020, glucose (-), protein (-),\n        RBC 0-1/HPF, WBC 0-1/HPF",
+ "options_clean": [
+  "ankle-brachial index",
+  "echocardiography",
+  "renal artery doppler ultrasound",
+  "abdominal computed tomography",
+  "24-hour ambulatory blood pressure monitoring"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0', '0.7', '1', '1.020', '102'] extra=[]"
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": 6,
+ "qnum": "137",
+ "stem": "분만 후 질분비물에서 냄새가 나는 여자",
+ "options": [],
+ "answer": "자궁내막염",
+ "answer_source": "원문",
+ "explanation": "다른보기는 급성게실염, 급성충수염, 항문주위 농양, 급성 담낭염 죄다 관련없는 거였음",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-137",
+ "answer_raw": "자궁내막염",
+ "stem_raw": "분만 후 질분비물에서 냄새가 나는 여자",
+ "stem_clean": "분만 후 질분비물에서 냄새가 나는 여성",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "src_page": 56,
+ "qnum": "48",
+ "stem": "60세 남자가 발열과 복통으로 왔다. 2년 전 알코올성 간경변증을 진단받았으며, 복수 조절을 위하여 이뇨제를 복용 중이었다. 신체진찰에서 이동성 탁음과 압통이 있었다. 복수 천자 결과, 다핵형 호중구 300/mm3 소견이 관찰되었다. 치료제는?",
+ "options": [
+  "metronidazole",
+  "amoxicillin",
+  "ciproﬂoxacin",
+  "cefotaxime",
+  "clindamycin"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "[소화기내과]\n자발성 세균 복막염 (Spontaneous bacterial peritonitis, SBP)\n- 간경변 환자에서 발열, 전체 복벽의 통증 -> para 에서 PMN 1200x80 > 250 으로 항생제 적응증 -> cefotaxime",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-48",
+ "answer_raw": "4",
+ "stem_clean": "60세 남자가 발열과 복통으로 왔다. 2년 전 알코올성 간경변증을 진단받았으며, 복수 조절을 위하여 이뇨제를 복용 중이었다. 신체진찰에서 이동성 탁음과 압통이 있었다. 복수 천자 결과, 다핵형 호중구 300/mm3 소견이 관찰되었다. 치료제는?",
+ "options_clean": [
+  "metronidazole",
+  "amoxicillin",
+  "ciproﬂoxacin",
+  "cefotaxime",
+  "clindamycin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['ciprofloxacin']"
+}

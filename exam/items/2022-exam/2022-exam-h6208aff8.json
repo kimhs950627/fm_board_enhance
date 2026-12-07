@@ -1,0 +1,43 @@
+{
+ "src_page": 55,
+ "qnum": null,
+ "stem": "않았고, 심박수 120회, 호흡수 14회, 체온 37.3 즉시 시행해야 할 처치는? BUN/Cr 45/2.3 Na/K/Cl 130/7.1/100",
+ "options": [
+  "혈액투석",
+  "loop diuretics 정맥투여",
+  "인슐린 및 포도당 정맥투여",
+  "calcium gluconate 정맥투여",
+  "sodium bicarbonate 정맥투여"
+ ],
+ "answer": "4",
+ "answer_source": "원문 표시",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h6208aff8",
+ "answer_raw": "4",
+ "stem_raw": "않았고, 심박수 120회, 호흡수 14회, 체온 37.3 즉시 시행해야 할 처치는? BUN/Cr 45/2.3 Na/K/Cl 130/7.1/100",
+ "stem_clean": "심박수 120회, 호흡수 14회, 체온 37.3℃이며 BUN/Cr 45/2.3, Na/K/Cl 130/7.1/100이다. 즉시 시행해야 할 처치는?",
+ "options_raw": [
+  "혈액투석",
+  "loop diuretics 정맥투여",
+  "인슐린 및 포도당 정맥투여",
+  "calcium gluconate 정맥투여",
+  "sodium bicarbonate 정맥투여"
+ ],
+ "options_clean": [
+  "혈액투석",
+  "loop diuretics 정맥투여",
+  "인슐린 및 포도당 정맥투여",
+  "calcium gluconate 정맥투여",
+  "sodium bicarbonate 정맥투여"
+ ],
+ "rewrite": "ok"
+}

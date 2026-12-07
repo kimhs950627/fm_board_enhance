@@ -1,0 +1,25 @@
+{
+ "src_page": 5,
+ "qnum": "121",
+ "stem": "사우디 여행 가는데 맞을 백신",
+ "options": [],
+ "answer": "수막알균",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-121",
+ "answer_raw": "수막알균",
+ "stem_raw": "사우디 여행 가는데 맞을 백신",
+ "stem_clean": "사우디아라비아 여행 시 맞아야 하는 백신은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

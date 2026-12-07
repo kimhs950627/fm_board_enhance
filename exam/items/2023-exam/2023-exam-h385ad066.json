@@ -1,0 +1,45 @@
+{
+ "src_page": 49,
+ "qnum": null,
+ "stem": "주사(rosacea)사진 보여주고 치료는?",
+ "options": [
+  "메트로니다졸",
+  "미노사이클린",
+  "세파졸린",
+  "레티노이드",
+  "아이소레티노이드"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "주사(rosacea) 사진"
+ ],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h385ad066",
+ "stem_raw": "주사(rosacea)사진 보여주고 치료는?",
+ "stem_clean": "주사(rosacea) 사진을 제시하였다. 치료는?",
+ "options_raw": [
+  "메트로니다졸",
+  "미노사이클린",
+  "세파졸린",
+  "레티노이드",
+  "아이소레티노이드"
+ ],
+ "options_clean": [
+  "메트로니다졸",
+  "미노사이클린",
+  "세파졸린",
+  "레티노이드",
+  "아이소레티노이드"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam/p0049-page.webp"
+ ]
+}

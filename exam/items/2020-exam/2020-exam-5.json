@@ -1,0 +1,44 @@
+{
+ "src_page": 17,
+ "qnum": "5",
+ "stem": "과다월경 16세 증상조절 빠르게",
+ "options": [
+  "Androgen",
+  "Estrogen",
+  "Combined oral pill",
+  "NSAIDS",
+  "medroxypreogestrone acetate",
+  "Tranexamic acid",
+  "Danazol",
+  "GnRH agonist",
+  "Levonogestrel-IUS"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "R-type",
+  "options_unusual"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-5",
+ "stem_clean": "과다월경 16세 증상조절 빠르게",
+ "options_clean": [
+  "Androgen",
+  "Estrogen",
+  "Combined oral pill",
+  "NSAIDS",
+  "medroxypreogestrone acetate",
+  "Tranexamic acid",
+  "Danazol",
+  "GnRH agonist",
+  "Levonogestrel-IUS"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['levonogestrel-ius', 'medroxypreogestrone'] extra=['levonorgestrel-ius', 'medroxyprogesterone']"
+}

@@ -1,0 +1,35 @@
+{
+ "src_page": 10,
+ "qnum": "26",
+ "stem": "문제는 기억이 안 나고… 보기가 특징적이었던… (급성 부비동염이었나? 확실하지 않습니다 ㅠㅠ)",
+ "options": [
+  "대증요법",
+  "대증 + anti",
+  "대증 + 스테로이드",
+  "대증 + anti + 스테로이드",
+  "수술?"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "uncertain"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-26",
+ "stem_clean": "문제는 기억이 안 나고… 보기가 특징적이었던… (급성 부비동염이었나? 확실하지 않습니다 ㅠㅠ)",
+ "options_clean": [
+  "대증요법",
+  "대증 + anti",
+  "대증 + 스테로이드",
+  "대증 + anti + 스테로이드",
+  "수술?"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['anti'] extra=[]"
+}

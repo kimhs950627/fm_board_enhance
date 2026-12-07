@@ -1,0 +1,44 @@
+{
+ "src_page": 122,
+ "qnum": "98",
+ "stem": "27세 여자가 간헐적인 복통과 복부 불편감으로 왔다. 복통은 대학교 입시 준비를 할 때 가장 심했으며, 직장에서 스트레스를 받으면 증상이 생겼다. 혈변을 본 적은 없고 커피를 많이 마신 날에는 무른 변을 보고 1-2일에 한 번 저온 배변하였다. 소화는 잘 되고 체중 감소도 없다. 복부 진찰은 정상이다. 치료제는?",
+ "options": [
+  "Lactulose",
+  "Omeprazole",
+  "Loperamide",
+  "Scopolamine",
+  "Domperidone"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "과민성 대장 증후군 (Irritable bowel syndrome, IBS) : 별다른 기질적 문제 없이 소화기 증상 (배변 습관의 변화)\n치료 : 환자상담, 고섬유질음식, 자극성 음식은 피함 - 설사 (Loperamide, cholestyramine), 변비 (lactulose syrup)\ncf. Domperidone : 항구토, Scopolamine : 수술 후 N/V\n=> Loperamide 는 복통에 사용 어려움, Scopolamine\n답. 3) Loperamide -> 4) Scopolamine [2023/01/25 답 변경]",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-98",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2020-training/p0122-1.webp"
+ ],
+ "stem_raw": "27세 여자가 간헐적인 복통과 복부 불편감으로 왔다. 복통은 대학교 입시 준비를 할 때 가장 심했으며, 직장에서 스트레스를 받으면 증상이 생겼다. 혈변을 본 적은 없고 커피를 많이 마신 날에는 무른 변을 보고 1-2일에 한 번 저온 배변하였다. 소화는 잘 되고 체중 감소도 없다. 복부 진찰은 정상이다. 치료제는?",
+ "stem_clean": "27세 여자가 간헐적인 복통과 복부 불편감으로 왔다. 복통은 대학교 입시 준비를 할 때 가장 심했으며, 직장에서 스트레스를 받으면 증상이 생겼다. 혈변을 본 적은 없고 커피를 많이 마신 날에는 무른 변을 보고 1~2일에 한 번 저온 배변하였다. 소화는 잘 되고 체중 감소도 없다. 복부 진찰은 정상이다. 치료제는?",
+ "options_raw": [
+  "Lactulose",
+  "Omeprazole",
+  "Loperamide",
+  "Scopolamine",
+  "Domperidone"
+ ],
+ "options_clean": [
+  "Lactulose",
+  "Omeprazole",
+  "Loperamide",
+  "Scopolamine",
+  "Domperidone"
+ ],
+ "rewrite": "ok"
+}

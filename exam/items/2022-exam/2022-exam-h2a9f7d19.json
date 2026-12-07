@@ -1,0 +1,24 @@
+{
+ "src_page": 45,
+ "qnum": null,
+ "stem": "비장 절제수술 받은후 받아야 하는 예방접종 (보기는 기억 안나네요. 3개 그르기)",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "recall"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h2a9f7d19",
+ "stem_clean": "비장 절제수술 받은후 받아야 하는 예방접종 (보기는 기억 안나네요. 3개 그르기)",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['3'] extra=[]"
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": 47,
+ "qnum": "122",
+ "stem": "계속 침샘이 붓는 환자 : 타석증",
+ "options": [],
+ "answer": "타석증",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-122",
+ "answer_raw": "타석증",
+ "stem_raw": "계속 침샘이 붓는 환자 : 타석증",
+ "stem_clean": "계속 침샘이 붓는 환자: 타석증",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

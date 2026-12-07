@@ -1,0 +1,34 @@
+{
+ "src_page": 28,
+ "qnum": "24",
+ "stem": "35세 여자가 최근 2년간 체중이 10kg 증가하였다고 왔다. 사춘기 이후 체중이 증가하기 시작하였고, 그동안 다이어트를 2차례 하였으나 이후 다시 체중이 늘어 감량 전보다 더 증가하곤 하였다. 폭식은 없으며, 아침 식사는 간단하게, 점심 식사는 시판하는 다이어트 도시락을 주문하여 먹고, 저녁 식사로는 과일을 먹는다. 사무직 근로자로 신체활동량은 낮은 편이고, 운동은 하지 않는다. 불면증으로 가끔식 수면제를 복용하며, 과민대장증후군으로 설사를 하곤 한다. 키 150cm, 몸무게 88kg, 허리둘레 94cm, 혈압 136/80 mmHg, 맥박 100회/분, 호흡 18회/분, 체온 36.7도 이다. 치료는?\nHb 13.5 g/dL, WBC 8,200/mm3, platelet 180,000/mm3\ntotal protein/albumin 6.9/4.5 g/dL, AST/ALT 65/88 IU/L, GGT 76 IU/L\nfasting glucose 115 mg/dL, insulin 35 uIU/mL (참고치 4-24)\nNa+/K+/Cl- 143/4.1/117 mEq/L, BUN/Cr 20/1.0 mg/dL\ntotal cholesterol 234 mg/dL, triglyceride 250 mg/dL, HDL-cholesterol 38 mg/dL, LDL-cholesterol 130 mg/dL",
+ "options": [
+  "orlistat",
+  "fluoxetine",
+  "bupropion",
+  "liraglutide",
+  "phentermine"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "[가정의학과] 비만\n- dx. : 체질량지수, 피부주름두께 측정법, 허리둘레 (남성 90, 여성 85)\n- tx. : 식사요법 (500kcal 줄이면 일주일 0.5kg 체중 감량, 저열량 800-1200, 초저열량 400-600)\n약물 요법 - phentermine, Saxenda (Liraglutide), Orlistat\n회식 많다 -> orlistat** \n- 삭센다 : 기능성위장장애, 췌장염의 병력이 있거나 과민성대장증후군, 염증성장질환이 있는 환자의 경우에는 초기 치료제로 삭센다를 권하지 않는다.\n- 펜터민 : 불면증을 유발할 수 있으므로 늦은 밤 복용은 피해야 한다. 의존성이나 내성을 유발할 수 있어 향정신성의약품으로 지정되어 있다.\n=> 불면증, IBS 로 약제 빼고 나면 남은건 orlistat...\n답. 1) orlistat*** [솔직히 맞는지 모르겠습니다]",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-24",
+ "answer_raw": "1",
+ "stem_clean": "35세 여자가 최근 2년간 체중이 10kg 증가하였다고 왔다. 사춘기 이후 체중이 증가하기 시작하였고, 그동안 다이어트를 2차례 하였으나 이후 다시 체중이 늘어 감량 전보다 더 증가하곤 하였다. 폭식은 없으며, 아침 식사는 간단하게, 점심 식사는 시판하는 다이어트 도시락을 주문하여 먹고, 저녁 식사로는 과일을 먹는다. 사무직 근로자로 신체활동량은 낮은 편이고, 운동은 하지 않는다. 불면증으로 가끔식 수면제를 복용하며, 과민대장증후군으로 설사를 하곤 한다. 키 150cm, 몸무게 88kg, 허리둘레 94cm, 혈압 136/80 mmHg, 맥박 100회/분, 호흡 18회/분, 체온 36.7도 이다. 치료는?\nHb 13.5 g/dL, WBC 8,200/mm3, platelet 180,000/mm3\ntotal protein/albumin 6.9/4.5 g/dL, AST/ALT 65/88 IU/L, GGT 76 IU/L\nfasting glucose 115 mg/dL, insulin 35 uIU/mL (참고치 4-24)\nNa+/K+/Cl- 143/4.1/117 mEq/L, BUN/Cr 20/1.0 mg/dL\ntotal cholesterol 234 mg/dL, triglyceride 250 mg/dL, HDL-cholesterol 38 mg/dL, LDL-cholesterol 130 mg/dL",
+ "options_clean": [
+  "orlistat",
+  "fluoxetine",
+  "bupropion",
+  "liraglutide",
+  "phentermine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1.0', '115', '117', '13.5', '130'] extra=[]"
+}

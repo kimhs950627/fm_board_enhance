@@ -1,0 +1,34 @@
+{
+ "src_page": 4,
+ "qnum": null,
+ "stem": "안구건조증 증례인듯 중년남자 눈에 이물감 불편감 결막에 필라멘트 같은게 있었다 다음 검사는?",
+ "options": [
+  "눈물막 파괴시간",
+  "결막찰과검사"
+ ],
+ "answer": "눈물막 파괴시간",
+ "answer_source": "원문표시",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-ha57b05ef",
+ "answer_raw": "눈물막 파괴시간",
+ "stem_raw": "안구건조증 증례인듯 중년남자 눈에 이물감 불편감 결막에 필라멘트 같은게 있었다 다음 검사는?",
+ "stem_clean": "중년 남자가 눈의 이물감과 불편감을 호소하며, 결막에 필라멘트 같은 소견이 관찰되었다. 다음으로 시행할 검사는?",
+ "options_raw": [
+  "눈물막 파괴시간",
+  "결막찰과검사"
+ ],
+ "options_clean": [
+  "눈물막 파괴시간",
+  "결막찰과검사"
+ ],
+ "rewrite": "ok"
+}

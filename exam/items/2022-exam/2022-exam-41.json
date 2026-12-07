@@ -1,0 +1,25 @@
+{
+ "src_page": 2,
+ "qnum": "41",
+ "stem": "위 수술 하고 생긴 빈혈, 검사는?",
+ "options": [],
+ "answer": "엽산, 코발라민",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-41",
+ "answer_raw": "엽산, 코발라민",
+ "stem_raw": "위 수술 하고 생긴 빈혈, 검사는?",
+ "stem_clean": "위 수술 후 발생한 빈혈에서 시행하는 검사는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "src_page": 81,
+ "qnum": null,
+ "stem": "정맥주사pancytopenia lab, megaloblast, folate 감소, vitb12는 정상 위궤양으로 10년전 위절제술한 anemia 할아버지. 전신 무력감으로 내원. mcv 가 88로 정상. mchc 가 다소 감소, rdw 가 조금 상승 ferritin 이 7로 매우 저하 치료는?",
+ "options": [
+  "철분경구섭취",
+  "vit b12",
+  "epo",
+  "folate",
+  "경과관찰한다"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h3892c76a",
+ "stem_clean": "정맥주사pancytopenia lab, megaloblast, folate 감소, vitb12는 정상 위궤양으로 10년전 위절제술한 anemia 할아버지. 전신 무력감으로 내원. mcv 가 88로 정상. mchc 가 다소 감소, rdw 가 조금 상승 ferritin 이 7로 매우 저하 치료는?",
+ "options_clean": [
+  "철분경구섭취",
+  "vit b12",
+  "epo",
+  "folate",
+  "경과관찰한다"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['12', 'lab', 'mchc', 'mcv', 'megaloblast'] extra=['megaloblastic', 'pancytopenia', 'vitamin']"
+}

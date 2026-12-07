@@ -1,0 +1,30 @@
+{
+ "src_page": 30,
+ "qnum": null,
+ "stem": "polymyalgia reumatica? 로 의심되는 esr만 올라가는 여성분.",
+ "options": [
+  "스테로이드",
+  "엔세이드"
+ ],
+ "answer": "스테로이드",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h22c869f2",
+ "answer_raw": "스테로이드",
+ "stem_clean": "polymyalgia reumatica? 로 의심되는 esr만 올라가는 여성분.",
+ "options_clean": [
+  "스테로이드",
+  "엔세이드"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['reumatica'] extra=[]"
+}

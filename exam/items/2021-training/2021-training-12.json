@@ -1,0 +1,39 @@
+{
+ "src_page": 13,
+ "qnum": "12",
+ "stem": "55세 여자가 건강검진에서 간기능 수치가 높다고 왔다. 당뇨병, 이상지질혈증, 갑상선 기능저하증, 골감소증으로 메트포민, 피타바스타틴, 티록신, 칼슘-비타민 D 복합체를 복용 중이다. 음주와 흡연은 하지 않으며, 다른 건강기능식품은 복용하지 않았다. 진찰에서 황달이나 간비대 소견은 없었다. 복부 초음파에서 만성 간질환 소견에 부합하지만, 간내 결절은 없었다. 진단은?\nHb 13.8 g/dL, Hct 40.8%, WBC 5,350/mm3, Platelet 263,000/mm3, ESR 76 mm/h, BUN/Cr 10.3/0.67 mg/dL,\nFBS 124 mg/dL, HbA1c 6.2%, protein/albumin 9.3/4.5 mg/dL,\nAST/ALT/GGT 39/30/310 U/L, ALP 276 U/L,\nTC/TG/HDL/LDL 180/185/61/107 mg/dL, HBsAg/anti-HBs (-/+), anti-HCV (-), hs-CRP 0.20 mg/dL, RF < 5.0 IU/mL,\nTSH 4.39 mIU/L, anti-Mitochondrial Ab (AMA) : positive",
+ "options": [
+  "cystic fibrosis",
+  "hemochromatosis",
+  "autoimmune cholangitis",
+  "primary biliary cirrhosis",
+  "primary sclerosing cholangitis"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "[소화기내과]\n원발성 담즙성 간경변 (Primary biliary cirrhosis) : 중년 여성- 피로, 소양감\n진단: AMA (anti-mitochondrial antibody) 양성, ALP 상승, rGT 상승\n치료: UDCA, 말기 간경변증의 경우 간이식\n원발성 경화성 담관염 (Primary sclerosing cholangitis) : 중년 남성- 피로, 소양감\n진단: p-ANCA, 50% 에서 UC 동반- ALP, AST/ALT 상승- 영상검사 MRCP (initial), ERCP - multifocal stricturing and beading\n치료: 간이식",
+ "explanation_source": "소화기내과",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-12",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2021-training/p0013-1.webp"
+ ],
+ "stem_clean": "55세 여자가 건강검진에서 간기능 수치가 높다고 왔다. 당뇨병, 이상지질혈증, 갑상선 기능저하증, 골감소증으로 메트포민, 피타바스타틴, 티록신, 칼슘-비타민 D 복합체를 복용 중이다. 음주와 흡연은 하지 않으며, 다른 건강기능식품은 복용하지 않았다. 진찰에서 황달이나 간비대 소견은 없었다. 복부 초음파에서 만성 간질환 소견에 부합하지만, 간내 결절은 없었다. 진단은?\nHb 13.8 g/dL, Hct 40.8%, WBC 5,350/mm3, Platelet 263,000/mm3, ESR 76 mm/h, BUN/Cr 10.3/0.67 mg/dL,\nFBS 124 mg/dL, HbA1c 6.2%, protein/albumin 9.3/4.5 mg/dL,\nAST/ALT/GGT 39/30/310 U/L, ALP 276 U/L,\nTC/TG/HDL/LDL 180/185/61/107 mg/dL, HBsAg/anti-HBs (-/+), anti-HCV (-), hs-CRP 0.20 mg/dL, RF < 5.0 IU/mL,\nTSH 4.39 mIU/L, anti-Mitochondrial Ab (AMA) : positive",
+ "options_clean": [
+  "cystic fibrosis",
+  "hemochromatosis",
+  "autoimmune cholangitis",
+  "primary biliary cirrhosis",
+  "primary sclerosing cholangitis"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.20', '0.67', '10.3', '107', '124'] extra=[]"
+}

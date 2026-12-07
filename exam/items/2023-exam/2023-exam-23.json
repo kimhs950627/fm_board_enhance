@@ -1,0 +1,34 @@
+{
+ "src_page": 5,
+ "qnum": "23",
+ "stem": "55세 여자. 1년전부터 추위를 많이타고 기운이 없다. 3년전부터 항고혈압제 6개월부터 항우울제 복용중. 검사 소견이 아래와 같을 때 다음 조치는? lab TSH 증가 (14정도) free T4 감소 (0.5정도) T3 감소 anti TPO (+) prolatin 증가 (55정도)",
+ "options": [
+  "티록신 복용",
+  "브로모크립틴 복용",
+  "갑상선 스캔",
+  "안장 자기공명영상",
+  "2주후 혈액검사재검"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": "증상도 있고 자가항체도 있습니다.",
+ "explanation_source": "전공의 카페",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-23",
+ "answer_raw": "1",
+ "stem_clean": "55세 여자. 1년전부터 추위를 많이타고 기운이 없다. 3년전부터 항고혈압제 6개월부터 항우울제 복용중. 검사 소견이 아래와 같을 때 다음 조치는? lab TSH 증가 (14정도) free T4 감소 (0.5정도) T3 감소 anti TPO (+) prolatin 증가 (55정도)",
+ "options_clean": [
+  "티록신 복용",
+  "브로모크립틴 복용",
+  "갑상선 스캔",
+  "안장 자기공명영상",
+  "2주후 혈액검사재검"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['anti', 'lab', 'prolatin', 'tpo'] extra=['anti-tpo', 'prolactin']"
+}

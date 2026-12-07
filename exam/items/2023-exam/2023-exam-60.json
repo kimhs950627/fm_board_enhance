@@ -1,0 +1,34 @@
+{
+ "src_page": 32,
+ "qnum": "60",
+ "stem": "25세 여자. 족보에 있는 설사형 ibs(무른변 보면 복통 완화) 문제 cc는 소화 안되고 가스 찬다",
+ "options": [
+  "차전자피",
+  "alosetron",
+  "mosapride",
+  "loperamide",
+  "domperidone"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "2023년2교시60번문제인데요\n\n4? 를 원하는가봄\n\n이거 답은 위장관운동촉진제인 domperidone으로 가나요?...\n\n설사를 하는데.. 4번을 줘야할듯\n\n저는 alosetron 했습니다\n\n2번,4번이 다 지사제라..\n\n2번으로 가야겠네요\n\ndomperidone은 오히려 주지 말라는 약이라....저기선 alosetron이 교과서적인 정답인데 해리슨 보면 남자한테는 쓰지 말라고 나와있더라구요 ㅋㅋㅋ 논란 피하려고 일부러 젊은 여성으로 준 것 같긴 합니다",
+ "explanation_source": "복붙",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-60",
+ "stem_clean": "25세 여자. 족보에 있는 설사형 ibs(무른변 보면 복통 완화) 문제 cc는 소화 안되고 가스 찬다",
+ "options_clean": [
+  "차전자피",
+  "alosetron",
+  "mosapride",
+  "loperamide",
+  "domperidone"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['ibs'] extra=[]",
+ "answer_raw": "2"
+}

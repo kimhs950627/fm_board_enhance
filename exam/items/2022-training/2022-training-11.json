@@ -1,0 +1,36 @@
+{
+ "src_page": 14,
+ "qnum": "11",
+ "stem": "65세 여자가 전신 무력감과 통증으로 왔다. 키 156cm, 체중 50kg, 혈압 120/80 mmHg, 맥박 72회/분, 호흡 18회/분, 체온 36.5도 이다. 평소 당뇨병으로 메트포르민 500mg 복용 중이다. 오전에 시행한 혈액검사 결과다. 검사는?\nWBC 5400 cell/uL, Hb 12.1 g/dL, platelet 126,000 /uL\nGlucose 114 mg/dL, HBA1c 7.2%\nTSH 4.50 uIU/mL (참고치 0.34-4.25), T3 104.8 ng/dL (참고치 77-135), free T4 1.3 ng/dL (참고치 0.7-1.24)\nACTH < 1.1 pmol/L, cortisol 0.5 ug/dL (참고치 오전 5-23)",
+ "options": [
+  "ACTH stimulation test",
+  "anti-TPO antibody",
+  "high dose dexamethasone suppression test",
+  "insulin induced hypoglycemia test",
+  "low dose dexamethasone suppression test"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "[내분비내과] 부신피질 기능저하증\n- sx. : weakness, hypotension, weight loss, A/N/V, abdominal pain\n(1) 일차성 : 결핵 m/c, 자가면역 - renin 활성 증가, aldosterone 감소, ACTH 증가, hyperpigmentation\n(2) 이차성 : ACTH 결핍에 의한 부신 위축, 외부 스테로이드 투여시 - ACTH 감소 또는 정상, no pigmentation\nPrimary adrenal insufficency\n- sx. : 피로, 피부착색, 저혈압, 저나트륨혈증\n- dx. : Rapid ACTH stimulation test - High ACTH, high renin, low aldosterone\n- tx. : Glucocorticoid (+ Mineralocorticoid)\n=> ACTH, cortisol 이상이 있으며, 1차, 2차성 감별 위해 ACTH stimulation test\ncf. 전형적인 feature 를 보이지는 않습니다",
+ "explanation_source": "인트레이닝",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-11",
+ "answer_raw": "1",
+ "stem_clean": "65세 여자가 전신 무력감과 통증으로 왔다. 키 156cm, 체중 50kg, 혈압 120/80 mmHg, 맥박 72회/분, 호흡 18회/분, 체온 36.5도 이다. 평소 당뇨병으로 메트포르민 500mg 복용 중이다. 오전에 시행한 혈액검사 결과다. 검사는?\nWBC 5400 cell/uL, Hb 12.1 g/dL, platelet 126,000 /uL\nGlucose 114 mg/dL, HBA1c 7.2%\nTSH 4.50 uIU/mL (참고치 0.34-4.25), T3 104.8 ng/dL (참고치 77-135), free T4 1.3 ng/dL (참고치 0.7-1.24)\nACTH < 1.1 pmol/L, cortisol 0.5 ug/dL (참고치 오전 5-23)",
+ "options_clean": [
+  "ACTH stimulation test",
+  "anti-TPO antibody",
+  "high dose dexamethasone suppression test",
+  "insulin induced hypoglycemia test",
+  "low dose dexamethasone suppression test"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.34', '0.5', '0.7', '1.1', '1.24'] extra=[]"
+}

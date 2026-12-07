@@ -1,0 +1,25 @@
+{
+ "src_page": 47,
+ "qnum": "125",
+ "stem": "회피성 성격장애 짤기 문제",
+ "options": [],
+ "answer": "회피성 성격장애",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-125",
+ "answer_raw": "회피성 성격장애",
+ "stem_raw": "회피성 성격장애 짤기 문제",
+ "stem_clean": "회피성 성격장애에 대한 문제",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

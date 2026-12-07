@@ -1,0 +1,25 @@
+{
+ "src_page": 47,
+ "qnum": "117",
+ "stem": "뇌수막염 항생제 치료 cef+ amp + vanco",
+ "options": [],
+ "answer": "cef+ amp + vanco",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-117",
+ "answer_raw": "cef+ amp + vanco",
+ "stem_raw": "뇌수막염 항생제 치료 cef+ amp + vanco",
+ "stem_clean": "뇌수막염 항생제 치료: cef + amp + vanco",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,37 @@
+{
+ "src_page": 46,
+ "qnum": "36",
+ "stem": "33세 초산부가 열이 나서 왔다. 4일 전 정상 질식 분만을 했고 어제부터 모유 수유를 시작하였다. 혈압 110/70 mmHg, 맥박수 분당 76회, 호흡수 분당 18회, 체온 38.2 도 이다. 자궁체부나 경부의 압통은 없으며, 갈비척추각의 압통도 없다. 양쪽 유방은 팽대되어 단단하지만 종괴는 만져지지 않고 혈성 분비물은 없다. 혈액검사 결과는 다음과 같다. 진단은?\nWBC 13,000/mm3, Hb 11.0 g/dL, platelet 140,000/mm3",
+ "options": [
+  "감염성 전정맥염",
+  "신우신염",
+  "유방농양",
+  "유방울혈",
+  "유선염"
+ ],
+ "answer": "4",
+ "answer_source": "변경답안",
+ "explanation": "[산부인과]\n산욕열 (puerperal fever) : 산욕기 나타나는 38도 이상 고열 - 생식기 감염, 산욕기 자궁내막염\n(endometritis) - Clindamycin + Gentamicin\n유방울혈 breast engorgement\n- 젖의 양이 급속도로 증가하거나, 적당한 수유 안 할 경우, 양측성 가능\n- sx. : 화끈거림, 단단, 통증 - 산욕열\n- tx. : 동반된 감염 체크, 유방 펌질, 마사지, 자주 수유하면 저절로 가라앉음\n유방염, 유선염 mastitis\n- S. aureus m/c, Streptococcus viridans\n- sx. : 압통, 국소발열, 몸살, 대개 일측성\n- tx. : 고름 형성전 빠르게 항생제 - 페니실린, 세팔로스포린 - cephalexin\n*모유 수유는 지속\n=> [1/29] 기존 유선염으로 답 했던 것으로, 양측성이라는 것에 초점을 맞춰 유방울혈로 변경합니다",
+ "explanation_source": "산부인과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-36",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2021-training/p0046-1.webp"
+ ],
+ "stem_clean": "33세 초산부가 열이 나서 왔다. 4일 전 정상 질식 분만을 했고 어제부터 모유 수유를 시작하였다. 혈압 110/70 mmHg, 맥박수 분당 76회, 호흡수 분당 18회, 체온 38.2 도 이다. 자궁체부나 경부의 압통은 없으며, 갈비척추각의 압통도 없다. 양쪽 유방은 팽대되어 단단하지만 종괴는 만져지지 않고 혈성 분비물은 없다. 혈액검사 결과는 다음과 같다. 진단은?\nWBC 13,000/mm3, Hb 11.0 g/dL, platelet 140,000/mm3",
+ "options_clean": [
+  "감염성 전정맥염",
+  "신우신염",
+  "유방농양",
+  "유방울혈",
+  "유선염"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['11.0', '13000', '140000', 'mm3', 'platelet'] extra=[]"
+}

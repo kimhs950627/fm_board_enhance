@@ -1,0 +1,41 @@
+{
+ "src_page": 106,
+ "qnum": "93",
+ "stem": "21세 여자가 주 4회 이상 폭식을 하고 토하는 행동으로 왔다. 9개월 전부터 스트레스를 받으면 빵 서너 개나 케익을 5분 안에 다 먹고 체중 증가에 대한 걱정으로 매일 5 km 이상을 빠르게 걷거나 달리기를 하였으며, 기분이 자주 우울하다고 한다. 키는 164 cm, 몸무게는 58 kg 이다. 치료제는?",
+ "options": [
+  "olanzapine",
+  "diazepam",
+  "fluoxetine",
+  "valproic acid",
+  "methylphenidate"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "[정신건강의학과]\n식사 장애\n- 신경성 폭식증 bulimia nervosa** - '정상체중', 반복적 폭식, 이에 수반되는 제거 행동, 체중 증가에 대한 공포 \"먹고 토하는 증상의 반복\"\n제거 행동 - 하제 남용, 갑상선 호르몬 사용하기도 함\ntx. : 인지행동치료, SSRI (Vuoxetine)\ncf. 폭식 행동 - 최소 3개월 기준 주1회 충족해야 신경성 대식증\n- 신경성 식욕부진증 anorexia nervosa - '저체중', 생명 위협할 정도로 극단적 체중감소, 작은 체중변화에도 매우 민감\n=> 체중 정상이므로 신경성 폭식증, 인지행동치료, SSRI",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-93",
+ "answer_raw": "3",
+ "stem_raw": "21세 여자가 주 4회 이상 폭식을 하고 토하는 행동으로 왔다. 9개월 전부터 스트레스를 받으면 빵 서너 개나 케익을 5분 안에 다 먹고 체중 증가에 대한 걱정으로 매일 5 km 이상을 빠르게 걷거나 달리기를 하였으며, 기분이 자주 우울하다고 한다. 키는 164 cm, 몸무게는 58 kg 이다. 치료제는?",
+ "stem_clean": "21세 여자가 주 4회 이상 폭식을 하고 토하는 행동으로 왔다. 9개월 전부터 스트레스를 받으면 빵 서너 개나 케이크를 5분 안에 다 먹고, 체중 증가에 대한 걱정으로 매일 5 km 이상을 빠르게 걷거나 달리기를 하였으며, 기분이 자주 우울하다고 한다. 키는 164 cm, 몸무게는 58 kg이다. 치료제는?",
+ "options_raw": [
+  "olanzapine",
+  "diazepam",
+  "fluoxetine",
+  "valproic acid",
+  "methylphenidate"
+ ],
+ "options_clean": [
+  "olanzapine",
+  "diazepam",
+  "fluoxetine",
+  "valproic acid",
+  "methylphenidate"
+ ],
+ "rewrite": "ok"
+}

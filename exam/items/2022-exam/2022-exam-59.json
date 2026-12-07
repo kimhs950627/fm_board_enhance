@@ -1,0 +1,25 @@
+{
+ "src_page": 3,
+ "qnum": "59",
+ "stem": "R type 감기 3일뒤",
+ "options": [],
+ "answer": "IgA nephropathy",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "R-type",
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-59",
+ "answer_raw": "IgA nephropathy",
+ "stem_clean": "R type 감기 3일뒤",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['type'] extra=[]"
+}

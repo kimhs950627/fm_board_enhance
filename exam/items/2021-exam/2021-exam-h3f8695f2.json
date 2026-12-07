@@ -1,0 +1,25 @@
+{
+ "src_page": 68,
+ "qnum": null,
+ "stem": "64세 여자? 스타틴 바살탄 알렌드로네이트 오메가3 비타민디 32.4 다른건 다 정상수치 입안 따가움 미각이상 답은? 약 5가지 감량이나 변경인데 ..",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "incomplete",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h3f8695f2",
+ "stem_raw": "64세 여자? 스타틴 바살탄 알렌드로네이트 오메가3 비타민디 32.4 다른건 다 정상수치 입안 따가움 미각이상 답은? 약 5가지 감량이나 변경인데 ..",
+ "stem_clean": "64세 여자 환자가 스타틴, 발사르탄, 알렌드로네이트, 오메가3, 비타민D를 복용 중이며 수치는 32.4로 다른 검사는 모두 정상이다. 입안이 따갑고 미각이상이 있다. 약 5가지를 감량하거나 변경해야 할 때 적절한 조치는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

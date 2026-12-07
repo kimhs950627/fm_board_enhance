@@ -1,0 +1,37 @@
+{
+ "src_page": 41,
+ "qnum": "100",
+ "stem": "18세 남자가 식빵에 딸기잼 발라먹고 갑자기 호흡곤란 생겨서 응급실 내원함 혈압 80/50으로 떨어지고 SpO2 88% 체크되었다. 조치 후 혈압 정상으로 돌아왔을 때 이 사람이 퇴원하고 다녀야 할 것은 무엇인가?",
+ "options": [
+  "경구 항히스타민제",
+  "흡입 스테로이드제",
+  "SABA",
+  "에피네프린 주사"
+ ],
+ "answer": "마",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "option_missing_text"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-100",
+ "answer_raw": "마",
+ "images": [
+  "exam/images/2021-exam/p0041-1.webp"
+ ],
+ "stem_clean": "18세 남자가 식빵에 딸기잼 발라먹고 갑자기 호흡곤란 생겨서 응급실 내원함 혈압 80/50으로 떨어지고 SpO2 88% 체크되었다. 조치 후 혈압 정상으로 돌아왔을 때 이 사람이 퇴원하고 다녀야 할 것은 무엇인가?",
+ "options_clean": [
+  "경구 항히스타민제",
+  "흡입 스테로이드제",
+  "SABA",
+  "에피네프린 주사"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['spo2'] extra=['2']"
+}

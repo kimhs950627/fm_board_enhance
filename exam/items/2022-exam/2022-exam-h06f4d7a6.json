@@ -1,0 +1,37 @@
+{
+ "src_page": 26,
+ "qnum": null,
+ "stem": "60세 갑상선기능저하로 약 복용중 TSH 7 ft4 1",
+ "options": [
+  "levothyroxine 감량",
+  "유지",
+  "증량",
+  "liothyronine 교체"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h06f4d7a6",
+ "stem_raw": "60세 갑상선기능저하로 약 복용중 TSH 7 ft4 1",
+ "stem_clean": "60세 갑상선기능저하로 약 복용 중인 환자에서 TSH 7, FT4 1일 때 적절한 처치는?",
+ "options_raw": [
+  "levothyroxine 감량",
+  "유지",
+  "증량",
+  "liothyronine 교체"
+ ],
+ "options_clean": [
+  "levothyroxine 감량",
+  "유지",
+  "증량",
+  "liothyronine 교체"
+ ],
+ "rewrite": "ok"
+}

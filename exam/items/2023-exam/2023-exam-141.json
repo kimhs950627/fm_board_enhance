@@ -1,0 +1,29 @@
+{
+ "src_page": 48,
+ "qnum": "141",
+ "stem": "땀관종 사진 주고 진단은?",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "땀관종 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-141",
+ "images": [
+  "exam/images/2023-exam/p0048-1.webp"
+ ],
+ "stem_raw": "땀관종 사진 주고 진단은?",
+ "stem_clean": "땀관종 사진을 제시하였다. 진단은 무엇인가?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

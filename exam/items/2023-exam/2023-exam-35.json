@@ -1,0 +1,25 @@
+{
+ "src_page": 45,
+ "qnum": "35",
+ "stem": "대장내시경 용종 3개인데 14 15 8mm 정도 셋 다 저등급 관상선종으로 나온 환자 팔로업 주기는 ? 3년뒤",
+ "options": [],
+ "answer": "3",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-35",
+ "answer_raw": "3년 뒤",
+ "stem_raw": "대장내시경 용종 3개인데 14 15 8mm 정도 셋 다 저등급 관상선종으로 나온 환자 팔로업 주기는 ? 3년뒤",
+ "stem_clean": "대장내시경에서 3개의 용종(14mm, 15mm, 8mm)이 모두 저등급 관상선종으로 확인된 환자의 추적 검사 주기는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

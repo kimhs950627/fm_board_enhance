@@ -1,0 +1,25 @@
+{
+ "src_page": 45,
+ "qnum": "61",
+ "stem": "18개월 음낭수종 치료 고위결찰술",
+ "options": [],
+ "answer": "고위결찰술",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-61",
+ "answer_raw": "고위결찰술",
+ "stem_raw": "18개월 음낭수종 치료 고위결찰술",
+ "stem_clean": "18개월 음낭수종의 치료로 고위결찰술을 시행한다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

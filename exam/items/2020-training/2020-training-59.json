@@ -1,0 +1,44 @@
+{
+ "src_page": 71,
+ "qnum": "59",
+ "stem": "32세 여자가 자궁경부세포진검사에서 ASC-US (Atypical squamous cells of undetermined significance), HPV 16 양성으로 확인되었다. 조치는?",
+ "options": [
+  "원뿔생검",
+  "원뿔절제술",
+  "질확대경검사",
+  "골반초음파검사",
+  "3개월 뒤 자궁목세포떼비르론검사 재검"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "PAP SMEAR 검사 : ASC-US -> 4-6개월마다 Pap, colposcopy, HPV test\n부인암 진료 권고안: ASC-US 로 나와도, HPV 양성 나오면 질확대경 검사 시행",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-59",
+ "answer_raw": "3",
+ "images": [
+  "exam/images/2020-training/p0071-1.webp"
+ ],
+ "stem_raw": "32세 여자가 자궁경부세포진검사에서 ASC-US (Atypical squamous cells of undetermined significance), HPV 16 양성으로 확인되었다. 조치는?",
+ "stem_clean": "32세 여자가 자궁경부세포진검사에서 ASC-US(Atypical squamous cells of undetermined significance), HPV 16 양성으로 확인되었다. 조치는?",
+ "options_raw": [
+  "원뿔생검",
+  "원뿔절제술",
+  "질확대경검사",
+  "골반초음파검사",
+  "3개월 뒤 자궁목세포떼비르론검사 재검"
+ ],
+ "options_clean": [
+  "원뿔생검",
+  "원뿔절제술",
+  "질확대경검사",
+  "골반초음파검사",
+  "3개월 뒤 자궁목세포떼비르론검사 재검"
+ ],
+ "rewrite": "ok"
+}

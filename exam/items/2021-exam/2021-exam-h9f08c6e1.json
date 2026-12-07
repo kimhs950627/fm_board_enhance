@@ -1,0 +1,28 @@
+{
+ "src_page": 10,
+ "qnum": null,
+ "stem": "상환 수영장에 갑자기 뛰어든 이후에 10~20초간 빙글빙글 도는 양상의 어지럼증을 호소함. 진단/검사는?",
+ "options": [
+  "Dix hall pike test"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "incomplete_options",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h9f08c6e1",
+ "stem_clean": "상환 수영장에 갑자기 뛰어든 이후에 10~20초간 빙글빙글 도는 양상의 어지럼증을 호소함. 진단/검사는?",
+ "options_clean": [
+  "Dix hall pike test"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['dix', 'hall', 'pike'] extra=['dix-hallpike']"
+}

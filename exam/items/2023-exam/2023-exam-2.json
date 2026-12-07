@@ -1,0 +1,25 @@
+{
+ "src_page": 44,
+ "qnum": "2",
+ "stem": "수영다니는 아기 전염성 물렁종 치료는? 긁어내기",
+ "options": [],
+ "answer": "긁어내기",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "복원"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-2",
+ "stem_clean": "수영다니는 아기 전염성 물렁종 치료는? 긁어내기",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "option_count",
+ "answer_raw": "긁어내기"
+}

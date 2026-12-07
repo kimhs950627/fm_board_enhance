@@ -1,0 +1,2028 @@
+{
+ "stats": {
+  "sample": 220,
+  "checked": 220,
+  "skipped": 0,
+  "errors": 0,
+  "exists_false": 0,
+  "stem_bad": 1,
+  "options_bad": 25,
+  "answer_bad": 10,
+  "multi_target": 1
+ },
+ "results": [
+  {
+   "id": "2025-training-1-ha992337f",
+   "slug": "2025-training-1",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "발문·보기 5개가 원문과 일치하며, 원문에 정답 표기가 없어 answer_ok는 null"
+  },
+  {
+   "id": "2023-exam-h8c3698e8",
+   "slug": "2023-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 해당 문항과 보기(티볼론·부스피론·플루옥세틴 등)가 확인되며, 정답은 원문에 명시되지 않음"
+  },
+  {
+   "id": "2022-exam-128",
+   "slug": "2022-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문 128번과 발문·정답 일치, 보기 없음"
+  },
+  {
+   "id": "2022-exam-99",
+   "slug": "2022-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 <1교시 99번> 문항과 발문·보기 5개·정답(2 치핵) 일치"
+  },
+  {
+   "id": "2025-training-1-ans-h627cdae1",
+   "slug": "2025-training-1-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문에 발문과 조직검사 소견이 그대로 있으며, 보기와 정답은 원문에 제시되지 않음"
+  },
+  {
+   "id": "2020-exam-53",
+   "slug": "2020-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문 53번 문항과 발문·보기 일치, 정답 표기 없음"
+  },
+  {
+   "id": "2025-training-1-ans-hf55bc918",
+   "slug": "2025-training-1-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "발문과 보기 5개가 원문과 일치하며, 원문에 정답 표기가 없음"
+  },
+  {
+   "id": "2020-training-42",
+   "slug": "2020-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 68세 섬망 문항과 발문·보기·정답(4 Haloperidol) 일치"
+  },
+  {
+   "id": "2022-training-99",
+   "slug": "2022-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 99번 문항과 발문·보기·정답(3) 모두 일치"
+  },
+  {
+   "id": "2021-training-89",
+   "slug": "2021-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 3) 모두 원문과 일치"
+  },
+  {
+   "id": "2025-training-2-88",
+   "slug": "2025-training-2",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "발문과 보기 4개가 원문과 일치하며, 원문에 정답 표시가 없음"
+  },
+  {
+   "id": "2022-training-06",
+   "slug": "2022-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문에 동일 발문·5개 보기·정답 4) 심부정맥혈전증 표기 확인됨"
+  },
+  {
+   "id": "2025-training-1-h0b1b76f7",
+   "slug": "2025-training-1",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "발문·보기 5개가 원문과 일치하며, 원문에 정답 표기가 없어 answer_ok는 null"
+  },
+  {
+   "id": "2025-training-2-8",
+   "slug": "2025-training-2",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문에 문항과 5개 보기가 그대로 있으며, 정답 표시는 원문에 없음"
+  },
+  {
+   "id": "2020-training-h38e3d156",
+   "slug": "2020-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "target_ok": null,
+   "note": "원문과 발문·보기 5개·정답(4번 Adenosine) 모두 일치"
+  },
+  {
+   "id": "2020-exam-126",
+   "slug": "2020-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문 126번과 발문·보기 일치, 정답 표기 없음"
+  },
+  {
+   "id": "2022-exam-17",
+   "slug": "2022-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문 17번 문항과 발문·보기 일치, 정답 표기 없음"
+  },
+  {
+   "id": "2023-training-90",
+   "slug": "2023-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "발문은 원문과 일치. 원문에는 보기·정답 표기가 없어 options/answer 판정 불가(null)."
+  },
+  {
+   "id": "2023-exam-35",
+   "slug": "2023-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문 35번과 발문·정답(3년 뒤) 일치, 보기 없음"
+  },
+  {
+   "id": "2022-exam-105",
+   "slug": "2022-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문 105번과 발문·정답 일치, 보기 없음"
+  },
+  {
+   "id": "2020-training-56",
+   "slug": "2020-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 발문은 있으나 보기·정답이 보이지 않음"
+  },
+  {
+   "id": "2025-training-1-ans-hc791b914",
+   "slug": "2025-training-1-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 46세 남자 문항과 검사치가 동일하게 존재하나 보기·정답은 원문에 표기되지 않음. 발문의 '발을'은 '밥을'로 다듬어 사실상 동일."
+  },
+  {
+   "id": "2021-exam-h9a0d1f38",
+   "slug": "2021-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 해당 발문과 5개 보기가 그대로 있으며 정답 표기는 없음"
+  },
+  {
+   "id": "2024-exam-43",
+   "slug": "2024-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": null,
+   "note": "발문은 원문과 일치하나 원문에 보기 목록이 없어 보기 대조 불가(임의 보기로 판단됨). 정답 표기도 원문에 없음."
+  },
+  {
+   "id": "2023-exam-h7966eaba",
+   "slug": "2023-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": false,
+   "note": "원문 답은 60이며 문항의 6은 불일치"
+  },
+  {
+   "id": "2020-training-98",
+   "slug": "2020-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개 원문 일치, 정답 Scopolamine(4번) 표기와 일치"
+  },
+  {
+   "id": "2021-exam-hbf7dfd7f",
+   "slug": "2021-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": null,
+   "note": "원문은 1차치료제로 sertraline만 제시하고 나머지 보기는 '있었던거 같아요'라는 회상이며, propranolol은 탈촉(오답) 언급. 보기 구성이 원문과 불일치."
+  },
+  {
+   "id": "2022-training-85",
+   "slug": "2022-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 3) psoriatic arthritis 모두 원문과 일치"
+  },
+  {
+   "id": "2025-training-1-h62161030",
+   "slug": "2025-training-1",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 문항과 보기 5개가 그대로 있으며 정답 표기는 없음"
+  },
+  {
+   "id": "2023-exam-sol-h895b6b39",
+   "slug": "2023-exam-sol",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문에 동일 발문과 보기·정답(버거씨)이 그대로 있음"
+  },
+  {
+   "id": "2025-training-1-ans-h61670e21",
+   "slug": "2025-training-1-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "발문과 보기 5개가 원문과 일치하며, 원문에 정답 표기가 없어 answer_ok는 null"
+  },
+  {
+   "id": "2025-training-2-108",
+   "slug": "2025-training-2",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문에 문항과 5개 보기가 그대로 있으며 정답 표기는 없음"
+  },
+  {
+   "id": "2022-training-78",
+   "slug": "2022-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 3) 모두 원문과 일치"
+  },
+  {
+   "id": "2023-exam-sol-hd7f9050f",
+   "slug": "2023-exam-sol",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문에 동일 발문과 '처치는? -> 수술'로 정답이 명시됨. 보기는 원문에 없음."
+  },
+  {
+   "id": "2022-exam-h2cd3bf34",
+   "slug": "2022-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문에 동일 발문과 보기 지속성·포괄성·조정기능이 있음. 정답 표기 없음."
+  },
+  {
+   "id": "2021-exam-93",
+   "slug": "2021-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": true,
+   "note": "원문 5번 보기는 '척추전방전위증'인데 문항은 '척추전방위증'으로 누락됨"
+  },
+  {
+   "id": "2023-exam-sol-h2d28ad70",
+   "slug": "2023-exam-sol",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문에 동일 발문과 정답 '윌리엄스 굴곡운동'이 그대로 있음. 보기는 원문에 없음."
+  },
+  {
+   "id": "2025-training-1-hb2b036c2",
+   "slug": "2025-training-1",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "발문과 보기 5개가 원문과 일치하며, 원문에 정답 표기가 없음"
+  },
+  {
+   "id": "2023-training-118",
+   "slug": "2023-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답(라 L5=5) 모두 원문과 일치"
+  },
+  {
+   "id": "2021-exam-28",
+   "slug": "2021-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": false,
+   "note": "원문에는 진단 문항만 있고 보기·정답 표기가 없음. 제시된 보기(Varicella, acne 등)와 정답 '2'는 원문에서 확인되지 않음."
+  },
+  {
+   "id": "2025-training-1-h09f59c0f",
+   "slug": "2025-training-1",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "발문과 보기 5개가 원문과 일치하며, 원문에 정답 표기가 없어 answer는 null"
+  },
+  {
+   "id": "2020-training-124",
+   "slug": "2020-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 발문과 검사결과는 있으나 보기·정답이 잘려 보이지 않음"
+  },
+  {
+   "id": "2022-training-102",
+   "slug": "2022-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문과 발문·보기·정답(케토티펜) 일치, '사위'는 '샤워' 오타 수준"
+  },
+  {
+   "id": "2021-training-96",
+   "slug": "2021-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 4) 횡문근융해증 모두 원문과 일치"
+  },
+  {
+   "id": "2023-training-56",
+   "slug": "2023-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": false,
+   "note": "발문·보기는 원문과 일치하나, 원문 가답안은 비어 있고 해설상 정답은 'B형 간염 예방접종 재실시'(㉲)로, 제시된 '마'와 불일치"
+  },
+  {
+   "id": "2025-training-2-106",
+   "slug": "2025-training-2",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "발문·보기 5개가 원문과 일치하며, 원문에 정답 표기가 없어 answer_ok는 null"
+  },
+  {
+   "id": "2023-training-34",
+   "slug": "2023-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 Q34와 발문·보기 5개 일치, 가답안 항생제경구투여=5번"
+  },
+  {
+   "id": "2023-training-3",
+   "slug": "2023-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 Q3와 발문·보기 5개·정답(탐구형반응) 모두 일치"
+  },
+  {
+   "id": "2022-training-28",
+   "slug": "2022-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 1) 불임 모두 원문과 일치"
+  },
+  {
+   "id": "2021-exam-42",
+   "slug": "2021-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 1교시 42번과 발문·보기·정답 일치. 보기 3번은 원문 '초음파유도하기관지내시경생검'의 오타 수준."
+  },
+  {
+   "id": "2025-exam-19",
+   "slug": "2025-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문 Part.1-Q19와 발문·보기 5개 일치. 원문에 정답 표기 없음."
+  },
+  {
+   "id": "2021-training-116",
+   "slug": "2021-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 발문과 보기 2개가 그대로 있으며 정답 표기는 잘려 보이지 않음"
+  },
+  {
+   "id": "2025-exam-35",
+   "slug": "2025-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문에 발문은 있으나 보기·정답이 표시되지 않아 보기/정답 대조 불가"
+  },
+  {
+   "id": "2024-exam-kmc-108",
+   "slug": "2024-exam-kmc",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 1 모두 원문과 일치"
+  },
+  {
+   "id": "2025-exam-22",
+   "slug": "2025-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문 Part.1-Q22와 발문·보기 일치, 정답 표기 없음"
+  },
+  {
+   "id": "2025-training-1-h7ce6feda",
+   "slug": "2025-training-1",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": null,
+   "note": "발문은 원문과 일치하나, 원문에는 보기 항목이 제시되어 있지 않아 options_ok 판정 불가(원문에 보기 없음). 정답 표기도 없음."
+  },
+  {
+   "id": "2023-training-25",
+   "slug": "2023-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 발문과 검사결과는 그대로 있으나 보기·정답은 제시되지 않음(원문은 다른 문항 Q25의 해설 맥락)."
+  },
+  {
+   "id": "2023-training-82",
+   "slug": "2023-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개가 원문과 일치하며, 원문 해설에서 의도된 정답을 ㉱로 제시함"
+  },
+  {
+   "id": "2022-exam-66",
+   "slug": "2022-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문 66번과 발문·정답 일치, 보기 없음"
+  },
+  {
+   "id": "2021-exam-ha52a92c1",
+   "slug": "2021-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "발문·보기 원문과 일치. 원문에 정답 표기 없음"
+  },
+  {
+   "id": "2025-training-1-ans-ha02ca0b5",
+   "slug": "2025-training-1-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": null,
+   "note": "발문은 원문과 일치하나 원문에는 보기가 제시되지 않아 보기 대조 불가; 정답 표기도 없음"
+  },
+  {
+   "id": "2022-training-70",
+   "slug": "2022-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 3) Glucose 모두 원문과 일치"
+  },
+  {
+   "id": "2020-exam-72",
+   "slug": "2020-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": null,
+   "note": "원문 72번은 보기가 Buspirone, Sertraline 2개뿐이며 정답 표기가 없음. 문항은 보기 5개로 확장되어 불일치."
+  },
+  {
+   "id": "2025-training-1-ans-h3620cc38",
+   "slug": "2025-training-1-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문과 발문·보기 일치. 원문에 정답 표기 없음(㉮~㉲만 제시)."
+  },
+  {
+   "id": "2025-exam-43",
+   "slug": "2025-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문 Part.1-Q43 발문과 보기 5개가 일치하며, 정답 표기는 원문에 없음"
+  },
+  {
+   "id": "2025-exam-52",
+   "slug": "2025-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "발문과 보기 5개가 원문과 일치하며, 원문에 정답 표기가 없음"
+  },
+  {
+   "id": "2022-exam-ha65e187c",
+   "slug": "2022-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 해당 항목이 그대로 존재하며 보기·정답 표기는 없음"
+  },
+  {
+   "id": "2025-training-2-109",
+   "slug": "2025-training-2",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "발문·보기 5개 원문과 일치. 원문에 정답 표기 없음."
+  },
+  {
+   "id": "2025-training-1-ans-h8019fe4e",
+   "slug": "2025-training-1-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "발문과 보기 5개가 원문과 일치하며, 원문에 정답 표기가 없어 answer_ok는 null"
+  },
+  {
+   "id": "2025-exam-20",
+   "slug": "2025-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문에 발문과 검사 소견이 일치하나 보기·정답은 원문에 표시되지 않음"
+  },
+  {
+   "id": "2020-exam-6",
+   "slug": "2020-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문 6번 문항과 발문·보기 일치, 정답 표기 없음"
+  },
+  {
+   "id": "2020-training-03",
+   "slug": "2020-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 발문과 첫 보기 '포괄성'만 보이고 나머지 보기·정답 표기는 없음"
+  },
+  {
+   "id": "2025-training-1-ans-h3e0d01a4",
+   "slug": "2025-training-1-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 동일 문항과 5개 보기가 있으며 정답 표기는 없음"
+  },
+  {
+   "id": "2025-exam-37",
+   "slug": "2025-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 Part.1-Q37 발문과 보기 4개가 그대로 있으며 정답 표기는 없음"
+  },
+  {
+   "id": "2025-training-1-ans-he6f7b549",
+   "slug": "2025-training-1-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 동일 문항과 5개 보기가 있으며 정답 표기는 없음"
+  },
+  {
+   "id": "2024-exam-kmc-45",
+   "slug": "2024-exam-kmc",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 4 모두 원문과 일치"
+  },
+  {
+   "id": "2025-training-2-72",
+   "slug": "2025-training-2",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": null,
+   "note": "원문에는 보기 항목이 없어 options_ok는 false로 판정, 발문은 원문과 일치"
+  },
+  {
+   "id": "2023-training-32",
+   "slug": "2023-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": false,
+   "note": "발문·보기 5개는 원문과 일치하나, 원문에는 정답 표기가 없고 제시된 정답 'IV 스테로이드'는 보기 'dexamethasone 정맥주사'와 표현이 다름"
+  },
+  {
+   "id": "2023-exam-20",
+   "slug": "2023-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문 20번 항목과 발문이 사실상 일치하며, 보기·정답 표기가 없어 null 처리"
+  },
+  {
+   "id": "2023-exam-sol-h8c3698e8",
+   "slug": "2023-exam-sol",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문에 해당 문항과 보기(티볼론·부스피론·플루옥세틴 등)가 그대로 있으며 정답 표기는 없음"
+  },
+  {
+   "id": "2024-exam-87",
+   "slug": "2024-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 유사족보 문항과 발문·보기·정답(3) 일치"
+  },
+  {
+   "id": "2020-training-05",
+   "slug": "2020-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 발문과 검사 소견은 있으나 보기·정답이 보이지 않음(다음 페이지로 이어짐)."
+  },
+  {
+   "id": "2020-training-88",
+   "slug": "2020-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개 원문과 일치, 정답 5) 신체증상장애 표기와 일치"
+  },
+  {
+   "id": "2020-training-45",
+   "slug": "2020-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 발문만 보이고 보기·정답은 없음. 발문은 원문과 일치."
+  },
+  {
+   "id": "2020-exam-62",
+   "slug": "2020-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": null,
+   "note": "원문 보기는 가~마 5개(라. ? 포함)인데 문항은 4개로 라. 누락 및 마.가 4번으로 이동됨"
+  },
+  {
+   "id": "2024-exam-kmc-20",
+   "slug": "2024-exam-kmc",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 발문·보기 4개·가답안 1 모두 일치"
+  },
+  {
+   "id": "2025-training-1-hb001b17d",
+   "slug": "2025-training-1",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문에 문항과 보기 5개가 그대로 있으며 정답 표기는 없음"
+  },
+  {
+   "id": "2024-exam-3",
+   "slug": "2024-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문의 유사족보문항 발문·보기 5개·해설상 정답(Acamprosate)과 일치"
+  },
+  {
+   "id": "2025-training-1-ans-hde56aca0",
+   "slug": "2025-training-1-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 동일 발문과 5개 보기가 그대로 있으며 정답 표기는 없음"
+  },
+  {
+   "id": "2025-training-2-37",
+   "slug": "2025-training-2",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 문항과 보기 5개가 그대로 있으며 정답 표기는 없음"
+  },
+  {
+   "id": "2023-training-113",
+   "slug": "2023-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": false,
+   "note": "발문은 원문과 일치하나, 원문에는 보기(㉮~㉲ DT/Td/DTP/DTaP/Tdap)와 정답(㉲ Tdap)이 제시되어 있어 문항의 보기·정답과 불일치"
+  },
+  {
+   "id": "2020-training-117",
+   "slug": "2020-training",
+   "exists": true,
+   "stem_ok": false,
+   "options_ok": false,
+   "answer_ok": false,
+   "note": "원문은 '장요근 징후'와 아토라(ATRA?) 언급에서 잘리며, 문항의 '장음 저하/갈비척추각 압통/검사결과/사진' 내용과 보기·정답이 원문에 없음"
+  },
+  {
+   "id": "2025-training-1-ans-h38dd1da9",
+   "slug": "2025-training-1-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문 두 번째 문항과 발문·보기 5개가 일치하며, 정답 표기가 원문에 없음"
+  },
+  {
+   "id": "2023-exam-hd85f233c",
+   "slug": "2023-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 발문이 그대로 있으며 보기·정답 표기가 없음"
+  },
+  {
+   "id": "2021-exam-h0f8bc847",
+   "slug": "2021-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문 R12 문항과 발문·답(급성췌장염) 일치, 보기 없음"
+  },
+  {
+   "id": "2023-exam-sol-h77dd5afb",
+   "slug": "2023-exam-sol",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문에 '젊은남자 흡연 슬라이드 문제 버거씨병'으로 동일하게 기재됨. 보기는 원문에 없음."
+  },
+  {
+   "id": "2024-exam-kmc-96",
+   "slug": "2024-exam-kmc",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 3 모두 원문과 일치"
+  },
+  {
+   "id": "2020-exam-69",
+   "slug": "2020-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문 69번과 발문·보기 일치, 정답 표기 없음"
+  },
+  {
+   "id": "2023-exam-sol-h320b0410",
+   "slug": "2023-exam-sol",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 '족보에서 말초동맥질환 문제 나온듯' 문장이 그대로 있으나 보기·정답 없음"
+  },
+  {
+   "id": "2023-exam-sol-h5965bf12",
+   "slug": "2023-exam-sol",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": false,
+   "note": "원문 보기는 3개(cppd, 관절염, RA)인데 4개로 늘었고, 정답 표기가 원문에 없음(원문은 '관절염'으로 추정)"
+  },
+  {
+   "id": "2022-exam-12",
+   "slug": "2022-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문 12번과 발문·정답 일치, 보기 없음"
+  },
+  {
+   "id": "2023-exam-sol-h3b59fdc4",
+   "slug": "2023-exam-sol",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문과 발문·보기 5개·정답 3) 모두 일치"
+  },
+  {
+   "id": "2022-exam-16",
+   "slug": "2022-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": true,
+   "note": "원문 보기는 1기면증 2불면장애 3하지불안증후군 5주기적사지운동장애로 4번이 누락/불명확하며, 문항은 4개만 제시함"
+  },
+  {
+   "id": "2020-exam-65",
+   "slug": "2020-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "65번 문항과 발문·보기 일치, 원문에 정답 표기 없음"
+  },
+  {
+   "id": "2024-exam-kmc-17",
+   "slug": "2024-exam-kmc",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 3 모두 원문과 일치"
+  },
+  {
+   "id": "2022-training-97",
+   "slug": "2022-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 발문만 있고 보기·정답은 보이지 않음"
+  },
+  {
+   "id": "2025-exam-5",
+   "slug": "2025-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 동일 발문과 4개 보기가 있으며 정답 표기는 없음"
+  },
+  {
+   "id": "2024-exam-kmc-50",
+   "slug": "2024-exam-kmc",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 발문·보기 5개·가답안 1 모두 일치"
+  },
+  {
+   "id": "2020-exam-161",
+   "slug": "2020-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문 161번 'acute bronchiolitis; 가습산소'와 일치, 보기 없음"
+  },
+  {
+   "id": "2022-training-75",
+   "slug": "2022-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 75번 발문은 그대로 있으나 보기·정답 표기가 없어 보기/정답 대조 불가"
+  },
+  {
+   "id": "2024-exam-kmc-109",
+   "slug": "2024-exam-kmc",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·가답안 4 모두 원문과 일치"
+  },
+  {
+   "id": "2024-exam-kmc-84",
+   "slug": "2024-exam-kmc",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·가답안 5 모두 원문과 일치"
+  },
+  {
+   "id": "2025-training-2-15",
+   "slug": "2025-training-2",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": false,
+   "note": "발문은 원문과 일치하나 보기 5개가 원문에 없고 정답 표기 ㉱도 원문에 없음"
+  },
+  {
+   "id": "2022-training-101",
+   "slug": "2022-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 1번 모두 원문과 일치"
+  },
+  {
+   "id": "2022-exam-83",
+   "slug": "2022-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 1교시 83번과 발문·보기·정답 모두 일치"
+  },
+  {
+   "id": "2024-exam-kmc-9",
+   "slug": "2024-exam-kmc",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 4번 모두 원문과 일치"
+  },
+  {
+   "id": "2021-exam-h2bbe0201",
+   "slug": "2021-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문에 동일 발문과 보기·정답이 그대로 기재됨"
+  },
+  {
+   "id": "2025-training-2-74",
+   "slug": "2025-training-2",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "발문과 보기가 원문과 일치하며, 원문에 정답 표기가 없음"
+  },
+  {
+   "id": "2025-training-1-ans-h510d3852",
+   "slug": "2025-training-1-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "발문·보기 5개 원문과 일치, 정답 표기 없음"
+  },
+  {
+   "id": "2022-exam-23",
+   "slug": "2022-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "23번 문항과 발문·보기 일치, 원문에 정답 표기 없음"
+  },
+  {
+   "id": "2023-exam-h3ab84853",
+   "slug": "2023-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문과 발문·보기·정답 일치"
+  },
+  {
+   "id": "2023-exam-13",
+   "slug": "2023-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": false,
+   "note": "원문 13번은 IDA 처치 문항이고 보기는 '1) Vit b12'만 보임. 제시된 보기(피부질환)와 정답 4는 원문과 불일치."
+  },
+  {
+   "id": "2023-training-67",
+   "slug": "2023-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 Q67 발문은 있으나 보기·정답은 보이지 않음. 발문은 '후각 장애'로 사실상 동일."
+  },
+  {
+   "id": "2020-exam-43",
+   "slug": "2020-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": null,
+   "note": "원문 43번 문항과 발문 일치. 보기는 1,2,3,5만 있고 4번이 누락되어 4개만 제시됨(원문은 5개). 정답 표기 없음."
+  },
+  {
+   "id": "2024-exam-kmc-99",
+   "slug": "2024-exam-kmc",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 5 모두 원문과 일치"
+  },
+  {
+   "id": "2025-training-1-h6e95ab88",
+   "slug": "2025-training-1",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문 네 번째 문항과 발문·보기 일치, 정답 표기 없음"
+  },
+  {
+   "id": "2025-exam-63",
+   "slug": "2025-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문 Part.1-Q63과 발문·보기 4개 일치, 정답 표기 없음"
+  },
+  {
+   "id": "2025-training-1-hb540f729",
+   "slug": "2025-training-1",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "발문·보기 5개가 원문과 일치하며 원문에 정답 표기가 없음"
+  },
+  {
+   "id": "2021-training-111",
+   "slug": "2021-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": true,
+   "note": "발문과 정답(경과관찰)은 원문과 일치하나, 원문에는 보기가 '경과관찰' 하나만 표시되어 있어 제시된 5개 보기와 불일치"
+  },
+  {
+   "id": "2021-exam-113",
+   "slug": "2021-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": null,
+   "note": "원문 보기는 'SLE / RA / ....'로 더 있음(생략 표시), 문항은 2개만. 정답 표기 없음"
+  },
+  {
+   "id": "2022-exam-139",
+   "slug": "2022-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문 139번과 발문·정답 일치, 보기 없음"
+  },
+  {
+   "id": "2021-training-12",
+   "slug": "2021-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 12번 문항과 발문·보기·정답(4) 일치. 원문에는 보기 목록이 명시되지 않았으나 문항 구성상 부합."
+  },
+  {
+   "id": "2024-exam-26",
+   "slug": "2024-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 Q26과 발문·보기·정답(1 insulin) 일치"
+  },
+  {
+   "id": "2023-exam-sol-h37d2e5df",
+   "slug": "2023-exam-sol",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문에 '운동 후 통증 어깨인지 가슴인지 통증 MPS'로 기재되어 있으며 보기는 원문에 없음"
+  },
+  {
+   "id": "2023-exam-h10734b67",
+   "slug": "2023-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문과 발문·보기·정답 일치"
+  },
+  {
+   "id": "2024-exam-h92595e61",
+   "slug": "2024-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문에 동일한 보기 5개와 해설에서 정답 3(UC) 확인됨. 발문은 원본족보 설명 문구와 일치."
+  },
+  {
+   "id": "2023-exam-sol-hcaaa3c0e",
+   "slug": "2023-exam-sol",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문에 'DKA 환자 처음 치료 문제 NS'로 동일하게 기재됨. 보기 없음."
+  },
+  {
+   "id": "2025-training-1-h6bb228a4",
+   "slug": "2025-training-1",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 발문과 5개 보기가 일치하며 정답 표시는 없음"
+  },
+  {
+   "id": "2021-exam-112",
+   "slug": "2021-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": null,
+   "note": "원문 보기는 가~마 5개(나·다 미상)인데 문항은 3개만 수록, 나·다 누락 및 마 항목 위치 불일치"
+  },
+  {
+   "id": "2021-exam-70",
+   "slug": "2021-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": null,
+   "note": "원문은 보기 1·2만 확인되고 3번은 미상이며, 정답 표기가 없어 answer_ok는 null. 보기 개수·내용이 원문과 완전히 일치하지 않음"
+  },
+  {
+   "id": "2025-exam-60",
+   "slug": "2025-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "발문과 보기 5개가 원문과 일치. 원문에 정답 표기 없음(1점만 있음)."
+  },
+  {
+   "id": "2024-exam-4",
+   "slug": "2024-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 문항과 보기 5개가 그대로 있으며, 정답 표기는 원문에 없음(가배정/답만 써져있었다는 언급만 있음)."
+  },
+  {
+   "id": "2023-exam-sol-hd85f233c",
+   "slug": "2023-exam-sol",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 해당 문구가 그대로 있으며 보기·정답 표기 없음"
+  },
+  {
+   "id": "2024-exam-kmc-95",
+   "slug": "2024-exam-kmc",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 4 모두 원문과 일치"
+  },
+  {
+   "id": "2022-training-54",
+   "slug": "2022-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문에 동일 발문과 5개 보기, 정답 3) 발병 나이 표기 확인됨"
+  },
+  {
+   "id": "2020-training-116",
+   "slug": "2020-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 5) 일과성허혈발작 모두 원문과 일치"
+  },
+  {
+   "id": "2023-exam-sol-hd21e2319",
+   "slug": "2023-exam-sol",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문에 동일 발문과 정답 '말초동맥질환'이 그대로 있음. 보기는 원문에 없음."
+  },
+  {
+   "id": "2021-exam-hf7ba803a",
+   "slug": "2021-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문에 동일 발문과 보기·정답(필로카핀)이 그대로 있음"
+  },
+  {
+   "id": "2021-exam-h55922e16",
+   "slug": "2021-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": null,
+   "note": "원문에 발문은 있으나 보기·정답이 제시되지 않음. '경과관찰'은 원문에 없음."
+  },
+  {
+   "id": "2021-training-120",
+   "slug": "2021-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 10개·정답 8) 레비소체치매 모두 원문과 일치"
+  },
+  {
+   "id": "2023-training-124",
+   "slug": "2023-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답(다=transient elastography) 모두 원문과 일치"
+  },
+  {
+   "id": "2025-training-2-14",
+   "slug": "2025-training-2",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 Q14와 발문·보기 5개·정답 ㉣(4번) 일치"
+  },
+  {
+   "id": "2022-training-15",
+   "slug": "2022-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 4번(클라미디아) 모두 원문과 일치"
+  },
+  {
+   "id": "2025-training-1-he82794af",
+   "slug": "2025-training-1",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "발문과 보기 5개가 원문과 일치하며, 원문에 정답 표기가 없음"
+  },
+  {
+   "id": "2021-training-73",
+   "slug": "2021-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 73번 문항과 발문·보기·정답(4번 acamprosate) 모두 일치"
+  },
+  {
+   "id": "2021-training-19",
+   "slug": "2021-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": null,
+   "note": "원문에는 발문만 있고 보기·정답이 없음. 발문은 '감각기 고열'을 '갑자기 고열'로 다듬은 정도로 사실상 일치."
+  },
+  {
+   "id": "2021-training-58",
+   "slug": "2021-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 2번 모두 원문과 일치"
+  },
+  {
+   "id": "2025-training-2-86",
+   "slug": "2025-training-2",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "발문과 5개 보기가 원문과 일치하며, 원문에 정답 표시가 없음"
+  },
+  {
+   "id": "2025-training-2-29",
+   "slug": "2025-training-2",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 b 모두 원문과 일치"
+  },
+  {
+   "id": "2022-exam-62",
+   "slug": "2022-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "62번 문항과 발문·정답 일치, 원문에 보기 없음"
+  },
+  {
+   "id": "2024-exam-kmc-85",
+   "slug": "2024-exam-kmc",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 1 모두 원문과 일치"
+  },
+  {
+   "id": "2022-training-ans-h96acda49",
+   "slug": "2022-training-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개 원문과 일치. 원문 정답 표기는 '최초 접촉'(4번)이며 answer '4'와 일치. 복수정답 요구 없음."
+  },
+  {
+   "id": "2020-training-13",
+   "slug": "2020-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 13번 문항과 발문·보기·정답(2) thyroid scan 모두 일치"
+  },
+  {
+   "id": "2023-exam-sol-hcfca78ff",
+   "slug": "2023-exam-sol",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 '오래누워있던 할아버지 체부백선 사진 있는 문제'가 그대로 있으며, 보기·정답 표기는 원문에 없음"
+  },
+  {
+   "id": "2020-training-94",
+   "slug": "2020-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": true,
+   "note": "발문은 원문과 일치. 원문에는 보기가 Lorazepam, Naltrexone 두 개만 보이며 나머지 세 보기는 원문에 없음. 정답 Lorazepam은 원문 표기와 일치."
+  },
+  {
+   "id": "2020-exam-140",
+   "slug": "2020-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문 140번 항목과 발문이 일치하며 보기·정답 표기 없음"
+  },
+  {
+   "id": "2025-exam-2",
+   "slug": "2025-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 동일 발문과 4개 보기 확인됨. 정답 표기 없음."
+  },
+  {
+   "id": "2023-exam-25",
+   "slug": "2023-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 2교시 25번과 발문·보기 5개·정답 2) 모두 일치"
+  },
+  {
+   "id": "2022-exam-h58aa6527",
+   "slug": "2022-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문에 '주머니모양 사진 물먹어도 사례'와 정답 'zenker diverticulum'이 그대로 있음. 보기 없음."
+  },
+  {
+   "id": "2025-training-1-ans-h813181fc",
+   "slug": "2025-training-1-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 정답 표기가 없어 answer_ok는 null. 발문·보기 일치."
+  },
+  {
+   "id": "2020-exam-114",
+   "slug": "2020-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문 114번과 발문·보기 일치, 정답 표기 없음"
+  },
+  {
+   "id": "2024-exam-kmc-67",
+   "slug": "2024-exam-kmc",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 5 모두 원문과 일치"
+  },
+  {
+   "id": "2023-exam-h0086036f",
+   "slug": "2023-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문에 해당 문항과 답 SSRI가 그대로 있음. 보기 목록은 원문에 제시되지 않음."
+  },
+  {
+   "id": "2022-training-ans-hb9c252d9",
+   "slug": "2022-training-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 Q와 보기 5개, 답 4) prednisolone 모두 일치"
+  },
+  {
+   "id": "2025-training-1-h1b52dc90",
+   "slug": "2025-training-1",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문과 발문·보기 일치. 원문에 정답 표기 없음. '잠이 잘 들고'는 원문 '명이 잘 들고'의 오탈자 수준 표현 차이."
+  },
+  {
+   "id": "2021-exam-30",
+   "slug": "2021-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문에 동일 문항과 보기 4개, 정답 acmaprosate 표기가 그대로 있음"
+  },
+  {
+   "id": "2025-training-1-ans-h8e73906b",
+   "slug": "2025-training-1-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문과 발문·보기 일치, 정답 표기 없음"
+  },
+  {
+   "id": "2021-training-71",
+   "slug": "2021-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 3) 스테로이드제 투여 모두 원문과 일치"
+  },
+  {
+   "id": "2025-training-1-he6f7b549",
+   "slug": "2025-training-1",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 문항과 보기 5개가 그대로 있으며 정답 표기는 없음"
+  },
+  {
+   "id": "2021-training-63",
+   "slug": "2021-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "target_ok": null,
+   "note": "원문과 발문·보기 5개·정답(3 의료인) 모두 일치"
+  },
+  {
+   "id": "2025-training-1-h40238e4e",
+   "slug": "2025-training-1",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문과 발문·보기 5개 일치, 정답 표기 없음"
+  },
+  {
+   "id": "2023-exam-131",
+   "slug": "2023-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문 131번과 발문 일치. 보기 없음, 정답 표기 없음(발문에 팔로업 내용 포함)."
+  },
+  {
+   "id": "2023-exam-4",
+   "slug": "2023-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문 4번 항목과 일치하며 보기·정답 표기 없음"
+  },
+  {
+   "id": "2022-training-56",
+   "slug": "2022-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 1번 모두 원문과 일치하며, 원문 답도 '1) 즉시 예방적 난소난관 절제술'로 확인됨"
+  },
+  {
+   "id": "2023-training-105",
+   "slug": "2023-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "발문·보기 5개 일치. 원문에 정답 표기가 없어 answer_ok는 null(참고로 카페 논의상 정답은 MRI로 보임)."
+  },
+  {
+   "id": "2023-exam-sol-hbb61fa19",
+   "slug": "2023-exam-sol",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 'copd 치료문제'로 등장하며 보기로 salbutamol, tiotropium이 언급됨. 정답은 원문에 명시되지 않음(카톡방 LAMA vs SABA 논의만 있음)."
+  },
+  {
+   "id": "2023-training-23",
+   "slug": "2023-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 발문과 검사소견은 그대로 있으나 보기·정답 표기가 없어 options/answer 판정 불가"
+  },
+  {
+   "id": "2023-exam-65",
+   "slug": "2023-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문 65번과 발문·정답 일치, 보기 없음"
+  },
+  {
+   "id": "2025-exam-33",
+   "slug": "2025-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": null,
+   "note": "발문은 원문과 일치하나, 원문에는 보기 목록이 제시되지 않아 보기 대조 불가(원문에 보기 없음). 정답 표기도 원문에 없음."
+  },
+  {
+   "id": "2020-exam-3",
+   "slug": "2020-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 3번 문항과 발문·보기·정답(4) 모두 일치"
+  },
+  {
+   "id": "2021-training-hd1949923",
+   "slug": "2021-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 115번 문항과 발문·보기·정답(4번 pramipexole) 모두 일치"
+  },
+  {
+   "id": "2024-exam-kmc-54",
+   "slug": "2024-exam-kmc",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 4(valproic acid) 모두 원문과 일치"
+  },
+  {
+   "id": "2024-exam-30",
+   "slug": "2024-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 Q30의 발문·보기 5개·정답 5(VitB12 근육주사) 모두 일치"
+  },
+  {
+   "id": "2020-training-93",
+   "slug": "2020-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": false,
+   "answer_ok": null,
+   "note": "원문에는 보기 2개(옥시코돈 교체, 나프록센 추가)만 보이며 나머지 보기와 정답 표기는 원문에 없음"
+  },
+  {
+   "id": "2022-training-30",
+   "slug": "2022-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 발문·보기 5개·정답 propranolol 일치, 복수정답 요구 없음"
+  },
+  {
+   "id": "2025-training-2-85",
+   "slug": "2025-training-2",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "발문과 보기 5개가 원문과 일치하며, 원문에 정답 표기가 없어 answer_ok는 null"
+  },
+  {
+   "id": "2025-training-2-16",
+   "slug": "2025-training-2",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "발문과 보기 5개가 원문과 일치하며, 원문에 정답 표시가 없어 answer_ok는 null"
+  },
+  {
+   "id": "2025-training-2-96",
+   "slug": "2025-training-2",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문에 발문만 있고 보기·정답은 보이지 않음. 발문은 원문과 사실상 일치(일부 오탈자 있음)."
+  },
+  {
+   "id": "2021-training-52",
+   "slug": "2021-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 52번 문항과 발문·보기·정답(1 경과관찰) 모두 일치"
+  },
+  {
+   "id": "2022-exam-27",
+   "slug": "2022-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문 3교시 27번에 발문만 있고 보기·정답은 없음. 발문은 사실상 일치."
+  },
+  {
+   "id": "2024-exam-1",
+   "slug": "2024-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 1교시-Q1 발문·보기 4개(밀착/분리/고정/경직)·가답안 밀착 모두 일치"
+  },
+  {
+   "id": "2021-exam-105",
+   "slug": "2021-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": true,
+   "note": "원문 105번 문항과 발문·정답 일치, 보기 없음"
+  },
+  {
+   "id": "2023-training-111",
+   "slug": "2023-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 Q111과 발문·보기 5개·정답(마, ARR) 일치"
+  },
+  {
+   "id": "2021-training-80",
+   "slug": "2021-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 5번 모두 원문과 일치"
+  },
+  {
+   "id": "2020-exam-2",
+   "slug": "2020-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "target_ok": "multi",
+   "note": "원문 2번 문항과 일치, 보기 10개 동일, 정답 PPI+prokinetics 2개 요구"
+  },
+  {
+   "id": "2020-training-105",
+   "slug": "2020-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 5번 모두 원문과 일치하며, 원문에 정답 변경 표기(5) Hydroxychloroquine)도 확인됨"
+  },
+  {
+   "id": "2025-training-1-h43662b56",
+   "slug": "2025-training-1",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "원문에 문항과 보기 5개가 그대로 있으며 정답 표기는 없음"
+  },
+  {
+   "id": "2022-training-111",
+   "slug": "2022-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 소아청소년과 배꼽 탈장 문항과 발문·보기·정답(1 경과관찰) 일치"
+  },
+  {
+   "id": "2025-training-1-ans-hcfd637b6",
+   "slug": "2025-training-1-ans",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문에 동일 문항과 5개 보기가 그대로 있으며 정답 표기는 없음"
+  },
+  {
+   "id": "2025-exam-74",
+   "slug": "2025-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문 Q74와 발문·보기 일치. 정답 표기 없음."
+  },
+  {
+   "id": "2020-exam-157",
+   "slug": "2020-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문 157번 항목과 일치하며 보기·정답 표기 없음"
+  },
+  {
+   "id": "2023-training-38",
+   "slug": "2023-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답(경과관찰/추적 관찰) 모두 원문과 일치"
+  },
+  {
+   "id": "2023-exam-113",
+   "slug": "2023-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": false,
+   "note": "원문 답은 '척추 전방 전위'인데 문항은 '척추 전방 위'로 표기 불일치"
+  },
+  {
+   "id": "2021-training-haedbc469",
+   "slug": "2021-training",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문에 문항 41의 발문과 감수성 결과가 동일하게 있으며, 보기와 정답은 원문에 표시되지 않음"
+  },
+  {
+   "id": "2025-exam-81",
+   "slug": "2025-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "note": "발문·보기 5개가 원문과 일치하며 원문에 정답 표기가 없음"
+  },
+  {
+   "id": "2023-exam-sol-h0027410e",
+   "slug": "2023-exam-sol",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문에 동일 발문과 보기 '온정적 간섭주의'가 그대로 있음. 정답 표기 없음."
+  },
+  {
+   "id": "2024-exam-kmc-33",
+   "slug": "2024-exam-kmc",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "발문·보기 5개·정답 4 모두 원문과 일치"
+  },
+  {
+   "id": "2020-exam-124",
+   "slug": "2020-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "note": "원문 124번 항목 'Neer impingement'와 일치하며 보기·정답 표기 없음"
+  },
+  {
+   "id": "2025-exam-69",
+   "slug": "2025-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": null,
+   "answer_ok": null,
+   "target_ok": null,
+   "note": "원문에 Q69 발문이 그대로 있으며 보기·정답은 원문에 표기되지 않음"
+  },
+  {
+   "id": "2023-exam-95",
+   "slug": "2023-exam",
+   "exists": true,
+   "stem_ok": true,
+   "options_ok": true,
+   "answer_ok": true,
+   "note": "원문 2교시 95번과 발문·보기 일치. 보기 5 '홍막하농양'을 '흉막하농양'으로 표기만 다듬음. 정답 2번 일치."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "src_page": 7,
+ "qnum": "39",
+ "stem": "50대 남자, 아트로바스타틴 복용중 TG300 간수치 약간 상승 HbsAb (+) LDL 127, HDL 30",
+ "options": [
+  "atorvastatin 증량",
+  "ezetimibe 변경",
+  "atorvastatin 유지",
+  "rosuvastatin 변경"
+ ],
+ "answer": "3",
+ "answer_source": "원문",
+ "explanation": "다른 보기중에 rosuvastatin으로 변경 있었음\n- 일교시 LDL이 127 인가 그랬어요. 보기중에 아토바스타틴 증량, ezetimibe로 변경 도 있었는데 그냥 LDL이 130 미만이길래 아토바스타틴 유지 했네요\n- 남환 50대고 hdl 30 이라서 130미만이 목표",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-39",
+ "answer_raw": "3",
+ "stem_clean": "50대 남자, 아트로바스타틴 복용중 TG300 간수치 약간 상승 HbsAb (+) LDL 127, HDL 30",
+ "options_clean": [
+  "atorvastatin 증량",
+  "ezetimibe 변경",
+  "atorvastatin 유지",
+  "rosuvastatin 변경"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['atorvastatin', 'ezetimibe', 'rosuvastatin', 'tg300'] extra=['300']"
+}

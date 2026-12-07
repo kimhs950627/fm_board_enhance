@@ -1,0 +1,39 @@
+{
+ "src_page": 16,
+ "qnum": "15",
+ "stem": "75세 남자가 3일 전부터 하루 10차례 정도 설사가 있고, 소변이 나오지 않는다며 왔다. 혈압 90/60 mmHg, 맥박수 분당 120회, 호흡수 분당 24회, 체온 36.8도 이다. 도뇨관 삽입을 하였을 때 저항없이 잘 들어갔고, 방광 내 소변은 없다. 혈액 검사 결과는 다음과 같다. 적절한 수액은?\nHb 12.6 g/dL, BUN/Cr 83/4.2 mg/dL\nNa/K/Cl/HCO3 136/2.8/113/15 meq/L, Ca/P 8.4/4.0 mg/dL",
+ "options": [
+  "0.9% 식염수",
+  "5% 포도당",
+  "25% 알부민",
+  "하트만액",
+  "젖산화링거액"
+ ],
+ "answer": "1",
+ "answer_source": "정답",
+ "explanation": "급성 신부전 (Acute kidney injury, AKI) : 48시간 내 SCr 0.3 이상 상승, 1주일 내 SCr baseline 50% 이상 상승, 6시간 이상 urine output < 0.5mL/kg\n분류 : 신전성 (prerenal - hypovolemia), 내인성 (intrinsic - acute tubular necrosis), 신후성 (postrenal - 소변 유출로 막힘) ; prerenal 은 수액요법, postrenal 은 일단 풀기\n=> 도뇨관 삽입 후 소변 안나온 걸로 봐서 postrenal r/o\nNa 정상, K 낮음, Cl 낮음, HCO3 낮음 - 설사 심한 것으로 봐서 탈수 의심, prerenal 기능성-> 수액요법\n=> Normonatremic : N/S\nHyponatremic with severe hypovolemia : N/S\nHypernatremia : D5W or hypotonic (1/2 or 1/4 N/S)\nBicarbonate loss and metabolic acidosis (diarrhea) : IV bicarbonate\n하트만 - 혈장과 유사한 전해질 + 염화칼슘; 대사성 산증 교정; 세프트리악손 같아X, 수혈 같아X",
+ "explanation_source": "신장내과",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-15",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2020-training/p0016-1.webp"
+ ],
+ "stem_clean": "75세 남자가 3일 전부터 하루 10차례 정도 설사가 있고, 소변이 나오지 않는다며 왔다. 혈압 90/60 mmHg, 맥박수 분당 120회, 호흡수 분당 24회, 체온 36.8도 이다. 도뇨관 삽입을 하였을 때 저항없이 잘 들어갔고, 방광 내 소변은 없다. 혈액 검사 결과는 다음과 같다. 적절한 수액은?\nHb 12.6 g/dL, BUN/Cr 83/4.2 mg/dL\nNa/K/Cl/HCO3 136/2.8/113/15 meq/L, Ca/P 8.4/4.0 mg/dL",
+ "options_clean": [
+  "0.9% 식염수",
+  "5% 포도당",
+  "25% 알부민",
+  "하트만액",
+  "젖산화링거액"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['113', '12.6', '136', '15', '2.8'] extra=[]"
+}

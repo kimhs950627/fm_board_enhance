@@ -1,0 +1,41 @@
+{
+ "src_page": 37,
+ "qnum": "80",
+ "stem": "24주 임신 여성 100g 당뇨검사에서 공복 102 1h 190 2h 160 3h 135",
+ "options": [
+  "식이요법 후 재검사",
+  "insulin",
+  "metformin",
+  "glimepiride"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": "추가) 2-80 HbA1C 5.4였어요\njsfm\n당화혈색소가 5.4 인가 4.5 여서 재검사",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split",
+  "option_missing"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-80",
+ "answer_raw": "1",
+ "stem_raw": "24주 임신 여성 100g 당뇨검사에서 공복 102 1h 190 2h 160 3h 135",
+ "stem_clean": "24주 임신 여성의 100g 경구 당부하 검사에서 공복 102, 1시간 190, 2시간 160, 3시간 135였다.",
+ "options_raw": [
+  "식이요법 후 재검사",
+  "insulin",
+  "metformin",
+  "glimepiride"
+ ],
+ "options_clean": [
+  "식이요법 후 재검사",
+  "insulin",
+  "metformin",
+  "glimepiride"
+ ],
+ "rewrite": "ok"
+}

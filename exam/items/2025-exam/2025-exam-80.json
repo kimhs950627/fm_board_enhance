@@ -1,0 +1,33 @@
+{
+ "src_page": 40,
+ "qnum": "80",
+ "stem": "67세 남자가 장딴지가 터 질듯이 아프다고 왔다. 걸을 때 오른쪽 다리가 아프다가 10분 정도 쉬며 호전된다고 한다. 오른쪽 발등이 더 차고 맥박이 약하게 촉지되었다. 하루 1갑씩 50년간 흡연하였으며, 고혈압, 당뇨, 이상지질혈증으로 약물 복용 중이 었다. 치료는?",
+ "options": [
+  "활동제한",
+  "Gabapentin 투여",
+  "Amitriptyline 투여",
+  "Cilostazol 투여",
+  "Wafarin 투여"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-80",
+ "stem_clean": "67세 남자가 장딴지가 터 질듯이 아프다고 왔다. 걸을 때 오른쪽 다리가 아프다가 10분 정도 쉬며 호전된다고 한다. 오른쪽 발등이 더 차고 맥박이 약하게 촉지되었다. 하루 1갑씩 50년간 흡연하였으며, 고혈압, 당뇨, 이상지질혈증으로 약물 복용 중이 었다. 치료는?",
+ "options_clean": [
+  "활동제한",
+  "Gabapentin 투여",
+  "Amitriptyline 투여",
+  "Cilostazol 투여",
+  "Wafarin 투여"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['wafarin'] extra=['warfarin']"
+}

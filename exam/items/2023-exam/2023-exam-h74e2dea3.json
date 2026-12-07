@@ -1,0 +1,30 @@
+{
+ "src_page": 49,
+ "qnum": null,
+ "stem": "귀걸이 접촉성 피부염 사진 주고 원인물질?",
+ "options": [],
+ "answer": "니켈",
+ "answer_source": "복기",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "귀걸이 접촉성 피부염 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h74e2dea3",
+ "answer_raw": "니켈",
+ "stem_raw": "귀걸이 접촉성 피부염 사진 주고 원인물질?",
+ "stem_clean": "귀걸이 접촉성 피부염 사진을 제시하였다. 원인 물질은 무엇인가?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam/p0049-page.webp"
+ ]
+}

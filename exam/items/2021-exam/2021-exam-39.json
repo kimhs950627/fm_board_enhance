@@ -1,0 +1,34 @@
+{
+ "src_page": 6,
+ "qnum": "39",
+ "stem": "57세 여자가 5개월 전부터 결핵으로 isoniazide, rifampin, ethambutol, pyrazinamide 복용 중 chest X ray 호전 없고 가래 항산균 도말검사 양성였다. 다음은 약제 감수성검사 결과이다. isoniazide [R], ethambutol [S], pyrazinamide [S], rifampin [R]. 향후 적절한 치료방침은?",
+ "options": [
+  "기존 약을 유지하여 3개월 더 지속한다.",
+  "기존 약을 모두 고용량으로 변경한다.",
+  "기존 약을 모두 다른 결핵약으로 교체한다.",
+  "isoniazide, rifampin 을 다른 결핵약으로 교체한다.",
+  "ethambutol, pyrazinamide 에 다른 결핵약 2개를 추가한다."
+ ],
+ "answer": "3",
+ "answer_source": "메모",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-39",
+ "answer_raw": "3",
+ "stem_clean": "57세 여자가 5개월 전부터 결핵으로 isoniazide, rifampin, ethambutol, pyrazinamide 복용 중 chest X ray 호전 없고 가래 항산균 도말검사 양성였다. 다음은 약제 감수성검사 결과이다. isoniazide [R], ethambutol [S], pyrazinamide [S], rifampin [R]. 향후 적절한 치료방침은?",
+ "options_clean": [
+  "기존 약을 유지하여 3개월 더 지속한다.",
+  "기존 약을 모두 고용량으로 변경한다.",
+  "기존 약을 모두 다른 결핵약으로 교체한다.",
+  "isoniazide, rifampin 을 다른 결핵약으로 교체한다.",
+  "ethambutol, pyrazinamide 에 다른 결핵약 2개를 추가한다."
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['isoniazide', 'ray'] extra=['isoniazid']"
+}

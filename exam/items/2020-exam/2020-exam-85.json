@@ -1,0 +1,24 @@
+{
+ "src_page": 6,
+ "qnum": "85",
+ "stem": "45세 남자 복통. X-ray : step ladder pattern.",
+ "options": [],
+ "answer": "기계적 장폐쇄",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-85",
+ "answer_raw": "기계적 장폐쇄",
+ "stem_clean": "45세 남자 복통. X-ray : step ladder pattern.",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['pattern', 'x-ray'] extra=[]"
+}

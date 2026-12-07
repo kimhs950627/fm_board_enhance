@@ -1,0 +1,46 @@
+{
+ "src_page": 93,
+ "qnum": "75",
+ "stem": "30세 여자가 3일 전부터 오른쪽 유방 유두 주위가 붓게 부어오르는 통증으로 왔다. 첫 출산 후 모유 수유 중이며, 혈압 120/80 mmHg, 맥박수 분당 84회, 호흡수 분당 18회, 체온 37.5도 이다. 진찰에서 오른쪽 유방, 유두 주변에 통증, 발적 및 압통이 있다. 가장 흔한 원인 균주는?",
+ "options": [
+  "Pseudomonas",
+  "Campylobacter",
+  "Streptococcus",
+  "Staphylococcus",
+  "Acinetobacter"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": "산욕열 (puerperal fever) : 산욕기 나타나는 38도 이상 고열 - 생식기 감염, 산욕기 자궁내막염(endometritis) - Clindamycin + Gentamicin\n산욕기 유방염 (Puerperal mastitis) : 일측성, 발적 - S. aureus - 조기 항균 치료 (dicloxacillin, erythromycin), 모유 수유 지속\n*2020년 113번 비슷",
+ "explanation_source": "산부인과",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-75",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2021-training/p0093-1.webp"
+ ],
+ "stem_raw": "30세 여자가 3일 전부터 오른쪽 유방 유두 주위가 붓게 부어오르는 통증으로 왔다. 첫 출산 후 모유 수유 중이며, 혈압 120/80 mmHg, 맥박수 분당 84회, 호흡수 분당 18회, 체온 37.5도 이다. 진찰에서 오른쪽 유방, 유두 주변에 통증, 발적 및 압통이 있다. 가장 흔한 원인 균주는?",
+ "stem_clean": "30세 여자가 3일 전부터 오른쪽 유방 유두 주위가 붓고 부어오르는 통증으로 왔다. 첫 출산 후 모유 수유 중이며, 혈압 120/80 mmHg, 맥박수 분당 84회, 호흡수 분당 18회, 체온 37.5도이다. 진찰에서 오른쪽 유방, 유두 주변에 통증, 발적 및 압통이 있다. 가장 흔한 원인 균주는?",
+ "options_raw": [
+  "Pseudomonas",
+  "Campylobacter",
+  "Streptococcus",
+  "Staphylococcus",
+  "Acinetobacter"
+ ],
+ "options_clean": [
+  "Pseudomonas",
+  "Campylobacter",
+  "Streptococcus",
+  "Staphylococcus",
+  "Acinetobacter"
+ ],
+ "rewrite": "ok"
+}

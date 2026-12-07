@@ -1,0 +1,25 @@
+{
+ "src_page": 1,
+ "qnum": "8",
+ "stem": "과거력 없는 조증환자 치료약",
+ "options": [],
+ "answer": "발프로산",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-8",
+ "answer_raw": "발프로산",
+ "stem_raw": "과거력 없는 조증환자 치료약",
+ "stem_clean": "과거력 없는 조증 환자의 치료약은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

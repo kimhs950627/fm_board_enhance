@@ -1,0 +1,25 @@
+{
+ "src_page": 91,
+ "qnum": null,
+ "stem": "손목에 ganglion 있는 여자 약간의 불편함과 튀어나온 덩이로 내원, 처치는?",
+ "options": [],
+ "answer": "수술",
+ "answer_source": "전공의 카페",
+ "explanation": "결절종이 없는 경우 대개 보존적으로 치료합니다. 손을 많이 쓰지 않아야 합니다.",
+ "explanation_source": "가답안",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-hd7f9050f",
+ "answer_raw": "수술",
+ "stem_raw": "손목에 ganglion 있는 여자 약간의 불편함과 튀어나온 덩이로 내원, 처치는?",
+ "stem_clean": "손목에 결절(ganglion)이 있는 여성이 경미한 불편감과 튀어나온 덩이를 주소로 내원하였다. 처치는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": 45,
+ "qnum": "49",
+ "stem": "발꿈치를 들고 서기 힘들고 아킬레스건 반사가 없다 L5-S1",
+ "options": [],
+ "answer": "5",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-49",
+ "answer_raw": "L5-S1",
+ "stem_raw": "발꿈치를 들고 서기 힘들고 아킬레스건 반사가 없다 L5-S1",
+ "stem_clean": "발꿈치를 들고 서기 힘들고 아킬레스건 반사가 없다. L5-S1",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

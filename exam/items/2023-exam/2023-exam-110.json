@@ -1,0 +1,30 @@
+{
+ "src_page": 18,
+ "qnum": "110",
+ "stem": "20대 여자, 관절 통증, 얼굴 발진, 구강 궤양 등등 소견 있고 선별검사? (2022 유사)",
+ "options": [
+  "ESR",
+  "ANA"
+ ],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-110",
+ "answer_raw": "2",
+ "stem_clean": "20대 여자, 관절 통증, 얼굴 발진, 구강 궤양 등등 소견 있고 선별검사? (2022 유사)",
+ "options_clean": [
+  "ESR",
+  "ANA"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['2022'] extra=[]"
+}

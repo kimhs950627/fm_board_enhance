@@ -1,0 +1,9 @@
+{
+ "id": "2021-exam-6",
+ "division": "정신과",
+ "topic": "기분장애",
+ "subtopic": "주요우울장애",
+ "confidence": 0.6,
+ "reason": "우울증이 정답인 증례 문제",
+ "reclassified": true
+}

@@ -1,0 +1,41 @@
+{
+ "src_page": 43,
+ "qnum": null,
+ "stem": "8세 남아가 하던 짓을 하다가 앞을 주시하면서 눈을 깜박거린다고 한다. 증상은 10초 정도 지속되다가 마치 아무 일도 없었던 것 처럼 하던 짓을 계속한다. 치료는?",
+ "options": [
+  "Diazepam",
+  "Phenytoin",
+  "Primidone",
+  "Ethosuximide",
+  "Carbamazepine"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": "absence seizure; ethosuximide(or valproate) 만약 10초가 아니라 10분이라면? 그렇더라도 현재 absence status epilepticus (ASE)로 보기에는 무리가 있고 증상 없는 의식 회복 상태이므로 그대로 ethosuximide(or valproate) 고르면 될 것 같다. 만약 증상 지속 시간이 30분 이상(논란 있음) or 의식회복이 완전하지 않는 등 명확하게 ASE에 해당한다면 급성기 1차 치료로 lorazepam IV.",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-hee88a456",
+ "answer_raw": "4",
+ "stem_raw": "8세 남아가 하던 짓을 하다가 앞을 주시하면서 눈을 깜박거린다고 한다. 증상은 10초 정도 지속되다가 마치 아무 일도 없었던 것 처럼 하던 짓을 계속한다. 치료는?",
+ "stem_clean": "8세 남아가 하던 일을 하다가 앞을 주시하면서 눈을 깜박거린다고 한다. 증상은 10초 정도 지속되다가 마치 아무 일도 없었던 것처럼 하던 일을 계속한다. 치료는?",
+ "options_raw": [
+  "Diazepam",
+  "Phenytoin",
+  "Primidone",
+  "Ethosuximide",
+  "Carbamazepine"
+ ],
+ "options_clean": [
+  "Diazepam",
+  "Phenytoin",
+  "Primidone",
+  "Ethosuximide",
+  "Carbamazepine"
+ ],
+ "rewrite": "ok"
+}

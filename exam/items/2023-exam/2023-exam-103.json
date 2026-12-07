@@ -1,0 +1,46 @@
+{
+ "src_page": 17,
+ "qnum": "103",
+ "stem": "땀관종 사진 주고 병명 묻는 문제입니다. 보기가 전부 한글였습니다.",
+ "options": [
+  "땀관종",
+  "땀샘종",
+  "피지샘종",
+  "피지OOO종(정확하지 않습니다.)",
+  "(기억나지 않습니다.)"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": "분류 : 피부과 - 피부부속기질환/땀샘질환\n유사사진 : 2022년 Edition Vol. 6 피부과 119p",
+ "explanation_source": "원문",
+ "images_hint": [
+  "땀관종 사진"
+ ],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-103",
+ "answer_raw": "1",
+ "stem_raw": "땀관종 사진 주고 병명 묻는 문제입니다. 보기가 전부 한글였습니다.",
+ "stem_clean": "다음 사진을 보고 병명을 고르시오.",
+ "options_raw": [
+  "땀관종",
+  "땀샘종",
+  "피지샘종",
+  "피지OOO종(정확하지 않습니다.)",
+  "(기억나지 않습니다.)"
+ ],
+ "options_clean": [
+  "땀관종",
+  "땀샘종",
+  "피지샘종",
+  "피지OOO종",
+  "(기억나지 않습니다.)"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam-sol/p0040-page.webp"
+ ]
+}

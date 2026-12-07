@@ -1,0 +1,37 @@
+{
+ "src_page": 101,
+ "qnum": "80",
+ "stem": "50세 남자가 우상복부 불쾌감과 피로감으로 왔다. 과거 25년간 매일 소주 2병을 마셨다고 한다. 진찰에서 특이소견은 없었으며 복부 초음파에서 간에코가 전반적으로 증가된 소견을 보였다. 혈액검사 결과는 아래와 같다. 진단은? 백혈구 11,000/mm3, 혈소판 170,000/mm3, 혈색소 11.5 g/dL, AST/ALT 350/120 U/L, lipase 90 U/L, Cr 0.9 mg/dL, amylase 120 U/L, lipase 90 U/L, IgM anti-HAV (-), HBsAg (-), Anti-HBs (+), IgM anti-HBc (-), Anti HCV (+), HCV RNA (-)",
+ "options": [
+  "급성 A형 간염",
+  "만성 B형 간염",
+  "자가 면역 간염",
+  "만성 C형 간염",
+  "알코올성 간염"
+ ],
+ "answer": "5",
+ "answer_source": "정답",
+ "explanation": "[소화기내과] ★ 급성 바이러스성 간염 진단: IgM anti-HAV, HBsAg, IgM anti-HBc, Anti HCV (확진은 HCV RNA) => LFT elevation, 급성 바이러스성 간염에 대한 표지자 음성, 알코올 이력, AST/ALT 약3배 정도로 알코올성 간염 답: 5) 알코올성 간염*",
+ "explanation_source": "소화기내과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-80",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2021-training/p0101-1.webp"
+ ],
+ "stem_clean": "50세 남자가 우상복부 불쾌감과 피로감으로 왔다. 과거 25년간 매일 소주 2병을 마셨다고 한다. 진찰에서 특이소견은 없었으며 복부 초음파에서 간에코가 전반적으로 증가된 소견을 보였다. 혈액검사 결과는 아래와 같다. 진단은? 백혈구 11,000/mm3, 혈소판 170,000/mm3, 혈색소 11.5 g/dL, AST/ALT 350/120 U/L, lipase 90 U/L, Cr 0.9 mg/dL, amylase 120 U/L, lipase 90 U/L, IgM anti-HAV (-), HBsAg (-), Anti-HBs (+), IgM anti-HBc (-), Anti HCV (+), HCV RNA (-)",
+ "options_clean": [
+  "급성 A형 간염",
+  "만성 B형 간염",
+  "자가 면역 간염",
+  "만성 C형 간염",
+  "알코올성 간염"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['anti'] extra=['anti-hcv']"
+}

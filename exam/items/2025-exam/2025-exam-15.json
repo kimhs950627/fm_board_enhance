@@ -1,0 +1,33 @@
+{
+ "src_page": 8,
+ "qnum": "15",
+ "stem": "6세 남아가 2일 전부터 시작된 좌측 고관절 통증과 절뚝거림으로 내원하였다. 1주 전 상기도감염 증상이 있었으나 현재는 호전되었다. 체온 37.2℃, v/s 안정. 진찰에서 우측 고관절 내회전 제한이 있으며 통증으로 약간 절뚝거리나 체중부하가 가능하다. x-ray는 이상이 없어 시행한 고관절 MRI는 다음과 같다, 혈액검사: WBC 9,200 / ESR 18 CRP 0.6 다음 중 이 환아의 처치로 가장 적절한 것은?",
+ "options": [
+  "즉시 수술적 관절 배농 + 광범위 항생제 정주",
+  "일과성 고관절 활액막염으으로 NSAIDs 투여 및 활동 제한",
+  "Legg-Calve-Perthes disease로 판단하여 대퇴골 근위부 교정절골술 (Varus osteotomy) 시행",
+  "소아 특발성 관절염(JIA)으로 판단하여 관절강 내 스테로이드 주사 시행"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-15",
+ "stem_clean": "6세 남아가 2일 전부터 시작된 좌측 고관절 통증과 절뚝거림으로 내원하였다. 1주 전 상기도감염 증상이 있었으나 현재는 호전되었다. 체온 37.2℃, v/s 안정. 진찰에서 우측 고관절 내회전 제한이 있으며 통증으로 약간 절뚝거리나 체중부하가 가능하다. x-ray는 이상이 없어 시행한 고관절 MRI는 다음과 같다, 혈액검사: WBC 9,200 / ESR 18 CRP 0.6 다음 중 이 환아의 처치로 가장 적절한 것은?",
+ "options_clean": [
+  "즉시 수술적 관절 배농 + 광범위 항생제 정주",
+  "일과성 고관절 활액막염으으로 NSAIDs 투여 및 활동 제한",
+  "Legg-Calve-Perthes disease로 판단하여 대퇴골 근위부 교정절골술 (Varus osteotomy) 시행",
+  "소아 특발성 관절염(JIA)으로 판단하여 관절강 내 스테로이드 주사 시행"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.6'] extra=['0.6.']"
+}

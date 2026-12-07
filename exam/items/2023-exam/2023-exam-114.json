@@ -1,0 +1,24 @@
+{
+ "src_page": 47,
+ "qnum": "114",
+ "stem": "기면증 치료는? 모다니필",
+ "options": [],
+ "answer": "모다니필",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-114",
+ "answer_raw": "모다니필",
+ "stem_clean": "기면증 치료는? 모다니필",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "option_count"
+}

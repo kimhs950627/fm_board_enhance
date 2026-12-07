@@ -1,0 +1,29 @@
+{
+ "src_page": 36,
+ "qnum": "60",
+ "stem": "55세 남자가 갑자기 가슴 두근거림 있어 시행한 심전도이다. 진단은?",
+ "options": [],
+ "answer": "심방조동",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_options",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-60",
+ "answer_raw": "심방조동",
+ "images": [
+  "exam/images/2021-exam/p0036-1.webp"
+ ],
+ "stem_raw": "55세 남자가 갑자기 가슴 두근거림 있어 시행한 심전도이다. 진단은?",
+ "stem_clean": "55세 남자가 갑자기 가슴 두근거림이 있어 시행한 심전도이다. 진단은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

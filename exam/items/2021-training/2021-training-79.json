@@ -1,0 +1,46 @@
+{
+ "src_page": 100,
+ "qnum": "79",
+ "stem": "67세 여자가 피로와 호흡곤란으로 왔다. 3년 전 위암으로 위부분절제술을 받았다. 혈액검사 결과와 말초혈액패바른검사 <사진> 이다. 치료는? WBC 3,200/mm3, Hb 9.0 g/dL, Hct 24.5%, platelet 190,000/mm3, MCV 68 fL (참고치 79~93.3), MCH 24 pg/cell (참고치 26.7-31.9), MCHC 29 g/dL (참고치 32.3~35.9), ferritin 5 ug/mL",
+ "options": [
+  "경구 엽산제 투여",
+  "경구 철분제 투여",
+  "농축적혈구 수혈",
+  "비타민 B12 근육주사",
+  "적혈구생성인자 정맥주사"
+ ],
+ "answer": "2",
+ "answer_source": "정답",
+ "explanation": "[혈액내과] 철결핍빈혈(IDA) : 위장관 실혈 의심, 결막 창백, 운동시 호흡 곤란, 피로, 스푼형 손톱 (koilonychia) Microcytic hypochromic anemia, MCV 낮음 - central pallor serum iron < 30, TIBC > 360, transferrin sat. < 10, ferritin < 15 cf. 만성질환에서의 빈혈 (ACD) 는 TIBC 감소 치료 : ferrous sulfate - 공복시에 흡수가 잘 되고, 제산제 쓰면 흡수 감소 - 6개월 기량 치료 - 비타민은 철분이 몸에 잘 흡수되게 도와준다. 이때 비타민 C는 200mg 이상을 복용해야 철분 흡수율이 높아진다. - 철분 흡수율을 높이기 위해 피해야 하는 것도 있다. 녹차, 홍차 등 탄닌을 함유한 차, 칼슘이 많은 우유, 커피, 인산염, 칼슘염, 테트라사이클린계 항생제, 제산제 등의 약을 함께 복용하면 안 된다. 답. 2) 경구 철분제 투여",
+ "explanation_source": "혈액내과",
+ "images_hint": [
+  "말초혈액 도말 사진 - 적혈구들이 서로 붙어있고 중심이 창백한 소구성 저색소성 적혈구 소견"
+ ],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-79",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2021-training/p0100-page.webp"
+ ],
+ "stem_raw": "67세 여자가 피로와 호흡곤란으로 왔다. 3년 전 위암으로 위부분절제술을 받았다. 혈액검사 결과와 말초혈액패바른검사 <사진> 이다. 치료는? WBC 3,200/mm3, Hb 9.0 g/dL, Hct 24.5%, platelet 190,000/mm3, MCV 68 fL (참고치 79~93.3), MCH 24 pg/cell (참고치 26.7-31.9), MCHC 29 g/dL (참고치 32.3~35.9), ferritin 5 ug/mL",
+ "stem_clean": "67세 여자가 피로와 호흡곤란으로 왔다. 3년 전 위암으로 위부분절제술을 받았다. 혈액검사 결과와 말초혈액바른검사는 <사진>과 같다. 치료는? WBC 3,200/mm3, Hb 9.0 g/dL, Hct 24.5%, platelet 190,000/mm3, MCV 68 fL (참고치 79~93.3), MCH 24 pg/cell (참고치 26.7~31.9), MCHC 29 g/dL (참고치 32.3~35.9), ferritin 5 ug/mL",
+ "options_raw": [
+  "경구 엽산제 투여",
+  "경구 철분제 투여",
+  "농축적혈구 수혈",
+  "비타민 B12 근육주사",
+  "적혈구생성인자 정맥주사"
+ ],
+ "options_clean": [
+  "경구 엽산제 투여",
+  "경구 철분제 투여",
+  "농축적혈구 수혈",
+  "비타민 B12 근육주사",
+  "적혈구생성인자 정맥주사"
+ ],
+ "rewrite": "ok"
+}

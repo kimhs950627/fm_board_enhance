@@ -1,0 +1,26 @@
+{
+ "src_page": 52,
+ "qnum": null,
+ "stem": "72세 남자, 전립선 초음파 검사상 전립선크기 40ml, 전립선 중앙에 5mm의 낭종이 관찰되었다. 이 환자의 치료는?",
+ "options": [],
+ "answer": "알파차단제",
+ "answer_source": "작성자 추정",
+ "explanation": "약제를 써야되는 증례였는데, 약제가 보기중에 하나밖에 없었어요.",
+ "explanation_source": "작성자 메모",
+ "images_hint": [],
+ "flags": [
+  "no_options",
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h95a6da32",
+ "answer_raw": "알파차단제",
+ "stem_raw": "72세 남자, 전립선 초음파 검사상 전립선크기 40ml, 전립선 중앙에 5mm의 낭종이 관찰되었다. 이 환자의 치료는?",
+ "stem_clean": "72세 남자에서 전립선 초음파 검사상 전립선 크기가 40mL이고, 전립선 중앙에 5mm의 낭종이 관찰되었다. 이 환자의 치료는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

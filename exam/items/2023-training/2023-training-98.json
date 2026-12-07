@@ -1,0 +1,41 @@
+{
+ "src_page": 87,
+ "qnum": "98",
+ "stem": "35세 의료인이 감염 환자에 노출된 후 상담을 위해 왔다. 어제 병원을 방문했던 환자가 influenza type A/H1N1 양성이라고 한다. 해당 의료인은 현재 열, 기침, 콧물 증상이 전혀 없고, 특이 병력도 없다. 올해 독감 예방접종을 아직 시행받지 않았다. 조치는?",
+ "options": [
+  "rimantadine",
+  "oseltamivir & live vaccine",
+  "oseltamivir & inactivated vaccine",
+  "amantadine & live vaccine",
+  "amantadine & inactivated vaccine"
+ ],
+ "answer": "다) oseltamivir & inactivated vaccine",
+ "answer_source": "가답안",
+ "explanation": "현재 환자는 inwuena A에 노출된후 무증상인 상태로 예방적 치료와 백신접종이 필요합니다. 예방적치료제는 생백신과 함께 접종하지 않습니다 [오답선지] ㉮ Rimantadine: H1N1 인플루엔자에 대한 내성 문제로 사용하지 않습니다. ㉯ Oseltamivir & live vaccine: 생백신과 함께 접종하지 않습니다 ㉱ Amantadine & live vaccine: Amantadine은 내성 문제로 사용하지 않습니다. & 생백신과 함께 접종하지 않습니다 ㉲ Amantadine & inactivated vaccine: Amantadine은 내성 때문에 사용하지 않습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-98",
+ "answer_raw": "다) oseltamivir & inactivated vaccine",
+ "stem_raw": "35세 의료인이 감염 환자에 노출된 후 상담을 위해 왔다. 어제 병원을 방문했던 환자가 influenza type A/H1N1 양성이라고 한다. 해당 의료인은 현재 열, 기침, 콧물 증상이 전혀 없고, 특이 병력도 없다. 올해 독감 예방접종을 아직 시행받지 않았다. 조치는?",
+ "stem_clean": "35세 의료인이 감염 환자에 노출된 후 상담을 위해 왔다. 어제 병원을 방문했던 환자가 influenza type A/H1N1 양성이라고 한다. 해당 의료인은 현재 열, 기침, 콧물 증상이 전혀 없고, 특이 병력도 없다. 올해 독감 예방접종을 아직 시행받지 않았다. 조치는?",
+ "options_raw": [
+  "rimantadine",
+  "oseltamivir & live vaccine",
+  "oseltamivir & inactivated vaccine",
+  "amantadine & live vaccine",
+  "amantadine & inactivated vaccine"
+ ],
+ "options_clean": [
+  "rimantadine",
+  "oseltamivir & live vaccine",
+  "oseltamivir & inactivated vaccine",
+  "amantadine & live vaccine",
+  "amantadine & inactivated vaccine"
+ ],
+ "rewrite": "ok"
+}

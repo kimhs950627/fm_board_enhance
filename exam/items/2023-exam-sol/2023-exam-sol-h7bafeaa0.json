@@ -1,0 +1,24 @@
+{
+ "src_page": 79,
+ "qnum": null,
+ "stem": "몬테지아 골절 손상되는 신경은?",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h7bafeaa0",
+ "stem_raw": "몬테지아 골절 손상되는 신경은?",
+ "stem_clean": "몬테지아 골절에서 손상되는 신경은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

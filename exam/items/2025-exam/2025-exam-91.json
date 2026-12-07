@@ -1,0 +1,31 @@
+{
+ "src_page": 45,
+ "qnum": "91",
+ "stem": "55세 여자가 건강검진에서 간기능 수치가 높다고 왔다. 당뇨병, 이상지질 혈증, 갑상선기 능저하증, 골감소증으로 메트포민, 피타바스타틴 , 티록신, 칼슘-비타민D 복합제를 복용 중이다. 음주와 흡연은 하지 않으며, 다른 건강기능식품은 복용하지 않았다. 진찰에서 황달이나 간비대 소견은 없었다. 복부 초음파에서 만성 간질환 소견에 부합하지만, 간내 결절은 없었다.치료는? Hb 13.8 g Het 40%, WBC 5350 Platelet 263000 ESR 76 BUN/Cr 10.3/0.67 FBS 124 HbA1c 6.2 protein/albumin 9.3/4.5 AST/ALT/GGT 39/30/310 / ALP 276 TC/TG/HDL/LDL 180/185/61/107 HBsAg - / Anti-HBs + / anti-HCV - hs-CRP 0.2 mg/dL, RF <5.0 TSH 4.39 anti-Mitochondrial Ab (AMA)： positive",
+ "options": [
+  "UDCA 복용시작",
+  "프레드니솔론 복용",
+  "스타틴 중단후 간수치 추적관찰",
+  "ERCP 시행후 담도스텐트 삽입"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-91",
+ "stem_clean": "55세 여자가 건강검진에서 간기능 수치가 높다고 왔다. 당뇨병, 이상지질 혈증, 갑상선기 능저하증, 골감소증으로 메트포민, 피타바스타틴 , 티록신, 칼슘-비타민D 복합제를 복용 중이다. 음주와 흡연은 하지 않으며, 다른 건강기능식품은 복용하지 않았다. 진찰에서 황달이나 간비대 소견은 없었다. 복부 초음파에서 만성 간질환 소견에 부합하지만, 간내 결절은 없었다.치료는? Hb 13.8 g Het 40%, WBC 5350 Platelet 263000 ESR 76 BUN/Cr 10.3/0.67 FBS 124 HbA1c 6.2 protein/albumin 9.3/4.5 AST/ALT/GGT 39/30/310 / ALP 276 TC/TG/HDL/LDL 180/185/61/107 HBsAg - / Anti-HBs + / anti-HCV - hs-CRP 0.2 mg/dL, RF <5.0 TSH 4.39 anti-Mitochondrial Ab (AMA)： positive",
+ "options_clean": [
+  "UDCA 복용시작",
+  "프레드니솔론 복용",
+  "스타틴 중단후 간수치 추적관찰",
+  "ERCP 시행후 담도스텐트 삽입"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['het'] extra=['hct']"
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": 90,
+ "qnum": null,
+ "stem": "어깨통증 전방향으로 운동제한",
+ "options": [],
+ "answer": "adhesive capsulitis",
+ "answer_source": "전공의 카페",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h33499151",
+ "answer_raw": "adhesive capsulitis",
+ "stem_raw": "어깨통증 전방향으로 운동제한",
+ "stem_clean": "어깨 통증과 전방향 운동 제한이 있다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

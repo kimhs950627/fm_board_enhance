@@ -1,0 +1,41 @@
+{
+ "src_page": 56,
+ "qnum": "63",
+ "stem": "30세 여자가 두통으로 왔다. 수년간 간헐적인 복통과 설사, 허리와 무릎 통증이 있었고, 생리량은 많았다. 1년 전 기억상실로 정신건강의학과 진료를 받았다고 한다. 신체 진찰과 검사에서 이상 소견이 없는데도, 여전히 병이 있다고 믿고 있다. 진단은?",
+ "options": [
+  "전환장애(conversion disorder)",
+  "인위성장애(factitious disorder)",
+  "질병불안장애(illness anxiety disorder)",
+  "신체이형장애(body dysmorphic disorder)",
+  "신체증상장애(somatic symptom disorder)"
+ ],
+ "answer": "마",
+ "answer_source": "가답안",
+ "explanation": "환자의 소견을 종합해보면 환자는 두통, 복통, 설사, 허리, 무릎 통증 등 원인을 알수 없는 증상이 6개월 이상있고 그것이 실제 질병이라고 믿고 있다.\n질병불안장애와 신체증상장애가 충분히 헷갈릴수 있는 선지인데\n질병불안장애는 증상보다는 \"병 자체를 앓고있을것\"에 초첨을 맞추어 병에 걸렸다는것을 걱정하며 (건강에 대한 높은 불안)\n신체증상장애는 현재 호소하는 \"신체증상\"에 대한 불안과 걱정이다. 특히 신체증상장애에서는 \"검사결과가 음성(정상소견)\"임을 기억하자.\ncf. 정신신체장애 : 실제로 이상이 있어 검사에서 이상소견 및 양성소견이 나옴\n㉮ 전환장애(Conversion Disorder): 신체 증상이 심리적 요인에 의해 유발되지만, 실제로는 신체적 원인이 없는 경우에 사용되는 진단입니다. 이 장애는 종종 운동이나 감각 기능의 상실을 특징으로 합니다.\n㉯ 인위성장애(Factitious Disorder): 개인이 의식적으로 신체적 또는 심리적 증상을 만들어내어 병적인 역할을 수행하는 것을 말합니다. 이는 주의를 받기 위한 행동일 수 있습니다.\n㉰ 질병불안장애(Illness Anxiety Disorder): 신체 증상이 없음에도 병에 걸렸다고 생각하거나 증상이 있더라도 객관적으로 봤을 때 증상의 정도가 경미\n㉱ 신체이형장애(Body Dysmorphic Disorder): 사람이 자신의 외모의 작은 결점에 집착하는 장애입니다. 외형 및 외모에 집착",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-63",
+ "answer_raw": "마",
+ "stem_raw": "30세 여자가 두통으로 왔다. 수년간 간헐적인 복통과 설사, 허리와 무릎 통증이 있었고, 생리량은 많았다. 1년 전 기억상실로 정신건강의학과 진료를 받았다고 한다. 신체 진찰과 검사에서 이상 소견이 없는데도, 여전히 병이 있다고 믿고 있다. 진단은?",
+ "stem_clean": "30세 여자가 두통으로 왔다. 수년간 간헐적인 복통과 설사, 허리와 무릎 통증이 있었고, 생리량은 많았다. 1년 전 기억상실로 정신건강의학과 진료를 받았다고 한다. 신체 진찰과 검사에서 이상 소견이 없는데도 여전히 병이 있다고 믿고 있다. 진단은?",
+ "options_raw": [
+  "전환장애(conversion disorder)",
+  "인위성장애(factitious disorder)",
+  "질병불안장애(illness anxiety disorder)",
+  "신체이형장애(body dysmorphic disorder)",
+  "신체증상장애(somatic symptom disorder)"
+ ],
+ "options_clean": [
+  "전환장애(conversion disorder)",
+  "인위성장애(factitious disorder)",
+  "질병불안장애(illness anxiety disorder)",
+  "신체이형장애(body dysmorphic disorder)",
+  "신체증상장애(somatic symptom disorder)"
+ ],
+ "rewrite": "ok"
+}

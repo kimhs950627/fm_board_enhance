@@ -1,0 +1,24 @@
+{
+ "src_page": 6,
+ "qnum": "81",
+ "stem": "55세 남자 환자 duodenal bulb에 궤양(+) rapid urease test (+)양성 나와 pylori 제균 치료 후 가장 효율적인 진단방법은?",
+ "options": [],
+ "answer": "UBT",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-81",
+ "answer_raw": "UBT",
+ "stem_clean": "55세 남자 환자 duodenal bulb에 궤양(+) rapid urease test (+)양성 나와 pylori 제균 치료 후 가장 효율적인 진단방법은?",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['bulb', 'helicobacter']"
+}

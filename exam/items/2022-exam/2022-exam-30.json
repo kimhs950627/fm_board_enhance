@@ -1,0 +1,31 @@
+{
+ "src_page": 61,
+ "qnum": "30",
+ "stem": "눈 통증 있는 젊은 사람, 눈 충혈, 시력 20/30. 각막 형광염색시 나뭇가지 모양",
+ "options": [
+  "단순포진",
+  "클라미디아",
+  "세균성",
+  "바이러스성"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-30",
+ "stem_clean": "눈 통증 있는 젊은 사람, 눈 충혈, 시력 20/30. 각막 형광염색시 나뭇가지 모양",
+ "options_clean": [
+  "단순포진",
+  "클라미디아",
+  "세균성",
+  "바이러스성"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['30.'] extra=['30']"
+}

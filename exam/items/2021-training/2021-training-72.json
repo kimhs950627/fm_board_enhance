@@ -1,0 +1,48 @@
+{
+ "src_page": 91,
+ "qnum": "72",
+ "stem": "40세 임신부가 오늘 오전에 질출혈이 있어 왔다. 현재 임신 34주이고 출혈시 통증은 없었다고 한다. 산부인과 초음파 <사진>이다. 진단은?",
+ "options": [
+  "정상",
+  "전치태반",
+  "뱃줄탈출증",
+  "태반조기박리",
+  "임신영양모세포병"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "[산부인과]\n분만 전 출혈: 20주 전 (유산 m/c, 자궁외 임신, H-mole), 20주 이후 (태반조기박리 (통증 동반), 전치태반 (통증x))\n태반조기박리 (Placenta abruption) : placenta 가 seperation 됨, PIH, chronic hypertension m/c, 재발 잘함 - 임신후반기의 복통과 질출혈\n- Tx. : 초음파 검사, 태아 심박동감시장치 - 출혈 멈추고 양호하면 경과 관찰, distress 심하면 C-sec, 태아 사망일 경우 vaginal delivery\n- Cx. : Shock, DIC, renal failure, Uterolateral apoplexy (태반조기박리로 인한 myometrial hematoma, Hysterectomy 의 적응증 아님, '자궁에 명이 들었다')\n전치태반 (Placenta previa) : placenta 가 자궁 경부의 internal os 에 매우 근접, 원인 이전 C-sec, induced abortion - 무통성 질출혈 - 진단 USG\n- Tx. : 분만 연장 및 대기 치료, 만삭 근처면 c-sec (내전 금기), 출혈 심하면 그냥 em c-sec",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "초음파 사진"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-72",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2021-training/p0091-page.webp"
+ ],
+ "stem_raw": "40세 임신부가 오늘 오전에 질출혈이 있어 왔다. 현재 임신 34주이고 출혈시 통증은 없었다고 한다. 산부인과 초음파 <사진>이다. 진단은?",
+ "stem_clean": "40세 임신부가 오늘 오전 질출혈로 내원하였다. 현재 임신 34주이며 출혈 시 통증은 없었다고 한다. 산부인과 초음파 사진은 다음과 같다. 진단은?",
+ "options_raw": [
+  "정상",
+  "전치태반",
+  "뱃줄탈출증",
+  "태반조기박리",
+  "임신영양모세포병"
+ ],
+ "options_clean": [
+  "정상",
+  "전치태반",
+  "제대탈출증",
+  "태반조기박리",
+  "임신영양모세포병"
+ ],
+ "rewrite": "ok"
+}

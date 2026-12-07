@@ -1,0 +1,40 @@
+{
+ "src_page": 13,
+ "qnum": null,
+ "stem": "에서 감기약을 처방받아 복용하였으나 호전이 없었다. 며칠걸진 인플루엔자 예방접종을 하였다. 흉부 청진상 기관지 호흡음 수포음 흉부 x-ray는 다음과 같다. pneumonic consolidation 같은 치료는?",
+ "options": [
+  "moxifloxacin",
+  "ciprofloxacin"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "흉부 x-ray"
+ ],
+ "flags": [
+  "options_incomplete",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-he8ec1814",
+ "answer_raw": "1",
+ "stem_raw": "에서 감기약을 처방받아 복용하였으나 호전이 없었다. 며칠걸진 인플루엔자 예방접종을 하였다. 흉부 청진상 기관지 호흡음 수포음 흉부 x-ray는 다음과 같다. pneumonic consolidation 같은 치료는?",
+ "stem_clean": "며칠 전 감기약을 처방받아 복용하였으나 호전이 없었다. 며칠 전 인플루엔자 예방접종을 하였다. 흉부 청진상 기관지 호흡음과 수포음이 들렸고, 흉부 X-ray는 다음과 같다. 폐렴성 경화(pneumonic consolidation)에 대한 치료는?",
+ "options_raw": [
+  "moxifloxacin",
+  "ciprofloxacin"
+ ],
+ "options_clean": [
+  "moxifloxacin",
+  "ciprofloxacin"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2021-exam/p0013-page.webp"
+ ]
+}

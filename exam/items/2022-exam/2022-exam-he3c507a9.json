@@ -1,0 +1,25 @@
+{
+ "src_page": 45,
+ "qnum": null,
+ "stem": "비장 절제수술 받은후 받아야 하는 예방접종",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "options_missing"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-he3c507a9",
+ "stem_raw": "비장 절제수술 받은후 받아야 하는 예방접종",
+ "stem_clean": "비장 절제술을 받은 후 받아야 하는 예방접종은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

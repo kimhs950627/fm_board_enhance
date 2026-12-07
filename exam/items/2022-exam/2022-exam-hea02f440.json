@@ -1,0 +1,30 @@
+{
+ "src_page": 49,
+ "qnum": null,
+ "stem": "일상생활 가능하나 기억력 떨어진다. mmse 22, moca 23, cds 0.5. 조치?",
+ "options": [
+  "주기적 인지기능검사",
+  "donepezil",
+  "3개월 뒤 뇌자기공명영상 f/u"
+ ],
+ "answer": "주기적 인지기능검사",
+ "answer_source": "가답안",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-hea02f440",
+ "answer_raw": "주기적 인지기능검사",
+ "stem_clean": "일상생활 가능하나 기억력 떨어진다. mmse 22, moca 23, cds 0.5. 조치?",
+ "options_clean": [
+  "주기적 인지기능검사",
+  "donepezil",
+  "3개월 뒤 뇌자기공명영상 f/u"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.5.'] extra=['0.5']"
+}

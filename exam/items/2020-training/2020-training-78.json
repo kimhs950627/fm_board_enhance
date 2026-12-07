@@ -1,0 +1,44 @@
+{
+ "src_page": 95,
+ "qnum": "78",
+ "stem": "55세 남자가 오른손 중지가 잘 움직이지 않는다며 왔다. 중지를 구부렸다가 펴려면 심한 마찰이 느껴지며 잘 펴지지 않다가 어느 순간 감자기 쉽게 젖혀진다고 한다. 버스 운전 기사로 하루 종일 운전대를 잡는다. 진단은?",
+ "options": [
+  "Ganglion",
+  "Trigger finger",
+  "de Quervain's disease",
+  "Intersection syndrome",
+  "Carpal tunnel syndrome"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "[정형외과]\n방아쇠 수지 (Trigger finger) : 손가락 내부에 손가락을 굽히는 데 사용되는 굴곡건 조직(힘줄)에 염증이 생긴 질환. 손가락을 펼 때 방아쇠를 당기는 듯한 저항감.\n- 증상 : 손가락을 펴거나 구부리려고 할 때 걸리는 듯한 느낌. 이후 방아쇠를 당기는 것처럼 손가락이 튕기듯 펴짐.\nA1 활차 (pulley) 에 걸리는 느낌\n- 진단 : 촉진, 초음파\n- 치료 : 비수술적 (스테로이드, 약물, 물리), 수술적 (힘줄 절개)\n답: 2) Trigger finger\n\ncf. de Quervain's disease : 젊은 여성, 엄지 부위 통증, Finkelstein test (엄지 구부려 넣은 상태에서, wrist 구부리면 증상)\nCarpal tunnel syndrome : median n. 가 수근관에 눌려서 생기는 신경 증상, 엄지, 2~4절반 까지 저린 증상 - Tinel sign, Phalen test\nIntersection syndrome (교차증후군) : 1구획(APL,EPB)와 2구획(ECRL, ECRB)사이의 힘줄이 교차하는 부분의 마찰\nMallet finger is an injury to the end of your finger that causes it to bend inwards towards your palm. You will not be able to straighten the end of your finger because the tendon connecting the muscle to the finger bone is stretched or torn",
+ "explanation_source": "정형외과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-78",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2020-training/p0095-1.webp"
+ ],
+ "stem_raw": "55세 남자가 오른손 중지가 잘 움직이지 않는다며 왔다. 중지를 구부렸다가 펴려면 심한 마찰이 느껴지며 잘 펴지지 않다가 어느 순간 감자기 쉽게 젖혀진다고 한다. 버스 운전 기사로 하루 종일 운전대를 잡는다. 진단은?",
+ "stem_clean": "55세 남자가 오른손 중지가 잘 움직이지 않는다며 왔다. 중지를 구부렸다가 펴려면 심한 마찰이 느껴지며 잘 펴지지 않다가 어느 순간 갑자기 쉽게 펴진다고 한다. 버스 운전 기사로 하루 종일 운전대를 잡는다. 진단은?",
+ "options_raw": [
+  "Ganglion",
+  "Trigger finger",
+  "de Quervain's disease",
+  "Intersection syndrome",
+  "Carpal tunnel syndrome"
+ ],
+ "options_clean": [
+  "Ganglion",
+  "Trigger finger",
+  "de Quervain's disease",
+  "Intersection syndrome",
+  "Carpal tunnel syndrome"
+ ],
+ "rewrite": "ok"
+}

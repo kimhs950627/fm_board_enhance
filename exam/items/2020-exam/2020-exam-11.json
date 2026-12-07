@@ -1,0 +1,33 @@
+{
+ "src_page": 10,
+ "qnum": "11",
+ "stem": "62세 남자 호흡곤란으로 내원. v/s안정적이었으며 위암으로 위전절제술한 과거력 있음. 현재 강고 2의 수축기 심잡음 들림. (혈액검사 결과 정상수치 제시)Hb 8.2, 혈색소 정상, MCV 103증가, vit B12 200정상, 망상적혈구 2% 진단을 위해 추가로 해야할 검사는?",
+ "options": [
+  "haptoglobin",
+  "hemosiderin",
+  "ferritin",
+  "folate",
+  "methylmalonate"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-11",
+ "stem_clean": "62세 남자 호흡곤란으로 내원. v/s안정적이었으며 위암으로 위전절제술한 과거력 있음. 현재 강고 2의 수축기 심잡음 들림. (혈액검사 결과 정상수치 제시)Hb 8.2, 혈색소 정상, MCV 103증가, vit B12 200정상, 망상적혈구 2% 진단을 위해 추가로 해야할 검사는?",
+ "options_clean": [
+  "haptoglobin",
+  "hemosiderin",
+  "ferritin",
+  "folate",
+  "methylmalonate"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['vit'] extra=[]"
+}

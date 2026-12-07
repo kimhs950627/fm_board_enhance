@@ -1,0 +1,39 @@
+{
+ "src_page": 15,
+ "qnum": "93",
+ "stem": "F/59, 6개월 전부터 왼쪽 다리 부종, 2년 전, 자궁경부암 수술 후 RTx 압통, 발적 (-) 딱딱하고 색 변화, 눌러도 들어가지 않는 부종. 진단은?",
+ "options": [
+  "림프부종",
+  "혈관기형",
+  "간경화",
+  "신증후군",
+  "DVT"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "다리 부종 사진"
+ ],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-93",
+ "answer_raw": "1",
+ "stem_clean": "F/59, 6개월 전부터 왼쪽 다리 부종, 2년 전, 자궁경부암 수술 후 RTx 압통, 발적 (-) 딱딱하고 색 변화, 눌러도 들어가지 않는 부종. 진단은?",
+ "options_clean": [
+  "림프부종",
+  "혈관기형",
+  "간경화",
+  "신증후군",
+  "DVT"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['59', 'rtx'] extra=['59.']",
+ "images": [
+  "exam/images/2023-exam-sol/p0037-1.webp"
+ ]
+}

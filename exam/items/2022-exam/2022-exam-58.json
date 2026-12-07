@@ -1,0 +1,30 @@
+{
+ "src_page": 19,
+ "qnum": "58",
+ "stem": "할아버지 움직일때 아픈 왼가슴 등통증 기침하거나 자세의변화에 달라지는 것이 없는 통증 chest pa. lateral view → compression fx? 보기 기흉.늑골골절.척추압박골절 답???",
+ "options": [
+  "기흉",
+  "늑골골절",
+  "척추압박골절"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-58",
+ "images": [],
+ "stem_clean": "할아버지 움직일때 아픈 왼가슴 등통증 기침하거나 자세의변화에 달라지는 것이 없는 통증 chest pa. lateral view → compression fx? 보기 기흉.늑골골절.척추압박골절 답???",
+ "options_clean": [
+  "기흉",
+  "늑골골절",
+  "척추압박골절"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['view'] extra=[]"
+}

@@ -1,0 +1,32 @@
+{
+ "src_page": 34,
+ "qnum": null,
+ "stem": "5개월(?). 최근 콧물 기침등. 수유중 토하고 숨쉬기 힘들어하고 녹골 흉부힘들.. 청진상 수포음 천명음 있었다 RR 60회 선행 URI",
+ "options": [
+  "천식",
+  "급성 후두개염",
+  "급성 세기관지염"
+ ],
+ "answer": "3",
+ "answer_source": "원문표시",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h2d33304e",
+ "answer_raw": "3",
+ "stem_clean": "5개월(?). 최근 콧물 기침등. 수유중 토하고 숨쉬기 힘들어하고 녹골 흉부힘들.. 청진상 수포음 천명음 있었다 RR 60회 선행 URI",
+ "options_clean": [
+  "천식",
+  "급성 후두개염",
+  "급성 세기관지염"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['uri'] extra=[]"
+}

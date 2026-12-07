@@ -1,0 +1,36 @@
+{
+ "src_page": 12,
+ "qnum": "40",
+ "stem": "5*세 남자환자. 최근 발생한 흉통(stable angina 양상 통증. 5분 미만 쉬면 괜찮고)으로 atenolol 100mg 처방받아 복용중인 분으로 최근 혈압 150/9*(?)이다. 이에 추가 처방 가능한 혈압약은?",
+ "options": [
+  "doxazocin",
+  "verapamil",
+  "digoxin",
+  "amlodipine",
+  "minoxidil"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-40",
+ "images": [
+  "exam/images/2020-exam/p0012-1.webp"
+ ],
+ "stem_clean": "5*세 남자환자. 최근 발생한 흉통(stable angina 양상 통증. 5분 미만 쉬면 괜찮고)으로 atenolol 100mg 처방받아 복용중인 분으로 최근 혈압 150/9*(?)이다. 이에 추가 처방 가능한 혈압약은?",
+ "options_clean": [
+  "doxazocin",
+  "verapamil",
+  "digoxin",
+  "amlodipine",
+  "minoxidil"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['9', 'doxazocin'] extra=['55', '90', 'doxazosin']"
+}

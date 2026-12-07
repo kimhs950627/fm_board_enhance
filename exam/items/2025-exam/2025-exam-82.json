@@ -1,0 +1,33 @@
+{
+ "src_page": 41,
+ "qnum": "82",
+ "stem": "72세 남자가 1년 전부터 시작된 보행장애로 내원하였다. 보폭이 좁고, 조금 걸으면 피곤하고 가끔 넘어지기도 하고 5년 전부터 요실금이 발생하였다. 8개월 전부터는 기억장애를 보였고 신체검사에서 상하지의 경한 경직이 관찰되었다. MRI촬영결과 뇌실확장소견이 보였다. 치료는?",
+ "options": [
+  "donepezil",
+  "penicillamine",
+  "시상파괴술 (thalamotomy)",
+  "뇌실 복강 션트 (ventriculoperitoneal shunt)",
+  "aqueous crystallin penicillin G"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-82",
+ "stem_clean": "72세 남자가 1년 전부터 시작된 보행장애로 내원하였다. 보폭이 좁고, 조금 걸으면 피곤하고 가끔 넘어지기도 하고 5년 전부터 요실금이 발생하였다. 8개월 전부터는 기억장애를 보였고 신체검사에서 상하지의 경한 경직이 관찰되었다. MRI촬영결과 뇌실확장소견이 보였다. 치료는?",
+ "options_clean": [
+  "donepezil",
+  "penicillamine",
+  "시상파괴술 (thalamotomy)",
+  "뇌실 복강 션트 (ventriculoperitoneal shunt)",
+  "aqueous crystallin penicillin G"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['mri']"
+}

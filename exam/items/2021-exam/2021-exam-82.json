@@ -1,0 +1,30 @@
+{
+ "src_page": 63,
+ "qnum": "82",
+ "stem": "1교시 82번: 20-30대여성. 반복적 설사. 복통있는데 배변보고나면 복통 나아진다. 검사 이것저것 했는데 이상없었다. 가장 먼저 해봐야 할 것은?",
+ "options": [
+  "안심시키기",
+  "위장관계약물"
+ ],
+ "answer": "안심시키기",
+ "answer_source": "원문 표시(답 같습니다)",
+ "explanation": "기능성 장애임을 설명하고 안심시키기",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-82",
+ "answer_raw": "안심시키기",
+ "stem_clean": "1교시 82번: 20-30대여성. 반복적 설사. 복통있는데 배변보고나면 복통 나아진다. 검사 이것저것 했는데 이상없었다. 가장 먼저 해봐야 할 것은?",
+ "options_clean": [
+  "안심시키기",
+  "위장관계약물"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1', '82'] extra=[]"
+}

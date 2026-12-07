@@ -1,0 +1,26 @@
+{
+ "src_page": 44,
+ "qnum": "8",
+ "stem": "답이 sitagliptin인 짤기 문제도 그대로 나왔어요",
+ "options": [],
+ "answer": "sitagliptin",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "복원"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-8",
+ "stem_raw": "답이 sitagliptin인 짤기 문제도 그대로 나왔어요",
+ "stem_clean": "정답이 sitagliptin인 문제도 그대로 출제되었다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "answer_raw": "sitagliptin"
+}

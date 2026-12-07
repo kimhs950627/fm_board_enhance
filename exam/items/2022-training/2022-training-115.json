@@ -1,0 +1,41 @@
+{
+ "src_page": 133,
+ "qnum": "115",
+ "stem": "38세 남자가 어제부터 기운이 없고 어지럽다며 왔다. 3일 전부터 하루 10차례 이상의 설사를 하고, 구역으로 물도 마시지 못한다. 혈압 80/50 mmHg, 맥박 130회/분, 호흡 20회/분, 체온 36.4도 이다. 혈액검사 결과는 다음과 같다. 조치는? WBC 12,500/mm3, Hemoglobin 9.9 g/dL, BUN/Cr 40/3.1 mg/dL, Glucose 70 mg/dL, Na+/K+/Cl- 124/3.0/89 meq/L.",
+ "options": [
+  "Vasopressin IV",
+  "Dopamine IV",
+  "0.9% Normal saline IV",
+  "3% Normal saline IV",
+  "Packed RBC transfusion"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "[신장내과]\n저나트륨혈증 hyponatremia\n- Na < 135\n- tx. : normal saline, 의식 혼탁시 hypertonic saline\n급성 신손상\n- Creatinine 상승 0.3 mg/dl 또는 50% 또는 핍뇨 (요량 < 0.5ml/kg/h)\n- prerenal (탈수, 설사 등), intrinsic (acute tubular necrosis), postrenal (obstruction)\n- dx. : FENa, kidney US, DTPA 신 스캔\nkidney US : AKI 는 비슷, CKD 크기 감소 / hydronephrosis - 신후성 급성 신손상\nDoppler 로 신 혈류상태 평가 가능\ncf. AKI 3주 이후에도 이뇨 일어나지 않고 신기능 회복 안되면 - DTPA 신스캔\n- FENa = (U/PNa / U/PCr) x 100 ; <1 이면 prerenal\n- tx. : (1) prerenal - 저혈량증 0.9% NS (심하지 않으면 0.45%) \ncf. 간경변, 간신증후군에서는 수액 주의\n(2) intrarenal / (3) postrenal - foley / 치료 안되면 신대체요법\n=> 설사, low BP, high HR, Cr 증가, hyponatremia -> prerenal AKI 의심, 일단 NS\n답. 3) 0.9% Normal saline IV",
+ "explanation_source": "신장내과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-115",
+ "answer_raw": "3",
+ "stem_raw": "38세 남자가 어제부터 기운이 없고 어지럽다며 왔다. 3일 전부터 하루 10차례 이상의 설사를 하고, 구역으로 물도 마시지 못한다. 혈압 80/50 mmHg, 맥박 130회/분, 호흡 20회/분, 체온 36.4도 이다. 혈액검사 결과는 다음과 같다. 조치는? WBC 12,500/mm3, Hemoglobin 9.9 g/dL, BUN/Cr 40/3.1 mg/dL, Glucose 70 mg/dL, Na+/K+/Cl- 124/3.0/89 meq/L.",
+ "stem_clean": "38세 남자가 어제부터 기운이 없고 어지럽다며 내원하였다. 3일 전부터 하루 10차례 이상의 설사를 하고, 구역으로 물도 마시지 못한다. 혈압 80/50 mmHg, 맥박 130회/분, 호흡 20회/분, 체온 36.4도이다. 혈액검사 결과는 다음과 같다. 조치는? WBC 12,500/mm3, Hemoglobin 9.9 g/dL, BUN/Cr 40/3.1 mg/dL, Glucose 70 mg/dL, Na+/K+/Cl- 124/3.0/89 meq/L.",
+ "options_raw": [
+  "Vasopressin IV",
+  "Dopamine IV",
+  "0.9% Normal saline IV",
+  "3% Normal saline IV",
+  "Packed RBC transfusion"
+ ],
+ "options_clean": [
+  "Vasopressin IV",
+  "Dopamine IV",
+  "0.9% Normal saline IV",
+  "3% Normal saline IV",
+  "Packed RBC transfusion"
+ ],
+ "rewrite": "ok"
+}

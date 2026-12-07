@@ -1,0 +1,41 @@
+{
+ "src_page": 43,
+ "qnum": null,
+ "stem": "55세 여자가 어제부터 갑자가 왼쪽 귀가 들리지 않는다며 왔다. 귀가 먹먹하면서 귀뚜라미 소리가 들린다고 한다. 이전에 귀를 다친 적은 없다. 이경 검사 결과 정상이다. 신경학적 진찰은 정상이다. 청력 검사결과 감각신경성 난청이다. 치료제는?",
+ "options": [
+  "aspirin",
+  "ibuprofen",
+  "furosemide",
+  "prednisone",
+  "ceftriaxone"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-hc0da0cc8",
+ "images": [],
+ "stem_raw": "55세 여자가 어제부터 갑자가 왼쪽 귀가 들리지 않는다며 왔다. 귀가 먹먹하면서 귀뚜라미 소리가 들린다고 한다. 이전에 귀를 다친 적은 없다. 이경 검사 결과 정상이다. 신경학적 진찰은 정상이다. 청력 검사결과 감각신경성 난청이다. 치료제는?",
+ "stem_clean": "55세 여자가 어제부터 갑자기 왼쪽 귀가 들리지 않는다며 왔다. 귀가 먹먹하면서 귀뚜라미 소리가 들린다고 한다. 이전에 귀를 다친 적은 없다. 이경 검사 결과 정상이다. 신경학적 진찰은 정상이다. 청력 검사 결과 감각신경성 난청이다. 치료제는?",
+ "options_raw": [
+  "aspirin",
+  "ibuprofen",
+  "furosemide",
+  "prednisone",
+  "ceftriaxone"
+ ],
+ "options_clean": [
+  "aspirin",
+  "ibuprofen",
+  "furosemide",
+  "prednisone",
+  "ceftriaxone"
+ ],
+ "rewrite": "ok"
+}

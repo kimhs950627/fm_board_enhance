@@ -1,0 +1,30 @@
+{
+ "src_page": 13,
+ "qnum": "79",
+ "stem": "50대 남자 흉통으로 내원함. 구토, 구역도 동반. Lab 시행함 CK 상승, CK-MB 상승, Troponin-T 상승 (정상치 주어짐) 내원 시 시행한 EKG는 다음과 같다. 진단은?",
+ "options": [],
+ "answer": "전벽심근경색",
+ "answer_source": "원문",
+ "explanation": "최대한 비슷한 사진을 구해봤습니다. (V2~5까지 ST elevation있었고, II, III, aVF에 Reciprocal change 있었음)",
+ "explanation_source": "원문",
+ "images_hint": [
+  "EKG 사진 (V2~5 ST elevation, II, III, aVF reciprocal change)"
+ ],
+ "flags": [
+  "no_options",
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-79",
+ "answer_raw": "전벽심근경색",
+ "images": [
+  "exam/images/2023-exam/p0013-1.webp"
+ ],
+ "stem_clean": "50대 남자 흉통으로 내원함. 구토, 구역도 동반. Lab 시행함 CK 상승, CK-MB 상승, Troponin-T 상승 (정상치 주어짐) 내원 시 시행한 EKG는 다음과 같다. 진단은?",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['lab'] extra=[]"
+}

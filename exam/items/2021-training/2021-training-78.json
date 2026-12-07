@@ -1,0 +1,39 @@
+{
+ "src_page": 98,
+ "qnum": "78",
+ "stem": "85세 남자가 검진 결과 빈혈이 확인되어 왔다. 현재 당뇨병, 고혈압과 류마티스 관절염으로 약물치료 중이고, 잘 조절되고 있다고 한다. 검사결과는 아래와 같다. 진단은?\nWBC 3,730/mm3, Hb 9.8 g/dL, Hct 29.2%, platelet 212,000/mm3,\nMCV 96.1 fl (참고치 80-96), MCH 32.4 pg (참고치 27-31),\nMCH 33.7 g/dL (참고치 32-36), ferritin 48.2 ng/mL (참고치 13-150),\niron 66.8 ug/dL (참고치 33-193), vitamin B12 1,276.0 pg/mL (참고치 187-883),\nfolate 11.3 ng/mL (참고치 3.1-20.5)",
+ "options": [
+  "대적혈구 빈혈",
+  "만성질환 빈혈",
+  "철결핍성 빈혈",
+  "거대적혈모구 빈혈",
+  "골수 형성이상 증후군"
+ ],
+ "answer": "1",
+ "answer_source": "가답안(2023/01/27 답 변경)",
+ "explanation": "[혈액내과]\n빈혈의 진단: MCV, reticulocyte count\n용혈성 빈혈 - Reticulocyte count 증가\nMCV - Micro (IDA, thalassemia, sideroblastic anemia), normo (재생불량빈혈, 철 결핍, 만성 질환), Macro (거대적아구성)\n=> MCV 는 macro 에 해당, folate, vitamin B12 normal 로 거대적혈모구 해당 없음, 답 1\n답. 2) 만성질환 빈혈* -> 1) 대적혈구빈혈 [2023/01/27 답 변경]\ncf. 2022 FM Board 4권 혈종 p.27",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "duplicate_page"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-78",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2021-training/p0098-1.webp"
+ ],
+ "stem_clean": "85세 남자가 검진 결과 빈혈이 확인되어 왔다. 현재 당뇨병, 고혈압과 류마티스 관절염으로 약물치료 중이고, 잘 조절되고 있다고 한다. 검사결과는 아래와 같다. 진단은?\nWBC 3,730/mm3, Hb 9.8 g/dL, Hct 29.2%, platelet 212,000/mm3,\nMCV 96.1 fl (참고치 80-96), MCH 32.4 pg (참고치 27-31),\nMCH 33.7 g/dL (참고치 32-36), ferritin 48.2 ng/mL (참고치 13-150),\niron 66.8 ug/dL (참고치 33-193), vitamin B12 1,276.0 pg/mL (참고치 187-883),\nfolate 11.3 ng/mL (참고치 3.1-20.5)",
+ "options_clean": [
+  "대적혈구 빈혈",
+  "만성질환 빈혈",
+  "철결핍성 빈혈",
+  "거대적혈모구 빈혈",
+  "골수 형성이상 증후군"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['11.3', '1276.0', '13', '150', '187'] extra=[]"
+}

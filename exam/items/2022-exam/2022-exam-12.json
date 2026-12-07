@@ -1,0 +1,25 @@
+{
+ "src_page": 1,
+ "qnum": "12",
+ "stem": "고혈압약 4제 병용중 추가할 약?",
+ "options": [],
+ "answer": "스피로놀락톤",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-12",
+ "answer_raw": "스피로놀락톤",
+ "stem_raw": "고혈압약 4제 병용중 추가할 약?",
+ "stem_clean": "고혈압약 4제 병용 중 추가할 약은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

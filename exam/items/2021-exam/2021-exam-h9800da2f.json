@@ -1,0 +1,25 @@
+{
+ "src_page": 22,
+ "qnum": null,
+ "stem": "정형외과 그대로발린문제. 여자 오래앉았다일어났을때, 계단오를때 통증",
+ "options": [],
+ "answer": "슬개대퇴증후군",
+ "answer_source": "필기",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h9800da2f",
+ "answer_raw": "슬개대퇴증후군",
+ "stem_raw": "정형외과 그대로발린문제. 여자 오래앉았다일어났을때, 계단오를때 통증",
+ "stem_clean": "여자가 오래 앉았다가 일어날 때, 계단을 오를 때 통증을 호소한다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

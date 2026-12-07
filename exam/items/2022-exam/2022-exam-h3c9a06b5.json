@@ -1,0 +1,25 @@
+{
+ "src_page": 21,
+ "qnum": null,
+ "stem": "민감도 80%, 특이도85% , 양성예측도 50%, 음성예측 96%, 검사가 음성일때 질병일 확률 묻는",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "fragment",
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h3c9a06b5",
+ "stem_raw": "민감도 80%, 특이도85% , 양성예측도 50%, 음성예측 96%, 검사가 음성일때 질병일 확률 묻는",
+ "stem_clean": "민감도 80%, 특이도 85%, 양성예측도 50%, 음성예측도 96%인 검사에서 검사 결과가 음성일 때 질병이 있을 확률은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "2024-exam-kmc-81",
+ "division": "소화기",
+ "topic": "간염",
+ "subtopic": "만성 B형 간염",
+ "confidence": 0.8,
+ "reason": "HBsAg(+) + CT 동맥기 조영증강/문맥기 washout → HCC",
+ "reclassified": true
+}

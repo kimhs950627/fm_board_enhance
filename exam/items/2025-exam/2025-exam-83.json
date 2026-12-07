@@ -1,0 +1,33 @@
+{
+ "src_page": 41,
+ "qnum": "83",
+ "stem": "35세 여자가 갑자기 말을 못하여 내원하였다. 환자는 분가 문제로 최근 시어머니와 갈등이 있어왔다고 하며, 전날 밤 남편과 싸운 후 금일 아침에 증상이 나타났다고 한다. 환자의 의식은 명료하였고, 신경학적 이상은 없었다. 환자는 걱정스러워 보이지 않았으며 묻는 말에 작은 목소리로 대답하였다. 이 환자의 치료는?",
+ "options": [
+  "auoxetine",
+  "propranolol",
+  "lorazepam",
+  "buspiron",
+  "clomipramin"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-83",
+ "stem_clean": "35세 여자가 갑자기 말을 못하여 내원하였다. 환자는 분가 문제로 최근 시어머니와 갈등이 있어왔다고 하며, 전날 밤 남편과 싸운 후 금일 아침에 증상이 나타났다고 한다. 환자의 의식은 명료하였고, 신경학적 이상은 없었다. 환자는 걱정스러워 보이지 않았으며 묻는 말에 작은 목소리로 대답하였다. 이 환자의 치료는?",
+ "options_clean": [
+  "auoxetine",
+  "propranolol",
+  "lorazepam",
+  "buspiron",
+  "clomipramin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['auoxetine', 'buspiron', 'clomipramin'] extra=['buspirone', 'clomipramine', 'fluoxetine']"
+}

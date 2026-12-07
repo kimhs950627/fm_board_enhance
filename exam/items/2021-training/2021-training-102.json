@@ -1,0 +1,41 @@
+{
+ "src_page": 125,
+ "qnum": "102",
+ "stem": "24세 남자가 벌에 쏘인 후 눈 주위가 부풀어 오르면서 가슴이 답답하고 숨쉬기가 힘들다며 왔다. 처치는?",
+ "options": [
+  "salbutamol 흡입",
+  "atropine 정맥주사",
+  "esmolol 정맥주사",
+  "prednisone 근육주사",
+  "epinephrine 피하주사"
+ ],
+ "answer": "5",
+ "answer_source": "해설",
+ "explanation": "[알레르기 내과 / 응급의학과]\n아나필락시스 (Anaphylaxis) : urticaria + angioedema, laryngeal edema, 저혈압, 쇼크, 빈맥\ncf. 감별진단 : vasovagal syncope - 대개 서맥 동반\n치료 - Epinephrine 1:1,1000 SC/IM 0.3~0.5mg (SC 도 가능함)\n답. 5) epinephrine 피하주사",
+ "explanation_source": "알레르기 내과 / 응급의학과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-102",
+ "answer_raw": "5",
+ "stem_raw": "24세 남자가 벌에 쏘인 후 눈 주위가 부풀어 오르면서 가슴이 답답하고 숨쉬기가 힘들다며 왔다. 처치는?",
+ "stem_clean": "24세 남자가 벌에 쏘인 후 눈 주위가 부풀어 오르면서 가슴이 답답하고 숨쉬기가 힘들다며 왔다. 처치는?",
+ "options_raw": [
+  "salbutamol 흡입",
+  "atropine 정맥주사",
+  "esmolol 정맥주사",
+  "prednisone 근육주사",
+  "epinephrine 피하주사"
+ ],
+ "options_clean": [
+  "salbutamol 흡입",
+  "atropine 정맥주사",
+  "esmolol 정맥주사",
+  "prednisone 근육주사",
+  "epinephrine 피하주사"
+ ],
+ "rewrite": "ok"
+}

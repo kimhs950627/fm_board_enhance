@@ -1,0 +1,25 @@
+{
+ "src_page": 81,
+ "qnum": null,
+ "stem": "척추협착증 증상 치료는?",
+ "options": [],
+ "answer": "윌리엄스 굴곡운동",
+ "answer_source": "가답안",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h2d28ad70",
+ "answer_raw": "윌리엄스 굴곡운동",
+ "stem_raw": "척추협착증 증상 치료는?",
+ "stem_clean": "척추협착증의 증상 치료는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

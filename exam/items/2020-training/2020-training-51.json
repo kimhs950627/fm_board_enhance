@@ -1,0 +1,46 @@
+{
+ "src_page": 61,
+ "qnum": "51",
+ "stem": "28세 여자가 3개월 사이에 체중 10 kg 증가하였다. 생리는 6년 전 부터 3-4개월에 한 번 정도 하며 최근 6개월째 안 하고 있다. 마지막 성관계는 3주 전에 있었다. 몸에 여드름처럼 구진이 돋아나 건드리면 아픈데 가려짐는 없다. 키 165cm, 체중 74kg 이다. 소변 임신 반응검사는 음성이다. 골반 초음파 소견이다. 추가로 필요한 검사는?",
+ "options": [
+  "FSH/LH",
+  "Culdocentesis",
+  "Free T4",
+  "혈청 beta-hCG",
+  "혈청 cortisol"
+ ],
+ "answer": "1",
+ "answer_source": "정답",
+ "explanation": "다낭난소증후군 (Polycystic ovarian syndrome, PCOS) : 무배란; 희발월경~무월경, 다모증, 여드름 비만\n진단: US 상 microcyst 5개 이상, LH 과분비-> androgen, testosterone, estron, LH, LH/FSH >2 ; FSH, E2 는 그대로\n치료: 배란 유도, Progesterone, oral contraceptive (E+P) - 배란 유도는 체중 감소, clomiphen citrate, metformin, gonadotropin\n* 합병증 OHSS (ovarian hyperstimulation syndrome)",
+ "explanation_source": "산부인과",
+ "images_hint": [
+  "골반 초음파 사진"
+ ],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-51",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2020-training/p0061-page.webp"
+ ],
+ "stem_raw": "28세 여자가 3개월 사이에 체중 10 kg 증가하였다. 생리는 6년 전 부터 3-4개월에 한 번 정도 하며 최근 6개월째 안 하고 있다. 마지막 성관계는 3주 전에 있었다. 몸에 여드름처럼 구진이 돋아나 건드리면 아픈데 가려짐는 없다. 키 165cm, 체중 74kg 이다. 소변 임신 반응검사는 음성이다. 골반 초음파 소견이다. 추가로 필요한 검사는?",
+ "stem_clean": "28세 여자가 3개월 사이에 체중이 10kg 증가하였다. 생리는 6년 전부터 3~4개월에 한 번 정도 하며 최근 6개월째 하지 않고 있다. 마지막 성관계는 3주 전에 있었다. 몸에 여드름처럼 구진이 돋아나 건드리면 아프고 가려움은 없다. 키 165cm, 체중 74kg이다. 소변 임신 반응검사는 음성이다. 골반 초음파 소견이다. 추가로 필요한 검사는?",
+ "options_raw": [
+  "FSH/LH",
+  "Culdocentesis",
+  "Free T4",
+  "혈청 beta-hCG",
+  "혈청 cortisol"
+ ],
+ "options_clean": [
+  "FSH/LH",
+  "Culdocentesis",
+  "Free T4",
+  "혈청 beta-hCG",
+  "혈청 cortisol"
+ ],
+ "rewrite": "ok"
+}

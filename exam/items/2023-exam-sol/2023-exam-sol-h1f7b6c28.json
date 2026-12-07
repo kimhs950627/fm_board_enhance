@@ -1,0 +1,26 @@
+{
+ "src_page": 67,
+ "qnum": null,
+ "stem": "검사 상 IgM/IgG Rubella antibody (-/-) 였다. 이후 시행할 조치는?",
+ "options": [],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "split"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h1f7b6c28",
+ "answer_raw": "2주 뒤 풍진 항체검사",
+ "stem_raw": "검사 상 IgM/IgG Rubella antibody (-/-) 였다. 이후 시행할 조치는?",
+ "stem_clean": "검사상 IgM/IgG Rubella antibody (-/-)였다. 이후 시행할 조치는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,30 @@
+{
+ "src_page": 50,
+ "qnum": null,
+ "stem": "젊은남자 흡연 슬라이드 문제",
+ "options": [],
+ "answer": "버거씨병",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "슬라이드"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h77dd5afb",
+ "answer_raw": "버거씨병",
+ "stem_raw": "젊은남자 흡연 슬라이드 문제",
+ "stem_clean": "젊은 남자 흡연자에 대한 문제",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam/p0050-page.webp"
+ ]
+}

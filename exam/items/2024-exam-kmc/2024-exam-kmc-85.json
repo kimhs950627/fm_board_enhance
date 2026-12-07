@@ -1,0 +1,34 @@
+{
+ "src_page": 86,
+ "qnum": "85",
+ "stem": "43세 남자가 2주 전부터 지속된 호흡곤란을 주소로 내원하였다. 혈압 115/70 mmHg, 맥박 95 회/ 분, 호흡수 28 회/분, 체온 37.8 ℃였다. 우하폐야에서 호흡음과 성음진탕이 감소되었다. 응급실에서 시행한 흉부 X선 검사에서 우측 폐하부의 흉수가 관찰되었다. 흉강천자의 소견은 다음과 같았다. 다음 중적절한 조치는?\n\nPleural fluid\nTotal cell, 6300 mm3  ( Neutrophil 5% / Lymphocyte 78% )\nPH 7.37, Protein, 48g/dL, LDH 1324 IU/L, Glucose, 64mg/dL, ADA, 105 IU/L\nGram stain (-) AFB stain (-) TB-PCR (-) Cytology (-)\n\nSerum Protein, 74 g/dL, LDH 325 IU/L",
+ "options": [
+  "항결핵제",
+  "스테로이드",
+  "항진균제",
+  "유로키나아제",
+  "흉관삽입"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "3] 해설 By KMC :\n내과전문의 시험문제 가져와서 수정을 좀 해보았습니다.\n진단명은 결핵늑막염 입니다\n흉수를 보면 림프구우세, LDH가 혈청대비 2배 (Light's criteria)\n그리고 ADA>40 입니다, 결핵성 흉수죠\nGram stain, AFB stain, TB-PCR 모두 음성입니다만 결핵성늑막염 초기에 가능한소견입니다\n\nCf. Light's Criteria\n흉수Protein/혈청Protein >0.5\n흉수LDH/혈청LDH >0.6\n흉수LDH>혈청LDH Normal x2/3\n\n3개중 1개이상 만족시 Exudate (= 감염이나 결핵 악성질환 가능성이 높음)\n\n4] 오답선지 해설 By KMC :\n2. 스테로이드 : 오히려 균 증식할수도있습니다 주면안됩니다.\n3. 항진균제 : 결핵이니까 아니죠\n4. Urokinase : Empyema에서 사용가능합니다만 여기선...\n5. 흉관삽입 : 흉수가 많을경우 고려하겠습니다만 문제의 요지는 TB치료인 항결핵제겠습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-85",
+ "answer_raw": "1",
+ "stem_clean": "43세 남자가 2주 전부터 지속된 호흡곤란을 주소로 내원하였다. 혈압 115/70 mmHg, 맥박 95 회/ 분, 호흡수 28 회/분, 체온 37.8 ℃였다. 우하폐야에서 호흡음과 성음진탕이 감소되었다. 응급실에서 시행한 흉부 X선 검사에서 우측 폐하부의 흉수가 관찰되었다. 흉강천자의 소견은 다음과 같았다. 다음 중적절한 조치는?\n\nPleural fluid\nTotal cell, 6300 mm3  ( Neutrophil 5% / Lymphocyte 78% )\nPH 7.37, Protein, 48g/dL, LDH 1324 IU/L, Glucose, 64mg/dL, ADA, 105 IU/L\nGram stain (-) AFB stain (-) TB-PCR (-) Cytology (-)\n\nSerum Protein, 74 g/dL, LDH 325 IU/L",
+ "options_clean": [
+  "항결핵제",
+  "스테로이드",
+  "항진균제",
+  "유로키나아제",
+  "흉관삽입"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['105', '1324', '325', '48', '5'] extra=[]"
+}

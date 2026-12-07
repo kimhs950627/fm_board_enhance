@@ -1,0 +1,44 @@
+{
+ "src_page": 36,
+ "qnum": "31",
+ "stem": "65세 남자가 2주 전부터 시작된 발열과 전신쇠약감으로 왔다. 3년 전 대동맥판 역류로 진단 받았으며, 1개월 전 치과 치료를 받았다. 혈압은 150/80 mmHg, 맥박수는 분당 96회, 체온은 38.3도 였으며, 손톱 밑에 점상출혈이 보였다. 검사는?",
+ "options": [
+  "D-dimer 측정",
+  "심장 효소 측정",
+  "심장 초음파",
+  "흉부 컴퓨터단층촬영",
+  "관상동맥조영술"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "[감염내과] 감염 심내막염 (Infective endocarditis) : Streptococcus, S. aureus, 수술 후 12개월 이내는 S. epidermidis m/c - IV user 는 S. aureus 가 가장 많다 증상: Fever (m/c), chill, sweat, Cardiac murmur, arterial embolism, splenomegaly 검사 소견: Anemia, leukocytosis, microscopic hematuria 진단: 혈액 배양 + 심초음파 cf. high risk 이면 TEE, low risk 이면 TTE 치료: 경험적 항생제 Vancomycin + Gentamycin, 수술적 치료 (부분적으로 타진 인공판막, 항생제 치료해도 계속 bacteremia 일 경우 * 예방: 인공판막, 이전 감염성 심내막염 병력, 교정되지 않은 청색증 심질환, 교정된 선천성 심질환 수술 후 6주 이내 - 치과 치료 * 예방적 항생제: Amoxicillin 2g PO, Ampicillin IM or IV 페니실린 알러지 있는 경우: Clarithromycin or azithromycin, Cephalexin, Clindamycin 답: 3) 심장 초음파",
+ "explanation_source": "감염내과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-31",
+ "answer_raw": "3",
+ "images": [
+  "exam/images/2021-training/p0036-1.webp"
+ ],
+ "stem_raw": "65세 남자가 2주 전부터 시작된 발열과 전신쇠약감으로 왔다. 3년 전 대동맥판 역류로 진단 받았으며, 1개월 전 치과 치료를 받았다. 혈압은 150/80 mmHg, 맥박수는 분당 96회, 체온은 38.3도 였으며, 손톱 밑에 점상출혈이 보였다. 검사는?",
+ "stem_clean": "65세 남자가 2주 전부터 시작된 발열과 전신쇠약감으로 왔다. 3년 전 대동맥판 역류로 진단받았으며, 1개월 전 치과 치료를 받았다. 혈압은 150/80 mmHg, 맥박수는 분당 96회, 체온은 38.3도였으며, 손톱 밑에 점상출혈이 보였다. 검사는?",
+ "options_raw": [
+  "D-dimer 측정",
+  "심장 효소 측정",
+  "심장 초음파",
+  "흉부 컴퓨터단층촬영",
+  "관상동맥조영술"
+ ],
+ "options_clean": [
+  "D-dimer 측정",
+  "심장 효소 측정",
+  "심장 초음파",
+  "흉부 컴퓨터단층촬영",
+  "관상동맥조영술"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,24 @@
+{
+ "src_page": 47,
+ "qnum": "131",
+ "stem": "ASCUS 나오고 , HPV 음성이다, 다음 팔로업은? 1년후 hpv + 자궁경부세포 검사",
+ "options": [],
+ "answer": "1",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-131",
+ "answer_raw": "1년후 hpv + 자궁경부세포 검사",
+ "stem_clean": "ASCUS 나오고 , HPV 음성이다, 다음 팔로업은? 1년후 hpv + 자궁경부세포 검사",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "option_count"
+}

@@ -1,0 +1,28 @@
+{
+ "src_page": 48,
+ "qnum": "144",
+ "stem": "임산부 쯔쯔가무시 치료는?",
+ "options": [],
+ "answer": "아지스로마이신",
+ "answer_source": "복기",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-144",
+ "answer_raw": "아지스로마이신",
+ "images": [
+  "exam/images/2023-exam/p0048-1.webp"
+ ],
+ "stem_raw": "임산부 쯔쯔가무시 치료는?",
+ "stem_clean": "임산부의 쯔쯔가무시 치료는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

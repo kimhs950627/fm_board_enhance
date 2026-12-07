@@ -1,0 +1,41 @@
+{
+ "src_page": 85,
+ "qnum": "95",
+ "stem": "65세 남자가 오른 발의 심한 뒷꿈치 통증으로 왔다. 등산을 하고 난 후부터 걸을 때마다 아프다고 한다. 발뒤꿈치 뒷쪽에 발적과 압통이 있다. MRI T1 강조 영상에서는 발뒤꿈치 연부조직에 신호가 감소된 부위가 관찰되고 T2 강조영상에서 신호가 증가하였다. 진단은?",
+ "options": [
+  "plantar corns",
+  "plantar fasciitis",
+  "fat pad contusion",
+  "Morton's neuroma",
+  "cuneiform stress fracture"
+ ],
+ "answer": "나, 다",
+ "answer_source": "가답안(KMC)",
+ "explanation": "이 문제도 논란이 좀 있던 문제입니다. fat pad contusiom의 경우 높은곳에서 뛰어내리거나 반복적인 충격을 받았을때 멍이 들거나 손상되어 발생하며 족저근막염의 경우 과도한 긴장과 반복적스트레스 (장시간 걷기,,, 등산,,,비만) 으로 인해 발생합니다. 물론 족저근막염의 FM 족보는 아침에 일어나서 첫발을 디딜때 통증이 심하다가 활동하면서 조금 완화되는것을 특징으로 합니다만 MRI 소견을 보면 T1에서 신호가 감소, T2강조에서 신호가 증가하는 소견을 보여줍니다. 이는 염증성 변화를 의미하며 발뒤꿈치부위에 통증을 일으키며 압통을 호소하는것은 족저근막염으로 생긴 부종과 염증에 조금더 가까운 소견이 아닐까 생각됩니다.\n[오답선지 해설] ㉮ Plantar corns: 굳은살이나 티눈은 주로 피부 표면에 나타나며, MRI에서 염증 신호 변화를 일으키지 않습니다. ㉰ Fat pad contusion: 주로 외상으로 인해 발생하며, 발뒤꿈치 전반에 통증을 유발할 수 있지만, 연부조직에 국한된 발적과 염증 소견을 설명하기에는 족저근막염이 더 합당한 소견으로 생각되어지며 MRI에서 T1/T2 신호 변화는 족저근막염에서 더 명확히 보이는것으로 알고 있습니다. ㉱ Morton's neuroma: 모튼 신경종은 주로 발가락 사이에 발생합니다. ㉲ Cuneiform stress fracture: 발의 중족골 쪽에 발생하는 골절입니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-95",
+ "answer_raw": "나, 다",
+ "stem_raw": "65세 남자가 오른 발의 심한 뒷꿈치 통증으로 왔다. 등산을 하고 난 후부터 걸을 때마다 아프다고 한다. 발뒤꿈치 뒷쪽에 발적과 압통이 있다. MRI T1 강조 영상에서는 발뒤꿈치 연부조직에 신호가 감소된 부위가 관찰되고 T2 강조영상에서 신호가 증가하였다. 진단은?",
+ "stem_clean": "65세 남자가 오른발의 심한 뒤꿈치 통증으로 왔다. 등산을 하고 난 후부터 걸을 때마다 아프다고 한다. 발뒤꿈치 뒤쪽에 발적과 압통이 있다. MRI T1 강조 영상에서는 발뒤꿈치 연부조직에 신호가 감소된 부위가 관찰되고 T2 강조 영상에서 신호가 증가하였다. 진단은?",
+ "options_raw": [
+  "plantar corns",
+  "plantar fasciitis",
+  "fat pad contusion",
+  "Morton's neuroma",
+  "cuneiform stress fracture"
+ ],
+ "options_clean": [
+  "plantar corns",
+  "plantar fasciitis",
+  "fat pad contusion",
+  "Morton's neuroma",
+  "cuneiform stress fracture"
+ ],
+ "rewrite": "ok"
+}

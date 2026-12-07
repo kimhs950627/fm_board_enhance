@@ -1,0 +1,27 @@
+{
+ "src_page": 36,
+ "qnum": null,
+ "stem": "골다공증 치료약 위약그룹과 비교했을때 위약그룹 골절10% 치료약 그룹 5% NNT를 구하라",
+ "options": [],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_options",
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h04252481",
+ "answer_raw": "20%",
+ "images": [],
+ "stem_raw": "골다공증 치료약 위약그룹과 비교했을때 위약그룹 골절10% 치료약 그룹 5% NNT를 구하라",
+ "stem_clean": "골다공증 치료약 위약군과 비교했을 때, 위약군 골절률 10%, 치료약군 골절률 5%일 때 NNT를 구하라.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

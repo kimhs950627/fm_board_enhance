@@ -1,0 +1,41 @@
+{
+ "src_page": 45,
+ "qnum": "44",
+ "stem": "67세 여자 조현병으로30년동안 약물 복용중. 볼을 부풀리고 혀를 내밀고 턱을 움직인다. 신경학적 검사상 이상은 없다. 진단은?",
+ "options": [
+  "강직(rigidity)",
+  "정좌불능증(akathisia)",
+  "근긴장이상증(dystonia)",
+  "지연성운동장애(tardive dyskinesia)",
+  "신경이완제악성증후군(neuroleptic malignant syndrome)"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "SZ로 30년동안 약을 복용하고있습니다.\n볼을 부풀리고 혀를 내밀고 턱을 움직이는건 지연성 운동장애의 전형적인 증상입니다.\n특히 신경학적검사상 다른이상이 없다는점에서 지연성운동장애를 골라야겠습니다.\n치료는 우선적으로 (30년전이니까) 쓰고있던 1세대 제제를 2세대 제제(Clozapine) 으로\n증상조절제제로 VMAT2i (Valbenazine, Deutetrabenazine)이며 보조적으로 BDZ나 항콜린제 를 사용할수 있겠습니다.\n\n4] 오답선지 해설 By KMC :\n1. 강직(rigidity) : 근육의 경직이죠 EPS에서 나타날수있지만 이 문제의 답은 아닙니다\n2. 정좌불능증(akathisia) : 끊임없이 움직이고 싶은충동, 주로 다리를 떱니다\n3. 근긴장이상증(dystonia) : 급성반응 (눈돌림발작)등으로 나타나는 지속적인 근육수축입니다.\n5. 신경이완제악성증후군(neuroleptic malignant syndrome) : 응급상황입니다, 발열 강직 자율신경계이상등의 증상을 포함합니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-44",
+ "answer_raw": "4",
+ "stem_raw": "67세 여자 조현병으로30년동안 약물 복용중. 볼을 부풀리고 혀를 내밀고 턱을 움직인다. 신경학적 검사상 이상은 없다. 진단은?",
+ "stem_clean": "67세 여자가 조현병으로 30년 동안 약물을 복용 중이다. 볼을 부풀리고 혀를 내밀고 턱을 움직인다. 신경학적 검사상 이상은 없다. 진단은?",
+ "options_raw": [
+  "강직(rigidity)",
+  "정좌불능증(akathisia)",
+  "근긴장이상증(dystonia)",
+  "지연성운동장애(tardive dyskinesia)",
+  "신경이완제악성증후군(neuroleptic malignant syndrome)"
+ ],
+ "options_clean": [
+  "강직(rigidity)",
+  "정좌불능증(akathisia)",
+  "근긴장이상증(dystonia)",
+  "지연성운동장애(tardive dyskinesia)",
+  "신경이완제악성증후군(neuroleptic malignant syndrome)"
+ ],
+ "rewrite": "ok"
+}

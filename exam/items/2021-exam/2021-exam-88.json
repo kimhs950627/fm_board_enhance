@@ -1,0 +1,31 @@
+{
+ "src_page": 56,
+ "qnum": "88",
+ "stem": "32세 남자 며칠전부터 시작된 요도 분비물. 요도 끝 발적있음. 배양 검사상 intracellular diplococci (-). 치료는?",
+ "options": [
+  "ceftriaxone iv + azithromycin po",
+  "doxycyclin",
+  "probenecid"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-88",
+ "stem_clean": "32세 남자 며칠전부터 시작된 요도 분비물. 요도 끝 발적있음. 배양 검사상 intracellular diplococci (-). 치료는?",
+ "options_clean": [
+  "ceftriaxone iv + azithromycin po",
+  "doxycyclin",
+  "probenecid"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['doxycyclin'] extra=['doxycycline']"
+}

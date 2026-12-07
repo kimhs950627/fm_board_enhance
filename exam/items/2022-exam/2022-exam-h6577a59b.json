@@ -1,0 +1,27 @@
+{
+ "src_page": 50,
+ "qnum": null,
+ "stem": "청소 계속해야만 하는 자",
+ "options": [],
+ "answer": "강박장애",
+ "answer_source": "가답안",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "fragment",
+  "options_incomplete",
+  "보기없음"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h6577a59b",
+ "answer_raw": "강박장애",
+ "stem_raw": "청소 계속해야만 하는 자",
+ "stem_clean": "계속 청소를 해야만 하는 사람은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

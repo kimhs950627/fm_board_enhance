@@ -1,0 +1,9 @@
+{
+ "id": "2023-exam-26",
+ "division": "혈액종양",
+ "topic": "빈혈",
+ "subtopic": "빈혈",
+ "confidence": 0.75,
+ "reason": "Coombs 양성+구상적혈구+비장비대 → 자가면역용혈빈혈 감별",
+ "reclassified": true
+}

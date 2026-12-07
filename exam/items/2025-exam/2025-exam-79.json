@@ -1,0 +1,33 @@
+{
+ "src_page": 40,
+ "qnum": "79",
+ "stem": "58세 남자가 5일 전부터의 발열(39℃), 기침, 가래와 흉통(흡기 시 악화)으로 내원했다. 흉부 X선에서 우하엽 폐렴 소견과 함께 CPA blunting가 관찰되어 흉막천자를 시행했다. 혈액검사 WBC 12,000/μL, LDH 200 U/L 흉막천자 pH 6.8, Glucose 10 mg/dL, Pleural LDH 540 U/L, WBC 51,000/mm (호중구 50%, 림프구 30%) ADA 60 U/L 다음 중 가장 적절한 처치는?",
+ "options": [
+  "NSAIDs 투여 및 외래 경과관찰",
+  "항결핵제 시작",
+  "항진균제 정주",
+  "항생제 정주만 시행",
+  "흉관삽관(가슴막삽관) 통한 배액 + 항생제 치료"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-79",
+ "stem_clean": "58세 남자가 5일 전부터의 발열(39℃), 기침, 가래와 흉통(흡기 시 악화)으로 내원했다. 흉부 X선에서 우하엽 폐렴 소견과 함께 CPA blunting가 관찰되어 흉막천자를 시행했다. 혈액검사 WBC 12,000/μL, LDH 200 U/L 흉막천자 pH 6.8, Glucose 10 mg/dL, Pleural LDH 540 U/L, WBC 51,000/mm (호중구 50%, 림프구 30%) ADA 60 U/L 다음 중 가장 적절한 처치는?",
+ "options_clean": [
+  "NSAIDs 투여 및 외래 경과관찰",
+  "항결핵제 시작",
+  "항진균제 정주",
+  "항생제 정주만 시행",
+  "흉관삽관(가슴막삽관) 통한 배액 + 항생제 치료"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['cpa'] extra=['angle', 'costophrenic']"
+}

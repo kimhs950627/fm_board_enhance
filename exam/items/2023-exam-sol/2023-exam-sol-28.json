@@ -1,0 +1,25 @@
+{
+ "src_page": 22,
+ "qnum": "28",
+ "stem": "Subacute thyroiditis",
+ "options": [],
+ "answer": "NSAID",
+ "answer_source": "카페 해설",
+ "explanation": "NSAID가 답인 족보 탄 문제였습니다.",
+ "explanation_source": "카페 해설",
+ "images_hint": [],
+ "flags": [
+  "fragment",
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-28",
+ "answer_raw": "NSAID",
+ "stem_clean": "Subacute thyroiditis",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['subacute', 'thyroiditis'] extra=[]"
+}

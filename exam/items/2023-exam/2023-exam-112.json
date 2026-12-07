@@ -1,0 +1,25 @@
+{
+ "src_page": 47,
+ "qnum": "112",
+ "stem": "잠복결핵 문제 : 이소니아지드 주기",
+ "options": [],
+ "answer": "이소니아지드",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-112",
+ "answer_raw": "이소니아지드",
+ "stem_raw": "잠복결핵 문제 : 이소니아지드 주기",
+ "stem_clean": "잠복결핵 치료에서 이소니아지드의 투여 주기는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

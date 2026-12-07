@@ -1,0 +1,43 @@
+{
+ "src_page": 8,
+ "qnum": "102",
+ "stem": "22세 남자가 수개월 전부터 과도한 운동이나 뜨거운 물 샤워 후 가려움증을 동반한 팽진이 발생한다고 하였다. 체간에 1-2mm의 홍반성 발적이 보였으나, 얼굴, 손, 발에는 나타나지 않았다. 팽진은 보통 30-60 분 후에 사라졌다. 치료는?",
+ "options": [
+  "aspirin",
+  "ephedrin",
+  "itraconazole",
+  "Hydroxyzine",
+  "cefalexin"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-102",
+ "images": [
+  "exam/images/2020-exam/p0008-page.webp"
+ ],
+ "stem_raw": "22세 남자가 수개월 전부터 과도한 운동이나 뜨거운 물 샤워 후 가려움증을 동반한 팽진이 발생한다고 하였다. 체간에 1-2mm의 홍반성 발적이 보였으나, 얼굴, 손, 발에는 나타나지 않았다. 팽진은 보통 30-60 분 후에 사라졌다. 치료는?",
+ "stem_clean": "22세 남자가 수개월 전부터 과도한 운동이나 뜨거운 물 샤워 후 가려움증을 동반한 팽진이 발생한다고 하였다. 체간에 1-2mm의 홍반성 발적이 보였으나 얼굴, 손, 발에는 나타나지 않았다. 팽진은 보통 30-60분 후에 사라졌다. 치료는?",
+ "options_raw": [
+  "aspirin",
+  "ephedrin",
+  "itraconazole",
+  "Hydroxyzine",
+  "cefalexin"
+ ],
+ "options_clean": [
+  "aspirin",
+  "ephedrin",
+  "itraconazole",
+  "Hydroxyzine",
+  "cefalexin"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,24 @@
+{
+ "src_page": 48,
+ "qnum": null,
+ "stem": "# 폐암 진단받아 항암치료 시작함. 받아야 하는 예방접종 2가지?",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-hddb23acd",
+ "stem_raw": "# 폐암 진단받아 항암치료 시작함. 받아야 하는 예방접종 2가지?",
+ "stem_clean": "폐암을 진단받아 항암치료를 시작한 환자가 받아야 하는 예방접종 2가지는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

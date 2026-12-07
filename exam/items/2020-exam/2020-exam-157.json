@@ -1,0 +1,24 @@
+{
+ "src_page": 19,
+ "qnum": "157",
+ "stem": "안통 달무리.. 폐쇄각녹내장",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-157",
+ "stem_raw": "안통 달무리.. 폐쇄각녹내장",
+ "stem_clean": "안통과 달무리가 있을 때 폐쇄각녹내장을 고려해야 한다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

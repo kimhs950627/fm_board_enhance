@@ -1,0 +1,40 @@
+{
+ "src_page": 8,
+ "qnum": "114",
+ "stem": "출산한지 4개월됨, 갑상선 항진증 증상 HR 항진, TSH<0.01, T4 5정도,RAIU 3% 치료는?",
+ "options": [
+  "T4",
+  "PTU",
+  "Methimazole",
+  "Propranolol",
+  "Prednisolone"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-114",
+ "stem_raw": "출산한지 4개월됨, 갑상선 항진증 증상 HR 항진, TSH<0.01, T4 5정도,RAIU 3% 치료는?",
+ "stem_clean": "출산한 지 4개월 된 환자에서 갑상선 항진 증상, 심박수 항진, TSH<0.01, T4 5 정도, RAIU 3%를 보일 때 치료는?",
+ "options_raw": [
+  "T4",
+  "PTU",
+  "Methimazole",
+  "Propranolol",
+  "Prednisolone"
+ ],
+ "options_clean": [
+  "T4",
+  "PTU",
+  "Methimazole",
+  "Propranolol",
+  "Prednisolone"
+ ],
+ "rewrite": "ok"
+}

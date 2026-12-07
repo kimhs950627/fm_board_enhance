@@ -1,0 +1,32 @@
+{
+ "src_page": 49,
+ "qnum": null,
+ "stem": "주머니모양 사진. 물 먹어도 사례",
+ "options": [],
+ "answer": "zenker diverticulum",
+ "answer_source": "가답안",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "주머니모양 사진"
+ ],
+ "flags": [
+  "fragment",
+  "options_incomplete",
+  "보기없음"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h6d273af8",
+ "answer_raw": "zenker diverticulum",
+ "stem_raw": "주머니모양 사진. 물 먹어도 사례",
+ "stem_clean": "주머니모양 사진. 물을 먹어도 사례",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2022-exam/p0049-page.webp"
+ ]
+}

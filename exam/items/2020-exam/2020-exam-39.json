@@ -1,0 +1,35 @@
+{
+ "src_page": 3,
+ "qnum": "39",
+ "stem": "갑상선 우엽에 결절 1.5cm로 세침흡인검사 했더니 atypia 나왔다. TSH와 free T4는 정상범위였다. 다음 검사는?",
+ "options": [
+  "갑상선 스캔",
+  "갑상선부분절제술",
+  "세침흡인검사 재시행",
+  "항갑상선제치료",
+  "?"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-39",
+ "stem_clean": "갑상선 우엽에 결절 1.5cm로 세침흡인검사 했더니 atypia 나왔다. TSH와 free T4는 정상범위였다. 다음 검사는?",
+ "options_clean": [
+  "갑상선 스캔",
+  "갑상선부분절제술",
+  "세침흡인검사 재시행",
+  "항갑상선제치료",
+  "?"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['atypia'] extra=[]"
+}

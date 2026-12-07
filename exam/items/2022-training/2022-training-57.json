@@ -1,0 +1,41 @@
+{
+ "src_page": 66,
+ "qnum": "57",
+ "stem": "72세 남자가 호흡곤란으로 왔다. 2주 전부터 운동 중 숨찬 증상이 발생하였고, 어제부터 누워서 잘 수 없을 정도였다. 의식은 명료하고, 혈압 122/82 mmHg, 맥박 94회/분, 호흡 24회/분, 체온 36.8도 였으며, 경동맥 확장이 관찰되었다. 심잡음은 없고 양측 폐하부에서 수포음이 들렸다. 치료는?",
+ "options": [
+  "adenosine",
+  "diltiazem",
+  "dopamine",
+  "furosemide",
+  "propranolol"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "[순환기내과]\n심부전 heart failure\n- 정의 : 심장기능 저하로 혈액을 공급하지 못하는 상태 / 심비대, 폐부종 - 다리 부종, 청색증\n- sx. : 호흡곤란 (좌위호흡 orthopnea, 발작성 야간호흡곤란) (Left) / edema, jaundice, 경정맥확장 등 (Right side) \"숨이 차거나, 피로감, 부종\"\n- dx. : BNP, echo \"응급이면 빨리 Echo\"\n- tx. : ACEi, ARB, BB + diuretics\n순서 - ACEi+BB -> ARB -> ARNI 대체, CRT, Ivabradine (프로코라란정)\n***사망률 감소 \"HISABA\" Hydralazine/isonitrite, spironolactone, ACEi, BB (carvedilol), ARB\n*Propranolol 아님 / ivabradine, ANRI 추가 됨 / 증상 호전 ABDD - ACEi, ARB, BB, digoxin, 이뇨제\n급성 심부전\n- m/c : 만성 심부전의 급성악화 - ADHF acute decompensated HF\n- tx. : SBP > 90 : nitrate + 이뇨제\nSBP < 90 : norpin + 이뇨제\n이뇨제 - loop diuretics (furosemide) - 이뇨제저항성 (ultrailtration)\n혈관확장제 - nitroglycerin, isosorbide dinitrate, nitroprusside\n강심제 - digoxin, dopamine, dobutamine, epinephrine...\n***BB는 급성신부전에서 금기! - 생존률 올려주는 BB propranolol, metoprolol, bisoprolol\n=> 급성 신부전, furosemide",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-57",
+ "answer_raw": "4",
+ "stem_raw": "72세 남자가 호흡곤란으로 왔다. 2주 전부터 운동 중 숨찬 증상이 발생하였고, 어제부터 누워서 잘 수 없을 정도였다. 의식은 명료하고, 혈압 122/82 mmHg, 맥박 94회/분, 호흡 24회/분, 체온 36.8도 였으며, 경동맥 확장이 관찰되었다. 심잡음은 없고 양측 폐하부에서 수포음이 들렸다. 치료는?",
+ "stem_clean": "72세 남자가 호흡곤란으로 왔다. 2주 전부터 운동 중 숨찬 증상이 발생하였고, 어제부터 누워서 잘 수 없을 정도였다. 의식은 명료하고, 혈압 122/82 mmHg, 맥박 94회/분, 호흡 24회/분, 체온 36.8도였으며, 경동맥 확장이 관찰되었다. 심잡음은 없고 양측 폐하부에서 수포음이 들렸다. 치료는?",
+ "options_raw": [
+  "adenosine",
+  "diltiazem",
+  "dopamine",
+  "furosemide",
+  "propranolol"
+ ],
+ "options_clean": [
+  "adenosine",
+  "diltiazem",
+  "dopamine",
+  "furosemide",
+  "propranolol"
+ ],
+ "rewrite": "ok"
+}

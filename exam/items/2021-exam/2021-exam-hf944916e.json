@@ -1,0 +1,29 @@
+{
+ "src_page": 22,
+ "qnum": null,
+ "stem": "60대 여자 피로주소로 내원. 특별한것없었고, 위내시경상 특이소견없었으며 lab상 hb 7점대? mcv 70대로감소 reticulo 4.8%. 다음으로 시행해야할검사는?",
+ "options": [
+  "대장내시경",
+  "복부ct"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-hf944916e",
+ "stem_clean": "60대 여자 피로주소로 내원. 특별한것없었고, 위내시경상 특이소견없었으며 lab상 hb 7점대? mcv 70대로감소 reticulo 4.8%. 다음으로 시행해야할검사는?",
+ "options_clean": [
+  "대장내시경",
+  "복부ct"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['reticulo'] extra=[]"
+}

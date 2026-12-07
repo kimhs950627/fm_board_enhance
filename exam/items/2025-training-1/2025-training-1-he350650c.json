@@ -1,0 +1,48 @@
+{
+ "src_page": 23,
+ "qnum": null,
+ "stem": "69세 남자가 최근 잦은 두통이 있다며 왔다. 두통은 머리 전체가 지끈지끈한 양상으로 통증 강도는 5/10정 정도이다. 구역, 구토나 발열 증상은 없고, 최근 체중 변화는 없다. 1년 전 전립샘암을 진단받고 방사선 치료 중으로 5년 전부터 이상지질혈증으로 atorvastatin/ezetimibe 10/10mg을 복용 중이다. 담배는 피운 적 없으며, 1년 전부터 가끔 마시던 술도 끊은 상태이다. 혈압 130/80 mmHg, 맥박 86회/분, 호흡 13회/분, 체온은 36.2°C이다. 뇌 자기공명영상 <사진1-3>이다. 진단은?",
+ "options": [
+  "meningioma",
+  "cavernous hemangioma",
+  "arachnoid cyst",
+  "craniopharyngioma",
+  "glioblastoma"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "뇌 MRI 축상면 사진",
+  "뇌 MRI 축면상(위) 및 시상면상(아래)"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-he350650c",
+ "images": [
+  "exam/images/2025-training-1/p0023-2.webp"
+ ],
+ "stem_raw": "69세 남자가 최근 잦은 두통이 있다며 왔다. 두통은 머리 전체가 지끈지끈한 양상으로 통증 강도는 5/10정 정도이다. 구역, 구토나 발열 증상은 없고, 최근 체중 변화는 없다. 1년 전 전립샘암을 진단받고 방사선 치료 중으로 5년 전부터 이상지질혈증으로 atorvastatin/ezetimibe 10/10mg을 복용 중이다. 담배는 피운 적 없으며, 1년 전부터 가끔 마시던 술도 끊은 상태이다. 혈압 130/80 mmHg, 맥박 86회/분, 호흡 13회/분, 체온은 36.2°C이다. 뇌 자기공명영상 <사진1-3>이다. 진단은?",
+ "stem_clean": "69세 남자가 최근 잦은 두통이 있다며 왔다. 두통은 머리 전체가 지끈지끈한 양상으로 통증 강도는 5/10 정도이다. 구역, 구토나 발열 증상은 없고, 최근 체중 변화는 없다. 1년 전 전립샘암을 진단받고 방사선 치료 중으로 5년 전부터 이상지질혈증으로 atorvastatin/ezetimibe 10/10mg을 복용 중이다. 담배는 피운 적 없으며, 1년 전부터 가끔 마시던 술도 끊은 상태이다. 혈압 130/80 mmHg, 맥박 86회/분, 호흡 13회/분, 체온은 36.2°C이다. 뇌 자기공명영상 <사진1-3>이다. 진단은?",
+ "options_raw": [
+  "meningioma",
+  "cavernous hemangioma",
+  "arachnoid cyst",
+  "craniopharyngioma",
+  "glioblastoma"
+ ],
+ "options_clean": [
+  "meningioma",
+  "cavernous hemangioma",
+  "arachnoid cyst",
+  "craniopharyngioma",
+  "glioblastoma"
+ ],
+ "rewrite": "ok"
+}

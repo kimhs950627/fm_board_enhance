@@ -1,0 +1,39 @@
+{
+ "src_page": 105,
+ "qnum": "84",
+ "stem": "68세 남자가 배가 아파서 왔다. 복통은 5시간 전 갑자기 시작되어 점점 심해지고 등 쪽으로 방사되며, 구역, 구토, 식욕부진과 혈변이 동반되었다. 1주일 전 복부 대동맥류 수술을 받았으며, 심방세동으로 약물 치료 중이다. 음주와 흡연은 하지 않는다. 혈압 110/60 mmHg, 맥박수는 분당 100회, 체온 37.8도 이다. 복부는 팽만되어 있고 장 음은 항진되어 있으며 복부 전체에 압통은 있으나 반발 압통은 없다. 혈액검사 결과는 아래와 같다. 추가 검사는?\nWBC 15,800/mm3, Hb 14.3 g/dL, Hct 43.0%, platelet 215,000/mm3, AST/ALT 112/80 U/L, amylase 520 U/L (참고치 20-96), LDH 475 U/L (참고치 115-221), CK 450 U/L (참고치 51-294)",
+ "options": [
+  "바륨 관장",
+  "대장 내시경",
+  "복부 초음파",
+  "Duplex 스캔",
+  "복부 컴퓨터단층촬영 혈관조영술"
+ ],
+ "answer": "5",
+ "answer_source": "해설",
+ "explanation": "[외과]\n1주일 전 복부 대동맥류 수술 과거력, 복통, 등으로 방사-> Abdominal aorta aneurysm rupture 재발\n복부 대동맥류 (Abdominal aortic aneurysm, AAA) : 나이 많은 남자, 신동맥 아래에서 호발\n증상: 대부분 무증상, 진찰에서 palpable, pulsatile, nontender mass, 종종 있으면 rupture 예고 (응급)\n진단: x-ray, USG (선별 검사, 추적관찰), CT with contrast, MRI\n=> 응급이므로 CT\n답: 5) 복부 컴퓨터단층촬영 혈관조영술",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-84",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2021-training/p0105-1.webp"
+ ],
+ "stem_clean": "68세 남자가 배가 아파서 왔다. 복통은 5시간 전 갑자기 시작되어 점점 심해지고 등 쪽으로 방사되며, 구역, 구토, 식욕부진과 혈변이 동반되었다. 1주일 전 복부 대동맥류 수술을 받았으며, 심방세동으로 약물 치료 중이다. 음주와 흡연은 하지 않는다. 혈압 110/60 mmHg, 맥박수는 분당 100회, 체온 37.8도 이다. 복부는 팽만되어 있고 장 음은 항진되어 있으며 복부 전체에 압통은 있으나 반발 압통은 없다. 혈액검사 결과는 아래와 같다. 추가 검사는?\nWBC 15,800/mm3, Hb 14.3 g/dL, Hct 43.0%, platelet 215,000/mm3, AST/ALT 112/80 U/L, amylase 520 U/L (참고치 20-96), LDH 475 U/L (참고치 115-221), CK 450 U/L (참고치 51-294)",
+ "options_clean": [
+  "바륨 관장",
+  "대장 내시경",
+  "복부 초음파",
+  "Duplex 스캔",
+  "복부 컴퓨터단층촬영 혈관조영술"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['112', '115', '14.3', '15800', '20'] extra=[]"
+}

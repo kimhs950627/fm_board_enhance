@@ -1,0 +1,44 @@
+{
+ "src_page": 30,
+ "qnum": "27",
+ "stem": "임신 32주 여자가 하루 전부터 심한 질 소양감 및 작열감, 회고 두꺼우며 냄새가 없는 질 분비물로 왔다. 임신 28주부터 임신당뇨병으로 조절 중이다. 회음부에 부종과 발적이 있고 질벽 전반에 치즈 양상의 회고 끈관한 분비물이 관찰된다. 치료는?",
+ "options": [
+  "Clindamycin 경구 투여",
+  "Fluconazole 경구 투여",
+  "Metronidazole 경구 투여",
+  "Clotrimazole 국소 도포",
+  "Hydrocortisone 국소 도포"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "[산부인과]\nVulvovaginal candidiasis : 임신부, DM - 흰색 'curd-like' - budding hyphae, spore - topical or oral 항진균제\n=> 임산부 Fluconazole 은 권고되지 않음\n임신 중에는 칸디다성 질염의 치료를 위해 플루코나졸(fluconazole)을 사용해서는 안되며, 산부인과 전문의와 상의하여 치료제를 선택하는 것이 좋습니다.\n- 국소 요법: 대표적인 방법으로 클로트리마졸(Clotrimazole) 500mg 질정 1회 용법이 있다.\n- 경구 요법: 플루코나졸(Fluconazole) 150mg 1회 용법이 있다.\n답: 4) Clotrimazole 국소 도포*",
+ "explanation_source": "[산부인과]",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-27",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2020-training/p0030-1.webp"
+ ],
+ "stem_raw": "임신 32주 여자가 하루 전부터 심한 질 소양감 및 작열감, 회고 두꺼우며 냄새가 없는 질 분비물로 왔다. 임신 28주부터 임신당뇨병으로 조절 중이다. 회음부에 부종과 발적이 있고 질벽 전반에 치즈 양상의 회고 끈관한 분비물이 관찰된다. 치료는?",
+ "stem_clean": "임신 32주 여자가 하루 전부터 심한 질 소양감 및 작열감, 회고 두꺼우며 냄새가 없는 질 분비물로 왔다. 임신 28주부터 임신당뇨병으로 조절 중이다. 회음부에 부종과 발적이 있고 질벽 전반에 치즈 양상의 회고 끈관한 분비물이 관찰된다. 치료는?",
+ "options_raw": [
+  "Clindamycin 경구 투여",
+  "Fluconazole 경구 투여",
+  "Metronidazole 경구 투여",
+  "Clotrimazole 국소 도포",
+  "Hydrocortisone 국소 도포"
+ ],
+ "options_clean": [
+  "Clindamycin 경구 투여",
+  "Fluconazole 경구 투여",
+  "Metronidazole 경구 투여",
+  "Clotrimazole 국소 도포",
+  "Hydrocortisone 국소 도포"
+ ],
+ "rewrite": "ok"
+}

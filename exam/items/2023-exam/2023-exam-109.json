@@ -1,0 +1,30 @@
+{
+ "src_page": 18,
+ "qnum": "109",
+ "stem": "23세 여자가 양 무릎 통증을 주소로 내원하였다. 쪼그리고 오래 앉았다 일어나면 통증이 있고 계단을 오를 때 통증이 있었다. 손상 및 외상은 없었고 관절운동범위도 정상이었다. 치료는? [2020 전문의 시험 문제 동일]",
+ "options": [],
+ "answer": "대퇴근육 강화운동",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "<< 무릎 Q각 보이는 x-ray >>"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-109",
+ "answer_raw": "대퇴근육 강화운동",
+ "stem_clean": "23세 여자가 양 무릎 통증을 주소로 내원하였다. 쪼그리고 오래 앉았다 일어나면 통증이 있고 계단을 오를 때 통증이 있었다. 손상 및 외상은 없었고 관절운동범위도 정상이었다. 치료는? [2020 전문의 시험 문제 동일]",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['2020'] extra=[]",
+ "images": [
+  "exam/images/2023-exam/p0018-page.webp",
+  "exam/images/2023-exam-sol/p0041-page.webp"
+ ]
+}

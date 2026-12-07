@@ -1,0 +1,35 @@
+{
+ "src_page": 65,
+ "qnum": "67",
+ "stem": "3세 남아 3일전부터 시작된 경경거리는 기침 진단은?",
+ "options": [
+  "급성후두개염",
+  "편도염",
+  "후두기관기관지염"
+ ],
+ "answer": "후두기관기관지염",
+ "answer_source": "작성자 메모",
+ "explanation": "Croup=lar yngotracheobronchitis",
+ "explanation_source": "작성자 메모",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-67",
+ "answer_raw": "후두기관기관지염",
+ "stem_raw": "3세 남아 3일전부터 시작된 경경거리는 기침 진단은?",
+ "stem_clean": "3세 남아에서 3일 전부터 시작된 개짖는 기침의 진단은?",
+ "options_raw": [
+  "급성후두개염",
+  "편도염",
+  "후두기관기관지염"
+ ],
+ "options_clean": [
+  "급성후두개염",
+  "편도염",
+  "후두기관기관지염"
+ ],
+ "rewrite": "ok"
+}

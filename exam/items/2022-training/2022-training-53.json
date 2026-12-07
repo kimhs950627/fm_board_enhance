@@ -1,0 +1,41 @@
+{
+ "src_page": 62,
+ "qnum": "53",
+ "stem": "40세 남자가 건강검진에서 혈압이 158/102 mmHg 로 측정되어 왔다. 현재 통풍과 기관지 천식으로 약물 치료 중이다. 반복 측정한 평균 혈압은 158/106 mmHg, 당화혈색소 7.1%, 미세단백뇨 50 mg/g 이다. 적절한 혈압강하제는?",
+ "options": [
+  "amlodipine",
+  "bisoprolol",
+  "doxazosin",
+  "hydrochlorothiazide",
+  "losartan"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "고혈압\n- 가정 135/85, 24시간 주간 135/85, 야간 120/70, 24시간 평균 130/80\n- 2회 측정했을 때 둘다 나와야\ncf. 일차성 알도스테론증 : 저K, 고혈압 - aldosterone renin ratio -> 확진 iv saline loading test\ncf. 갈색세포종 : 두통, 고혈압 - urine metanephrine test\n- tx. : 'ABCD' - ACEi/ARB, BB, CCB, diuretics\n*약제 선택\n(1) 관상동맥, 빈맥, AD - BB\n(2) 말초혈관, 80세 이상 노인, 뇌졸중 - CCB\n(3) 나머지 ACEi/ARB 우선\ncf. 보통 병용 : ACEi+CCB\n** 금기 : ACEi - 임신, 혈관부종 / BB - 천식, 심한 서맥 / CCB - 서맥 / Diuretics - 통풍, 저칼륨혈증",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-53",
+ "answer_raw": "5",
+ "stem_raw": "40세 남자가 건강검진에서 혈압이 158/102 mmHg 로 측정되어 왔다. 현재 통풍과 기관지 천식으로 약물 치료 중이다. 반복 측정한 평균 혈압은 158/106 mmHg, 당화혈색소 7.1%, 미세단백뇨 50 mg/g 이다. 적절한 혈압강하제는?",
+ "stem_clean": "40세 남자가 건강검진에서 혈압이 158/102 mmHg로 측정되어 왔다. 현재 통풍과 기관지 천식으로 약물 치료 중이다. 반복 측정한 평균 혈압은 158/106 mmHg, 당화혈색소 7.1%, 미세단백뇨 50 mg/g이다. 적절한 혈압강하제는?",
+ "options_raw": [
+  "amlodipine",
+  "bisoprolol",
+  "doxazosin",
+  "hydrochlorothiazide",
+  "losartan"
+ ],
+ "options_clean": [
+  "amlodipine",
+  "bisoprolol",
+  "doxazosin",
+  "hydrochlorothiazide",
+  "losartan"
+ ],
+ "rewrite": "ok"
+}

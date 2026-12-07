@@ -1,0 +1,34 @@
+{
+ "src_page": 40,
+ "qnum": "33",
+ "stem": "61세 남자가 건강검진에서 이상 소견이 있다며 왔다. 특별한 증상은 없다. 갑상선저하로 레보티록신 50 ug 매일 복용 중이다. 혈압 116/74 mmHg, 맥박 76회/분 호흡 18회/분, 체온 36.8도 이다. 혈액검사 결과는 다음과 같다. 다음 조치는?\n총콜레스테롤 250 mg/dL, 중성지방 450 mg/dL, 고밀도지단백 콜레스테롤 61 mg/dL, 저밀도지단백 콜레스테롤 195 mg/dL\n총 T3 88 ng/dL (참고치 77-135), 유리 T4 0.98 ng/dL (참고치 0.7-1.24), 갑상선자극호르몬 1.40 uIU/mL (참고치 0.34-4.25)",
+ "options": [
+  "ezetimibe 추가",
+  "fenoﬁbrate 추가",
+  "rosuvastatin 추가",
+  "levothyroxine 25 ug로 감량",
+  "levothyroxine 75 ug로 증량"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "[내분비내과]\n갑상선기능저하 Hypothyroidism\n- sx. : 피로, 호흡곤란, 변비, non-pitting edema\n- dx. : TFT (선별 검사로는 TSH 좋음) - TRH 자극 검사\n*TRH 자극 검사 : TSH 반응 없음 (뇌하수체 병변), 부분적, 지연 (뇌하수체 결핍 또는 시상하부 병변)\n- tx. : Levothyroxine - 60세 이상 50ug 시작, CVD 없고 60세 미만 1.6ug/kg/day, CVD 예상 환자 25-50ug 시작, 4-6주 증량\ncf. 복용 잊었다면 한꺼번에 먹지 말것! 주의\n- f/u : TSH (기준 아래쪽) - 12.5ug or 25ug 단위로 조절\n이상지질혈증 Dyslipidemia\n- LDL = total choles - (TG/5 + HDL)\n- 고중성지방 - 500 넘을 경우 : 초저지방식이, hbrate, omega3 (췌장염 예방)\n- tx. : statin, hbrate, ezetimibe\nstatin s/e : 간수치 증가 - 3배 이상 증가시 변경, 나중에 다시 원래대로\n**3배 이상 증가한 것이 아니면 그냥 약제 유지\ncf. CHD equivalent : DM, 경동맥질환, 말초동맥질환, 복부대동맥류, 2개 위험인자+20%\ncf. 주요 위험인자 : 흡연, 고혈압, HDL 낮, CHD 조기, 남45 여55\n*심혈관 있는 DM 환자 : LDL < 70 / 그냥 DM : LDL < 100\n=> TSH 는 괜찮아서 thyroid 는 observation, LDL 195로 약제 start, statin",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-33",
+ "answer_raw": "3",
+ "stem_clean": "61세 남자가 건강검진에서 이상 소견이 있다며 왔다. 특별한 증상은 없다. 갑상선저하로 레보티록신 50 ug 매일 복용 중이다. 혈압 116/74 mmHg, 맥박 76회/분 호흡 18회/분, 체온 36.8도 이다. 혈액검사 결과는 다음과 같다. 다음 조치는?\n총콜레스테롤 250 mg/dL, 중성지방 450 mg/dL, 고밀도지단백 콜레스테롤 61 mg/dL, 저밀도지단백 콜레스테롤 195 mg/dL\n총 T3 88 ng/dL (참고치 77-135), 유리 T4 0.98 ng/dL (참고치 0.7-1.24), 갑상선자극호르몬 1.40 uIU/mL (참고치 0.34-4.25)",
+ "options_clean": [
+  "ezetimibe 추가",
+  "fenoﬁbrate 추가",
+  "rosuvastatin 추가",
+  "levothyroxine 25 ug로 감량",
+  "levothyroxine 75 ug로 증량"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.34', '0.7', '0.98', '1.24', '1.40'] extra=['fenofibrate']"
+}

@@ -1,0 +1,37 @@
+{
+ "src_page": 44,
+ "qnum": "35",
+ "stem": "44세 여자가 발치와 임플란트 시술을 받을 예정이다. 2년 전 감염성 심내막염으로 치료 받은 적이 있어 예방을 위해 찾아왔다. 과거 penicillin 으로 인한 두드러기로 고생한 적이 있다. 예방적 항생제는?",
+ "options": [
+  "필요 없음",
+  "ampicillin",
+  "amoxicillin",
+  "cephalexin",
+  "clindamycin"
+ ],
+ "answer": "5",
+ "answer_source": "해설",
+ "explanation": "[감염내과]\n감염 심내막염 (Infective endocarditis) : Streptococcus, S. aureus, 수술 후 12개월 이내는 S. epidermidis m/c - IV user 는 S. aureus 가 가장 많다\n증상: Fever (m/c), chill, sweat, Cardiac murmur, arterial embolism, splenomegaly\n검사 소견: Anemia, leukocytosis, microscopic hematuria\n진단: 혈액 배양+ 심초음파 cf. high risk 이면 TEE, low risk 이면 TTE\n치료: 경험적 항생제 Vancomycin + Gentamycin, 수술적 치료 (부본적으로 트리진 인공판막, 항생제 치료해도 계속 bacteremia 일 경우)\n* 예방: 인공판막, 이전 감염성 심내막염 병력, 교정되지 않은 청색증 심질환, 교정된 선천성 심질환 수술 후 6주 이내 - 치과 치료\n* 예방적 항생제: Amoxicillin 2g PO, Ampicillin IM or IV\n페니실린 알러지 있는 경우: Clarithromycin or azithromycin, Cephalexin, Clindamycin\n답: 4) cephalexin -> 5) clindamycin [2023/01/29 변경]",
+ "explanation_source": "감염내과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-35",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2021-training/p0044-1.webp"
+ ],
+ "stem_clean": "44세 여자가 발치와 임플란트 시술을 받을 예정이다. 2년 전 감염성 심내막염으로 치료 받은 적이 있어 예방을 위해 찾아왔다. 과거 penicillin 으로 인한 두드러기로 고생한 적이 있다. 예방적 항생제는?",
+ "options_clean": [
+  "필요 없음",
+  "ampicillin",
+  "amoxicillin",
+  "cephalexin",
+  "clindamycin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['penicillin'] extra=[]"
+}

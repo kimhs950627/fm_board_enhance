@@ -1,0 +1,9 @@
+{
+ "id": "2020-exam-15",
+ "division": "심혈관",
+ "topic": "심혈관계 증상 - 부종 (Edema)",
+ "subtopic": "심혈관계 증상 - 부종 (Edema)",
+ "confidence": 0.6,
+ "reason": "다리 부종의 감별(심부전, 정맥부전 등)",
+ "reclassified": true
+}

@@ -1,0 +1,33 @@
+{
+ "src_page": 6,
+ "qnum": "80",
+ "stem": "50세 여자 상복부 통증과 혈변을 주소로 내원하여 시행한 위내시경에서 활동성 위궤양이 관찰되었다. 환자는 관절염으로 NSAIDS를 복용중이며 지속적으로 복용해야한다면 무엇을 추가로 복용해야 하는가?",
+ "options": [
+  "bismuth",
+  "Famotidne",
+  "misoprostol",
+  "Lansoprazole",
+  "Aluminum hydroxide"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-80",
+ "stem_clean": "50세 여자 상복부 통증과 혈변을 주소로 내원하여 시행한 위내시경에서 활동성 위궤양이 관찰되었다. 환자는 관절염으로 NSAIDS를 복용중이며 지속적으로 복용해야한다면 무엇을 추가로 복용해야 하는가?",
+ "options_clean": [
+  "bismuth",
+  "Famotidne",
+  "misoprostol",
+  "Lansoprazole",
+  "Aluminum hydroxide"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['famotidne'] extra=['famotidine']"
+}

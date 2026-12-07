@@ -1,0 +1,25 @@
+{
+ "src_page": 4,
+ "qnum": "91",
+ "stem": "콘택트 렌즈끼고 자고나서 농성변화",
+ "options": [],
+ "answer": "항생제 점안",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-91",
+ "answer_raw": "항생제 점안",
+ "stem_raw": "콘택트 렌즈끼고 자고나서 농성변화",
+ "stem_clean": "콘택트렌즈를 착용한 채로 잠든 후 농성 분비물이 발생하였다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

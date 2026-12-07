@@ -1,0 +1,24 @@
+{
+ "src_page": 46,
+ "qnum": "99",
+ "stem": "과민성 방광 치료는 ? fesoterodine? 암튼 그 계열 약물 나왔어요",
+ "options": [],
+ "answer": "fesoterodine",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-99",
+ "answer_raw": "fesoterodine",
+ "stem_clean": "과민성 방광 치료는 ? fesoterodine? 암튼 그 계열 약물 나왔어요",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['fesoterodine'] extra=[]"
+}

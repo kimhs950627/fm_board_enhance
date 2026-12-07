@@ -1,0 +1,25 @@
+{
+ "src_page": 2,
+ "qnum": "45",
+ "stem": "10개월 남아 잠복고환",
+ "options": [],
+ "answer": "바로수술",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-45",
+ "answer_raw": "바로수술",
+ "stem_raw": "10개월 남아 잠복고환",
+ "stem_clean": "10개월 남아의 잠복고환",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

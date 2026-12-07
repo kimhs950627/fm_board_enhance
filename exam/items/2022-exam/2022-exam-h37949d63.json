@@ -1,0 +1,25 @@
+{
+ "src_page": 48,
+ "qnum": null,
+ "stem": "# (족보) 갑자기 발생한 두통, 어제 무거운 물건 들다가 의식 소실 있었고? 이후 목 강직 있고 두통 있다. 혈압 160/90 발열 없음",
+ "options": [],
+ "answer": "뇌동맥류 파열",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h37949d63",
+ "answer_raw": "뇌동맥류 파열",
+ "stem_raw": "# (족보) 갑자기 발생한 두통, 어제 무거운 물건 들다가 의식 소실 있었고? 이후 목 강직 있고 두통 있다. 혈압 160/90 발열 없음",
+ "stem_clean": "갑자기 발생한 두통이 있고, 어제 무거운 물건을 들다가 의식 소실이 있었으며, 이후 목 강직과 두통이 있다. 혈압 160/90, 발열 없음",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

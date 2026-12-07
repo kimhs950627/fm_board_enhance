@@ -1,0 +1,30 @@
+{
+ "src_page": 49,
+ "qnum": null,
+ "stem": "땅바닥에 손 짚은 뒤 2주간 부목고정한뒤 통증 지속, x ray에서 주상골골절 보임",
+ "options": [],
+ "answer": "골이식, 내고정",
+ "answer_source": "복기",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "x ray 주상골골절"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h0d85802b",
+ "answer_raw": "골이식, 내고정",
+ "stem_raw": "땅바닥에 손 짚은 뒤 2주간 부목고정한뒤 통증 지속, x ray에서 주상골골절 보임",
+ "stem_clean": "바닥에 손을 짚은 뒤 2주간 부목 고정 후에도 통증이 지속되어, X-ray에서 주상골 골절이 보였다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam/p0049-page.webp"
+ ]
+}

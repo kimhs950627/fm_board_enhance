@@ -1,0 +1,25 @@
+{
+ "src_page": 89,
+ "qnum": null,
+ "stem": "DKA 환자 처음 치료 문제",
+ "options": [],
+ "answer": "NS",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-hcaaa3c0e",
+ "answer_raw": "NS",
+ "stem_raw": "DKA 환자 처음 치료 문제",
+ "stem_clean": "당뇨병성 케톤산증(DKA) 환자의 초기 치료에 대한 문제",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

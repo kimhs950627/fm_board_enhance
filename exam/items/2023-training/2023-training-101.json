@@ -1,0 +1,34 @@
+{
+ "src_page": 89,
+ "qnum": "101",
+ "stem": "70세 여자가 소변에 거품이 있다고 왔다. 30년 전부터 당뇨병으로 약물치료 중이다. 혈압 160/98 mmHg, 맥박 98회/분, 호흡 14회/분, 체온 36.7℃이다. 혈액검사 결과는 다음과 같다. 치료제는? 혈액: 혈색소 13.2 g/dL, 백혈구 6,400/mm3, 혈소판 410,000/mm3, 혈액요소질소/크레아티닌 17/1.2 mg/dL, Na+/K+/Cl-138/3.7/101 mEq/L, 칼슘/인 9.5/3.5 mg/dL 소변: 알부민/크레아티닌 비 258 mg/g",
+ "options": [
+  "diuretics",
+  "beta blocker",
+  "alpha blocker",
+  "calcium channel blocker",
+  "angiotensin converting enzyme inhibitor"
+ ],
+ "answer": "㉲",
+ "answer_source": "해설 By KMC",
+ "explanation": "마) ACEi\n단백뇨(소변에거품)가 있네요 만성 신질환에서 흔합니다. 장기간 DM이 있었고 알부민/크레아티닌 비 258 은 단백뇨로 평가 가능하겠습니다. (물론 스트릭트한 기준은 300이상) 신손상 초기단계라 볼 수 있고 신장보호를 위해서 RAS를 억제하는 ACEi가 가장 옳은 답이겠습니다.\n[오답선지 해설] ㉮ Diuretics: 이뇨제는 부종이나 혈압 조절에 도움이 될 수 있지만, 단백뇨가 있는 환자에게 1차로 선택하지 않습니다. ㉯ Beta blocker: 베타 차단제는 1차 치료로 선택하지 않습니다. 신장 보호 효과가 부족합니다. ㉰ Alpha blocker: 알파 차단제 또한 1차 치료로 선택하지 않습니다. ㉱ Calcium channel blocker: 칼슘 채널 차단제 또한 1차 치료로 선택하지 않습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-101",
+ "answer_raw": "㉲",
+ "stem_clean": "70세 여자가 소변에 거품이 있다고 왔다. 30년 전부터 당뇨병으로 약물치료 중이다. 혈압 160/98 mmHg, 맥박 98회/분, 호흡 14회/분, 체온 36.7℃이다. 혈액검사 결과는 다음과 같다. 치료제는? 혈액: 혈색소 13.2 g/dL, 백혈구 6,400/mm3, 혈소판 410,000/mm3, 혈액요소질소/크레아티닌 17/1.2 mg/dL, Na+/K+/Cl-138/3.7/101 mEq/L, 칼슘/인 9.5/3.5 mg/dL 소변: 알부민/크레아티닌 비 258 mg/g",
+ "options_clean": [
+  "diuretics",
+  "beta blocker",
+  "alpha blocker",
+  "calcium channel blocker",
+  "angiotensin converting enzyme inhibitor"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['cl-138'] extra=['138']"
+}

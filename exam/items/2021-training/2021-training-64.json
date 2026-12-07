@@ -1,0 +1,41 @@
+{
+ "src_page": 79,
+ "qnum": "64",
+ "stem": "45세 여자가 자궁경부암 검진 결과 저등급편평상피내병변 (LSIL) 으로 나왔다. 조치는?",
+ "options": [
+  "자궁절제술",
+  "질확대경검사",
+  "자궁경부 생검",
+  "냉동 원뿔절제술",
+  "인유두종바이러스 검사"
+ ],
+ "answer": "2",
+ "answer_source": "해설",
+ "explanation": "PAP SMEAR 검사 : LSIL -> Colposcopy, biopsy\ncf. FM Board review 에서는 대부분 질확대경검사인 합니다",
+ "explanation_source": "산부인과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-64",
+ "answer_raw": "2) 질확대경검사 or 3) 자궁경부 생검",
+ "stem_raw": "45세 여자가 자궁경부암 검진 결과 저등급편평상피내병변 (LSIL) 으로 나왔다. 조치는?",
+ "stem_clean": "45세 여자가 자궁경부암 검진 결과 저등급편평상피내병변(LSIL)으로 나왔다. 조치는?",
+ "options_raw": [
+  "자궁절제술",
+  "질확대경검사",
+  "자궁경부 생검",
+  "냉동 원뿔절제술",
+  "인유두종바이러스 검사"
+ ],
+ "options_clean": [
+  "자궁절제술",
+  "질확대경검사",
+  "자궁경부 생검",
+  "냉동 원뿔절제술",
+  "인유두종바이러스 검사"
+ ],
+ "rewrite": "ok"
+}

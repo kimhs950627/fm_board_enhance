@@ -1,0 +1,45 @@
+{
+ "src_page": 11,
+ "qnum": null,
+ "stem": "60세 여자가 10일 전부터 피부가 가렵다며 왔다. 3개월 전부터 얼굴이 노랗다는 말을 들었으나 대수롭지 않게 여겼다. 키 154 cm, 몸무게 45 kg이다. 혈압 130/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 36.5℃이다. 공막과 피부에 황달이 있다. 혈액검사 결과는 다음과 같다. 복부 컴퓨터단층촬영 <사진>이다. 조치는? Hb 12.1 g/dL, WBC 7,000/mm³, platelet 520,000/mm³, BUN/Cr 22/1.1 mg/dL, eGFR 88 mL/min/1.73 m², AST/ALT 340/250 U/L, total/direct bilirubin 24.0/15.0 mg/dL, CA19-9 200 U/mL",
+ "options": [
+  "경과관찰",
+  "항생제 경구 투여",
+  "내시경초음파",
+  "경피경간담즙배액",
+  "내시경배액도입술"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "복부 컴퓨터단층촬영 사진"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-h74bdcaee",
+ "images": [
+  "exam/images/2025-training-1-ans/p0011-1.webp"
+ ],
+ "stem_raw": "60세 여자가 10일 전부터 피부가 가렵다며 왔다. 3개월 전부터 얼굴이 노랗다는 말을 들었으나 대수롭지 않게 여겼다. 키 154 cm, 몸무게 45 kg이다. 혈압 130/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 36.5℃이다. 공막과 피부에 황달이 있다. 혈액검사 결과는 다음과 같다. 복부 컴퓨터단층촬영 <사진>이다. 조치는? Hb 12.1 g/dL, WBC 7,000/mm³, platelet 520,000/mm³, BUN/Cr 22/1.1 mg/dL, eGFR 88 mL/min/1.73 m², AST/ALT 340/250 U/L, total/direct bilirubin 24.0/15.0 mg/dL, CA19-9 200 U/mL",
+ "stem_clean": "60세 여자가 10일 전부터 피부가 가렵다며 내원하였다. 3개월 전부터 얼굴이 노랗다는 말을 들었으나 대수롭지 않게 여겼다. 키 154 cm, 몸무게 45 kg이다. 혈압 130/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 36.5℃이다. 공막과 피부에 황달이 있다. 혈액검사 결과는 다음과 같다. 복부 컴퓨터단층촬영 <사진>이다. 조치는? Hb 12.1 g/dL, WBC 7,000/mm³, platelet 520,000/mm³, BUN/Cr 22/1.1 mg/dL, eGFR 88 mL/min/1.73 m², AST/ALT 340/250 U/L, total/direct bilirubin 24.0/15.0 mg/dL, CA19-9 200 U/mL",
+ "options_raw": [
+  "경과관찰",
+  "항생제 경구 투여",
+  "내시경초음파",
+  "경피경간담즙배액",
+  "내시경배액도입술"
+ ],
+ "options_clean": [
+  "경과관찰",
+  "항생제 경구 투여",
+  "내시경초음파",
+  "경피경간담즙배액",
+  "내시경배액도입술"
+ ],
+ "rewrite": "ok"
+}

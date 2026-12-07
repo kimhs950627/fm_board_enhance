@@ -1,0 +1,46 @@
+{
+ "src_page": 2,
+ "qnum": "02",
+ "stem": "73세 남자가 3개월 전부터 지속된 기침으로 왔다. 경미한 호흡곤란, 기침과 가래가 있고 가끔 가래에 피가 섞여 나왔다고 한다. 평소 앓고 있는 질환은 없다. 흉부 X-선과 컴퓨터단층촬영 <사진>이다. 진단은?",
+ "options": [
+  "폐렴",
+  "폐암",
+  "폐결핵",
+  "폐농양",
+  "규폐증"
+ ],
+ "answer": "2",
+ "answer_source": "정답",
+ "explanation": "[호흡기내과]\n★ 만성 기침 감별: (1) 흡연자인 경우 COPD, 폐암\n(2) 비흡연자인 경우 ACEi, Asthma, PND, NAEB (Non-asthmatic eosinophilic bronchitis), GERD\n가슴막 삼출액 (Pleural effusion) ddx.: 악성 흉수, 결핵, 류마티스성 흉수, SLE, 폐기종, 식도파열\n폐렴 (Pneumonia): 발열, 오한, 기침, 가래 (mucoid or purulent or blood-tinged), 호흡곤란, 소화기, 두통 등\n청진 crackle, 호흡수 증가, 혈압감소/의식 변화\n원인 - typical (S. pneumoniae), atypical (mycoplasma, legionella, chlamydia, virus, P. jiroveci)\n진단 - CXR (Lobar, Klebsiella, Broncho, Interstitial), 혈액 배양\n치료 - 항생제 - typical (amoxicillin, levofloxacin 등), atypical (Macrolide - erythromycin, clarithromycin, azithromycin)\n결핵 (Tuberculosis) : M. tuberculosis, 열이나 감염된 사람과 밀폐된 공간에 있었는가, 면역력 약한 아린이\n증상 - Fever, night sweat, weight loss, anorexia, general malaise, weakness, Cough, Sputum (초기 nonproductive -> 나중에 purulent sputum, blood streaking)\n진단 - CXR (upper lobe 의 infiltrate, cavity (air-fluid level)), AFB, Sputum culture & PCR (확진), Tuberculin test (screening)\n치료 - \"2HERZ + 4HER\" 2개월 INH, RFP, PZA, EMB -> 4개월 INH, RFP, EMB\n=> 결핵, 농양, 규폐증 r/o. 만성 기침 및 CT 소견에서 폐암?\n답 2) 폐암*** [확실하지 않습니다]",
+ "explanation_source": "호흡기내과",
+ "images_hint": [
+  "흉부 X-선 및 컴퓨터단층촬영 사진"
+ ],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-02",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2021-training/p0002-page.webp"
+ ],
+ "stem_raw": "73세 남자가 3개월 전부터 지속된 기침으로 왔다. 경미한 호흡곤란, 기침과 가래가 있고 가끔 가래에 피가 섞여 나왔다고 한다. 평소 앓고 있는 질환은 없다. 흉부 X-선과 컴퓨터단층촬영 <사진>이다. 진단은?",
+ "stem_clean": "73세 남자가 3개월 전부터 지속된 기침으로 왔다. 경미한 호흡곤란, 기침과 가래가 있고 가끔 가래에 피가 섞여 나왔다고 한다. 평소 앓고 있는 질환은 없다. 흉부 X-선과 컴퓨터단층촬영 소견은 <사진>과 같다. 진단은?",
+ "options_raw": [
+  "폐렴",
+  "폐암",
+  "폐결핵",
+  "폐농양",
+  "규폐증"
+ ],
+ "options_clean": [
+  "폐렴",
+  "폐암",
+  "폐결핵",
+  "폐농양",
+  "규폐증"
+ ],
+ "rewrite": "ok"
+}

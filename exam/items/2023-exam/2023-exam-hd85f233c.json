@@ -1,0 +1,25 @@
+{
+ "src_page": 50,
+ "qnum": null,
+ "stem": "복부에서 박동성 종괴, CT상 복부대동막 박리",
+ "options": [],
+ "answer": "복부대동막 박리",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-hd85f233c",
+ "answer_raw": "복부대동막 박리",
+ "stem_raw": "복부에서 박동성 종괴, CT상 복부대동막 박리",
+ "stem_clean": "복부에서 박동성 종괴가 촉지되고, CT상 복부대동맥 박리가 확인된 환자에서 가장 적절한 처치는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

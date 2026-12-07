@@ -1,0 +1,27 @@
+{
+ "src_page": 8,
+ "qnum": "106",
+ "stem": "30세 여자, 얼굴과 목에 붉은 병변. 구진, 결절, 면포. 임신 준비중. 치료는?",
+ "options": [],
+ "answer": "benzyl peroxide",
+ "answer_source": "원문",
+ "explanation": "보기에 기출인 erythromycin clindamycin 없었음",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "answer_uncertain",
+  "no_options",
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-106",
+ "answer_raw": "benzyl peroxide",
+ "stem_raw": "30세 여자, 얼굴과 목에 붉은 병변. 구진, 결절, 면포. 임신 준비중. 치료는?",
+ "stem_clean": "30세 여자 환자가 얼굴과 목의 붉은 병변을 주소로 내원하였다. 구진, 결절, 면포가 관찰된다. 임신을 준비 중이다. 치료는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

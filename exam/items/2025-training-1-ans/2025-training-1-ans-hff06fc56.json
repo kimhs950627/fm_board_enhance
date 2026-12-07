@@ -1,0 +1,45 @@
+{
+ "src_page": 73,
+ "qnum": null,
+ "stem": "80세 여자가 2일 전부터 시작된 왼쪽 옆구리 통증으로 왔다. 5년 전부터 치매로 약물 치료 중이다. 혈압 130/70 mmHg, 맥박 80회/분, 호흡 16회/분, 체온은 36.7°C이다. 왼쪽 옆구리 피부 <사진>이다. 치료제는?",
+ "options": [
+  "aspirin",
+  "cefaclor",
+  "valacyclovir",
+  "fluconazole",
+  "prednisone"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "왼쪽 옆구리 피부에 붉은 물집과 발진이 무리 지어 발생한 모습"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-hff06fc56",
+ "images": [
+  "exam/images/2025-training-1-ans/p0073-page.webp"
+ ],
+ "stem_raw": "80세 여자가 2일 전부터 시작된 왼쪽 옆구리 통증으로 왔다. 5년 전부터 치매로 약물 치료 중이다. 혈압 130/70 mmHg, 맥박 80회/분, 호흡 16회/분, 체온은 36.7°C이다. 왼쪽 옆구리 피부 <사진>이다. 치료제는?",
+ "stem_clean": "80세 여자가 2일 전부터 시작된 왼쪽 옆구리 통증으로 왔다. 5년 전부터 치매로 약물 치료 중이다. 혈압 130/70 mmHg, 맥박 80회/분, 호흡 16회/분, 체온은 36.7°C이다. 왼쪽 옆구리 피부는 <사진>과 같다. 치료제는?",
+ "options_raw": [
+  "aspirin",
+  "cefaclor",
+  "valacyclovir",
+  "fluconazole",
+  "prednisone"
+ ],
+ "options_clean": [
+  "aspirin",
+  "cefaclor",
+  "valacyclovir",
+  "fluconazole",
+  "prednisone"
+ ],
+ "rewrite": "ok"
+}

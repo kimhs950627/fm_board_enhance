@@ -1,0 +1,34 @@
+{
+ "src_page": 113,
+ "qnum": "127",
+ "stem": "34세 남자가 갑자기 발생한 의식변화로 왔다. 3년 전 우측 교뇌출혈로 인해 좌측 상하지 운동능력저하가 있었다. 1주일 전부터 딸꾹질이 생겨 baclofen을 처방 받아 복용했지만 증상이 계속되어 어제 metoclopramide 10 mg 정맥 주사를 3차례 맞은 후 호전되었다. 혈압 72/40 mmHg, 맥박 130회/분, 호흡 28회/분, 체온 40.5℃이다. 양측 상하지 경직 소견이 보인다. 가슴 X선 검사는 정상이었고, 뇌 CT 검사에서는 과거 출혈 흔적이 보였다. 혈액검사 결과는 다음과 같다. 치료제는?\nHb 14.5 g/dL, WBC 13,000/mm3, platelet 365,000/mm3, BUN/Cr 65.0/3.43 mg/dL, AST/ALT 58/35 U/L, CK 895 IU/L (46-171)",
+ "options": [
+  "hypertonic saline",
+  "bromocriptine",
+  "mannitol",
+  "levofloxacin",
+  "dexamethasone"
+ ],
+ "answer": "나",
+ "answer_source": "가답안",
+ "explanation": "이런게 왜 FM문제인가 싶지만.... 맥쿨이벤트가 있어서 나온문제같긴합니다. 현재 환자는 고열(40.5℃), 저혈압(72/40 mmHg), 빈맥(맥박 130회/분), 양측 상하지 경직, 그리고 의식 변화를 보이고 있습니다. 최근에 메토클로프라미드(metoclopramide, 맥페란,맥쿨)를 정맥 주사로 투여받았는데 메토클로프라미드는 도파민수용체 길항제로 작용하는데 중추신경계에도 작용하여 도파민 D2수용체를 차단할수 있고 이때문에 도파민 억제와 관련된 부작용인 악성신경이완증후군(Neuroleptic Malignant Syndrome, NMS)을 발생시킬수 있습니다.... 악성신경이완증후군(Neuroleptic Malignant Syndrome, NMS)의 전형적인 증상은 다음과 같습니다: 1. 고열: 매우 높은 체온 2. 근육 강직: 양측 상하지 경직이 나타남 3. 자율신경계 불안정: 저혈압과 빈맥이 동반됨 4. 의식 변화: 혼란이나 의식 저하가 나타날 수 있음 5. 혈액검사 소견: 근육 손상으로 인해 CK가 상승하는 것이 흔합니다 NMS의 치료는 도파민 작용제인 브로모크립틴입니다. 브로모크립틴은 도파민 수용체를 자극하여 NMS의 증상을 완화할 수 있습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-127",
+ "answer_raw": "나",
+ "stem_clean": "34세 남자가 갑자기 발생한 의식변화로 왔다. 3년 전 우측 교뇌출혈로 인해 좌측 상하지 운동능력저하가 있었다. 1주일 전부터 딸꾹질이 생겨 baclofen을 처방 받아 복용했지만 증상이 계속되어 어제 metoclopramide 10 mg 정맥 주사를 3차례 맞은 후 호전되었다. 혈압 72/40 mmHg, 맥박 130회/분, 호흡 28회/분, 체온 40.5℃이다. 양측 상하지 경직 소견이 보인다. 가슴 X선 검사는 정상이었고, 뇌 CT 검사에서는 과거 출혈 흔적이 보였다. 혈액검사 결과는 다음과 같다. 치료제는?\nHb 14.5 g/dL, WBC 13,000/mm3, platelet 365,000/mm3, BUN/Cr 65.0/3.43 mg/dL, AST/ALT 58/35 U/L, CK 895 IU/L (46-171)",
+ "options_clean": [
+  "hypertonic saline",
+  "bromocriptine",
+  "mannitol",
+  "levofloxacin",
+  "dexamethasone"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['13000', '14.5', '171', '3.43', '35'] extra=[]"
+}

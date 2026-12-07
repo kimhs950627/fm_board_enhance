@@ -1,0 +1,32 @@
+{
+ "src_page": 41,
+ "qnum": null,
+ "stem": "달팽이 모양 그리는데 비뚤비뚤. 가만히 있으면 괜찮은데 무엇을 할려고하면 손이 떨린다. 가족력이 있음. 천식으로 치료중. essential tremor 치료는?",
+ "options": [
+  "propranolol",
+  "primodine"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "번호미상",
+  "번호추정",
+  "보기불완전"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h78ab2aac",
+ "stem_clean": "달팽이 모양 그리는데 비뚤비뚤. 가만히 있으면 괜찮은데 무엇을 할려고하면 손이 떨린다. 가족력이 있음. 천식으로 치료중. essential tremor 치료는?",
+ "options_clean": [
+  "propranolol",
+  "primodine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['primodine'] extra=['primidone']"
+}

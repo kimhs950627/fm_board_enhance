@@ -1,0 +1,37 @@
+{
+ "src_page": 10,
+ "qnum": "10",
+ "stem": "44세 여자가 검진에서 측정한 혈압이 높아서 왔다. 복용약은 없으며, 흡연은 하지 않았고, 음주는 주 2회, 회당 맥주 1병 정도를 마신다. 부친이 심근경색으로 돌아가셨다고 한다. 키 164.5 cm, 몸무게 74.7 kg (BMI 27.6 kg/m2), 혈압 158/82 mmHg, 맥박수 분당 84회이다. 흉부 X-선은 정상이고, 혈액검사는 다음과 같다. 진단은?\nHb 13.1 g/dL, Hct 40.1%, WBC 4,270/mm3, platelet 216,000/mm3\nglucose 88 mg/dL, BUN/Cr 13.3/0.54 mg/dL\nNa+/K+/Cl- 137/3.2/106 mEq/L, uric acid 3.9 mg/dL, Ca++/P 8.9/2.9 mg/dL,\nAST/ALT/GGT 22/17/60 U/L,\nTSH 1.29 uIU/mL (참고치 0.34-4.25)",
+ "options": [
+  "chronic kidney disease",
+  "Cushing syndrome",
+  "pheochromocytoma",
+  "primary aldosteronism",
+  "renovascular disease"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "★ 고혈압 감별 진단: 본태성, 백의, 신장 (CKD, renovascular), 내분비 (갑상선항진증 / 쿠싱, 알도스테론증, 갈색세포종)\n신동맥 협착 (renovascular) : 젊은 나이, 소변량 감소, 신동맥 잡음 - Plasma Renin Activity (PRA), Doppler 초음파\n치료 : ACEi\n쿠싱병 (Cushing disease) : 중심성 비만, 자색선조, 다모증, 무월경, 체중 증가, 명 질룸, 피로 - 혈중 cortisol, dexa suppression - 수술\n크롬세포친화종 (Pheochromocytoma) : 두통, 발한 증가, 빈맥 - 24시간 소변 메타네프린 검사, APCT - tx. a-blocker (phenoxybenzamine) 후 베타 차단제, 수술\n원발성 알도스테론증 (Primary aldosteronism) : 저칼륨혈증, 근력 약화, 경련, 피로, 젊은 나이 - Plasma Renin / Aldosterone activity - 수술, Spironolactone\n=> 고혈압, 저칼륨혈증 - 원발성 알도스테론증",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-10",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2021-training/p0010-1.webp"
+ ],
+ "stem_clean": "44세 여자가 검진에서 측정한 혈압이 높아서 왔다. 복용약은 없으며, 흡연은 하지 않았고, 음주는 주 2회, 회당 맥주 1병 정도를 마신다. 부친이 심근경색으로 돌아가셨다고 한다. 키 164.5 cm, 몸무게 74.7 kg (BMI 27.6 kg/m2), 혈압 158/82 mmHg, 맥박수 분당 84회이다. 흉부 X-선은 정상이고, 혈액검사는 다음과 같다. 진단은?\nHb 13.1 g/dL, Hct 40.1%, WBC 4,270/mm3, platelet 216,000/mm3\nglucose 88 mg/dL, BUN/Cr 13.3/0.54 mg/dL\nNa+/K+/Cl- 137/3.2/106 mEq/L, uric acid 3.9 mg/dL, Ca++/P 8.9/2.9 mg/dL,\nAST/ALT/GGT 22/17/60 U/L,\nTSH 1.29 uIU/mL (참고치 0.34-4.25)",
+ "options_clean": [
+  "chronic kidney disease",
+  "Cushing syndrome",
+  "pheochromocytoma",
+  "primary aldosteronism",
+  "renovascular disease"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.34', '0.54', '1.29', '106', '13.1'] extra=[]"
+}

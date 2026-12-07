@@ -1,0 +1,32 @@
+{
+ "src_page": 52,
+ "qnum": null,
+ "stem": "정신병동에 입원중인 환자가 수두증상으로 acylovir 투여중 상태악화?되어 x-ray 찍음 v/s, lab 은 안주어졌던 것 같고 x-ray 상 폐렴",
+ "options": [
+  "ceftriaxone + clarithromycin",
+  "cefotaxime + azothromycin",
+  "meropenem + levofloxacin"
+ ],
+ "answer": "meropenem + levofloxacin",
+ "answer_source": "작성자 추정",
+ "explanation": "저는 입원중에 발생한거라 이거 골랐는데 잘 모르겠어요ㅜ",
+ "explanation_source": "작성자 메모",
+ "images_hint": [],
+ "flags": [
+  "uncertain"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h236b4b31",
+ "answer_raw": "meropenem + levofloxacin",
+ "stem_clean": "정신병동에 입원중인 환자가 수두증상으로 acylovir 투여중 상태악화?되어 x-ray 찍음 v/s, lab 은 안주어졌던 것 같고 x-ray 상 폐렴",
+ "options_clean": [
+  "ceftriaxone + clarithromycin",
+  "cefotaxime + azothromycin",
+  "meropenem + levofloxacin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['acylovir', 'azothromycin', 'lab', 'x-ray'] extra=['acyclovir', 'azithromycin']"
+}

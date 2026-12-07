@@ -1,0 +1,25 @@
+{
+ "src_page": 47,
+ "qnum": null,
+ "stem": "10일전 혈뇨 C3감소 ASO(+)",
+ "options": [],
+ "answer": "PSGN",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-he2857ac6",
+ "answer_raw": "PSGN",
+ "stem_raw": "10일전 혈뇨 C3감소 ASO(+)",
+ "stem_clean": "10일 전 혈뇨, C3 감소, ASO(+)",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

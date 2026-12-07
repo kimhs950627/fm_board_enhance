@@ -1,0 +1,46 @@
+{
+ "src_page": 7,
+ "qnum": "100",
+ "stem": "요양원 거주 중 여성 기저귀 차고 생활. 진단은?",
+ "options": [
+  "impetigo",
+  "candida",
+  "dermatophytosis",
+  "tinea vesiclor",
+  "exfoliative dermatitis"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "사진 1엉덩이 중심에서 양측 절반 이상 발진",
+  "사진 2 KOH 사진. hyphae 없없음, 길쭉하고 동그란 게 같이 없고 동글동글한 것들만 많이 있었습니다"
+ ],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-100",
+ "stem_raw": "요양원 거주 중 여성 기저귀 차고 생활. 진단은?",
+ "stem_clean": "요양원에서 거주하며 기저귀를 착용하고 생활하는 여성의 진단은?",
+ "options_raw": [
+  "impetigo",
+  "candida",
+  "dermatophytosis",
+  "tinea vesiclor",
+  "exfoliative dermatitis"
+ ],
+ "options_clean": [
+  "impetigo",
+  "candida",
+  "dermatophytosis",
+  "tinea vesiclor",
+  "exfoliative dermatitis"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2020-exam/p0007-page.webp"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "src_page": 140,
+ "qnum": "85",
+ "stem": "77세 남자가 건선 무엇이라고 한다. 아래부터 가슴이 꺼지고 식사시 거의 통증이 있다. 고혈압으로 losartan 100 mg을 복용 중이다. 1주일 전 관절이 붓고 ibuprofen 200 mg을 하루 3회 복용하였다. 혈압 98/62 mmHg, 맥박 80회/분, 호흡 14회/분, 체온 36.6℃이다. 심전도 <사진>이다. 조치는?",
+ "options": [
+  "adenosine IV",
+  "verapamil IV",
+  "DC cardioversion",
+  "sodium bicarbonate IV",
+  "Calcium carbonate IV"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "12유도 심전도. I, II, III, aVR, aVL, aVF, V1~V6 파형이 그려져 있고, 하단에 Speed: 25 mm/s, Limb: 10.0 mm/mV, Chest: 10.0 mm/mV, 40~1: 10Hz, 50Hz, E9, 12L1, PH080A, F1 이 표시되어 있다."
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-85",
+ "images": [
+  "exam/images/2025-training-2/p0140-page.webp"
+ ],
+ "stem_raw": "77세 남자가 건선 무엇이라고 한다. 아래부터 가슴이 꺼지고 식사시 거의 통증이 있다. 고혈압으로 losartan 100 mg을 복용 중이다. 1주일 전 관절이 붓고 ibuprofen 200 mg을 하루 3회 복용하였다. 혈압 98/62 mmHg, 맥박 80회/분, 호흡 14회/분, 체온 36.6℃이다. 심전도 <사진>이다. 조치는?",
+ "stem_clean": "77세 남자가 건선 무엇이라고 한다. 아래부터 가슴이 꺼지고 식사 시 거의 통증이 있다. 고혈압으로 losartan 100 mg을 복용 중이다. 1주일 전 관절이 붓고 ibuprofen 200 mg을 하루 3회 복용하였다. 혈압 98/62 mmHg, 맥박 80회/분, 호흡 14회/분, 체온 36.6℃이다. 심전도 <사진>이다. 조치는?",
+ "options_raw": [
+  "adenosine IV",
+  "verapamil IV",
+  "DC cardioversion",
+  "sodium bicarbonate IV",
+  "Calcium carbonate IV"
+ ],
+ "options_clean": [
+  "adenosine IV",
+  "verapamil IV",
+  "DC cardioversion",
+  "sodium bicarbonate IV",
+  "Calcium carbonate IV"
+ ],
+ "rewrite": "ok"
+}

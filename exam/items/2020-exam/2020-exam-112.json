@@ -1,0 +1,40 @@
+{
+ "src_page": 8,
+ "qnum": "112",
+ "stem": "임신한 32세 여자, 코막힘, 콧물 증상, 천식으로 치료 받고 있었다. 가장 적절한 치료약은 ?",
+ "options": [
+  "경구",
+  "경구 tetracycline (?)",
+  "흡입 BB",
+  "흡입 베타메타손 스프레이",
+  "흡입 cromolyn sodium"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-112",
+ "stem_raw": "임신한 32세 여자, 코막힘, 콧물 증상, 천식으로 치료 받고 있었다. 가장 적절한 치료약은 ?",
+ "stem_clean": "임신한 32세 여자가 코막힘과 콧물 증상으로 천식 치료를 받고 있다. 가장 적절한 치료약은?",
+ "options_raw": [
+  "경구",
+  "경구 tetracycline (?)",
+  "흡입 BB",
+  "흡입 베타메타손 스프레이",
+  "흡입 cromolyn sodium"
+ ],
+ "options_clean": [
+  "경구",
+  "경구 tetracycline (?)",
+  "흡입 BB",
+  "흡입 베타메타손 스프레이",
+  "흡입 cromolyn sodium"
+ ],
+ "rewrite": "ok"
+}

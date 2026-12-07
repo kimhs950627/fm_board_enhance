@@ -1,0 +1,30 @@
+{
+ "src_page": 46,
+ "qnum": "85",
+ "stem": "같은 약 먹을 때마다 발진 올라옴 (사진 줌) 고정약진",
+ "options": [],
+ "answer": "고정약진",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "발진 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-85",
+ "answer_raw": "고정약진",
+ "stem_raw": "같은 약 먹을 때마다 발진 올라옴 (사진 줌) 고정약진",
+ "stem_clean": "같은 약을 먹을 때마다 발진이 올라옴 (사진 참조). 고정약진",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam-sol/p0086-page.webp"
+ ]
+}

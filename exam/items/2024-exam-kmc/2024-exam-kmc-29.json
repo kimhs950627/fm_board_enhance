@@ -1,0 +1,34 @@
+{
+ "src_page": 30,
+ "qnum": "29",
+ "stem": "이번에 당뇨 첫진단입니다.\nHba1c 7.4\nCr 2 eGFR 40\nAST/ALT 100-200대로 기억해요 (AST160/ALT180 이었던 듯)\nHbsAg/Ab (-/+) HBeAb+ IgG anti- HBc +",
+ "options": [
+  "linagliptin",
+  "metformin",
+  "glimepride?",
+  "pioglitazone",
+  "empagliflozin"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "논란이 좀 있던문제입니다만\n최근 미국가이드라인도 \"DPP-4 억제제를 추가하지 않도록 권고 & 메트포르민+'SGLT-2 억제제' 'GLP-1 제제' 강력 권고\"로 바뀌어 SGLT2i를 답으로 하겠습니다.\n\n1. linagliptin : DPP4i 입니다. 그중에서도 linagliptin의경우에는 신기능상관없이 (CKD5에서도 사용가능, 당뇨병진료지침 2023) 사용가능합니다. 다만 문제는 이환자가 ALT>UNLx4 라는 점이겠네요, nccn 찾아보니 ALT>UNLx2.5에서는 금기입니다.\n2. metformin : T2DM에서 표준치료이나 eGFR<45 미만이므로 새로 메트포민을 줄 수 없습니다. (당뇨병진료지침 2023)\n3. glimepride : SU, 체중증가 리스크 있고 신기능저하했을때 저혈당 리스크 있어서 패스\n4. pioglitazone : PTZ, 체중증가 리스크있고, 간기능환자에서 주의\n5. empagliflozin : CV 및 Renal 보호에 효과가 있습니다, eGFR<45 에서는 사용가능하나 혈당조절 리스크는 거의없고 CV보호효과를 위해사용합니다 (당뇨병진료지침 2023)\n\n이렇게 되는 상황이라 우선적으로 SGLT2i를 사용하면서 체중감소 해보는게 가장좋지 않을까 싶습니다\n(SGLT2i도 ALT감소효과가있음)\n\n당뇨병진료지침 2023 : SGLT2억제제의 신장보호효과는 당뇨병이 있는 환자에서뿐만 아니라 당뇨병이 없는 만성신장질환 환자에서 서도 증명되었다. 그러므로 만성신장질환이 있는 당뇨병환자에서는 만성신장질환 악화와 심혈관질환으로 인한 사망감소를 위해 당화혈색소 수치와 무관하게 SGLT2억제제를 사용하는 것이 명확한 이득이 있다고 판단된다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-29",
+ "answer_raw": "5",
+ "stem_clean": "이번에 당뇨 첫진단입니다.\nHba1c 7.4\nCr 2 eGFR 40\nAST/ALT 100-200대로 기억해요 (AST160/ALT180 이었던 듯)\nHbsAg/Ab (-/+) HBeAb+ IgG anti- HBc +",
+ "options_clean": [
+  "linagliptin",
+  "metformin",
+  "glimepride?",
+  "pioglitazone",
+  "empagliflozin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['alt180', 'anti', 'ast160', 'glimepride', 'hbc'] extra=['160', '180', 'anti-hbc', 'glimepiride']"
+}

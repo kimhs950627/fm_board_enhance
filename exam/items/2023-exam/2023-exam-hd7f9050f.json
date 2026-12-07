@@ -1,0 +1,25 @@
+{
+ "src_page": 51,
+ "qnum": null,
+ "stem": "손목에 ganglion 있는 여자 약간의 불편함과 튀어나온 덩이로 내원, 처치는?",
+ "options": [],
+ "answer": "수술",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-hd7f9050f",
+ "answer_raw": "수술",
+ "stem_raw": "손목에 ganglion 있는 여자 약간의 불편함과 튀어나온 덩이로 내원, 처치는?",
+ "stem_clean": "손목에 결절(ganglion)이 있는 여성이 경미한 불편감과 튀어나온 덩이를 주소로 내원하였다. 처치는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

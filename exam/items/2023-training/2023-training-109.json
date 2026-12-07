@@ -1,0 +1,39 @@
+{
+ "src_page": 97,
+ "qnum": "109",
+ "stem": "64세 여자가 발목이 아프다며 왔다. 3일 전 계단에서 발을 헛디뎌 넘어진 후 오른쪽 바깥쪽 복숭아 뼈 주위로 발목 부위가 부어오르고 아파서 비스테로이드소염제를 하루 2번씩 복용했으나 통증은 좀 더 심해졌고, 붓기는 약간 빠졌다고 한다. 오늘은 발을 디디기가 힘들고 걸으면 발목이 아프다. 발목 X선 <사진>이다. 진단은?",
+ "options": [
+  "shin splint",
+  "Zbular fracture",
+  "tibial fatigue fracture",
+  "achilles tendinopathy",
+  "talotibial ligament rupture"
+ ],
+ "answer": "나",
+ "answer_source": "가답안",
+ "explanation": "x-ray상에서 lateral malleolus 부분에 Zbula fx가 보입니다. 또한 3일전에 계단에서 발을 헛디뎌 넘어진후 오른쪽발목에 통증 부종이 생기고 걷기 힘들다고 하는건 발목의 골절이나 심한손상을 의미하기도 하죠",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "발목 X선 <사진>"
+ ],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-109",
+ "answer_raw": "나",
+ "images": [
+  "exam/images/2023-training/p0097-1.webp"
+ ],
+ "stem_clean": "64세 여자가 발목이 아프다며 왔다. 3일 전 계단에서 발을 헛디뎌 넘어진 후 오른쪽 바깥쪽 복숭아 뼈 주위로 발목 부위가 부어오르고 아파서 비스테로이드소염제를 하루 2번씩 복용했으나 통증은 좀 더 심해졌고, 붓기는 약간 빠졌다고 한다. 오늘은 발을 디디기가 힘들고 걸으면 발목이 아프다. 발목 X선 <사진>이다. 진단은?",
+ "options_clean": [
+  "shin splint",
+  "Zbular fracture",
+  "tibial fatigue fracture",
+  "achilles tendinopathy",
+  "talotibial ligament rupture"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['zbular'] extra=['fibular']"
+}

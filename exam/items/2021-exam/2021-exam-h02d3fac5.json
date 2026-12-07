@@ -1,0 +1,25 @@
+{
+ "src_page": 34,
+ "qnum": null,
+ "stem": "burning mouth sd 치료",
+ "options": [],
+ "answer": "Clonazepam",
+ "answer_source": "원문표시",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h02d3fac5",
+ "answer_raw": "Clonazepam",
+ "stem_raw": "burning mouth sd 치료",
+ "stem_clean": "burning mouth syndrome의 치료는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

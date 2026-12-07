@@ -1,0 +1,37 @@
+{
+ "src_page": 29,
+ "qnum": "24",
+ "stem": "56세 여자가 손가락 통증으로 왔다. 1년 전부터 손을 많이 쓰면 양손 손가락 마디가 아팠지만, 붓거나 빨빨하지는 않았다고 한다. 혈압 120/60 mmHg, 맥박수 분당 72회, 호흡수 분당 20회, 체온 36.7도 이다. 혈액검사 결과는 다음과 같다. 우선 치료는?\n백혈구 6,700/mm3 (중성구 60%), 적혈구침강속도 100 mm/h, 혈액요소질소/크레아티닌 21.5/1.6 mg/dL,\nC-반응단백질 0.2mg/dL, 류마티스인자 25 IU/mL, 항 CCP 항체 (-)",
+ "options": [
+  "폴히친",
+  "이부프로펜",
+  "프레드니솔론",
+  "메토트렉세이트",
+  "아세트아미노펜"
+ ],
+ "answer": "5",
+ "answer_source": "2023/01/29 답 변경",
+ "explanation": "골관절염 (Osteoarthritis) : 가장 흔한 관절염 - 활동에 의해 악화, 조조강직 30분 미만, 힘이 가해지는 부위와 관련\n** 영상소견 : joint narrowing, osteophytes, sclerosis, cyst\n치료 : 비약물적 치료 (체중 감소, 부하 운동 회피), 약물 치료 (acetaminophen, NSAIDs, intraarticular injection (steroid)) ; NSAIDs 속쓰림 빈번... 대안은 선택적 COX-2 억제제\n=> 기존 담은 이부프로펜으로 했던 것으로, GFR 때문에 NSAIDs 사용 어려워 acetaminophen 으로 변경함",
+ "explanation_source": "류마티스 내과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-24",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2021-training/p0029-1.webp"
+ ],
+ "stem_clean": "56세 여자가 손가락 통증으로 왔다. 1년 전부터 손을 많이 쓰면 양손 손가락 마디가 아팠지만, 붓거나 빨빨하지는 않았다고 한다. 혈압 120/60 mmHg, 맥박수 분당 72회, 호흡수 분당 20회, 체온 36.7도 이다. 혈액검사 결과는 다음과 같다. 우선 치료는?\n백혈구 6,700/mm3 (중성구 60%), 적혈구침강속도 100 mm/h, 혈액요소질소/크레아티닌 21.5/1.6 mg/dL,\nC-반응단백질 0.2mg/dL, 류마티스인자 25 IU/mL, 항 CCP 항체 (-)",
+ "options_clean": [
+  "폴히친",
+  "이부프로펜",
+  "프레드니솔론",
+  "메토트렉세이트",
+  "아세트아미노펜"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.2', '1.6', '100', '21.5', '25'] extra=[]"
+}

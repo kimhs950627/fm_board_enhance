@@ -1,0 +1,40 @@
+{
+ "src_page": 2,
+ "qnum": "23",
+ "stem": "45세, 당뇨 있는 남자가 3일전부터 오한, 통증이후 얼굴에 경계 분명한 붉은 병변, 빠르게 퍼짐, 다리에도 비슷한 병변 발생. 치료는?",
+ "options": [
+  "(보기 기억 안남)",
+  "격리",
+  "근막절개술",
+  "Cefazolin IV",
+  "Metronidazole IV"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-23",
+ "stem_raw": "45세, 당뇨 있는 남자가 3일전부터 오한, 통증이후 얼굴에 경계 분명한 붉은 병변, 빠르게 퍼짐, 다리에도 비슷한 병변 발생. 치료는?",
+ "stem_clean": "45세 당뇨병이 있는 남자가 3일 전부터 오한과 통증이 있었고, 이후 얼굴에 경계가 분명한 붉은 병변이 빠르게 퍼졌으며 다리에도 비슷한 병변이 발생하였다. 치료는?",
+ "options_raw": [
+  "(보기 기억 안남)",
+  "격리",
+  "근막절개술",
+  "Cefazolin IV",
+  "Metronidazole IV"
+ ],
+ "options_clean": [
+  "(보기 기억 안남)",
+  "격리",
+  "근막절개술",
+  "Cefazolin IV",
+  "Metronidazole IV"
+ ],
+ "rewrite": "ok"
+}

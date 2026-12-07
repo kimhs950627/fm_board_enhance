@@ -1,0 +1,34 @@
+{
+ "src_page": 36,
+ "qnum": "35",
+ "stem": "50세 남자 172cm/80kg, BP 126/84\n특이 내과적 병력은 없다는 내용\nCBC 정상\nuric acid 7.3\nlipid profile TC 250 TG 455 HDL 45 LDL 150\n\n경동맥초음파 상 경동맥 내막두께1.5mm\n대동맥에서 잡음 들렸다.\n\n이 환자에 적용해야 할 치료는?",
+ "options": [
+  "Atorvastatin",
+  "Allopurinol",
+  "Ezetimibe",
+  "Fibrate",
+  "Omega-3 oil"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC :\n2] 2024 전문의시험 ㄴ의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n환자 과체중이네요. 특이내과적병력은 없는데 IMT 내경두께 증가해있고 AA잡음이 들립니다\nUrin Acid는 7.3이니까 증상약간넘는 고요산혈증\nTG>400\nLDL>150입니다\n\n경동맥 질환자니까 LDL<70타겟이 맞을듯 합니다.\n죽상경화증 리스크있으니까 바로 LDL 치료 스타트합니다.\n\nTG높은건 Folate 추가하면 좋지않을까 생각합니다, 우선은 스타틴부터 적용\n\n4] 오답선지 해설 By KMC :\n2.Allopurinol : 아직 증상 없고 발작없는 고요산혈증이라.. 스타틴부터\n3.Ezetimibe : 콜레스테롤 흡수 억제 하는데 스타틴이 먼저죠\n4.Fibrate : TG감소,,, Statin에 add하기 좋아보입니다\n5.Omega-3 oil : TG감소 (folate보다 효과떨어짐)\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-35",
+ "answer_raw": "1",
+ "stem_clean": "50세 남자 172cm/80kg, BP 126/84\n특이 내과적 병력은 없다는 내용\nCBC 정상\nuric acid 7.3\nlipid profile TC 250 TG 455 HDL 45 LDL 150\n\n경동맥초음파 상 경동맥 내막두께1.5mm\n대동맥에서 잡음 들렸다.\n\n이 환자에 적용해야 할 치료는?",
+ "options_clean": [
+  "Atorvastatin",
+  "Allopurinol",
+  "Ezetimibe",
+  "Fibrate",
+  "Omega-3 oil"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['cbc', 'profile'] extra=[]"
+}

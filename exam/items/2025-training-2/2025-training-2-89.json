@@ -1,0 +1,37 @@
+{
+ "src_page": 144,
+ "qnum": "89",
+ "stem": "84세 남자가 건강검진 이상이 있다며 왔다. 혈소판에 이상이 있을 줄 알고, 최근에는 기억이 잘 안 나고 소화불량과 변비가 있다. 30년 전 부터 고혈압과 당뇨로 약물치료 중이다. 50 년 전 흡연자이며 주 2회 맥주가 1병을 마신다. 혈압 134/62 mmHg, 맥박 75회/분, 호흡 16회/분, 체온 36.2°C이다. 양다리에 출혈점이 있다. 혈액검사 결과는 다음과 같다. 검사는?\n\nHb 8.3 g/dL, WBC 7100/mm³, platelet 70,000/mm³, FBS 118 mg/dL, BUN/Cr 22.1/0.60 mg/dL, AST/ALT/GGT 14/15/55 U/L, ALP 138 U/L, total bilirubin 0.6 mg/dL, total protein/albumin 5.0/3.2 g/dL, PT 17.0 s [참고치, 12.7-15.4], aPTT 38.9 s [참고치, 36.3-39.4], ESR 16 mm/hr",
+ "options": [
+  "역 소견상위암",
+  "악성빈혈",
+  "급성 골수성백혈병",
+  "만성 골수성백혈병",
+  "급성 전골수구백혈병"
+ ],
+ "answer": "급성 전골수구백혈병",
+ "answer_source": "원문 표시",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-89",
+ "answer_raw": "급성 전골수구백혈병",
+ "images": [
+  "exam/images/2025-training-2/p0144-1.webp"
+ ],
+ "stem_clean": "84세 남자가 건강검진 이상이 있다며 왔다. 혈소판에 이상이 있을 줄 알고, 최근에는 기억이 잘 안 나고 소화불량과 변비가 있다. 30년 전 부터 고혈압과 당뇨로 약물치료 중이다. 50 년 전 흡연자이며 주 2회 맥주가 1병을 마신다. 혈압 134/62 mmHg, 맥박 75회/분, 호흡 16회/분, 체온 36.2°C이다. 양다리에 출혈점이 있다. 혈액검사 결과는 다음과 같다. 검사는?\n\nHb 8.3 g/dL, WBC 7100/mm³, platelet 70,000/mm³, FBS 118 mg/dL, BUN/Cr 22.1/0.60 mg/dL, AST/ALT/GGT 14/15/55 U/L, ALP 138 U/L, total bilirubin 0.6 mg/dL, total protein/albumin 5.0/3.2 g/dL, PT 17.0 s [참고치, 12.7-15.4], aPTT 38.9 s [참고치, 36.3-39.4], ESR 16 mm/hr",
+ "options_clean": [
+  "역 소견상위암",
+  "악성빈혈",
+  "급성 골수성백혈병",
+  "만성 골수성백혈병",
+  "급성 전골수구백혈병"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.6', '0.60', '118', '12.7', '138'] extra=[]"
+}

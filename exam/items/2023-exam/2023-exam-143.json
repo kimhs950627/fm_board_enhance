@@ -1,0 +1,25 @@
+{
+ "src_page": 48,
+ "qnum": "143",
+ "stem": "임신하고 있는 애기 10% 안됨 조치는?",
+ "options": [],
+ "answer": "3",
+ "answer_source": "복기",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-143",
+ "answer_raw": "3주마다 초음파 f/u",
+ "stem_raw": "임신하고 있는 애기 10% 안됨 조치는?",
+ "stem_clean": "임신 중인 환자에서 10% 미만으로 발생하는 조치는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,40 @@
+{
+ "src_page": 3,
+ "qnum": "38",
+ "stem": "38세 남환, 다큐찍으러 미얀마, 태국 접경지대 2주 갔다 옴. 5일전부터 피로 어지러움, 2일전부터 고열, 내원해서 의식불명 및 GTC type seizure. PBS smear:말라리아. 치료는?",
+ "options": [
+  "Cefepime",
+  "Artesunate",
+  "Vancomycin",
+  "Mefloquine",
+  "Chloroquine"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-38",
+ "stem_raw": "38세 남환, 다큐찍으러 미얀마, 태국 접경지대 2주 갔다 옴. 5일전부터 피로 어지러움, 2일전부터 고열, 내원해서 의식불명 및 GTC type seizure. PBS smear:말라리아. 치료는?",
+ "stem_clean": "38세 남환이 다큐멘터리 촬영을 위해 미얀마·태국 접경지대에 2주간 다녀왔다. 5일 전부터 피로와 어지러움이 있었고, 2일 전부터 고열이 발생하여 내원하였으며, 내원 당시 의식불명 및 전신강직간대발작(GTC type seizure)이 있었다. 말초혈액 도말검사(PBS smear)에서 말라리아가 확인되었다. 치료는?",
+ "options_raw": [
+  "Cefepime",
+  "Artesunate",
+  "Vancomycin",
+  "Mefloquine",
+  "Chloroquine"
+ ],
+ "options_clean": [
+  "Cefepime",
+  "Artesunate",
+  "Vancomycin",
+  "Mefloquine",
+  "Chloroquine"
+ ],
+ "rewrite": "ok"
+}

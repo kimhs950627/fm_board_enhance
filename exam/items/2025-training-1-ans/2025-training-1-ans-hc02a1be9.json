@@ -1,0 +1,38 @@
+{
+ "src_page": 8,
+ "qnum": null,
+ "stem": "20세 남자가 1년 전부터 자주 배가 아프고 설사를 해서 왔다. 혈압 120/80 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 36.5°C이다. 항문 주위에 고름주머니가 확인된다. 대장내시경 <사진 1,2>이다. 진단은?",
+ "options": [
+  "장결핵",
+  "크론병",
+  "장중첩증",
+  "궤양결장염",
+  "결장 결주머니염"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "대장내시경 사진 1",
+  "대장내시경 사진 2"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-hc02a1be9",
+ "images": [],
+ "stem_clean": "20세 남자가 1년 전부터 자주 배가 아프고 설사를 해서 왔다. 혈압 120/80 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 36.5°C이다. 항문 주위에 고름주머니가 확인된다. 대장내시경 <사진 1,2>이다. 진단은?",
+ "options_clean": [
+  "장결핵",
+  "크론병",
+  "장중첩증",
+  "궤양결장염",
+  "결장 결주머니염"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['12'] extra=['2']",
+ "image_note": "그림(원문 참조): 대장내시경 사진 1; 대장내시경 사진 2"
+}

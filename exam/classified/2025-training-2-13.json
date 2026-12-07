@@ -1,0 +1,9 @@
+{
+ "id": "2025-training-2-13",
+ "division": "소아과",
+ "topic": "신생아 질환",
+ "subtopic": "배꼽육아종, 배꼽탈장, 신생아 일과성 빈호흡",
+ "confidence": 0.9,
+ "reason": "생후 70일 영아 배꼽 돌기 → 배꼽육아종",
+ "reclassified": true
+}

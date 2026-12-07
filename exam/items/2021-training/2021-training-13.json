@@ -1,0 +1,46 @@
+{
+ "src_page": 14,
+ "qnum": "13",
+ "stem": "46세 남자가 건강검진에서 VDRL 양성으로 왔다. 병력과 신체검사에서 특이한 소견은 없었으며, 최근 1년간 부인 외 성접촉도 없었다. 추가 검사에서 VDRL titer 1:16, TPHA 양성이다. 조치는?",
+ "options": [
+  "치료없이 경과 관찰",
+  "6개월 후 VDRL, TPHA 추적",
+  "6개월 후 VDRL 정량검사 추적",
+  "benzathine penicillin G 240만 단위 1회 근주",
+  "benzathine penicillin G 240만 단위 1주 간격으로 3회 근주"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "[감염내과]\n매독 (Syphilis) : Treponema pallidum, 직접 성 접촉, 키스, 수혈 등\n1기 매독 (Chancre, 경성하감 - 성기, 3-8주), 2기 매독 (Syphilid, 매독진 - 전신, 2-3개월), 3기 매독 (신경매독)\n진단 : VDRL (감염 6주 후부터 양성, 추적 관찰, 정량검사), RPR, FTA-ABS, TPHA (확진, 추적 검사로는 부적합)\nVDRL 1:8 이하 - false positive\n매독 환자 CSF exam 적응증 : 신경계 증상, RPR or VDRL titer > 1:32, active tertiay syphilis, 치료 실패 의심시, HIV 감염\n치료 : (1) 1기, 2기, 조기 잠복 매독 - benzathine penicillin G single dose\n(2) 후기기 잠복 매독, 심혈관계 매독, benign 3기 매독 - benzathine penicillin G weekly for 3 weeks\n(3) 신경매독 - aqueous penicillin G 10-14d\ncf. 신경매독이 아니라면 penicillin allergy -> doxycycline or tetracycline\n신경매독에서 penicillin allergy -> desensitization 후 penicillin 사용\n=> VDRL (+), 1년 이상으로 후기 잠복매독에 해당",
+ "explanation_source": "감염내과",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-13",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2021-training/p0014-1.webp"
+ ],
+ "stem_raw": "46세 남자가 건강검진에서 VDRL 양성으로 왔다. 병력과 신체검사에서 특이한 소견은 없었으며, 최근 1년간 부인 외 성접촉도 없었다. 추가 검사에서 VDRL titer 1:16, TPHA 양성이다. 조치는?",
+ "stem_clean": "46세 남자가 건강검진에서 VDRL 양성으로 왔다. 병력과 신체검사에서 특이한 소견은 없었으며, 최근 1년간 부인 외 성접촉도 없었다. 추가 검사에서 VDRL titer 1:16, TPHA 양성이다. 조치는?",
+ "options_raw": [
+  "치료없이 경과 관찰",
+  "6개월 후 VDRL, TPHA 추적",
+  "6개월 후 VDRL 정량검사 추적",
+  "benzathine penicillin G 240만 단위 1회 근주",
+  "benzathine penicillin G 240만 단위 1주 간격으로 3회 근주"
+ ],
+ "options_clean": [
+  "치료 없이 경과 관찰",
+  "6개월 후 VDRL, TPHA 추적",
+  "6개월 후 VDRL 정량검사 추적",
+  "benzathine penicillin G 240만 단위 1회 근주",
+  "benzathine penicillin G 240만 단위 1주 간격으로 3회 근주"
+ ],
+ "rewrite": "ok"
+}

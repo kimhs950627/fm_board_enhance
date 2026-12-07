@@ -1,0 +1,29 @@
+{
+ "src_page": 47,
+ "qnum": "132",
+ "stem": "신농양 CT 사진 주고 치료는? - anti 및 배농",
+ "options": [],
+ "answer": "anti 및 배농",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "신농양 CT 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-132",
+ "answer_raw": "anti 및 배농",
+ "stem_clean": "신농양 CT 사진 주고 치료는? - anti 및 배농",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['anti'] extra=[]",
+ "images": [
+  "exam/images/2023-exam-sol/p0088-1.webp"
+ ]
+}

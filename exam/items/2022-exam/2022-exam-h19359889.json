@@ -1,0 +1,40 @@
+{
+ "src_page": 46,
+ "qnum": null,
+ "stem": "11세, 학교 검진에서 발견된 단백뇨 v/s 모두 정상, 소변색깔 정상, 모든게 다 정상 다음 검사는?",
+ "options": [
+  "아침 소변 dipstick 검사",
+  "8h urine protein 정량",
+  "24시간 청소율",
+  "random한 시간 대의 spot urine protein /creatinine ratio",
+  "아침 첫 소변 spot urine protein / creatinine ratio"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h19359889",
+ "stem_raw": "11세, 학교 검진에서 발견된 단백뇨 v/s 모두 정상, 소변색깔 정상, 모든게 다 정상 다음 검사는?",
+ "stem_clean": "11세 환자가 학교 검진에서 단백뇨를 발견하였다. 활력징후는 모두 정상이고 소변색깔도 정상이며 그 외 모든 소견이 정상일 때, 다음 검사는 무엇인가?",
+ "options_raw": [
+  "아침 소변 dipstick 검사",
+  "8h urine protein 정량",
+  "24시간 청소율",
+  "random한 시간 대의 spot urine protein /creatinine ratio",
+  "아침 첫 소변 spot urine protein / creatinine ratio"
+ ],
+ "options_clean": [
+  "아침 소변 dipstick 검사",
+  "8시간 소변 단백 정량",
+  "24시간 청소율",
+  "임의 시간대의 spot urine protein/creatinine ratio",
+  "아침 첫 소변 spot urine protein/creatinine ratio"
+ ],
+ "rewrite": "ok"
+}

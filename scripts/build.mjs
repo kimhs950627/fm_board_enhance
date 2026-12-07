@@ -646,6 +646,13 @@ ${tocRows}
 }
 
 function buildIndex(tree, base, css) {
+  // 기출 문항 수(폰 뷰어와 같은 데이터)
+  let examCount = 0;
+  try {
+    const p = path.join(ROOT, "exam", "items.json");
+    if (fs.existsSync(p)) examCount = JSON.parse(fs.readFileSync(p, "utf8")).length;
+  } catch { examCount = 0; }
+
   const flatNotes = [
     ...tree.chapters.flatMap((c) => c.parts.flatMap((p) => p.topics.flatMap((t) => t.notes))),
     ...tree.loose,
@@ -704,8 +711,30 @@ function buildIndex(tree, base, css) {
 
 <div class="tabs" role="tablist" aria-label="보기 선택">
   <button class="tab" role="tab" id="tab-base" aria-controls="panel-base" aria-selected="true">기본 교재<span class="tab-count">${base.length}</span></button>
+  <button class="tab" role="tab" id="tab-exam" aria-controls="panel-exam" aria-selected="false">기출 문제<span class="tab-count">${examCount}</span></button>
   <button class="tab" role="tab" id="tab-extra" aria-controls="panel-extra" aria-selected="false">추가 내용<span class="tab-count">${live.length}</span></button>
 </div>
+
+<section class="tab-panel" id="panel-exam" role="tabpanel" aria-labelledby="tab-exam" tabindex="0" hidden>
+  <p class="panel-lede">전문의시험·인트레이닝 ${examCount}문항. 문제를 고르면 정답과 해설이 열리고, 그림은 원문에서 잘라 붙였습니다.</p>
+  <p class="panel-lede no-print"><a href="mobile/index.html">폰 전용 뷰어 열기 →</a></p>
+  <div class="exam-toolbar">
+    <div class="exam-modes" id="examModes">
+      <button class="chip on" data-mode="all">전체</button>
+      <button class="chip" data-mode="year">연도별</button>
+      <button class="chip" data-mode="subject">과목별</button>
+      <button class="chip" data-mode="random">랜덤 N개</button>
+    </div>
+    <div class="exam-randrow" id="examRandRow" hidden>
+      <input id="examRandN" type="number" min="1" value="20" inputmode="numeric" aria-label="랜덤 문항 수">
+      <button class="chip" id="examRandGo">섞기</button>
+    </div>
+    <div class="exam-filters" id="examYearFilters" hidden></div>
+    <div class="exam-filters" id="examDivFilters" hidden></div>
+    <p class="exam-count" id="examCount"></p>
+  </div>
+  <div id="examList" class="exam-list"></div>
+</section>
 
 <section class="tab-panel" id="panel-base" role="tabpanel" aria-labelledby="tab-base" tabindex="0">
   <p class="panel-lede">단원별 기본 정리. 밤사이 새 기록이 여기에 합쳐진다.</p>
@@ -736,7 +765,8 @@ ${extraRows}
       tab.tabIndex = on ? 0 : -1;
       panels[i].hidden = !on;
     });
-    history.replaceState(null, "", index === 0 ? "#base" : "#extra");
+    const hash = ["base", "exam", "extra"][index] || "base";
+    history.replaceState(null, "", "#" + hash);
     if (focus) tabs[index].focus();
   }
   tabs.forEach((tab, i) => {
@@ -747,11 +777,18 @@ ${extraRows}
       select((i + (event.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length, true);
     });
   });
-  select(location.hash === "#extra" ? 1 : 0);
+  const start = location.hash === "#exam" ? 1 : location.hash === "#extra" ? 2 : 0;
+  select(start);
 })();
 </script>`;
 
-  return buildPage({ title: "가정의학과 기출 개념 단권화", body, css, page: "index" });
+  const examScript = fs.readFileSync(path.join(TEMPLATES, "exam-index.js"), "utf8");
+  return buildPage({
+    title: "가정의학과 기출 개념 단권화",
+    body: body + `<script>${examScript}</script>`,
+    css,
+    page: "index",
+  });
 }
 
 function build() {
@@ -761,7 +798,18 @@ function build() {
   const notes = loadNotes();
   const base = loadBase();
 
+  // dist/mobile 은 build_mobile.mjs 가 만든다 — 여기서 지우면 사라지므로 보존한다
+  const mobileBackup = path.join(ROOT, ".mobile-backup");
+  if (fs.existsSync(path.join(DIST, "mobile"))) {
+    fs.rmSync(mobileBackup, { recursive: true, force: true });
+    fs.cpSync(path.join(DIST, "mobile"), mobileBackup, { recursive: true });
+  }
   fs.rmSync(DIST, { recursive: true, force: true });
+  fs.mkdirSync(DIST, { recursive: true });
+  if (fs.existsSync(mobileBackup)) {
+    fs.cpSync(mobileBackup, path.join(DIST, "mobile"), { recursive: true });
+    fs.rmSync(mobileBackup, { recursive: true, force: true });
+  }
   fs.mkdirSync(HTML_DIR, { recursive: true });
   fs.mkdirSync(BASE_HTML_DIR, { recursive: true });
   if (!NO_PDF) fs.mkdirSync(PDF_DIR, { recursive: true });

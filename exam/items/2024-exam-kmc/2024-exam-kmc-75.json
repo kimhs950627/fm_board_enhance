@@ -1,0 +1,47 @@
+{
+ "src_page": 76,
+ "qnum": "75",
+ "stem": "40대 여성 초음파 사진이다, 올바른 처치는?",
+ "options": [
+  "경과관찰",
+  "UDCA",
+  "담낭절제술",
+  "경구용해제",
+  "항생제"
+ ],
+ "answer": "3",
+ "answer_source": "가답안 by KMC",
+ "explanation": "아마 무증상 우종이었던걸로 기억합니다, 사진은 google에서 Cholesterol Polyp 50 F 사진 찾아와서 넣어놨습니다.\n콜레스테롤 폴립의 경우 Shadowing이 없습니다\nGB Polyp의 경우 1cm이상이면 GB Cancer Risk가 있어 절제하는것이 좋습니다.\n따라서 답은 3번\n\n오답선지 해설 By KMC :\n1. 경과관찰 : 1cm 이상이라 절제가 낫겠습니다.\n2. UDCA : GB Polyp 치료예효과없음, 담즙 정체성질환치료용\n4. 경구용해제 : GB Polyp 치료예효과없음\n5 항생제 : 무증상 환자 젖을거라 감염의심소견없어서 패스",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "담낭 초음파 사진. 담낭 내부에 1.55cm 크기의 병변이 흰색 화살표로 표시되어 있음"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-75",
+ "answer_raw": "3",
+ "images": [
+  "exam/images/2024-exam-kmc/p0076-1.webp",
+  "exam/images/2024-exam-kmc/p0076-2.webp"
+ ],
+ "stem_raw": "40대 여성 초음파 사진이다, 올바른 처치는?",
+ "stem_clean": "40대 여성의 초음파 사진이다. 올바른 처치는?",
+ "options_raw": [
+  "경과관찰",
+  "UDCA",
+  "담낭절제술",
+  "경구용해제",
+  "항생제"
+ ],
+ "options_clean": [
+  "경과관찰",
+  "UDCA",
+  "담낭절제술",
+  "경구용해제",
+  "항생제"
+ ],
+ "rewrite": "ok"
+}

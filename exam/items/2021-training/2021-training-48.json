@@ -1,0 +1,44 @@
+{
+ "src_page": 62,
+ "qnum": "48",
+ "stem": "새로운 항우울제의 효과를 증명하기 위해 90명의 우울증 환자를 3군으로 나누어 30명씩 무작위 배정하였다. 새로운 항우울제군, 기존 항우울제군, 위약군으로 구분하여 3개월간 약물 복용 전후 측정된 우울척도 기존 점수 차이가 있는지 확인하려고 한다. 적절한 통계검증 방법은?",
+ "options": [
+  "student t-test",
+  "ANOVA test",
+  "chi-square test",
+  "Pearson's correlation analysis",
+  "multiple logistic analysis"
+ ],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": "[가정의학과]\nANOVA (ANalysis Of VAriance) : 분산 분석, 3개 이상 다수의 집단을 비교 (평균) 할 때 사용하는 가설검정 방법\n분산 분석 - 2개 이상 다수의 집단을 서로 비교하고자 할 때 집단 내의 분산, 총평균, 평균 차이에 의해 생긴 분산간 비교를 통해 만들어진 F분포를 이용하여 가설 검정\n분산 분석의 귀무 가설 H0 : \"u1=u2=u3\" 대립 가설 H1 : \"H0 가 아니다\"\nex. H0 : \"약물 세 가지가 효과 차이가 없다\" H1 : \"적어도 한 가지는 효과 차이가 있다\"\n- 일원 분산 분석 (one-way ANOVA) : 특정 값에 대한 한 종류의 변수 영향 조사\n이원 분산 분석 (two-way ANOVA) : 특성치에 영향을 주는 2개의 인자에 대하여 변수 영향 조사\n다변량 분산 분석 (Multivariate analysis of variance)\n- Student T-test : 모집단의 분산, 표준편차 모를 때, 모집단을 대표하는 표본으로부터 추정된 분산/표준편차를 가지고 검정, 평균을 비교 - H0 \"두 모집단의 평균 차이가 없다\" H1 \"두 모집단의 평균 간에 차이가 있다\"\n- Chi-square test : 표본 추출에서 추출하는 비율이 달라지도 문제가 없다는걸 보여주고 싶을 때 - 표본집단의 분포를 비교 - H0 \"두 모집단 (변수 X, 변수 Y)의 분산에 상관관계가 없다\"\n- Pearson's correlation analysis (피어슨 상관 분석) : 두 변수 X, Y 간에 어떤 선형 관계를 가지는지 분석하는 방법\n완전히 동일하면 r=+1, 반대 방향으로 완전히 동일하면 r=-1\n- Multiple logistic analysis : 다변수의, 종속 변수가 범주형 데이터인 경우 사용하는 회귀 분석법\n답. 2) ANOVA test",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-48",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2021-training/p0062-1.webp"
+ ],
+ "stem_raw": "새로운 항우울제의 효과를 증명하기 위해 90명의 우울증 환자를 3군으로 나누어 30명씩 무작위 배정하였다. 새로운 항우울제군, 기존 항우울제군, 위약군으로 구분하여 3개월간 약물 복용 전후 측정된 우울척도 기존 점수 차이가 있는지 확인하려고 한다. 적절한 통계검증 방법은?",
+ "stem_clean": "새로운 항우울제의 효과를 증명하기 위해 90명의 우울증 환자를 3군으로 나누어 30명씩 무작위 배정하였다. 새로운 항우울제군, 기존 항우울제군, 위약군으로 구분하여 3개월간 약물 복용 전후 측정된 우울척도의 기존 점수 차이가 있는지 확인하려고 한다. 적절한 통계검증 방법은?",
+ "options_raw": [
+  "student t-test",
+  "ANOVA test",
+  "chi-square test",
+  "Pearson's correlation analysis",
+  "multiple logistic analysis"
+ ],
+ "options_clean": [
+  "student t-test",
+  "ANOVA test",
+  "chi-square test",
+  "Pearson's correlation analysis",
+  "multiple logistic analysis"
+ ],
+ "rewrite": "ok"
+}

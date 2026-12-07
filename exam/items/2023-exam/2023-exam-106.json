@@ -1,0 +1,41 @@
+{
+ "src_page": 18,
+ "qnum": "106",
+ "stem": "양손가락 손목 관절 통증. 1시간 조조강직 ESR 57? RF (+) ANA (+) 치료제는?",
+ "options": [
+  "infliximab",
+  "leflunomide",
+  "sulfasalazine",
+  "cyclosporin",
+  "MTX"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-106",
+ "answer_raw": "5",
+ "stem_raw": "양손가락 손목 관절 통증. 1시간 조조강직 ESR 57? RF (+) ANA (+) 치료제는?",
+ "stem_clean": "양손가락 손목 관절 통증, 1시간 조조강직, ESR 57, RF (+), ANA (+) 소견을 보일 때 치료제는?",
+ "options_raw": [
+  "infliximab",
+  "leflunomide",
+  "sulfasalazine",
+  "cyclosporin",
+  "MTX"
+ ],
+ "options_clean": [
+  "infliximab",
+  "leflunomide",
+  "sulfasalazine",
+  "cyclosporin",
+  "MTX"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,48 @@
+{
+ "src_page": 15,
+ "qnum": "13",
+ "stem": "19세 남자가 골반 통증으로 왔다. 뼈 스캔 <사진> 은 아래와 같다. 진단 검사는?",
+ "options": [
+  "HLA-B27",
+  "rheumatoid factor",
+  "ANA",
+  "ANCA",
+  "anti-CCP Ab"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "[류마티스내과]\n척추관절병증 spondyloarthritis\n- 강직척추염 AS\n- sx. : 천장관절염, 요통, 휴식시 악화, 소염제 및 운동 후 호전\n- dx. : MR (AS 평가 때 영상으로 천장관절염 먼저 평가), HLA-B27\n- 합병증 : anterior uveitis\ncf. Reiter's syndrome: SpA - arthritis, ocular, musculoskeletal\n=> 골반통, iliac area 의 uptake 로 척추관절병증 고려\n답. 1) HLA-B27 ; bone scan 해석만 벌써 두번째...",
+ "explanation_source": "류마티스내과",
+ "images_hint": [
+  "뼈 스캔 <사진>"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-13",
+ "answer_raw": "1",
+ "stem_raw": "19세 남자가 골반 통증으로 왔다. 뼈 스캔 <사진> 은 아래와 같다. 진단 검사는?",
+ "stem_clean": "19세 남자가 골반 통증으로 왔다. 뼈 스캔 소견은 <사진>과 같다. 진단 검사는?",
+ "options_raw": [
+  "HLA-B27",
+  "rheumatoid factor",
+  "ANA",
+  "ANCA",
+  "anti-CCP Ab"
+ ],
+ "options_clean": [
+  "HLA-B27",
+  "rheumatoid factor",
+  "ANA",
+  "ANCA",
+  "anti-CCP Ab"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2022-training/p0015-page.webp"
+ ]
+}

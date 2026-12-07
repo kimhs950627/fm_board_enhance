@@ -1,0 +1,25 @@
+{
+ "src_page": 19,
+ "qnum": "154",
+ "stem": "GDM 100g ogtt",
+ "options": [],
+ "answer": "gdm x 안심시킴",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-154",
+ "answer_raw": "gdm x 안심시킴",
+ "stem_raw": "GDM 100g ogtt",
+ "stem_clean": "임신성 당뇨병(GDM) 100g 경구당부하검사(OGTT)",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

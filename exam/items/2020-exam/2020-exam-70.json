@@ -1,0 +1,29 @@
+{
+ "src_page": 5,
+ "qnum": "70",
+ "stem": "사회공포증 문제 학교에서 발표할때나 과제할때 떨리고 스트레스 받아서 힘들어서 학교 다니기 힘들 정도... 필요한약은?",
+ "options": [
+  "propranolol",
+  "imipramine",
+  "clomipamine"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-70",
+ "stem_clean": "사회공포증 문제 학교에서 발표할때나 과제할때 떨리고 스트레스 받아서 힘들어서 학교 다니기 힘들 정도... 필요한약은?",
+ "options_clean": [
+  "propranolol",
+  "imipramine",
+  "clomipamine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['clomipamine'] extra=['clomipramine']"
+}

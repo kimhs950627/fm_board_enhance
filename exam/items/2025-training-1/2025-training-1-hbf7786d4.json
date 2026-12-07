@@ -1,0 +1,37 @@
+{
+ "src_page": 80,
+ "qnum": null,
+ "stem": "41세 남자가 건강검진에서 콜레스테롤 수치가 높다고 왔다. 3개월 전부터 등산을 할 때 가슴이 아팠고 휴식 시에는 좋아졌다고 한다. 주 5회 30분 정도 헬스장에서 운동을 하며, 월 1회 정도 2시간 정도 등산을 한다. 맥주 2병을 주 1-2회 정도 마시며, 흡연은 하지 않는다. 아버지와 형이 이상지질혈증이 있었고, 아버지는 45세에 심근경색으로 사망, 형은 43세에 심근경색으로 스텐트삽입술을 받았다. 키 175 cm, 몸무게 69 kg, 혈압 130/85 mmHg, 맥박 70회/분, 호흡 16회/분, 체온 36.5°C이다. 눈꺼풀 위에 황색종이 관찰되었다. 혈액검사 결과는 다음과 같다. 발 <사진>이다. 검사는?\n\nT-C/ TG/HDL-C/LDL-C 290/210/30/232 mg/dL",
+ "options": [
+  "LDLR mutation",
+  "ANGPTL3 mutation",
+  "apolipoprotein E2",
+  "apolipoprotein C-II",
+  "apolipoprotein steatolytic enzyme"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "양쪽 발목 아킬레스건 부위에 황색종이 관찰됨"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-hbf7786d4",
+ "images": [],
+ "stem_clean": "41세 남자가 건강검진에서 콜레스테롤 수치가 높다고 왔다. 3개월 전부터 등산을 할 때 가슴이 아팠고 휴식 시에는 좋아졌다고 한다. 주 5회 30분 정도 헬스장에서 운동을 하며, 월 1회 정도 2시간 정도 등산을 한다. 맥주 2병을 주 1-2회 정도 마시며, 흡연은 하지 않는다. 아버지와 형이 이상지질혈증이 있었고, 아버지는 45세에 심근경색으로 사망, 형은 43세에 심근경색으로 스텐트삽입술을 받았다. 키 175 cm, 몸무게 69 kg, 혈압 130/85 mmHg, 맥박 70회/분, 호흡 16회/분, 체온 36.5°C이다. 눈꺼풀 위에 황색종이 관찰되었다. 혈액검사 결과는 다음과 같다. 발 <사진>이다. 검사는?\n\nT-C/ TG/HDL-C/LDL-C 290/210/30/232 mg/dL",
+ "options_clean": [
+  "LDLR mutation",
+  "ANGPTL3 mutation",
+  "apolipoprotein E2",
+  "apolipoprotein C-II",
+  "apolipoprotein steatolytic enzyme"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['210', '232', '290', 'hdl-c', 'ldl-c'] extra=[]",
+ "image_note": "그림(원문 참조): 양쪽 발목 아킬레스건 부위에 황색종이 관찰됨"
+}

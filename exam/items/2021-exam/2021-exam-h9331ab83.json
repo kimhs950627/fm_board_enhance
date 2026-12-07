@@ -1,0 +1,31 @@
+{
+ "src_page": 31,
+ "qnum": null,
+ "stem": "요도분비물로 내원했는데 한달 전 임균요도염으로 치료받은 Hx. 있는 남자. 문제도 생각나네요.",
+ "options": [
+  "ceftriaxone",
+  "doxycyclin"
+ ],
+ "answer": "doxycyclin",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "incomplete_options",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h9331ab83",
+ "answer_raw": "doxycyclin",
+ "stem_clean": "요도분비물로 내원했는데 한달 전 임균요도염으로 치료받은 Hx. 있는 남자. 문제도 생각나네요.",
+ "options_clean": [
+  "ceftriaxone",
+  "doxycyclin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['doxycyclin'] extra=['doxycycline']"
+}

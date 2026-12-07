@@ -1,0 +1,39 @@
+{
+ "src_page": 20,
+ "qnum": "57",
+ "stem": "77세 여자 노인 환자 허리 아래쪽 묵직한양상 통증 slr 정상 (80/80) 다리 뻗치는 통증 없음 peeudoclaudication 증상 없음 (30분 걸어도 멈춰야되지 않음) spine X-ray 주어졌는데 화질이 상당히 좋지않은.. (전방전위, 압박골절 소견은 없었음)",
+ "options": [
+  "AS",
+  "추간판탈출",
+  "압박골절",
+  "전방전위",
+  "퇴행척추"
+ ],
+ "answer": "퇴행척추",
+ "answer_source": "원문",
+ "explanation": "답은 '퇴행척추' 했네요. 다른게 마땅한게 없어서.. 저도 처음에 압박골절 했다가 자세히 보니 척추 하나가 시그널이 떨어져서 검은색으로 보이는데 찌그러져 있진 않아서 최행척추로 바꿨습니다. 그다음 문제에서는 확실히 압박골절이 보였구요",
+ "explanation_source": "원문(카페)",
+ "images_hint": [
+  "spine X-ray"
+ ],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-57",
+ "answer_raw": "퇴행척추",
+ "stem_clean": "77세 여자 노인 환자 허리 아래쪽 묵직한양상 통증 slr 정상 (80/80) 다리 뻗치는 통증 없음 peeudoclaudication 증상 없음 (30분 걸어도 멈춰야되지 않음) spine X-ray 주어졌는데 화질이 상당히 좋지않은.. (전방전위, 압박골절 소견은 없었음)",
+ "options_clean": [
+  "AS",
+  "추간판탈출",
+  "압박골절",
+  "전방전위",
+  "퇴행척추"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['peeudoclaudication', 'slr', 'spine', 'x-ray'] extra=['pseudoclaudication']",
+ "images": [
+  "exam/images/2022-exam/p0020-page.webp"
+ ]
+}

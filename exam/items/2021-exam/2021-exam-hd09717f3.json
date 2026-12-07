@@ -1,0 +1,24 @@
+{
+ "src_page": 23,
+ "qnum": null,
+ "stem": "abi 0.6 주고 보기에 실로스타졸이 없어서 당황한문제가 기억나는데 aspirin(답) 인가 있었던것같은데 답맞나요..? aspirin revascularization bypass",
+ "options": [],
+ "answer": "aspirin",
+ "answer_source": "필기",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-hd09717f3",
+ "answer_raw": "aspirin",
+ "stem_clean": "abi 0.6 주고 보기에 실로스타졸이 없어서 당황한문제가 기억나는데 aspirin(답) 인가 있었던것같은데 답맞나요..? aspirin revascularization bypass",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['aspirin', 'bypass', 'revascularization'] extra=[]"
+}

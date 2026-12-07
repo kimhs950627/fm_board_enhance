@@ -1,0 +1,34 @@
+{
+ "src_page": 64,
+ "qnum": "55",
+ "stem": "70세 여자가 주기적인 두통과 왼쪽 턱 통증, 시력이 흐려져 왔다. 과거 병력으로 류마티스성 다발근통과 골관절염이 있다. 혈압 150/80 mmHg, 맥박 72회/분, 호흡 14회/분, 체온 38.2도 이고, 왼쪽 두피에 압통이 있다. 검사실 소견은 다음과 같다. 치료제는?\n혈색소 9.6 g/dL, 적혈구 용적 28.8%, 백혈구 13,500/mm3\n혈소판 145,000/mm3, 적혈구 침강속도 135 mm/h (참고치 0-20),\nC-반응단백 34 mg/L (참고치 <10), 류마티스인자 10 IU/mL (참고치 <15),\n항핵항체역가 1:40",
+ "options": [
+  "atenolol",
+  "aspirin",
+  "prednisone",
+  "sumatriptan",
+  "isosorbide mononitrate"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "류마티스성 다발근통 Polymyalgia rheumatica, PMR\n- 목, 어깨, 고관절 통증 - Temporal arteritis\n- dx. : ESR, CRP 증가\n- tx. : Prednisone - NSAIDs 는 효과 없다\n=> PMR, steroid",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-55",
+ "answer_raw": "3",
+ "stem_clean": "70세 여자가 주기적인 두통과 왼쪽 턱 통증, 시력이 흐려져 왔다. 과거 병력으로 류마티스성 다발근통과 골관절염이 있다. 혈압 150/80 mmHg, 맥박 72회/분, 호흡 14회/분, 체온 38.2도 이고, 왼쪽 두피에 압통이 있다. 검사실 소견은 다음과 같다. 치료제는?\n혈색소 9.6 g/dL, 적혈구 용적 28.8%, 백혈구 13,500/mm3\n혈소판 145,000/mm3, 적혈구 침강속도 135 mm/h (참고치 0-20),\nC-반응단백 34 mg/L (참고치 <10), 류마티스인자 10 IU/mL (참고치 <15),\n항핵항체역가 1:40",
+ "options_clean": [
+  "atenolol",
+  "aspirin",
+  "prednisone",
+  "sumatriptan",
+  "isosorbide mononitrate"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0', '1', '10', '135', '13500'] extra=[]"
+}

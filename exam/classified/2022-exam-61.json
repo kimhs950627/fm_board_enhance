@@ -1,0 +1,9 @@
+{
+ "id": "2022-exam-61",
+ "division": "심혈관",
+ "topic": "허혈성 심질환",
+ "subtopic": "안정형 협심증 (Stable angina)",
+ "confidence": 0.6,
+ "reason": "기존 관상동맥질환자 증상 악화 → 관상동맥 조영술",
+ "reclassified": true
+}

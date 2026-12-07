@@ -1,0 +1,34 @@
+{
+ "src_page": 5,
+ "qnum": "58",
+ "stem": "67/여 2주전부터 피로감 및 오심, 구토 있어 내원하였다. 간헐적인 기면증상 있으나, 국소적인 신경학적 증상은 없다. 부종 없다. 2개월 전 비소세포성폐암 진단받았다. 진단은? Glucose 정상범위, BUN/Cr 정상범위, serum Na/K 121/3.9, cortisol 정상범위, urine Na 100, serum osm 250, urine osm 480",
+ "options": [
+  "SIADH",
+  "Primary polydipsia",
+  "Central DI",
+  "Iatrogenic cushing",
+  "Hypercalcemia d/t tumor(?)"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-58",
+ "answer_raw": "1",
+ "stem_clean": "67/여 2주전부터 피로감 및 오심, 구토 있어 내원하였다. 간헐적인 기면증상 있으나, 국소적인 신경학적 증상은 없다. 부종 없다. 2개월 전 비소세포성폐암 진단받았다. 진단은? Glucose 정상범위, BUN/Cr 정상범위, serum Na/K 121/3.9, cortisol 정상범위, urine Na 100, serum osm 250, urine osm 480",
+ "options_clean": [
+  "SIADH",
+  "Primary polydipsia",
+  "Central DI",
+  "Iatrogenic cushing",
+  "Hypercalcemia d/t tumor(?)"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['due']"
+}

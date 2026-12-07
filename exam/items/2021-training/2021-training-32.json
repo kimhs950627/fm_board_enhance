@@ -1,0 +1,46 @@
+{
+ "src_page": 37,
+ "qnum": "32",
+ "stem": "임신 30주인 31세 여자가 기름진 음식을 먹으면 소화가 안되고 불편하다고 왔다. 구역, 구토, 발열은 없고 가끔 우상복부에 누르는 듯한 통증이 동반되기도 한다. 복부 초음파 결과 담낭 안에 총을 이루는 저에코 음영이 있고 자세 변동에 움직이나 후방음영(postacoustic shadowing) 은 보이지 않았다. 조치는?",
+ "options": [
+  "경과 관찰",
+  "UDCA 경구 복용",
+  "복강경 담낭절제술",
+  "경피경간 담낭 배액",
+  "금식 및 ampicillin 정주"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "[소화기내과 / 외과]\n급성 담낭염 (Acute cholecystitis) : 담석 (GB stone) - RUQ pain, N/V, bilirubin 증가, 오한, 발열\nUS 상에서 shadowing 확인됨, 체위에 따라 이동\n치료: 무증상이면 경과 관찰, 증상/과거합병증, 3cm 이상, porcelain, wall thickening, APBDU 이면 수술\n약물 치료는 거의 안하긴 함 - UDCA\n* 입산부: 초기 관리는 보존적 요법 (통증 조절, 항생제), 재발성이면 담낭 절제술 2분기 (초기 담낭 절제술도 고려), 임신 후기 (수술은 가급적 피함 - 기숙적 어려움)",
+ "explanation_source": "소화기내과 / 외과",
+ "images_hint": [],
+ "flags": [
+  "answer_changed"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-32",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2021-training/p0037-1.webp"
+ ],
+ "stem_raw": "임신 30주인 31세 여자가 기름진 음식을 먹으면 소화가 안되고 불편하다고 왔다. 구역, 구토, 발열은 없고 가끔 우상복부에 누르는 듯한 통증이 동반되기도 한다. 복부 초음파 결과 담낭 안에 총을 이루는 저에코 음영이 있고 자세 변동에 움직이나 후방음영(postacoustic shadowing) 은 보이지 않았다. 조치는?",
+ "stem_clean": "임신 30주인 31세 여자가 기름진 음식을 먹으면 소화가 안 되고 불편하다고 왔다. 구역, 구토, 발열은 없고 가끔 우상복부에 누르는 듯한 통증이 동반되기도 한다. 복부 초음파 결과 담낭 안에 총을 이루는 저에코 음영이 있고 자세 변동에 따라 움직이나 후방음영(postacoustic shadowing)은 보이지 않았다. 조치는?",
+ "options_raw": [
+  "경과 관찰",
+  "UDCA 경구 복용",
+  "복강경 담낭절제술",
+  "경피경간 담낭 배액",
+  "금식 및 ampicillin 정주"
+ ],
+ "options_clean": [
+  "경과 관찰",
+  "UDCA 경구 복용",
+  "복강경 담낭절제술",
+  "경피경간 담낭 배액",
+  "금식 및 ampicillin 정주"
+ ],
+ "rewrite": "ok"
+}

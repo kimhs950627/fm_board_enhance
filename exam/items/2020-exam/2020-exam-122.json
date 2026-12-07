@@ -1,0 +1,33 @@
+{
+ "src_page": 9,
+ "qnum": "122",
+ "stem": "3세 아기의 팔을 들고 그네타기 놀이하다가 울면서 팔을 들고 들어옴. x-ray 찍다가 수동운동이 되면서 울음 그침. 할 것은?",
+ "options": [
+  "진통제",
+  "1주일 팔걸이sling 착용",
+  "?",
+  "석고 고정",
+  "능동 운동 확인 후 귀가"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-122",
+ "stem_clean": "3세 아기의 팔을 들고 그네타기 놀이하다가 울면서 팔을 들고 들어옴. x-ray 찍다가 수동운동이 되면서 울음 그침. 할 것은?",
+ "options_clean": [
+  "진통제",
+  "1주일 팔걸이sling 착용",
+  "?",
+  "석고 고정",
+  "능동 운동 확인 후 귀가"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['sling']"
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": 48,
+ "qnum": null,
+ "stem": "# 폐결핵 치료 예정인 사람 빈혈?",
+ "options": [],
+ "answer": "만성질환빈혈",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h23c9ba12",
+ "answer_raw": "만성질환빈혈",
+ "stem_raw": "# 폐결핵 치료 예정인 사람 빈혈?",
+ "stem_clean": "폐결핵 치료 예정인 환자에서 빈혈이 의심될 때 적절한 접근은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

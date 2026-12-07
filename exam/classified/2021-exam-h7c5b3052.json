@@ -1,0 +1,9 @@
+{
+ "id": "2021-exam-h7c5b3052",
+ "division": "피부과",
+ "topic": "바이러스 피부질환",
+ "subtopic": "수두 (Varicella, Chicken pox)(수족구병 (Hand-Foot-Mouth Disease))",
+ "confidence": 0.55,
+ "reason": "손바닥 수포+구강 수포 재발, valacyclovir 치료 → 수족구/헤르페스 감별이나 트리상 바이러스 피부질환 항목에 배정",
+ "reclassified": true
+}

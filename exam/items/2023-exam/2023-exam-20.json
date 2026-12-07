@@ -1,0 +1,25 @@
+{
+ "src_page": 44,
+ "qnum": "20",
+ "stem": "화상 문제 : 붙은 옷을 세척하며 뗀다??? 정확한 워딩은 기억이 안나는데 짤기에요",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "복원"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-20",
+ "stem_raw": "화상 문제 : 붙은 옷을 세척하며 뗀다??? 정확한 워딩은 기억이 안나는데 짤기에요",
+ "stem_clean": "화상 환자에서 붙은 옷을 세척하며 떼는 처치가 적절한가?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

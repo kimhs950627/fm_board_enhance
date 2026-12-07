@@ -1,0 +1,36 @@
+{
+ "src_page": 47,
+ "qnum": "44",
+ "stem": "54세 여자가 교통사고로 사망한 남편 장례식에서 갑자기 남편이 살아 있다며 혼란스러운 모습을 보였다. 의식은 있었으며, 서너시간 후 회복되었으며 장례식도 마칠 수 있었다. 진찰, 혈액, brain CT상 특이사항 없었다. 진단은?",
+ "options": [
+  "망상장애",
+  "전환장애",
+  "해리장애",
+  "정신분열병",
+  "망상형 정신병"
+ ],
+ "answer": "3",
+ "answer_source": "원문 표기",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "answer_uncertain"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-44",
+ "answer_raw": "3",
+ "stem_clean": "54세 여자가 교통사고로 사망한 남편 장례식에서 갑자기 남편이 살아 있다며 혼란스러운 모습을 보였다. 의식은 있었으며, 서너시간 후 회복되었으며 장례식도 마칠 수 있었다. 진찰, 혈액, brain CT상 특이사항 없었다. 진단은?",
+ "options_clean": [
+  "망상장애",
+  "전환장애",
+  "해리장애",
+  "정신분열병",
+  "망상형 정신병"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['brain'] extra=[]"
+}

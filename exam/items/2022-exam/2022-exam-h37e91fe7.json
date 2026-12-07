@@ -1,0 +1,36 @@
+{
+ "src_page": 19,
+ "qnum": null,
+ "stem": "65세 여자 환자 울혈성 심부전으로 약물치료중에 호흡곤란을 주소로 내원하였다. 숨이 차서 안정을 취했고 X-ray에서 폐부종 소견이 보였다. 혈압은 90/60 mmHg, HR 90/min. 치료는?",
+ "options": [
+  "디곡신",
+  "아미노필린",
+  "에포프로스테놀",
+  "morphine",
+  "nitrate"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": "급성 심부전 증후군에 해당하는 증례이다. 4) 급성 심부전 초기에 환자가 졸증 및 심한 울혈 소견 보이는 경우에 morphine의 사용은 단기간 심부전 증상 조절에 도움을 줄 수 있다. Kang S-M. Medical Treatment of Acute Decompensated Heart Failure Syndrome. Korean Journal of Medicine 2015;88(2):121.",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "answer_conflict"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h37e91fe7",
+ "answer_raw": "5 > 4",
+ "stem_clean": "65세 여자 환자 울혈성 심부전으로 약물치료중에 호흡곤란을 주소로 내원하였다. 숨이 차서 안정을 취했고 X-ray에서 폐부종 소견이 보였다. 혈압은 90/60 mmHg, HR 90/min. 치료는?",
+ "options_clean": [
+  "디곡신",
+  "아미노필린",
+  "에포프로스테놀",
+  "morphine",
+  "nitrate"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['min'] extra=[]"
+}

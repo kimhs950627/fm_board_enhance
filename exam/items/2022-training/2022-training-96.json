@@ -1,0 +1,41 @@
+{
+ "src_page": 109,
+ "qnum": "96",
+ "stem": "35세 남자가 금연을 원해 방문하였다. 아침에 잠에서 깨어나자 마자 담배를 피운다고 하며, 하루 1갑씩 10년 동안 피웠다고 한다. 접촉성 피부염으로 자주 치료를 받았고, 우울증으로 MAOI 제제를 복용 중이다. 다음 주 아내 생일부터 금연을 시작할 예정이다. 치료제는?",
+ "options": [
+  "bupropion",
+  "varenicline",
+  "nortriptyline",
+  "nicotine gum",
+  "nicotine patch"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "[가정의학과]\n금연\n- 금연 + 우울감, 체중 증가 : bupropion (웰부트린) / 간질, 식이조절 장애 - 금기\n- 짜증내고 불안한 증상, 가장 확률이 높은 것 : varenicline (니코챔스) / 바레니클린은 협심증하고는 관계 없 / 자살시도 안됨\n- NRT : 니코틴 패치 / 피부 알레르기 있으면 안됨\n- 흡연자 폐암 발생 위험, 고용량 주의 : beta carotene [책 오류]\n- 금연에 영향을 끼치는 요소 = 상담횟수\n- 니코틴 의존도 : 아침 첫 흡연시간 (m/i), 하루 흡연량",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-96",
+ "answer_raw": "2",
+ "stem_raw": "35세 남자가 금연을 원해 방문하였다. 아침에 잠에서 깨어나자 마자 담배를 피운다고 하며, 하루 1갑씩 10년 동안 피웠다고 한다. 접촉성 피부염으로 자주 치료를 받았고, 우울증으로 MAOI 제제를 복용 중이다. 다음 주 아내 생일부터 금연을 시작할 예정이다. 치료제는?",
+ "stem_clean": "35세 남자가 금연을 원해 방문하였다. 아침에 잠에서 깨어나자마자 담배를 피운다고 하며, 하루 1갑씩 10년 동안 피웠다고 한다. 접촉성 피부염으로 자주 치료를 받았고, 우울증으로 MAOI 제제를 복용 중이다. 다음 주 아내 생일부터 금연을 시작할 예정이다. 치료제는?",
+ "options_raw": [
+  "bupropion",
+  "varenicline",
+  "nortriptyline",
+  "nicotine gum",
+  "nicotine patch"
+ ],
+ "options_clean": [
+  "bupropion",
+  "varenicline",
+  "nortriptyline",
+  "nicotine gum",
+  "nicotine patch"
+ ],
+ "rewrite": "ok"
+}

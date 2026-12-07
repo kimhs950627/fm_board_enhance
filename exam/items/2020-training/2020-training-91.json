@@ -1,0 +1,44 @@
+{
+ "src_page": 114,
+ "qnum": "91",
+ "stem": "66세 여자가 1시간 전 시작된 발열과 물 같은 설사로 왔다. 내원 하루 전 오후 5시경 잔치음식을 먹은 후 밤 10시경부터 오한이 있고, 금일 새벽 4시경부터는 구역과 구토가 시작되었다. 잔치음식을 먹은 가족 모두 설사를 한다. 가능성 높은 원인균은?",
+ "options": [
+  "Shigella spp.",
+  "Salmonella spp.",
+  "Escherichia coli",
+  "Clostridium perfringens",
+  "Staphylococcus aureus"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "[소화기내과, 감염내과]\n설사(Diarrhea) : 수양성(Norovirus, Rotavirus / S. aureus, ETEC, vibrio cholerae), 혈성/점액성(Shigella, Salmonella, EHEC, vibrio parahaemolyticus, C. difficile)\n(1) 수양성 : Rota (소아; 겨울/봄, 미얀마 이후 물 같은 설사), Noro (성인에서 잠단 발병, 증상은 1-3일 only)\n(2) 혈성/점액성 : Shigella, Salmonella (Tenesmus, 직장 점혈), Campylobacter (닭고기)\ncf. 설사의 대증요법 : Bismuth, Smecta, Loperamide - 항생제 ciprofloxacin\n답: 5) Staphylococcus aureus ; 3번보단 5번이 맞는듯\n=> 2) Salmonella spp. 로 변경 (발열에 조점) [2023/02/04 답 변경]",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-91",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2020-training/p0114-1.webp"
+ ],
+ "stem_raw": "66세 여자가 1시간 전 시작된 발열과 물 같은 설사로 왔다. 내원 하루 전 오후 5시경 잔치음식을 먹은 후 밤 10시경부터 오한이 있고, 금일 새벽 4시경부터는 구역과 구토가 시작되었다. 잔치음식을 먹은 가족 모두 설사를 한다. 가능성 높은 원인균은?",
+ "stem_clean": "1시간 전 시작된 발열과 물 같은 설사로 내원한 66세 여자가 있다. 내원 하루 전 오후 5시경 잔치음식을 먹은 후 밤 10시경부터 오한이 있었고, 금일 새벽 4시경부터 구역과 구토가 시작되었다. 잔치음식을 먹은 가족 모두 설사를 한다. 가능성이 높은 원인균은?",
+ "options_raw": [
+  "Shigella spp.",
+  "Salmonella spp.",
+  "Escherichia coli",
+  "Clostridium perfringens",
+  "Staphylococcus aureus"
+ ],
+ "options_clean": [
+  "Shigella spp.",
+  "Salmonella spp.",
+  "Escherichia coli",
+  "Clostridium perfringens",
+  "Staphylococcus aureus"
+ ],
+ "rewrite": "ok"
+}

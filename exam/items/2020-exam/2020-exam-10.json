@@ -1,0 +1,44 @@
+{
+ "src_page": 17,
+ "qnum": "10",
+ "stem": "고혈압 환자 ramipril로 치료중 Cr 상승하여 Amlodipine으로 치료 하였지만 혈압이 잘 조절되지 않았다. 검사는?",
+ "options": [
+  "plasma renin aldosterone test",
+  "24h urine metanephrine, catecholamine",
+  "1g dexamethasone suppression test",
+  "tredmil test",
+  "holter monitor",
+  "adrenal CT",
+  "경식도 초음파",
+  "Angiography",
+  "수면다원검사"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "R-type",
+  "options_unusual"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-10",
+ "stem_clean": "고혈압 환자 ramipril로 치료중 Cr 상승하여 Amlodipine으로 치료 하였지만 혈압이 잘 조절되지 않았다. 검사는?",
+ "options_clean": [
+  "plasma renin aldosterone test",
+  "24h urine metanephrine, catecholamine",
+  "1g dexamethasone suppression test",
+  "tredmil test",
+  "holter monitor",
+  "adrenal CT",
+  "경식도 초음파",
+  "Angiography",
+  "수면다원검사"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['tredmil'] extra=['treadmill']"
+}

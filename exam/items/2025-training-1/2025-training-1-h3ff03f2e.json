@@ -1,0 +1,43 @@
+{
+ "src_page": 30,
+ "qnum": null,
+ "stem": "48세 남자가 3주 전부터 피곤하다며 왔다. 혈압 120/74 mmHg, 맥박 70회/분, 호흡 16회/분, 체온은 36.6°C이다. 공막에 황달이 있고, 양쪽 손바닥에 홍반이 보인다. 복부진찰에서 이상은 없다. 혈액검사 결과는 다음과 같다. 치료제는? AST/ALT 405/474 U/L, total/direct bilirubin 3.9/0.8 mg/dL, total protein/albumin 6.0/3.2 g/dL, PT INR 1.4, aPTT 34.0 s, IgG anti-HAV (+), IgM anti-HAV (-), anti-HCV (-), HBsAg (+), anti-HBs (-), HBeAg (-), anti-HBe (+), HBV DNA 15,000 IU/mL",
+ "options": [
+  "adefovir",
+  "ribavirin",
+  "lamivudine",
+  "tenofovir",
+  "telbivudine"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h3ff03f2e",
+ "images": [
+  "exam/images/2025-training-1/p0030-3.webp"
+ ],
+ "stem_raw": "48세 남자가 3주 전부터 피곤하다며 왔다. 혈압 120/74 mmHg, 맥박 70회/분, 호흡 16회/분, 체온은 36.6°C이다. 공막에 황달이 있고, 양쪽 손바닥에 홍반이 보인다. 복부진찰에서 이상은 없다. 혈액검사 결과는 다음과 같다. 치료제는? AST/ALT 405/474 U/L, total/direct bilirubin 3.9/0.8 mg/dL, total protein/albumin 6.0/3.2 g/dL, PT INR 1.4, aPTT 34.0 s, IgG anti-HAV (+), IgM anti-HAV (-), anti-HCV (-), HBsAg (+), anti-HBs (-), HBeAg (-), anti-HBe (+), HBV DNA 15,000 IU/mL",
+ "stem_clean": "48세 남자가 3주 전부터 피곤하다며 내원하였다. 혈압 120/74 mmHg, 맥박 70회/분, 호흡 16회/분, 체온 36.6°C이다. 공막에 황달이 있고, 양쪽 손바닥에 홍반이 보인다. 복부진찰에서 이상은 없다. 혈액검사 결과는 다음과 같다. 치료제는? AST/ALT 405/474 U/L, total/direct bilirubin 3.9/0.8 mg/dL, total protein/albumin 6.0/3.2 g/dL, PT INR 1.4, aPTT 34.0 s, IgG anti-HAV (+), IgM anti-HAV (-), anti-HCV (-), HBsAg (+), anti-HBs (-), HBeAg (-), anti-HBe (+), HBV DNA 15,000 IU/mL",
+ "options_raw": [
+  "adefovir",
+  "ribavirin",
+  "lamivudine",
+  "tenofovir",
+  "telbivudine"
+ ],
+ "options_clean": [
+  "adefovir",
+  "ribavirin",
+  "lamivudine",
+  "tenofovir",
+  "telbivudine"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,24 @@
+{
+ "src_page": 49,
+ "qnum": null,
+ "stem": "비장 적출자 예방접종 예방접종3가지 고르기",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-hdc8f9c31",
+ "stem_raw": "비장 적출자 예방접종 예방접종3가지 고르기",
+ "stem_clean": "비장 적출자에서 예방접종해야 하는 백신 3가지를 고르시오.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

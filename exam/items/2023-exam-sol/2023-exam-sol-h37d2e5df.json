@@ -1,0 +1,25 @@
+{
+ "src_page": 90,
+ "qnum": null,
+ "stem": "운동 후 통증 어깨인지 가슴인지 통증",
+ "options": [],
+ "answer": "MPS",
+ "answer_source": "전공의 카페",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h37d2e5df",
+ "answer_raw": "MPS",
+ "stem_raw": "운동 후 통증 어깨인지 가슴인지 통증",
+ "stem_clean": "운동 후 통증이 어깨인지 가슴인지 구분이 되지 않는다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

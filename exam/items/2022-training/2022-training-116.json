@@ -1,0 +1,34 @@
+{
+ "src_page": 134,
+ "qnum": "116",
+ "stem": "30세 여자가 10년 전부터 손이 떨린다며 왔다. 술을 마시면 손떨림이 호전되지만 술이 깨면 조금 더 심해질 때가 있었다. 가족 중에 어머니와 언니가 비슷한 손떨림 증상이 있었다. 혈압 130/60 mmHg, 맥박 78 회/분, 호흡 18 회/분, 체온 36.8도 이다. 가만히 손을 내려놓고 있으면 떨리지 않는데 양손을 앞으로 뻗으면 떨림이 나타나며, 손으로 글을 쓰게 했을 때도 떨림이 나타난다. 사지 근력과 깊음걸이는 정상이다. 검사 결과는 다음과 같다. 치료제는?\nTSH 1.77 mIU/L (참고치 0.34-4.25), free T4 1.12 ng/dL (참고치 0.70-1.24),\nNa+/K+/Cl- 135/4.5/108 mEq/L,\nceruloplasmin 25 mg/dL (참고치 25-63 mg/dL)",
+ "options": [
+  "레보도파",
+  "프로프라놀롤",
+  "디아제팜",
+  "가바펜틴",
+  "페니실라민"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "[신경과]\n본태떨림 essential tremor\n- 활동성 떨림 - 빠른 진동, 운동성, 경직x, 교형이상x\n- 떨림 유발 약물 - Metoclopramide, Levosulpiride, fluoxetine, valproic acid\n- tx. : 설명 안심 - beta blocker (propranolol), 항경련제 (primidone)\n=> action tremor 로 본태성 떨림에 가까움 - BB",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-116",
+ "answer_raw": "2",
+ "stem_clean": "30세 여자가 10년 전부터 손이 떨린다며 왔다. 술을 마시면 손떨림이 호전되지만 술이 깨면 조금 더 심해질 때가 있었다. 가족 중에 어머니와 언니가 비슷한 손떨림 증상이 있었다. 혈압 130/60 mmHg, 맥박 78 회/분, 호흡 18 회/분, 체온 36.8도 이다. 가만히 손을 내려놓고 있으면 떨리지 않는데 양손을 앞으로 뻗으면 떨림이 나타나며, 손으로 글을 쓰게 했을 때도 떨림이 나타난다. 사지 근력과 깊음걸이는 정상이다. 검사 결과는 다음과 같다. 치료제는?\nTSH 1.77 mIU/L (참고치 0.34-4.25), free T4 1.12 ng/dL (참고치 0.70-1.24),\nNa+/K+/Cl- 135/4.5/108 mEq/L,\nceruloplasmin 25 mg/dL (참고치 25-63 mg/dL)",
+ "options_clean": [
+  "레보도파",
+  "프로프라놀롤",
+  "디아제팜",
+  "가바펜틴",
+  "페니실라민"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.34', '0.70', '1.12', '1.24', '1.77'] extra=[]"
+}

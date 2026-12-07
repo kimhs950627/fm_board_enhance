@@ -1,0 +1,35 @@
+{
+ "src_page": 77,
+ "qnum": null,
+ "stem": "왼쪽 늑골 골절되어서 입원중인데 입원 이틀째부터 왼쪽 어깨가 아프고 어지럽다? T11, 12 골절, 혈압 90으로 떨어짐",
+ "options": [
+  "비장파열",
+  "cardiac tamponade",
+  "기흉"
+ ],
+ "answer": "1",
+ "answer_source": "원문(족보 문제)",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h0466299c",
+ "answer_raw": "1",
+ "stem_raw": "왼쪽 늑골 골절되어서 입원중인데 입원 이틀째부터 왼쪽 어깨가 아프고 어지럽다? T11, 12 골절, 혈압 90으로 떨어짐",
+ "stem_clean": "왼쪽 늑골 골절로 입원 중인 환자가 입원 이틀째부터 왼쪽 어깨가 아프고 어지럽다. T11, 12 골절이 있고 혈압이 90으로 떨어졌다.",
+ "options_raw": [
+  "비장파열",
+  "cardiac tamponade",
+  "기흉"
+ ],
+ "options_clean": [
+  "비장파열",
+  "심장압전(cardiac tamponade)",
+  "기흉"
+ ],
+ "rewrite": "ok"
+}

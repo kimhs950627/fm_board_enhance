@@ -1,0 +1,40 @@
+{
+ "src_page": 35,
+ "qnum": null,
+ "stem": "48세 여자가 1달 전부터 온 몸이 가렵고 피로하다며 왔다. 특이 병력이나 복용 중인 약물은 없다. 혈압 116/76 mmHg,\n맥박 82회/분, 호흡 16회/분, 체온은 36.5°C이다. 결막은 창백하고, 피부에는 여기저기 긁어서 생긴 찰과상이 있다. 혈액검\n사 결과는 다음과 같다. 말초혈액퍼바른검사 <사진>이다. 조치는?\n\nHb 8.3 g/dL, Hct 26.7%, MCV 78.1 fl (참고치, 79-93.3),\nWBC 5,150/mm³, platelet 315,000/mm³,\nFBS 90 mg/dL, HbA1c 5.7%,\nNa⁺/K⁺/Cl⁻ 141/4.3/103 mEq/L,\nAST/ALT 15/12 U/L, total bilirubin 0.16 mg/dL,\nBUN/Cr 12/0.69 mg/dL,\nTSH 2.3 mIU/L (참고치, 0.34-4.25),\nfT4 1.14 ng/dL (참고치, 0.8-1.7)",
+ "options": [
+  "경과관찰",
+  "습도 유지",
+  "보습제 도포",
+  "국소스테로이드 도포",
+  "철분제 경구 투여"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "말초혈액 도말 사진 (상)",
+  "말초혈액 도말 사진 (하)"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h3f6bacba",
+ "images": [
+  "exam/images/2025-training-1/p0035-1.webp",
+  "exam/images/2025-training-1/p0035-2.webp"
+ ],
+ "stem_clean": "48세 여자가 1달 전부터 온 몸이 가렵고 피로하다며 왔다. 특이 병력이나 복용 중인 약물은 없다. 혈압 116/76 mmHg,\n맥박 82회/분, 호흡 16회/분, 체온은 36.5°C이다. 결막은 창백하고, 피부에는 여기저기 긁어서 생긴 찰과상이 있다. 혈액검\n사 결과는 다음과 같다. 말초혈액퍼바른검사 <사진>이다. 조치는?\n\nHb 8.3 g/dL, Hct 26.7%, MCV 78.1 fl (참고치, 79-93.3),\nWBC 5,150/mm³, platelet 315,000/mm³,\nFBS 90 mg/dL, HbA1c 5.7%,\nNa⁺/K⁺/Cl⁻ 141/4.3/103 mEq/L,\nAST/ALT 15/12 U/L, total bilirubin 0.16 mg/dL,\nBUN/Cr 12/0.69 mg/dL,\nTSH 2.3 mIU/L (참고치, 0.34-4.25),\nfT4 1.14 ng/dL (참고치, 0.8-1.7)",
+ "options_clean": [
+  "경과관찰",
+  "습도 유지",
+  "보습제 도포",
+  "국소스테로이드 도포",
+  "철분제 경구 투여"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.16', '0.34', '0.69', '0.8', '1.14'] extra=[]"
+}

@@ -1,0 +1,24 @@
+{
+ "src_page": 48,
+ "qnum": null,
+ "stem": "#사우디아라비아 갈 예정인 사람 예방접종 어떤 것? (족보 그대로인데 R형 아님)",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h1d7dadd1",
+ "stem_raw": "#사우디아라비아 갈 예정인 사람 예방접종 어떤 것? (족보 그대로인데 R형 아님)",
+ "stem_clean": "사우디아라비아에 갈 예정인 사람에게 필요한 예방접종은 무엇인가?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

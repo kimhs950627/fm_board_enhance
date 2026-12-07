@@ -1,0 +1,33 @@
+{
+ "src_page": 3,
+ "qnum": "33",
+ "stem": "HBsAg, HBeAg 양성인 환자, DNA 3,800IU, AST/ALT 살짝 높은 환자. 1개월 뒤 해야할 것?",
+ "options": [
+  "간생검",
+  "AFP",
+  "간섬유화",
+  "복부CT",
+  "HBeAg, HBeAb 검사"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-33",
+ "stem_clean": "HBsAg, HBeAg 양성인 환자, DNA 3,800IU, AST/ALT 살짝 높은 환자. 1개월 뒤 해야할 것?",
+ "options_clean": [
+  "간생검",
+  "AFP",
+  "간섬유화",
+  "복부CT",
+  "HBeAg, HBeAb 검사"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['alt'] extra=['hbv']"
+}

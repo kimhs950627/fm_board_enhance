@@ -1,0 +1,41 @@
+{
+ "src_page": 65,
+ "qnum": "3",
+ "stem": "50세 남자가 팔이 저리고 입맛이 없고 힘이 없다며 왔다. 5년 전 위궤양으로 인해 위아전절제술을 받았다고 한다. Hb 9.2 WBC 3200 Plt 80,000. PBS는 다음과 같다(사진) 검사는?",
+ "options": [
+  "serum folate",
+  "serum ferritin",
+  "BM Biopsy",
+  "serum MMA",
+  "Intrinsic factor IgG ??"
+ ],
+ "answer": "serum MMA",
+ "answer_source": "작성자 메모",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "PBS 사진"
+ ],
+ "flags": [
+  "qnum_ambiguous"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-3",
+ "answer_raw": "serum MMA",
+ "stem_clean": "50세 남자가 팔이 저리고 입맛이 없고 힘이 없다며 왔다. 5년 전 위궤양으로 인해 위아전절제술을 받았다고 한다. Hb 9.2 WBC 3200 Plt 80,000. PBS는 다음과 같다(사진) 검사는?",
+ "options_clean": [
+  "serum folate",
+  "serum ferritin",
+  "BM Biopsy",
+  "serum MMA",
+  "Intrinsic factor IgG ??"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['80000.', 'biopsy'] extra=['80000']",
+ "images": [
+  "exam/images/2021-exam/p0065-page.webp"
+ ]
+}

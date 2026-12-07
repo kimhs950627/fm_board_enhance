@@ -1,0 +1,36 @@
+{
+ "src_page": 63,
+ "qnum": "50",
+ "stem": "55세 농부가 4일 전부터 갑자기 발생한 고열과 오한, 두통, 근육통, 오심, 구토로 왔다. 두통은 안구 뒤쪽으로 심하게 아픈 양상이었으며, 눈부심이 동반되었다. 기침, 흉통과 함께 가래에서 피가 섞여 나왔으며, 종아리와 등의 근육통을 호소하였다. 결막 충혈, 안구 점막의 발적, 간비종대 소견이 있고, 검사 결과는 아래와 같다. 진단은?\nWBC 20,000/mm3, Hb 11.0 g/dL, platelet 500,000/mm3, ESR 80 mm/h, total/direct bilirubin 2.5/1.2 mg/dL, U/A protein (+), WBC 5-10/HPF",
+ "options": [
+  "말라리아",
+  "폐흡충증",
+  "쯔쯔가무시병",
+  "렙토스피라증",
+  "유행성 출혈열"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "[감염내과]\n렙토스피라증 (Leptospirosis) : Leptospira interrogans, Leptospira biflexa\n8-11월 농촌에서 추수철에 (홍수 홍) - 개, 소, 돼지 등 소변 -> 물, 토양 오염 -> 피부 상처, 결막,중이\n다. 등물 통해 감염 (직접 전파, 매개 유충 없음)\n증상 - Vasculitis, Liver, Lung (hemorrhage)\n진단 - blood, CSF, urine culture - screening 은 slide agglutination test\n치료 - 가는한 빠르게 항생제, Doxycycline PO -> severe 하면 penicillin G IV\n말라리아 (Malaria) : P. vivax (삼일열원충, 국내 토착), P. falciparum (열대열원충, 해외여행 후)\n증상 - 독감과 같은 증상 (주기적 발열, 오한, 심한 발한) + 비비대, 간비대, 황달, anemia, thrombocytopenia\n진단 - PBS 에서 malaria 원충 확인으로 확진\n치료 - Chloroquine or Amodiaquine - P. vivax, P. ovale 는 hepatic form 제거 위해 primaquine\nArtemisinine + (sulfadoxine / pyrimethamine 또는 amodiaquine) - P. falciparum\n예방 - chloroquine-sensitive area (chloroquine), chloroquine-resistance area (아프리카, 동남아시아, 인도, 남미 - Mefloquine), Mefloquine-resistant area (베트남, 태국의 미얀마 국경, 캄보디아 국경 (Atovaquone-proguanil or Doxycycline) cf. 임산부 : chloroquine, proguanil 은 괜찮음, Mefloquine 은 1분기에 피하고 2,3분기 가능\n폐흡충증 (Paragonimiasis) : 덜 익힌 민물가재, 게 - fever, cough, dyspnea, chest pain, 객혈 - CXR 에서 ring cyst, pleural effusions, pneumothorax - 진단 stool, sputum, pleural fulid 에서 ova 발견 - 치료 praziquantel\n쯔쯔가무시병 (Scrub typhus, Tsutsugamushi fever) : *숲, 논에 들어간 특징적 병력, 가피 - O. tsutsugamushi, 흄열 통해 감염\n- 증상 : 발열, 두통, 림프절 종대, 가피 (Eschar, 검은색, 소양감 통증 없음, 가죽 특징적), 피부 발진 (반점구진 상으로 몸통, 사지 호발)\n- 진단 : 임상 양상, 특징적 가피 소견 - 확진은 IFA (immunofluorescent assay)\n- 치료 : Doxycycline PO, azithromycin PO, chloramphenicol PO\n유행성 출혈열 (Hemorrhagic fever with renal syndrome, HFRS) : 우리나라 Hantaan virus, Seoul virus\n설치류 (rodent) 오줌, 호흡기 감염; 증상 - 출혈 경향, 발열, 신부전 - 결막 충혈, 혈압 저하, thrombocytopenia\n치료 - 내증적 치료\n답. 4) 렙토스피라증",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-50",
+ "answer_raw": "4",
+ "stem_clean": "55세 농부가 4일 전부터 갑자기 발생한 고열과 오한, 두통, 근육통, 오심, 구토로 왔다. 두통은 안구 뒤쪽으로 심하게 아픈 양상이었으며, 눈부심이 동반되었다. 기침, 흉통과 함께 가래에서 피가 섞여 나왔으며, 종아리와 등의 근육통을 호소하였다. 결막 충혈, 안구 점막의 발적, 간비종대 소견이 있고, 검사 결과는 아래와 같다. 진단은?\nWBC 20,000/mm3, Hb 11.0 g/dL, platelet 500,000/mm3, ESR 80 mm/h, total/direct bilirubin 2.5/1.2 mg/dL, U/A protein (+), WBC 5-10/HPF",
+ "options_clean": [
+  "말라리아",
+  "폐흡충증",
+  "쯔쯔가무시병",
+  "렙토스피라증",
+  "유행성 출혈열"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1.2', '10', '11.0', '2.5', '20000'] extra=[]"
+}

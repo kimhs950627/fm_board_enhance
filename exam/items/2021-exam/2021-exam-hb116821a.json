@@ -1,0 +1,35 @@
+{
+ "src_page": 51,
+ "qnum": null,
+ "stem": "Copd도 비슷한 문제 있었는데 mMRC1 추간증상 악화 1회",
+ "options": [
+  "salbutamol(SABA)",
+  "indacaterol(??부정확한데 봤든 LABA)",
+  "Ipratopium(SAMA)",
+  "Tiotropium(LAMA)",
+  "LAMA+LABA"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "uncertain"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-hb116821a",
+ "stem_clean": "Copd도 비슷한 문제 있었는데 mMRC1 추간증상 악화 1회",
+ "options_clean": [
+  "salbutamol(SABA)",
+  "indacaterol(??부정확한데 봤든 LABA)",
+  "Ipratopium(SAMA)",
+  "Tiotropium(LAMA)",
+  "LAMA+LABA"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['ipratopium', 'mmrc1'] extra=['ipratropium', 'mmrc']"
+}

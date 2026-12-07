@@ -1,0 +1,46 @@
+{
+ "src_page": 7,
+ "qnum": "07",
+ "stem": "60세 남자가 1주일 전부터 시작된 발열, 오한, 구역, 구토로 왔다. 당뇨병으로 인슐린 치료 중이다. 혈액검사 결과는 아래와 같다. 복부 컴퓨터단층촬영 <사진> 이다. 조치는? WBC 14,800/mm3, Hb 12.4 g/dL, Hct 39.5%, platelet 175,000/mm3 AST/ALT/ALP/GGT 38/110/225/355 U/L, total/direct bilirubin 0.74/0.40 mg/dL",
+ "options": [
+  "ERCP",
+  "TACE",
+  "간 절제",
+  "고주파 열치료",
+  "경피적 배액"
+ ],
+ "answer": "5",
+ "answer_source": "정답",
+ "explanation": "[소화기내과]\n간농양(Liver abscess) : K. pneumoniae m/c - 발열, RUQ pain, guarding tenderness, ALP 증가\n- 치료 : 경피적 배액, 항생제 치료; cephalosporin + metronidazole cf. 아메바성은 metronidazole\n답: 5) 경피적 배액",
+ "explanation_source": "소화기내과",
+ "images_hint": [
+  "복부 CT 이미지 2장"
+ ],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-07",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2020-training/p0007-page.webp"
+ ],
+ "stem_raw": "60세 남자가 1주일 전부터 시작된 발열, 오한, 구역, 구토로 왔다. 당뇨병으로 인슐린 치료 중이다. 혈액검사 결과는 아래와 같다. 복부 컴퓨터단층촬영 <사진> 이다. 조치는? WBC 14,800/mm3, Hb 12.4 g/dL, Hct 39.5%, platelet 175,000/mm3 AST/ALT/ALP/GGT 38/110/225/355 U/L, total/direct bilirubin 0.74/0.40 mg/dL",
+ "stem_clean": "60세 남자가 1주일 전부터 시작된 발열, 오한, 구역, 구토로 왔다. 당뇨병으로 인슐린 치료 중이다. 혈액검사 결과는 아래와 같다. 복부 컴퓨터단층촬영 사진은 아래와 같다. 조치는? WBC 14,800/mm3, Hb 12.4 g/dL, Hct 39.5%, platelet 175,000/mm3, AST/ALT/ALP/GGT 38/110/225/355 U/L, total/direct bilirubin 0.74/0.40 mg/dL",
+ "options_raw": [
+  "ERCP",
+  "TACE",
+  "간 절제",
+  "고주파 열치료",
+  "경피적 배액"
+ ],
+ "options_clean": [
+  "ERCP",
+  "TACE",
+  "간 절제",
+  "고주파 열치료",
+  "경피적 배액"
+ ],
+ "rewrite": "ok"
+}

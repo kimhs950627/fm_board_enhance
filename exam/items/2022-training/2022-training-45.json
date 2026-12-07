@@ -1,0 +1,41 @@
+{
+ "src_page": 53,
+ "qnum": "45",
+ "stem": "65세 여자가 6개월 전부터 시작된 떨림으로 왔다. 떨림은 안정시에도 나타났으며, 감각이상은 없었다. 어지럽지는 않았으나, 최근에 걷다가 넘어지는 일이 잦았다. 체중 변화는 없었다. 혈압 122/74 mmHg, 맥박 72 회/분, 호흡 18 회/분, 체온 36.3도 였다. 치료제는?",
+ "options": [
+  "levodopa",
+  "haloperidol",
+  "propranolol",
+  "clonazepam",
+  "methimazole"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": "파킨슨증후군 (Parkinsonism) : 운동 완만, 근경직, 안정 떨림 (resting tremor) - 파킨슨병, 정상압수두증 (NPH)\n파킨슨병 (Parkinson's disease) : Resting tremor, rigidity, bradykinesia, postural instability - 치료 Levodopa\ncf. 본태성 떨림 : 치료 beta-blocker (propranolol)\n정상압수두증 (NPH) : 보행장애, 요실금, 기억력 장애 - 뇌실-복강간 단갈술\n이차성 파킨슨증 : 약물 유도성 - 도파민 수용체를 고갈 시키는 약물 - 항정신병약, Levosulpiride",
+ "explanation_source": "신경과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-45",
+ "answer_raw": "1",
+ "stem_raw": "65세 여자가 6개월 전부터 시작된 떨림으로 왔다. 떨림은 안정시에도 나타났으며, 감각이상은 없었다. 어지럽지는 않았으나, 최근에 걷다가 넘어지는 일이 잦았다. 체중 변화는 없었다. 혈압 122/74 mmHg, 맥박 72 회/분, 호흡 18 회/분, 체온 36.3도 였다. 치료제는?",
+ "stem_clean": "65세 여자가 6개월 전부터 시작된 떨림으로 왔다. 떨림은 안정시에도 나타났으며, 감각이상은 없었다. 어지럽지는 않았으나, 최근에 걷다가 넘어지는 일이 잦았다. 체중 변화는 없었다. 혈압 122/74 mmHg, 맥박 72회/분, 호흡 18회/분, 체온 36.3도였다. 치료제는?",
+ "options_raw": [
+  "levodopa",
+  "haloperidol",
+  "propranolol",
+  "clonazepam",
+  "methimazole"
+ ],
+ "options_clean": [
+  "levodopa",
+  "haloperidol",
+  "propranolol",
+  "clonazepam",
+  "methimazole"
+ ],
+ "rewrite": "ok"
+}

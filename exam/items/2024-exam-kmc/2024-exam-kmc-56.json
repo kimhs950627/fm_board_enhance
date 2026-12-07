@@ -1,0 +1,46 @@
+{
+ "src_page": 57,
+ "qnum": "56",
+ "stem": "30대 여성이 기침을 주소로 내원하였다. 인후두내시경소견은 사진과 같다, 환자는 침을 삼킬 때 불편감을 호소하였다. 적절한 치료는?",
+ "options": [
+  "Chlorpheniramine",
+  "Salbutamol",
+  "Esomeprazole",
+  "Fluticasone",
+  "Azithromycin"
+ ],
+ "answer": "1",
+ "answer_source": "가답안 by KMC",
+ "explanation": "복기기반-KMC제작문제\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 느낀게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n주어진 사진상 보이는 침은 PND를 시사합니다. PND는 만성기침의 주요 원인중 하나이며 1세대 항히스타민제가 점액분비를 감소시켜 증상을 개선합니다, 슈도에페드린 같이주면 더욱 좋습니다.\n\n4] 오답신지 해설 By KMC :\n1. Chlorpheniramine : 1세대 항히스, 정답\n2. Salbutamol : SABA\n3. Esomeprazole : PPI는 NPRD/GERD에 사용합니다. 답이되려면 속이 쓰리다거나 상복부 불편감이 동반되어야겠죠\n4. Fluticasone : INS는 PND의 1차치료제가 아닙니다.\n5. Azithromycin : 아직 감염소견 (미열지속)등이 없죠?\n\n5] 채팅방 복기내용\n여자에 목에 침넘어가는 사진\nPND 있는거고 답은 항히스타민 1세대\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "인후두 내시경 사진 2장"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-56",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2024-exam-kmc/p0057-1.webp"
+ ],
+ "stem_raw": "30대 여성이 기침을 주소로 내원하였다. 인후두내시경소견은 사진과 같다, 환자는 침을 삼킬 때 불편감을 호소하였다. 적절한 치료는?",
+ "stem_clean": "30대 여성이 기침을 주소로 내원하였다. 인후두내시경 소견은 사진과 같다. 환자는 침을 삼킬 때 불편감을 호소하였다. 적절한 치료는?",
+ "options_raw": [
+  "Chlorpheniramine",
+  "Salbutamol",
+  "Esomeprazole",
+  "Fluticasone",
+  "Azithromycin"
+ ],
+ "options_clean": [
+  "Chlorpheniramine",
+  "Salbutamol",
+  "Esomeprazole",
+  "Fluticasone",
+  "Azithromycin"
+ ],
+ "rewrite": "ok"
+}

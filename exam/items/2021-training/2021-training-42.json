@@ -1,0 +1,46 @@
+{
+ "src_page": 54,
+ "qnum": "42",
+ "stem": "50세 남자가 sildenafil 복용 후 4시간 이상 발기가 지속되면서, 음경 통증이 심해져서 왔다. 조치는?",
+ "options": [
+  "lidocaine 국소 도포",
+  "fluoxetine 경구 투여",
+  "finasteride 경구 투여",
+  "ephedrine 해면체 주사",
+  "dexamethasone 해면체 주사"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "성기능 장애, 발기 부전 (Erectile Dysfunction) : 심리적 불안, 정신과적 문제 - DM, HTN, 신장질환, 만성 간질환 - PDE5 inhibitor (Sildenafil (Viagra))\nSildenafil : 50mg, 100mg, 용량 확정제 - s/e 두통, 안면홍조, 발열\n발기지속증 (Priapism) : 발기가 수시간~수일동안 가라앉지 않음 - 비아그라, 테스토스테론 과다\n허혈성, 비허혈성 - 치료 패닐에프린 음경에 직접 주사, 수술적 요법 (해면체에서 혈액 제거)",
+ "explanation_source": "비뇨의학과",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-42",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2021-training/p0054-1.webp"
+ ],
+ "stem_raw": "50세 남자가 sildenafil 복용 후 4시간 이상 발기가 지속되면서, 음경 통증이 심해져서 왔다. 조치는?",
+ "stem_clean": "50세 남자가 sildenafil 복용 후 4시간 이상 발기가 지속되면서 음경 통증이 심해져서 왔다. 조치는?",
+ "options_raw": [
+  "lidocaine 국소 도포",
+  "fluoxetine 경구 투여",
+  "finasteride 경구 투여",
+  "ephedrine 해면체 주사",
+  "dexamethasone 해면체 주사"
+ ],
+ "options_clean": [
+  "lidocaine 국소 도포",
+  "fluoxetine 경구 투여",
+  "finasteride 경구 투여",
+  "ephedrine 해면체 주사",
+  "dexamethasone 해면체 주사"
+ ],
+ "rewrite": "ok"
+}

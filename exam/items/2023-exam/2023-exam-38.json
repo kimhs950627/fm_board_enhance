@@ -1,0 +1,42 @@
+{
+ "src_page": 28,
+ "qnum": "38",
+ "stem": "67대 환자 3달 전부터 호흡곤란 점차 악화. 계단 올라가는 것도 힘들었다... FVC 64% FEV1 80대? FEV1/FVC 80대?\nchest x ray / ct 주어짐 both lower lobe에 honeycomb 소견",
+ "options": [
+  "기관지확장증",
+  "Nonspecific interstitial pneumonia",
+  "Acute Interstitial Pneumonia",
+  "IPF",
+  "만성폐쇄성폐질환"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "chest x ray / ct 주어짐 both lower lobe에 honeycomb 소견"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-38",
+ "images": [
+  "exam/images/2023-exam/p0028-1.webp",
+  "exam/images/2023-exam/p0028-2.webp",
+  "exam/images/2023-exam/p0028-3.webp"
+ ],
+ "stem_clean": "67대 환자 3달 전부터 호흡곤란 점차 악화. 계단 올라가는 것도 힘들었다... FVC 64% FEV1 80대? FEV1/FVC 80대?\nchest x ray / ct 주어짐 both lower lobe에 honeycomb 소견",
+ "options_clean": [
+  "기관지확장증",
+  "Nonspecific interstitial pneumonia",
+  "Acute Interstitial Pneumonia",
+  "IPF",
+  "만성폐쇄성폐질환"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['both', 'lower', 'ray'] extra=[]"
+}

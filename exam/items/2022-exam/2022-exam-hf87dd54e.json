@@ -1,0 +1,33 @@
+{
+ "src_page": 26,
+ "qnum": null,
+ "stem": "35세. 결레질 하다가 무릎 충창. 열감 수동 능동 운동에 통증 없음",
+ "options": [
+  "cellulitis",
+  "bakers cyst",
+  "prepatella bursitis",
+  "pes anserine bursitis",
+  "patella tendonitis"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "두번째문제 슬라이드셤 족보에있었던걸로기억해요 근데 그게답이 housemaid 어쨌고로되있는데 prepatella bursitis랑 동의어로써서 족보그대로나온것같아요.",
+ "explanation_source": "필기",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-hf87dd54e",
+ "stem_clean": "35세. 결레질 하다가 무릎 충창. 열감 수동 능동 운동에 통증 없음",
+ "options_clean": [
+  "cellulitis",
+  "bakers cyst",
+  "prepatella bursitis",
+  "pes anserine bursitis",
+  "patella tendonitis"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['bakers', 'patella', 'prepatella', 'tendonitis'] extra=['baker', 'patellar', 'prepatellar', 'tendinitis']"
+}

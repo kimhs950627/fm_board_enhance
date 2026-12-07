@@ -1,0 +1,199 @@
+/* 기출 문제 탭 — 목록 페이지(index.html)용.
+ * mobile/items.json 을 그대로 읽어 같은 문항을 데스크톱 폭에 맞게 그린다.
+ * 정답·해설은 접힌 채로 두고 고른 보기에서만 채점한다.
+ */
+(function () {
+  "use strict";
+  var root = document.getElementById("examList");
+  if (!root) return;
+
+  var STATE_KEY = "fm_index_exam_v1";
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(STATE_KEY) || "{}"); } catch (e) { state = {}; }
+  state.ans = state.ans || {};
+  var save = function () { try { localStorage.setItem(STATE_KEY, JSON.stringify(state)); } catch (e) {} };
+
+  var items = [];
+  var kind = "*", div = "*", year = "*", mode = "all", randomSet = null;
+
+  function esc(v) {
+    return String(v == null ? "" : v)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function optHtml(it) {
+    var opts = it.options || [];
+    var m = String(it.answer || "").match(/(\d)/);
+    var ai = m ? Number(m[1]) - 1 : -1;
+    return opts.map(function (o, i) {
+      return '<button class="exam-opt" data-opt="' + (i + 1) + '"' +
+        (i === ai ? " data-correct" : "") + '>' +
+        '<span class="n">' + (i + 1) + '</span>' +
+        '<span class="t">' + esc(o) + "</span></button>";
+    }).join("");
+  }
+
+  function itemHtml(it) {
+    var badge = esc(it.div) + (it.sub ? " · " + esc(it.sub) : (it.topic && it.topic !== "기타" ? " · " + esc(it.topic) : ""));
+    var imgs = (it.images || []).map(function (src) {
+      return '<img src="' + esc(src.replace(/^assets\//, "")) + '" alt="문제 그림" loading="lazy">';
+    }).join("");
+    var hasAns = !!String(it.answer || "").trim();
+    var expl = it.explanation || "";
+    return '<article class="exam-q" id="' + esc(it.id) + '" data-id="' + esc(it.id) + '"' +
+      ' data-div="' + esc(it.div) + '" data-kind="' + esc(it.kind) + '" data-year="' + esc(it.year) + '">' +
+      '<div class="exam-qhead"><span class="exam-badge">' + badge + '</span>' +
+      '<span class="exam-qno">' + esc(it.qnum || "") + "</span></div>" +
+      '<p class="exam-stem">' + esc(it.stem) + "</p>" +
+      (imgs ? '<div class="exam-imgs">' + imgs + "</div>" : "") +
+      (it.imageNote ? '<p class="exam-imgnote">' + esc(it.imageNote) + "</p>" : "") +
+      '<div class="exam-opts">' + optHtml(it) + "</div>" +
+      '<div class="exam-qfoot"><span>' + esc(it.year) + " / " + esc(it.kind) + "</span>" +
+      (it.flags && it.flags.length ? '<span class="exam-flag">' + esc(it.flags.join(",")) + "</span>" : "") +
+      "</div>" +
+      '<details class="exam-reveal"><summary>정답' + (expl ? " · 해설" : "") + "</summary>" +
+      '<div class="exam-ans"><p>정답 <b>' + (hasAns ? esc(it.answer) : "원문에 없음") + "</b></p>" +
+      (expl
+        ? '<div class="exam-expl"><div class="exam-explhead">해설 <span class="exam-src">' + esc(it.exsrc || "원문") + "</span></div><p>" +
+          esc(expl).replace(/\n/g, "<br>") + "</p></div>"
+        : '<p class="exam-noexpl">해설 없음</p>') +
+      "</div></details></article>";
+  }
+
+  function cards() { return Array.prototype.slice.call(root.querySelectorAll(".exam-q")); }
+
+  function matches(q) {
+    return (kind === "*" || q.dataset.kind === kind) &&
+           (div === "*" || q.dataset.div === div) &&
+           (year === "*" || q.dataset.year === year);
+  }
+
+  function apply() {
+    var shown = cards().filter(matches);
+    if (mode === "random" && randomSet) shown = shown.filter(function (q) { return randomSet[q.dataset.id]; });
+    var set = {};
+    shown.forEach(function (q) { set[q.dataset.id] = 1; });
+    cards().forEach(function (q) { q.hidden = !set[q.dataset.id]; });
+    document.getElementById("examCount").textContent = shown.length + "문항";
+  }
+
+  function buildFilters() {
+    var cs = cards();
+    var divs = Array.from(new Set(cs.map(function (q) { return q.dataset.div; })))
+      .sort(function (a, b) { return a.localeCompare(b, "ko"); });
+    var years = Array.from(new Set(cs.map(function (q) { return q.dataset.year + "|" + q.dataset.kind; })))
+      .sort(function (a, b) { return b.localeCompare(a); });
+    document.getElementById("examDivFilters").innerHTML =
+      '<button class="chip on" data-div="*">대단원 전체</button>' +
+      divs.map(function (d) { return '<button class="chip" data-div="' + esc(d) + '">' + esc(d) + "</button>"; }).join("");
+    document.getElementById("examYearFilters").innerHTML =
+      '<button class="chip on" data-year="*">전체 연도</button>' +
+      years.map(function (y) {
+        var p = y.split("|");
+        return '<button class="chip" data-year="' + esc(p[0]) + '" data-ykind="' + esc(p[1]) + '">' +
+          esc(p[0]) + " " + (p[1] === "전문의시험" ? "기출" : "인트") + "</button>";
+      }).join("");
+  }
+
+  function setMode(m) {
+    mode = m; randomSet = null;
+    Array.prototype.forEach.call(document.querySelectorAll("#examModes .chip"), function (b) {
+      b.classList.toggle("on", b.dataset.mode === m);
+    });
+    document.getElementById("examYearFilters").hidden = m !== "year";
+    document.getElementById("examDivFilters").hidden = m !== "subject";
+    document.getElementById("examYearFilters").style.display = m === "year" ? "" : "none";
+    document.getElementById("examDivFilters").style.display = m === "subject" ? "" : "none";
+    document.getElementById("examRandRow").hidden = m !== "random";
+    if (m !== "all") { year = "*"; div = "*"; }
+    if (m === "random") { runRandom(); return; }
+    apply();
+  }
+
+  function runRandom() {
+    var pool = cards().filter(matches);
+    if (!pool.length) { document.getElementById("examCount").textContent = "0문항"; return; }
+    var input = document.getElementById("examRandN");
+    var n = Math.max(1, Math.min(Number(input.value) || 20, pool.length));
+    input.value = n;
+    var arr = pool.slice();
+    for (var i = arr.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = arr[i]; arr[i] = arr[j]; arr[j] = t;
+    }
+    var picked = arr.slice(0, n);
+    picked.slice().reverse().forEach(function (q) { root.insertBefore(q, root.firstChild); });
+    randomSet = {};
+    picked.forEach(function (q) { randomSet[q.dataset.id] = 1; });
+    apply();
+    root.scrollIntoView({ block: "start", behavior: "smooth" });
+  }
+
+  function restore() {
+    Object.keys(state.ans).forEach(function (id) {
+      var card = document.getElementById(id);
+      if (!card) return;
+      var a = state.ans[id];
+      var btn = card.querySelector('.exam-opt[data-opt="' + a.picked + '"]');
+      var corr = card.querySelector(".exam-opt[data-correct]");
+      if (btn) btn.classList.add("picked");
+      if (btn && !a.correct) btn.classList.add("wrong");
+      if (corr) corr.classList.add("is-correct");
+    });
+  }
+
+  root.addEventListener("click", function (e) {
+    var btn = e.target.closest(".exam-opt");
+    if (!btn) return;
+    var card = btn.closest(".exam-q");
+    var corr = card.querySelector(".exam-opt[data-correct]");
+    var ok = !!corr && btn === corr;
+    Array.prototype.forEach.call(card.querySelectorAll(".exam-opt"), function (o) {
+      o.classList.remove("picked", "wrong", "is-correct");
+    });
+    btn.classList.add("picked");
+    if (!ok) btn.classList.add("wrong");
+    if (corr) corr.classList.add("is-correct");
+    state.ans[card.dataset.id] = { picked: btn.dataset.opt, correct: ok };
+    save();
+    var rev = card.querySelector("details.exam-reveal");
+    if (rev) rev.open = true;
+  });
+
+  document.addEventListener("click", function (e) {
+    var m = e.target.closest("#examModes .chip");
+    if (m) setMode(m.dataset.mode);
+    var d = e.target.closest("#examDivFilters .chip");
+    if (d) {
+      div = d.dataset.div;
+      Array.prototype.forEach.call(document.querySelectorAll("#examDivFilters .chip"), function (x) {
+        x.classList.toggle("on", x === d);
+      });
+      apply();
+    }
+    var y = e.target.closest("#examYearFilters .chip");
+    if (y) {
+      year = y.dataset.year;
+      kind = y.dataset.ykind || "*";
+      Array.prototype.forEach.call(document.querySelectorAll("#examYearFilters .chip"), function (x) {
+        x.classList.toggle("on", x === y);
+      });
+      apply();
+    }
+    if (e.target.closest("#examRandGo")) runRandom();
+  });
+
+  fetch("mobile/items.json")
+    .then(function (r) { return r.json(); })
+    .then(function (data) {
+      items = data;
+      root.innerHTML = items.map(itemHtml).join("");
+      buildFilters();
+      restore();
+      setMode("all");
+    })
+    .catch(function () {
+      root.innerHTML = '<p class="empty">문항 데이터를 불러오지 못했습니다. 빌드가 끝났는지 확인하세요.</p>';
+    });
+})();

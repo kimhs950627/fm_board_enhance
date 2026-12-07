@@ -1,0 +1,31 @@
+{
+ "src_page": 4,
+ "qnum": "8",
+ "stem": "56세 남성이 3개월간 5kg 체중 감소로 내원하였다. 갑상선기능저하증이 있어 레보티록신을 복용 중이나 최근 피로감이 지속된다. 활력징후는 안정적이며 복통, 황달, 혈변은 없다. 혈액검사 : TSH 15.6 / CEA 92 / CA19-9 18 / CBC 정상 / LFT 정상 / BUN/Cr/eGFR 정상 시행한 영상검사상 복부 CT : 흉막/폐 주변부 기저부의 결절성 종괴 (흉막과 접함) 일 때 진단은?",
+ "options": [
+  "폐암",
+  "유암종",
+  "악성중피종",
+  "흉막섬유종"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-8",
+ "stem_clean": "56세 남성이 3개월간 5kg 체중 감소로 내원하였다. 갑상선기능저하증이 있어 레보티록신을 복용 중이나 최근 피로감이 지속된다. 활력징후는 안정적이며 복통, 황달, 혈변은 없다. 혈액검사 : TSH 15.6 / CEA 92 / CA19-9 18 / CBC 정상 / LFT 정상 / BUN/Cr/eGFR 정상 시행한 영상검사상 복부 CT : 흉막/폐 주변부 기저부의 결절성 종괴 (흉막과 접함) 일 때 진단은?",
+ "options_clean": [
+  "폐암",
+  "유암종",
+  "악성중피종",
+  "흉막섬유종"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['egfr'] extra=[]"
+}

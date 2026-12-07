@@ -1,0 +1,36 @@
+{
+ "src_page": 25,
+ "qnum": "24",
+ "stem": "갑상선 결절 발견, TSH 감소, 다음 검사는? 유사족보문항: 40대 여자 건강검진에서 1.5cm? 0.8cm? 오른쪽 갑상선 결절, TSH 0.05일 때 다음 검사는? [2021 전문의]",
+ "options": [
+  "추적관찰",
+  "갑상선스캔검사",
+  "갑상선세침흡인세포검사",
+  "갑상선우엽절제술",
+  "갑상선 전 절제술"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC :\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC : 2\n비슷한 족보문제가져옵니다\n갑상선 결절 -> TSH검사, TSH가 정상보다 낮으면 열결절,냉결절인지를 알아보기위한 갑상선 스캔을 시행합니다.\n\n4] 오답선지 해설 By KMC :\n\n5] 참고할만한 카페 / 채팅방 논의 내용 :-\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "similar_question_included"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-24",
+ "answer_raw": "2",
+ "stem_clean": "갑상선 결절 발견, TSH 감소, 다음 검사는? 유사족보문항: 40대 여자 건강검진에서 1.5cm? 0.8cm? 오른쪽 갑상선 결절, TSH 0.05일 때 다음 검사는? [2021 전문의]",
+ "options_clean": [
+  "추적관찰",
+  "갑상선스캔검사",
+  "갑상선세침흡인세포검사",
+  "갑상선우엽절제술",
+  "갑상선 전 절제술"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.05', '0.8', '1.5', '2021', '40'] extra=[]"
+}

@@ -1,0 +1,43 @@
+{
+ "src_page": 116,
+ "qnum": "71",
+ "stem": "24세 남자가 밤에 오셔서 왔다. 주의가 부족하여 오르면서 가슴이 답답하고 숨이 가빠진다. 혈압 90/50 mmHg, 맥박 98회/분, 호흡 24회/분, 체온 36.5°C이다. 처치는?",
+ "options": [
+  "salbutamol 흡입",
+  "atropine 정맥주사",
+  "esmolol 정맥주사",
+  "prednisone 경구투여",
+  "epinephrine 피하주사"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-71",
+ "images": [
+  "exam/images/2025-training-2/p0116-1.webp"
+ ],
+ "stem_raw": "24세 남자가 밤에 오셔서 왔다. 주의가 부족하여 오르면서 가슴이 답답하고 숨이 가빠진다. 혈압 90/50 mmHg, 맥박 98회/분, 호흡 24회/분, 체온 36.5°C이다. 처치는?",
+ "stem_clean": "24세 남자가 밤에 와서 진료를 받았다. 주의가 부족하여 오르면서 가슴이 답답하고 숨이 가빠진다. 혈압 90/50 mmHg, 맥박 98회/분, 호흡 24회/분, 체온 36.5°C이다. 처치는?",
+ "options_raw": [
+  "salbutamol 흡입",
+  "atropine 정맥주사",
+  "esmolol 정맥주사",
+  "prednisone 경구투여",
+  "epinephrine 피하주사"
+ ],
+ "options_clean": [
+  "salbutamol 흡입",
+  "atropine 정맥주사",
+  "esmolol 정맥주사",
+  "prednisone 경구투여",
+  "epinephrine 피하주사"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,40 @@
+{
+ "src_page": 40,
+ "qnum": "44",
+ "stem": "77세 남자가 10일 전부터 시작된 검붉은 소변으로 왔다. 배뇨시 통증이나 잔뇨감은 없다. 최근 체중 변화는 없다. 비조영 복부 컴퓨터단층촬영에서 특이 소견은 없었다. 혈액 검사 결과는 다음과 같다. 조영 복부 컴퓨터단층촬영 <사진>이다. 조치는? Creatinine 0.78 mg/dL, Uric acid 6.2 mg/dL AST/ALT 26/29 IU/L, ALP 80 IU/L, Total bilirubin 0.9 mg/dL",
+ "options": [
+  "massive hydration",
+  "ureteroscopy",
+  "double J catether insertion",
+  "kidney biopsy",
+  "ureter resection surgery"
+ ],
+ "answer": "Ureteroscopy",
+ "answer_source": "가답안",
+ "explanation": "조영제를 사용한 복부 CT 스캔 이미지에서 우측 요관의 확장이 보이며, 그 내부에는 요관을 막고 있는 것으로 보이는 병변 (Stone or Tumor 같은)이 관찰됩니다. 이 병변은 요관의 정상적인 흐름을 방해하고 있을 가능성이 있으며, 이로 인해 환자는 검붉은 소변(혈뇨)를 경험하고 있을 수 있습니다. 따라서 덩이가 무엇인지 판별하기 위하여 요관경으로 접근하여 제거하거나 조직검사가 필요합니다. \"비뇨의학과 전공의 피셜 : 애매하면 방광경이 먼저다\" 4] 오답선지 해설 By KMC : Massive hydration: 이것은 일반적으로 요로 결석이 있을 때 사용되며, 수분 섭취를 증가시켜 돌이 자연스럽게 배출될 수 있도록 돕습니다. 하지만 이 환자의 경우 요관에 막힘이 있는 것처럼 보여서, 단순히 수분 섭취 증가만으로는 충분치 않을 수 있습니다. Double J catheter insertion: 이것은 요관에 스텐트를 삽입하여 요관을 열어주고 소변의 흐름을 원활하게 하는데 사용됩니다. 요관이 막혔다면 이것도 혈뇨의 원인을 해결하는 데 도움이 될 수 있습니다. Kidney biopsy: 이것은 신장의 조직 샘플을 채취하여 병리학적 검사를 위해 사용되지만, 요관에 문제가 있는 것으로 보이는 이 환자에게는 권장되지 않습니다. Ureter resection surgery: 이것은 요관의 일부를 제거하는 수술적 조치이며, 종양과 같은 심각한 병변이 있을 때 고려됩니다. 현재 CT 이미지만으로는 이러한 극단적인 조치가 필요한지를 결정하기 어렵습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-44",
+ "answer_raw": "Ureteroscopy",
+ "images": [
+  "exam/images/2023-training/p0040-1.webp",
+  "exam/images/2023-training/p0040-2.webp"
+ ],
+ "stem_clean": "77세 남자가 10일 전부터 시작된 검붉은 소변으로 왔다. 배뇨시 통증이나 잔뇨감은 없다. 최근 체중 변화는 없다. 비조영 복부 컴퓨터단층촬영에서 특이 소견은 없었다. 혈액 검사 결과는 다음과 같다. 조영 복부 컴퓨터단층촬영 <사진>이다. 조치는? Creatinine 0.78 mg/dL, Uric acid 6.2 mg/dL AST/ALT 26/29 IU/L, ALP 80 IU/L, Total bilirubin 0.9 mg/dL",
+ "options_clean": [
+  "massive hydration",
+  "ureteroscopy",
+  "double J catether insertion",
+  "kidney biopsy",
+  "ureter resection surgery"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['catether'] extra=['catheter']"
+}

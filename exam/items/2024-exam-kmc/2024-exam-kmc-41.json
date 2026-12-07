@@ -1,0 +1,34 @@
+{
+ "src_page": 42,
+ "qnum": "41",
+ "stem": "80대 남환 고관절수술 후 2일 지나고 섬망증상 조치?",
+ "options": [
+  "diazepam",
+  "midazolam",
+  "risperidone",
+  "rivastigmin",
+  "methylohenidate"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 3\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n고령환자의 수술이후 발생한 섬망에 관한 문제입니다.\n지남력저하나 과다행동 등을 겪을듯 합니다.\n약물치료는 비정형 항정신병제인 리스페리돈 입니다.\n\n4] 오답선지 해설 By KMC :\n1. diazepam : BDZ긴한데 알코올금단섬망에만쓰입니다.\n2. midazolam : BDZ,,,, 진정이나 마취에 쓰죠.\n3. risperidone : 고령환자에서 낮은용량으로 시작합니다\n4. rivastigmin : 파킨슨병치료제\n5. methylohenidate : 중추신경자극제, ADHD치료제\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n섬망-리스페리돈\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-41",
+ "answer_raw": "3",
+ "stem_clean": "80대 남환 고관절수술 후 2일 지나고 섬망증상 조치?",
+ "options_clean": [
+  "diazepam",
+  "midazolam",
+  "risperidone",
+  "rivastigmin",
+  "methylohenidate"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['methylohenidate', 'rivastigmin'] extra=['methylphenidate', 'rivastigmine']"
+}

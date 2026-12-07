@@ -1,0 +1,34 @@
+{
+ "src_page": 56,
+ "qnum": "120",
+ "stem": "35세 남자 누런(?) 가래 + 기침 할 때마다 20cc 씩 객혈. 가래약 며칠 먹어도 호전 없음 CXR 상 우상엽에 공동성 병변 보임 (사진X 서술)",
+ "options": [
+  "폐결핵",
+  "급성 세기관지염",
+  "폐내막증",
+  "폐렴"
+ ],
+ "answer": "폐결핵",
+ "answer_source": "원문 정답",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "incomplete_options"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-120",
+ "answer_raw": "폐결핵",
+ "stem_clean": "35세 남자 누런(?) 가래 + 기침 할 때마다 20cc 씩 객혈. 가래약 며칠 먹어도 호전 없음 CXR 상 우상엽에 공동성 병변 보임 (사진X 서술)",
+ "options_clean": [
+  "폐결핵",
+  "급성 세기관지염",
+  "폐내막증",
+  "폐렴"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['cxr'] extra=[]"
+}

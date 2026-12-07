@@ -1,0 +1,46 @@
+{
+ "src_page": 102,
+ "qnum": "101",
+ "stem": "42세 남자가 2주 전부터 시작된 마른기침과 점차 심해지는 숨가쁨으로 내원하였다. 이전에 백일해에 걸린 적이 없고,3년 전 HIV 감염을 진단받았다. HIV에 다른 기저질환은 없고 내원하여 시행한 혈액검사상 CD4+ T Cell 100/mm³ 이하, LDH 480 U/l 이었고 시행한. 흉부 CT 검사에서 양측 폐에 미만성 간유리음영이 관찰되었다면 가장 가능성 높은 진단 명은?",
+ "options": [
+  "Sarcoidosis",
+  "Pneumothorax",
+  "Bronchiectasis",
+  "Pleural Effusion",
+  "Pneumocystis Pneumonia"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "직접 제작한 문제라 실무문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n마른기침 + 고 LDH, CT에서 GGO를 보이는 양상, 특히 면역저하자(HIV)에서 CD4 Tcell <200 이하이면 PCP고위험군입니다. Pneumocystis Pneumonia를 골라야겠습니다.\n치료는 TMP-SMX... 인데, 여기까진 안넘겨갔습니다.\n\n오답선지 해설 By KMC :\n1. Sarcoidosis : 가능성은있지않습니다만 CD4를 낮게주는 기회감염환자는 PCP를 우선의심해야합니다.\n2. Pneumothorax : 폐허탈이 CT에서 보이겠죠?\n3. Bronchiectasis : 기관지확장소견을 보일거고, 주로 만성기침 다량의 가래, 반복적 감염을 줍니다. 백일해는 사실 흔동용으로 집어넣은느낌이에요\n4. Pleural Effusion : CT에서 흉강내 액체저류를 찾을 듯 합니다.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "Chest CT"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-101",
+ "answer_raw": "5",
+ "stem_raw": "42세 남자가 2주 전부터 시작된 마른기침과 점차 심해지는 숨가쁨으로 내원하였다. 이전에 백일해에 걸린 적이 없고,3년 전 HIV 감염을 진단받았다. HIV에 다른 기저질환은 없고 내원하여 시행한 혈액검사상 CD4+ T Cell 100/mm³ 이하, LDH 480 U/l 이었고 시행한. 흉부 CT 검사에서 양측 폐에 미만성 간유리음영이 관찰되었다면 가장 가능성 높은 진단 명은?",
+ "stem_clean": "42세 남자가 2주 전부터 시작된 마른기침과 점차 심해지는 숨가쁨으로 내원하였다. 이전에 백일해에 걸린 적이 없고, 3년 전 HIV 감염을 진단받았다. HIV 외 다른 기저질환은 없고, 내원하여 시행한 혈액검사상 CD4+ T cell 100/mm³ 이하, LDH 480 U/L이었으며, 시행한 흉부 CT 검사에서 양측 폐에 미만성 간유리음영이 관찰되었다면 가장 가능성 높은 진단명은?",
+ "options_raw": [
+  "Sarcoidosis",
+  "Pneumothorax",
+  "Bronchiectasis",
+  "Pleural Effusion",
+  "Pneumocystis Pneumonia"
+ ],
+ "options_clean": [
+  "Sarcoidosis",
+  "Pneumothorax",
+  "Bronchiectasis",
+  "Pleural Effusion",
+  "Pneumocystis Pneumonia"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2024-exam-kmc/p0102-page.webp"
+ ]
+}

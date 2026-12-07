@@ -1,0 +1,36 @@
+{
+ "src_page": 4,
+ "qnum": "66",
+ "stem": "린네/웨버 검사 주어짐. 판독하여 답 고르기",
+ "options": [
+  "우측 감각신경성..",
+  "우측 혼합성..",
+  "우측 전음성.."
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "보기일부"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-66",
+ "stem_raw": "린네/웨버 검사 주어짐. 판독하여 답 고르기",
+ "stem_clean": "린네/웨버 검사가 주어졌다. 판독하여 답을 고르시오.",
+ "options_raw": [
+  "우측 감각신경성..",
+  "우측 혼합성..",
+  "우측 전음성.."
+ ],
+ "options_clean": [
+  "우측 감각신경성 난청",
+  "우측 혼합성 난청",
+  "우측 전음성 난청"
+ ],
+ "rewrite": "ok"
+}

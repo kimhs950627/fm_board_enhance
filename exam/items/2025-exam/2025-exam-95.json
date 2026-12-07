@@ -1,0 +1,33 @@
+{
+ "src_page": 47,
+ "qnum": "95",
+ "stem": "56세 남자가 알코올성 간경변으로 추적 관찰 중이며, 최근부터 복수가 증가했다고 한다. 4일전 토혈과 흑변으로 내원하여 내시경에서 식도정맥류 출혈이 확인되어 결찰술 시행 후 출혈은 멈췄다. 이후 입원 3일째, 환자가 갑작스러운 복통을 호소하며 복부 전반의 압통이 관찰되었다. 체온은 38.9°C 시행한 복수천자는 다음과 같다. 복수천자 : 탁한 복수 / WBC 1,200/mm³, PMN 650/mm³ / Gram stain: 음성(배양 결과 대기 중) 다음 중 가장 적절한 초기 치료 약물은?",
+ "options": [
+  "Noraoxacin 경구 투여",
+  "Spironolactone 경구 투여",
+  "Furosemide 정주",
+  "Vasopressin 정주",
+  "Cefotaxime 정주"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-95",
+ "stem_clean": "56세 남자가 알코올성 간경변으로 추적 관찰 중이며, 최근부터 복수가 증가했다고 한다. 4일전 토혈과 흑변으로 내원하여 내시경에서 식도정맥류 출혈이 확인되어 결찰술 시행 후 출혈은 멈췄다. 이후 입원 3일째, 환자가 갑작스러운 복통을 호소하며 복부 전반의 압통이 관찰되었다. 체온은 38.9°C 시행한 복수천자는 다음과 같다. 복수천자 : 탁한 복수 / WBC 1,200/mm³, PMN 650/mm³ / Gram stain: 음성(배양 결과 대기 중) 다음 중 가장 적절한 초기 치료 약물은?",
+ "options_clean": [
+  "Noraoxacin 경구 투여",
+  "Spironolactone 경구 투여",
+  "Furosemide 정주",
+  "Vasopressin 정주",
+  "Cefotaxime 정주"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['noraoxacin'] extra=['norfloxacin']"
+}

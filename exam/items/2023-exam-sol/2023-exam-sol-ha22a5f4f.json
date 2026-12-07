@@ -1,0 +1,30 @@
+{
+ "src_page": 79,
+ "qnum": null,
+ "stem": "1교시 호흡기 병동 간호사 tst 예전에 5?mm 현재 18mm 증상은 없음? 해야 할것?",
+ "options": [
+  "INH 치료",
+  "4제 요법",
+  "3개월 후 재검?"
+ ],
+ "answer": "INH 치료",
+ "answer_source": "원문",
+ "explanation": "보기에 개월수언급은 없음/ 그외 답 4제요법, 3개월 후 재검?",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-ha22a5f4f",
+ "answer_raw": "INH 치료",
+ "stem_clean": "1교시 호흡기 병동 간호사 tst 예전에 5?mm 현재 18mm 증상은 없음? 해야 할것?",
+ "options_clean": [
+  "INH 치료",
+  "4제 요법",
+  "3개월 후 재검?"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1', 'tst'] extra=['skin', 'test', 'tuberculin']"
+}

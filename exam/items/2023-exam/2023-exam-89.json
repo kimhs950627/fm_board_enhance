@@ -1,0 +1,29 @@
+{
+ "src_page": 46,
+ "qnum": "89",
+ "stem": "SVC syndrome 사진 줌 진단 내리기",
+ "options": [],
+ "answer": "SVC syndrome",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "SVC syndrome 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-89",
+ "answer_raw": "SVC syndrome",
+ "stem_clean": "SVC syndrome 사진 줌 진단 내리기",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['syndrome'] extra=[]",
+ "images": [
+  "exam/images/2023-exam-sol/p0086-page.webp"
+ ]
+}

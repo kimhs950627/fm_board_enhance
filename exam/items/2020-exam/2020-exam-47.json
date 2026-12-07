@@ -1,0 +1,34 @@
+{
+ "src_page": 4,
+ "qnum": "47",
+ "stem": "공복혈당 측정 180 두번 나와 치료해야하는 60세 남성. 키156cm, 체중 68kg, Cr 2.1, AST/ALT 35/48. 치료약은?",
+ "options": [
+  "acarbose",
+  "dapagliflozin",
+  "glimepiride",
+  "linagliptin",
+  "metformin"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-47",
+ "answer_raw": "4",
+ "stem_clean": "공복혈당 측정 180 두번 나와 치료해야하는 60세 남성. 키156cm, 체중 68kg, Cr 2.1, AST/ALT 35/48. 치료약은?",
+ "options_clean": [
+  "acarbose",
+  "dapagliflozin",
+  "glimepiride",
+  "linagliptin",
+  "metformin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['48.'] extra=['48']"
+}

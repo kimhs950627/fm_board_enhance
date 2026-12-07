@@ -1,0 +1,41 @@
+{
+ "src_page": 21,
+ "qnum": "24",
+ "stem": "50세 남자가 최근 목이 붓고 쉽게 피로하다고 왔다. 최근 한 달간 3 kg 체중감소가 있었고, 회사 구매팀에 근무하고 있어 매년 이때쯤 업무량이 늘고 힘이 들어 그런 듯하다. 3년 전에 비슷한 증상으로 갑상선 질환을 진단 받고 1년간 약을 복용한 적이 있다고 한다. 혈압 136/80 mmHg, 맥박 108회/분, 호흡 16회/분, 체온 37.2℃이다. 혈액검사 결과는 아래와 같다. 목 <사진>이다. 검사는?\nESR 13 mm/hr (참고치 0~15), FBS 109 mg/dL, HbA1c 5.7 %.\nT3 832.0 ng/dL (참고치 77~135), free T4 2.92 ng/L (참고치 0.8~1.7),\nTSH <0.05 mIU/L (참고치 0.34~4.25),\nCEA 0.7 ng/mL (참고치 0.0~3.0), CA 19~9 8.2 U/mL (참고치 <37),\nRheumatoid factor (-), Anti-nuclear antibody (-)",
+ "options": [
+  "anti-TPO(thyroid peroxidase) antibody",
+  "thyroid stimulating immunoglobulin",
+  "anti-thyroglobulin antibody",
+  "serum thyroglobulin",
+  "serum calcitonin"
+ ],
+ "answer": "TSI",
+ "answer_source": "가답안",
+ "explanation": "이 50세 남성 환자의 증상과 혈액검사 결과를 고려할 때, 갑상선 기능 항진증(hyperthyroidism)이 의심됩니다. 증상으로는 목의 부기, 체중 감소, 피로, 그리고 과거 갑상선 질환의 병력이 있으며, 혈압은 약간 높고, 맥박수는 빠른 편입니다. 혈액검사에서 갑상선 호르몬 수치인 T3와 free T4는 상승해 있고, TSH는 매우 낮습니다. 이는 일차성 갑상선 기능 항진증을 가리키는 전형적인 검사 결과입니다.\n이러한 경우 그레이브스병 / 아급성 갑상선염 / 무통증(산후)갑상선염을 감별해야합니다.\n그레이브스병의 경우 RAIU의 증가와 Anti TPO (+, 80%에서), TSI (+)를 보이며\n아급성갑상선염의 경우 URI Hx와 ESR 수치의 상승 그리고 압통을 보이고\n무통성(산후)갑상선염의 경우 특징적인 Anti TPO(+) 소견을 보여줍니다.\n이경우는 그레이브스병을 감별하기위한 TSI 검사가 답이 되겠습니다.\n4] 오답선지 해설 By KMC :\n㉮ anti-TPO(thyroid peroxidase) antibody: 자가면역성 갑상선 질환인 그레이브스병 또는 갑상선염에서 발견될 수 있는 항체입니다.\n㉯ thyroid stimulating immunoglobulin (TSI): 그레이브스병에서 주로 발견되는, 갑상선을 자극하는 면역글로불린입니다.\n㉰ anti-thyroglobulin antibody: 자가면역성 갑상선 질환에서 발견될 수 있으나 TPO 항체에 비해 진단적 가치가 떨어집니다.\n㉱ serum thyroglobulin: 갑상선암을 모니터링하는 데 사용되며, 이 환자에게서는 증상과 연관성이 낮습니다.\n㉲ serum calcitonin: 주로 갑상선 수질암(medullary thyroid cancer)에서 증가하는 경향을 보입니다.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "목 <사진>"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-24",
+ "answer_raw": "TSI",
+ "images": [
+  "exam/images/2023-training/p0021-1.webp"
+ ],
+ "stem_clean": "50세 남자가 최근 목이 붓고 쉽게 피로하다고 왔다. 최근 한 달간 3 kg 체중감소가 있었고, 회사 구매팀에 근무하고 있어 매년 이때쯤 업무량이 늘고 힘이 들어 그런 듯하다. 3년 전에 비슷한 증상으로 갑상선 질환을 진단 받고 1년간 약을 복용한 적이 있다고 한다. 혈압 136/80 mmHg, 맥박 108회/분, 호흡 16회/분, 체온 37.2℃이다. 혈액검사 결과는 아래와 같다. 목 <사진>이다. 검사는?\nESR 13 mm/hr (참고치 0~15), FBS 109 mg/dL, HbA1c 5.7 %.\nT3 832.0 ng/dL (참고치 77~135), free T4 2.92 ng/L (참고치 0.8~1.7),\nTSH <0.05 mIU/L (참고치 0.34~4.25),\nCEA 0.7 ng/mL (참고치 0.0~3.0), CA 19~9 8.2 U/mL (참고치 <37),\nRheumatoid factor (-), Anti-nuclear antibody (-)",
+ "options_clean": [
+  "anti-TPO(thyroid peroxidase) antibody",
+  "thyroid stimulating immunoglobulin",
+  "anti-thyroglobulin antibody",
+  "serum thyroglobulin",
+  "serum calcitonin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0', '0.0', '0.05', '0.34', '0.7'] extra=[]"
+}

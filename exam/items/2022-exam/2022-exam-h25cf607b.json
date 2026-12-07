@@ -1,0 +1,23 @@
+{
+ "src_page": 48,
+ "qnum": null,
+ "stem": "# mtx 투여 중인 사람 folate deficiency anemia",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h25cf607b",
+ "stem_clean": "# mtx 투여 중인 사람 folate deficiency anemia",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['anemia', 'deficiency', 'folate'] extra=[]"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "2023-training-80",
+ "division": "호흡기",
+ "topic": "총론",
+ "subtopic": "폐결절 추적",
+ "confidence": 0.6,
+ "reason": "폐결절 크기·변화 없는 경우 LDCT 추적 결정",
+ "reclassified": true
+}

@@ -1,0 +1,55 @@
+{
+ "src_page": 20,
+ "qnum": null,
+ "stem": "R-type 5-6번 보기",
+ "options": [
+  "갑상선항진증",
+  "당뇨병",
+  "만성골병",
+  "부신기능부전증",
+  "어급성 세균성 심내막염",
+  "악성빈혈",
+  "우울증",
+  "울혈성심부전",
+  "AIDS"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "option_bank",
+  "options_unusual"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h0fe7148d",
+ "stem_raw": "R-type 5-6번 보기",
+ "stem_clean": "R-type 5-6번",
+ "options_raw": [
+  "갑상선항진증",
+  "당뇨병",
+  "만성골병",
+  "부신기능부전증",
+  "어급성 세균성 심내막염",
+  "악성빈혈",
+  "우울증",
+  "울혈성심부전",
+  "AIDS"
+ ],
+ "options_clean": [
+  "갑상선항진증",
+  "당뇨병",
+  "만성골병",
+  "부신기능부전증",
+  "어급성 세균성 심내막염",
+  "악성빈혈",
+  "우울증",
+  "울혈성심부전",
+  "AIDS"
+ ],
+ "rewrite": "ok"
+}

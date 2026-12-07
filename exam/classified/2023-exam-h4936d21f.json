@@ -1,0 +1,9 @@
+{
+ "id": "2023-exam-h4936d21f",
+ "division": "정형외과",
+ "topic": "섬유근통증후군",
+ "subtopic": "섬유근통증후군",
+ "confidence": 0.6,
+ "reason": "전신 근육통+ESR 상승, 압통점 없음 → 류마티스성 다발근통/섬유근통 감별",
+ "reclassified": true
+}

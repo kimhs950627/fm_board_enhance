@@ -1,0 +1,34 @@
+{
+ "src_page": 115,
+ "qnum": "101",
+ "stem": "이전에 소화성 궤양을 앓은 적이 없는 35세 남자의 Helicobacter pylori 감염을 동반한 뒤 유문부의 소화성 궤양 치료에서 제균을 위한 1차 약물은?",
+ "options": [
+  "PPI + amoxacillin + clarythromycin",
+  "PPI + metronidazole + clarythromycin",
+  "H2 수용체 길항제 + amoxacillin + levoﬂoxacin",
+  "PPI + bismuth + metronidazole + clarythromycin",
+  "H2 수용체 길항제 + metronidazole + clarythromycin"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "[소화기내과]\n소화성 궤양 PUD peptic ulcer disease\n- 활동성 염증에 의해 위장, 십이지장의 점막, 점막하층 손상\n- sx. : 공복시 속쓰림, 음식물 섭취에 의해 완화되는 명치끝 통증 - 궤양, 천공, 구역, 구토, 흑색변\n- tx. : PPI, H2RA, P-CAB\n1) Aspirin, NSAIDs - 중단할 수 없을 때는 PPI / 중단 가능하면 PPI + H2 RA\n2) H.pylori - \"PAC\" Amoxicillin, Clarithromycin, PPI / 2제 PPI + BIS + MET + TET [2022 인트]\n- 제균 확인 검사 : UBT** (4-8주, PPI 2주 중단, 항생제 4주 중단), 내시경 필요한 경우 CLO test, 조직\n검사 가능 - 영유아는 분변항원검사 가능 / 혈청검사는 부적절\n=> H.pylori 1차 제균 \"PAC\"",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-101",
+ "answer_raw": "1",
+ "stem_clean": "이전에 소화성 궤양을 앓은 적이 없는 35세 남자의 Helicobacter pylori 감염을 동반한 뒤 유문부의 소화성 궤양 치료에서 제균을 위한 1차 약물은?",
+ "options_clean": [
+  "PPI + amoxacillin + clarythromycin",
+  "PPI + metronidazole + clarythromycin",
+  "H2 수용체 길항제 + amoxacillin + levoﬂoxacin",
+  "PPI + bismuth + metronidazole + clarythromycin",
+  "H2 수용체 길항제 + metronidazole + clarythromycin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['amoxacillin', 'clarythromycin'] extra=['amoxicillin', 'clarithromycin', 'levofloxacin']"
+}

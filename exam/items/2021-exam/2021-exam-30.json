@@ -1,0 +1,35 @@
+{
+ "src_page": 64,
+ "qnum": "30",
+ "stem": "56세였나 남자환자 금주 시도 했었는데 금주당시 불안감이 두려워 시작 못함 금주시 약제는?",
+ "options": [
+  "날트렉손",
+  "로라제팜",
+  "토피라메이트",
+  "acmaprosate"
+ ],
+ "answer": "acmaprosate",
+ "answer_source": "작성자 메모",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "answer_uncertain",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-30",
+ "answer_raw": "acmaprosate",
+ "stem_clean": "56세였나 남자환자 금주 시도 했었는데 금주당시 불안감이 두려워 시작 못함 금주시 약제는?",
+ "options_clean": [
+  "날트렉손",
+  "로라제팜",
+  "토피라메이트",
+  "acmaprosate"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['acmaprosate'] extra=[]"
+}

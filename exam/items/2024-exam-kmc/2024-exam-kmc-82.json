@@ -1,0 +1,34 @@
+{
+ "src_page": 83,
+ "qnum": "82",
+ "stem": "원본족보 : XX환자 XX치료약?\n\n유사족보문항\n65세 여성 1년전부터 양 손 및 손목 통증으로 내원. 일어난 후 2시간 동안 통증 지속되었으며 x ray에 관절부\n골미란 및 골감소증이 관찰. 치료제는?\n\n혈압 110/80 HR 72회/분, 호흡 18 회/분, 체온 37도\nWBC 8500, Hb 10.3 혈소판 125000 CRP 12.8 ESR 40 BUN/Cr 18/1.2, AST/ALT 30/23, Uric acid 6.8 Hbs\nAg/Ab (+)/(-) RF 234 ANA (-) Anti CCP (+)\n[2020 인트레아님, 2018 인트레아님]",
+ "options": [
+  "Rituximab",
+  "Leflunomide",
+  "Sulfasalazine",
+  "Methotrexate",
+  "Hydroxycholoquine"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n3] 해설 By KMC :\n조조 강직 있고 Xray에서 골미란 있고 AntiCCP양성 RF양성 영증수치상승등\n전형적인 RA입니다. 문제는 HBsAg 양성, 즉 만성B형간염인 상태네요\n이전 2015류마가이드라인상 답은 HCQ겠지만\n가이드라인이 바뀌어 조기 DMARDs치료를 권고합니다\n따라서 최신지침에 맞게 DMARDs를 고르는데\n만성간염이있을때 뭘 선택할래 라는 문제로 생객된다여집니다 (그래서 5번은 배제)\n\n2019 류마가이드라인을 따르면 HCQ는 경증의 질병활성도에서 고려할수 있으나 이환자는 골미란\n이 있어 경증으로 보기 어렵고\nMTX금기가 있을때 LEF or SSZ를 선택하라고 되어있습니다.\n\n제가 해설을 달고 있지만 이 문제는 논란이 지속될 것으로 생각되어집니다 그럼에도 불구하고 답\n을 달아보자면 류마 3판 (2022) 기준으로도 MTX, LEF 둘다 \"만성간염\"일때는 금기입니다. 다만 둘\n다 LFT>UNLx2 지 않논이상 사용가능하다고 나와있으며 2021미국 류마가이드라인에서도 MTX를\n더욱더 강조하는만큼 MTX (+예방적 B형간염 제제)를 답으로 고르겠으며 실제로 저도 국시에서\n답을 MTX를 골랐습니다.\n\n4] 오답선지 해설 By KMC :\n1) Rituximab : 1차치료 아니다또한 HBV재활성화 리스크가 있어요 일단 우리나라에서 2차치\n료제라 배제합니다.\n2) Leflunomide : 급성간염,만성 b/c간염 금기\n3) Sulfasalazine : 급성간염, 일부 만성 b/c (Child C stage) 금기, 따라서 MTX를 고르기 싫다면 3\n번을 고르는게 그나마 나은선지 같습니다.\n4) Methotrexate : 실제 임상에서는 Tenofovir+MTX를 쓰기도 하는데, 2021 미국류마티스가이드라\n인에 따르면 MTX단일요법이 가상선호됩니다. 금기는 간수치가 UNL2배일때라 이환자에서 먼저 시\n도해 볼 수 있을듯 합니다. 저는 예방적치료+MTX 전제로 이걸 고를겁니다.\n5) Hydroxycholoquine : erosion도 있어서 중증이상으로 봐야해서 답이 아니기도합니다.\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n원본족보 : B형간염 환자RA 치료약 sulfasalazine? MTX ?\nB형간염 급성이란 소리가 있네요\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-82",
+ "answer_raw": "4.",
+ "stem_clean": "원본족보 : XX환자 XX치료약?\n\n유사족보문항\n65세 여성 1년전부터 양 손 및 손목 통증으로 내원. 일어난 후 2시간 동안 통증 지속되었으며 x ray에 관절부\n골미란 및 골감소증이 관찰. 치료제는?\n\n혈압 110/80 HR 72회/분, 호흡 18 회/분, 체온 37도\nWBC 8500, Hb 10.3 혈소판 125000 CRP 12.8 ESR 40 BUN/Cr 18/1.2, AST/ALT 30/23, Uric acid 6.8 Hbs\nAg/Ab (+)/(-) RF 234 ANA (-) Anti CCP (+)\n[2020 인트레아님, 2018 인트레아님]",
+ "options_clean": [
+  "Rituximab",
+  "Leflunomide",
+  "Sulfasalazine",
+  "Methotrexate",
+  "Hydroxycholoquine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1.2', '10.3', '110', '12.8', '125000'] extra=['hydroxychloroquine']"
+}

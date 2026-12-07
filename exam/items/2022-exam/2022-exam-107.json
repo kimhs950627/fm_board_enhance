@@ -1,0 +1,25 @@
+{
+ "src_page": 5,
+ "qnum": "107",
+ "stem": "하복부 통증과 질출혈 여자!",
+ "options": [],
+ "answer": "자궁외 임신",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-107",
+ "answer_raw": "자궁외 임신",
+ "stem_raw": "하복부 통증과 질출혈 여자!",
+ "stem_clean": "하복부 통증과 질출혈을 호소하는 여자 환자",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

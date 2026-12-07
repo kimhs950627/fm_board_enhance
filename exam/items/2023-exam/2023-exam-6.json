@@ -1,0 +1,41 @@
+{
+ "src_page": 2,
+ "qnum": "6",
+ "stem": "말기췌장암 환자. 경피 펜타닐로 통증 조절 중  호흡곤란. 30분전 갑자기 통증 있어 몰핀 iv 투여했다. 치료제는?",
+ "options": [
+  "naloxone",
+  "epinephrine",
+  "atropine",
+  "adenosine",
+  "alprazolam"
+ ],
+ "answer": "1",
+ "answer_source": "복원",
+ "explanation": "전공의 카페 답안 링크 https://cafe.naver.com/fmboardman/12963 가답안 1) 해설 복붙 임균치료했는데 아직증상이있는 것은 클라미디아 중복감염으로보고 마크로라이드로 치료하고 원래는 같이줬어야하는데 하나만준거 같아요 비슷한 기출이 있습니다 출제자가 원한게 1 클라이디아에 독시 쓸수 있는거 알아? 2 임질은 걸리는환자는 맨날 자주 걸리는거 알아? 이 두개중에 뭐일지가 포인트일거 같습니다 클라미디아 = 마크로라이드 저도 이렇게만 외워서 이상하다 생각했습니다 아마 그래서 질문하신듯 합니다 찾아보니 클라미디아에 마크로라이드가 아닌 독시도 쓰나봅니다 아지스로마이신 으로 답을 줬으면 고민을 안할텐데 머리아픕니다 치료의 근간을 묻는다면 트리악손 주사가 맞기때문에 답 고르는데는 문제가 없을듯 합니다 -참고: 항생제 길잡이 4판",
+ "explanation_source": "전공의 카페/가답안",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-6",
+ "answer_raw": "1",
+ "stem_raw": "말기췌장암 환자. 경피 펜타닐로 통증 조절 중  호흡곤란. 30분전 갑자기 통증 있어 몰핀 iv 투여했다. 치료제는?",
+ "stem_clean": "말기 췌장암 환자가 경피 펜타닐로 통증 조절 중 호흡곤란이 발생하였다. 30분 전 갑자기 통증이 있어 모르핀을 정맥 투여하였다. 치료제는?",
+ "options_raw": [
+  "naloxone",
+  "epinephrine",
+  "atropine",
+  "adenosine",
+  "alprazolam"
+ ],
+ "options_clean": [
+  "naloxone",
+  "epinephrine",
+  "atropine",
+  "adenosine",
+  "alprazolam"
+ ],
+ "rewrite": "ok"
+}

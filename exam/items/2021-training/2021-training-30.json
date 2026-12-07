@@ -1,0 +1,41 @@
+{
+ "src_page": 35,
+ "qnum": "30",
+ "stem": "57세 여자가 최근 밤을 따라 다닌 뒤 발생한 고열과 두통, 근육통으로 왔다. 혈압은 104/78 mmHg, 맥박수는 분당 98회, 체온은 39.2도 였다. 반점과 구진이 몸통과 사지에서 관찰되었고, 우측 겨드랑이에서 검은 딱지가 발견되었다. 검사 결과는 아래와 같다. 치료제는? 혈액검사 : WBC 2,500/mm3, Hb 13.0 g/dL, platelet 96,000/mm3 소변검사 : protein (+), RBC 5-10/HPF, WBC 5-10/HPF",
+ "options": [
+  "ribavirin",
+  "penicillin",
+  "doxycycline",
+  "immunoglobulin",
+  "hydroxychloroquine"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "[감염내과] 쯔쯔가무시병 (Scrub typhus, Tsutsugamushi fever) : *숲, 논에 들어간 특징적 병력, 가피 - O. tsutsugamushi, 흠혈 통해 감염 - 증상 : 발열, 두통, 림프절 종대, 가피 (Eschar, 검은색, 소양감 통증 없음, 가장 특징적), 피부 발진 (반점구진 상으로 몸통, 사지 흉부) - 진단 : 임상 양상, 특징적 가피 소견 - 확진은 IFA (immunofluorescent assay) - 치료 : Doxycycline PO, azithromycin PO, chloramphenicol PO 답: 3) doxycycline",
+ "explanation_source": "감염내과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-30",
+ "answer_raw": "3",
+ "stem_raw": "57세 여자가 최근 밤을 따라 다닌 뒤 발생한 고열과 두통, 근육통으로 왔다. 혈압은 104/78 mmHg, 맥박수는 분당 98회, 체온은 39.2도 였다. 반점과 구진이 몸통과 사지에서 관찰되었고, 우측 겨드랑이에서 검은 딱지가 발견되었다. 검사 결과는 아래와 같다. 치료제는? 혈액검사 : WBC 2,500/mm3, Hb 13.0 g/dL, platelet 96,000/mm3 소변검사 : protein (+), RBC 5-10/HPF, WBC 5-10/HPF",
+ "stem_clean": "57세 여자가 최근 밤을 따라 다닌 뒤 발생한 고열과 두통, 근육통으로 왔다. 혈압은 104/78 mmHg, 맥박수는 분당 98회, 체온은 39.2도였다. 반점과 구진이 몸통과 사지에서 관찰되었고, 우측 겨드랑이에서 검은 딱지가 발견되었다. 검사 결과는 아래와 같다. 치료제는? 혈액검사: WBC 2,500/mm3, Hb 13.0 g/dL, platelet 96,000/mm3 소변검사: protein (+), RBC 5-10/HPF, WBC 5-10/HPF",
+ "options_raw": [
+  "ribavirin",
+  "penicillin",
+  "doxycycline",
+  "immunoglobulin",
+  "hydroxychloroquine"
+ ],
+ "options_clean": [
+  "ribavirin",
+  "penicillin",
+  "doxycycline",
+  "immunoglobulin",
+  "hydroxychloroquine"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": 6,
+ "qnum": "140",
+ "stem": "COPD 병 속도 늦추는 방법",
+ "options": [],
+ "answer": "금연",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-140",
+ "answer_raw": "금연",
+ "stem_raw": "COPD 병 속도 늦추는 방법",
+ "stem_clean": "COPD 진행 속도를 늦추는 방법은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

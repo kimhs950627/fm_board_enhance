@@ -1,0 +1,33 @@
+{
+ "src_page": 4,
+ "qnum": "50",
+ "stem": "27세 여자 프로락틴 종양으로 브로모크립틴 복용하던 중에 오심있어 내원. 소변 hcg양성.",
+ "options": [
+  "브로모크립틴 중단",
+  "브로모크립틴 감량",
+  "브로모크립틴 증량",
+  "브로모크립틴 유지",
+  "cabergoline으로 변경"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-50",
+ "stem_clean": "27세 여자 프로락틴 종양으로 브로모크립틴 복용하던 중에 오심있어 내원. 소변 hcg양성.",
+ "options_clean": [
+  "브로모크립틴 중단",
+  "브로모크립틴 감량",
+  "브로모크립틴 증량",
+  "브로모크립틴 유지",
+  "cabergoline으로 변경"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['hcg']"
+}

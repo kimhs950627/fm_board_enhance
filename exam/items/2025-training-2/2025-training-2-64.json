@@ -1,0 +1,45 @@
+{
+ "src_page": 108,
+ "qnum": "64",
+ "stem": "6세 남아가 열이 나고 기침을 한다. 5일 전부터 기침과 콧물, 인후통이 시작되었고, 1일 전부터 가슴이 답답하고 기침이 심해지면서 열이 난다. 말초 97/65 mmHg, 맥박 100회/분, 호흡 26회/분, 체온 37.8℃이다. 오른쪽 아래 폐에서 수포음이 들리고, 흉부음이 감소되어 들린다. 산소포화도는 97%이다. 가슴 X선 <사진>이다. 치료는?",
+ "options": [
+  "ampicillin",
+  "cefaclor",
+  "gentamicin",
+  "vancomycin",
+  "azithromycin"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "흉부 X선 사진"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-64",
+ "images": [
+  "exam/images/2025-training-2/p0108-page.webp"
+ ],
+ "stem_raw": "6세 남아가 열이 나고 기침을 한다. 5일 전부터 기침과 콧물, 인후통이 시작되었고, 1일 전부터 가슴이 답답하고 기침이 심해지면서 열이 난다. 말초 97/65 mmHg, 맥박 100회/분, 호흡 26회/분, 체온 37.8℃이다. 오른쪽 아래 폐에서 수포음이 들리고, 흉부음이 감소되어 들린다. 산소포화도는 97%이다. 가슴 X선 <사진>이다. 치료는?",
+ "stem_clean": "6세 남아가 열이 나고 기침을 한다. 5일 전부터 기침과 콧물, 인후통이 시작되었고, 1일 전부터 가슴이 답답하고 기침이 심해지면서 열이 난다. 말초 혈압 97/65 mmHg, 맥박 100회/분, 호흡 26회/분, 체온 37.8℃이다. 오른쪽 아래 폐에서 수포음이 들리고, 호흡음이 감소되어 들린다. 산소포화도는 97%이다. 가슴 X선은 <사진>과 같다. 치료는?",
+ "options_raw": [
+  "ampicillin",
+  "cefaclor",
+  "gentamicin",
+  "vancomycin",
+  "azithromycin"
+ ],
+ "options_clean": [
+  "ampicillin",
+  "cefaclor",
+  "gentamicin",
+  "vancomycin",
+  "azithromycin"
+ ],
+ "rewrite": "ok"
+}

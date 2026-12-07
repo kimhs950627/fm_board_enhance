@@ -1,0 +1,40 @@
+{
+ "src_page": 7,
+ "qnum": "94",
+ "stem": "1.2cm 담낭과 담낭벽 석회화",
+ "options": [
+  "경과관찰",
+  "증상 발생 시 담낭절제술",
+  "담낭염발생시 담낭절제술",
+  "경구용해제",
+  "담석용해제"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-94",
+ "stem_raw": "1.2cm 담낭과 담낭벽 석회화",
+ "stem_clean": "1.2cm 담낭과 담낭벽 석회화",
+ "options_raw": [
+  "경과관찰",
+  "증상 발생 시 담낭절제술",
+  "담낭염발생시 담낭절제술",
+  "경구용해제",
+  "담석용해제"
+ ],
+ "options_clean": [
+  "경과관찰",
+  "증상 발생 시 담낭절제술",
+  "담낭염 발생 시 담낭절제술",
+  "경구용해제",
+  "담석용해제"
+ ],
+ "rewrite": "ok"
+}

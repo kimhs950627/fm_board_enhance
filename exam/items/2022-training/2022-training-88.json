@@ -1,0 +1,36 @@
+{
+ "src_page": 100,
+ "qnum": "88",
+ "stem": "65세 여자가 1년 전부터 시작된 손과 손목 관절 통증으로 왔다. 아침에 일어나면 2시간 정도 양 손목이 뻣뻣하다고 한다. 혈압 110/80 mmHg, 맥박 72회/분, 호흡 18회/분, 체온 37.0도 이다. 다음은 혈액검사 결과이다. 양 손 X-선 검사에서 관절부위에 미란과 골감소가 확인된다. 치료제는?\n백혈구 8,500/mm3, 혈색소 10.3 g/dL, 혈소판 125,000/mm3\n적혈구침강속도 40 mm/h, C-반응단백질 12.9 mg/L\n혈액요소질소/크레아티닌 18/1.2 mg/dl, 요산 6.8 mg/dL,\n아스파르테이트아미노전달효소 30 U/L, 알라닌아미노전달효소 23 U/L,\n류마티인자 234 IU/mL (참고치, <15),\nHBsAg (+), anti-HBs (-), anti-HCV (-), 항핵항체 (-), 항CCP항체 (+)",
+ "options": [
+  "rituximab",
+  "colchicine",
+  "leflunomide",
+  "methotrexate",
+  "hydroxychloroquine"
+ ],
+ "answer": "4",
+ "answer_source": "정답",
+ "explanation": "[류마티스내과]\n류마티스 관절염 RA\n- sx. : 1시간 이상 지속 조조강직\n- dx. : 관절 (5점), RF, anti-CCP (3점), CRP, ESR (1점), 기간 6주 (1점) - 6점 넘으면 RA\ncf. RF : 정상인에서도 5%는 양성\ncf. 점수 낮으면 경과관절\n- tx. : Methotrexate (MTX), 통증 조절 steroid 병합하기도; hydroxychloroquine\ns/e - 시력저하, 심장 문제\n- Methotrexate 치료 중 빈혈: folate def.\n- 치료 효과 판정: ESR, CRP\n답. 4) methotrexate",
+ "explanation_source": "류마티스내과",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-88",
+ "answer_raw": "4",
+ "stem_clean": "65세 여자가 1년 전부터 시작된 손과 손목 관절 통증으로 왔다. 아침에 일어나면 2시간 정도 양 손목이 뻣뻣하다고 한다. 혈압 110/80 mmHg, 맥박 72회/분, 호흡 18회/분, 체온 37.0도 이다. 다음은 혈액검사 결과이다. 양 손 X-선 검사에서 관절부위에 미란과 골감소가 확인된다. 치료제는?\n백혈구 8,500/mm3, 혈색소 10.3 g/dL, 혈소판 125,000/mm3\n적혈구침강속도 40 mm/h, C-반응단백질 12.9 mg/L\n혈액요소질소/크레아티닌 18/1.2 mg/dl, 요산 6.8 mg/dL,\n아스파르테이트아미노전달효소 30 U/L, 알라닌아미노전달효소 23 U/L,\n류마티인자 234 IU/mL (참고치, <15),\nHBsAg (+), anti-HBs (-), anti-HCV (-), 항핵항체 (-), 항CCP항체 (+)",
+ "options_clean": [
+  "rituximab",
+  "colchicine",
+  "leflunomide",
+  "methotrexate",
+  "hydroxychloroquine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1.2', '10.3', '12.9', '125000', '15'] extra=[]"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "2025-training-2-17",
+ "division": "소화기",
+ "topic": "간기능 평가",
+ "subtopic": "Gilbert's syndrome (길버트 증후군), Wilson disease (윌슨병), Autoimmune hepatitis (자가면역 간염)",
+ "confidence": 0.6,
+ "reason": "ALP/GGT 상승 위주 간기능 이상, 원발성 담즙성 담관염 감별",
+ "reclassified": true
+}

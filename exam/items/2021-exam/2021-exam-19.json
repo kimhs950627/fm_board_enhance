@@ -1,0 +1,40 @@
+{
+ "src_page": 7,
+ "qnum": "19",
+ "stem": "당뇨병약. 심부전있는 환자, cr 1.2, LFT 정상, 공복혈당 높음.",
+ "options": [
+  "glimepiride",
+  "pioglitazone",
+  "meglitinide",
+  "dapagliflozin"
+ ],
+ "answer": "dapagliflozin",
+ "answer_source": "메모",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "incomplete_options"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-19",
+ "answer_raw": "dapagliflozin",
+ "stem_raw": "당뇨병약. 심부전있는 환자, cr 1.2, LFT 정상, 공복혈당 높음.",
+ "stem_clean": "당뇨병약. 심부전이 있는 환자로 Cr 1.2, LFT 정상, 공복혈당이 높다.",
+ "options_raw": [
+  "glimepiride",
+  "pioglitazone",
+  "meglitinide",
+  "dapagliflozin"
+ ],
+ "options_clean": [
+  "glimepiride",
+  "pioglitazone",
+  "meglitinide",
+  "dapagliflozin"
+ ],
+ "rewrite": "ok"
+}

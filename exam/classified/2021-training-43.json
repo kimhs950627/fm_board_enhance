@@ -1,0 +1,9 @@
+{
+ "id": "2021-training-43",
+ "division": "내분비",
+ "topic": "당뇨",
+ "subtopic": "치료 / SGLT2 inhibitors",
+ "confidence": 0.8,
+ "reason": "SGLT2 억제제 관련 요로감염 부작용",
+ "reclassified": true
+}

@@ -1,0 +1,32 @@
+{
+ "src_page": 33,
+ "qnum": "87",
+ "stem": "40대 남성, 지속된 피로, 코골이 심함 BMI 26 , 수면다원검사에서 무호흡-호흡? 수치 32 치료는?",
+ "options": [
+  "기관지확장제",
+  "구강내장치",
+  "비강내장치",
+  "양압환기"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "지속형양압기(CPAP)",
+ "explanation_source": "가답안",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-87",
+ "answer_raw": "4",
+ "stem_clean": "40대 남성, 지속된 피로, 코골이 심함 BMI 26 , 수면다원검사에서 무호흡-호흡? 수치 32 치료는?",
+ "options_clean": [
+  "기관지확장제",
+  "구강내장치",
+  "비강내장치",
+  "양압환기"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['26'] extra=['26.']"
+}

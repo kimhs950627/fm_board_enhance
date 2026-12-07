@@ -1,0 +1,30 @@
+{
+ "src_page": 50,
+ "qnum": null,
+ "stem": "폐결절 문제(spiculated)",
+ "options": [
+  "PET",
+  "기관지내시경 조직검사(?)",
+  "3개월뒤 CT f/u"
+ ],
+ "answer": "경피적 조직검사",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-hf9c0801b",
+ "answer_raw": "경피적 조직검사",
+ "stem_clean": "폐결절 문제(spiculated)",
+ "options_clean": [
+  "PET",
+  "기관지내시경 조직검사(?)",
+  "3개월뒤 CT f/u"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['spiculated'] extra=[]"
+}

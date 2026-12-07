@@ -1,0 +1,34 @@
+{
+ "src_page": 22,
+ "qnum": "61",
+ "stem": "58세 남환 어지럽고 두근거려 내원하였다. 10년전 승모판치환술을 받았다. BP 90/60mmHg. HR 78회, BT RR stable. 치료는? (ekg 추였고 NSR 후 a.fib?관찰되던 것 같아요.)",
+ "options": [
+  "aspirin",
+  "digoxin",
+  "metoprolol",
+  "amiodarone",
+  "dc cardioversion"
+ ],
+ "answer": "5",
+ "answer_source": "필기(불확실)",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-61",
+ "answer_raw": "5",
+ "stem_clean": "58세 남환 어지럽고 두근거려 내원하였다. 10년전 승모판치환술을 받았다. BP 90/60mmHg. HR 78회, BT RR stable. 치료는? (ekg 추였고 NSR 후 a.fib?관찰되던 것 같아요.)",
+ "options_clean": [
+  "aspirin",
+  "digoxin",
+  "metoprolol",
+  "amiodarone",
+  "dc cardioversion"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['ekg', 'fib', 'nsr', 'stable'] extra=[]"
+}

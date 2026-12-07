@@ -1,0 +1,44 @@
+{
+ "src_page": 128,
+ "qnum": "103",
+ "stem": "23세 여자가 이틀 전 화장품을 바꾼 후, 얼굴에 구진과 홍반이 동반되면서 가려웠다. 적절한 국소 스테로이드 제제는?",
+ "options": [
+  "0.05% clobetasol cream",
+  "1% hydrocortisone cream",
+  "0.05% fluocinonide cream",
+  "0.1% triamcinolone ointment",
+  "0.1% methylprednisolone lotion"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "[피부과]\n접촉성 피부염 (Contact dermatitis) : 어떠한 물질이 피부에 닿아서 자극이나 알레르기 반응이 일어나는 일종의 피부의 염증\n국소 스테로이드 약가: 1단계는 매우 강한 제제, 2~3단계는 강한 제제, 4~5단계는 중등도, 6~7단계는 약한 제제\n- 유·소아에게는 강도가 6~7단계의 약한 제제를 단기간 사용해도 효과적이지만, 체중에 비해 체표면적이 넓고 투과율이 높기 때문에 주의해야 한다.\n- 반면 성인은 얼굴을 제외한 나머지 부위에는 4~5단계, 중증이거나 손·발바닥 및 태선화된 병변은 1~3단계를 사용한다.\n- 단, 성인도 피부가 얇은 얼굴 부위나 경증에는 6단계 이하를 사용한다.\n출처: 메디칼업저버(http://www.monews.co.kr)\n답: 2) 1% hydrocortisone cream\n0.05% clobetasol cream (5단계), 1% hydrocortisone cream (7단계), 0.05% fluocinonide cream (5단계), 0.1% triamcinolone ointment (4단계), 0.1% methylprednisolone lotion (4단계)",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-103",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2020-training/p0128-1.webp"
+ ],
+ "stem_raw": "23세 여자가 이틀 전 화장품을 바꾼 후, 얼굴에 구진과 홍반이 동반되면서 가려웠다. 적절한 국소 스테로이드 제제는?",
+ "stem_clean": "23세 여자가 이틀 전 화장품을 바꾼 후 얼굴에 구진과 홍반이 동반되면서 가려웠다. 적절한 국소 스테로이드 제제는?",
+ "options_raw": [
+  "0.05% clobetasol cream",
+  "1% hydrocortisone cream",
+  "0.05% fluocinonide cream",
+  "0.1% triamcinolone ointment",
+  "0.1% methylprednisolone lotion"
+ ],
+ "options_clean": [
+  "0.05% clobetasol cream",
+  "1% hydrocortisone cream",
+  "0.05% fluocinonide cream",
+  "0.1% triamcinolone ointment",
+  "0.1% methylprednisolone lotion"
+ ],
+ "rewrite": "ok"
+}

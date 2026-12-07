@@ -1,0 +1,34 @@
+{
+ "src_page": 94,
+ "qnum": "82",
+ "stem": "63세 여자가 숨이 차다며 왔다. 6년 전 천식으로 진단 받고 현재 매일 저용량 흡입 스테로이드-포모테롤과 필요 시에 추가로 흡입 벤톨린을 사용하고 있다. 최근 3개월 동안 주당 평균 3일 정도 낮에 숨이 차고, 기침으로 인해 한 번 잠을 깼으며, 증상 조절 흡입제 사용 1회, 증상으로 인한 일상생활 제한이 있다. 혈압 120/80 mmHg, 맥박 80회/분, 호흡 24회/분, 체온 36.8도 이다. 폐기능검사 결과는 다음과 같다. 조치는?\nFVC 2.32L (73%), FEV1 2.02L (78%), FEV1/FVC 85%",
+ "options": [
+  "현재 치료 유지",
+  "류코트리엔 조절제 추가",
+  "중간 용량 흡입 스테로이드-포모테롤",
+  "Tiotropium bromide 흡입제 추가",
+  "유지 약제 중단 및 필요에 따른 저용량 흡입 스테로이드-포모테롤 사용"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "[호흡기내과]\n천식 asthma\n- 기도 염증, 과민성, 협착\n- sx. : 호흡곤란, 기침, wheezing, 가슴답답 ; 밤, 기상 직후 악화\n- 천식 악화 - rhinovirus, RSV, 알레르겐, 운동, 공기 오염 등\n- dx. : 폐기능 검사 기본, 증상 없으면 메타콜린 유발검사 (FEV1 감소 20%) / 증상 있으면 기관지 확장제 반응 검사 ; FEV1 증가 12%, 200mL 증가 하면 진단 (기도가역성)\n- tx. : prn SABA, 항류코트리엔제 -> **low-dose ICS -> +LABA -> medium -> high -> +oral corticosteroid\n- 천식 증상 조절 : 일주일 3회 주간증상, 야간증상, 일주일 3회 증상완화제, 활동제한 - 3개\ncf. ICS-포모테롤 formoterol - 2019 이후 더이상 prn SABA 권고 안함 (문제 바뀌나) [2022 인트 문제 바뀜]\n=> needed los ICS-formoterol -> daily low dose ICS 또는 needed ICS-formoterol -> low dose ICS/LABA -> mid dose ICS/LABA -> high dose ICS/LABA\n=> step up 필요 -> mid dose ICS/LABA (문제에 정확하게 없는 듯?)\n답. 3) 중간 용량 흡입 스테로이드-포모테롤** *그동안 매번 low dose ICS 였는데 이제 최신 지견 반영...",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-82",
+ "answer_raw": "3",
+ "stem_clean": "63세 여자가 숨이 차다며 왔다. 6년 전 천식으로 진단 받고 현재 매일 저용량 흡입 스테로이드-포모테롤과 필요 시에 추가로 흡입 벤톨린을 사용하고 있다. 최근 3개월 동안 주당 평균 3일 정도 낮에 숨이 차고, 기침으로 인해 한 번 잠을 깼으며, 증상 조절 흡입제 사용 1회, 증상으로 인한 일상생활 제한이 있다. 혈압 120/80 mmHg, 맥박 80회/분, 호흡 24회/분, 체온 36.8도 이다. 폐기능검사 결과는 다음과 같다. 조치는?\nFVC 2.32L (73%), FEV1 2.02L (78%), FEV1/FVC 85%",
+ "options_clean": [
+  "현재 치료 유지",
+  "류코트리엔 조절제 추가",
+  "중간 용량 흡입 스테로이드-포모테롤",
+  "Tiotropium bromide 흡입제 추가",
+  "유지 약제 중단 및 필요에 따른 저용량 흡입 스테로이드-포모테롤 사용"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['2.02', '2.32', '73', '78', '85'] extra=[]"
+}

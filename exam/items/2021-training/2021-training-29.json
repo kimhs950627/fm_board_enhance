@@ -1,0 +1,44 @@
+{
+ "src_page": 35,
+ "qnum": "29",
+ "stem": "20세 여자가 주로 아침에 발생하는 발작적인 재채기, 코막힘, 수양성 콧물, 가려움증으로 왔다. 아토피 피부염이 있었으며, MAST (multiple antigen simultaneous test) 에서 여러 가지 꽃가루에 강한 양성 반응을 나타냈다. 가장 좋은 치료는?",
+ "options": [
+  "회피요법",
+  "2세대 항히스타민제",
+  "비만세포 안정화제",
+  "탈감작요법",
+  "국소용 비강내 스테로이드제"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "[알레르기 내과]\n★ 콧물/코막힘 감별 : 알레르기 비염, 감염 (상기도 감염, 급성 부비동염), 비감염 (혈관운동 비염, 비척수액 콧물, 약물유발)\n알레르기 비염 (Allergic rhinitis) : IgE 매개 염증반응에 의한 재채기, 콧물, 코막힘, 코가려움 - 하루 1시간 이상 증상\n3-4월 나무, 6-8월 잔디, 호미풀, 8-10월 쑥, 돼지풀\n진단 : 병력, specific IgE (ELISA, RAST), Allergic skin test (skin prick test - allergen specific IgE)\n치료 : 회피요법 (가장 중요), antihistamine (비페색은 효과 적다, 1세대 졸림), alpha-adrenergic agent, intranasal high-potency glucocorticoid (비페색에도 효과, 사실상 일차 치료제)",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-29",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2021-training/p0035-1.webp"
+ ],
+ "stem_raw": "20세 여자가 주로 아침에 발생하는 발작적인 재채기, 코막힘, 수양성 콧물, 가려움증으로 왔다. 아토피 피부염이 있었으며, MAST (multiple antigen simultaneous test) 에서 여러 가지 꽃가루에 강한 양성 반응을 나타냈다. 가장 좋은 치료는?",
+ "stem_clean": "20세 여자가 주로 아침에 발생하는 발작적인 재채기, 코막힘, 수양성 콧물, 가려움증으로 내원하였다. 아토피 피부염 병력이 있었으며, MAST(multiple antigen simultaneous test)에서 여러 가지 꽃가루에 강한 양성 반응을 나타냈다. 가장 좋은 치료는?",
+ "options_raw": [
+  "회피요법",
+  "2세대 항히스타민제",
+  "비만세포 안정화제",
+  "탈감작요법",
+  "국소용 비강내 스테로이드제"
+ ],
+ "options_clean": [
+  "회피요법",
+  "2세대 항히스타민제",
+  "비만세포 안정화제",
+  "탈감작요법",
+  "국소용 비강내 스테로이드제"
+ ],
+ "rewrite": "ok"
+}

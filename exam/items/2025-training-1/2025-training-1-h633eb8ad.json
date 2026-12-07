@@ -1,0 +1,41 @@
+{
+ "src_page": 1,
+ "qnum": null,
+ "stem": "75세 남자가 다리가 저리며 왔다. 6개월 전부터 점을 자르고 누우면 양 다리가 저려서 잠들기 힘들다고 한다. 다리를 주무르거나 일어나서 걸으면 다시 증상이 사라진다고 하고, 낮에는 이러한 증상이 없다고 한다. 혈액검사 결과는 다음과 같다. 신경전도검사 결과는 정상이다. 치료제는? Hb 14.7 g/dL, WBC 7,740/mm³, platelet 173,000/mm³ FBS 101 mg/dL, BUN/Cr 20/1.1 mg/dL, AST/ALT 30/33 U/L, TSH 1.2 mIU/L (참고치, 0.45-4.12), fT4 1.4 ng/dL (참고치, 0.8-2.7)",
+ "options": [
+  "modafinil",
+  "duloxetine",
+  "sumatriptan",
+  "pramipexole",
+  "ferrous sulfate"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h633eb8ad",
+ "images": [],
+ "stem_raw": "75세 남자가 다리가 저리며 왔다. 6개월 전부터 점을 자르고 누우면 양 다리가 저려서 잠들기 힘들다고 한다. 다리를 주무르거나 일어나서 걸으면 다시 증상이 사라진다고 하고, 낮에는 이러한 증상이 없다고 한다. 혈액검사 결과는 다음과 같다. 신경전도검사 결과는 정상이다. 치료제는? Hb 14.7 g/dL, WBC 7,740/mm³, platelet 173,000/mm³ FBS 101 mg/dL, BUN/Cr 20/1.1 mg/dL, AST/ALT 30/33 U/L, TSH 1.2 mIU/L (참고치, 0.45-4.12), fT4 1.4 ng/dL (참고치, 0.8-2.7)",
+ "stem_clean": "75세 남자가 다리가 저리며 왔다. 6개월 전부터 점을 자르고 누우면 양 다리가 저려서 잠들기 힘들다고 한다. 다리를 주무르거나 일어나서 걸으면 다시 증상이 사라진다고 하고, 낮에는 이러한 증상이 없다고 한다. 혈액검사 결과는 다음과 같다. 신경전도검사 결과는 정상이다. 치료제는? Hb 14.7 g/dL, WBC 7,740/mm³, platelet 173,000/mm³, FBS 101 mg/dL, BUN/Cr 20/1.1 mg/dL, AST/ALT 30/33 U/L, TSH 1.2 mIU/L (참고치, 0.45-4.12), fT4 1.4 ng/dL (참고치, 0.8-2.7)",
+ "options_raw": [
+  "modafinil",
+  "duloxetine",
+  "sumatriptan",
+  "pramipexole",
+  "ferrous sulfate"
+ ],
+ "options_clean": [
+  "modafinil",
+  "duloxetine",
+  "sumatriptan",
+  "pramipexole",
+  "ferrous sulfate"
+ ],
+ "rewrite": "ok"
+}

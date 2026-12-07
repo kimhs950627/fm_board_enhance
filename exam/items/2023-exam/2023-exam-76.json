@@ -1,0 +1,34 @@
+{
+ "src_page": 13,
+ "qnum": "76",
+ "stem": "30세 남성, 고혈압으로 sartan 계열 160mg 먹는 분, 흉통으로 내원하였으며 계단 올라갈 때 생겼다가 괜찮아짐 심해진 양상은 아니었으며 EKG, CXR 모두 정상이었다. 처치는?",
+ "options": [
+  "베라파밀",
+  "암로디핀",
+  "디곡신?",
+  "로수바스타틴"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "bb떡으면 non dhp 병용금기임\n그래서 dhp 암로디핀",
+ "explanation_source": "전공의 카페",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-76",
+ "stem_clean": "30세 남성, 고혈압으로 sartan 계열 160mg 먹는 분, 흉통으로 내원하였으며 계단 올라갈 때 생겼다가 괜찮아짐 심해진 양상은 아니었으며 EKG, CXR 모두 정상이었다. 처치는?",
+ "options_clean": [
+  "베라파밀",
+  "암로디핀",
+  "디곡신?",
+  "로수바스타틴"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['ekg'] extra=[]",
+ "answer_raw": "1"
+}

@@ -1,0 +1,37 @@
+{
+ "src_page": 42,
+ "qnum": "98",
+ "stem": "무릎뼈 골절 X-ray사진, 굽힐때는 괜찮은데, 신전 시 통증. 치료는?",
+ "options": [
+  "경과관찰",
+  "슬개 경첩 보조기?",
+  "도수 정복 및 관헐적 내고정"
+ ],
+ "answer": "도수 정복 및 관헐적 내고정",
+ "answer_source": "원문 답",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "무릎뼈 골절 X-ray사진"
+ ],
+ "flags": [
+  "2교시"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-98",
+ "answer_raw": "도수 정복 및 관헐적 내고정",
+ "stem_clean": "무릎뼈 골절 X-ray사진, 굽힐때는 괜찮은데, 신전 시 통증. 치료는?",
+ "options_clean": [
+  "경과관찰",
+  "슬개 경첩 보조기?",
+  "도수 정복 및 관헐적 내고정"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['x-ray']",
+ "images": [
+  "exam/images/2022-exam/p0042-page.webp"
+ ]
+}

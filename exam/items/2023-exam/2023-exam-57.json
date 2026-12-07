@@ -1,0 +1,30 @@
+{
+ "src_page": 45,
+ "qnum": "57",
+ "stem": "충수돌기염 명확한 CT 사진과 메스껍고 우하복부 통증이 있는 환자..진단은? 충수돌기염",
+ "options": [],
+ "answer": "충수돌기염",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "충수돌기염 CT 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-57",
+ "answer_raw": "충수돌기염",
+ "stem_raw": "충수돌기염 명확한 CT 사진과 메스껍고 우하복부 통증이 있는 환자..진단은? 충수돌기염",
+ "stem_clean": "명확한 충수돌기염 CT 사진과 메스껍고 우하복부 통증이 있는 환자에서 진단은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam-sol/p0085-page.webp"
+ ]
+}

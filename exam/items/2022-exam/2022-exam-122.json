@@ -1,0 +1,25 @@
+{
+ "src_page": 5,
+ "qnum": "122",
+ "stem": "말라리아인데 신경증상있는거",
+ "options": [],
+ "answer": "artesunate",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-122",
+ "answer_raw": "artesunate",
+ "stem_raw": "말라리아인데 신경증상있는거",
+ "stem_clean": "말라리아 감염 환자에서 신경 증상이 나타났을 때, 다음 중 가장 가능성이 높은 진단은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

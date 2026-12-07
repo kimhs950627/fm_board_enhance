@@ -1,0 +1,37 @@
+{
+ "src_page": 93,
+ "qnum": null,
+ "stem": "아주머니 넘어지면서 팔목 통증. 노빠끌?인가 자빠끌인가? 골절되어 상방으로 틀어졌다?고 나오고 BMD -1.7인가 주어졌습니다.",
+ "options": [
+  "경과 관찰",
+  "도수정복후 케스트",
+  "도수정복후 경피 고정",
+  "xx 정복후 플레이트",
+  "관혈적 정복 및 플레이트"
+ ],
+ "answer": "수술",
+ "answer_source": "원문",
+ "explanation": "OS 전공의에게 물어봤습니다. [OSR3] [오후 7:45] 틀어지면 수술",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "ocr"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-hee570bb4",
+ "answer_raw": "수술",
+ "images": [],
+ "stem_clean": "아주머니 넘어지면서 팔목 통증. 노빠끌?인가 자빠끌인가? 골절되어 상방으로 틀어졌다?고 나오고 BMD -1.7인가 주어졌습니다.",
+ "options_clean": [
+  "경과 관찰",
+  "도수정복후 케스트",
+  "도수정복후 경피 고정",
+  "xx 정복후 플레이트",
+  "관혈적 정복 및 플레이트"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['colles']"
+}

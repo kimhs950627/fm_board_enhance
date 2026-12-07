@@ -1,0 +1,31 @@
+{
+ "src_page": 12,
+ "qnum": "70",
+ "stem": "1교시 70. 41세 남자 대변에서 피 묻어 나옴. 증상은 따로 없고 가끔 있었음. 항문 진찰상 출혈 동반되지 않는 내치핵",
+ "options": [
+  "온수좌욕",
+  "밴드결찰술"
+ ],
+ "answer": "1",
+ "answer_source": "필기",
+ "explanation": "보기에 대장 내시경이 있었던걸도 같고ㅜㅜ 대장내시경이 보기에 있었더면 대장내시경, 없다면 온수좌욕. 1교시 70번 문제 보기에 대장내시경은 없었습니다. 안그래도 문제 읽어보고 있었으면 그르려고 했는데 없어서 온수좌욕 골랐어요.",
+ "explanation_source": "필기",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "options_partial"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-70",
+ "answer_raw": "1",
+ "stem_clean": "1교시 70. 41세 남자 대변에서 피 묻어 나옴. 증상은 따로 없고 가끔 있었음. 항문 진찰상 출혈 동반되지 않는 내치핵",
+ "options_clean": [
+  "온수좌욕",
+  "밴드결찰술"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1', '70.'] extra=[]"
+}

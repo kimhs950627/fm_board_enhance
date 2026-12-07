@@ -1,0 +1,25 @@
+{
+ "src_page": 30,
+ "qnum": null,
+ "stem": "요양원에 노인 손가락부터 가렵고~",
+ "options": [],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h893cc57e",
+ "answer_raw": "10% crotamiton 연고",
+ "stem_raw": "요양원에 노인 손가락부터 가렵고~",
+ "stem_clean": "요양원에 있는 노인의 손가락부터 가려운 증상이 나타났다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

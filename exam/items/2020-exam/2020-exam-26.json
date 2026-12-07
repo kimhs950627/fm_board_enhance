@@ -1,0 +1,33 @@
+{
+ "src_page": 2,
+ "qnum": "26",
+ "stem": "39세 여자 요로 불편감, 골반통 통증 있어서 내원? strawberry cervix, 주고 치료는??",
+ "options": [
+  "ceftraxne IM",
+  "Doxycycline",
+  "azothromycin",
+  "메트로니다졸"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "blank_option"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-26",
+ "stem_clean": "39세 여자 요로 불편감, 골반통 통증 있어서 내원? strawberry cervix, 주고 치료는??",
+ "options_clean": [
+  "ceftraxne IM",
+  "Doxycycline",
+  "azothromycin",
+  "메트로니다졸"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['azothromycin', 'ceftraxne'] extra=['azithromycin', 'ceftriaxone']"
+}

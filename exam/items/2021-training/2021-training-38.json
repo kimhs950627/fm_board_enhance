@@ -1,0 +1,44 @@
+{
+ "src_page": 48,
+ "qnum": "38",
+ "stem": "22세 여자가 의식소실로 왔다. 오늘 새벽 화장실에서 5분간 쓰러져 있었지만, 다친 부위는 없었다. 고등학생 때 운동장에서 쓰러져 응급실에 실려간 적이 있었는데, 당시에 특별한 이상은 없었다. 최근 몇 차례 쓰러질 듯한 느낌이 있었고, 앉아서 5분 정도 쉬면 호전되었다. 검사는?",
+ "options": [
+  "tilt table test",
+  "echocardiography",
+  "treadmill test",
+  "Holter monitoring",
+  "brain CT"
+ ],
+ "answer": "1",
+ "answer_source": "원문 답",
+ "explanation": "[신경과]\n★ 실신 감별진단: ANS (미주신경성 실신, 기립성 저혈압, 배뇨 실신), 순환기 (MI, HCMP, 부정맥, 빈혈, 대동맥박리), 뇌 (SAH, TIA, Epilepsy), 내분비 (저혈당), 정신 (공황장애, 과다환기증후군)\n미주신경성 실신 (Vasovagal syncope) : 매우 덥거나 혼잡한 환경, 음주, 피로, 통증, 공복시 등등\n검사 - Head-up tilt test\n치료 - 주의, 베타차단제, SSRI, bupropion, 재발시 dual chamber pacemaker\n답: 1) tilt table test",
+ "explanation_source": "신경과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-38",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2021-training/p0048-1.webp"
+ ],
+ "stem_raw": "22세 여자가 의식소실로 왔다. 오늘 새벽 화장실에서 5분간 쓰러져 있었지만, 다친 부위는 없었다. 고등학생 때 운동장에서 쓰러져 응급실에 실려간 적이 있었는데, 당시에 특별한 이상은 없었다. 최근 몇 차례 쓰러질 듯한 느낌이 있었고, 앉아서 5분 정도 쉬면 호전되었다. 검사는?",
+ "stem_clean": "22세 여자가 의식소실로 왔다. 오늘 새벽 화장실에서 5분간 쓰러져 있었지만 다친 부위는 없었다. 고등학생 때 운동장에서 쓰러져 응급실에 실려간 적이 있었는데 당시 특별한 이상은 없었다. 최근 몇 차례 쓰러질 듯한 느낌이 있었고 앉아서 5분 정도 쉬면 호전되었다. 검사는?",
+ "options_raw": [
+  "tilt table test",
+  "echocardiography",
+  "treadmill test",
+  "Holter monitoring",
+  "brain CT"
+ ],
+ "options_clean": [
+  "tilt table test",
+  "echocardiography",
+  "treadmill test",
+  "Holter monitoring",
+  "brain CT"
+ ],
+ "rewrite": "ok"
+}

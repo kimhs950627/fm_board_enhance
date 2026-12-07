@@ -1,0 +1,46 @@
+{
+ "src_page": 87,
+ "qnum": "73",
+ "stem": "기존 1차 진료 (primary medical care) 와 구별되는 일차보건의료 (primary health care) 의 속성으로 알맞은 것은?",
+ "options": [
+  "질병",
+  "치료",
+  "긴혈성",
+  "전문가 중심",
+  "팀활동"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": "[가정의학과]\n- 일차 의료 (Primary care) : 인구집단에서 성별, 질병 유무 또는 중증, 신체 장기별 구분 없이 제공되며, 최초접촉 (first contact), 포괄성 (comprehensiveness), 지속성 (longitudinality), 조정기능 (coordination)을 핵심 속성으로 하는 의료.\n* 예방적 개념이 더 강함\n- 일차 진료 (Primary medical care) : 지역사회 기반의 진료 행위 자체를 의미\n답. 5) 팀활동\nhttps://www.peoplepower21.org/welfarennow/1673002?cat=301&paged=0",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-73",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2020-training/p0087-1.webp"
+ ],
+ "stem_raw": "기존 1차 진료 (primary medical care) 와 구별되는 일차보건의료 (primary health care) 의 속성으로 알맞은 것은?",
+ "stem_clean": "기존 1차 진료(primary medical care)와 구별되는 일차보건의료(primary health care)의 속성으로 알맞은 것은?",
+ "options_raw": [
+  "질병",
+  "치료",
+  "긴혈성",
+  "전문가 중심",
+  "팀활동"
+ ],
+ "options_clean": [
+  "질병",
+  "치료",
+  "긴혈성",
+  "전문가 중심",
+  "팀활동"
+ ],
+ "rewrite": "ok"
+}

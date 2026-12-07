@@ -1,0 +1,31 @@
+{
+ "src_page": 45,
+ "qnum": "31",
+ "stem": "섬망 할머니? 치료 quetiapine 보기에 리튬 있었고 할로페리돌은 없었어요",
+ "options": [
+  "quetiapine",
+  "리튬"
+ ],
+ "answer": "quetiapine",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "복원"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-31",
+ "stem_clean": "섬망 할머니? 치료 quetiapine 보기에 리튬 있었고 할로페리돌은 없었어요",
+ "options_clean": [
+  "quetiapine",
+  "리튬"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['quetiapine'] extra=[]",
+ "answer_raw": "quetiapine"
+}

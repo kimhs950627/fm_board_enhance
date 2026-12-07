@@ -1,0 +1,46 @@
+{
+ "src_page": 79,
+ "qnum": "69",
+ "stem": "72세 남자가 3일 전부터 발열과 오한이 생겼다며 왔다. 기침과 가래, 근육통도 있다. 약국에서 약을 사먹었으나, 호전이 없었다. 독감 예방접종을 했으며, 1주일 전 손 결혼식에 참석했다고 한다. 10년 전부터 고혈압, 당뇨병, 이상지질혈증, 전립선비대증으로 약물 치료 중이다. 혈압 130/80 mmHg, 맥박 96회/분, 호흡 24회/분, 체온 37.0도 이다. 가슴 청진에서 오른쪽 가슴 아래의 호흡음이 감소되어 있다. 6개월 전 (위 2개)과 오늘 촬영 (아래 2개)한 가슴 X-선 검사 결과 <사진> 이다. 진단은?",
+ "options": [
+  "폐렴",
+  "심부전",
+  "급성 폐장염",
+  "간암",
+  "간농양"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "[호흡기내과]\n폐렴 pneumonia\n- 폐실질의 염증 - 대엽성, 기관지, 간질성 / 지역사회획득, 병원내 (72hr)\n- 폐렴구균 (S. pneumoniae) 이 절반, 우리나라 결핵 감별 / 40세 이전은 '비정형 폐렴'\n- sx. : 기침, 열, 객담, 흉막성 흉통, 호흡곤란\n- 입원 기준 - CURB-65 - Confusion, blood Urea > 19, RR > 30, BP < 90/60, age >= 65\n- tx. : beta-lactam +- macrolide / respiratory quinolone 'BMQ' \n흡인성 폐렴 - metronidazole / pip/tazo / imipenem\ncf. beta-lactam : amo/clavu, amp/sul, cefotaxime, ceftriaxone, cefpodoxime, cefditoren\ncf. macrolide : azithromycin, clarithromycin, roxithromycin\ncf. quinolone : levoVoxacin, moxiVoxacin, gemiVoxacin, gatiVoxacin\n- 항생제 경구용 전환 : 임상 증상 기준 - 기침, 호흡곤란 감소, 체온 24hr < 37.8, 백혈구 정상, 식사 잘하는 경우\n- 열은 2-4일 내 회복, 백혈구 4일부터 감소 / 수포음, CXR 호전은 늦게 나타남\n- 치료 반응 평가에 있어 가장 중요 : 해열 (임상증상)\ncf. 인플루엔자 감염 이후 2차성 폐렴 : S. pneumoniae, S. aureus, H. inVuenza\n=> CXR 는 RML lesion (2, 4 r/o 가능) - RML consolidation 으로 생각됩니다다\n답. 1) 폐렴***",
+ "explanation_source": "호흡기내과",
+ "images_hint": [
+  "가슴 X-선 사진 4장. 상단은 6개월 전 정면/측면, 하단은 오늘 촬영한 정면/측면 사진"
+ ],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-69",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2022-training/p0079-1.webp"
+ ],
+ "stem_raw": "72세 남자가 3일 전부터 발열과 오한이 생겼다며 왔다. 기침과 가래, 근육통도 있다. 약국에서 약을 사먹었으나, 호전이 없었다. 독감 예방접종을 했으며, 1주일 전 손 결혼식에 참석했다고 한다. 10년 전부터 고혈압, 당뇨병, 이상지질혈증, 전립선비대증으로 약물 치료 중이다. 혈압 130/80 mmHg, 맥박 96회/분, 호흡 24회/분, 체온 37.0도 이다. 가슴 청진에서 오른쪽 가슴 아래의 호흡음이 감소되어 있다. 6개월 전 (위 2개)과 오늘 촬영 (아래 2개)한 가슴 X-선 검사 결과 <사진> 이다. 진단은?",
+ "stem_clean": "72세 남자가 3일 전부터 발열과 오한이 생겼다며 왔다. 기침과 가래, 근육통도 있다. 약국에서 약을 사 먹었으나 호전이 없었다. 독감 예방접종을 했으며, 1주일 전 손녀 결혼식에 참석했다고 한다. 10년 전부터 고혈압, 당뇨병, 이상지질혈증, 전립선비대증으로 약물 치료 중이다. 혈압 130/80 mmHg, 맥박 96회/분, 호흡 24회/분, 체온 37.0도이다. 가슴 청진에서 오른쪽 가슴 아래의 호흡음이 감소되어 있다. 6개월 전(위 2개)과 오늘 촬영(아래 2개)한 가슴 X-선 검사 결과는 <사진>과 같다. 진단은?",
+ "options_raw": [
+  "폐렴",
+  "심부전",
+  "급성 폐장염",
+  "간암",
+  "간농양"
+ ],
+ "options_clean": [
+  "폐렴",
+  "심부전",
+  "급성 폐장염",
+  "간암",
+  "간농양"
+ ],
+ "rewrite": "ok"
+}

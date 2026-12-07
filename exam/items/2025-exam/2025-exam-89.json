@@ -1,0 +1,37 @@
+{
+ "src_page": 45,
+ "qnum": "89",
+ "stem": "54세 여자가 3개월 전부터 양손 손가락 마디 통증과 뻣뻣함을 주소로 내원하였다. 아침에 손이 뻣뻣한 시간이 약 1시간 지속되며, 진찰에서 양측 2nd MCP, 우측 3rd PIP에 압통과 종창이 있다 혈액검사가 다음과 같을 때 추가로 가장 적절한 검사는? RF 37 (정상 0-20) Anti-CCP Ab (-)",
+ "options": [
+  "ESR",
+  "ANA",
+  "ANCA",
+  "anti-dsDNA"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-89",
+ "stem_raw": "54세 여자가 3개월 전부터 양손 손가락 마디 통증과 뻣뻣함을 주소로 내원하였다. 아침에 손이 뻣뻣한 시간이 약 1시간 지속되며, 진찰에서 양측 2nd MCP, 우측 3rd PIP에 압통과 종창이 있다 혈액검사가 다음과 같을 때 추가로 가장 적절한 검사는? RF 37 (정상 0-20) Anti-CCP Ab (-)",
+ "stem_clean": "54세 여자가 3개월 전부터 양손 손가락 마디 통증과 뻣뻣함을 주소로 내원하였다. 아침에 손이 뻣뻣한 시간이 약 1시간 지속되며, 진찰에서 양측 2번째 MCP, 우측 3번째 PIP에 압통과 종창이 있다. 혈액검사가 다음과 같을 때 추가로 가장 적절한 검사는? RF 37 (정상 0-20), Anti-CCP Ab (-)",
+ "options_raw": [
+  "ESR",
+  "ANA",
+  "ANCA",
+  "anti-dsDNA"
+ ],
+ "options_clean": [
+  "ESR",
+  "ANA",
+  "ANCA",
+  "anti-dsDNA"
+ ],
+ "rewrite": "ok"
+}

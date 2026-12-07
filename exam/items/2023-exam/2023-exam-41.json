@@ -1,0 +1,36 @@
+{
+ "src_page": 8,
+ "qnum": "41",
+ "stem": "할머니 입원 중 의사보고 자기 친척이라고 함. 이상한 소리 하고 밤에 심해지는 증상. (전형적인 섬망 증상 보이는 노인 증례) 치료는?",
+ "options": [
+  "Quetiapine",
+  "BZD 계열"
+ ],
+ "answer": "양압환기",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "incomplete_options",
+  "options_incomplete",
+  "unstructured_options"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-41",
+ "stem_raw": "할머니 입원 중 의사보고 자기 친척이라고 함. 이상한 소리 하고 밤에 심해지는 증상. (전형적인 섬망 증상 보이는 노인 증례) 치료는?",
+ "stem_clean": "할머니가 입원 중 의사에게 자신을 친척이라고 말하고, 이상한 소리를 하며 밤에 심해지는 증상이 있다. (전형적인 섬망 증상을 보이는 노인 증례) 치료는?",
+ "options_raw": [
+  "Quetiapine",
+  "BZD 계열"
+ ],
+ "options_clean": [
+  "Quetiapine",
+  "BZD 계열"
+ ],
+ "rewrite": "ok",
+ "answer_raw": "양압환기"
+}

@@ -1,0 +1,37 @@
+{
+ "src_page": 31,
+ "qnum": "54",
+ "stem": "32세 여자, 2주 전부터 멍이 잘 들어 내원. 코피나 잇몸출혈은 없음. 붉은 반점이 생겼는데 일주일 내로 사라짐. 복통, 관절통 있으나 부종은 없음. hb12.6 wbc4600 plt110,000",
+ "options": [
+  "itp",
+  "hsp",
+  "혈액응고장애, DIC, 백혈병"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "팔에 생긴 붉은 피부 병변 사진",
+  "위팔에 흐릿한 멍자국"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-54",
+ "stem_clean": "32세 여자, 2주 전부터 멍이 잘 들어 내원. 코피나 잇몸출혈은 없음. 붉은 반점이 생겼는데 일주일 내로 사라짐. 복통, 관절통 있으나 부종은 없음. hb12.6 wbc4600 plt110,000",
+ "options_clean": [
+  "itp",
+  "hsp",
+  "혈액응고장애, DIC, 백혈병"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['000', '6', 'hb12', 'plt110', 'wbc4600'] extra=['110000', '12.6', '4600', 'plt', 'wbc']",
+ "images": [
+  "exam/images/2022-exam/p0031-page.webp"
+ ]
+}

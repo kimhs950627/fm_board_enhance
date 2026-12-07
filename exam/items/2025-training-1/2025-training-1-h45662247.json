@@ -1,0 +1,40 @@
+{
+ "src_page": 67,
+ "qnum": null,
+ "stem": "50세 여자가 1개월 전부터 서서히 생긴 두통과 피로감으로 왔다. 6개월 전부터 생리 주기가 당겨졌으며, 일주일이 지나도 계속 피가 비쳤다. 생리량은 처음 2일 동안 평소보다 생리대를 두 배로 사용했다. 혈압 128/74 mmHg, 맥박 88회/분, 호흡 14회/분, 체온 36.3°C이다. 혈액검사 결과는 다음과 같다. 치료는? Hb 9.0 g/dL, WBC 4,800/mm³, platelet 424,000/mm³, MCV 65.8 fl, MCH 19.6 pg, MCHC 29.7 g/dL, RDW 19.3%, iron 20 µg/dL (참고치, 41-141), TIBC 375 µg/dL (참고치, 300-360), ferritin 8.3 ng/mL (참고치, 10-150)",
+ "options": [
+  "folate 경구 투여",
+  "ferrous sulfate 경구 투여",
+  "vitamin B12 주사",
+  "erythropoietin 주사",
+  "packed RBC 수혈"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h45662247",
+ "stem_raw": "50세 여자가 1개월 전부터 서서히 생긴 두통과 피로감으로 왔다. 6개월 전부터 생리 주기가 당겨졌으며, 일주일이 지나도 계속 피가 비쳤다. 생리량은 처음 2일 동안 평소보다 생리대를 두 배로 사용했다. 혈압 128/74 mmHg, 맥박 88회/분, 호흡 14회/분, 체온 36.3°C이다. 혈액검사 결과는 다음과 같다. 치료는? Hb 9.0 g/dL, WBC 4,800/mm³, platelet 424,000/mm³, MCV 65.8 fl, MCH 19.6 pg, MCHC 29.7 g/dL, RDW 19.3%, iron 20 µg/dL (참고치, 41-141), TIBC 375 µg/dL (참고치, 300-360), ferritin 8.3 ng/mL (참고치, 10-150)",
+ "stem_clean": "50세 여자가 1개월 전부터 서서히 생긴 두통과 피로감으로 내원하였다. 6개월 전부터 생리 주기가 짧아졌으며, 일주일이 지나도 계속 출혈이 있었다. 생리량은 처음 2일 동안 평소보다 생리대를 두 배로 사용하였다. 혈압 128/74 mmHg, 맥박 88회/분, 호흡 14회/분, 체온 36.3°C이다. 혈액검사 결과는 다음과 같다. 치료는? Hb 9.0 g/dL, WBC 4,800/mm³, platelet 424,000/mm³, MCV 65.8 fl, MCH 19.6 pg, MCHC 29.7 g/dL, RDW 19.3%, iron 20 µg/dL (참고치, 41-141), TIBC 375 µg/dL (참고치, 300-360), ferritin 8.3 ng/mL (참고치, 10-150)",
+ "options_raw": [
+  "folate 경구 투여",
+  "ferrous sulfate 경구 투여",
+  "vitamin B12 주사",
+  "erythropoietin 주사",
+  "packed RBC 수혈"
+ ],
+ "options_clean": [
+  "folate 경구 투여",
+  "ferrous sulfate 경구 투여",
+  "vitamin B12 주사",
+  "erythropoietin 주사",
+  "packed RBC 수혈"
+ ],
+ "rewrite": "ok"
+}

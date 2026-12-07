@@ -1,0 +1,49 @@
+{
+ "src_page": 28,
+ "qnum": "32",
+ "stem": "등 사진 주어짐\n\n우드등 검사 황갈색. 처치는?",
+ "options": [
+  "Burrow 용액",
+  "terbinafine 복용",
+  "Clotrimazole 연고",
+  "Fucidic acid 연고",
+  "hydrocortisone cream"
+ ],
+ "answer": "3",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "등 사진",
+  "우드등 검사 황갈색"
+ ],
+ "flags": [
+  "answer_uncertain"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-32",
+ "answer_raw": "3",
+ "stem_raw": "등 사진 주어짐\n\n우드등 검사 황갈색. 처치는?",
+ "stem_clean": "다음 사진이 주어졌다. 우드등 검사에서 황갈색을 보일 때 처치는?",
+ "options_raw": [
+  "Burrow 용액",
+  "terbinafine 복용",
+  "Clotrimazole 연고",
+  "Fucidic acid 연고",
+  "hydrocortisone cream"
+ ],
+ "options_clean": [
+  "Burrow 용액",
+  "terbinafine 복용",
+  "Clotrimazole 연고",
+  "Fucidic acid 연고",
+  "hydrocortisone cream"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2021-exam/p0028-page.webp"
+ ]
+}

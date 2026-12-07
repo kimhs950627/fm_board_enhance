@@ -1,0 +1,34 @@
+{
+ "src_page": 37,
+ "qnum": "22",
+ "stem": "50세 남자 1달전부터 피로해서 내원하였다. 최근 5kg체중감소 소변자주보고 소변양도 많았다 키 172 몸무게90 복부둘레 102 혈압140/86 맥박 90 호흡수20 회 였다. 치료로 알맞은것은? fasting plasma glucose 314 HbA1c 10.5 Insulin 26.4 C-peptide5.6 BUN/Cr 30/1.4",
+ "options": [
+  "metformin",
+  "glimepiride",
+  "dapagliflozin",
+  "sita gliptin",
+  "insulin"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-22",
+ "answer_raw": "5",
+ "stem_clean": "50세 남자 1달전부터 피로해서 내원하였다. 최근 5kg체중감소 소변자주보고 소변양도 많았다 키 172 몸무게90 복부둘레 102 혈압140/86 맥박 90 호흡수20 회 였다. 치료로 알맞은것은? fasting plasma glucose 314 HbA1c 10.5 Insulin 26.4 C-peptide5.6 BUN/Cr 30/1.4",
+ "options_clean": [
+  "metformin",
+  "glimepiride",
+  "dapagliflozin",
+  "sita gliptin",
+  "insulin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['6', 'c-peptide5', 'gliptin', 'sita'] extra=['5.6', 'c-peptide', 'sitagliptin']"
+}

@@ -1,0 +1,46 @@
+{
+ "src_page": 96,
+ "qnum": "95",
+ "stem": "75세 남자 환자, 1개월전 사진과 같은 병변이 지속되어 병원방문하여 치료 받았다. 현재 피부병변은 모두 호전되었으나 통증이 지속되어 일상생활에 지장을 주고 있다. 환자의 치료를 위해 가장 적절한 약제는?",
+ "options": [
+  "Acyclovir",
+  "Amoxicillin",
+  "Minocycline",
+  "Gabapentin",
+  "Acetaminophen"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "복기기반-KMC제작문제\n[*제 답안과 해설이 정답은 아닙니다. 문제들에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 4\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n환자의 경우 대상포진은 이미 호전되었습니다. 항바이러스는 대상포진 급성기 치료에 사용하며 현 재 환자가 호소하는 통증은 대상포진후 신경병성 통증입니다. 따라서 1차적으로 GBP를 사용합니 다.\n\n4] 오답선지 해설 By KMC :\n1. Acyclovir : 항바이러스 치료는 필요하지 않습니다 (1달전에 대상포진...)_\n2. Amoxicillin : 신경병성통증에 효과 없음\n3. Minocycline : 신경병성통증에 효과 없음\n5. Acetaminophen : GBP가 1차치료제입니다. AAP는 효과 떨어짐...\n5] 채팅방 복기내용\n1개월 전 대상포진 할아버지, dermatome 따라서 왼쪽 등, 가슴에 수포 사진 주어짐\n지금은 피부는 증상 없는데 통증이 남아있다, 대상포진후 신경통이라 gbp\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "옆구리 부위에 띠 모양으로 붉은 발진과 물집이 생긴 피부 병변 사진"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-95",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2024-exam-kmc/p0096-1.webp"
+ ],
+ "stem_raw": "75세 남자 환자, 1개월전 사진과 같은 병변이 지속되어 병원방문하여 치료 받았다. 현재 피부병변은 모두 호전되었으나 통증이 지속되어 일상생활에 지장을 주고 있다. 환자의 치료를 위해 가장 적절한 약제는?",
+ "stem_clean": "75세 남자 환자가 1개월 전 사진과 같은 병변이 지속되어 병원에 방문하여 치료를 받았다. 현재 피부 병변은 모두 호전되었으나 통증이 지속되어 일상생활에 지장을 주고 있다. 환자의 치료를 위해 가장 적절한 약제는?",
+ "options_raw": [
+  "Acyclovir",
+  "Amoxicillin",
+  "Minocycline",
+  "Gabapentin",
+  "Acetaminophen"
+ ],
+ "options_clean": [
+  "Acyclovir",
+  "Amoxicillin",
+  "Minocycline",
+  "Gabapentin",
+  "Acetaminophen"
+ ],
+ "rewrite": "ok"
+}

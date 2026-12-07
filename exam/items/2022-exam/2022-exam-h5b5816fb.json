@@ -1,0 +1,30 @@
+{
+ "src_page": 44,
+ "qnum": null,
+ "stem": "아주머니 넘어지면서 무릎 찧은후 발생한 통증. knee x-ray 정면이랑 lat 두개 보여주는데 lat에서 보면 palate가 반토막 나있습니다. 바로 위 문제랑 보기는 비슷했는듯...",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "knee x-ray 정면이랑 lat 두개",
+  "lat에서 palate가 반토막 나있습니다"
+ ],
+ "flags": [
+  "options_incomplete",
+  "recall"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h5b5816fb",
+ "stem_clean": "아주머니 넘어지면서 무릎 찧은후 발생한 통증. knee x-ray 정면이랑 lat 두개 보여주는데 lat에서 보면 palate가 반토막 나있습니다. 바로 위 문제랑 보기는 비슷했는듯...",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['knee', 'lat'] extra=[]",
+ "images": [
+  "exam/images/2022-exam/p0044-page.webp"
+ ]
+}

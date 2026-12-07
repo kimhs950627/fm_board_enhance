@@ -1,0 +1,39 @@
+{
+ "src_page": 77,
+ "qnum": "64",
+ "stem": "45세 남자가 건강검진 결과 요산 8.0 mg/dL 이래 왔다. 통풍관절염의 병력은 없으며, 고혈압으로 티아지드를 복용하고 있다. 음주와 흡연은 하지 않는다. 키 170 cm, 몸무게 85 kg 이다. 치료는?",
+ "options": [
+  "Allopurinol",
+  "Probenecid",
+  "Indomethacin",
+  "Benzbromarone",
+  "Thiazide 를 Losartan 으로 교체"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "[류마티스내과]\n통풍 (Gout) : 혈중 요산 농도 남자 7.0 초과, 여자 6.0 초과 - 급성 비대칭적, 1st metatarsophalangeal joint\nMonosodium urate 가 관절에 침착\n진단 : 관절 천자, 편광 현미경\n치료 : 급성 - NSAIDs, Colchicine, glucocorticoids *급성기에 요산저하치료 하지 않음\n만성 - Uricosuric agent (Probenecid, Benzbromarone), Xanthine oxidase inhibitor (Allopurinol, Febuxostat)\n** 고요산혈증 : loop diuretics, thiazide 복용 중인 환자에게서 흔함 -> Losartan 이나 CCB 로 변경\n답: 5) Thiazide 를 Losartan 으로 교체",
+ "explanation_source": "류마티스내과",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-64",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2020-training/p0077-1.webp"
+ ],
+ "stem_clean": "45세 남자가 건강검진 결과 요산 8.0 mg/dL 이래 왔다. 통풍관절염의 병력은 없으며, 고혈압으로 티아지드를 복용하고 있다. 음주와 흡연은 하지 않는다. 키 170 cm, 몸무게 85 kg 이다. 치료는?",
+ "options_clean": [
+  "Allopurinol",
+  "Probenecid",
+  "Indomethacin",
+  "Benzbromarone",
+  "Thiazide 를 Losartan 으로 교체"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['losartan', 'thiazide'] extra=[]"
+}

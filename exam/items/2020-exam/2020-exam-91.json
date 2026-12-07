@@ -1,0 +1,31 @@
+{
+ "src_page": 7,
+ "qnum": "91",
+ "stem": "의시저하 공막황달 관찰됨 파닥거림 있고 자세고정못함증(asterixis) 있음. 락투로스 후 설사 복수악화, 해야 할 치료는? PT17(정상수치 주어짐) 알부민4.8 TB4.8 AST ALT 70/90 암모니아200 (정상수치 주어짐) BUN/Cr 크게 높지 않은 기억이..",
+ "options": [
+  "네오마이신",
+  "리팍시민",
+  "간정맥 간내문맥정맥 션트",
+  "간이식"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-91",
+ "stem_clean": "의시저하 공막황달 관찰됨 파닥거림 있고 자세고정못함증(asterixis) 있음. 락투로스 후 설사 복수악화, 해야 할 치료는? PT17(정상수치 주어짐) 알부민4.8 TB4.8 AST ALT 70/90 암모니아200 (정상수치 주어짐) BUN/Cr 크게 높지 않은 기억이..",
+ "options_clean": [
+  "네오마이신",
+  "리팍시민",
+  "간정맥 간내문맥정맥 션트",
+  "간이식"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['8', 'pt17', 'tb4'] extra=['17']"
+}

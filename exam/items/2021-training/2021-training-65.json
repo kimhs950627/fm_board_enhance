@@ -1,0 +1,37 @@
+{
+ "src_page": 80,
+ "qnum": "65",
+ "stem": "22세 여자가 3개월 전부터 계속된 우울감, 흥미상실, 불면으로 왔다. 3개월 전 두달 동안 지속된 기분고양, 과대사고, 사고비약으로 입원한 적이 있었다. 검사 결과는 아래와 같다. 치료제는?\nWBC 2,900/mm3, Hb 12.6 g/dL, platelet 184,000/mm3\nAST/ALT 78/98 U/L, BUN/Cr 18.0/0.8 mg/dL, Na+/K+ 140/4.5 mEq/L\nTSH 3.18 uIU/mL, free T4 1.02 ng/dL",
+ "options": [
+  "lithium",
+  "clozapine",
+  "amitriptyline",
+  "valproic acid",
+  "carbamazepine"
+ ],
+ "answer": "1",
+ "answer_source": "해설",
+ "explanation": "양극성 장애(bipolar disorder) : 1형 (조증 삽화가 1번이라도), 2형 (주요우울삽화 + '경조증삽화) - 치료 Lithium (급성 조증의 유지치료), 항경련제 (carbamazepine, valproate, lamotrigine), quetiapine\n- Carbamazepine 은 조혈 기관장애, Valproate 는 간기능 장애, Clozapine 은 agranulocytosis",
+ "explanation_source": "정신건강의학과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-65",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2021-training/p0080-1.webp"
+ ],
+ "stem_clean": "22세 여자가 3개월 전부터 계속된 우울감, 흥미상실, 불면으로 왔다. 3개월 전 두달 동안 지속된 기분고양, 과대사고, 사고비약으로 입원한 적이 있었다. 검사 결과는 아래와 같다. 치료제는?\nWBC 2,900/mm3, Hb 12.6 g/dL, platelet 184,000/mm3\nAST/ALT 78/98 U/L, BUN/Cr 18.0/0.8 mg/dL, Na+/K+ 140/4.5 mEq/L\nTSH 3.18 uIU/mL, free T4 1.02 ng/dL",
+ "options_clean": [
+  "lithium",
+  "clozapine",
+  "amitriptyline",
+  "valproic acid",
+  "carbamazepine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.8', '1.02', '12.6', '140', '18.0'] extra=[]"
+}

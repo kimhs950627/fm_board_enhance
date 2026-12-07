@@ -1,0 +1,25 @@
+{
+ "src_page": 5,
+ "qnum": null,
+ "stem": "살 빠지는 여자 2가지 감별진단",
+ "options": [],
+ "answer": "갑상선 항진증, 당뇨",
+ "answer_source": "메모",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_options",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-he8ec5947",
+ "answer_raw": "갑상선 항진증, 당뇨",
+ "stem_clean": "살 빠지는 여자 2가지 감별진단",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['2'] extra=[]"
+}

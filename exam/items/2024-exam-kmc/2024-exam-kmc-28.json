@@ -1,0 +1,41 @@
+{
+ "src_page": 29,
+ "qnum": "28",
+ "stem": "Metformin 1000mg으로 치료중인 환자\nFBS 138, HbA1c 8.6%로 추가약 필요함\n췌장염 병력 있음(다른 병력 하나 더 있었던 거 같은데ㅠㅠ)\nCr 1.2 170cm 82kg",
+ "options": [
+  "Voglibose",
+  "Dulaglutide",
+  "Empagliflozin",
+  "Glimepiride",
+  "Lobeglitazone"
+ ],
+ "answer": "3",
+ "answer_source": "가답안 by KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC :\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :3\n췌장염 Hx 있으나 Dulaglutide(GLP-1)과 DPP4i (Linagliptin)은 우선순위를 좀 빼앗겼습니다.\nCr 1.2로 괜찮으나 SGLT2i 사용가능합등하네요\n\n1. Voglibose : 식후혈당낮춤 + 혈당강하효과가 약함\n2. Dulaglutide : GLP-1이죠? 췌장염에서 주의\n3. Empagliflozin : SGLT2i 라서 적합할듯 보입니다. CV risk도 낮춰주죠\n4. Glimepiride : SU, 체중증가리스크,,, 과체중이니까 보류\n5. Lobeglitazone : 체중증가리스크, 마찬가지로 보류\n\n4] 오답선지 해설 By KMC :\n위 해설 참고\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-28",
+ "answer_raw": "3",
+ "stem_raw": "Metformin 1000mg으로 치료중인 환자\nFBS 138, HbA1c 8.6%로 추가약 필요함\n췌장염 병력 있음(다른 병력 하나 더 있었던 거 같은데ㅠㅠ)\nCr 1.2 170cm 82kg",
+ "stem_clean": "Metformin 1000mg으로 치료 중인 환자로, FBS 138, HbA1c 8.6%로 추가 약물이 필요하다. 췌장염 병력이 있다. Cr 1.2, 키 170cm, 체중 82kg이다.",
+ "options_raw": [
+  "Voglibose",
+  "Dulaglutide",
+  "Empagliflozin",
+  "Glimepiride",
+  "Lobeglitazone"
+ ],
+ "options_clean": [
+  "Voglibose",
+  "Dulaglutide",
+  "Empagliflozin",
+  "Glimepiride",
+  "Lobeglitazone"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,29 @@
+{
+ "src_page": 4,
+ "qnum": "42",
+ "stem": "여자환자가 2주전 체중감소와 두근거림 주소로 내원 fT4 정상수치 TSH 0.01 다음 검사는?",
+ "options": [
+  "free T3",
+  "갑상선 스캔",
+  "갑상선 초음파"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-42",
+ "stem_clean": "여자환자가 2주전 체중감소와 두근거림 주소로 내원 fT4 정상수치 TSH 0.01 다음 검사는?",
+ "options_clean": [
+  "free T3",
+  "갑상선 스캔",
+  "갑상선 초음파"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['ft4', 'tsh'] extra=['4']"
+}

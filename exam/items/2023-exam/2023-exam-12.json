@@ -1,0 +1,37 @@
+{
+ "src_page": 3,
+ "qnum": "12",
+ "stem": "남자 비행기타는 동안에도 담배피고 싶어 힘들어하는 환자, 금연상담받으러 옴. 평소 우울감 있고 복용약은 없다고함.",
+ "options": [
+  "varenicline",
+  "bupropion",
+  "buspirone"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "우울증이 있어 바레니클린보다 부프로피온을 선택",
+ "explanation_source": "전공의 카페",
+ "images_hint": [],
+ "flags": [
+  "incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-12",
+ "stem_raw": "남자 비행기타는 동안에도 담배피고 싶어 힘들어하는 환자, 금연상담받으러 옴. 평소 우울감 있고 복용약은 없다고함.",
+ "stem_clean": "남자 환자가 비행기를 타는 동안에도 담배를 피우고 싶어 힘들어하며 금연 상담을 받으러 왔다. 평소 우울감이 있고 복용 중인 약은 없다고 한다.",
+ "options_raw": [
+  "varenicline",
+  "bupropion",
+  "buspirone"
+ ],
+ "options_clean": [
+  "varenicline",
+  "bupropion",
+  "buspirone"
+ ],
+ "rewrite": "ok",
+ "answer_raw": "2"
+}

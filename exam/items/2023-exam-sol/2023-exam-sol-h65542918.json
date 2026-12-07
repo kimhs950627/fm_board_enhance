@@ -1,0 +1,30 @@
+{
+ "src_page": 79,
+ "qnum": null,
+ "stem": "파라인플루엔자 croup 치료는?",
+ "options": [
+  "에피네프린 im",
+  "dexa 경구"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "partial_options"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h65542918",
+ "stem_clean": "파라인플루엔자 croup 치료는?",
+ "options_clean": [
+  "에피네프린 im",
+  "dexa 경구"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['dexa'] extra=[]"
+}

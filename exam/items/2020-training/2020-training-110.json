@@ -1,0 +1,44 @@
+{
+ "src_page": 139,
+ "qnum": "110",
+ "stem": "항상 타인의 관심을 받고 싶어하고, 외모나 복장이 상황에 어울리지 않게 유혹적이며, 행동이나 감정을 극적이고 과장되게 표현하는 특징을 가진 성격장애의 유형은?",
+ "options": [
+  "경계성 (Borderline)",
+  "연극성 (Histrionic)",
+  "의존성 (Dependent)",
+  "편집성 (Paranoid)",
+  "반사회성 (Antisocial)"
+ ],
+ "answer": "2",
+ "answer_source": "원문(답: 2)",
+ "explanation": "[정신건강의학과]\n성격장애 (Personality disorders) , 대부분 ego-syntonic, 치료 안함\nCluster A - paranoid (편집성 - 의처증, 모든사람 자기 비난같아), schizoid (조현성 - 친구x), schizotypal (조현형 - 신들린 무당)\nCluster B - histrionic (히스테리성 - 연극성, 화장 진하고 옷차림 화려), narcissistic (자기애적 - 높은 자위 증시), antisocial (반사회적 - 양심의 가책을 느끼지 못함), borderline (경계성 - 타인에 대한 평가 왔다 갔다, 자살시도)\nCluster C - avoidant (회피성 - 남들과 친해지고 싶은데 거절당할까봐), dependent (의존성 - 마마 보이), obsessive-compulsive (강박성 - 완벽주의자)\n답: 2) 연극성 (Histrionic)",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-110",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2020-training/p0139-1.webp"
+ ],
+ "stem_raw": "항상 타인의 관심을 받고 싶어하고, 외모나 복장이 상황에 어울리지 않게 유혹적이며, 행동이나 감정을 극적이고 과장되게 표현하는 특징을 가진 성격장애의 유형은?",
+ "stem_clean": "항상 타인의 관심을 받고 싶어하고, 외모나 복장이 상황에 어울리지 않게 유혹적이며, 행동이나 감정을 극적이고 과장되게 표현하는 특징을 가진 성격장애의 유형은?",
+ "options_raw": [
+  "경계성 (Borderline)",
+  "연극성 (Histrionic)",
+  "의존성 (Dependent)",
+  "편집성 (Paranoid)",
+  "반사회성 (Antisocial)"
+ ],
+ "options_clean": [
+  "경계성 (Borderline)",
+  "연극성 (Histrionic)",
+  "의존성 (Dependent)",
+  "편집성 (Paranoid)",
+  "반사회성 (Antisocial)"
+ ],
+ "rewrite": "ok"
+}

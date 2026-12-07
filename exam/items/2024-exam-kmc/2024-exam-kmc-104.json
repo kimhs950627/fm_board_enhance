@@ -1,0 +1,41 @@
+{
+ "src_page": 105,
+ "qnum": "104",
+ "stem": "신규 치료법의 효과를 평가하기 위해 200명의 환자를 무작위로 A군과 B군에 각각 100명씩 배정하였다. 두 군에서 시행한 동일한 치료 후 입원 기간이 얼마나 달라지는지를 비교하고자 한다. 다음 중 이 결과를 통계적으로 분석하기에 가장 적절한 검정 방법은 무엇인가?",
+ "options": [
+  "Student t-test",
+  "ANOVA test",
+  "Chi-square test",
+  "Paired t-test",
+  "Multiple logistic analysis"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "복기기반-KMC제작문제\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n두 개의 독립된그룹(A,B)간에 입원기간(연속변수)의 차이를 비교하는 연구입니다.\n두 개 독립그룹평균비교는 Student T Test입니다.\n4] 오답선지 해설 By KMC :\n2. ANOVA test : 3개그룹 (신약,기존약,위약) 비교시 사용\n3. Chi-square test : 범주형변수일 때 사용합니다 (효과 유무 / 남.여 에 따른 차이 등)\n4. Paired t-test : 같은환자를 대상으로 치료 전/후 비교에 사용\n5. Multiple logistic analysis : 다중로지스틱회귀분석,,, 종속변수가 이분법(치료성공.실패 사망.생존) 등 일때사용\n5] 채팅방 복기\n스튜던트t-test이 / FM 통계문제 a,b질환 100명씩 입원기간 차이\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-104",
+ "answer_raw": "1",
+ "stem_raw": "신규 치료법의 효과를 평가하기 위해 200명의 환자를 무작위로 A군과 B군에 각각 100명씩 배정하였다. 두 군에서 시행한 동일한 치료 후 입원 기간이 얼마나 달라지는지를 비교하고자 한다. 다음 중 이 결과를 통계적으로 분석하기에 가장 적절한 검정 방법은 무엇인가?",
+ "stem_clean": "신규 치료법의 효과를 평가하기 위해 200명의 환자를 무작위로 A군과 B군에 각각 100명씩 배정하였다. 두 군에서 시행한 동일한 치료 후 입원 기간이 얼마나 달라지는지를 비교하고자 한다. 다음 중 이 결과를 통계적으로 분석하기에 가장 적절한 검정 방법은 무엇인가?",
+ "options_raw": [
+  "Student t-test",
+  "ANOVA test",
+  "Chi-square test",
+  "Paired t-test",
+  "Multiple logistic analysis"
+ ],
+ "options_clean": [
+  "Student t-test",
+  "ANOVA test",
+  "Chi-square test",
+  "Paired t-test",
+  "Multiple logistic analysis"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,47 @@
+{
+ "src_page": 16,
+ "qnum": "15",
+ "stem": "원본족보: 손바닥 다형홍반 사진 보여주고 재발 여러 차례 있었다 함\n\n유사족보문항\n30세 여자환자 손에 둥근 홍반성 구진이 발생 ( 사진 ), 소양증 외 특이소견 없음. 입안에 소수포가 있고 1년 내에 자주 재발함. 치료는?",
+ "options": [
+  "valacyclovir",
+  "moxifloxacin",
+  "prednisone",
+  "erythromycin",
+  "cyclophosphamide"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n원본족보는 손바닥 다형홍반 재발 논하거로 봐서 HSV로 인한 단순포진 인듯합니다.\n재발성 다형홍반은 둥근 홍반성병변(표적,TargetSign)을 손바닥, 발바닥 등 발단부위에 생기며\n점막손상 (EM Major, 입안의 소수포)를 동반할수 있습니다.\n원인은 HSV가 가장흔합니다.\n따라서 재발성 다형홍반인경우 HSV를 염두해 두고 항바이러스 치료를 해야겠습니다.\n\n4] 오답선지 해설 By KMC :\nMoxifloxacin: FQ. 아닙니다\nPrednisone: HSV에서 심한점막손상이 있으면 고려할수도있긴한데 치료는 항바이러스제죠?\nErythromycin: Macrolide. 아닙니다..\nCyclophosphamide: 면역억제제,, 아니죠?\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "손바닥 다형홍반 사진",
+  "손에 둥근 홍반성 구진 사진"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-15",
+ "answer_raw": "1",
+ "stem_raw": "원본족보: 손바닥 다형홍반 사진 보여주고 재발 여러 차례 있었다 함\n\n유사족보문항\n30세 여자환자 손에 둥근 홍반성 구진이 발생 ( 사진 ), 소양증 외 특이소견 없음. 입안에 소수포가 있고 1년 내에 자주 재발함. 치료는?",
+ "stem_clean": "30세 여자 환자가 손에 둥근 홍반성 구진이 발생하였다(사진). 소양증 외 특이소견은 없었고, 입안에 소수포가 있으며 1년 내에 자주 재발하였다. 치료는?",
+ "options_raw": [
+  "valacyclovir",
+  "moxifloxacin",
+  "prednisone",
+  "erythromycin",
+  "cyclophosphamide"
+ ],
+ "options_clean": [
+  "valacyclovir",
+  "moxifloxacin",
+  "prednisone",
+  "erythromycin",
+  "cyclophosphamide"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2024-exam-kmc/p0016-page.webp"
+ ]
+}

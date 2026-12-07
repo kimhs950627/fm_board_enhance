@@ -1,0 +1,35 @@
+{
+ "src_page": 12,
+ "qnum": "50",
+ "stem": "휴리스틱 추론 학회에서 발표했던 내용에 꽂혀서 다른 진단 생각 못하는 선생님",
+ "options": [
+  "Rule in favorism",
+  "anchoring"
+ ],
+ "answer": "anchoring",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "uncertain_answer"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-50",
+ "answer_raw": "anchoring",
+ "stem_raw": "휴리스틱 추론 학회에서 발표했던 내용에 꽂혀서 다른 진단 생각 못하는 선생님",
+ "stem_clean": "휴리스틱 추론 학회에서 발표한 내용에 꽂혀서 다른 진단을 생각하지 못하는 선생님",
+ "options_raw": [
+  "Rule in favorism",
+  "anchoring"
+ ],
+ "options_clean": [
+  "Rule in favorism",
+  "anchoring"
+ ],
+ "rewrite": "ok"
+}

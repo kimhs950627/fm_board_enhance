@@ -1,0 +1,24 @@
+{
+ "src_page": 62,
+ "qnum": "34",
+ "stem": "1교시 34번: 선천장 민물회 먹은 아저씨 치료제",
+ "options": [],
+ "answer": "praziquantel",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-34",
+ "answer_raw": "praziquantel",
+ "stem_clean": "1교시 34번: 선천장 민물회 먹은 아저씨 치료제",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1', '34'] extra=[]"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "2020-training-04",
+ "division": "심혈관",
+ "topic": "허혈성 심질환",
+ "subtopic": "NSTEMI (비-ST분절 상승 심근경색)",
+ "confidence": 0.7,
+ "reason": "흉통+심부전+심근효소 상승, 관상동맥중재술 적응"
+}

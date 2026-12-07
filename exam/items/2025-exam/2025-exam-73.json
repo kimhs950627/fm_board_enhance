@@ -1,0 +1,43 @@
+{
+ "src_page": 37,
+ "qnum": "73",
+ "stem": "5세 남아가 오른쪽 뺨의 피부 병변으로 병원에 왔다. 처음에는 한 개의 병변이 있었으나 점점 숫자가 많아졌다고 하였다. 평소 아토피피부염을 앓고 있었다. 처치는?",
+ "options": [
+  "경과관찰",
+  "긁어냄술 (Curettage)",
+  "항진균제 도포",
+  "글루코코르티코이드 도포",
+  "살리실산(Salicylic acid)도포"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-73",
+ "images": [
+  "exam/images/2025-exam/p0037-1.webp"
+ ],
+ "stem_raw": "5세 남아가 오른쪽 뺨의 피부 병변으로 병원에 왔다. 처음에는 한 개의 병변이 있었으나 점점 숫자가 많아졌다고 하였다. 평소 아토피피부염을 앓고 있었다. 처치는?",
+ "stem_clean": "5세 남아가 오른쪽 뺨의 피부 병변으로 병원에 왔다. 처음에는 한 개의 병변이 있었으나 점점 숫자가 많아졌다고 하였다. 평소 아토피피부염을 앓고 있었다. 처치는?",
+ "options_raw": [
+  "경과관찰",
+  "긁어냄술 (Curettage)",
+  "항진균제 도포",
+  "글루코코르티코이드 도포",
+  "살리실산(Salicylic acid)도포"
+ ],
+ "options_clean": [
+  "경과관찰",
+  "긁어냄술(Curettage)",
+  "항진균제 도포",
+  "글루코코르티코이드 도포",
+  "살리실산(Salicylic acid) 도포"
+ ],
+ "rewrite": "ok"
+}

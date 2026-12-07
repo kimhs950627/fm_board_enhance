@@ -1,0 +1,41 @@
+{
+ "src_page": 68,
+ "qnum": "59",
+ "stem": "62세 남자가 콧물이 난다며 왔다. 따뜻한 실내로 들어올 때나 뜨거운 국물을 먹을 때 주로 심하게 나타나며 맑은 콧물이 흐르듯이 나온다고 한다. 코막힘, 가려움증이나 눈물은 없다. 혈압 124/80 mmHg, 맥박 76회/분, 호흡 20회/분, 체온 36.2도 이다. 조치는?",
+ "options": [
+  "면역 치료",
+  "azelastine 경구 투여",
+  "montelukast 경구 투여",
+  "pseudoephedrine 경구 투여",
+  "ipratropium bromide 비강내 분무"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": "혈관운동성 비염 vasomotor rhinitis\n- 자극적인 물질에 대한 코의 자율신경계 항진 - 코막힘, 후비루 - 재채기, 콧물, 가려움, 결막염 등은 거의 없음\n- 특이 IgE 항체 음성, 호산구 증가 없음\n- tx. : topical anticholinergics (ipratropium) - 주로 콧물 증상 개선에만 도움이 됨\ncf. FM Board review 2권 호흡기 p.16",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-59",
+ "answer_raw": "5",
+ "stem_raw": "62세 남자가 콧물이 난다며 왔다. 따뜻한 실내로 들어올 때나 뜨거운 국물을 먹을 때 주로 심하게 나타나며 맑은 콧물이 흐르듯이 나온다고 한다. 코막힘, 가려움증이나 눈물은 없다. 혈압 124/80 mmHg, 맥박 76회/분, 호흡 20회/분, 체온 36.2도 이다. 조치는?",
+ "stem_clean": "62세 남자가 콧물이 난다며 왔다. 따뜻한 실내로 들어올 때나 뜨거운 국물을 먹을 때 주로 심하게 나타나며 맑은 콧물이 흐르듯이 나온다고 한다. 코막힘, 가려움증이나 눈물은 없다. 혈압 124/80 mmHg, 맥박 76회/분, 호흡 20회/분, 체온 36.2도이다. 조치는?",
+ "options_raw": [
+  "면역 치료",
+  "azelastine 경구 투여",
+  "montelukast 경구 투여",
+  "pseudoephedrine 경구 투여",
+  "ipratropium bromide 비강내 분무"
+ ],
+ "options_clean": [
+  "면역 치료",
+  "azelastine 경구 투여",
+  "montelukast 경구 투여",
+  "pseudoephedrine 경구 투여",
+  "ipratropium bromide 비강내 분무"
+ ],
+ "rewrite": "ok"
+}

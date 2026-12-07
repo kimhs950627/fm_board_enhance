@@ -1,0 +1,29 @@
+{
+ "src_page": 5,
+ "qnum": "57",
+ "stem": "thyroidectomy 3일 후 입가가 저리고 마비증상, 검사해야 하는 항목",
+ "options": [
+  "혈청 칼륨",
+  "혈청 칼슘"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-57",
+ "stem_clean": "thyroidectomy 3일 후 입가가 저리고 마비증상, 검사해야 하는 항목",
+ "options_clean": [
+  "혈청 칼륨",
+  "혈청 칼슘"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['thyroidectomy'] extra=[]"
+}

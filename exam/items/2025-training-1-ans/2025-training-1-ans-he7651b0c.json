@@ -1,0 +1,33 @@
+{
+ "src_page": 75,
+ "qnum": null,
+ "stem": "40세 여자가 양치질 할 때 피가 묻어 나온다고 왔다. 2년전 특발혈소판감소자반병으로 진단받아 스테로이드 복용 중이며, 비장 절제술을 시행하려고 한다. 혈액검사 결과는 다음과 같다. 조치는?\n\nHb 14 g/dL, WBC 6,800/mm³, platelet 29,000/mm³",
+ "options": [
+  "anti-RhD 투여",
+  "신선동결혈장 투여",
+  "폐렴구균 예방접종",
+  "항생제 경구 투여",
+  "면역글로불린 정맥 주사"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-he7651b0c",
+ "stem_clean": "40세 여자가 양치질 할 때 피가 묻어 나온다고 왔다. 2년전 특발혈소판감소자반병으로 진단받아 스테로이드 복용 중이며, 비장 절제술을 시행하려고 한다. 혈액검사 결과는 다음과 같다. 조치는?\n\nHb 14 g/dL, WBC 6,800/mm³, platelet 29,000/mm³",
+ "options_clean": [
+  "anti-RhD 투여",
+  "신선동결혈장 투여",
+  "폐렴구균 예방접종",
+  "항생제 경구 투여",
+  "면역글로불린 정맥 주사"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['14', '29000', '6800', 'platelet', 'wbc'] extra=[]"
+}

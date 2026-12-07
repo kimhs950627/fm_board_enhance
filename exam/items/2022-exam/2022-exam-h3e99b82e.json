@@ -1,0 +1,35 @@
+{
+ "src_page": 44,
+ "qnum": null,
+ "stem": "소아 에서 자주 발생하는 fx. 인데 가장 심각한 합병증은?",
+ "options": [
+  "관절 가동범위 감소?(관절 구축?)",
+  "volkmann's contracutre"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "사진 주어졌는데 비슷한거 찾아왔습니다. supracondylar Fx - humerus fracture"
+ ],
+ "flags": [
+  "options_incomplete",
+  "recall"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h3e99b82e",
+ "stem_clean": "소아 에서 자주 발생하는 fx. 인데 가장 심각한 합병증은?",
+ "options_clean": [
+  "관절 가동범위 감소?(관절 구축?)",
+  "volkmann's contracutre"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['contracutre'] extra=['contracture']",
+ "images": [
+  "exam/images/2022-exam/p0044-page.webp"
+ ]
+}

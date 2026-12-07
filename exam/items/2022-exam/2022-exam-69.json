@@ -1,0 +1,44 @@
+{
+ "src_page": 54,
+ "qnum": "69",
+ "stem": "64세 남자 몇일동안 심한 설사를 하다가 소변량이 줄고, 전신 상태가 나빠졌다. 혈압 그리 높지 않았고, 심박수 120회, 호흡수 14회, 체온 37.3 즉시 시행해야 할 처치는? BUN/Cr 45/2.3 Na/K/Cl 130/7.1/100",
+ "options": [
+  "혈액투석",
+  "loop diuretics 정맥투여",
+  "인슐린 및 포도당 정맥투여",
+  "calcium gluconate 정맥투여",
+  "sodium bicarbonate 정맥투여"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "2교시",
+  "split"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-69",
+ "answer_raw": "4",
+ "stem_raw": "64세 남자 몇일동안 심한 설사를 하다가 소변량이 줄고, 전신 상태가 나빠졌다. 혈압 그리 높지 않았고, 심박수 120회, 호흡수 14회, 체온 37.3 즉시 시행해야 할 처치는? BUN/Cr 45/2.3 Na/K/Cl 130/7.1/100",
+ "stem_clean": "64세 남자가 며칠 동안 심한 설사를 한 후 소변량이 줄고 전신 상태가 나빠졌다. 혈압은 그리 높지 않았고, 심박수 120회, 호흡수 14회, 체온 37.3℃였다. BUN/Cr 45/2.3, Na/K/Cl 130/7.1/100일 때 즉시 시행해야 할 처치는?",
+ "options_raw": [
+  "혈액투석",
+  "loop diuretics 정맥투여",
+  "인슐린 및 포도당 정맥투여",
+  "calcium gluconate 정맥투여",
+  "sodium bicarbonate 정맥투여"
+ ],
+ "options_clean": [
+  "혈액투석",
+  "loop diuretics 정맥투여",
+  "인슐린 및 포도당 정맥투여",
+  "calcium gluconate 정맥투여",
+  "sodium bicarbonate 정맥투여"
+ ],
+ "rewrite": "ok"
+}

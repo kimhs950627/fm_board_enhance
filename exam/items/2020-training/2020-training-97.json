@@ -1,0 +1,46 @@
+{
+ "src_page": 120,
+ "qnum": "97",
+ "stem": "58세 남자가 6개월 전부터 양 무릎이 아프다며 왔다. 통증은 시간이 가면서 점점 심해졌으며, 운동을 할 때나 계단을 내려올 때 악화되고 쉬면 좋아진다. 아침에 무릎이 뻣뻣한데 1시간 이내로 좋아진다고 한다. 흡연은 하지 않고, 술은 주 1-2회 마신다. 종종 속쓰림이 있어 제산제를 먹는다고 한다. 키 170cm, 몸무게 80kg, 혈압 130/80 mmHg, 맥박 72회/분, 호흡 18회/분, 체온 37.0도 이다. 무릎 X-선 검사 <사진> 이다. 치료는?",
+ "options": [
+  "Celecoxib",
+  "Indomethacin",
+  "Methotrexate",
+  "Corticosteroid",
+  "Hydroxychloroquine"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "[정형외과, 류마티스내과]\n골관절염(Osteoarthritis) : 가장 흔한 관절염 - 활동에 의해 악화, 조조강직 30분 미만, 힘이 가해지는 무위와 관련\n** 영상소견: joint narrowing, osteophytes, sclerosis, cyst\n치료: 비약물적 치료 (체중 감소, 부하 운동 회피), 약물 치료 (acetaminophen, NSAIDs, intraarticular injection (steroid))\nNSAIDs 속쓰림 빈번... 대안은 선택적 COX-2 억제제\n답: 1) Celecoxib or 2) Indomethacin -> 1) Celecoxib\ncf. 손에서 OA 는 위쪽 (DIP), RA 는 아래쪽 (PIP)",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "양측 무릎 전후방 X-선 사진"
+ ],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-97",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2020-training/p0120-page.webp"
+ ],
+ "stem_raw": "58세 남자가 6개월 전부터 양 무릎이 아프다며 왔다. 통증은 시간이 가면서 점점 심해졌으며, 운동을 할 때나 계단을 내려올 때 악화되고 쉬면 좋아진다. 아침에 무릎이 뻣뻣한데 1시간 이내로 좋아진다고 한다. 흡연은 하지 않고, 술은 주 1-2회 마신다. 종종 속쓰림이 있어 제산제를 먹는다고 한다. 키 170cm, 몸무게 80kg, 혈압 130/80 mmHg, 맥박 72회/분, 호흡 18회/분, 체온 37.0도 이다. 무릎 X-선 검사 <사진> 이다. 치료는?",
+ "stem_clean": "58세 남자가 6개월 전부터 양 무릎이 아프다며 왔다. 통증은 시간이 지나면서 점점 심해졌으며, 운동을 할 때나 계단을 내려올 때 악화되고 쉬면 좋아진다. 아침에 무릎이 뻣뻣한데 1시간 이내로 좋아진다고 한다. 흡연은 하지 않고, 술은 주 1-2회 마신다. 종종 속쓰림이 있어 제산제를 먹는다고 한다. 키 170cm, 몸무게 80kg, 혈압 130/80 mmHg, 맥박 72회/분, 호흡 18회/분, 체온 37.0도이다. 무릎 X-선 검사 <사진>이다. 치료는?",
+ "options_raw": [
+  "Celecoxib",
+  "Indomethacin",
+  "Methotrexate",
+  "Corticosteroid",
+  "Hydroxychloroquine"
+ ],
+ "options_clean": [
+  "Celecoxib",
+  "Indomethacin",
+  "Methotrexate",
+  "Corticosteroid",
+  "Hydroxychloroquine"
+ ],
+ "rewrite": "ok"
+}

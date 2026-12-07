@@ -1,0 +1,33 @@
+{
+ "src_page": 7,
+ "qnum": "95",
+ "stem": "3시간동안 지속되는 우상복부 통증 주소로 내원함. 평소 건강하였고 검진상 2CM 담낭 용종이 있었다. 복부는 부드러웠고 우상복부 압통이 있었으며 숨을 들이쉴 때 통증이 있었다. 치료는?",
+ "options": [
+  "Piperacillin",
+  "clidamycin",
+  "gentamycin",
+  "azithromycin",
+  "TMP/SMX"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-95",
+ "stem_clean": "3시간동안 지속되는 우상복부 통증 주소로 내원함. 평소 건강하였고 검진상 2CM 담낭 용종이 있었다. 복부는 부드러웠고 우상복부 압통이 있었으며 숨을 들이쉴 때 통증이 있었다. 치료는?",
+ "options_clean": [
+  "Piperacillin",
+  "clidamycin",
+  "gentamycin",
+  "azithromycin",
+  "TMP/SMX"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['clidamycin', 'gentamycin'] extra=['clindamycin', 'gentamicin']"
+}

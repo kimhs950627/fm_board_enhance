@@ -1,0 +1,9 @@
+{
+ "id": "2025-training-2-26",
+ "division": "심혈관",
+ "topic": "폐색전증",
+ "subtopic": "폐색전증",
+ "confidence": 0.85,
+ "reason": "갑작스런 호흡곤란, 빈맥, 흉부 CT 제시 → 폐색전증",
+ "reclassified": true
+}

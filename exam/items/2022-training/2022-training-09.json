@@ -1,0 +1,41 @@
+{
+ "src_page": 12,
+ "qnum": "09",
+ "stem": "21세 남자가 3개월 전부터 가끔 적갈색 소변을 보고 자다가 갑자기 옆구리가 아팠다며 왔다. 소변 색은 아침 첫 소변이 가장 진했고 오후로 갈수록 옅어졌다. 결막은 창백하고 공막에 황달 소견이 있었으며, 간과 비장의 비대 소견은 없다. 검사 결과는 다음과 같다. 진단은? 백혈구 3,800/mm3, 혈색소 7.8 g/dL, 혈소판 100,000/mm3 총 빌리루빈 3.8 mg/dL, 직접 빌리루빈 0.7 mg/dL 요 적혈구 (++)",
+ "options": [
+  "thalassemia",
+  "pernicious anemia",
+  "sickle cell anemia",
+  "hereditary spherocytosis",
+  "paroxysmal nocturnal hemoglobinuria"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": "[혈액내과] 발작성 야간혈색소뇨증 PNH Paroxysmal nocturnal hemoglobinuria - 활성화된 보체의 반응성이 매우 커짐 - sx. : hemolytic anemia, venous thrombosis (사망원인 m/c, 재발하는 심한 복통) - 간헐적 아침 첫 소변 hemoglobinuria, 복통 - dx. : bil, LDH, haptoglobin 증가 - 확진 flow cytometry (CD55, CD59 음성) - 예후 : aplastic anemia 로 진행 - tx. : 보존적, Eculizumab (최초 PNH 치료제), 동종 골수이식",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-09",
+ "answer_raw": "5",
+ "stem_raw": "21세 남자가 3개월 전부터 가끔 적갈색 소변을 보고 자다가 갑자기 옆구리가 아팠다며 왔다. 소변 색은 아침 첫 소변이 가장 진했고 오후로 갈수록 옅어졌다. 결막은 창백하고 공막에 황달 소견이 있었으며, 간과 비장의 비대 소견은 없다. 검사 결과는 다음과 같다. 진단은? 백혈구 3,800/mm3, 혈색소 7.8 g/dL, 혈소판 100,000/mm3 총 빌리루빈 3.8 mg/dL, 직접 빌리루빈 0.7 mg/dL 요 적혈구 (++)",
+ "stem_clean": "21세 남자가 3개월 전부터 가끔 적갈색 소변을 보고 자다가 갑자기 옆구리가 아팠다며 왔다. 소변 색은 아침 첫 소변이 가장 진했고 오후로 갈수록 옅어졌다. 결막은 창백하고 공막에 황달 소견이 있었으며, 간과 비장의 비대 소견은 없다. 검사 결과는 다음과 같다. 진단은? 백혈구 3,800/mm3, 혈색소 7.8 g/dL, 혈소판 100,000/mm3, 총 빌리루빈 3.8 mg/dL, 직접 빌리루빈 0.7 mg/dL, 요 적혈구 (++)",
+ "options_raw": [
+  "thalassemia",
+  "pernicious anemia",
+  "sickle cell anemia",
+  "hereditary spherocytosis",
+  "paroxysmal nocturnal hemoglobinuria"
+ ],
+ "options_clean": [
+  "thalassemia",
+  "pernicious anemia",
+  "sickle cell anemia",
+  "hereditary spherocytosis",
+  "paroxysmal nocturnal hemoglobinuria"
+ ],
+ "rewrite": "ok"
+}

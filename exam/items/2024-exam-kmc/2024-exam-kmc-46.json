@@ -1,0 +1,34 @@
+{
+ "src_page": 47,
+ "qnum": "46",
+ "stem": "젊은 남자, 우울증으로 수개월 전 약물 치료하다가 성기능 장애, 체중증가, 과수면으로 자의 중단하였다고 한다. 무슨 약으로 바꿔서 치료해야 할까?",
+ "options": [
+  "Sertraline",
+  "bupropion",
+  "mirtazapin",
+  "paroxetine",
+  "buspirone"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제: 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n아마 SSRI 복용중에 나타난 성기능부작용으로 보입니다.\n이러한 약물복용중에 나타난 부작용이므로 다른약제로 교체해야합니다\nBupropion은 NDRI로 과수면증상완화에 효과적이며 성기능장애나 체중증가 부작용이 적습니다.\n\n4] 오답선지 해설 By KMC :\n1. Sertraline : SSRI계열, 성기능장애, 체중증가 부작용있을수있음\n2. bupropion : NDRI 답\n3. mirtazapin : NaSSA, 체중증가와 과수면악화 risk\n4. paroxetine : SSRI로 이또한 성기능장애, 체중증가 부작용 가능\n5. buspirone : 항불안제, 주로 불안장애에 사용\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n우울?증 환자 성기능장애. 부프로피온\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-46",
+ "answer_raw": "2",
+ "stem_clean": "젊은 남자, 우울증으로 수개월 전 약물 치료하다가 성기능 장애, 체중증가, 과수면으로 자의 중단하였다고 한다. 무슨 약으로 바꿔서 치료해야 할까?",
+ "options_clean": [
+  "Sertraline",
+  "bupropion",
+  "mirtazapin",
+  "paroxetine",
+  "buspirone"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['mirtazapin'] extra=['mirtazapine']"
+}

@@ -1,0 +1,36 @@
+{
+ "src_page": 66,
+ "qnum": "127",
+ "stem": "임신 8주 임산부 풍진환자 접촉 후 검사 결과 IgM/G -/- 이다. 다음 조치는?",
+ "options": [
+  "안심시키기",
+  "면역글로불린",
+  "2주뒤재검"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "uncertain_answer"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-127",
+ "stem_raw": "임신 8주 임산부 풍진환자 접촉 후 검사 결과 IgM/G -/- 이다. 다음 조치는?",
+ "stem_clean": "임신 8주 임산부가 풍진 환자와 접촉한 후 검사 결과 IgM/G -/- 이다. 다음 조치는?",
+ "options_raw": [
+  "안심시키기",
+  "면역글로불린",
+  "2주뒤재검"
+ ],
+ "options_clean": [
+  "안심시키기",
+  "면역글로불린",
+  "2주 뒤 재검"
+ ],
+ "rewrite": "ok"
+}

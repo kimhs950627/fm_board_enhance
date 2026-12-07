@@ -1,0 +1,24 @@
+{
+ "src_page": 90,
+ "qnum": null,
+ "stem": "복부에서 박동성 종괴, CT상 복부대동막 박리",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-hd85f233c",
+ "stem_raw": "복부에서 박동성 종괴, CT상 복부대동막 박리",
+ "stem_clean": "복부에서 박동성 종괴가 촉지되고, CT상 복부대동맥 박리가 확인되었다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

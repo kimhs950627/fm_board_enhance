@@ -1,0 +1,41 @@
+{
+ "src_page": 59,
+ "qnum": "4",
+ "stem": "R형 보기. 60세 여자환자 빈혈로 내원. 155cm, 56kg. 진단은? (2가지) Hb 10.1, Hct 31%, WBC 5600, PLT 430000 MCV 108, MCH 35, MCHC 39, Reticulocyte 0.9% Ferritin 60 혈액도말검사 :Hypersegmented neutrophil(+)",
+ "options": [
+  "경상 적혈구 빈혈",
+  "납 중독?연관 빈혈",
+  "만성질환 빈혈",
+  "비타민 B12 결핍 빈혈",
+  "재생불량성 빈혈",
+  "엽산 결핍 빈혈",
+  "자가면역성 용혈성 빈혈",
+  "철 결핍 빈혈"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_unusual"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-4",
+ "stem_clean": "R형 보기. 60세 여자환자 빈혈로 내원. 155cm, 56kg. 진단은? (2가지) Hb 10.1, Hct 31%, WBC 5600, PLT 430000 MCV 108, MCH 35, MCHC 39, Reticulocyte 0.9% Ferritin 60 혈액도말검사 :Hypersegmented neutrophil(+)",
+ "options_clean": [
+  "경상 적혈구 빈혈",
+  "납 중독?연관 빈혈",
+  "만성질환 빈혈",
+  "비타민 B12 결핍 빈혈",
+  "재생불량성 빈혈",
+  "엽산 결핍 빈혈",
+  "자가면역성 용혈성 빈혈",
+  "철 결핍 빈혈"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['60.']"
+}

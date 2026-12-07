@@ -1,0 +1,26 @@
+{
+ "src_page": 37,
+ "qnum": "122",
+ "stem": "임상부 무증상 세균뇨 10^5개 이상 다음으로 할것?",
+ "options": [],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_options",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-122",
+ "answer_raw": "2주뒤 요배양체검",
+ "stem_raw": "임상부 무증상 세균뇨 10^5개 이상 다음으로 할것?",
+ "stem_clean": "임상적으로 무증상 세균뇨가 10^5개 이상일 때 다음으로 할 것은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

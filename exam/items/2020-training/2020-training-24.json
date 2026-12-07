@@ -1,0 +1,43 @@
+{
+ "src_page": 25,
+ "qnum": "24",
+ "stem": "39세 여자가 검진 결과 골밀도에 이상이 있다며 왔다. 혈액 검사 결과는 다음과 같다. 골밀도 검사 <사진> 이다. 다음 시행할 검사는?\n총단백질 7.5 g/dL, 알부민 4.0 g/dL\n칼슘 11.0 mg/dL (참고치 9-10.5), 인 2.7 mg/dL (참고치 3-4.5)",
+ "options": [
+  "비타민 D",
+  "갑상선기능",
+  "요단백 전기영동",
+  "부갑상선호르몬",
+  "요추 자기공명영상촬영"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "[내분비내과]\n골다공증 (Osteoporosis) : type 1 postmenopausal, 알코올/칼슘 부족/비타민D 결핍/흡연/마륨\n진단: BMD T score < -2.5 (L1-L4, femoral neck, total hip) - calcium, phosphate, ALP, PTH 정상\n치료: 생활습관개선 (칼슘, vit.D), 골흡수억제제 (calcitonin, bisphosphonate, denosumab), 골형성촉진제 (fluoride, PTH)\n부갑상샘 호르몬 항진 : 증상, high Ca, low P, ALP 증가 - 치료는 수술이 우선됨 (parathyroidectomy)\n이차성/삼차성 - 보통 CKD\n=> Ca, P 수치 이상으로 이차성을 의심해야 -> 부갑상선 호르몬 항진\n답: 4) 부갑상선호르몬",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "골밀도 검사 결과지와 요추 부위별 T-score 표",
+  "골밀도 검사 결과지와 척추 X-ray 사진"
+ ],
+ "flags": [
+  "split",
+  "duplicate"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-24",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2020-training/p0025-page.webp"
+ ],
+ "stem_clean": "39세 여자가 검진 결과 골밀도에 이상이 있다며 왔다. 혈액 검사 결과는 다음과 같다. 골밀도 검사 <사진> 이다. 다음 시행할 검사는?\n총단백질 7.5 g/dL, 알부민 4.0 g/dL\n칼슘 11.0 mg/dL (참고치 9-10.5), 인 2.7 mg/dL (참고치 3-4.5)",
+ "options_clean": [
+  "비타민 D",
+  "갑상선기능",
+  "요단백 전기영동",
+  "부갑상선호르몬",
+  "요추 자기공명영상촬영"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['10.5', '11.0', '2.7', '3', '4.0'] extra=[]"
+}

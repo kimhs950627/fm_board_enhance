@@ -1,0 +1,29 @@
+{
+ "src_page": 49,
+ "qnum": null,
+ "stem": "uterus 초음파 사진 주고",
+ "options": [],
+ "answer": "ectopic pregnancy",
+ "answer_source": "복기",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "uterus 초음파 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-hd9327b8b",
+ "answer_raw": "ectopic pregnancy",
+ "stem_clean": "uterus 초음파 사진 주고",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['uterus'] extra=[]",
+ "images": [
+  "exam/images/2023-exam/p0049-page.webp"
+ ]
+}

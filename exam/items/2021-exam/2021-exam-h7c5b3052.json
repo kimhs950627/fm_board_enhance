@@ -1,0 +1,29 @@
+{
+ "src_page": 41,
+ "qnum": null,
+ "stem": "입안에도 수포 동반한 병변 나타남. 1년에 몇번 상기 증상이 재발하였을 때 치료는?",
+ "options": [],
+ "answer": "valacyclovir",
+ "answer_source": "원문 답",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "손바닥에 붉은 반점과 수포가 있는 모습"
+ ],
+ "flags": [
+  "options_incomplete",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h7c5b3052",
+ "answer_raw": "valacyclovir",
+ "stem_raw": "입안에도 수포 동반한 병변 나타남. 1년에 몇번 상기 증상이 재발하였을 때 치료는?",
+ "stem_clean": "입안에도 수포를 동반한 병변이 나타났다. 1년에 몇 번 상기 증상이 재발하였을 때 치료는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조): 손바닥에 붉은 반점과 수포가 있는 모습"
+}

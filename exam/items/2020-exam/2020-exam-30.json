@@ -1,0 +1,44 @@
+{
+ "src_page": 11,
+ "qnum": "30",
+ "stem": "60대 여자 눈에 이물감(?) 이전에도 동일 부위 병변 있었음. 처치는?",
+ "options": [
+  "ofloxacin 점안액",
+  "ceftadinir 점안액? 경구",
+  "냉찜질",
+  "절개 및 배농"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "속다래끼 사진"
+ ],
+ "flags": [
+  "blank_option"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-30",
+ "stem_raw": "60대 여자 눈에 이물감(?) 이전에도 동일 부위 병변 있었음. 처치는?",
+ "stem_clean": "60대 여자 환자가 눈에 이물감을 호소한다. 이전에도 동일 부위에 병변이 있었다. 처치는?",
+ "options_raw": [
+  "ofloxacin 점안액",
+  "ceftadinir 점안액? 경구",
+  "냉찜질",
+  "절개 및 배농"
+ ],
+ "options_clean": [
+  "ofloxacin 점안액",
+  "ceftadinir 점안액 또는 경구",
+  "냉찜질",
+  "절개 및 배농"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2020-exam/p0011-page.webp"
+ ]
+}

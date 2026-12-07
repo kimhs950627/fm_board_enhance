@@ -1,0 +1,41 @@
+{
+ "src_page": 14,
+ "qnum": "22",
+ "stem": "임신 10주 38세 임산부 환자에서 박동성 편두통이 있다. 쓸수 있는 약은?",
+ "options": [
+  "Acetaminophen",
+  "Nsaid",
+  "TCA",
+  "Nadolol",
+  "Naratriptan"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-22",
+ "answer_raw": "1",
+ "stem_raw": "임신 10주 38세 임산부 환자에서 박동성 편두통이 있다. 쓸수 있는 약은?",
+ "stem_clean": "임신 10주인 38세 임산부 환자에게 박동성 편두통이 있다. 사용할 수 있는 약은?",
+ "options_raw": [
+  "Acetaminophen",
+  "Nsaid",
+  "TCA",
+  "Nadolol",
+  "Naratriptan"
+ ],
+ "options_clean": [
+  "Acetaminophen",
+  "NSAID",
+  "TCA",
+  "Nadolol",
+  "Naratriptan"
+ ],
+ "rewrite": "ok"
+}

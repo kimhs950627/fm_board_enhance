@@ -1,0 +1,43 @@
+{
+ "src_page": 3,
+ "qnum": null,
+ "stem": "공다래끼 문제 (사진- 눈 아래 가운데쯤 다래끼) 이번에 처음 생긴 증상없고 불편감 없는 완두콩 (팔알 아님) 만한 공다래끼 치료는?",
+ "options": [
+  "경과관찰",
+  "수직으로 절제",
+  "수평으로 절제"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "사진: 눈 아래 가운데쯤 다래끼"
+ ],
+ "flags": [
+  "no_qnum",
+  "options_incomplete",
+  "answer_missing"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h97bc7652",
+ "stem_raw": "공다래끼 문제 (사진- 눈 아래 가운데쯤 다래끼) 이번에 처음 생긴 증상없고 불편감 없는 완두콩 (팔알 아님) 만한 공다래끼 치료는?",
+ "stem_clean": "눈 아래 가운데쯤에 다래끼가 처음 생겼고, 증상이나 불편감 없이 완두콩(팔알 아님) 만한 공다래끼의 치료는?",
+ "options_raw": [
+  "경과관찰",
+  "수직으로 절제",
+  "수평으로 절제"
+ ],
+ "options_clean": [
+  "경과관찰",
+  "수직으로 절제",
+  "수평으로 절제"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2021-exam/p0003-page.webp"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "src_page": 64,
+ "qnum": "43",
+ "stem": "30대 여자가 pap smear 한 결과 ASC-US, HPV 검사 양성이라서 colposcopy 시행함 (여기까지는 기출..) colposcopy 결과가 정상으로 나왔을 때 어떻게 하나?",
+ "options": [
+  "생검",
+  "3개월 후 colposcopy",
+  "3개월 후 pap smear",
+  "1년 후 pap smear & HPV 검사",
+  "3년 후 pap smear"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_answer"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-43",
+ "stem_raw": "30대 여자가 pap smear 한 결과 ASC-US, HPV 검사 양성이라서 colposcopy 시행함 (여기까지는 기출..) colposcopy 결과가 정상으로 나왔을 때 어떻게 하나?",
+ "stem_clean": "30대 여자가 Pap smear 결과 ASC-US, HPV 검사 양성이라 colposcopy를 시행하였다. colposcopy 결과가 정상으로 나왔을 때 어떻게 하는가?",
+ "options_raw": [
+  "생검",
+  "3개월 후 colposcopy",
+  "3개월 후 pap smear",
+  "1년 후 pap smear & HPV 검사",
+  "3년 후 pap smear"
+ ],
+ "options_clean": [
+  "생검",
+  "3개월 후 colposcopy",
+  "3개월 후 Pap smear",
+  "1년 후 Pap smear & HPV 검사",
+  "3년 후 Pap smear"
+ ],
+ "rewrite": "ok"
+}

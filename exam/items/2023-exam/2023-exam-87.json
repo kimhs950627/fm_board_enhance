@@ -1,0 +1,24 @@
+{
+ "src_page": 46,
+ "qnum": "87",
+ "stem": "ITP 환자 plt 15000인가 암튼 낮았음 치료는? 스테로이드",
+ "options": [],
+ "answer": "스테로이드",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-87",
+ "answer_raw": "스테로이드",
+ "stem_clean": "ITP 환자 plt 15000인가 암튼 낮았음 치료는? 스테로이드",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "option_count"
+}

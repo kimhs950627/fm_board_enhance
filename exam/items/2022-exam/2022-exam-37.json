@@ -1,0 +1,25 @@
+{
+ "src_page": 2,
+ "qnum": "37",
+ "stem": "나이 많은 사람 당뇨,고혈압, 혈관 관련 기저질환 많고 갑자기 복통",
+ "options": [],
+ "answer": "만성 허혈성 장질환",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-37",
+ "answer_raw": "만성 허혈성 장질환",
+ "stem_raw": "나이 많은 사람 당뇨,고혈압, 혈관 관련 기저질환 많고 갑자기 복통",
+ "stem_clean": "나이 많은 사람이 당뇨, 고혈압, 혈관 관련 기저질환을 많이 가지고 있고 갑자기 복통이 발생했다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,47 @@
+{
+ "src_page": 37,
+ "qnum": null,
+ "stem": "63세 여자가 기침이 지속되며 왔다. 2주 전부터 가래가 없는 기침이 생겼고, 밤에 심해진다고 한다. 약국에서 기침약을 사서 복용해도 나아지지는 않았다. 열감은 심하지 않으며, 오한과 식은땀도 없다. 고혈압, 협심증, 이상지질혈증으로 네비볼륨 2.5 mg, 아스피린 100 mg, 로수바스타틴/에제티미브 5/10 mg을 복용 중이다. 혈압 130/70 mmHg, 맥박 72회/분, 호흡 20회/분, 체온은 36.9℃이다. 왼쪽 폐 하부 호흡음은 감소, 목소리진동감은 증가되어 있다. 가슴 X선 <사진 1, 2>이다. 치료제 조합은?",
+ "options": [
+  "amoxicillin, doxycycline",
+  "amoxicillin, roxithromycin",
+  "cefuroxime, doxycycline",
+  "cefuroxime, roxithromycin",
+  "doxycycline, roxithromycin"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "흉부 전후면 X선 사진",
+  "흉부 측면 X선 사진"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-hbeaaffe1",
+ "images": [
+  "exam/images/2025-training-1-ans/p0037-1.webp",
+  "exam/images/2025-training-1-ans/p0037-2.webp"
+ ],
+ "stem_raw": "63세 여자가 기침이 지속되며 왔다. 2주 전부터 가래가 없는 기침이 생겼고, 밤에 심해진다고 한다. 약국에서 기침약을 사서 복용해도 나아지지는 않았다. 열감은 심하지 않으며, 오한과 식은땀도 없다. 고혈압, 협심증, 이상지질혈증으로 네비볼륨 2.5 mg, 아스피린 100 mg, 로수바스타틴/에제티미브 5/10 mg을 복용 중이다. 혈압 130/70 mmHg, 맥박 72회/분, 호흡 20회/분, 체온은 36.9℃이다. 왼쪽 폐 하부 호흡음은 감소, 목소리진동감은 증가되어 있다. 가슴 X선 <사진 1, 2>이다. 치료제 조합은?",
+ "stem_clean": "63세 여자가 기침이 지속되어 내원하였다. 2주 전부터 가래가 없는 기침이 생겼고, 밤에 심해진다고 한다. 약국에서 기침약을 사서 복용해도 나아지지 않았다. 열감은 심하지 않으며, 오한과 식은땀도 없다. 고혈압, 협심증, 이상지질혈증으로 네비볼롤 2.5 mg, 아스피린 100 mg, 로수바스타틴/에제티미브 5/10 mg을 복용 중이다. 혈압 130/70 mmHg, 맥박 72회/분, 호흡 20회/분, 체온은 36.9℃이다. 왼쪽 폐 하부 호흡음은 감소되어 있고, 목소리진동감은 증가되어 있다. 가슴 X선은 <사진 1, 2>와 같다. 치료제 조합은?",
+ "options_raw": [
+  "amoxicillin, doxycycline",
+  "amoxicillin, roxithromycin",
+  "cefuroxime, doxycycline",
+  "cefuroxime, roxithromycin",
+  "doxycycline, roxithromycin"
+ ],
+ "options_clean": [
+  "amoxicillin, doxycycline",
+  "amoxicillin, roxithromycin",
+  "cefuroxime, doxycycline",
+  "cefuroxime, roxithromycin",
+  "doxycycline, roxithromycin"
+ ],
+ "rewrite": "ok"
+}

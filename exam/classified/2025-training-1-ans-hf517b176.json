@@ -1,0 +1,9 @@
+{
+ "id": "2025-training-1-ans-hf517b176",
+ "division": "소화기",
+ "topic": "위장관 주요 검사",
+ "subtopic": "위장관 주요 검사",
+ "confidence": 0.6,
+ "reason": "대장내시경 결과에 따른 다음 검사 결정",
+ "reclassified": true
+}

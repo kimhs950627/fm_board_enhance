@@ -1,0 +1,42 @@
+{
+ "src_page": 18,
+ "qnum": "116",
+ "stem": "젊은 여자가 출산 후 아기를 많이 안아주면서부터 오른쪽 손목 통증이 심해져 내원하였다. 다음과 같은 검사 시행 시 손목 통증이 심하였다. 가장 적당한 치료는?",
+ "options": [
+  "휴식",
+  "2주(or 4주) 석고고정",
+  "국소 스테로이드 인젝션(*답 추정)",
+  "수술",
+  "NSAID(?)(5번보기는 정확하지 않음)"
+ ],
+ "answer": "3",
+ "answer_source": "원문(추정)",
+ "explanation": "Nsaid by 재호 이전 논의처럼 nsaid를 먼저 써보고 그 후 인젝해야겠죠?",
+ "explanation_source": "전공의 카페",
+ "images_hint": [
+  "(사진 우측 손목, 화살표는 없는 다음과 비슷한 사진)"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-116",
+ "answer_raw": "3",
+ "stem_clean": "젊은 여자가 출산 후 아기를 많이 안아주면서부터 오른쪽 손목 통증이 심해져 내원하였다. 다음과 같은 검사 시행 시 손목 통증이 심하였다. 가장 적당한 치료는?",
+ "options_clean": [
+  "휴식",
+  "2주(or 4주) 석고고정",
+  "국소 스테로이드 인젝션(*답 추정)",
+  "수술",
+  "NSAID(?)(5번보기는 정확하지 않음)"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['5'] extra=[]",
+ "images": [
+  "exam/images/2023-exam/p0018-page.webp",
+  "exam/images/2023-exam-sol/p0042-1.webp"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "src_page": 46,
+ "qnum": null,
+ "stem": "피부과 코옆눈 사이 기저세포암 족보 그림. 치료법?",
+ "options": [
+  "cryosurgery",
+  "electrosurgery",
+  "mohs surgery"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": "Mohs Surgery",
+ "explanation_source": "원문",
+ "images_hint": [
+  "피부과 코옆눈 사이 기저세포암 족보 그림"
+ ],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-hbdf38fc7",
+ "answer_raw": "5",
+ "stem_raw": "피부과 코옆눈 사이 기저세포암 족보 그림. 치료법?",
+ "stem_clean": "피부과에서 코와 눈 사이에 발생한 기저세포암의 족보 그림이 제시되었다. 치료법은?",
+ "options_raw": [
+  "cryosurgery",
+  "electrosurgery",
+  "mohs surgery"
+ ],
+ "options_clean": [
+  "cryosurgery",
+  "electrosurgery",
+  "mohs surgery"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2022-exam/p0046-page.webp"
+ ]
+}

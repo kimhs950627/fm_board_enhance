@@ -1,0 +1,37 @@
+{
+ "src_page": 36,
+ "qnum": "91",
+ "stem": "20대 남자 술마시고 와서 자다가 화장실에 소변보러갔는데 쿵하는 소리 들려 부인이 가보니 정신잃고 쓰러져있었음. 1~2분뒤 깨어났음. 3년전에도 이런적 있었다고함. vital 정상, 심음/호흡음 정상. 신경학적 징후 등 기타 이상소견 없음. 검사는?",
+ "options": [
+  "운동부하검사",
+  "24시간 혈압검사",
+  "24시간 심전도검사",
+  "EEG",
+  "기립성저혈압검사"
+ ],
+ "answer": "5",
+ "answer_source": "원문(추정)",
+ "explanation": "tilt는 보기에 없었음",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "duplicate_reconstruction",
+  "uncertain_answer"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-91",
+ "answer_raw": "5",
+ "stem_clean": "20대 남자 술마시고 와서 자다가 화장실에 소변보러갔는데 쿵하는 소리 들려 부인이 가보니 정신잃고 쓰러져있었음. 1~2분뒤 깨어났음. 3년전에도 이런적 있었다고함. vital 정상, 심음/호흡음 정상. 신경학적 징후 등 기타 이상소견 없음. 검사는?",
+ "options_clean": [
+  "운동부하검사",
+  "24시간 혈압검사",
+  "24시간 심전도검사",
+  "EEG",
+  "기립성저혈압검사"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['vital'] extra=[]"
+}

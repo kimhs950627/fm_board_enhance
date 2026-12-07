@@ -1,0 +1,25 @@
+{
+ "src_page": 49,
+ "qnum": null,
+ "stem": "가족력상 당뇨 있는 24주 산모 검사",
+ "options": [],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h8f9440f4",
+ "answer_raw": "50g 경구 당부하",
+ "stem_raw": "가족력상 당뇨 있는 24주 산모 검사",
+ "stem_clean": "가족력상 당뇨가 있는 24주 산모의 검사는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

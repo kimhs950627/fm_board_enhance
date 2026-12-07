@@ -1,0 +1,48 @@
+{
+ "src_page": 88,
+ "qnum": "74",
+ "stem": "40세 남자가 2주 전부터 피로, 열감, 두통, 콧물, 코막힘으로 치료를 받았으나 호전되지 않았다. 체온은 39.0도 이며, 후비루와 오른쪽 안면부 압통이 있다. 부비동 X-선 <사진> 이다. 페니실린에 알레르기가 있다고 한다. 치료는?",
+ "options": [
+  "Cefadroxil",
+  "Amoxicillin",
+  "Levofloxacin",
+  "Clarithromycin",
+  "Amoxicillin/Clavulanate"
+ ],
+ "answer": "3",
+ "answer_source": "원문",
+ "explanation": "[이비인후과]\n급성 부비동염 (Acute sinusitis) : 부비동에 염증이 발생하여 콧물이 배출되지 않고 고여 있음\n- 증상: 권태감, 두통, 미열, 코막힘, 콧물, 안면 통증 등\n- 진단: x-ray, CT\n- 치료: 내과적 치료 (경구용 항생제, 혈관수축제, 스테로이드, 비강 세척), 수술적 치료 (부비동 내시경 수술, 풍선카테터 부비동 수술)\n* 항생제 10~14일, Amoxicillin 또는 Amoxicillin/Clavulanate\n*** 페니실린 알레르기: doxycycline or 3세대 cephalosporin or quinolone\n답. 3) Levofloxacin ; cefadroxil 은 1세대, clarithromycin 은 macrolide",
+ "explanation_source": "원문",
+ "images_hint": [
+  "부비동 X-선 사진"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-74",
+ "answer_raw": "3",
+ "images": [
+  "exam/images/2020-training/p0088-page.webp"
+ ],
+ "stem_raw": "40세 남자가 2주 전부터 피로, 열감, 두통, 콧물, 코막힘으로 치료를 받았으나 호전되지 않았다. 체온은 39.0도 이며, 후비루와 오른쪽 안면부 압통이 있다. 부비동 X-선 <사진> 이다. 페니실린에 알레르기가 있다고 한다. 치료는?",
+ "stem_clean": "40세 남자가 2주 전부터 피로, 열감, 두통, 콧물, 코막힘으로 치료를 받았으나 호전되지 않았다. 체온은 39.0도이며, 후비루와 오른쪽 안면부 압통이 있다. 부비동 X-선 <사진>이다. 페니실린에 알레르기가 있다고 한다. 치료는?",
+ "options_raw": [
+  "Cefadroxil",
+  "Amoxicillin",
+  "Levofloxacin",
+  "Clarithromycin",
+  "Amoxicillin/Clavulanate"
+ ],
+ "options_clean": [
+  "Cefadroxil",
+  "Amoxicillin",
+  "Levofloxacin",
+  "Clarithromycin",
+  "Amoxicillin/Clavulanate"
+ ],
+ "rewrite": "ok"
+}

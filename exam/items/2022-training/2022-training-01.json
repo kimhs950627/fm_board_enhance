@@ -1,0 +1,41 @@
+{
+ "src_page": 2,
+ "qnum": "01",
+ "stem": "30세 여자가 항상 타인의 관심을 끌고 싶어하고 외모나 복장이 상황에 어울리지 않게 유혹적이며, 행동이나 감정을 극적이고 과장되게 표현한다. 성격장애 유형은?",
+ "options": [
+  "경계성",
+  "연극성",
+  "의존성",
+  "편집성",
+  "반사회성"
+ ],
+ "answer": "2",
+ "answer_source": "해설",
+ "explanation": "[정신건강의학과]\n성격장애 (Personality disorders) ; 대부분 ego-syntonic, 치료 안함\nCluster A - paranoid (편집성 - 의처증, 모든사람 자기 비난갈아), schizoid (조현성 - 친구x), schizotypal (조현형 - 신들린 무당)\nCluster B - histrionic (히스테리성 - 연극성, 화장 진하고 옷차림 화려), narcissistic (자기애적 - 높은 지위 중시), antisocial (반사회적 - 양심의 가책을 느끼지 못함), borderline (경계성 - 타인에 대한 평가 왔다 갔다, 자살시도)\nCluster C - avoidant (회피성 - 남들과 친해지고 싶은데 거절당할까봐), dependent (의존성 - 마마보이), obsessive-compulsive (강박성 - 완벽주의자)\n*2020 인트레이닝 110번 유사문제",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-01",
+ "answer_raw": "2",
+ "stem_raw": "30세 여자가 항상 타인의 관심을 끌고 싶어하고 외모나 복장이 상황에 어울리지 않게 유혹적이며, 행동이나 감정을 극적이고 과장되게 표현한다. 성격장애 유형은?",
+ "stem_clean": "30세 여자가 항상 타인의 관심을 끌고 싶어 하고, 외모나 복장이 상황에 어울리지 않게 유혹적이며, 행동이나 감정을 극적이고 과장되게 표현한다. 이 여자의 성격장애 유형은?",
+ "options_raw": [
+  "경계성",
+  "연극성",
+  "의존성",
+  "편집성",
+  "반사회성"
+ ],
+ "options_clean": [
+  "경계성",
+  "연극성",
+  "의존성",
+  "편집성",
+  "반사회성"
+ ],
+ "rewrite": "ok"
+}

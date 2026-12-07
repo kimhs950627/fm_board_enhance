@@ -1,0 +1,44 @@
+{
+ "src_page": 67,
+ "qnum": "76",
+ "stem": "55세 여자가 건강검진에서 RPR 양성이라고 하여 왔다. 열, 오한, 피부 발진, 성기 궤양 등의 증상은 없다. 첫 임신 때 매독 검사 양성으로 페니실린 주사를 3번 맞은 적은 있다. 3년 전부터 고혈압과 당뇨병 이상지질혈증으로 약물 복용을 하고 있다. 혈액검사는 다음과 같다. 조치는? FTA-ABS IgG (+) FTA-ABS IgM (-) VDRL titer 1:16",
+ "options": [
+  "CSF RPR 정량 검사",
+  "CSF VDRL 정량 검사",
+  "6개월 후 VDRL 정량검사",
+  "6개월 후 TPPA IgG 정량검사",
+  "6개월 후 FTA-ABS IgG 정량 검사"
+ ],
+ "answer": "다",
+ "answer_source": "가답안 By KMC",
+ "explanation": "이 환자는 과거에 매독 검사에서 양성 반응을 보였으며 페니실린 치료를 받았다고 합니다. RPR(Rapid Plasma Reagin) 양성과 FTA-ABS(Fluorescent Treponemal Antibody Absorption) IgG 양성, 그리고 FTA-ABS IgM 음성 및 VDRL(Venereal Disease Research Laboratory) titer 1:16의 결과는 과거에 매독에 감염되었으나 현재는 활동성 감염은 없음을 나타낼 수 있습니다. 즉 잠복매독이라고 볼 수 있겠습니다. FTA-ABS IgG 항체는 평생 지속될 수 있으며, 과거의 감염을 나타내는 지표가 될 수 있습니다. 따라서 6개월 후 VDRL 정량검사를 통해 매독의 titer 변화를 모니터링하는 것이 적절한 답입니다. 이는 치료의 효과를 확인하고 활동성 감염의 재발을 확인하기 위한 것입니다.\n[오답선지 해설] ㉮ CSF RPR 정량 검사: 중추신경계 매독을 평가하기 위해 시행하는 검사입니다. 이 환자는 신경계 증상을 보이지 않으므로 이 검사는 적절하지 않습니다. ㉯ CSF VDRL 정량 검사: 이 검사도 중추신경계 매독을 확인하기 위한 검사입니다. 현재 신경계 증상이 없으므로 우선적인 조치는 아닙니다. ㉱ 6개월 후 TPPA IgG 정량검사: TPPA(Treponema pallidum Particle Agglutination)는 매독 감염을 확인하는 다른 검사입니다. 이미 FTA-ABS IgG 양성인 경우, 추가적인 TPPA IgG 검사는 크게 의미가 없는것으로 생각되어집니다. ㉲ 6개월 후 FTA-ABS IgG 정량 검사: FTA-ABS IgG는 치료 후에도 양성으로 남을 수 있으므로, 이 검사를 반복하는 것은 활동성 감염의 존재 여부를 판단하는 데 크게 도움이 되지 않습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-76",
+ "answer_raw": "다",
+ "images": [
+  "exam/images/2023-training/p0067-1.webp"
+ ],
+ "stem_raw": "55세 여자가 건강검진에서 RPR 양성이라고 하여 왔다. 열, 오한, 피부 발진, 성기 궤양 등의 증상은 없다. 첫 임신 때 매독 검사 양성으로 페니실린 주사를 3번 맞은 적은 있다. 3년 전부터 고혈압과 당뇨병 이상지질혈증으로 약물 복용을 하고 있다. 혈액검사는 다음과 같다. 조치는? FTA-ABS IgG (+) FTA-ABS IgM (-) VDRL titer 1:16",
+ "stem_clean": "55세 여자가 건강검진에서 RPR 양성이라고 하여 왔다. 열, 오한, 피부 발진, 성기 궤양 등의 증상은 없다. 첫 임신 때 매독 검사 양성으로 페니실린 주사를 3번 맞은 적이 있다. 3년 전부터 고혈압, 당뇨병, 이상지질혈증으로 약물을 복용하고 있다. 혈액검사는 다음과 같다. 조치는? FTA-ABS IgG (+), FTA-ABS IgM (-), VDRL titer 1:16",
+ "options_raw": [
+  "CSF RPR 정량 검사",
+  "CSF VDRL 정량 검사",
+  "6개월 후 VDRL 정량검사",
+  "6개월 후 TPPA IgG 정량검사",
+  "6개월 후 FTA-ABS IgG 정량 검사"
+ ],
+ "options_clean": [
+  "CSF RPR 정량 검사",
+  "CSF VDRL 정량 검사",
+  "6개월 후 VDRL 정량 검사",
+  "6개월 후 TPPA IgG 정량 검사",
+  "6개월 후 FTA-ABS IgG 정량 검사"
+ ],
+ "rewrite": "ok"
+}

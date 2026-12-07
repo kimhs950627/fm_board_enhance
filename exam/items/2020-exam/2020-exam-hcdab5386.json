@@ -1,0 +1,24 @@
+{
+ "src_page": 20,
+ "qnum": null,
+ "stem": "70세 여자, 기억력이 떨어져서 아무것도 할 수 없다고 내원. 1개월전부터 좋아하던 책읽기, 화초 키우기를 하지 않아꼬 면담시 눈물 흘리며, MMSE 24, 진단?(2016년 동일)",
+ "options": [],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-hcdab5386",
+ "stem_raw": "70세 여자, 기억력이 떨어져서 아무것도 할 수 없다고 내원. 1개월전부터 좋아하던 책읽기, 화초 키우기를 하지 않아꼬 면담시 눈물 흘리며, MMSE 24, 진단?(2016년 동일)",
+ "stem_clean": "70세 여자, 기억력이 떨어져서 아무것도 할 수 없다고 내원하였다. 1개월 전부터 좋아하던 책읽기, 화초 키우기를 하지 않았고 면담 시 눈물을 흘리며, MMSE 24였다. 진단은? (2016년 동일)",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

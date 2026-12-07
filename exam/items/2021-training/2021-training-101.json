@@ -1,0 +1,44 @@
+{
+ "src_page": 125,
+ "qnum": "101",
+ "stem": "50세 여자가 오른손이 저리다고 왔다. 1년 전부터 시작되었으며, 자다가 저리고 아파서 잠을 깨는데, 손을 움직이면 호전되었다. 오른쪽 엄지두덩 위축 (thenar atrophy)이 있으며, 양쪽 팔의 심부건 반사는 정상이다. 조치는?",
+ "options": [
+  "부목 고정",
+  "항바이러스제 투여",
+  "비스테로이드 소염진통제 투여",
+  "스테로이드 병변 내 주사",
+  "수술적 치료"
+ ],
+ "answer": "5",
+ "answer_source": "원문: 답: 1) 부목 고정* (or 스테로이드 or 수술?) => 5) 수술적 치료 [2023/01/27 답 변경]",
+ "explanation": "[정형외과] 수근관증후군 (Carpal tunnel syndrome) : 정중신경 (median nerve) 의 포착 (entrapment). 손목 부위에서 tendon sheath 에 의한 압박이 흔히 발생 - 감각이상, 통증, 마비 - 손목 굴곡시켜 작업하는 직업 증상 : 2,3번째 손가락, 손바닥의 동통, 저린 감각, 밤에 더 심함 - 무지구근의 위축 (thenar m. atrophy) 진단 : Phalen test (손목 굴곡), Tinel sign (툭툭 치면 저림) 치료 : 보존적 치료 (light splint, steroid injection), 수술적 치료 (transverse carpal ligament 절단; 보존적 치료 실패할 경우) FM Board review 에서는 CTS 에 대하여 대부분 수술적 치료로 답을 기술",
+ "explanation_source": "정형외과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-101",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2021-training/p0125-1.webp"
+ ],
+ "stem_raw": "50세 여자가 오른손이 저리다고 왔다. 1년 전부터 시작되었으며, 자다가 저리고 아파서 잠을 깨는데, 손을 움직이면 호전되었다. 오른쪽 엄지두덩 위축 (thenar atrophy)이 있으며, 양쪽 팔의 심부건 반사는 정상이다. 조치는?",
+ "stem_clean": "50세 여자가 오른손이 저리다고 왔다. 1년 전부터 시작되었으며, 자다가 저리고 아파서 잠을 깨는데, 손을 움직이면 호전되었다. 오른쪽 엄지두덩 위축(thenar atrophy)이 있으며, 양쪽 팔의 심부건 반사는 정상이다. 조치는?",
+ "options_raw": [
+  "부목 고정",
+  "항바이러스제 투여",
+  "비스테로이드 소염진통제 투여",
+  "스테로이드 병변 내 주사",
+  "수술적 치료"
+ ],
+ "options_clean": [
+  "부목 고정",
+  "항바이러스제 투여",
+  "비스테로이드 소염진통제 투여",
+  "스테로이드 병변 내 주사",
+  "수술적 치료"
+ ],
+ "rewrite": "ok"
+}

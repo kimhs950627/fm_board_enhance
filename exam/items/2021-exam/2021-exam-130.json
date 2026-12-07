@@ -1,0 +1,24 @@
+{
+ "src_page": 16,
+ "qnum": "130",
+ "stem": "PCKD 환자 case 에서 추후 환자에게서 더 시행해봐야 할 검사는 무엇인가?",
+ "options": [],
+ "answer": "Brain MRI (brain aneurysm check)",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-130",
+ "answer_raw": "Brain MRI (brain aneurysm check)",
+ "stem_clean": "PCKD 환자 case 에서 추후 환자에게서 더 시행해봐야 할 검사는 무엇인가?",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['case'] extra=[]"
+}

@@ -1,0 +1,46 @@
+{
+ "src_page": 21,
+ "qnum": null,
+ "stem": "청진상 특이소견 없음. <CT 사진 있음>",
+ "options": [
+  "폐렴",
+  "급성폐색전증",
+  "무기폐",
+  "공기기흉증(?기흉)",
+  "급성대동맥박리"
+ ],
+ "answer": "2",
+ "answer_source": "정답",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "CT 사진 있음"
+ ],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h3f97e9be",
+ "answer_raw": "2",
+ "stem_raw": "청진상 특이소견 없음. <CT 사진 있음>",
+ "stem_clean": "청진상 특이소견 없음. <CT 사진 있음>",
+ "options_raw": [
+  "폐렴",
+  "급성폐색전증",
+  "무기폐",
+  "공기기흉증(?기흉)",
+  "급성대동맥박리"
+ ],
+ "options_clean": [
+  "폐렴",
+  "급성폐색전증",
+  "무기폐",
+  "공기기흉증(기흉)",
+  "급성대동맥박리"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2021-exam/p0021-page.webp"
+ ]
+}

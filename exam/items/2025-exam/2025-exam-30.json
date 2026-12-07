@@ -1,0 +1,33 @@
+{
+ "src_page": 16,
+ "qnum": "30",
+ "stem": "52세 남자환자. 얼굴 붉어지고 두통, 어지러움을 주소로 내원함. 뜨거운 물로 목욕하면 가려움증이 심해진다. 호흡기 질환 및 흡연력은 없다. 신체검진상 입술이 검붉고 비장이 3횡지 촉지되었다. Lab 검사상 WBC 12,100, Hb 19, Het 58, Pit 500,000 체크되었다. 치료는?",
+ "options": [
+  "비장절제술",
+  "정맥절개술",
+  "이뇨제",
+  "면역글로불린",
+  "글루코코르티코이드"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-30",
+ "stem_clean": "52세 남자환자. 얼굴 붉어지고 두통, 어지러움을 주소로 내원함. 뜨거운 물로 목욕하면 가려움증이 심해진다. 호흡기 질환 및 흡연력은 없다. 신체검진상 입술이 검붉고 비장이 3횡지 촉지되었다. Lab 검사상 WBC 12,100, Hb 19, Het 58, Pit 500,000 체크되었다. 치료는?",
+ "options_clean": [
+  "비장절제술",
+  "정맥절개술",
+  "이뇨제",
+  "면역글로불린",
+  "글루코코르티코이드"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['het', 'lab'] extra=['hct']"
+}

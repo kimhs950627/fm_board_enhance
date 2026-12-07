@@ -1,0 +1,25 @@
+{
+ "src_page": 47,
+ "qnum": "126",
+ "stem": "남편이랑 싸우다가 쓰러짐(?) 근데 병원오니까 남편 손잡고 웃고 괜찮아짐: 전환장애",
+ "options": [],
+ "answer": "전환장애",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-126",
+ "answer_raw": "전환장애",
+ "stem_raw": "남편이랑 싸우다가 쓰러짐(?) 근데 병원오니까 남편 손잡고 웃고 괜찮아짐: 전환장애",
+ "stem_clean": "남편과 싸우다가 쓰러졌으나, 병원에 오자 남편의 손을 잡고 웃으며 괜찮아졌다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

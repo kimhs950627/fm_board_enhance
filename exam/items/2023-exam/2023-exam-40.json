@@ -1,0 +1,35 @@
+{
+ "src_page": 7,
+ "qnum": "40",
+ "stem": "PCOS 여자 30대 3개월 무월경, 여드름, 비만 랩은 Testosterone 만 증가 조치는?",
+ "options": [
+  "DHEA",
+  "metformin",
+  "GH",
+  "intrauterine device",
+  "conjugate Estrogen"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-40",
+ "stem_clean": "PCOS 여자 30대 3개월 무월경, 여드름, 비만 랩은 Testosterone 만 증가 조치는?",
+ "options_clean": [
+  "DHEA",
+  "metformin",
+  "GH",
+  "intrauterine device",
+  "conjugate Estrogen"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['testosterone'] extra=[]"
+}

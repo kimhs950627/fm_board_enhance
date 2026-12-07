@@ -1,0 +1,39 @@
+{
+ "src_page": 9,
+ "qnum": "07",
+ "stem": "55세 남자가 우상복부와 명치부위의 통증과 발열로 왔다. 3년 전 건강검진 복부 초음파에서 담석을 진단 받은 적이 있었다. 복부 초음파에서 다수의 담석과 담낭벽이 두꺼워진 소견이 관찰되었다. 아래는 혈액검사 결과와 ERCP <사진>이다. 진단은?\nWBC 11,900/mm3, Hb 13.2 g/dL, platelet 150,000/mm3,\nAST/ALT/ALP/GGT 490/500/1,085/368 IU/L, total bilirubin 3.20 mg/dL,\ndirect bilirubin 2.03 mg/dL, amylase 50 U/L, lipase 40 U/L",
+ "options": [
+  "급성 췌장염",
+  "급성 담관담낭염",
+  "총담관 낭종",
+  "담관암",
+  "췌장두부암"
+ ],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": "[소화기내과]\n급성 쓸개관염 (급성 담관염, Acute cholangitis)\n- 원인 : choledocholithiasis m/c, tumor, stricture\n- sx. : Charcot's triad (황달, 산통, 발열), suppurative cholangitis 의 경우 septic shock, mental confusion 추가\n- dx. : ultrasonography (첫 검사로 가장 많이 사용, 50% 만 발견), ERCP (가장 정확한 검사)\n- tx. : 항생제 및 대증요법 / suppurative 인 경우 수술 - ERCP with endoscopic sphincterotomy + laparoscopic cholecystectomy\n온쓸개관돌증 (총수담관담석증, Choledocholithiasis, CBD stone)\n- 합병증 : cholangitis, obstructive jaundice (ALP 상승, direct bilirubin 상승, aminotransferase 상승) - Bilirubin 은 15mg/dL 이상으로는 상승하지 않음 cf. 20mg/dL 이상 bilirubin + Courvoisier's sign = neoplastic obstruction\n주된 합병증은 pancreatitis / 지용성 비타민 ADEK 결핍\n- tx. : ERCP with endoscopic sphincterotomy and stone extraction + laparoscopic cholecystectomy",
+ "explanation_source": "소화기내과",
+ "images_hint": [
+  "ERCP <사진>"
+ ],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-07",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2022-training/p0009-1.webp"
+ ],
+ "stem_clean": "55세 남자가 우상복부와 명치부위의 통증과 발열로 왔다. 3년 전 건강검진 복부 초음파에서 담석을 진단 받은 적이 있었다. 복부 초음파에서 다수의 담석과 담낭벽이 두꺼워진 소견이 관찰되었다. 아래는 혈액검사 결과와 ERCP <사진>이다. 진단은?\nWBC 11,900/mm3, Hb 13.2 g/dL, platelet 150,000/mm3,\nAST/ALT/ALP/GGT 490/500/1,085/368 IU/L, total bilirubin 3.20 mg/dL,\ndirect bilirubin 2.03 mg/dL, amylase 50 U/L, lipase 40 U/L",
+ "options_clean": [
+  "급성 췌장염",
+  "급성 담관담낭염",
+  "총담관 낭종",
+  "담관암",
+  "췌장두부암"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1085', '11900', '13.2', '150000', '2.03'] extra=[]"
+}

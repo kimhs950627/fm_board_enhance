@@ -1,0 +1,30 @@
+{
+ "src_page": 49,
+ "qnum": null,
+ "stem": "부리모양 사진 유동식 고형식 다 못먹음",
+ "options": [],
+ "answer": "achalasia",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "부리모양 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h592d415c",
+ "answer_raw": "achalasia",
+ "stem_raw": "부리모양 사진 유동식 고형식 다 못먹음",
+ "stem_clean": "부리 모양 사진에서 유동식과 고형식을 모두 먹지 못하는 경우는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2022-exam/p0049-page.webp"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "src_page": 122,
+ "qnum": "74",
+ "stem": "60세 남자가 건강검진 결과 이상소견으로 15년 전부터 고혈압과 당뇨병으로 candesartan 4 mg, metformin 1,000 mg, dapagliflozin 10 mg, rosuvastatin 10 mg을 복용 중이다. 40갑년 흡연력에, 소주를 회당 4잔, 주 2-3회 마신다. 혈압 134/82 mmHg, 맥박 108회/분, 호흡 16회/분, 체온 37.0℃이다. 말초혈액 검사는 다음과 같다. 추가로 검사할 것은? Hb 14.6 g/dL, WBC 7,800/mm³, platelet 136,000/mm³, FBS 110 mg/dL, HbA1c 7.6%, BUN/Cr 20/1.1 mg/dL, AST/ALT/GPT 40/36/65 U/L, ALP 55 U/L, total protein/albumin 1.0/2.2 g/dL, T-Cho 210 mg/dL, LDL-C 210 mg/dL, ESR 20 mm/hr, CRP 2.0 mg/L (참고치, <10)",
+ "options": [
+  "신체검사",
+  "경동맥초음파",
+  "심초음파-기립경",
+  "경피적관상동맥",
+  "[그림: 무엇인지 한 줄]"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "무엇인지 한 줄"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-74",
+ "images": [
+  "exam/images/2025-training-2/p0122-page.webp"
+ ],
+ "stem_raw": "60세 남자가 건강검진 결과 이상소견으로 15년 전부터 고혈압과 당뇨병으로 candesartan 4 mg, metformin 1,000 mg, dapagliflozin 10 mg, rosuvastatin 10 mg을 복용 중이다. 40갑년 흡연력에, 소주를 회당 4잔, 주 2-3회 마신다. 혈압 134/82 mmHg, 맥박 108회/분, 호흡 16회/분, 체온 37.0℃이다. 말초혈액 검사는 다음과 같다. 추가로 검사할 것은? Hb 14.6 g/dL, WBC 7,800/mm³, platelet 136,000/mm³, FBS 110 mg/dL, HbA1c 7.6%, BUN/Cr 20/1.1 mg/dL, AST/ALT/GPT 40/36/65 U/L, ALP 55 U/L, total protein/albumin 1.0/2.2 g/dL, T-Cho 210 mg/dL, LDL-C 210 mg/dL, ESR 20 mm/hr, CRP 2.0 mg/L (참고치, <10)",
+ "stem_clean": "60세 남자가 건강검진에서 이상 소견을 보여 15년 전부터 고혈압과 당뇨병으로 candesartan 4 mg, metformin 1,000 mg, dapagliflozin 10 mg, rosuvastatin 10 mg을 복용 중이다. 40갑년의 흡연력이 있고, 소주를 회당 4잔, 주 2-3회 마신다. 혈압 134/82 mmHg, 맥박 108회/분, 호흡 16회/분, 체온 37.0℃이다. 말초혈액 검사는 다음과 같다. 추가로 검사할 것은? Hb 14.6 g/dL, WBC 7,800/mm³, platelet 136,000/mm³, FBS 110 mg/dL, HbA1c 7.6%, BUN/Cr 20/1.1 mg/dL, AST/ALT/GPT 40/36/65 U/L, ALP 55 U/L, total protein/albumin 1.0/2.2 g/dL, T-Cho 210 mg/dL, LDL-C 210 mg/dL, ESR 20 mm/hr, CRP 2.0 mg/L (참고치, <10)",
+ "options_raw": [
+  "신체검사",
+  "경동맥초음파",
+  "심초음파-기립경",
+  "경피적관상동맥",
+  "[그림: 무엇인지 한 줄]"
+ ],
+ "options_clean": [
+  "신체검사",
+  "경동맥초음파",
+  "심초음파-기립경",
+  "경피적관상동맥",
+  "[그림: 무엇인지 한 줄]"
+ ],
+ "rewrite": "ok"
+}

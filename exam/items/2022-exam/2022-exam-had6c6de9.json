@@ -1,0 +1,27 @@
+{
+ "src_page": 50,
+ "qnum": null,
+ "stem": "자면서 헛소리하고 일어나서 돌아다니는 아이",
+ "options": [],
+ "answer": "몽유병",
+ "answer_source": "가답안",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "fragment",
+  "options_incomplete",
+  "보기없음"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-had6c6de9",
+ "answer_raw": "몽유병",
+ "stem_raw": "자면서 헛소리하고 일어나서 돌아다니는 아이",
+ "stem_clean": "자면서 헛소리하고 일어나서 돌아다니는 아이",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

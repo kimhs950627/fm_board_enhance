@@ -1,0 +1,34 @@
+{
+ "src_page": 108,
+ "qnum": "107",
+ "stem": "여자 환자가 어지럼증으로 내원하였다. 증상은 누웠다 일어날때 발생 하는 양상이었다. 누웠을때와 기립시 혈압이 수치로 제시되었고 기립시 혈압이 낮아지는 양상. 환자의 치료제로 적절한 것을 고르시오.",
+ "options": [
+  "Diazepam",
+  "Scolporamine",
+  "Methylprednisone",
+  "Fludrocortisone",
+  "Imipramine"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "기립성 저혈압입니다. 기립 시 수축기 혈압이 ≥20mmHg 감소, 이완기 혈압이 ≥10mmHg 감소하면 기립성 저혈압으로 진단합니다. 치료는 Midodrine or Fludrocortisone(미네랄 코르티코이드). 오답선지 해설: 1. Diazepam : BDZ 치료제가 아닙니다 2. Scolporamine : 항콜린, 어지럼증치료제 3. Methylprednisone : 스테로이드, VN에 사용하겠지요? 5. Imipramine : 오히려 쓰면 악화시킬수도있겠습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-107",
+ "answer_raw": "4",
+ "stem_clean": "여자 환자가 어지럼증으로 내원하였다. 증상은 누웠다 일어날때 발생 하는 양상이었다. 누웠을때와 기립시 혈압이 수치로 제시되었고 기립시 혈압이 낮아지는 양상. 환자의 치료제로 적절한 것을 고르시오.",
+ "options_clean": [
+  "Diazepam",
+  "Scolporamine",
+  "Methylprednisone",
+  "Fludrocortisone",
+  "Imipramine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['scolporamine'] extra=['scopolamine']"
+}

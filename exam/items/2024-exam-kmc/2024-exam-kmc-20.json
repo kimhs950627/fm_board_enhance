@@ -1,0 +1,37 @@
+{
+ "src_page": 21,
+ "qnum": "20",
+ "stem": "허리아프고 머리아픈 할머니lab 에서 빈혈 소견, 칼슘수치 상승 되어 있고 skull xray pelvic xray 보여줌\n[그림: 왼쪽은 머리뼈(skull) X-ray, 오른쪽은 골반뼈(pelvic) X-ray 사진]",
+ "options": [
+  "Multiple Myeloma",
+  "Lymphoma",
+  "Hodgkin'slymphoma",
+  "LiverCirrhosis"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 ㄴ의에게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n사진은 Punched out lesion이 잘 보이던 사진으로 첫습니다. (첨부사진은 구글에서 찾음) Multiple Myeloma를 골라야겠습니다\nMM에서는 CRAB증상을 기억하시면됩니다\nC : HyperCalcemia\nR : Renal Dystunciton\nA : Anemia\nB : Bone lesion\n\nX-ray에서 보이는 punched-out lesions 및 고칼슘혈증, 빈혈은 다발골수종을 강하게 시사합니다\n\n4] 오답선지 해설 By KMC :\nLymphoma (림프종) : 림프절 비대와 전신 증상(발열, 체중 감소, 야간 발한)이 주로 나타납니다.\nHodgkin's Lymphoma (호지킨 림프종) : 림프절 비대와 B 증상(발열, 체중 감소, 야간 발한)이 주요 증상. 골격 손상 및 고칼슘혈증은 없음.\nLiver Cirrhosis (간경변) : 간경화는 빈혈을 유발할 수 있으나, 고칼슘혈증이나 골 병변과는 관련이 없습니다\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "왼쪽은 머리뼈(skull) X-ray, 오른쪽은 골반뼈(pelvic) X-ray 사진"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-20",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2024-exam-kmc/p0021-1.webp"
+ ],
+ "stem_clean": "허리아프고 머리아픈 할머니lab 에서 빈혈 소견, 칼슘수치 상승 되어 있고 skull xray pelvic xray 보여줌\n[그림: 왼쪽은 머리뼈(skull) X-ray, 오른쪽은 골반뼈(pelvic) X-ray 사진]",
+ "options_clean": [
+  "Multiple Myeloma",
+  "Lymphoma",
+  "Hodgkin'slymphoma",
+  "LiverCirrhosis"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['livercirrhosis', 'pelvic', 'skull', 'slymphoma', 'x-ray'] extra=['cirrhosis', 'liver']"
+}

@@ -1,0 +1,41 @@
+{
+ "src_page": 85,
+ "qnum": "74",
+ "stem": "임신 10주 임산부가 산전진찰을 받으러 왔다. 특별한 증상은 없으며 요 배양검사에서 세균이 5x10^5 CFU/mL 자랐다. 조치는?",
+ "options": [
+  "경과관찰",
+  "골반 초음파",
+  "요 배양검사 재검",
+  "ceftriaxone 정맥 주사",
+  "nitrofurantoin 경구 투여"
+ ],
+ "answer": "3",
+ "answer_source": "가정의학과 교과서 기준",
+ "explanation": "[산부인과] 늘 나오지만 늘 논란이 되는 문제입니다\n임신 중 요로감염\n- 임산부 의미있는 세균뇨 : \"2회 연속\" 10^5 => 무증상 세균뇨면 재검\n**가정의학교과서 2회 연속 vs. 산부인과 교과서 1회 anti po (문제 진짜...)\ncf. 남녀 모두 도뇨 검체면 10^2\n- Nitrofurantoin, Amo/Clavu, Cephalexin, Fosfomycin\n=> 항상 논란의 그 문제입니다. 가정의학과 교과서 기준에 맞춰서 3번으로 하겠습니다 (본인 생각에 맞춰서 선택하세요)",
+ "explanation_source": "산부인과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-74",
+ "answer_raw": "3",
+ "stem_raw": "임신 10주 임산부가 산전진찰을 받으러 왔다. 특별한 증상은 없으며 요 배양검사에서 세균이 5x10^5 CFU/mL 자랐다. 조치는?",
+ "stem_clean": "임신 10주 임산부가 산전진찰을 받으러 왔다. 특별한 증상은 없으며 요 배양검사에서 세균이 5x10^5 CFU/mL 자랐다. 조치는 무엇인가?",
+ "options_raw": [
+  "경과관찰",
+  "골반 초음파",
+  "요 배양검사 재검",
+  "ceftriaxone 정맥 주사",
+  "nitrofurantoin 경구 투여"
+ ],
+ "options_clean": [
+  "경과관찰",
+  "골반 초음파",
+  "요 배양검사 재검",
+  "ceftriaxone 정맥 주사",
+  "nitrofurantoin 경구 투여"
+ ],
+ "rewrite": "ok"
+}

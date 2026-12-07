@@ -1,0 +1,30 @@
+{
+ "src_page": 5,
+ "qnum": "115",
+ "stem": "통증이 있더니 몸통에 생긴 병변 사진이 저명했음",
+ "options": [],
+ "answer": "대상포진",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "몸통에 생긴 병변 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-115",
+ "answer_raw": "대상포진",
+ "stem_raw": "통증이 있더니 몸통에 생긴 병변 사진이 저명했음",
+ "stem_clean": "통증이 있은 후 몸통에 생긴 병변이 저명하였다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2022-exam/p0005-page.webp"
+ ]
+}

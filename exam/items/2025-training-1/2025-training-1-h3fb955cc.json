@@ -1,0 +1,41 @@
+{
+ "src_page": 16,
+ "qnum": null,
+ "stem": "59세 남자가 3개월 전부터 기운이 없고 어지럽다고 왔다. 3개월 전부터 당뇨병, 이상지질혈증, 전립선비대증으로 테넬리글립틴, 메트포민, 로수바스타틴, 알푸조신을 복용 중이다. 10년 전 위암으로 아전절제술을, 8년 전 담석증으로 담낭절제술을 받았다. 키 170.5 cm, 몸무게 68.8 kg으로 최근 체중 변화는 없으며, 흡연과 음주는 하지 않는다. 혈압 110/82 mmHg, 맥박 78회/분, 호흡 16회/분, 체온 36.8°C이다. 혈액과 소변검사 결과는 다음과 같다. 원인은? 혈액: Hb 14.6 g/dL, WBC 9,430/mm³, platelet 182,000/mm³, RDW 13.1%, MCV 92.7 fl, MCH 31.2 pg/cell, MCHC 33.6 g/dL, FBS 123 mg/dL, HbA1c 6.7%, BUN/Cr 21.5/1.16 mg/dL (eGFR 64.5 mL/min/1.73m²), Na⁺/K⁺/Cl⁻ 136/4.6/105 mEq/L, total protein/albumin 7.6/4.5 g/dL, AST/ALT/GGT 35/27/25 U/L, T-C/HDL-C/LDL-C 117/40/56 mg/dL, CK 884 U/L (참고치, 39-238), 25-(OH) vitamin D 46.8 ng/mL (참고치, 30-100), fT4 1.20 ng/dL (참고치, 0.7-1.27), TSH 4.02 mIU/L (참고치, 0.34-4.25) ferritin 90.19 ng/mL (참고치, 29-248), iron 116 (참고치, 41-141), TIBC 317 μg/dL (참고치, 300-360), 소변: glucose (-), proteinе (+), RBC 0-2/HPF, WBC 0-1/HPF, spot urine Albumin/Cr ratio 122.93 mg/g",
+ "options": [
+  "저혈당",
+  "철 결핍",
+  "지질강하제 부작용",
+  "갑상선기능 저하",
+  "미세알부민뇨"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h3fb955cc",
+ "images": [],
+ "stem_raw": "59세 남자가 3개월 전부터 기운이 없고 어지럽다고 왔다. 3개월 전부터 당뇨병, 이상지질혈증, 전립선비대증으로 테넬리글립틴, 메트포민, 로수바스타틴, 알푸조신을 복용 중이다. 10년 전 위암으로 아전절제술을, 8년 전 담석증으로 담낭절제술을 받았다. 키 170.5 cm, 몸무게 68.8 kg으로 최근 체중 변화는 없으며, 흡연과 음주는 하지 않는다. 혈압 110/82 mmHg, 맥박 78회/분, 호흡 16회/분, 체온 36.8°C이다. 혈액과 소변검사 결과는 다음과 같다. 원인은? 혈액: Hb 14.6 g/dL, WBC 9,430/mm³, platelet 182,000/mm³, RDW 13.1%, MCV 92.7 fl, MCH 31.2 pg/cell, MCHC 33.6 g/dL, FBS 123 mg/dL, HbA1c 6.7%, BUN/Cr 21.5/1.16 mg/dL (eGFR 64.5 mL/min/1.73m²), Na⁺/K⁺/Cl⁻ 136/4.6/105 mEq/L, total protein/albumin 7.6/4.5 g/dL, AST/ALT/GGT 35/27/25 U/L, T-C/HDL-C/LDL-C 117/40/56 mg/dL, CK 884 U/L (참고치, 39-238), 25-(OH) vitamin D 46.8 ng/mL (참고치, 30-100), fT4 1.20 ng/dL (참고치, 0.7-1.27), TSH 4.02 mIU/L (참고치, 0.34-4.25) ferritin 90.19 ng/mL (참고치, 29-248), iron 116 (참고치, 41-141), TIBC 317 μg/dL (참고치, 300-360), 소변: glucose (-), proteinе (+), RBC 0-2/HPF, WBC 0-1/HPF, spot urine Albumin/Cr ratio 122.93 mg/g",
+ "stem_clean": "59세 남자가 3개월 전부터 기운이 없고 어지럽다고 내원하였다. 3개월 전부터 당뇨병, 이상지질혈증, 전립선비대증으로 테넬리글립틴, 메트포민, 로수바스타틴, 알푸조신을 복용 중이다. 10년 전 위암으로 아전절제술을, 8년 전 담석증으로 담낭절제술을 받았다. 키 170.5 cm, 몸무게 68.8 kg으로 최근 체중 변화는 없으며, 흡연과 음주는 하지 않는다. 혈압 110/82 mmHg, 맥박 78회/분, 호흡 16회/분, 체온 36.8°C이다. 혈액과 소변검사 결과는 다음과 같다. 원인은? 혈액: Hb 14.6 g/dL, WBC 9,430/mm³, platelet 182,000/mm³, RDW 13.1%, MCV 92.7 fl, MCH 31.2 pg/cell, MCHC 33.6 g/dL, FBS 123 mg/dL, HbA1c 6.7%, BUN/Cr 21.5/1.16 mg/dL (eGFR 64.5 mL/min/1.73m²), Na⁺/K⁺/Cl⁻ 136/4.6/105 mEq/L, total protein/albumin 7.6/4.5 g/dL, AST/ALT/GGT 35/27/25 U/L, T-C/HDL-C/LDL-C 117/40/56 mg/dL, CK 884 U/L (참고치, 39-238), 25-(OH) vitamin D 46.8 ng/mL (참고치, 30-100), fT4 1.20 ng/dL (참고치, 0.7-1.27), TSH 4.02 mIU/L (참고치, 0.34-4.25), ferritin 90.19 ng/mL (참고치, 29-248), iron 116 (참고치, 41-141), TIBC 317 μg/dL (참고치, 300-360), 소변: glucose (-), protein (+), RBC 0-2/HPF, WBC 0-1/HPF, spot urine Albumin/Cr ratio 122.93 mg/g",
+ "options_raw": [
+  "저혈당",
+  "철 결핍",
+  "지질강하제 부작용",
+  "갑상선기능 저하",
+  "미세알부민뇨"
+ ],
+ "options_clean": [
+  "저혈당",
+  "철 결핍",
+  "지질강하제 부작용",
+  "갑상선기능 저하",
+  "미세알부민뇨"
+ ],
+ "rewrite": "ok"
+}

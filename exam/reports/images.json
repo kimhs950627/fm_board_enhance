@@ -1,0 +1,66 @@
+{
+ "2020-exam": {
+  "crops": 5,
+  "assigned": 7
+ },
+ "2021-exam": {
+  "crops": 25,
+  "assigned": 28
+ },
+ "2022-exam": {
+  "crops": 14,
+  "assigned": 17
+ },
+ "2023-exam": {
+  "crops": 22,
+  "assigned": 23
+ },
+ "2023-exam-sol": {
+  "crops": 2,
+  "assigned": 2
+ },
+ "2024-exam": {
+  "crops": 2,
+  "assigned": 2
+ },
+ "2024-exam-kmc": {
+  "crops": 39,
+  "assigned": 39
+ },
+ "2025-exam": {
+  "crops": 36,
+  "assigned": 40
+ },
+ "2020-training": {
+  "crops": 27,
+  "assigned": 27
+ },
+ "2021-training": {
+  "crops": 23,
+  "assigned": 24
+ },
+ "2022-training": {
+  "crops": 32,
+  "assigned": 33
+ },
+ "2022-training-ans": {
+  "crops": 1,
+  "assigned": 1
+ },
+ "2023-training": {
+  "crops": 60,
+  "assigned": 62
+ },
+ "2025-training-1": {
+  "crops": 91,
+  "assigned": 99
+ },
+ "2025-training-1-ans": {
+  "crops": 91,
+  "assigned": 98
+ },
+ "2025-training-2": {
+  "crops": 72,
+  "assigned": 72
+ }
+}

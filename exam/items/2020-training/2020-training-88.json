@@ -1,0 +1,44 @@
+{
+ "src_page": 111,
+ "qnum": "88",
+ "stem": "30세 여자가 두통으로 왔다. 수년간 간헐적인 복통과 설사, 허리와 무릎 통증이 있었고, 생리량은 많았다. 1년 전 기억 상실로 정신건강의학과 진료를 받았다고 한다. 신체 진찰과 검사에서 이상 소견이 없는데도, 여전히 병이 있다고 믿고 있다. 진단은?",
+ "options": [
+  "전환장애 (conversion disorder)",
+  "인위성장애 (factitious disorder)",
+  "질병불안장애 (illness anxiety disorder)",
+  "신체이형장애 (body dysmorphic disorder)",
+  "신체증상장애 (somatic symptom disorder)"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": "신체증상장애, 신체형 장애 (Somatic symptom disorder) : 다양한 신체 증상 호소하나 합당한 소견 없음 - 신체화 장애, 전환 장애, 건강염려증, 신체 이형 장애, 통증 장애\n- 전환장애 (conversion disorder) : 병리적 이유 없이 신체기능이 실실되거나 변화를 가져오는 장애. 증상이 갑자기 나타나며 심리, 사회적 스트레스원이 심함 때 나타남.\n- 인위성장애 (Factitious disorder) : 뚜렷한 외부적인 이유 없이 신체적인 증상이나 심리적인 증상이 있다고 가장하거나 그러한 증상을 나타내는 것.\n- 신체이형장애 (Body dysmorphic disorder) : 실제 외모에 결점이 없거나 사소한 것임에도, 자신의 외모에 심한 결점이 있다고 생각- 반복적 성형 수술, 우울증, 사회적 고립, 심하면 자살\ncf. 연관문제: 79번",
+ "explanation_source": "정신건강의학과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-88",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2020-training/p0111-1.webp"
+ ],
+ "stem_raw": "30세 여자가 두통으로 왔다. 수년간 간헐적인 복통과 설사, 허리와 무릎 통증이 있었고, 생리량은 많았다. 1년 전 기억 상실로 정신건강의학과 진료를 받았다고 한다. 신체 진찰과 검사에서 이상 소견이 없는데도, 여전히 병이 있다고 믿고 있다. 진단은?",
+ "stem_clean": "30세 여자가 두통으로 왔다. 수년간 간헐적인 복통과 설사, 허리와 무릎 통증이 있었고, 생리량은 많았다. 1년 전 기억 상실로 정신건강의학과 진료를 받았다고 한다. 신체 진찰과 검사에서 이상 소견이 없는데도, 여전히 병이 있다고 믿고 있다. 진단은?",
+ "options_raw": [
+  "전환장애 (conversion disorder)",
+  "인위성장애 (factitious disorder)",
+  "질병불안장애 (illness anxiety disorder)",
+  "신체이형장애 (body dysmorphic disorder)",
+  "신체증상장애 (somatic symptom disorder)"
+ ],
+ "options_clean": [
+  "전환장애 (conversion disorder)",
+  "인위성장애 (factitious disorder)",
+  "질병불안장애 (illness anxiety disorder)",
+  "신체이형장애 (body dysmorphic disorder)",
+  "신체증상장애 (somatic symptom disorder)"
+ ],
+ "rewrite": "ok"
+}

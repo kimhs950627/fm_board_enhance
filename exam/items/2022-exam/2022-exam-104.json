@@ -1,0 +1,37 @@
+{
+ "src_page": 21,
+ "qnum": "104",
+ "stem": "50세 남자 소화불량 등 소화기 증상, 위내시경에서 위염, 십이지장 다발성 궤양 소견. clo (-)",
+ "options": [
+  "24hr 산도검사",
+  "가스트린 검사",
+  "H.pylori 항체검사"
+ ],
+ "answer": "가스트린 검사",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "fragment"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-104",
+ "answer_raw": "가스트린 검사",
+ "stem_raw": "50세 남자 소화불량 등 소화기 증상, 위내시경에서 위염, 십이지장 다발성 궤양 소견. clo (-)",
+ "stem_clean": "50세 남자가 소화불량 등 소화기 증상을 보이며, 위내시경에서 위염과 십이지장 다발성 궤양 소견을 보였다. Clo 검사는 음성이었다.",
+ "options_raw": [
+  "24hr 산도검사",
+  "가스트린 검사",
+  "H.pylori 항체검사"
+ ],
+ "options_clean": [
+  "24시간 산도검사",
+  "가스트린 검사",
+  "H. pylori 항체검사"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "src_page": 3,
+ "qnum": "97",
+ "stem": "26세 여자가 스키를 타고 내려오다 갑자기 방향을 변경한 후 Rt knee에 심한 통증을 느껴 걸을 수 없었다. 신체검사상 ant. drawer test + post. drawer test - Lachman test + 손상받았다고 생각되는 구조물은?",
+ "options": [
+  "외측 측부 인대",
+  "내측 측부 인대",
+  "전방 십자 인대",
+  "후방 십자 인대",
+  "슬관절 골절"
+ ],
+ "answer": "3",
+ "answer_source": "원문표시",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-97",
+ "answer_raw": "3",
+ "stem_clean": "26세 여자가 스키를 타고 내려오다 갑자기 방향을 변경한 후 Rt knee에 심한 통증을 느껴 걸을 수 없었다. 신체검사상 ant. drawer test + post. drawer test - Lachman test + 손상받았다고 생각되는 구조물은?",
+ "options_clean": [
+  "외측 측부 인대",
+  "내측 측부 인대",
+  "전방 십자 인대",
+  "후방 십자 인대",
+  "슬관절 골절"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['ant', 'post'] extra=['anterior', 'posterior']"
+}

@@ -1,0 +1,44 @@
+{
+ "src_page": 6,
+ "qnum": "06",
+ "stem": "60세 남자가 2일 전부터 입안이 따갑고, 음식을 삼키기 어려워서 왔다. 고혈압과 당뇨병으로 치료 중이며, 천식으로 스테로이드 흡입제를 사용하고 있었다. 혀는 붉게 발적되어 있고, 경구개에 두껍게 융기된 백색 병변이 산재되어 있다. 치료는?",
+ "options": [
+  "Nystatin 액 가글",
+  "Macrolide 경구 투여",
+  "Amoxicillin 경구 투여",
+  "복합 비타민 B제제 경구 투여",
+  "Triamcinolone acetonide 도포"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "[감염내과] Oral thrush, Oral candidiasis (칸디다성 구내염) : 칸디다 Candida albicans - 정상적으로 구강 내 있다가 감기, 전신 쇠약, 항생제 등으로 저항력 약해질 때 - 당뇨병 환자, 후천성 면역결핍증후군 환자 진단: 쉽게 없어지는 하얀 병소, 혀매경 관찰 치료 : 1mL Nystatin 현탁액 (1일 4회 경구 투여) - 반응 안하면 ketoconazole, itraconazole, fluconazole 등 가능 2020년 17번 문제와 비슷",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-06",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2021-training/p0006-1.webp"
+ ],
+ "stem_raw": "60세 남자가 2일 전부터 입안이 따갑고, 음식을 삼키기 어려워서 왔다. 고혈압과 당뇨병으로 치료 중이며, 천식으로 스테로이드 흡입제를 사용하고 있었다. 혀는 붉게 발적되어 있고, 경구개에 두껍게 융기된 백색 병변이 산재되어 있다. 치료는?",
+ "stem_clean": "60세 남자가 2일 전부터 입안이 따갑고 음식을 삼키기 어려워서 왔다. 고혈압과 당뇨병으로 치료 중이며, 천식으로 스테로이드 흡입제를 사용하고 있었다. 혀는 붉게 발적되어 있고, 경구개에 두껍게 융기된 백색 병변이 산재되어 있다. 치료는?",
+ "options_raw": [
+  "Nystatin 액 가글",
+  "Macrolide 경구 투여",
+  "Amoxicillin 경구 투여",
+  "복합 비타민 B제제 경구 투여",
+  "Triamcinolone acetonide 도포"
+ ],
+ "options_clean": [
+  "Nystatin 액 가글",
+  "Macrolide 경구 투여",
+  "Amoxicillin 경구 투여",
+  "복합 비타민 B제제 경구 투여",
+  "Triamcinolone acetonide 도포"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,41 @@
+{
+ "src_page": 70,
+ "qnum": "61",
+ "stem": "31세 남자가 VDRL 정량검사 1:64, FTA-ABS 양성으로 치료를 받았다. 치료 여부를 판별할 시기와 검사는?",
+ "options": [
+  "1개월 후 VDRL 정량검사",
+  "3개월 후 RPR 정량검사",
+  "3개월 후 FTA-ABS 검사",
+  "6개월 후 TPHA 검사",
+  "6개월 후 VDRL 정량검사"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "[감염내과]\n매독 Treponema pallidum\n- sx. : 구진성 발진, 외음부 궤양 (보통 1-2cn)\n- 1기 (경성하감, 국소림프절병증), 2기 (피부 구진성 발진, 편평콘딜롬), 잠복 (조기/후기/무증상), 3기\n(심혈관, 신경, 고무종) - 대동맥류, AR\n- dx. : 혈청검사 - TPHA, TPPA (치료 받은), RPR/VDRL (1기 매독 초기)\nRPR/VDRL < 1:8 이면 과거 치료 받은 것 / > 1:16 이면 1,2,조기\n- tx. : 1,2 조기 benzathine penicillin 단회, 후기, 3기는 benzathine penicillin 1주 간격 3회, 신경매\n독 penicillin G potassium crystal / 2nd doxycycline\n*지속기간 모르면 : 후기로 간주\ncf. 신경 매독, 치료 실패인데 감염 원인 모를 경우 : CFS*\ncf. 매독 치료 반응 : RPR, VDRL 역가 감소 - 1, 2, 조기 (1, 3, 6, 12), 후기, 3기 (6, 12, 24)\n=> 매독 치료 반응 검사는 RPR, VDRL - 시기 모름, 후기 간주",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-61",
+ "answer_raw": "5",
+ "stem_raw": "31세 남자가 VDRL 정량검사 1:64, FTA-ABS 양성으로 치료를 받았다. 치료 여부를 판별할 시기와 검사는?",
+ "stem_clean": "31세 남자가 VDRL 정량검사 1:64, FTA-ABS 양성으로 치료를 받았다. 치료 여부를 판별할 시기와 검사는?",
+ "options_raw": [
+  "1개월 후 VDRL 정량검사",
+  "3개월 후 RPR 정량검사",
+  "3개월 후 FTA-ABS 검사",
+  "6개월 후 TPHA 검사",
+  "6개월 후 VDRL 정량검사"
+ ],
+ "options_clean": [
+  "1개월 후 VDRL 정량검사",
+  "3개월 후 RPR 정량검사",
+  "3개월 후 FTA-ABS 검사",
+  "6개월 후 TPHA 검사",
+  "6개월 후 VDRL 정량검사"
+ ],
+ "rewrite": "ok"
+}

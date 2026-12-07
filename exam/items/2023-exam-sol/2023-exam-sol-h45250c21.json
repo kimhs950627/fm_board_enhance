@@ -1,0 +1,37 @@
+{
+ "src_page": 82,
+ "qnum": null,
+ "stem": "스트레스 많이 받는 임용고시 준비생. 딸꾹질이 멈추지 않는다 이전에도 이래서 치료한번 받앗다. 치료는?",
+ "options": [
+  "TCA",
+  "시메티딘",
+  "로라제팜",
+  "알마게이트"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h45250c21",
+ "stem_raw": "스트레스 많이 받는 임용고시 준비생. 딸꾹질이 멈추지 않는다 이전에도 이래서 치료한번 받앗다. 치료는?",
+ "stem_clean": "스트레스를 많이 받는 임용고시 준비생이다. 딸꾹질이 멈추지 않는다. 이전에도 이와 같아 치료를 받은 적이 있다. 치료는?",
+ "options_raw": [
+  "TCA",
+  "시메티딘",
+  "로라제팜",
+  "알마게이트"
+ ],
+ "options_clean": [
+  "TCA",
+  "시메티딘",
+  "로라제팜",
+  "알마게이트"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": 2,
+ "qnum": "35",
+ "stem": "대장 용종 3개 있었던 사람 f/u 주기",
+ "options": [],
+ "answer": "3",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-35",
+ "answer_raw": "3년",
+ "stem_raw": "대장 용종 3개 있었던 사람 f/u 주기",
+ "stem_clean": "대장 용종 3개가 있었던 사람의 추적 관찰 주기는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

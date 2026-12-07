@@ -1,0 +1,30 @@
+{
+ "src_page": 40,
+ "qnum": null,
+ "stem": "젊은 남자, 인후통 등이 있어서 항생제를 먹었는데 더 낫지가 않음. 근육통 발열 오한 등이 나타났고 목에 편도 삼출물, 림프절 비대. 랩상에서 atypical lymphocyte 10% 검사는?",
+ "options": [
+  "이종항체"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "번호미상",
+  "보기불완전"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h3a1d1a3c",
+ "answer_raw": "1",
+ "stem_clean": "젊은 남자, 인후통 등이 있어서 항생제를 먹었는데 더 낫지가 않음. 근육통 발열 오한 등이 나타났고 목에 편도 삼출물, 림프절 비대. 랩상에서 atypical lymphocyte 10% 검사는?",
+ "options_clean": [
+  "이종항체"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['atypical', 'lymphocyte'] extra=[]"
+}

@@ -1,0 +1,35 @@
+{
+ "src_page": 50,
+ "qnum": "45",
+ "stem": "우울 식욕 감소 있는 말초성 당뇨 신경병증 환자",
+ "options": [
+  "부프로피온",
+  "둘록세틴",
+  "프리가발린"
+ ],
+ "answer": "둘록세틴",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-45",
+ "answer_raw": "둘록세틴",
+ "stem_raw": "우울 식욕 감소 있는 말초성 당뇨 신경병증 환자",
+ "stem_clean": "우울과 식욕 감소가 있는 말초성 당뇨병성 신경병증 환자",
+ "options_raw": [
+  "부프로피온",
+  "둘록세틴",
+  "프리가발린"
+ ],
+ "options_clean": [
+  "부프로피온",
+  "둘록세틴",
+  "프레가발린"
+ ],
+ "rewrite": "ok"
+}

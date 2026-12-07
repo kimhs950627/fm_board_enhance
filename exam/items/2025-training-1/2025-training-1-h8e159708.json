@@ -1,0 +1,42 @@
+{
+ "src_page": 39,
+ "qnum": null,
+ "stem": "50세 여자가 발 피부병변에 있다며 왔다. 2년 전 인도네시아에서 온 이주노동자로 농장에서 일하고 있으며, 수 년 전부터 발과 다리가 붓고 피부가 사마귀 모양으로 두꺼워지기 시작해 점점 심해진다고 한다. 발 <사진 1,2>이다. 치료는?",
+ "options": [
+  "ivermectin",
+  "thiabendazole",
+  "praziquantel",
+  "mebendazole",
+  "amphotericin B"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "[그림: 발과 발목 피부가 두껍고 사마귀 모양으로 변한 모습을 촬영한 사진.]",
+  "[그림: 오른발의 앞쪽과 발등이 부어 있고 피부가 두껍고 거칠어진 모습]"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h8e159708",
+ "images": [
+  "exam/images/2025-training-1/p0039-1.webp",
+  "exam/images/2025-training-1/p0039-2.webp"
+ ],
+ "stem_clean": "50세 여자가 발 피부병변에 있다며 왔다. 2년 전 인도네시아에서 온 이주노동자로 농장에서 일하고 있으며, 수 년 전부터 발과 다리가 붓고 피부가 사마귀 모양으로 두꺼워지기 시작해 점점 심해진다고 한다. 발 <사진 1,2>이다. 치료는?",
+ "options_clean": [
+  "ivermectin",
+  "thiabendazole",
+  "praziquantel",
+  "mebendazole",
+  "amphotericin B"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['12'] extra=['1']"
+}

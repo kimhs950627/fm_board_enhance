@@ -1,0 +1,24 @@
+{
+ "src_page": 47,
+ "qnum": "104",
+ "stem": "하지불안증후군 환자 약은? pramipaxole",
+ "options": [],
+ "answer": "pramipaxole",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-104",
+ "answer_raw": "pramipaxole",
+ "stem_clean": "하지불안증후군 환자 약은? pramipaxole",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "option_count"
+}

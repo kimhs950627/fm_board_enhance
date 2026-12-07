@@ -1,0 +1,23 @@
+{
+ "src_page": 20,
+ "qnum": null,
+ "stem": "결핵 노출환자 TST 실시, IGRA 절대 표준이라고 할 때 특이도?(2018,2017년도 동일)",
+ "options": [],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-h519fcfcd",
+ "stem_clean": "결핵 노출환자 TST 실시, IGRA 절대 표준이라고 할 때 특이도?(2018,2017년도 동일)",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['20182017', 'igra', 'tst'] extra=[]"
+}

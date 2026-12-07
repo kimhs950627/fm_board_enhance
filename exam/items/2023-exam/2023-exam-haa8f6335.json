@@ -1,0 +1,43 @@
+{
+ "src_page": 7,
+ "qnum": null,
+ "stem": "다음 중 적절한 당뇨약은?",
+ "options": [
+  "vildagliptin",
+  "metformin",
+  "-tazone",
+  "glimepiride",
+  "dapagliflozin"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "uncertain_answer"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-haa8f6335",
+ "answer_raw": "1? 5? 모르겠습니다",
+ "stem_raw": "다음 중 적절한 당뇨약은?",
+ "stem_clean": "다음 중 적절한 당뇨약은?",
+ "options_raw": [
+  "vildagliptin",
+  "metformin",
+  "-tazone",
+  "glimepiride",
+  "dapagliflozin"
+ ],
+ "options_clean": [
+  "vildagliptin",
+  "metformin",
+  "-tazone",
+  "glimepiride",
+  "dapagliflozin"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,42 @@
+{
+ "src_page": 56,
+ "qnum": "69",
+ "stem": "50대 남자 왼쪽 무릎 오금부위 통증과 부종 있다 기저질환 기억안나요ㅠ 위 사진과 유사한 CT venography? 사진 첨부되었고 진절하게 왼쪽 혈전 부위 화살표 표시되어 있음 Wbc 10500(neutrophil 50%) Lipid profile 정상수치를 제시함 D-dimer 640(정상치 제시) 치료는?",
+ "options": [
+  "아스피린",
+  "헤파린",
+  "아픽사반",
+  "실로스타졸",
+  "기억 안남ㅠㅠ"
+ ],
+ "answer": "아픽사반",
+ "answer_source": "원문(보기 내 '(답)' 표시)",
+ "explanation": "DVT인데 순간적으로 헷갈려서 아픽사반으로.. ㅜㅜ답 헤파린이죠??ㅎㅎ",
+ "explanation_source": "원문",
+ "images_hint": [
+  "복부 CT 영상 두 장. 왼쪽은 간 우엽에 저음영 병변이 있고, 오른쪽은 간 좌엽에 저음영 병변이 있음",
+  "위 사진과 유사한 CT venography? 사진 첨부되었고 진절하게 왼쪽 혈전 부위 화살표 표시되어 있음"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-69",
+ "answer_raw": "아픽사반",
+ "stem_clean": "50대 남자 왼쪽 무릎 오금부위 통증과 부종 있다 기저질환 기억안나요ㅠ 위 사진과 유사한 CT venography? 사진 첨부되었고 진절하게 왼쪽 혈전 부위 화살표 표시되어 있음 Wbc 10500(neutrophil 50%) Lipid profile 정상수치를 제시함 D-dimer 640(정상치 제시) 치료는?",
+ "options_clean": [
+  "아스피린",
+  "헤파린",
+  "아픽사반",
+  "실로스타졸",
+  "기억 안남ㅠㅠ"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['d-dimer', 'profile'] extra=[]",
+ "images": [
+  "exam/images/2021-exam/p0056-page.webp"
+ ]
+}

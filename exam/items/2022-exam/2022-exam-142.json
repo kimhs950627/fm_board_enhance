@@ -1,0 +1,24 @@
+{
+ "src_page": 6,
+ "qnum": "142",
+ "stem": "흉막 차는 사람 Fluid pH 6점대였고 glucose 10인 문제",
+ "options": [],
+ "answer": "Tube thoracostomy",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-142",
+ "answer_raw": "Tube thoracostomy",
+ "stem_clean": "흉막 차는 사람 Fluid pH 6점대였고 glucose 10인 문제",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['fluid', 'glucose'] extra=[]"
+}

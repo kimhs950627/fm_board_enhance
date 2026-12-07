@@ -1,0 +1,34 @@
+{
+ "src_page": 102,
+ "qnum": "89",
+ "stem": "65세 여자가 의식이 없다며 가족들에 의해 응급실로 실려왔다. 오늘 점심 식후 낮잠을 자는 줄 알았는데 깨워도 일어나지 않았다고 한다. 당뇨병으로 진단받고 5년 전부터 metformin, sulfonylurea, thiazolidinedione 을 복용하고 있다. 혈압 105/65 mmHg, 맥박 84회/분, 호흡 18회/분, 체온 36.5도 이다. 혈액검사 결과는 다음과 같다. 응급실에서 포도당 주입 후 의식이 돌아왔다. 조치는?\n혈액: 백혈구 9,500/mm3, 혈색소 10.2 g/dL, 혈소판 220,000/mm3,\n포도당 30 mg/dL, C-반응단백질 4.4 ng/mL (참고치 0.8~3.5),\n당화혈색소 6.5%, 인슐린 84 uU/mL (참고치, 2~20)\n혈액요소질소/크레아티닌 32/1.2 mg/dL, Na/K/Cl 139/4.2/100 meq/L\n소변: 포도당 (2+), 단백질 (1+), 케톤 (-)",
+ "options": [
+  "albumin 투여",
+  "insulin 추가",
+  "sulfonylurea 중단",
+  "somatostatin analogue 추가",
+  "ARB 추가"
+ ],
+ "answer": "3",
+ "answer_source": "정답",
+ "explanation": "[내분비내과]\n*당뇨병 환자의 저혈당 : 인슐린 너무 많거나, 외부 포도당 감소, 인슐린-비의존성 포도당 사용 (운동) 증가, 인슐린 감수성 증가, 내인성 포도당 생성 감소, 인슐린 제거율 감소 (신부전) - 당뇨병성 신증 m/i\n- DM med : 1. Insulin secretagogue : s/e 저혈당, 체중증가\n1) Sulfonylurea (Glimepiride)\n2) Non-SU : Meglitinide (Repaglinide) - 빠른 작용, 식후 혈당 조절에 효과적\n=> 저혈당 이후 현재 회복된 상태, 저혈당 유발할 수 있는 약제인 sulfonylurea 를 중단",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-89",
+ "answer_raw": "3",
+ "stem_clean": "65세 여자가 의식이 없다며 가족들에 의해 응급실로 실려왔다. 오늘 점심 식후 낮잠을 자는 줄 알았는데 깨워도 일어나지 않았다고 한다. 당뇨병으로 진단받고 5년 전부터 metformin, sulfonylurea, thiazolidinedione 을 복용하고 있다. 혈압 105/65 mmHg, 맥박 84회/분, 호흡 18회/분, 체온 36.5도 이다. 혈액검사 결과는 다음과 같다. 응급실에서 포도당 주입 후 의식이 돌아왔다. 조치는?\n혈액: 백혈구 9,500/mm3, 혈색소 10.2 g/dL, 혈소판 220,000/mm3,\n포도당 30 mg/dL, C-반응단백질 4.4 ng/mL (참고치 0.8~3.5),\n당화혈색소 6.5%, 인슐린 84 uU/mL (참고치, 2~20)\n혈액요소질소/크레아티닌 32/1.2 mg/dL, Na/K/Cl 139/4.2/100 meq/L\n소변: 포도당 (2+), 단백질 (1+), 케톤 (-)",
+ "options_clean": [
+  "albumin 투여",
+  "insulin 추가",
+  "sulfonylurea 중단",
+  "somatostatin analogue 추가",
+  "ARB 추가"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.8', '1', '1.2', '10.2', '100'] extra=[]"
+}

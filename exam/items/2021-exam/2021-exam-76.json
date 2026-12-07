@@ -1,0 +1,40 @@
+{
+ "src_page": 32,
+ "qnum": "76",
+ "stem": "중년 남성 호흡곤란으로 내원. 빠른 걸음으로 걷거나 약간 경사진 길 걸을 때 호흡곤란 발생. 1년전에도 이 같은 증상으로 입원한 적 있음.",
+ "options": [
+  "salbutamol",
+  "ipratropium",
+  "Indacaterol",
+  "tiotropium",
+  "Indacaterol + tiotropium"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-76",
+ "stem_raw": "중년 남성 호흡곤란으로 내원. 빠른 걸음으로 걷거나 약간 경사진 길 걸을 때 호흡곤란 발생. 1년전에도 이 같은 증상으로 입원한 적 있음.",
+ "stem_clean": "중년 남성이 호흡곤란으로 내원하였다. 빠른 걸음으로 걷거나 약간 경사진 길을 걸을 때 호흡곤란이 발생한다. 1년 전에도 같은 증상으로 입원한 적이 있다.",
+ "options_raw": [
+  "salbutamol",
+  "ipratropium",
+  "Indacaterol",
+  "tiotropium",
+  "Indacaterol + tiotropium"
+ ],
+ "options_clean": [
+  "salbutamol",
+  "ipratropium",
+  "indacaterol",
+  "tiotropium",
+  "indacaterol + tiotropium"
+ ],
+ "rewrite": "ok"
+}

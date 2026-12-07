@@ -1,0 +1,25 @@
+{
+ "src_page": 48,
+ "qnum": null,
+ "stem": "#무용수. 경골 피질골 비후 소견. (족보) - 피로골절",
+ "options": [],
+ "answer": "피로골절",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-hc96dff7b",
+ "answer_raw": "피로골절",
+ "stem_raw": "#무용수. 경골 피질골 비후 소견. (족보) - 피로골절",
+ "stem_clean": "무용수에서 경골 피질골 비후 소견이 보인다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

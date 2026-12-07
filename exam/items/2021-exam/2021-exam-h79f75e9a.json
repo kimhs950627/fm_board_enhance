@@ -1,0 +1,35 @@
+{
+ "src_page": 52,
+ "qnum": null,
+ "stem": "20세 남성이 3일전부터 마른기침이 나와 내원하였다. 이후 근육통 두통 오한 환가래가 동반 되었다. 신체검사상 양폐하엽의 수포음이 들렸고 흉부x ray에서 양폐하엽의 침윤이 보였다. 치료는? v/s : 혈압 135/80 RR 18 HR 80 BT 38.5",
+ "options": [
+  "amoxicillin",
+  "azithromycin",
+  "ceftriaxone",
+  "oxofloxacin",
+  "ciprofloxacin"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_answer"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h79f75e9a",
+ "stem_clean": "20세 남성이 3일전부터 마른기침이 나와 내원하였다. 이후 근육통 두통 오한 환가래가 동반 되었다. 신체검사상 양폐하엽의 수포음이 들렸고 흉부x ray에서 양폐하엽의 침윤이 보였다. 치료는? v/s : 혈압 135/80 RR 18 HR 80 BT 38.5",
+ "options_clean": [
+  "amoxicillin",
+  "azithromycin",
+  "ceftriaxone",
+  "oxofloxacin",
+  "ciprofloxacin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['oxofloxacin'] extra=['mmhg', 'ofloxacin']"
+}

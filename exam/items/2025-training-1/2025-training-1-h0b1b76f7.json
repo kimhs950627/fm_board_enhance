@@ -1,0 +1,46 @@
+{
+ "src_page": 50,
+ "qnum": null,
+ "stem": "65세 남자가 2주 전부터 가래에 피가 묻어 나온다며 왔다. 40 갑·년 흡연자이다. 10년 전부터 고혈압으로 약제 복용 중이다. 혈압 136/80 mmHg, 맥박 86회/분, 호흡 16회/분, 체온 36.7°C이다. 가슴 컴퓨터단층촬영 <사진>이다. 확진 검사는?",
+ "options": [
+  "bronchoscopy",
+  "pleural biopsy",
+  "pulmonary function test",
+  "endobronchial lavage",
+  "percutaneous needle aspiration biopsy"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "흉부 컴퓨터단층촬영 축상면 두 장"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h0b1b76f7",
+ "images": [
+  "exam/images/2025-training-1/p0050-1.webp",
+  "exam/images/2025-training-1/p0050-2.webp"
+ ],
+ "stem_raw": "65세 남자가 2주 전부터 가래에 피가 묻어 나온다며 왔다. 40 갑·년 흡연자이다. 10년 전부터 고혈압으로 약제 복용 중이다. 혈압 136/80 mmHg, 맥박 86회/분, 호흡 16회/분, 체온 36.7°C이다. 가슴 컴퓨터단층촬영 <사진>이다. 확진 검사는?",
+ "stem_clean": "65세 남자가 2주 전부터 가래에 피가 묻어 나온다며 내원하였다. 40갑·년 흡연자이다. 10년 전부터 고혈압으로 약제를 복용 중이다. 혈압 136/80 mmHg, 맥박 86회/분, 호흡 16회/분, 체온 36.7°C이다. 가슴 컴퓨터단층촬영은 <사진>과 같다. 확진 검사는?",
+ "options_raw": [
+  "bronchoscopy",
+  "pleural biopsy",
+  "pulmonary function test",
+  "endobronchial lavage",
+  "percutaneous needle aspiration biopsy"
+ ],
+ "options_clean": [
+  "bronchoscopy",
+  "pleural biopsy",
+  "pulmonary function test",
+  "endobronchial lavage",
+  "percutaneous needle aspiration biopsy"
+ ],
+ "rewrite": "ok"
+}

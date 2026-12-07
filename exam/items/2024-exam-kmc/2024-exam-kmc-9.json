@@ -1,0 +1,34 @@
+{
+ "src_page": 10,
+ "qnum": "9",
+ "stem": "67세 여자 당뇨 않고 있고 약먹으면서 관리중, HbA1c 9.x, albuminuria(200mg/d) 있는데 발쪽에 저린한 통증 발생함. 치료는?",
+ "options": [
+  "tramadol",
+  "naproxen",
+  "fluoxetine",
+  "pregabalin",
+  "??"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC :\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n A1C 9.x 당뇨조절 잘 안되고 있네요, 알부민뇨도 있으니 당뇨병성 신장질환도 있다고 볼 수 있겠습니다.\n따라서 통증조절+신기능고려를 해야겠습니다.\n해당 보기중에서는 1차치료제인 GBP를 고르는게 맞겠습니다.\n\n4] 오답선지 해설 By KMC :\n1. 트라마돌 = 중등도이상에서 사용가능하고 신기능에서도 안전하지만 신경병성통증의 1차치료제가 아님\n2. nsaids = 신기능악화유발가능 금기\n3. SSRI = 1차약제아님\n4. GBP : 특히 당뇨병성 신경병증통증치료의 1차약제조, 신기능악화동반되어도 용량조절하여 사용가능합니다.\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-9",
+ "answer_raw": "4",
+ "stem_clean": "67세 여자 당뇨 않고 있고 약먹으면서 관리중, HbA1c 9.x, albuminuria(200mg/d) 있는데 발쪽에 저린한 통증 발생함. 치료는?",
+ "options_clean": [
+  "tramadol",
+  "naproxen",
+  "fluoxetine",
+  "pregabalin",
+  "??"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['albuminuria'] extra=[]"
+}

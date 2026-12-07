@@ -1,0 +1,25 @@
+{
+ "src_page": 1,
+ "qnum": "14",
+ "stem": "임신 초반에 풍진 얘기",
+ "options": [],
+ "answer": "임신유지 & 산전검사",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-14",
+ "answer_raw": "임신유지 & 산전검사",
+ "stem_raw": "임신 초반에 풍진 얘기",
+ "stem_clean": "임신 초기에 풍진에 대해 설명하시오.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

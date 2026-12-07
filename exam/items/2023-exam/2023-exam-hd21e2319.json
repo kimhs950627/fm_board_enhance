@@ -1,0 +1,25 @@
+{
+ "src_page": 42,
+ "qnum": null,
+ "stem": "운동을 하다보면 종아리가 아프다. 쉬면 호전된다",
+ "options": [],
+ "answer": "말초동맥질환",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-hd21e2319",
+ "answer_raw": "말초동맥질환",
+ "stem_raw": "운동을 하다보면 종아리가 아프다. 쉬면 호전된다",
+ "stem_clean": "운동을 하다 보면 종아리가 아프다. 쉬면 호전된다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

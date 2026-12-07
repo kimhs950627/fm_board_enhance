@@ -1,0 +1,44 @@
+{
+ "src_page": 109,
+ "qnum": "87",
+ "stem": "55세 여자가 어제부터 갑자기 왼쪽 귀가 들리지 않아서 왔다. 귀가 먹먹하면서 귀뚜라미 소리가 들린다고 한다. 예전에 다친 적은 없고, 청력 검사에서 감각신경성 난청 소견을 보였으나, 이경 소견과 신경학적 검사는 정상이다. 치료는?",
+ "options": [
+  "Aspirin",
+  "Ibuprofen",
+  "Furosemide",
+  "Prednisone",
+  "Ceftriaxone"
+ ],
+ "answer": "4",
+ "answer_source": "해설",
+ "explanation": "[이비인후과]\n돌발성 난청: 수시간 또는 2-3일 이내 급격히 발생하는 감각신경성 난청.\n순음 청력검사에서 3개 이상의 연속된 주파수에서 30dB 이상의 감각신경성 손실이 3일 이내 발생\n증상: 이명, 이충만감, 현기증 - 돌발성 난청에서도 이명 동반되기도 함 - 대인성, 대부분 원인 모름\n치료: 안정, 스테로이드, 혈관확장제; 빠른 시일 내 대부분 청력 회복되나, 난청/현기증 있으면 예후 나쁨\n답: 4) Prednisone\n\ncf. 메니에르병 (Meniere's disease) : 내림프액의 순환과 흡수 장애, 감각신경성 난청, 이명, 현기증, 이충만감, 30분~3시간- 일차적인 어지럼을 줄이는 치료, 그 밖에 diazepam, dimenhydrinate (항히스타민제)",
+ "explanation_source": "이비인후과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-87",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2020-training/p0109-1.webp"
+ ],
+ "stem_raw": "55세 여자가 어제부터 갑자기 왼쪽 귀가 들리지 않아서 왔다. 귀가 먹먹하면서 귀뚜라미 소리가 들린다고 한다. 예전에 다친 적은 없고, 청력 검사에서 감각신경성 난청 소견을 보였으나, 이경 소견과 신경학적 검사는 정상이다. 치료는?",
+ "stem_clean": "55세 여자가 어제부터 갑자기 왼쪽 귀가 들리지 않아서 왔다. 귀가 먹먹하면서 귀뚜라미 소리가 들린다고 한다. 예전에 다친 적은 없고, 청력 검사에서 감각신경성 난청 소견을 보였으나 이경 소견과 신경학적 검사는 정상이다. 치료는?",
+ "options_raw": [
+  "Aspirin",
+  "Ibuprofen",
+  "Furosemide",
+  "Prednisone",
+  "Ceftriaxone"
+ ],
+ "options_clean": [
+  "Aspirin",
+  "Ibuprofen",
+  "Furosemide",
+  "Prednisone",
+  "Ceftriaxone"
+ ],
+ "rewrite": "ok"
+}

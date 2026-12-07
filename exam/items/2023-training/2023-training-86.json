@@ -1,0 +1,41 @@
+{
+ "src_page": 76,
+ "qnum": "86",
+ "stem": "52세 남자가 어지럽고 숨이 답답하며 가슴이 두근거린다고 왔다. 최근 6개월 전부터 한 달에 한두 번 응급실에 왔으나 매번 시행한 검사는 모두 정상이었으며, 계속 이런 증상이 생기는 것을 걱정하였다. 천식으로 치료 중이며, 8개월 전 낙상으로 의식소실과 두개골 골절, 뇌출혈이 발생하여 수술을 받고 스트레스가 많았다고 한다. 직장에서 근무 중 과거 낙상 당시 상황이 반복적으로 떠오르고 비슷한 증상이 재발되는 경우가 많아 재발 방지 치료를 원한다. 치료제는?",
+ "options": [
+  "beta blocker",
+  "benzodiazepine",
+  "acetylcholine esterase inhibitor",
+  "serotonin-dopamine antagonist",
+  "selective serotonin reuptake inhibitor"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "외상성 사건이후 증상이 유발되고 이로인해 큰 스트레스를 받고있다는 점에서 전형적인 PTSD라고 볼 수 있겠습니다. PTSD는 사건이후 6개월이상일때 진단할수 있으며 6개월 미만인경우 급성스트레스 장애로 볼수있습니다. 치료는 SSRI\n[오답선지 해설] ㉮ beta blocker: 베타 차단제는 주로 심혈관계 질환, 특히 고혈압과 협심증, 빈맥 등의 치료에 사용됩니다. 불안이나 긴장으로 인한 신체 증상을 완화하는 데 도움이 될 수 있으나, PTSD 치료의 일차 약물은 아닙니다. ㉯ benzodiazepine: 벤조디아제핀은 불안 완화에 효과적이지만, PTSD 환자에게는 장기간 사용 시 의존성 문제가 발생할 수 있어 일반적으로 1차 선택 약물로 사용하지 않습니다. ㉰ acetylcholine esterase inhibitor: 주로 알츠하이머와 같은 치매 치료에 사용되는 약물로, PTSD 치료의 일차 약물은 아닙니다. ㉱ serotonin-dopamine antagonist: 이 PTSD 증상이 매우 심하고 항우울제에 반응하지 않는 경우 보조적으로 사용할 수 있습니다. PTSD 치료의 일차 약물은 아닙니다.\n[참고] BB는 천식으로 불가능. PTSD의 약물치료 ① SSRI (가장 효과적): 24세 미만에서는 자살시도 증가 (사용시 유의) ② 기타 항우울제: TCA, SNRI, MAO inhibitor 등 ③ Buspirone, 항경련제, 비정형 항정신병약물",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-86",
+ "answer_raw": "5",
+ "stem_raw": "52세 남자가 어지럽고 숨이 답답하며 가슴이 두근거린다고 왔다. 최근 6개월 전부터 한 달에 한두 번 응급실에 왔으나 매번 시행한 검사는 모두 정상이었으며, 계속 이런 증상이 생기는 것을 걱정하였다. 천식으로 치료 중이며, 8개월 전 낙상으로 의식소실과 두개골 골절, 뇌출혈이 발생하여 수술을 받고 스트레스가 많았다고 한다. 직장에서 근무 중 과거 낙상 당시 상황이 반복적으로 떠오르고 비슷한 증상이 재발되는 경우가 많아 재발 방지 치료를 원한다. 치료제는?",
+ "stem_clean": "52세 남자가 어지럽고 숨이 답답하며 가슴이 두근거린다고 왔다. 최근 6개월 전부터 한 달에 한두 번 응급실에 왔으나 매번 시행한 검사는 모두 정상이었으며, 계속 이런 증상이 생기는 것을 걱정하였다. 천식으로 치료 중이며, 8개월 전 낙상으로 의식소실과 두개골 골절, 뇌출혈이 발생하여 수술을 받고 스트레스가 많았다고 한다. 직장에서 근무 중 과거 낙상 당시 상황이 반복적으로 떠오르고 비슷한 증상이 재발되는 경우가 많아 재발 방지 치료를 원한다. 치료제는?",
+ "options_raw": [
+  "beta blocker",
+  "benzodiazepine",
+  "acetylcholine esterase inhibitor",
+  "serotonin-dopamine antagonist",
+  "selective serotonin reuptake inhibitor"
+ ],
+ "options_clean": [
+  "beta blocker",
+  "benzodiazepine",
+  "acetylcholine esterase inhibitor",
+  "serotonin-dopamine antagonist",
+  "selective serotonin reuptake inhibitor"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,44 @@
+{
+ "src_page": 41,
+ "qnum": "34",
+ "stem": "57세 남자가 왼쪽 측두부에 박동성 두통으로 왔다. 통증은 왼쪽에만 국한되었으며 종일 지속되었다. 한 달 전부터 갑자기 생겼고, 주로 밤에 아파서 잠을 잘 수가 없었다. 최근 왼쪽 시력도 떨어지고, 3kg 체중 감소가 있으며, 발열과 함께 근육통이 발생하였다. 음식을 씹을 때 왼쪽 턱에 통증이 심해 먹기가 힘들었다. 치료제는?",
+ "options": [
+  "ibuprofen",
+  "gabapentin",
+  "amitriptyline",
+  "prednisolone",
+  "acetaminophen"
+ ],
+ "answer": "4",
+ "answer_source": "답 변경(2023/01/29)",
+ "explanation": "[신경과]\n★ 두통 감별진단 : 원발성 (편두통, 긴장성 두통, 삼차 신경통, 군발두통), 이차성 (SAH, 뇌내출혈 / 뇌수막염 / 뇌종양)\n편두통 : 전조증상 (시각), 박동성, 반나절 이상 - NSAIDs, triptan\n긴장성 두통 : 양측성, 조이는 둔한, 저녁에 심함, 빼근 - NSAIDs\n삼차 신경통 : 강한 전기가 찌르는 듯한, 한쪽 - 항뇌전증제 (carbamazepine)\n군발두통 : 대부분 남성, 눈물, 콧물, 안구통증 동반 - 항뇌전증제 (carbamazepine)\n측두 동맥염 Temporal arteritis (거대세포동맥염 giant cell arteritis)\n- sx. : 박동성 두통, 발열, 근육통, 왼쪽 턱 통증 '턱 파행'\n- tx. : steroid (prednisolone) - 조직검사 나오기 전에라도 약 투여\n=> 이전 군발 두통으로 땀 했던 것으로, 측두 동맥염으로 변경합니다.",
+ "explanation_source": "신경과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-34",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2021-training/p0041-1.webp"
+ ],
+ "stem_raw": "57세 남자가 왼쪽 측두부에 박동성 두통으로 왔다. 통증은 왼쪽에만 국한되었으며 종일 지속되었다. 한 달 전부터 갑자기 생겼고, 주로 밤에 아파서 잠을 잘 수가 없었다. 최근 왼쪽 시력도 떨어지고, 3kg 체중 감소가 있으며, 발열과 함께 근육통이 발생하였다. 음식을 씹을 때 왼쪽 턱에 통증이 심해 먹기가 힘들었다. 치료제는?",
+ "stem_clean": "57세 남자가 왼쪽 측두부에 박동성 두통으로 왔다. 통증은 왼쪽에만 국한되었으며 종일 지속되었다. 한 달 전부터 갑자기 생겼고, 주로 밤에 아파서 잠을 잘 수가 없었다. 최근 왼쪽 시력도 떨어지고, 3kg 체중 감소가 있으며, 발열과 함께 근육통이 발생하였다. 음식을 씹을 때 왼쪽 턱에 통증이 심해 먹기가 힘들었다. 치료제는?",
+ "options_raw": [
+  "ibuprofen",
+  "gabapentin",
+  "amitriptyline",
+  "prednisolone",
+  "acetaminophen"
+ ],
+ "options_clean": [
+  "ibuprofen",
+  "gabapentin",
+  "amitriptyline",
+  "prednisolone",
+  "acetaminophen"
+ ],
+ "rewrite": "ok"
+}

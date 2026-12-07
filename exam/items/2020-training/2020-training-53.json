@@ -1,0 +1,70 @@
+{
+ "src_page": 64,
+ "qnum": "53",
+ "stem": "50세 여자가 어지럽고 힘이 없다고 왔다. 혈액 검사 결과는 다음과 같다. 한 가지를 고르시오.\nRBC 2,510,000/mm3, Hb 7.5 g/dL, Hct 24%, MCV 120 fL, MCH 31 pg, MCHC 33%\nWBC 7,600/mm3 (neutrophil 62%, eosinophil 5%, basophil 1%, monocyte 10%, lymphocyte 22%)\nplatelet 127,000/mm3, reticulocyte 0.6%, ferritin 100 ng/L",
+ "options": [
+  "거대적아구성빈혈",
+  "골수이형성증후군",
+  "급성골수구성백혈병",
+  "급성림프구성백혈병",
+  "급성출혈성빈혈",
+  "불응성빈혈",
+  "유전성구상적혈구증",
+  "자가면역성용혈성빈혈",
+  "재생불량성빈혈",
+  "적아구증",
+  "지중해빈혈",
+  "철결핍빈혈",
+  "철적모구성빈혈"
+ ],
+ "answer": "1",
+ "answer_source": "해설",
+ "explanation": "[혈액내과]\nHb 7.5 -> anemia ; MCV 120 -> Macrocytic\n거대적혈모구 빈혈 (Megaloblastic anemia) : folic acid (vit.B9), cobalamin (vit.B12) 부족\nfolic acid def. (섭취부족, 신앙척, 신경학적 증상), cobalamin def. (채식주의자, 위절제술, 신경학적 증상)\n임상 양상: 설염 glossitis, sore tongue ; PBS - Hypersegmented neutrophil\n치료 : cobalamin 먼저 투여, folate\n답: 1) 거대적아구성빈혈",
+ "explanation_source": "혈액내과",
+ "images_hint": [],
+ "flags": [
+  "options_unusual"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-53",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2020-training/p0064-1.webp"
+ ],
+ "stem_raw": "50세 여자가 어지럽고 힘이 없다고 왔다. 혈액 검사 결과는 다음과 같다. 한 가지를 고르시오.\nRBC 2,510,000/mm3, Hb 7.5 g/dL, Hct 24%, MCV 120 fL, MCH 31 pg, MCHC 33%\nWBC 7,600/mm3 (neutrophil 62%, eosinophil 5%, basophil 1%, monocyte 10%, lymphocyte 22%)\nplatelet 127,000/mm3, reticulocyte 0.6%, ferritin 100 ng/L",
+ "stem_clean": "50세 여자가 어지럽고 힘이 없다고 왔다. 혈액 검사 결과는 다음과 같다. 한 가지를 고르시오.\nRBC 2,510,000/mm3, Hb 7.5 g/dL, Hct 24%, MCV 120 fL, MCH 31 pg, MCHC 33%\nWBC 7,600/mm3 (neutrophil 62%, eosinophil 5%, basophil 1%, monocyte 10%, lymphocyte 22%)\nplatelet 127,000/mm3, reticulocyte 0.6%, ferritin 100 ng/L",
+ "options_raw": [
+  "거대적아구성빈혈",
+  "골수이형성증후군",
+  "급성골수구성백혈병",
+  "급성림프구성백혈병",
+  "급성출혈성빈혈",
+  "불응성빈혈",
+  "유전성구상적혈구증",
+  "자가면역성용혈성빈혈",
+  "재생불량성빈혈",
+  "적아구증",
+  "지중해빈혈",
+  "철결핍빈혈",
+  "철적모구성빈혈"
+ ],
+ "options_clean": [
+  "거대적아구성빈혈",
+  "골수이형성증후군",
+  "급성골수구성백혈병",
+  "급성림프구성백혈병",
+  "급성출혈성빈혈",
+  "불응성빈혈",
+  "유전성구상적혈구증",
+  "자가면역성용혈성빈혈",
+  "재생불량성빈혈",
+  "적아구증",
+  "지중해빈혈",
+  "철결핍빈혈",
+  "철적모구성빈혈"
+ ],
+ "rewrite": "ok"
+}

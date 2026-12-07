@@ -1,0 +1,48 @@
+{
+ "src_page": 6,
+ "qnum": null,
+ "stem": "49세 남자가 2개월 전부터 소화불량이 있어 왔다. 식사 직후 설사를 하며, 식사할 때 음식이 기어 올라오는 느낌이 들면서 식사량이 1/3로 줄었다. 30갑·년 흡연자이며, 매일 소주 2병씩 마신다. 혈압 126/72 mmHg, 맥박 94회/분, 호흡 14회/분, 체온 36.5°C이다. 혈액검사 결과는 다음과 같다. 복부 초음파 <사진 1>과 식도위내시경 <사진 2>이다. 치료제는? AST/ALT/GGT 42/30/380 U/L, total/direct bilirubin 0.44/0.13 mg/dL, total protein/albumin 8.1/4.6 g/dL, T-C/TG/HDL-C/LDL-C 155/232/66/55 mg/dL",
+ "options": [
+  "bisacodyl",
+  "propranolol",
+  "cyproheptadine",
+  "esomeprazole",
+  "UDCA"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "간과 담낭 부위를 촬영한 복부 초음파 영상",
+  "내시경으로 본 위 점막의 궤양 또는 병변 부위"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h73506f56",
+ "images": [
+  "exam/images/2025-training-1/p0006-1.webp"
+ ],
+ "stem_raw": "49세 남자가 2개월 전부터 소화불량이 있어 왔다. 식사 직후 설사를 하며, 식사할 때 음식이 기어 올라오는 느낌이 들면서 식사량이 1/3로 줄었다. 30갑·년 흡연자이며, 매일 소주 2병씩 마신다. 혈압 126/72 mmHg, 맥박 94회/분, 호흡 14회/분, 체온 36.5°C이다. 혈액검사 결과는 다음과 같다. 복부 초음파 <사진 1>과 식도위내시경 <사진 2>이다. 치료제는? AST/ALT/GGT 42/30/380 U/L, total/direct bilirubin 0.44/0.13 mg/dL, total protein/albumin 8.1/4.6 g/dL, T-C/TG/HDL-C/LDL-C 155/232/66/55 mg/dL",
+ "stem_clean": "49세 남자가 2개월 전부터 소화불량이 있어 왔다. 식사 직후 설사를 하며, 식사할 때 음식이 기어 올라오는 느낌이 들면서 식사량이 1/3로 줄었다. 30갑·년 흡연자이며, 매일 소주 2병씩 마신다. 혈압 126/72 mmHg, 맥박 94회/분, 호흡 14회/분, 체온 36.5°C이다. 혈액검사 결과는 다음과 같다. 복부 초음파 <사진 1>과 식도위내시경 <사진 2>이다. 치료제는? AST/ALT/GGT 42/30/380 U/L, total/direct bilirubin 0.44/0.13 mg/dL, total protein/albumin 8.1/4.6 g/dL, T-C/TG/HDL-C/LDL-C 155/232/66/55 mg/dL",
+ "options_raw": [
+  "bisacodyl",
+  "propranolol",
+  "cyproheptadine",
+  "esomeprazole",
+  "UDCA"
+ ],
+ "options_clean": [
+  "bisacodyl",
+  "propranolol",
+  "cyproheptadine",
+  "esomeprazole",
+  "UDCA"
+ ],
+ "rewrite": "ok"
+}

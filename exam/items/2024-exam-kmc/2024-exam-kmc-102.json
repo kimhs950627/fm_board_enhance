@@ -1,0 +1,41 @@
+{
+ "src_page": 103,
+ "qnum": "102",
+ "stem": "52세 여성이 1년 전 유방암 수술 후 보조요법으로 타목시펜을 복용 중이다. 최근 안면홍조와 발한, 불면 등의 갱년기 증상이 심해져 내원하였다. 다음 중 이 환자의 폐경기 증상을 호전시키면서 타목시펜 효과를 저해하지 않을 가능성이 가장 높은 약물은 무엇인가?",
+ "options": [
+  "Tibolone",
+  "Buspirone",
+  "Fluoxetine",
+  "Venlafaxine",
+  "Conjugated Estrogen"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n유방암 치료후 타목시펜 복용중인환자에게서 갱년기증상(안면홍조, 발한, 불면등)이 있어서내원하였습니다. 타목시펜은 SERM(선택적에스트로겐수용체조절제)이므로 폐경기 여성에서 사용하는 HRT요법은 사용할수 없으며, 일부 SSRI(Fluoxetin)은 타목시펜 대사에 영향을 주어 사용할수 없습니다. 따라서 SNRI인 Venlafaxine을 골라야겠습니다.\n\n오답선지 해설 By KMC :\n1. Tibolone : 합성스테로이드, 유방암금기\n2. Buspirone : 항불안제, 갱년기증상완화는 없습니다.\n3. Fluoxetine : SSRI...라서 타목시펜 대사중에 CYP2D6억제 작용하므로 사용금기입니다.\n4. Venlafaxine : 폐경기 유방암환자에서 잘쓰는 SNRI입니다 그냥 외워야할듯합니다.\n5. Conjugated Estrogen : 마찬가지로 HRT는 사용할 수 없습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-102",
+ "answer_raw": "4",
+ "stem_raw": "52세 여성이 1년 전 유방암 수술 후 보조요법으로 타목시펜을 복용 중이다. 최근 안면홍조와 발한, 불면 등의 갱년기 증상이 심해져 내원하였다. 다음 중 이 환자의 폐경기 증상을 호전시키면서 타목시펜 효과를 저해하지 않을 가능성이 가장 높은 약물은 무엇인가?",
+ "stem_clean": "52세 여성이 1년 전 유방암 수술 후 보조요법으로 타목시펜을 복용 중이다. 최근 안면홍조와 발한, 불면 등의 갱년기 증상이 심해져 내원하였다. 다음 중 이 환자의 폐경기 증상을 호전시키면서 타목시펜 효과를 저해하지 않을 가능성이 가장 높은 약물은 무엇인가?",
+ "options_raw": [
+  "Tibolone",
+  "Buspirone",
+  "Fluoxetine",
+  "Venlafaxine",
+  "Conjugated Estrogen"
+ ],
+ "options_clean": [
+  "Tibolone",
+  "Buspirone",
+  "Fluoxetine",
+  "Venlafaxine",
+  "Conjugated Estrogen"
+ ],
+ "rewrite": "ok"
+}

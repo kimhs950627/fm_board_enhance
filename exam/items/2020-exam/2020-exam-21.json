@@ -1,0 +1,31 @@
+{
+ "src_page": 2,
+ "qnum": "21",
+ "stem": "45세 여자 3개월동안 미열, 기침, 체중감소로 내원. X-RAY와 CT소견 보여줌",
+ "options": [],
+ "answer": "Miliary TB",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "X-RAY와 CT소견"
+ ],
+ "flags": [
+  "answer_in_text",
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-21",
+ "answer_raw": "Miliary TB",
+ "stem_raw": "45세 여자 3개월동안 미열, 기침, 체중감소로 내원. X-RAY와 CT소견 보여줌",
+ "stem_clean": "45세 여자가 3개월 동안 미열, 기침, 체중감소로 내원하였다. X-RAY와 CT 소견을 보여주었다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2020-exam/p0002-page.webp"
+ ]
+}

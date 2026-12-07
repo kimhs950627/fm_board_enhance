@@ -1,0 +1,43 @@
+{
+ "src_page": 9,
+ "qnum": null,
+ "stem": "상환 6시간전부터 상지보다 하지가 더욱 심한 마비증상으로 내원함. BP 190/110으로 할 수 있는 조치는?",
+ "options": [
+  "tPA",
+  "Aspirin",
+  "Heparin",
+  "Aspirin + Clopidogrel",
+  "Warfarin"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "no_qnum",
+  "no_answer"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h6b0b54e0",
+ "stem_raw": "상환 6시간전부터 상지보다 하지가 더욱 심한 마비증상으로 내원함. BP 190/110으로 할 수 있는 조치는?",
+ "stem_clean": "상환 6시간 전부터 상지보다 하지가 더 심한 마비 증상으로 내원하였다. 혈압이 190/110 mmHg일 때 할 수 있는 조치는?",
+ "options_raw": [
+  "tPA",
+  "Aspirin",
+  "Heparin",
+  "Aspirin + Clopidogrel",
+  "Warfarin"
+ ],
+ "options_clean": [
+  "tPA",
+  "Aspirin",
+  "Heparin",
+  "Aspirin + Clopidogrel",
+  "Warfarin"
+ ],
+ "rewrite": "ok"
+}

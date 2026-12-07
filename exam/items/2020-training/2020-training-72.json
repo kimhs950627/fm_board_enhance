@@ -1,0 +1,46 @@
+{
+ "src_page": 86,
+ "qnum": "72",
+ "stem": "64세 남자가 쉽게 피곤하고 다리가 붓고 숨이 차다가 왔다. 20년 전부터 고혈압과 이상지질혈증으로 치료받고 있다. 혈압 134/86 mmHg, 맥박수 분당 90회, 호흡수 분당 22회, 체온은 36.5도 이고 폐 청진에서 양쪽 기저부에서 수포음이 들린다. 치료제는?",
+ "options": [
+  "Losartan",
+  "Prozacin",
+  "Diltiazem",
+  "Verapamil",
+  "Pioglitazone"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "[순환기내과]\n★ 피로 감별진단: 정신과(일과성 피로, 우울증, 수면장애, 만성 피로증후군), 내분비(애디슨, 갑상선저하증), 종양, 호흡기(폐결핵), 순환기(빈혈, 울혈성 심장질환), 소화기(만성 간염)\n피곤, 하지부종, 호흡곤란, lung sound 수포음 -> 심부전\n심부전 (Heart failure) : ischemic heart disease, 감염, 부정맥 등 원인 다양 - 증상은 호흡곤란, 누운자세 호흡곤란 (orthopnea), 밤에 기침/호흡곤란 (paroxysmal dyspnea), 피로, 위약감 - 청진상 crepitant rales, cardiac edema (하지 나타나는 부종) - 검사는 EKG, CXR, BNP - 치료는 식이 Na 제한, 체액 저류 있으면 이뇨제, 없으면 ACEi, BB, Digitalis\n* Propranolol 은 심부전에서 사용하지 않음\n답: 1) Losartan???\nDiltiazem (CCB), Verapamil (CCB), Pioglitazone (DM)\ncf. 원래 문제에 Prozacin 이라고 써 있음... Prozacin 이라는 약은 없습니다 -_- Prozac (Fluoxetine)",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-72",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2020-training/p0086-1.webp"
+ ],
+ "stem_raw": "64세 남자가 쉽게 피곤하고 다리가 붓고 숨이 차다가 왔다. 20년 전부터 고혈압과 이상지질혈증으로 치료받고 있다. 혈압 134/86 mmHg, 맥박수 분당 90회, 호흡수 분당 22회, 체온은 36.5도 이고 폐 청진에서 양쪽 기저부에서 수포음이 들린다. 치료제는?",
+ "stem_clean": "64세 남자가 쉽게 피곤하고 다리가 붓고 숨이 차서 왔다. 20년 전부터 고혈압과 이상지질혈증으로 치료받고 있다. 혈압 134/86 mmHg, 맥박수 분당 90회, 호흡수 분당 22회, 체온 36.5도이고 폐 청진에서 양쪽 기저부에서 수포음이 들린다. 치료제는?",
+ "options_raw": [
+  "Losartan",
+  "Prozacin",
+  "Diltiazem",
+  "Verapamil",
+  "Pioglitazone"
+ ],
+ "options_clean": [
+  "Losartan",
+  "Prozacin",
+  "Diltiazem",
+  "Verapamil",
+  "Pioglitazone"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,41 @@
+{
+ "src_page": 66,
+ "qnum": "103",
+ "stem": "조현병 환자가 haloperidol을 복용하던 중 사경증과 함께 입술, 허의 강직과 관절통, 근육통이 발생하였다. 처치는?",
+ "options": [
+  "경과관찰",
+  "haloperidol 증량",
+  "benztropine 투여",
+  "ibuprofen 투여",
+  "electric shock therapy"
+ ],
+ "answer": "3",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-103",
+ "answer_raw": "3",
+ "stem_raw": "조현병 환자가 haloperidol을 복용하던 중 사경증과 함께 입술, 허의 강직과 관절통, 근육통이 발생하였다. 처치는?",
+ "stem_clean": "조현병 환자가 haloperidol을 복용하던 중 사경증과 함께 입술, 혀의 강직과 관절통, 근육통이 발생하였다. 처치는?",
+ "options_raw": [
+  "경과관찰",
+  "haloperidol 증량",
+  "benztropine 투여",
+  "ibuprofen 투여",
+  "electric shock therapy"
+ ],
+ "options_clean": [
+  "경과관찰",
+  "haloperidol 증량",
+  "benztropine 투여",
+  "ibuprofen 투여",
+  "electric shock therapy"
+ ],
+ "rewrite": "ok"
+}

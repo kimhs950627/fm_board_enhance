@@ -1,0 +1,39 @@
+{
+ "src_page": 142,
+ "qnum": "114",
+ "stem": "54세 여자가 어지럼증과 피로감이 있어 왔다. 얼굴이 약간 창백하지만, 황달은 없고\n간이나 비장의 종대 소견도 없다. 키는 158cm, 체중은 70kg 이며, 10년 전부터 고혈\n압과 당뇨병으로 약물치료 중이다. 혈액검사 결과는 아래와 같다. 진단은?\nWBC 4,200/mm3, Hb 9.4 g/dL, platelet 248,000/mm3\nMCV 80 fL (참고치 79-93.3), reticulocyte 0.8% (참고치 0.8~2.0%)\nferritin 180 ug/mL, iron 39 ug/dL (참고치 65-165), TIBC 240 ug/dL (참고치\n240-400)",
+ "options": [
+  "용혈 빈혈",
+  "철결핍 빈혈",
+  "재생불량 빈혈",
+  "만성질환에 의한 빈혈",
+  "거대적혈모구 빈혈"
+ ],
+ "answer": "4",
+ "answer_source": "해설",
+ "explanation": "[혈액내과]\n만성질환에서의 빈혈 (ACD) : IDA 와 감별 주의, 저장철 (ferritin) 충분 - CKD 에서는 보통 serum\niron, TIBC, ferritin 정상 - 기저질환 치료\n철결핍빈혈 (IDA) : 위장관 실혈 의심, 결막 창백, 운동시 호흡 곤란, 피로, 스푼형 손톱 (koilonychia)\nMicrocytic hypochromic anemia, MCV 낮음 - central pallor\nserum iron < 30, TIBC > 360, transferrin sat. < 10, ferritin < 15 cf. 만성질환에서의 빈혈 (ACD)\n는 TIBC 감소\n치료 : ferrous sulfate - 공복시에 흡수가 잘 되고, 제산제 쓰면 흡수 감소 - 6개월 가량 치료\n- 비타민은 철분이 몸에 잘 흡수되게 도와준다. 이때 비타민 C는 200mg 이상 복용해야 철분 흡수\n율이 높아진다",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-114",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2020-training/p0142-1.webp"
+ ],
+ "stem_clean": "54세 여자가 어지럼증과 피로감이 있어 왔다. 얼굴이 약간 창백하지만, 황달은 없고\n간이나 비장의 종대 소견도 없다. 키는 158cm, 체중은 70kg 이며, 10년 전부터 고혈\n압과 당뇨병으로 약물치료 중이다. 혈액검사 결과는 아래와 같다. 진단은?\nWBC 4,200/mm3, Hb 9.4 g/dL, platelet 248,000/mm3\nMCV 80 fL (참고치 79-93.3), reticulocyte 0.8% (참고치 0.8~2.0%)\nferritin 180 ug/mL, iron 39 ug/dL (참고치 65-165), TIBC 240 ug/dL (참고치\n240-400)",
+ "options_clean": [
+  "용혈 빈혈",
+  "철결핍 빈혈",
+  "재생불량 빈혈",
+  "만성질환에 의한 빈혈",
+  "거대적혈모구 빈혈"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.8', '165', '180', '2.0', '240'] extra=[]"
+}

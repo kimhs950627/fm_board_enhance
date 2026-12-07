@@ -1,0 +1,31 @@
+{
+ "src_page": 20,
+ "qnum": null,
+ "stem": "의사가 자율성을 침해하면서 좋은쪽으로 간섭하는것",
+ "options": [
+  "온정적 간섭주의"
+ ],
+ "answer": "1",
+ "answer_source": "원문(의견)",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h0027410e",
+ "answer_raw": "1",
+ "stem_raw": "의사가 자율성을 침해하면서 좋은쪽으로 간섭하는것",
+ "stem_clean": "의사가 환자의 자율성을 침해하면서 환자에게 이로운 방향으로 간섭하는 것은?",
+ "options_raw": [
+  "온정적 간섭주의"
+ ],
+ "options_clean": [
+  "온정적 간섭주의"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,41 @@
+{
+ "src_page": 136,
+ "qnum": "111",
+ "stem": "67세 여자가 건강검진에서 류마티스인자 양성이라는 이야기를 듣고 왔다. 10년 전부터 간헐적인 오른쪽 무릎 통증이 있었으나, 그 외에 특이 증상은 없었고, 기상 후에 5분 정도 온몸이 뻣뻣한 것 같다고 하였다. 류마티스인자 25 IU/mL, 적혈구침강속도는 정상이다. 조치는?",
+ "options": [
+  "경과관찰",
+  "관절액 검사",
+  "항 CCP 항체",
+  "무릎 X-선 검사",
+  "무릎 자기공명영상"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "[류마티스내과]\n류마티스성 관절염 (Rheumatoid arthritis) : 손목, MCP, PIP, swan-neck deformity (*홍추, 요추 침범) - 말초건염 대칭적 침범, 윤활막의 염증 및 증식 - HLA-DRB1 - 6주 기간, joint 침범 개수, serology (RF, anti-CCP Ab), CRP/ESR - NSAIDs, 스테로이드, DMARDs (Methotrexate, Leflunomide, Hydroxychloroquine), anti-TNF agents (infliximab, adalimumab, etanercept)\n- 류마티스인자 : 정상범 위성 (-), 정량법 0-35 IU/mL 이하\n=> 정량으로 정상 나왔으므로 경과관찰 / 골관절염 생각해서 무릎 x-ray?\n답. 1) 경과관찰* or 4) 무릎 x-선 검사 => 1) 경과관찰 [확실하지 않습니다]\ncf. 2022 FM Board review 2권 류마티스 p.12\n관절 (5점), RF, anti-CCP (3점), CRP, ESR (1점), 기간 6주 (1점) - 6점 넘으면 RA => 기준 고려했을 때 추가 검사 필요 없어서?",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-111",
+ "answer_raw": "1",
+ "stem_raw": "67세 여자가 건강검진에서 류마티스인자 양성이라는 이야기를 듣고 왔다. 10년 전부터 간헐적인 오른쪽 무릎 통증이 있었으나, 그 외에 특이 증상은 없었고, 기상 후에 5분 정도 온몸이 뻣뻣한 것 같다고 하였다. 류마티스인자 25 IU/mL, 적혈구침강속도는 정상이다. 조치는?",
+ "stem_clean": "67세 여자가 건강검진에서 류마티스인자 양성이라는 이야기를 듣고 왔다. 10년 전부터 간헐적인 오른쪽 무릎 통증이 있었으나 그 외에 특이 증상은 없었고, 기상 후에 5분 정도 온몸이 뻣뻣한 것 같다고 하였다. 류마티스인자 25 IU/mL, 적혈구침강속도는 정상이다. 조치는?",
+ "options_raw": [
+  "경과관찰",
+  "관절액 검사",
+  "항 CCP 항체",
+  "무릎 X-선 검사",
+  "무릎 자기공명영상"
+ ],
+ "options_clean": [
+  "경과관찰",
+  "관절액 검사",
+  "항 CCP 항체",
+  "무릎 X-선 검사",
+  "무릎 자기공명영상"
+ ],
+ "rewrite": "ok"
+}

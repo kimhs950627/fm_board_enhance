@@ -1,0 +1,44 @@
+{
+ "src_page": 17,
+ "qnum": "6",
+ "stem": "45세 여자 월경과다. 최근 월경 불규칙했고 2명 자연분만력. AST/ALT 85/180 상승, 자궁경부세포진 검사, 골반초음파 검사 상 이상없음. 장기적으로 사용할 약?",
+ "options": [
+  "Androgen",
+  "Estrogen",
+  "Combined oral pill",
+  "NSAIDS",
+  "medroxypreogestrone acetate",
+  "Tranexamic acid",
+  "Danazol",
+  "GnRH agonist",
+  "Levonogestrel-IUS"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "R-type",
+  "options_unusual"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-6",
+ "stem_clean": "45세 여자 월경과다. 최근 월경 불규칙했고 2명 자연분만력. AST/ALT 85/180 상승, 자궁경부세포진 검사, 골반초음파 검사 상 이상없음. 장기적으로 사용할 약?",
+ "options_clean": [
+  "Androgen",
+  "Estrogen",
+  "Combined oral pill",
+  "NSAIDS",
+  "medroxypreogestrone acetate",
+  "Tranexamic acid",
+  "Danazol",
+  "GnRH agonist",
+  "Levonogestrel-IUS"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['levonogestrel-ius', 'medroxypreogestrone'] extra=['levonorgestrel-ius', 'medroxyprogesterone']"
+}

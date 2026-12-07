@@ -1,0 +1,31 @@
+{
+ "src_page": 6,
+ "qnum": "73",
+ "stem": "구강 작열감 증후군 환자?",
+ "options": [
+  "Clonazepam"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "incomplete_options",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-73",
+ "stem_raw": "구강 작열감 증후군 환자?",
+ "stem_clean": "구강 작열감 증후군 환자에서 사용할 수 있는 약물은?",
+ "options_raw": [
+  "Clonazepam"
+ ],
+ "options_clean": [
+  "Clonazepam"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,31 @@
+{
+ "src_page": 40,
+ "qnum": "78",
+ "stem": "60세 여자가 3일 전부터 전신 쇠약을 호소한다. 고혈압으로 약제 복용중이고 스텐트 삽입 과거력이있다. 현재 ARB, diuretics, betablocker 복용중이며 지난 2개월 간 식사를 잘하지 못하고 과일만 갈아마셔왔다고 한다. V/S : BP 86/60 mmHg, HR 38회/분, RR 18회/분, SpO₂ 98% 흉통은 없다. 이 환자에서 가장 먼저 시행할 검사는?",
+ "options": [
+  "안심시키고 외래추적",
+  "12유도 심전도",
+  "심장초음파",
+  "전해질검사"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-78",
+ "stem_clean": "60세 여자가 3일 전부터 전신 쇠약을 호소한다. 고혈압으로 약제 복용중이고 스텐트 삽입 과거력이있다. 현재 ARB, diuretics, betablocker 복용중이며 지난 2개월 간 식사를 잘하지 못하고 과일만 갈아마셔왔다고 한다. V/S : BP 86/60 mmHg, HR 38회/분, RR 18회/분, SpO₂ 98% 흉통은 없다. 이 환자에서 가장 먼저 시행할 검사는?",
+ "options_clean": [
+  "안심시키고 외래추적",
+  "12유도 심전도",
+  "심장초음파",
+  "전해질검사"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['betablocker', 'diuretics'] extra=[]"
+}

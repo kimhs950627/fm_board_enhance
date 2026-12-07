@@ -1,0 +1,34 @@
+{
+ "src_page": 27,
+ "qnum": "34",
+ "stem": "기관지 천식으로 테오필린, b2 agonist, ICS 사용 중인 여자에서 속이 불편하여 소화제 복용하였으나 오심 식욕감소 두통 지속되어 내원하였다. 가장 먼저 시행해야 할 검사는?",
+ "options": [
+  "위내시경",
+  "복부초음파",
+  "stool OB",
+  "혈중 테오필린 농도",
+  "복부 CT"
+ ],
+ "answer": "혈중 테오필린 농도",
+ "answer_source": "원문",
+ "explanation": "(똑같이 발렸습니다)",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-34",
+ "answer_raw": "혈중 테오필린 농도",
+ "stem_clean": "기관지 천식으로 테오필린, b2 agonist, ICS 사용 중인 여자에서 속이 불편하여 소화제 복용하였으나 오심 식욕감소 두통 지속되어 내원하였다. 가장 먼저 시행해야 할 검사는?",
+ "options_clean": [
+  "위내시경",
+  "복부초음파",
+  "stool OB",
+  "혈중 테오필린 농도",
+  "복부 CT"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['agonist', 'ics', 'stool'] extra=[]"
+}

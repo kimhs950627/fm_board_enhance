@@ -1,0 +1,30 @@
+{
+ "src_page": 90,
+ "qnum": null,
+ "stem": "ASUS HPV(-) coposcopy 시행함 다음처치?",
+ "options": [
+  "6개월 뒤 pap",
+  "1년뒤 hpv및 자궁경부세포진 검사",
+  "3년뒤"
+ ],
+ "answer": "6",
+ "answer_source": "전공의 카페",
+ "explanation": "4번 1년뒤 hpv및 자궁경부세포진 검사(?)였어욥\n5번 3년뒤",
+ "explanation_source": "전공의 카페",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-hc847060e",
+ "answer_raw": "6개월 뒤 pap",
+ "stem_clean": "ASUS HPV(-) coposcopy 시행함 다음처치?",
+ "options_clean": [
+  "6개월 뒤 pap",
+  "1년뒤 hpv및 자궁경부세포진 검사",
+  "3년뒤"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['asus', 'coposcopy'] extra=['ascus']"
+}

@@ -1,0 +1,43 @@
+{
+ "src_page": 119,
+ "qnum": "97",
+ "stem": "45세 남자가 기억력 감소로 왔다. 한 달간 식사를 거의 하지 않고 매일 소주 2병 정도를 마셨다고 하며, 1주 전부터 사물이 두 개로 보이고 걸을 때 자꾸 옆으로 넘어질 것 같다고 한다. 만성 음주로 인한 입원력 외 특이병력은 없었다. 혈압 126/80 mmHg, 체온 36.5도 이고 응급 뇌 컴퓨터단층촬영과 혈액검사, 전해질검사 결과는 정상이었다. 진단은?",
+ "options": [
+  "delirium tremens",
+  "viral encephalitis",
+  "hepatic encephalopathy",
+  "Wernicke encephalopathy",
+  "normal pressure hydrocephalus"
+ ],
+ "answer": "4",
+ "answer_source": "원문 답",
+ "explanation": "[소화기내과 / 신경과]\n베르니케 증후군: 알코올 섭취에 따른 비타민 B1 (thiamine) 의 부족 - 비정상적인 보행, 눈동자가 떨리는 안구 진탕, 혼란 - MRI 로 진단, 이상소견 확인됨\n정상압수두증 (Normal Pressure Hydrocephalus, NPH) : 보행장애가 주된 증상 (종종 걸음), 인지 기능 장애, 배뇨장애\n간성뇌증 (Hepatic encephalopathy) : 간기능장애 + 의식장애, 행동변화, 성격 변화, 혼동 - Flapping tremor\n치료 : 유발인자 교정 (수액, 전해질 교정), Lactulose, 항생제\n알코올 금단 섬망 (진전섬망, delirium tremens) : 환각, 의식혼탁 - 불안, 초조, 식욕부진, 환시 (벌레 같은 생물체)",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-97",
+ "answer_raw": "4",
+ "stem_raw": "45세 남자가 기억력 감소로 왔다. 한 달간 식사를 거의 하지 않고 매일 소주 2병 정도를 마셨다고 하며, 1주 전부터 사물이 두 개로 보이고 걸을 때 자꾸 옆으로 넘어질 것 같다고 한다. 만성 음주로 인한 입원력 외 특이병력은 없었다. 혈압 126/80 mmHg, 체온 36.5도 이고 응급 뇌 컴퓨터단층촬영과 혈액검사, 전해질검사 결과는 정상이었다. 진단은?",
+ "stem_clean": "45세 남자가 기억력 감소로 왔다. 한 달간 식사를 거의 하지 않고 매일 소주 2병 정도를 마셨다고 하며, 1주 전부터 사물이 두 개로 보이고 걸을 때 자꾸 옆으로 넘어질 것 같다고 한다. 만성 음주로 인한 입원력 외 특이병력은 없었다. 혈압 126/80 mmHg, 체온 36.5도이고 응급 뇌 컴퓨터단층촬영과 혈액검사, 전해질검사 결과는 정상이었다. 진단은?",
+ "options_raw": [
+  "delirium tremens",
+  "viral encephalitis",
+  "hepatic encephalopathy",
+  "Wernicke encephalopathy",
+  "normal pressure hydrocephalus"
+ ],
+ "options_clean": [
+  "delirium tremens",
+  "viral encephalitis",
+  "hepatic encephalopathy",
+  "Wernicke encephalopathy",
+  "normal pressure hydrocephalus"
+ ],
+ "rewrite": "ok"
+}

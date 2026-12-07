@@ -1,0 +1,39 @@
+{
+ "src_page": 152,
+ "qnum": null,
+ "stem": "76세 여자가 건강검진에서 아래와 같은 소견으로 왔다. 적절한 조치는?\nTSH 3.24 umIU/L (참고치 0.34-4.25), T3 54.1 ng/dL (참고치 77-135), free T4 1.6 ng/dL (참고치 0.70-1.24)",
+ "options": [
+  "추적관찰",
+  "anti-TG Ab",
+  "anti-TPO Ab",
+  "TSH receptor Ab",
+  "TSH stimulating Ab"
+ ],
+ "answer": "1",
+ "answer_source": "KMC",
+ "explanation": "[내분비내과] TSH normal, free T4 high -> TSH 분비 낮하수체 증양, 갑상샘 호르몬 내성 증후군\n답: 1) 추적 관찰 [답 정확치 않습니다]\nanti TPO ab (그레이브즈 80% 양성, 특히 소견은 아님), anti TSH rc. ab (TBII, TSI, 그레이브즈 검사, 무통갑상샘염+)",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "answer_uncertain"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-h003a7ae3",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2020-training/p0152-1.webp"
+ ],
+ "stem_clean": "76세 여자가 건강검진에서 아래와 같은 소견으로 왔다. 적절한 조치는?\nTSH 3.24 umIU/L (참고치 0.34-4.25), T3 54.1 ng/dL (참고치 77-135), free T4 1.6 ng/dL (참고치 0.70-1.24)",
+ "options_clean": [
+  "추적관찰",
+  "anti-TG Ab",
+  "anti-TPO Ab",
+  "TSH receptor Ab",
+  "TSH stimulating Ab"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.34', '0.70', '1.24', '1.6', '135'] extra=[]"
+}

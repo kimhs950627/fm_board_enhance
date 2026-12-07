@@ -1,0 +1,34 @@
+{
+ "src_page": 107,
+ "qnum": "106",
+ "stem": "35세 버스운전자 주간에 심한 졸음으로내원. 잠수면시간은 부족하지 않았지만, 수면중 가위눌림이 자주 있다고 하며 가끔 잠에서 깰 때 기운이빠져 전혀 움직일 수 없었다. 적절한 치료는? [2021, 2016 전문의]",
+ "options": [
+  "Pemolin",
+  "Modafinil",
+  "Valproic acid",
+  "Gabapentin",
+  "Imipramine"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "1] 가답안 By KMC : 2\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/inboardman/13268\n\n3] 해설 By KMC :\n기면증 사례입니다. 수면마비, 탈력발작(감정변화후 기운빠짐), 충분한수면후에도 졸림이 있습니다.\n치료는 1차적으로 중추신경계 각성제인 모다피닐입니다.\n\n4] 오답선지 해설 By KMC :\n1. Pemolin : 현재는 간독성으로 사용하지 않습니다\n3. Valproic acid : 뇌전증 치료제\n4. Gabapentin : GBP...\n5. Imipramine : TCA제제인데 Cataplexy에는 도움이 되겠지만 주간졸음은 Modafinil을 골라야겠습니다.\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n원본족보 : 기면증 - 모다피닐\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-106",
+ "answer_raw": "2",
+ "stem_clean": "35세 버스운전자 주간에 심한 졸음으로내원. 잠수면시간은 부족하지 않았지만, 수면중 가위눌림이 자주 있다고 하며 가끔 잠에서 깰 때 기운이빠져 전혀 움직일 수 없었다. 적절한 치료는? [2021, 2016 전문의]",
+ "options_clean": [
+  "Pemolin",
+  "Modafinil",
+  "Valproic acid",
+  "Gabapentin",
+  "Imipramine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['2016', '2021'] extra=[]"
+}

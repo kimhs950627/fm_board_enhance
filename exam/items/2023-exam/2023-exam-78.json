@@ -1,0 +1,25 @@
+{
+ "src_page": 46,
+ "qnum": "78",
+ "stem": "장미색비강진 문제도 나왔어요 (진단 내리기)",
+ "options": [],
+ "answer": "장미색비강진",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-78",
+ "answer_raw": "장미색비강진",
+ "stem_raw": "장미색비강진 문제도 나왔어요 (진단 내리기)",
+ "stem_clean": "장미색비강진의 진단에 대해 문제가 출제되었다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

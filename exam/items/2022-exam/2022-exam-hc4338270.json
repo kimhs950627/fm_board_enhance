@@ -1,0 +1,35 @@
+{
+ "src_page": 37,
+ "qnum": null,
+ "stem": "전과?했다. 이때 개선해야하는 일차의료의 ○○○은?",
+ "options": [
+  "포괄성",
+  "조정성"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "split"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-hc4338270",
+ "answer_raw": "1",
+ "stem_raw": "전과?했다. 이때 개선해야하는 일차의료의 ○○○은?",
+ "stem_clean": "전과했다. 이때 개선해야 하는 일차의료의 ○○○은?",
+ "options_raw": [
+  "포괄성",
+  "조정성"
+ ],
+ "options_clean": [
+  "포괄성",
+  "조정성"
+ ],
+ "rewrite": "ok"
+}

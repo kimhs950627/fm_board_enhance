@@ -1,0 +1,23 @@
+{
+ "src_page": 79,
+ "qnum": null,
+ "stem": "파라인플루엔자 croup 치료는? 보기에 2번에피네프린 im, 5번 dexa 경구 있음",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-hc7043fb5",
+ "stem_clean": "파라인플루엔자 croup 치료는? 보기에 2번에피네프린 im, 5번 dexa 경구 있음",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "option_count"
+}

@@ -1,0 +1,33 @@
+{
+ "src_page": 41,
+ "qnum": null,
+ "stem": "84세 남자가 건강검진 이상이 있다며 왔다. 평소에 명이 잘 들고, 최근에는 기운이 없고 소화불량과 변비가 있다. 30년 전부터 고혈압과 당뇨병으로 약물치료 중이다. 50 갑·년 흡연자이며 주 2회 막걸리 1병을 마신다. 혈압 134/62 mmHg, 맥박 75회/분, 호흡 16회/분, 체온 36.2°C이다. 양 다리에 출혈점이 있다. 혈액검사 결과는 다음과 같다. 검사는?\n\nHb 8.3 g/dL, WBC 710/mm³, platelet 70,000/mm³,\nFBS 118 mg/dL, BUN/Cr 22.1/0.60 mg/dL,\nAST/ALT/GGT 14/15/55 U/L, ALP 138 U/L,\ntotal bilirubin 0.6 mg/dL,\ntotal protein/albumin 5.0/3.2 g/dL,\nPT 17.0 s (참고치, 12.7-15.4),\naPTT 38.9 s (참고치, 36.3-39.4),\nESR 16 mm/hr",
+ "options": [
+  "식도위내시경",
+  "대장내시경",
+  "가슴 컴퓨터단층촬영",
+  "복부 컴퓨터단층촬영",
+  "골수 천자 및 생검"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-h5c9743e5",
+ "stem_clean": "84세 남자가 건강검진 이상이 있다며 왔다. 평소에 명이 잘 들고, 최근에는 기운이 없고 소화불량과 변비가 있다. 30년 전부터 고혈압과 당뇨병으로 약물치료 중이다. 50 갑·년 흡연자이며 주 2회 막걸리 1병을 마신다. 혈압 134/62 mmHg, 맥박 75회/분, 호흡 16회/분, 체온 36.2°C이다. 양 다리에 출혈점이 있다. 혈액검사 결과는 다음과 같다. 검사는?\n\nHb 8.3 g/dL, WBC 710/mm³, platelet 70,000/mm³,\nFBS 118 mg/dL, BUN/Cr 22.1/0.60 mg/dL,\nAST/ALT/GGT 14/15/55 U/L, ALP 138 U/L,\ntotal bilirubin 0.6 mg/dL,\ntotal protein/albumin 5.0/3.2 g/dL,\nPT 17.0 s (참고치, 12.7-15.4),\naPTT 38.9 s (참고치, 36.3-39.4),\nESR 16 mm/hr",
+ "options_clean": [
+  "식도위내시경",
+  "대장내시경",
+  "가슴 컴퓨터단층촬영",
+  "복부 컴퓨터단층촬영",
+  "골수 천자 및 생검"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.6', '0.60', '118', '12.7', '138'] extra=[]"
+}

@@ -1,0 +1,34 @@
+{
+ "src_page": 27,
+ "qnum": "32",
+ "stem": "60대 여자 BP 120/80 PR 80 RR20 BT36.5 검사 소견은 다음과 같다. 치료는? HbA1c 9.1 FBS 220 AST/ALT 220/240",
+ "options": [
+  "glipizide",
+  "sitagliptin",
+  "dapagliflozin",
+  "pioglitazone",
+  "Insulin"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-32",
+ "answer_raw": "5",
+ "stem_clean": "60대 여자 BP 120/80 PR 80 RR20 BT36.5 검사 소견은 다음과 같다. 치료는? HbA1c 9.1 FBS 220 AST/ALT 220/240",
+ "options_clean": [
+  "glipizide",
+  "sitagliptin",
+  "dapagliflozin",
+  "pioglitazone",
+  "Insulin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['5', 'bt36', 'rr20'] extra=['20', '36.5.']"
+}

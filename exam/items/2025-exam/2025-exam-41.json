@@ -1,0 +1,36 @@
+{
+ "src_page": 22,
+ "qnum": "41",
+ "stem": "10세 남아가 1주일동안의 심한고열, 관절통, 피부발진, 마른기침으로 내원. 청진에서 양측 폐야에 미세한 수포음이 약간 들리며 X선 검사상 우측 폐 하엽에 침윤이 보인다 내원하여 시행한 검사 결과는 다음과 같다 WBC 7,800 / CRP 2.1 mg/dL Inﬂuenza rapid antigen test (-) Mycoplasma pneumoniae IgM (+) 치료로 알맞은 항생제를 고르시오",
+ "options": [
+  "클라리스로마이신(Clarithromycin)",
+  "아목시실린(Amoxicillin)",
+  "세프트리악손(Ceftriaxone)",
+  "독시사이클린(Doxycycline)",
+  "레보플록사신(Levoaoxacin)"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-41",
+ "images": [
+  "exam/images/2025-exam/p0022-1.webp"
+ ],
+ "stem_clean": "10세 남아가 1주일동안의 심한고열, 관절통, 피부발진, 마른기침으로 내원. 청진에서 양측 폐야에 미세한 수포음이 약간 들리며 X선 검사상 우측 폐 하엽에 침윤이 보인다 내원하여 시행한 검사 결과는 다음과 같다 WBC 7,800 / CRP 2.1 mg/dL Inﬂuenza rapid antigen test (-) Mycoplasma pneumoniae IgM (+) 치료로 알맞은 항생제를 고르시오",
+ "options_clean": [
+  "클라리스로마이신(Clarithromycin)",
+  "아목시실린(Amoxicillin)",
+  "세프트리악손(Ceftriaxone)",
+  "독시사이클린(Doxycycline)",
+  "레보플록사신(Levoaoxacin)"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['levoaoxacin'] extra=['levofloxacin']"
+}

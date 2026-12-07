@@ -1,0 +1,46 @@
+{
+ "src_page": 48,
+ "qnum": "40",
+ "stem": "임신 8개월인 30세 여자가 군집된 고름물집이 있는 홍색 판이 서혜부와 겨드랑이 부위에 발생하여 중심부로 퍼진다고 한다. 발열, 오한, 통증과 가려움이 동반되었으며, 얼굴 및 손바닥, 발바닥은 침범하지 않는다. 진단은?",
+ "options": [
+  "Guttate psoriasis",
+  "Prurigo gravidarum",
+  "Erythrodermic psoriasis",
+  "Pemphigoid gestationis",
+  "Impetigo herpetiformis"
+ ],
+ "answer": "5",
+ "answer_source": "해설",
+ "explanation": "[피부과]\n임신 헤르페스 농가진 (Impetigo herpetiformis) : 임신 3기 3개월, 다음 임신에서 재발 - 군집된 고름물집이 있는 홍색 판, 심고랑부위, 겨드랑 - 치료는 전신 스테로이드 prednisone 30-60mg/day, 태아 안전하다며 조기 분만 고려\ncf. Impetigo : 농가진\n답. 5) Impetigo herpetiformis\n\nPsoriasis (건선) : 비각엽성의 마성 염증성 피부병, '특징적인 은색의 비늘 벗음 (나설), 경계 뚜렷\nGuttate psoriasis (물방울양 건선) : 어린이, 젊은 성인, 물방울 모양 작집 딱딴 붉은 반점, 상기도 감염 후 잘 발생\nPrurigo gravidarum (임신가려움발진, 임신소양증) : 가려움때 발진은 안나고 긁은 상처 - 피로감, 구역질, 황달 - 담즙 배출 원활하지 않아\nErythrodermic psoriasis (홍색피부건선, 박탈성건선) : 일반 건선과 달리 전체적 염증으로 빨간색\nPemphigoid gestationis (임신 유사 천포창) : 임신 중 수포성, 두드러기 병변, 예후는 양호\n\ncf. 건선의 치료는 기본적으로 스테로이드\ncf. 임신 중 피부 질환: 임신유사천포창, 임신간내담즙정체, 임신다형발진 (체중증가), 임신아토피발진",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "duplicate_page"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-40",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2020-training/p0048-1.webp"
+ ],
+ "stem_raw": "임신 8개월인 30세 여자가 군집된 고름물집이 있는 홍색 판이 서혜부와 겨드랑이 부위에 발생하여 중심부로 퍼진다고 한다. 발열, 오한, 통증과 가려움이 동반되었으며, 얼굴 및 손바닥, 발바닥은 침범하지 않는다. 진단은?",
+ "stem_clean": "임신 8개월인 30세 여자가 서혜부와 겨드랑이 부위에 군집된 고름물집이 있는 홍색 판이 발생하여 중심부로 퍼진다고 한다. 발열, 오한, 통증과 가려움이 동반되었으며, 얼굴 및 손바닥, 발바닥은 침범하지 않는다. 진단은?",
+ "options_raw": [
+  "Guttate psoriasis",
+  "Prurigo gravidarum",
+  "Erythrodermic psoriasis",
+  "Pemphigoid gestationis",
+  "Impetigo herpetiformis"
+ ],
+ "options_clean": [
+  "Guttate psoriasis",
+  "Prurigo gravidarum",
+  "Erythrodermic psoriasis",
+  "Pemphigoid gestationis",
+  "Impetigo herpetiformis"
+ ],
+ "rewrite": "ok"
+}

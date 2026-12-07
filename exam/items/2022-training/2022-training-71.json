@@ -1,0 +1,41 @@
+{
+ "src_page": 82,
+ "qnum": "71",
+ "stem": "임신 20주 30세 여자가 남편과 함께 왔다. 남편은 1주일 전부터 요도 불쾌감이 있었고, 2일 전부터 빈뇨, 배뇨통, 화농성 분비물이 생겨 검사를 받았다. 요도 분비물 그람염색에서 그람음성 쌍구균이 관찰되었다. 부인은 특별한 증상은 없으나, 2주 전 성관계를 가졌다고 한다. 부인에서 시행할 조치는?",
+ "options": [
+  "경과 관찰",
+  "ceftriaxone 투여",
+  "ciprofloxacin 투여",
+  "benzathine penicillin G 투여",
+  "erythromycin 투여"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "[산부인과] Neiseseria gonorrhoeae (임질균, 그람 음성 쌍구균) : 요도 불쾌감, 소변 볼 때 작열감, 요도 끝에서 크림색의 고름 치료 : Penicillin, Ceftriaxone, Quinolone ** 성적 배우자 감염 여부 확인, 치료 해야 함 임산부도 치료 해야 함 - Ceftriaxone, Spectinomycin cf. Chlamydia trachomatis (클라미디아) : 배뇨통, 질 주변 가려움 - 재발률 높음, erythromycin, doxycycline, 파트너도 치료 해야 함 Treponema pallidium (매독) : 성접촉, 혈액, 태반 - FTA-ABS, VDRL - Penicillin, Erythromycin, Doxycycline",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-71",
+ "answer_raw": "2",
+ "stem_raw": "임신 20주 30세 여자가 남편과 함께 왔다. 남편은 1주일 전부터 요도 불쾌감이 있었고, 2일 전부터 빈뇨, 배뇨통, 화농성 분비물이 생겨 검사를 받았다. 요도 분비물 그람염색에서 그람음성 쌍구균이 관찰되었다. 부인은 특별한 증상은 없으나, 2주 전 성관계를 가졌다고 한다. 부인에서 시행할 조치는?",
+ "stem_clean": "임신 20주인 30세 여자가 남편과 함께 내원하였다. 남편은 1주일 전부터 요도 불쾌감이 있었고, 2일 전부터 빈뇨, 배뇨통, 화농성 분비물이 생겨 검사를 받았다. 요도 분비물 그람염색에서 그람음성 쌍구균이 관찰되었다. 부인은 특별한 증상은 없으나 2주 전 성관계를 가졌다고 한다. 부인에서 시행할 조치는?",
+ "options_raw": [
+  "경과 관찰",
+  "ceftriaxone 투여",
+  "ciprofloxacin 투여",
+  "benzathine penicillin G 투여",
+  "erythromycin 투여"
+ ],
+ "options_clean": [
+  "경과 관찰",
+  "ceftriaxone 투여",
+  "ciprofloxacin 투여",
+  "benzathine penicillin G 투여",
+  "erythromycin 투여"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": 46,
+ "qnum": "64",
+ "stem": "수혈 시작 10분 후 저혈압 등 부작용 생김 조치는? 수혈 중지",
+ "options": [],
+ "answer": "수혈 중지",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-64",
+ "answer_raw": "수혈 중지",
+ "stem_raw": "수혈 시작 10분 후 저혈압 등 부작용 생김 조치는? 수혈 중지",
+ "stem_clean": "수혈 시작 10분 후 저혈압 등의 부작용이 발생했을 때의 조치는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

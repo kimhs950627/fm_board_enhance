@@ -1,0 +1,9 @@
+{
+ "id": "2025-training-2-81",
+ "division": "호흡기",
+ "topic": "폐렴",
+ "subtopic": "폐렴",
+ "confidence": 0.55,
+ "reason": "발열 없이 기침·가래·호흡곤란, 청진 수포음, 흉부 X선 - 폐렴/감염 평가",
+ "reclassified": true
+}

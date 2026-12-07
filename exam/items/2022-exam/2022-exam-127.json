@@ -1,0 +1,35 @@
+{
+ "src_page": 33,
+ "qnum": "127",
+ "stem": "등에 붉은 구진? 사진 보여주고 여자 10일전부터 가려움동반한 피부병변 생김 치료는?",
+ "options": [
+  "경과관찰"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "장미색비강진",
+ "explanation_source": "필기",
+ "images_hint": [
+  "등에 붉은 구진 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-127",
+ "images": [
+  "exam/images/2022-exam/p0033-1.webp"
+ ],
+ "stem_raw": "등에 붉은 구진? 사진 보여주고 여자 10일전부터 가려움동반한 피부병변 생김 치료는?",
+ "stem_clean": "등에 붉은 구진이 있는 환자 사진이 제시되어 있다. 여자 환자가 10일 전부터 가려움을 동반한 피부병변이 생겼다. 치료는?",
+ "options_raw": [
+  "경과관찰"
+ ],
+ "options_clean": [
+  "경과관찰"
+ ],
+ "rewrite": "ok"
+}

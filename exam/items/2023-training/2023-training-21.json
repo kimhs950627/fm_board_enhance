@@ -1,0 +1,34 @@
+{
+ "src_page": 18,
+ "qnum": "21",
+ "stem": "38세 이탈리아 여자가 정기건강검진을 위해 왔다. 과거력에서 특이소견 없으며, 약물력도 없다. 결막이 약간 창백한 것 외에 다른 소견은 보이지 않는다. 혈액검사 결과는 아래와 같다. 진단은?\n혈액: Hb 11.2 g/dL, WBC 9,000/mm3, Platelet 200,000/mm3, Reticulocyte 0.6% (참고치 0.8–2.0), MCV 60fL, Iron 50 μg/dL (참고치 41–141), Ferritin 60 ugL, TIBC 320 μg/dL (참고치 300-360)\n말초혈액펴바른 검사: microcytosis, hypochromia, acnthocyte, target cell",
+ "options": [
+  "sideroblastic anemia",
+  "iron deZciency anemia",
+  "thalassemia",
+  "hemolytic anemia",
+  "megaloblastic anemia"
+ ],
+ "answer": "지중해성빈혈",
+ "answer_source": "가답안",
+ "explanation": "3] 해설 By KMC :\n이탈리아 여성의 혈액검사 결과는 Hb 11.2 g/dL (감소), MCV 60 fL (감소), Reticulocyte 0.6% (정상 하한값 미달), Iron 50 μg/dL (정상), Ferritin 60 ug/L (정상), TIBC 320 μg/dL (정상)입니다. 또한, 말초혈액펴바른 검사에서 미세구성증(microcytosis), 저색소증(hypochromia), acanthocyte, target cell이 관찰되었습니다.\n이러한 결과는 철 결핍이 아니라 (철 수치와 페리틴 수치가 정상이므로) 다른 형태의 미세구성 빈혈을 나타냅니다. 특히 이탈리아 지중해 지역의 유전적 배경을 고려할 때, 이는 지중해 빈혈증인 thalassemia를 의심하게 합니다. thalassemia는 헤모글로빈 합성에 이상이 있어 특징적으로 미세구성 저색소 빈혈을 보이며, 말초혈액펴바른 검사에서 target cell과 같은 형태학적 이상을 관찰할 수 있습니다.\n4] 오답선지 해설 By KMC :\n㉮ sideroblastic anemia: 철이 골수의 적혈구 전구체에 축적되지만 헤모글로빈으로 사용되지 않는 상태입니다. 보통 철과 페리틴 수치가 증가합니다.\n㉯ iron deZciency anemia: 철 결핍 빈혈은 철분 수치, 페리틴 수치의 감소와 TIBC의 증가를 보입니다.\n㉱ hemolytic anemia: 용혈성 빈혈은 일반적으로 Reticulocyte 수치의 증가와 다른 용혈 표지자의 증가를 보입니다.\n㉲ megaloblastic anemia: 대적혈구 빈혈은 보통 MCV의 증가와 비타민 B12 또는 엽산 결핍과 관련이 있습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-21",
+ "answer_raw": "지중해성빈혈",
+ "stem_clean": "38세 이탈리아 여자가 정기건강검진을 위해 왔다. 과거력에서 특이소견 없으며, 약물력도 없다. 결막이 약간 창백한 것 외에 다른 소견은 보이지 않는다. 혈액검사 결과는 아래와 같다. 진단은?\n혈액: Hb 11.2 g/dL, WBC 9,000/mm3, Platelet 200,000/mm3, Reticulocyte 0.6% (참고치 0.8–2.0), MCV 60fL, Iron 50 μg/dL (참고치 41–141), Ferritin 60 ugL, TIBC 320 μg/dL (참고치 300-360)\n말초혈액펴바른 검사: microcytosis, hypochromia, acnthocyte, target cell",
+ "options_clean": [
+  "sideroblastic anemia",
+  "iron deZciency anemia",
+  "thalassemia",
+  "hemolytic anemia",
+  "megaloblastic anemia"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.6', '0.8', '11.2', '141', '2.0'] extra=['deficiency']"
+}

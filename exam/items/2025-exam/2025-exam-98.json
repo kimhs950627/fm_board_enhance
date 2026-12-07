@@ -1,0 +1,40 @@
+{
+ "src_page": 48,
+ "qnum": "98",
+ "stem": "53세 남자가 오른쪽 아래팔의 부종, 압통, 발적을 주소로 응급실에 내원했다. 1일 전 개에게 물린 상처가 있으며, 현재 상처 주변으로 홍반이 점차 커지고 있다. 발열은 없고 활력징후는 안정적이다. 과거에 penicillin 복용 후 아나필락시스가 있었던 병력이 있다. 상처는 표재성 열상과 주변 봉와직염 소견이관찰될 때 이환자에게 가장 적절한 경험적 경구 항생제는?",
+ "options": [
+  "Clindamycin 단독",
+  "Doxycycline + Metronidazole",
+  "Vancomycin 단독",
+  "Cephalexin 단독",
+  "Amoxicillin/Clavulanate"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-98",
+ "stem_raw": "53세 남자가 오른쪽 아래팔의 부종, 압통, 발적을 주소로 응급실에 내원했다. 1일 전 개에게 물린 상처가 있으며, 현재 상처 주변으로 홍반이 점차 커지고 있다. 발열은 없고 활력징후는 안정적이다. 과거에 penicillin 복용 후 아나필락시스가 있었던 병력이 있다. 상처는 표재성 열상과 주변 봉와직염 소견이관찰될 때 이환자에게 가장 적절한 경험적 경구 항생제는?",
+ "stem_clean": "53세 남자가 오른쪽 아래팔의 부종, 압통, 발적을 주소로 응급실에 내원했다. 1일 전 개에게 물린 상처가 있으며, 현재 상처 주변으로 홍반이 점차 커지고 있다. 발열은 없고 활력징후는 안정적이다. 과거에 penicillin 복용 후 아나필락시스가 있었던 병력이 있다. 상처는 표재성 열상과 주변 봉와직염 소견이 관찰될 때, 이 환자에게 가장 적절한 경험적 경구 항생제는?",
+ "options_raw": [
+  "Clindamycin 단독",
+  "Doxycycline + Metronidazole",
+  "Vancomycin 단독",
+  "Cephalexin 단독",
+  "Amoxicillin/Clavulanate"
+ ],
+ "options_clean": [
+  "Clindamycin 단독",
+  "Doxycycline + Metronidazole",
+  "Vancomycin 단독",
+  "Cephalexin 단독",
+  "Amoxicillin/Clavulanate"
+ ],
+ "rewrite": "ok"
+}

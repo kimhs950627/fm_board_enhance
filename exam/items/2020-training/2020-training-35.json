@@ -1,0 +1,50 @@
+{
+ "src_page": 39,
+ "qnum": "35",
+ "stem": "55세 남자가 5년 전부터 시작된 간헐적으로 가슴이 두근거린다며 왔다. 고혈압과 당뇨로 치료받고 있는 것 외에 특별한 과거력은 없었으며, 혈압 140/80 mmHg, 맥박수 분당 110회이다. 심장 초음파 검사에서 좌심실 심구혈율 60%, 벽운동 정상, 좌심실과 좌심방의 크기도 정상이었으며, 심전도는 다음 <사진> 과 같았다. 치료제는?",
+ "options": [
+  "Aspirin",
+  "Warfarin",
+  "Amiodarone",
+  "Clopidogrel",
+  "Procainamide"
+ ],
+ "answer": "2",
+ "answer_source": "답",
+ "explanation": "[순환기내과]\n★ 두근거림: 심장 (생리적, PSVT, 조기심실수축 / 판막), 빈혈, 내분비 (크롬세포친화종, 갑상선항진증, 저혈당, 폐경후증후군)\nEKG 가 irregular -> AF\n심방세동 (Atrial fibrillation) : 심방 내 여러 부위 빠르고 불규칙적 - 류마티스성 심질환, 퇴행성 승모판 질환\nEKG : P QRS 모두 불규칙 (Irregularly irregular) ; 심방내 혈전 (류마티스성 심질환)\n치료 : 급성 - 심실 박동수 조절 (BB, CCB (verapamil, diltiazem)), cardioversion, anticoagulation\n만성 - BB, CCB (diltiazem, verapamil, digoxin), anticoagulation (warfarin or Dabigatran, Rivaroxaban, Apixaban)\n* Indication : CHA2DS2-VASc score 2점 이상",
+ "explanation_source": "순환기내과",
+ "images_hint": [
+  "심전도 파형이 표시된 모니터 화면",
+  "4개의 리드가 나란히 기록된 심전도 스트립",
+  "12유도 심전도 기록지"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-35",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2020-training/p0039-page.webp"
+ ],
+ "stem_raw": "55세 남자가 5년 전부터 시작된 간헐적으로 가슴이 두근거린다며 왔다. 고혈압과 당뇨로 치료받고 있는 것 외에 특별한 과거력은 없었으며, 혈압 140/80 mmHg, 맥박수 분당 110회이다. 심장 초음파 검사에서 좌심실 심구혈율 60%, 벽운동 정상, 좌심실과 좌심방의 크기도 정상이었으며, 심전도는 다음 <사진> 과 같았다. 치료제는?",
+ "stem_clean": "55세 남자가 5년 전부터 시작된 간헐적인 가슴 두근거림을 주소로 내원하였다. 고혈압과 당뇨로 치료받고 있는 것 외에 특별한 과거력은 없었으며, 혈압 140/80 mmHg, 맥박수 분당 110회이다. 심장 초음파 검사에서 좌심실 구혈률 60%, 벽운동 정상, 좌심실과 좌심방의 크기도 정상이었으며, 심전도는 다음 <사진>과 같았다. 치료제는?",
+ "options_raw": [
+  "Aspirin",
+  "Warfarin",
+  "Amiodarone",
+  "Clopidogrel",
+  "Procainamide"
+ ],
+ "options_clean": [
+  "Aspirin",
+  "Warfarin",
+  "Amiodarone",
+  "Clopidogrel",
+  "Procainamide"
+ ],
+ "rewrite": "ok"
+}

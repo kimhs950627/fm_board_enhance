@@ -1,0 +1,39 @@
+{
+ "src_page": 81,
+ "qnum": "91",
+ "stem": "건강검진에서 시행한 66세 남자의 안저검사 <사진>소견이다. 6년 전부터 고혈압과\n당뇨병, 이상지질혈증을 진단받고 glimepiride 2 mg, empagliﬂozin 25 mg,\nmetformin 1000 mg, rosuvastatin 5 mg, aspirin 100 mg 복용 중이다. 안과적\n검사와 혈액검사 결과는 다음과 같다. 진단은?\n안압: 우측 16 mmHg, 좌측 18 mmHg\n시력: 우측 1.0, 좌측 0.8\nHb 14.2 g/dL, WBC 4,600/mm3, platelet 182,000/mm3,\nBUN/Cr 8.9/0.52 mg/dL, FBS 135 mg/dL, HbA1c 6.7%,\nAST/ALT 34/16 U/L,\ntotal Cholesterol 165 mg/dL, TG 210mg/dL,\nHDL-C 39 mg/dL, LDL-C 83mg/dL",
+ "options": [
+  "황반변성",
+  "망막색소변성",
+  "망막혈관신생",
+  "정상안압녹내장",
+  "당뇨병성 망막병증"
+ ],
+ "answer": "마",
+ "answer_source": "가답안",
+ "explanation": "3] 해설 By KMC :\n이 또한 논란이 있던문제입니다. 해설에 앞서 제 친구 안과R3의 의견을 먼저 보여드립니다.\n안과 레지던트 R3 : 녹내장이란 시야결손이 있으면서 시신경 구조적 이상이 있는 상태를 의미하는데,\n시신경 구조이상이 다시말해서 c/d ratio 증가를 의마한다. 허나 문제에서 준 환자는 시야검사가 없기\n때문에 녹내장으로 진단 못하고 해봐야 녹내장 의심 인데 c/d ratio 정상이라 녹내장 의심도 주긴 어렵\n다\n현재 안저검사상 시신경 근처 peripapillary atrophy있는데 이는 비특이적 양성소견이며 당뇨가 있는\n환자는 사실상 당뇨병성 망막병증이 있다고 봐도 되기에 5번이 답이다.\n저도 위 말에 동의합니다.\n현재 환자는 6년전부터 고혈압, 당뇨병, 이상지질혈증이 있었고, 약을 복용하고 있습니다. 당뇨병성 망\n막병증은 당뇨병의 중요한 합병증 중 하나로, 오래된 당뇨병 환자에서 흔히 발생합니다. 또한 현재 혈액\n검사상 FBS 135, HbA1C 6.7로 경미하게 조절되지 않는 당뇨상태로 볼수 있으며 이는 당뇨병성 망막\n병증의 진행을 촉진할 수 있습니다.\n따라서 당뇨병성 망막병증을 가장 적절한 답으로 고르는게 맞지 않을까 싶습니다.\n4] 오답선지 해설 By KMC :\n㉮ 황반변성: 황반변성은 주로 황반 주변에 변성이 일어나 중심 시력이 저하되는 질환입니다. 그러나 이\n환자의 시력은 우안 1.0, 좌안 0.8로 정상시력범주이며, 안저 사진에서 황반변성의 특징적인 소견인\ndrusen이 관찰되지 않습니다.\n㉯ 망막색소변성: 망막색소변성은 야맹증과 주변 시야 소실을 특징으로 하는 유전성 질환으로, 안저 소\n견에서 색소 침착이 보입니다.\n㉰ 망막혈관신생: 망막혈관신생은 당뇨병성 망막병증의 진행된 단계에서 나타날 수 있는 증상입니다.\n다만 안저검사상 신생혈관이 명확하게 보이지 않기에 답이 아니라고 생각합니다\n㉱ 정상안압녹내장: 정상안압녹내장은 안압이 정상 범위이면서 시신경에 손상이 발생하는 질환입니다.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "안저검사 <사진>"
+ ],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-91",
+ "answer_raw": "마",
+ "images": [
+  "exam/images/2023-training/p0081-1.webp"
+ ],
+ "stem_clean": "건강검진에서 시행한 66세 남자의 안저검사 <사진>소견이다. 6년 전부터 고혈압과\n당뇨병, 이상지질혈증을 진단받고 glimepiride 2 mg, empagliﬂozin 25 mg,\nmetformin 1000 mg, rosuvastatin 5 mg, aspirin 100 mg 복용 중이다. 안과적\n검사와 혈액검사 결과는 다음과 같다. 진단은?\n안압: 우측 16 mmHg, 좌측 18 mmHg\n시력: 우측 1.0, 좌측 0.8\nHb 14.2 g/dL, WBC 4,600/mm3, platelet 182,000/mm3,\nBUN/Cr 8.9/0.52 mg/dL, FBS 135 mg/dL, HbA1c 6.7%,\nAST/ALT 34/16 U/L,\ntotal Cholesterol 165 mg/dL, TG 210mg/dL,\nHDL-C 39 mg/dL, LDL-C 83mg/dL",
+ "options_clean": [
+  "황반변성",
+  "망막색소변성",
+  "망막혈관신생",
+  "정상안압녹내장",
+  "당뇨병성 망막병증"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.52', '0.8', '1.0', '135', '14.2'] extra=['empagliflozin']"
+}

@@ -1,0 +1,26 @@
+{
+ "src_page": 8,
+ "qnum": "107",
+ "stem": "뜨거운 것 매운 것 먹으면 입술 얼굴에 혈관확장 홍반 나타난다는 것 주사 치료로 적절한 것은?",
+ "options": [],
+ "answer": "metronidazole",
+ "answer_source": "원문",
+ "explanation": "보기 중에 minocycline은 없고 metronidazole이 있습니다 metronidazole이 답입니다",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "no_options",
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-107",
+ "answer_raw": "metronidazole",
+ "stem_raw": "뜨거운 것 매운 것 먹으면 입술 얼굴에 혈관확장 홍반 나타난다는 것 주사 치료로 적절한 것은?",
+ "stem_clean": "뜨거운 것이나 매운 것을 먹으면 입술과 얼굴에 혈관확장으로 인한 홍반이 나타난다고 한다. 이에 대한 주사 치료로 적절한 것은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

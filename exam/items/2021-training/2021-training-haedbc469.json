@@ -1,0 +1,24 @@
+{
+ "src_page": 52,
+ "qnum": null,
+ "stem": "78세 여자가 무릎 관절 치환술 후 수술 봉합 부위에 발적, 부종, 압통이 있어 시행한 천자액 배양검사에서 S. aureus 가 동정되었다. 당뇨병, 만성콩팥병, 천식으로 치료 중이다. 항생제 감수성 결과는 아래와 같다. 적절한 항균제는?\nPenicillin : R    Oxacillin : R    Ampicillin : R",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-haedbc469",
+ "stem_clean": "78세 여자가 무릎 관절 치환술 후 수술 봉합 부위에 발적, 부종, 압통이 있어 시행한 천자액 배양검사에서 S. aureus 가 동정되었다. 당뇨병, 만성콩팥병, 천식으로 치료 중이다. 항생제 감수성 결과는 아래와 같다. 적절한 항균제는?\nPenicillin : R    Oxacillin : R    Ampicillin : R",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['ampicillin', 'aureus', 'oxacillin', 'penicillin'] extra=[]"
+}

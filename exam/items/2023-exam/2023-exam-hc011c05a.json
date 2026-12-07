@@ -1,0 +1,35 @@
+{
+ "src_page": 48,
+ "qnum": null,
+ "stem": "자궁경부에 다발성 물집보이는 39주 산모, 양막파수",
+ "options": [
+  "응급 제왕절개술",
+  "유도 분만",
+  "acyclovir 투약"
+ ],
+ "answer": "제왕절개",
+ "answer_source": "복기",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-hc011c05a",
+ "answer_raw": "제왕절개",
+ "stem_raw": "자궁경부에 다발성 물집보이는 39주 산모, 양막파수",
+ "stem_clean": "자궁경부에 다발성 물집이 보이는 39주 산모가 양막파수를 보였다.",
+ "options_raw": [
+  "응급 제왕절개술",
+  "유도 분만",
+  "acyclovir 투약"
+ ],
+ "options_clean": [
+  "응급 제왕절개술",
+  "유도 분만",
+  "acyclovir 투약"
+ ],
+ "rewrite": "ok"
+}

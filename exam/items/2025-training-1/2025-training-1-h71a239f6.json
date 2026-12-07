@@ -1,0 +1,45 @@
+{
+ "src_page": 82,
+ "qnum": null,
+ "stem": "52세 여자가 1개월 전부터 등에 넓게 붉은 반점이 생기고 심하게 가려움다 왔다. 처음에는 매우리면 정도 크기의 반점이 생겼고 가려웠으며, 사위 할 때 시원하려고 목욕 타월로 빡빡 문지르면서 넓게 더 커진 것 같다고 한다. 이상지질혈증으로 2년 전부터 fenofibrate/ezetimibe 160/10 mg 복합제를 복용 중이다. 혈압 108/68 mmHg, 맥박 84회/분, 호흡 16회/분, 체온 36.6°C이다. 검사 결과는 다음과 같다. 등 <사진>이다. 진단은? 혈액: Hb 13.8 g/dL, Hct 41%, WBC 2,800/mm³ (monocyte 11.0%, eosinophil 0.8%) platelet 200,000/mm³, BUN/Cr 12.7/0.73 mg/dL, AST/ALT 25/11 U/L, T-C/TG/HDL-C/LDL-C 189/92/56/113 mg/dL, ESR 10 mm/hr, hs-CRP 0.29 mg/dL (참고치, <1.0) 병터 KOH 도말 검사: 음성",
+ "options": [
+  "건선",
+  "약진",
+  "농증승진",
+  "아토피피부염",
+  "알레르기접촉피부염"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "등에 넓게 퍼진 붉은 반점"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h71a239f6",
+ "images": [
+  "exam/images/2025-training-1/p0082-page.webp"
+ ],
+ "stem_raw": "52세 여자가 1개월 전부터 등에 넓게 붉은 반점이 생기고 심하게 가려움다 왔다. 처음에는 매우리면 정도 크기의 반점이 생겼고 가려웠으며, 사위 할 때 시원하려고 목욕 타월로 빡빡 문지르면서 넓게 더 커진 것 같다고 한다. 이상지질혈증으로 2년 전부터 fenofibrate/ezetimibe 160/10 mg 복합제를 복용 중이다. 혈압 108/68 mmHg, 맥박 84회/분, 호흡 16회/분, 체온 36.6°C이다. 검사 결과는 다음과 같다. 등 <사진>이다. 진단은? 혈액: Hb 13.8 g/dL, Hct 41%, WBC 2,800/mm³ (monocyte 11.0%, eosinophil 0.8%) platelet 200,000/mm³, BUN/Cr 12.7/0.73 mg/dL, AST/ALT 25/11 U/L, T-C/TG/HDL-C/LDL-C 189/92/56/113 mg/dL, ESR 10 mm/hr, hs-CRP 0.29 mg/dL (참고치, <1.0) 병터 KOH 도말 검사: 음성",
+ "stem_clean": "52세 여자가 1개월 전부터 등에 넓게 붉은 반점이 생기고 심하게 가려움을 호소하였다. 처음에는 매우 작은 크기의 반점이 생겼고 가려웠으며, 샤워할 때 시원하려고 목욕 타월로 빡빡 문지르면서 넓게 더 커진 것 같다고 한다. 이상지질혈증으로 2년 전부터 fenofibrate/ezetimibe 160/10 mg 복합제를 복용 중이다. 혈압 108/68 mmHg, 맥박 84회/분, 호흡 16회/분, 체온 36.6°C이다. 검사 결과는 다음과 같다. 등 <사진>이다. 진단은? 혈액: Hb 13.8 g/dL, Hct 41%, WBC 2,800/mm³ (monocyte 11.0%, eosinophil 0.8%) platelet 200,000/mm³, BUN/Cr 12.7/0.73 mg/dL, AST/ALT 25/11 U/L, T-C/TG/HDL-C/LDL-C 189/92/56/113 mg/dL, ESR 10 mm/hr, hs-CRP 0.29 mg/dL (참고치, <1.0) 병터 KOH 도말 검사: 음성",
+ "options_raw": [
+  "건선",
+  "약진",
+  "농증승진",
+  "아토피피부염",
+  "알레르기접촉피부염"
+ ],
+ "options_clean": [
+  "건선",
+  "약진",
+  "농증승진",
+  "아토피피부염",
+  "알레르기접촉피부염"
+ ],
+ "rewrite": "ok"
+}

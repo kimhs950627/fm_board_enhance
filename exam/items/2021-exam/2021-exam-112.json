@@ -1,0 +1,31 @@
+{
+ "src_page": 24,
+ "qnum": "112",
+ "stem": "Lt. shoulder pain으로 내원. 관절운동범위 150 150 30 80? neer test는 음성",
+ "options": [
+  "glenohugmeral steroid",
+  "acromioclavicular lidocaine",
+  "acromioclavicular steroid"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-112",
+ "stem_clean": "Lt. shoulder pain으로 내원. 관절운동범위 150 150 30 80? neer test는 음성",
+ "options_clean": [
+  "glenohugmeral steroid",
+  "acromioclavicular lidocaine",
+  "acromioclavicular steroid"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['glenohugmeral', 'shoulder'] extra=['glenohumeral']"
+}

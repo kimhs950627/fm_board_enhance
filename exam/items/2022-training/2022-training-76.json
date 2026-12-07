@@ -1,0 +1,41 @@
+{
+ "src_page": 88,
+ "qnum": "76",
+ "stem": "27세 여자가 비만 관리를 위해 왔다. 비만 상담은 이번이 처음이다. 2년 전부터 조금씩 체중이 늘어오다가 최근 6개월 동안 9 kg 증가했다. 식사는 하루 두 끼를 먹고 종종 밥 대신 빵과 초콜릿으로 식사를 해결했으며, 간식으로 쿠키, 오렌지 쥬스 등을 먹는다. 근무 시간 동안 꽤 걷는 편이나 퇴근 후 시간을 내어 운동을 하지는 않는다. 기저질환이나 복용 중인 약물은 없다. 아버지가 고혈압과 당뇨병을 앓고 있다. 키 163 cm, 몸무게 75 kg, BMI 28.2, 허리둘레 91 cm, 혈압 116/76 mmHg, 맥박 74회/분, 호흡 18회/분, 체온 36.8도 이다. 우선 치료는?\nAST/ALT 17.6/16.7 U/L, BUN/Cr 7.6/0.66 mg/dL\nTotal cholesterol 188 mg/dL, TG 127 mg/dL, HDL 46.6 mg/dL, LDL 134 mg/dL\nGlucose 90 mg/dL, HbA1c 5.2%",
+ "options": [
+  "행동수정요법",
+  "orlistat 경구 투여",
+  "liraglutide 피하주사",
+  "naltrexone/bupropion 경구 투여",
+  "phentermine/topiramate 경구 투여"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "비만 - tx. : 식사요법 (500kcal 줄이면 일주일 0.5kg 체중 감량, 저열량 800-1200, 초저열량 400-600)\n약물 요법에 앞서 식사요법, 운동요법, 행동수정요법 등의 비약물요법을 실시한다. 3개월 이상 비약물 요법을 시행하였음에도 체중감량이 없고 다른 심혈관 위험인자가 1개 이상 동반된 환자에서는 약물요법을 고려한다. 식욕억제제의 병합요법은 권고하지 않는다.",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-76",
+ "answer_raw": "1",
+ "stem_raw": "27세 여자가 비만 관리를 위해 왔다. 비만 상담은 이번이 처음이다. 2년 전부터 조금씩 체중이 늘어오다가 최근 6개월 동안 9 kg 증가했다. 식사는 하루 두 끼를 먹고 종종 밥 대신 빵과 초콜릿으로 식사를 해결했으며, 간식으로 쿠키, 오렌지 쥬스 등을 먹는다. 근무 시간 동안 꽤 걷는 편이나 퇴근 후 시간을 내어 운동을 하지는 않는다. 기저질환이나 복용 중인 약물은 없다. 아버지가 고혈압과 당뇨병을 앓고 있다. 키 163 cm, 몸무게 75 kg, BMI 28.2, 허리둘레 91 cm, 혈압 116/76 mmHg, 맥박 74회/분, 호흡 18회/분, 체온 36.8도 이다. 우선 치료는?\nAST/ALT 17.6/16.7 U/L, BUN/Cr 7.6/0.66 mg/dL\nTotal cholesterol 188 mg/dL, TG 127 mg/dL, HDL 46.6 mg/dL, LDL 134 mg/dL\nGlucose 90 mg/dL, HbA1c 5.2%",
+ "stem_clean": "27세 여자가 비만 관리를 위해 왔다. 비만 상담은 이번이 처음이다. 2년 전부터 조금씩 체중이 늘어오다가 최근 6개월 동안 9 kg 증가했다. 식사는 하루 두 끼를 먹고 종종 밥 대신 빵과 초콜릿으로 식사를 해결했으며, 간식으로 쿠키, 오렌지 주스 등을 먹는다. 근무 시간 동안 꽤 걷는 편이나 퇴근 후 시간을 내어 운동을 하지는 않는다. 기저질환이나 복용 중인 약물은 없다. 아버지가 고혈압과 당뇨병을 앓고 있다. 키 163 cm, 몸무게 75 kg, BMI 28.2, 허리둘레 91 cm, 혈압 116/76 mmHg, 맥박 74회/분, 호흡 18회/분, 체온 36.8도이다. 우선 치료는? AST/ALT 17.6/16.7 U/L, BUN/Cr 7.6/0.66 mg/dL, Total cholesterol 188 mg/dL, TG 127 mg/dL, HDL 46.6 mg/dL, LDL 134 mg/dL, Glucose 90 mg/dL, HbA1c 5.2%",
+ "options_raw": [
+  "행동수정요법",
+  "orlistat 경구 투여",
+  "liraglutide 피하주사",
+  "naltrexone/bupropion 경구 투여",
+  "phentermine/topiramate 경구 투여"
+ ],
+ "options_clean": [
+  "행동수정요법",
+  "orlistat 경구 투여",
+  "liraglutide 피하주사",
+  "naltrexone/bupropion 경구 투여",
+  "phentermine/topiramate 경구 투여"
+ ],
+ "rewrite": "ok"
+}

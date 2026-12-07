@@ -1,0 +1,37 @@
+{
+ "src_page": 100,
+ "qnum": "81",
+ "stem": "25세 여자가 2개월 전부터 기침으로 밤에 자주 깨다고 왔다. 증상은 2시간 정도 지속되다가 없어지고 낮에는 증상이 없다. 과거력에서 천식은 없었고, 운동을 하는데 어려움은 없다. 가슴쓰림이 있어 famotidine 을 자주 복용했다고 한다. 혈압 120/80 mmHg, 맥박수 72회/분, 호흡 16회/분, 체온 36.8도 였고, 청진에서 호흡음은 정상이다. 치료제는?",
+ "options": [
+  "항히스타민제",
+  "항류코트리엔제",
+  "흡입스테로이드제",
+  "지속성 베타작용제",
+  "프로톤 펌프 억제제"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "[호흡기내과 / 소화기내과]\n★ 만성 기침 감별 : (1) 흡연자인 경우 COPD, 폐암\n(2) 비흡연자인 경우 ACEi, Asthma, PND, NAEB (Non-asthmatic eosinophilic bronchitis), GERD\n-> 약제, 천식 등 호흡기 증상 없음, 평소 속쓰림으로 위장관 약제 복용 중이며, GERD 가 해소가 잘되지 않아 만성 기침 지속되는 것으로 추정됨-> PPI\nFamotidine : H2 receptor blocker, 소화성궤양 용제 - GERD, gastric ulcer 등\n* 위식도 역류질환 (GERD) : 일과성 하부식도 괄약근 이완 (transient LES relaxation), 낮은 LES tone, hiatal hernia\n증상 : 가슴쓰림, 흉골하 작열감 (Heartburn), 산역류 증상, 만성 기침\n진단 : 전형적 증상만으로 진단 가능, 내시경, 24시간 식도 pH 측정\n치료 : 양성자 펌프 억제제 (PPI, 아침 식사30분 전)\n합병증 : 바렛식도\n답: 5) 프로톤 펌프 억제제",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-81",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2020-training/p0100-1.webp"
+ ],
+ "stem_clean": "25세 여자가 2개월 전부터 기침으로 밤에 자주 깨다고 왔다. 증상은 2시간 정도 지속되다가 없어지고 낮에는 증상이 없다. 과거력에서 천식은 없었고, 운동을 하는데 어려움은 없다. 가슴쓰림이 있어 famotidine 을 자주 복용했다고 한다. 혈압 120/80 mmHg, 맥박수 72회/분, 호흡 16회/분, 체온 36.8도 였고, 청진에서 호흡음은 정상이다. 치료제는?",
+ "options_clean": [
+  "항히스타민제",
+  "항류코트리엔제",
+  "흡입스테로이드제",
+  "지속성 베타작용제",
+  "프로톤 펌프 억제제"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['famotidine'] extra=[]"
+}

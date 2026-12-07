@@ -1,0 +1,40 @@
+{
+ "src_page": 7,
+ "qnum": "88",
+ "stem": "38세 여자. 반복되는 복통으로 내원. 하루 4번 무른 변 양상이며 배변 후 통증 호전되는 양상. 적절한 치료는?",
+ "options": [
+  "paroxetine",
+  "imipramine",
+  "loperamide",
+  "domperidone",
+  "cholestyramine"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-88",
+ "stem_raw": "38세 여자. 반복되는 복통으로 내원. 하루 4번 무른 변 양상이며 배변 후 통증 호전되는 양상. 적절한 치료는?",
+ "stem_clean": "38세 여자가 반복되는 복통으로 내원하였다. 하루 4번 무른 변을 보며 배변 후 통증이 호전되는 양상이다. 적절한 치료는?",
+ "options_raw": [
+  "paroxetine",
+  "imipramine",
+  "loperamide",
+  "domperidone",
+  "cholestyramine"
+ ],
+ "options_clean": [
+  "paroxetine",
+  "imipramine",
+  "loperamide",
+  "domperidone",
+  "cholestyramine"
+ ],
+ "rewrite": "ok"
+}

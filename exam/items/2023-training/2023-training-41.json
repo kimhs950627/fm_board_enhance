@@ -1,0 +1,47 @@
+{
+ "src_page": 37,
+ "qnum": "41",
+ "stem": "51세 남자가 갑자기 가슴 통증이 생겨 왔다. 왼쪽 앞가슴과 등 부위에 찢어지는 듯한 양상으로 통증 강도는 9/10이다. 10년 전부터 고혈압과 당뇨병으로 약물 복용 중이다. 오른팔 혈압 170/96 mmHg, 왼팔 혈압 138/80 mmHg, 맥박 86회/분, 호흡 16회/분, 체온 37.0℃이다. 호흡음과 심음은 정상이다. 심전도는 정상소견이다. 가슴 X선 <사진>과 가슴 컴퓨터 단층 촬영 <사진>이다. 조치는?",
+ "options": [
+  "enalaprilat",
+  "hydralazine",
+  "nicardipine",
+  "nitroprusside",
+  "nitroglycerine"
+ ],
+ "answer": "nitroprusside....?",
+ "answer_source": "가답안",
+ "explanation": "이 또한 논란이 있었던 문제로 제시된 Xray와 CT는 전형적인 대동맥 박리 소견입니다. 특히 심한 가슴통증과 함께 발생하는 불규칙한 혈압 차이(오른팔과 왼팔 혈압의 차이)를 볼때 급성 치료가 필요한 상황이라고 생각되어지는데. 이러한 상황에서는 우선적으로 BP와 HR을 조절해야합니다. 즉 혈관벽에 가해지는 Stress를 감소시키기위한 B-blocker (Contract 및 HR 감소) 와 Nitroprusside (혈관확장) 를 1차적으로사용하며 BB금기인 환자의 경우 CCB를 사용해 볼 수 있습니다.\n따라서 골라야할 약제가 너무 애매한데... 우선은 KMLE 정도의 수준에서 고를수 있는 Nitroprusside를 답으로 하겠습니다.\n㉮ enalaprilat: 정맥 주사용 ACE 억제제로, 혈압을 낮추는데 사용됩니다.\n㉯ hydralazine: 혈관 확장제로, 혈압을 낮추는데 사용되지만 대동맥 박리에는 일반적으로 선호되지 않습니다.\n㉰ nicardipine: 칼슘 채널 차단제로, 혈압을 조절하는 데 사용됩니다.\n㉱ nitroprusside: 강력한 혈관 확장제로, 대동맥 박리에서 혈압을 급속히 감소시키기 위해 사용됩니다. 심한 경우 이 약물이 종종 선택됩니다.\n㉲ nitroglycerine: 혈관 확장제로, 주로 협심증의 치료에 사용되며, 대동맥 박리에서는 혈압을 조절하는 주된 약물로는 사용되지 않습니다.\nKMLE – 대동맥박리의 치료\n1) BP/HR 조절: 혈관벽에 가해지는 stress를 줄여 rupture 예방\n(1) β-blocker: Contractility 및 HR 감소 (1st line)\n* α-blocking & β-blocking 효과를 가진 labetalol을 사용하기도 한다.\n(2) Nitroprusside: BB로 BP control(SBP < 120)이 되지 않을 경우 사용\n(3) non-DHP CCB: BB 금기 시 투여\n(4) ACEi/ARB: BP control에 추가적 도움\n* Nitroprusside는 β-blocker 없이 단독 사용 금지\n** Hydralazine 같은 direct vasodilator는 박리를 증가시킬 수 있어 금기",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "가슴 X선 사진",
+  "가슴 컴퓨터 단층 촬영 사진"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-41",
+ "answer_raw": "nitroprusside....?",
+ "stem_raw": "51세 남자가 갑자기 가슴 통증이 생겨 왔다. 왼쪽 앞가슴과 등 부위에 찢어지는 듯한 양상으로 통증 강도는 9/10이다. 10년 전부터 고혈압과 당뇨병으로 약물 복용 중이다. 오른팔 혈압 170/96 mmHg, 왼팔 혈압 138/80 mmHg, 맥박 86회/분, 호흡 16회/분, 체온 37.0℃이다. 호흡음과 심음은 정상이다. 심전도는 정상소견이다. 가슴 X선 <사진>과 가슴 컴퓨터 단층 촬영 <사진>이다. 조치는?",
+ "stem_clean": "51세 남자가 갑자기 가슴 통증이 생겨 내원하였다. 왼쪽 앞가슴과 등 부위에 찢어지는 듯한 양상으로 통증 강도는 9/10이다. 10년 전부터 고혈압과 당뇨병으로 약물 복용 중이다. 오른팔 혈압 170/96 mmHg, 왼팔 혈압 138/80 mmHg, 맥박 86회/분, 호흡 16회/분, 체온 37.0℃이다. 호흡음과 심음은 정상이다. 심전도는 정상 소견이다. 가슴 X선 <사진>과 가슴 컴퓨터 단층 촬영 <사진>이다. 조치는?",
+ "options_raw": [
+  "enalaprilat",
+  "hydralazine",
+  "nicardipine",
+  "nitroprusside",
+  "nitroglycerine"
+ ],
+ "options_clean": [
+  "enalaprilat",
+  "hydralazine",
+  "nicardipine",
+  "nitroprusside",
+  "nitroglycerine"
+ ],
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조): 가슴 X선 사진; 가슴 컴퓨터 단층 촬영 사진"
+}

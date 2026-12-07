@@ -1,0 +1,40 @@
+{
+ "src_page": 98,
+ "qnum": "97",
+ "stem": "72세 여자. 2주 전부터 항문 주위가 가렵고 따가워 내원하였다. 평소 기저귀를 차고 생활한다고 한다. 항문 주위 사진과 KOH 검사 사진이다. 진단은?",
+ "options": [
+  "impetigo",
+  "candidiasis",
+  "dermatophytosis",
+  "tinea vesicolor",
+  "exfoliative dermatitis"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "1] 가답안 By KMC : 2\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n사진은 귀저기피부염입니다. KOH에서 가는균사(Hypae)없이 Yeastform 만 관찰된다는 점을 생각하\n면 귀저기피부염-Candidiasis 를 진단하라는 문제로 보입니다. 따라서 답은 2번\n\n4] 오답선지 해설 By KMC :\n1. impetigo : 농가진은 KOH에서 Yeat가 보이지 않습니다.. 그리고 딱지를 주겠죠?\n3. dermatophytosis : 피부사상균, Tinea,,, Hypae가 주로 관찰됩니다\n4. tinea vesicolor : 어루러기: Spaghetti&meatballs 처럼 짧은균사+포자 섞여있습니다.\n5. exfoliative dermatitis : 박탈성피부염...광범위하게 전신으로오죠? KOH전균소견도 없습니다.\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n답: 2번 찍었습니다. (피부과학 교과서에 비albican candida는 KOH에서 균사가 잘 보이지 않는다\n함)\n(2020 전문의 시험과 같은 문제인듯. 교재 7권 p90)\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "항문 주위의 붉고 좁쌀 같은 발진이 있는 피부 사진",
+  "KOH 검사에서 다수의 둥근 포자가 관찰되는 현미경 사진"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-97",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2024-exam-kmc/p0098-1.webp"
+ ],
+ "stem_clean": "72세 여자. 2주 전부터 항문 주위가 가렵고 따가워 내원하였다. 평소 기저귀를 차고 생활한다고 한다. 항문 주위 사진과 KOH 검사 사진이다. 진단은?",
+ "options_clean": [
+  "impetigo",
+  "candidiasis",
+  "dermatophytosis",
+  "tinea vesicolor",
+  "exfoliative dermatitis"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['vesicolor'] extra=['versicolor']"
+}

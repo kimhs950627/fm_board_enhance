@@ -1,0 +1,46 @@
+{
+ "src_page": 151,
+ "qnum": null,
+ "stem": "24세 여자가 가슴이 멀리고, 숨이 차며 어지러워서 응급실로 왔다. 이런 증상은 이번이 처음으로 혈압 96/68 mmHg, 맥박수 분당 156회, 체온 36.5이고, 심전도 소견은 아래 <사진> 과 같다. 조치는?",
+ "options": [
+  "전극도자절제술",
+  "Digoxin 정맥 주사",
+  "Verapamil 경구 투여",
+  "Adenosine 정맥 주사",
+  "Metoprolol 경구 투여"
+ ],
+ "answer": "4",
+ "answer_source": "KMC",
+ "explanation": "[순환기내과] 발작성 심실상성 빈맥(PSVT) : 두근거림, 저혈압 - EKG narrow QRS, regular interval - IV adenosine, IV BB or CCB, Vagal maneuver, v/s unstable 이면 DC cardioversion\n예방 - BB, CCB, digitalis",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "여러 리드의 심전도 파형이 인쇄된 사진"
+ ],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-h38e3d156",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2020-training/p0151-page.webp"
+ ],
+ "stem_raw": "24세 여자가 가슴이 멀리고, 숨이 차며 어지러워서 응급실로 왔다. 이런 증상은 이번이 처음으로 혈압 96/68 mmHg, 맥박수 분당 156회, 체온 36.5이고, 심전도 소견은 아래 <사진> 과 같다. 조치는?",
+ "stem_clean": "24세 여자가 가슴이 멀리고, 숨이 차며 어지러워서 응급실로 왔다. 이런 증상은 이번이 처음으로, 혈압 96/68 mmHg, 맥박수 분당 156회, 체온 36.5℃이며, 심전도 소견은 아래 <사진>과 같다. 조치는?",
+ "options_raw": [
+  "전극도자절제술",
+  "Digoxin 정맥 주사",
+  "Verapamil 경구 투여",
+  "Adenosine 정맥 주사",
+  "Metoprolol 경구 투여"
+ ],
+ "options_clean": [
+  "전극도자절제술",
+  "Digoxin 정맥 주사",
+  "Verapamil 경구 투여",
+  "Adenosine 정맥 주사",
+  "Metoprolol 경구 투여"
+ ],
+ "rewrite": "ok"
+}

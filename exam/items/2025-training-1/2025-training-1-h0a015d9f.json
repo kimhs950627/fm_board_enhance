@@ -1,0 +1,43 @@
+{
+ "src_page": 17,
+ "qnum": null,
+ "stem": "55세 여자가 건강검진에서 간기능 검사에 이상이 있다고 왔다. 당뇨병, 이상지질혈증, 갑상샘저하증, 골감소증으로 메트포민, 피타바스타틴, 티록신, 칼슘-비타민 D 복합제를 복용 중이다. 흡연과 음주는 하지 않으며, 건강기능식품도 복용하지 않는다. 황달이나 간비대는 없다. 복부 초음파 검사 결과, 만성간질환에 부합하지만, 간내 결절은 없다. 진단은? Hb 13.8 g/dL, Hct 40.8%, WBC 5,350/mm³, platelet 263,000/mm³, FBS 124 mg/dL, HbA1c 6.2%, BUN/Cr 10.3/0.67 mg/dL, AST/ALT/GGT 39/30/310 U/L, ALP 276 U/L, total protein/albumin 9.3/4.5 mg/dL, T-C/TG/HDL-C/LDL-C 180/185/61/107 mg/dL, ESR 76 mm/hr, hs-CRP 0.20 mg/dL (참고치, <1.0), TSH 4.39 mIU/L (참고치, 0.34-4.25), HBsAg/Ab (-/+), HCV Ab (-), anti-mitochondrial Ab (+)",
+ "options": [
+  "cystic fibrosis",
+  "hemochromatosis",
+  "autoimmune cholangitis",
+  "primary biliary cholangitis",
+  "primary sclerosing cholangitis"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-1",
+ "id": "2025-training-1-h0a015d9f",
+ "images": [
+  "exam/images/2025-training-1/p0017-2.webp"
+ ],
+ "stem_raw": "55세 여자가 건강검진에서 간기능 검사에 이상이 있다고 왔다. 당뇨병, 이상지질혈증, 갑상샘저하증, 골감소증으로 메트포민, 피타바스타틴, 티록신, 칼슘-비타민 D 복합제를 복용 중이다. 흡연과 음주는 하지 않으며, 건강기능식품도 복용하지 않는다. 황달이나 간비대는 없다. 복부 초음파 검사 결과, 만성간질환에 부합하지만, 간내 결절은 없다. 진단은? Hb 13.8 g/dL, Hct 40.8%, WBC 5,350/mm³, platelet 263,000/mm³, FBS 124 mg/dL, HbA1c 6.2%, BUN/Cr 10.3/0.67 mg/dL, AST/ALT/GGT 39/30/310 U/L, ALP 276 U/L, total protein/albumin 9.3/4.5 mg/dL, T-C/TG/HDL-C/LDL-C 180/185/61/107 mg/dL, ESR 76 mm/hr, hs-CRP 0.20 mg/dL (참고치, <1.0), TSH 4.39 mIU/L (참고치, 0.34-4.25), HBsAg/Ab (-/+), HCV Ab (-), anti-mitochondrial Ab (+)",
+ "stem_clean": "55세 여자가 건강검진에서 간기능 검사에 이상이 있다고 왔다. 당뇨병, 이상지질혈증, 갑상샘저하증, 골감소증으로 메트포민, 피타바스타틴, 티록신, 칼슘-비타민 D 복합제를 복용 중이다. 흡연과 음주는 하지 않으며, 건강기능식품도 복용하지 않는다. 황달이나 간비대는 없다. 복부 초음파 검사 결과, 만성간질환에 부합하지만, 간내 결절은 없다. 진단은? Hb 13.8 g/dL, Hct 40.8%, WBC 5,350/mm³, platelet 263,000/mm³, FBS 124 mg/dL, HbA1c 6.2%, BUN/Cr 10.3/0.67 mg/dL, AST/ALT/GGT 39/30/310 U/L, ALP 276 U/L, total protein/albumin 9.3/4.5 mg/dL, T-C/TG/HDL-C/LDL-C 180/185/61/107 mg/dL, ESR 76 mm/hr, hs-CRP 0.20 mg/dL (참고치, <1.0), TSH 4.39 mIU/L (참고치, 0.34-4.25), HBsAg/Ab (-/+), HCV Ab (-), anti-mitochondrial Ab (+)",
+ "options_raw": [
+  "cystic fibrosis",
+  "hemochromatosis",
+  "autoimmune cholangitis",
+  "primary biliary cholangitis",
+  "primary sclerosing cholangitis"
+ ],
+ "options_clean": [
+  "cystic fibrosis",
+  "hemochromatosis",
+  "autoimmune cholangitis",
+  "primary biliary cholangitis",
+  "primary sclerosing cholangitis"
+ ],
+ "rewrite": "ok"
+}

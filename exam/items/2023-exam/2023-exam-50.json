@@ -1,0 +1,32 @@
+{
+ "src_page": 45,
+ "qnum": "50",
+ "stem": "55세 여환 심근경색(?)때문에 입원하느라 최근에 운동 못함(을 강조해주었습니다) 어깨 능동 수동 다 안됨 진단은? Adhesive capsulitis 보기에는 rotator cuff tear, biceps tendinitis, 등이 있었어요",
+ "options": [
+  "Adhesive capsulitis",
+  "rotator cuff tear",
+  "biceps tendinitis"
+ ],
+ "answer": "Adhesive capsulitis",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-50",
+ "answer_raw": "Adhesive capsulitis",
+ "stem_clean": "55세 여환 심근경색(?)때문에 입원하느라 최근에 운동 못함(을 강조해주었습니다) 어깨 능동 수동 다 안됨 진단은? Adhesive capsulitis 보기에는 rotator cuff tear, biceps tendinitis, 등이 있었어요",
+ "options_clean": [
+  "Adhesive capsulitis",
+  "Rotator cuff tear",
+  "Biceps tendinitis"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "option_count"
+}

@@ -1,0 +1,31 @@
+{
+ "src_page": 53,
+ "qnum": null,
+ "stem": "뇌경색?으로 aspirin 복용 중 PAOD 발생함 (한쪽 ABI 0.9 이하)",
+ "options": [
+  "cilostazole",
+  "pentoxyphylline"
+ ],
+ "answer": "cilostazole",
+ "answer_source": "작성자 추정",
+ "explanation": "이거 답맞는지요... 보기에 clopidogrel은 없었음",
+ "explanation_source": "작성자 메모",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "uncertain"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h40fe86ac",
+ "answer_raw": "cilostazole",
+ "stem_clean": "뇌경색?으로 aspirin 복용 중 PAOD 발생함 (한쪽 ABI 0.9 이하)",
+ "options_clean": [
+  "cilostazole",
+  "pentoxyphylline"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['paod'] extra=[]"
+}

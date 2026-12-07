@@ -1,0 +1,39 @@
+{
+ "src_page": 85,
+ "qnum": "84",
+ "stem": "10년 이상 당뇨병으로 치료받고 있는 73세 여자가 5일 전부터 입안이 따갑고 음식을 삼키기 어려워서 왔다. 입안 소견<사진>이다. 치료는?",
+ "options": [
+  "Nystatin",
+  "Acyclovir",
+  "Amoxicillin",
+  "Minocycline",
+  "Chlorhexidin"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "1] 가답안 By KMC : 5\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/inboardman/13268\n3] 해설 By KMC :\nOral Candidiasis입니다, 사진은 PseudoMembrane (거짓막) 소견 입니다.\n삼키기 힘들다 = 식도칸디다가능성 (or 진행형적 식도칸디다사진을 줬으면) 니스타틴은 경증에서 현\n탁액으로 주로 쓰기에 전신항진균제인 플루코나졸을 쓰는게 조금더 합당하겠습니다.\n\n4] 오답선지 해설 By KMC :\n1 .Nystatin : 구강내국한된 국소칸디다에서 1차치료, 식도침범은 플루코나졸입니다.\n2. Acyclovir : HSV..\n3. Amoxicillin : 항생제,,진균은 항진균제써야죠.\n4. Minocycline : 항생제,,진균은 항진균제써야죠.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "입을 벌린 혀 사진. 혀에 흰색 막이 두껍게 끼어 있음"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-84",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2024-exam-kmc/p0085-1.webp"
+ ],
+ "stem_clean": "10년 이상 당뇨병으로 치료받고 있는 73세 여자가 5일 전부터 입안이 따갑고 음식을 삼키기 어려워서 왔다. 입안 소견<사진>이다. 치료는?",
+ "options_clean": [
+  "Nystatin",
+  "Acyclovir",
+  "Amoxicillin",
+  "Minocycline",
+  "Chlorhexidin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['chlorhexidin'] extra=['chlorhexidine']"
+}

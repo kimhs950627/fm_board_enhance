@@ -1,0 +1,48 @@
+{
+ "src_page": 130,
+ "qnum": "107",
+ "stem": "58세 남자가 2주 전 시작된 왼쪽 아랫배 통증으로 왔다. 통증은 점점 심해지고 진통소염제 복용으로도 호전되지 않았으며, 금일 오전까지는 왼쪽 등까지도 통증이 있었다. 30년 전 치질 수술을 받았으며, 평소에 변비는 없으나 가끔 혈변을 본 적이 있다. 며칠 전부터 며칠째 변기가 붉게 될 정도의 혈변을 보았다. 최근 체중변화는 없고, 복통은 식사와 관계없이 지속된다. 혈압은 152/94 mmHg, 맥박수는 분당 72회, 체온은 36.6도 이고, 좌하복부 압통과 반발 압통이 있다. 혈액검사와 복부 컴퓨터단층촬영 <사진> 이다. 치료제는? WBC 22,000/mm3, platelet 564,000/mm3, Hb 11.9 g/dL, ESR 109 mm/h, CRP 110.55 mg/L, AST/ALT 22/23 U/L, total bilirubin 0.63 mg/dL, BUN/Cr 17.4/1.05 mg/dL, procalcitonin 0.07 ng/mL",
+ "options": [
+  "ceftriaxone",
+  "vancomycin",
+  "dexamethasone",
+  "piperacillin-tazobactam",
+  "cefoxitin + metronidazole"
+ ],
+ "answer": "4",
+ "answer_source": "답 변경 2023/01/27",
+ "explanation": "게실염(Diverticulitis) : 대장 부위 돌로 혈액 순환 장애 - diverticula 내에서 염증 반응, 출혈, 천공 - 증상: 복통, 고열, 항문 출혈 진단 - CT (가장 유용, pericolic abscess, 대장벽 비후 (>4mm), Barium enema, colonoscopy (천공 가능성 있어 금검사에서는 금기) 치료 - 무증상이면 치료, 대부분 내과적 치료 bowel rest, IV fluid, anti * Anti : Trimethoprim/Sulfamethoxazole or (Ciprofloxacin + Metronidazole) +- Ampicillin 대장게실염 항생제 치료 [2022 FM Board review 3권 소화기 p.89] - 외래: ciprofloxacin, metronidazole or amoxicillin/clavulanate - 입원: ceftriaxone, metronidazole, 단일로 piperacillin/tazobactam (타조신)",
+ "explanation_source": "소화기내과",
+ "images_hint": [
+  "복부 CT 이미지 - 축면과 관상면"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-107",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2021-training/p0130-page.webp"
+ ],
+ "stem_raw": "58세 남자가 2주 전 시작된 왼쪽 아랫배 통증으로 왔다. 통증은 점점 심해지고 진통소염제 복용으로도 호전되지 않았으며, 금일 오전까지는 왼쪽 등까지도 통증이 있었다. 30년 전 치질 수술을 받았으며, 평소에 변비는 없으나 가끔 혈변을 본 적이 있다. 며칠 전부터 며칠째 변기가 붉게 될 정도의 혈변을 보았다. 최근 체중변화는 없고, 복통은 식사와 관계없이 지속된다. 혈압은 152/94 mmHg, 맥박수는 분당 72회, 체온은 36.6도 이고, 좌하복부 압통과 반발 압통이 있다. 혈액검사와 복부 컴퓨터단층촬영 <사진> 이다. 치료제는? WBC 22,000/mm3, platelet 564,000/mm3, Hb 11.9 g/dL, ESR 109 mm/h, CRP 110.55 mg/L, AST/ALT 22/23 U/L, total bilirubin 0.63 mg/dL, BUN/Cr 17.4/1.05 mg/dL, procalcitonin 0.07 ng/mL",
+ "stem_clean": "58세 남자가 2주 전 시작된 왼쪽 아랫배 통증으로 왔다. 통증은 점점 심해지고 진통소염제 복용으로도 호전되지 않았으며, 금일 오전까지는 왼쪽 등까지도 통증이 있었다. 30년 전 치질 수술을 받았으며, 평소에 변비는 없으나 가끔 혈변을 본 적이 있다. 며칠 전부터 며칠째 변기가 붉게 될 정도의 혈변을 보았다. 최근 체중변화는 없고, 복통은 식사와 관계없이 지속된다. 혈압은 152/94 mmHg, 맥박수는 분당 72회, 체온은 36.6도이고, 좌하복부 압통과 반발 압통이 있다. 혈액검사와 복부 컴퓨터단층촬영 <사진>이다. 치료제는? WBC 22,000/mm3, platelet 564,000/mm3, Hb 11.9 g/dL, ESR 109 mm/h, CRP 110.55 mg/L, AST/ALT 22/23 U/L, total bilirubin 0.63 mg/dL, BUN/Cr 17.4/1.05 mg/dL, procalcitonin 0.07 ng/mL",
+ "options_raw": [
+  "ceftriaxone",
+  "vancomycin",
+  "dexamethasone",
+  "piperacillin-tazobactam",
+  "cefoxitin + metronidazole"
+ ],
+ "options_clean": [
+  "ceftriaxone",
+  "vancomycin",
+  "dexamethasone",
+  "piperacillin-tazobactam",
+  "cefoxitin + metronidazole"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,41 @@
+{
+ "src_page": 34,
+ "qnum": "33",
+ "stem": "30대 피아니스트가 무대에 설 때 과도한 긴장과 떨림을 호소하며 내원하였다. 평소 연습 때는 문제가 없으나, 공연 직전에 심장이 두근거리고 손 떨림이 심해 연주에 지장을 받는다고 한다. 이 환자의 증상을 완화하기 위해 공연 전에 투여할 약물은 무엇인가?",
+ "options": [
+  "Clonazepam",
+  "Alprazolam",
+  "Sertraline",
+  "Propranolol",
+  "Buspirone"
+ ],
+ "answer": "4",
+ "answer_source": "가답안 by KMC",
+ "explanation": "복기기반-KMC제작문제\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 4\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n불안장애의 일종인 수행불안입니다. 당연히 답은 즉각적인 완화를 제공하는 BB겠지요?\n\n4] 오답선지 해설 By KMC :\n1. Clonazepam : BDZ, 졸림 및 인지기능저하 유발가능, 특히 공연직전에 쓰면 집중력저하유발가능\n2. Alprazolam : BDZ, 졸림 및 인지기능저하 유발가능, 특히 공연직전에 쓰면 집중력저하유발가능\n3. Sertraline : SSRI, 효과올라오는데 2-3주 걸립니다\n5. Buspirone : GAD에 쓰긴하는데 SSRI처럼 효과발현까지 오래걸립니다.\n\n5] 채팅방 복기내용\n#. 30대 피아니스트. 무대 설 때 너무 떨림. 무대 전 투여할 약물?\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-33",
+ "answer_raw": "4",
+ "stem_raw": "30대 피아니스트가 무대에 설 때 과도한 긴장과 떨림을 호소하며 내원하였다. 평소 연습 때는 문제가 없으나, 공연 직전에 심장이 두근거리고 손 떨림이 심해 연주에 지장을 받는다고 한다. 이 환자의 증상을 완화하기 위해 공연 전에 투여할 약물은 무엇인가?",
+ "stem_clean": "30대 피아니스트가 무대에 설 때 과도한 긴장과 떨림을 호소하며 내원하였다. 평소 연습할 때는 문제가 없으나, 공연 직전에 심장이 두근거리고 손 떨림이 심해 연주에 지장을 받는다고 한다. 이 환자의 증상을 완화하기 위해 공연 전에 투여할 약물은 무엇인가?",
+ "options_raw": [
+  "Clonazepam",
+  "Alprazolam",
+  "Sertraline",
+  "Propranolol",
+  "Buspirone"
+ ],
+ "options_clean": [
+  "Clonazepam",
+  "Alprazolam",
+  "Sertraline",
+  "Propranolol",
+  "Buspirone"
+ ],
+ "rewrite": "ok"
+}

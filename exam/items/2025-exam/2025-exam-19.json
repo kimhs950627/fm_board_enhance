@@ -1,0 +1,43 @@
+{
+ "src_page": 11,
+ "qnum": "19",
+ "stem": "42세 남자, 조현병으로 정신과 병동 입원 중. 1일 전부터 38.3℃ 발열과 함께 심한 가려움을 동반한 피부병변이 전신에 발생했다. 진찰 시 몸통에 우세하게 구진·수포·농포·가피가 동시에 관찰되며 병동에서 10일 전 유사 증상으로 격리되었다. 호흡곤란은 없고, 점막 병변은 경미하다. 가능성 높은 진단은?",
+ "options": [
+  "Varicella",
+  "Herpes Zoster",
+  "Impetigo",
+  "Acne vulgaris",
+  "Drug Eruption"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-19",
+ "images": [
+  "exam/images/2025-exam/p0011-1.webp"
+ ],
+ "stem_raw": "42세 남자, 조현병으로 정신과 병동 입원 중. 1일 전부터 38.3℃ 발열과 함께 심한 가려움을 동반한 피부병변이 전신에 발생했다. 진찰 시 몸통에 우세하게 구진·수포·농포·가피가 동시에 관찰되며 병동에서 10일 전 유사 증상으로 격리되었다. 호흡곤란은 없고, 점막 병변은 경미하다. 가능성 높은 진단은?",
+ "stem_clean": "42세 남자로, 조현병으로 정신과 병동에 입원 중이다. 1일 전부터 38.3℃의 발열과 함께 심한 가려움을 동반한 피부병변이 전신에 발생했다. 진찰 시 몸통에 우세하게 구진·수포·농포·가피가 동시에 관찰되며, 병동에서 10일 전 유사 증상으로 격리되었다. 호흡곤란은 없고 점막 병변은 경미하다. 가능성이 높은 진단은?",
+ "options_raw": [
+  "Varicella",
+  "Herpes Zoster",
+  "Impetigo",
+  "Acne vulgaris",
+  "Drug Eruption"
+ ],
+ "options_clean": [
+  "Varicella",
+  "Herpes Zoster",
+  "Impetigo",
+  "Acne vulgaris",
+  "Drug Eruption"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,41 @@
+{
+ "src_page": 36,
+ "qnum": null,
+ "stem": "26세 여자가 최근 체중이 감소하고 몸이 많아지면서 약간 불안해졌다고 왔다. 2년 전 갑상선 기능저하증으로 진단 받고 약을 1년 동안 복용하다가 증상이 없고 약을 먹기가 번거로워 임의로 중단하였다. 임신을 한 적은 없다. 혈압 126/82 mmHg, 맥박 88회/분, 호흡 14회/분, 체온 37.0°C이다. 갑상선은 양측이 모두 커져 있고 압통은 없다. 갑상선 초음파 검사는 정상이며, 혈액검사 결과는 다음과 같다. 진단은? WBC 7,800/mm³, Hb 12.8 g/dL, Hct 38.4%, platelet 220,000/mm³, ESR 10 mm/hr, TSH 0.1 mIU/L (참고치, 0.34-4.25), fT4 2.4 ng/dL (참고치, 0.8-1.7), T3 184 ng/dL (참고치, 77-135), anti-TPO Ab positive, anti-TG Ab positive, TSI negative",
+ "options": [
+  "Hashitoxicosis",
+  "Graves' disease",
+  "painless thyroiditis",
+  "subacute thyroiditis",
+  "thyrotoxicosis factitia"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-h98cd9fff",
+ "images": [],
+ "stem_raw": "26세 여자가 최근 체중이 감소하고 몸이 많아지면서 약간 불안해졌다고 왔다. 2년 전 갑상선 기능저하증으로 진단 받고 약을 1년 동안 복용하다가 증상이 없고 약을 먹기가 번거로워 임의로 중단하였다. 임신을 한 적은 없다. 혈압 126/82 mmHg, 맥박 88회/분, 호흡 14회/분, 체온 37.0°C이다. 갑상선은 양측이 모두 커져 있고 압통은 없다. 갑상선 초음파 검사는 정상이며, 혈액검사 결과는 다음과 같다. 진단은? WBC 7,800/mm³, Hb 12.8 g/dL, Hct 38.4%, platelet 220,000/mm³, ESR 10 mm/hr, TSH 0.1 mIU/L (참고치, 0.34-4.25), fT4 2.4 ng/dL (참고치, 0.8-1.7), T3 184 ng/dL (참고치, 77-135), anti-TPO Ab positive, anti-TG Ab positive, TSI negative",
+ "stem_clean": "26세 여자가 최근 체중이 감소하고 몸이 많이 나가면서 약간 불안해졌다고 왔다. 2년 전 갑상선 기능저하증으로 진단받고 약을 1년 동안 복용하다가 증상이 없고 약을 먹기가 번거로워 임의로 중단하였다. 임신을 한 적은 없다. 혈압 126/82 mmHg, 맥박 88회/분, 호흡 14회/분, 체온 37.0°C이다. 갑상선은 양측이 모두 커져 있고 압통은 없다. 갑상선 초음파 검사는 정상이며, 혈액검사 결과는 다음과 같다. 진단은? WBC 7,800/mm³, Hb 12.8 g/dL, Hct 38.4%, platelet 220,000/mm³, ESR 10 mm/hr, TSH 0.1 mIU/L (참고치, 0.34-4.25), fT4 2.4 ng/dL (참고치, 0.8-1.7), T3 184 ng/dL (참고치, 77-135), anti-TPO Ab positive, anti-TG Ab positive, TSI negative",
+ "options_raw": [
+  "Hashitoxicosis",
+  "Graves' disease",
+  "painless thyroiditis",
+  "subacute thyroiditis",
+  "thyrotoxicosis factitia"
+ ],
+ "options_clean": [
+  "Hashitoxicosis",
+  "Graves' disease",
+  "painless thyroiditis",
+  "subacute thyroiditis",
+  "thyrotoxicosis factitia"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,39 @@
+{
+ "src_page": 10,
+ "qnum": "3",
+ "stem": "코 옆에 있는 BCC(사진), 70/m 얼굴에 점 있다고 내원, 건드리면 쉽게 출혈이 있다. 진단명은?",
+ "options": [
+  "epidermal nevus",
+  "senile hemangioma",
+  "malignant melanoma",
+  "basal cell carcinoma",
+  "squamous cell carcinoma"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "사진"
+ ],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-3",
+ "answer_raw": "4",
+ "stem_clean": "코 옆에 있는 BCC(사진), 70/m 얼굴에 점 있다고 내원, 건드리면 쉽게 출혈이 있다. 진단명은?",
+ "options_clean": [
+  "epidermal nevus",
+  "senile hemangioma",
+  "malignant melanoma",
+  "basal cell carcinoma",
+  "squamous cell carcinoma"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['bcc'] extra=[]",
+ "images": [
+  "exam/images/2020-exam/p0010-page.webp"
+ ]
+}

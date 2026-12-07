@@ -1,0 +1,24 @@
+{
+ "src_page": 45,
+ "qnum": "33",
+ "stem": "당뇨 위마비는 prokinetics 골랐어요",
+ "options": [],
+ "answer": "prokinetics",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-33",
+ "answer_raw": "prokinetics",
+ "stem_clean": "당뇨 위마비는 prokinetics 골랐어요",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['prokinetics'] extra=[]"
+}

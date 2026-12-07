@@ -1,0 +1,46 @@
+{
+ "src_page": 47,
+ "qnum": "39",
+ "stem": "49세 남자의 상부 위장관 내시경 <사진> 이다. 알코올성 간경변 환자이고, 토혈이나 흑색변은 없다. 혈압 120/80 mmHg, 맥박 68 회/분이다. 처치는?",
+ "options": [
+  "Varix ligation",
+  "Sclerosing therapy",
+  "L-tube irrigation",
+  "Calcium channel blocker 투여",
+  "Endoscopic cauterization"
+ ],
+ "answer": "1",
+ "answer_source": "원문",
+ "explanation": "[소화기내과] 식도정맥류(Esophageal varix) : 간경화, Portal hypertension, 정맥류 클 수록, 간기능 저하 될 수록 - 무통성 출혈 치료: (출혈 있으면) 기도 확보, 정맥로 확보, NG tube, 위세척 - EGD, Ligation 약물 치료 - Somatostatin/Octreotide, Terlipressin, ceftriaxone, 식도정맥류 결찰요법(EVL), 경화법(EVS) 출혈 예방 - beta blocker(propranolol), EVL",
+ "explanation_source": "원문",
+ "images_hint": [
+  "상부 위장관 내시경 사진"
+ ],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-39",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2020-training/p0047-page.webp"
+ ],
+ "stem_raw": "49세 남자의 상부 위장관 내시경 <사진> 이다. 알코올성 간경변 환자이고, 토혈이나 흑색변은 없다. 혈압 120/80 mmHg, 맥박 68 회/분이다. 처치는?",
+ "stem_clean": "49세 남자의 상부 위장관 내시경 사진이다. 알코올성 간경변 환자이고, 토혈이나 흑색변은 없다. 혈압 120/80 mmHg, 맥박 68회/분이다. 처치는?",
+ "options_raw": [
+  "Varix ligation",
+  "Sclerosing therapy",
+  "L-tube irrigation",
+  "Calcium channel blocker 투여",
+  "Endoscopic cauterization"
+ ],
+ "options_clean": [
+  "Varix ligation",
+  "Sclerosing therapy",
+  "L-tube irrigation",
+  "Calcium channel blocker 투여",
+  "Endoscopic cauterization"
+ ],
+ "rewrite": "ok"
+}

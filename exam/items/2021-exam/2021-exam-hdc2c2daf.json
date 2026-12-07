@@ -1,0 +1,23 @@
+{
+ "src_page": 30,
+ "qnum": null,
+ "stem": "34세 여 변비 일주일에 딱딱한변 1회 아랫배 누르면서 겨우 배변. 평소 식사량은 적음. 고식이섬유, 수분 섭취했지만 호전없음. 피지질상 특이소견 없었음",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-hdc2c2daf",
+ "stem_clean": "34세 여 변비 일주일에 딱딱한변 1회 아랫배 누르면서 겨우 배변. 평소 식사량은 적음. 고식이섬유, 수분 섭취했지만 호전없음. 피지질상 특이소견 없었음",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1'] extra=[]"
+}

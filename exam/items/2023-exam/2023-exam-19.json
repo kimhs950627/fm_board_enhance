@@ -1,0 +1,26 @@
+{
+ "src_page": 44,
+ "qnum": "19",
+ "stem": "임균 요도염 치료 1달 전에 받은 남환 계속 분비물이 나온다 치료는 ? 비임균 생각하고 독시사이클린 골랐습니다",
+ "options": [],
+ "answer": "독시사이클린",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "복원"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-19",
+ "stem_raw": "임균 요도염 치료 1달 전에 받은 남환 계속 분비물이 나온다 치료는 ? 비임균 생각하고 독시사이클린 골랐습니다",
+ "stem_clean": "1개월 전 임균 요도염 치료를 받은 남성 환자에게서 분비물이 계속 나온다. 치료는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "answer_raw": "독시사이클린"
+}

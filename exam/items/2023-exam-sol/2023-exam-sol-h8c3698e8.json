@@ -1,0 +1,33 @@
+{
+ "src_page": 92,
+ "qnum": null,
+ "stem": "갱년기 Hot flush 불면 환자 치료. 유방암으로 타목시펜 복용중 ?",
+ "options": [
+  "티볼론",
+  "부스피론",
+  "플루옥세틴"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "ocr",
+  "options_incomplete",
+  "answer_unknown"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h8c3698e8",
+ "stem_clean": "갱년기 Hot flush 불면 환자 치료. 유방암으로 타목시펜 복용중 ?",
+ "options_clean": [
+  "티볼론",
+  "부스피론",
+  "플루옥세틴"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['flush'] extra=[]"
+}

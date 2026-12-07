@@ -1,0 +1,33 @@
+{
+ "src_page": 6,
+ "qnum": "83",
+ "stem": "30세 여자가 오른쪽 하복부 통증을 주소로 내원, P/Ex상 RLQ Td(+), V/S BP 110/70 HR 100 RR 20 BT 37.2'C APCT 소견은 아래와 같다.(Appe 소견 주어짐) 진단은?",
+ "options": [
+  "장폐색",
+  "신농양",
+  "게실염",
+  "장간막염",
+  "충수염"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-83",
+ "stem_clean": "30세 여자가 오른쪽 하복부 통증을 주소로 내원, P/Ex상 RLQ Td(+), V/S BP 110/70 HR 100 RR 20 BT 37.2'C APCT 소견은 아래와 같다.(Appe 소견 주어짐) 진단은?",
+ "options_clean": [
+  "장폐색",
+  "신농양",
+  "게실염",
+  "장간막염",
+  "충수염"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['apct', 'appe', 'rlq'] extra=[]"
+}

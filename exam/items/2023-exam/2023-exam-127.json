@@ -1,0 +1,24 @@
+{
+ "src_page": 47,
+ "qnum": "127",
+ "stem": "살빠진 우울증 환자 치료 Mirtazapine",
+ "options": [],
+ "answer": "Mirtazapine",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-127",
+ "answer_raw": "Mirtazapine",
+ "stem_clean": "살빠진 우울증 환자 치료 Mirtazapine",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['mirtazapine'] extra=[]"
+}

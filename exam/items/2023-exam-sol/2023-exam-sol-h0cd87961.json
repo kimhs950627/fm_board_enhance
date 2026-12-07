@@ -1,0 +1,25 @@
+{
+ "src_page": 89,
+ "qnum": null,
+ "stem": "안압상승+녹내장안저검사소견",
+ "options": [],
+ "answer": "시야검사",
+ "answer_source": "전공의 카페",
+ "explanation": "좌우 시력이 0.2/0.3 이고 좌우 안압은 18/19 였어요. 건강검진 수치들 몇 개 주어졌는데 다 정상이었어요.",
+ "explanation_source": "전공의 카페",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h0cd87961",
+ "answer_raw": "시야검사",
+ "stem_raw": "안압상승+녹내장안저검사소견",
+ "stem_clean": "안압 상승과 녹내장 안저검사 소견이 있을 때 고려할 수 있는 것은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

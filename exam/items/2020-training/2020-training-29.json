@@ -1,0 +1,39 @@
+{
+ "src_page": 32,
+ "qnum": "29",
+ "stem": "30세 남자가 2년 전 부터 근무력감, 감각 이상, 야뇨를 주소로 내원하였다. 1년 전 부터 고혈압을 진단받고 이뇨제를 복용하였으나, 복용 후 증상이 악화되어 6개월만에 약은 중단하였다. 혈압 140/100 mmHg, 맥박수는 분당 80회, 호흡수는 분당 18회였고 검사소견은 아래와 같다. 우선 시행할 검사는?\nBUN/Cr 12/1.2 mg/dL, 혈청 Na 140 mEq/L, K 2.8 mEq/L, Cl 100 mEq/L, plasma renin activity 0.1 ng/mL/hr (정상 1-2.5 ng/mL/hr), aldosterone 40 ng/dL (참고치 < 15 ng/dL)",
+ "options": [
+  "Low dose dexamethasone suppression test",
+  "IV saline loading test",
+  "24 hour urine catecholamine",
+  "Renal scan",
+  "CRH stimulation test"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "[내분비내과]\n알도스테론증 (Mineralocorticoid excess) : Aldosterone-producing adenoma, bilateral adrenal hyperplasia\n증상 : 고혈압, 저칼륨혈증 (근육 쇠약, 마비), EKG 변화 (U wave), 소변 농축력 감소 (다음, 다뇨, 야뇨)\n검사 : plasma aldosterone / plasma renin activity ratio 측정, 확진은 생리식염수 부하검사 (Saline loading test)\n생리식염수 부하 검사 - 4h 동안 2L saline 주입해서 aldosterone 이 suppression <5ng/dL 되지 않음\n치료 : Adrenalectomy, 수술 안되면 spironolactone, eplerenon (aldosterone rc. antagonist)\n=> K 낮음, renin 낮음, aldosterone 높음, ARR = 40/0.1 = 400 > 15 ng/dL\n답: 2) IV saline loading test (편집자 주: 우선 시행인데 왜 확진 검사인지 모르겠습니다...)\ncf. Low dose dexamethasone suppression test : Cushing syndrome, excess cortisol\n24 hour urine catecholamine : Pheochromocytoma (크롬친화세포종) - 고혈압+ 두통, 발한, 심계항진 - 수술, a-blocker (phenoxybenzamine)\nRenal scan : 요로계 폐쇄 환자의 진단과 치료 전·후의 추적검사\nCRH stimulation test : Adrenal insufficiency (부신기능부전) - 전신 쇠약감, 무력 - 스테로이드",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "duplicate"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-29",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2020-training/p0032-1.webp"
+ ],
+ "stem_clean": "30세 남자가 2년 전 부터 근무력감, 감각 이상, 야뇨를 주소로 내원하였다. 1년 전 부터 고혈압을 진단받고 이뇨제를 복용하였으나, 복용 후 증상이 악화되어 6개월만에 약은 중단하였다. 혈압 140/100 mmHg, 맥박수는 분당 80회, 호흡수는 분당 18회였고 검사소견은 아래와 같다. 우선 시행할 검사는?\nBUN/Cr 12/1.2 mg/dL, 혈청 Na 140 mEq/L, K 2.8 mEq/L, Cl 100 mEq/L, plasma renin activity 0.1 ng/mL/hr (정상 1-2.5 ng/mL/hr), aldosterone 40 ng/dL (참고치 < 15 ng/dL)",
+ "options_clean": [
+  "Low dose dexamethasone suppression test",
+  "IV saline loading test",
+  "24 hour urine catecholamine",
+  "Renal scan",
+  "CRH stimulation test"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.1', '1.2', '12', '15', '2.5'] extra=[]"
+}

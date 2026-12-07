@@ -1,0 +1,25 @@
+{
+ "src_page": 47,
+ "qnum": "119",
+ "stem": "린네양성, 웨버 왼쪽으로 편위 : 오른쪽 감각신경성 난청",
+ "options": [],
+ "answer": "오른쪽 감각신경성 난청",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-119",
+ "answer_raw": "오른쪽 감각신경성 난청",
+ "stem_raw": "린네양성, 웨버 왼쪽으로 편위 : 오른쪽 감각신경성 난청",
+ "stem_clean": "린네 검사 양성, 베버 검사 왼쪽 편위: 오른쪽 감각신경성 난청",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

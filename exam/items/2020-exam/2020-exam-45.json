@@ -1,0 +1,38 @@
+{
+ "src_page": 12,
+ "qnum": "45",
+ "stem": "65세 여자 심와부 통증으로 내원. 일주일 전 김치 담그다가 심와부 통증이 있었으며 식은땀이 났으나 30분 후 회복된 바 있었다. 내원하여 시행한 검사에서 Troponin I 0.33 (정상치 <0.045) lipase 상승 (다른 lab 수치들 있었으나 기억나지 않으며 대체로 wnl) 보였다. 심전도가 다음과 같을 때 진단은? (심전도 : ST elevation 없는 심전도, v3,4,5 에서 st depression, t wave inversion)",
+ "options": [
+  "안정협심증",
+  "불안정 협심증",
+  "NSTEMI",
+  "STEMI",
+  "비후성 심근증"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "심전도: ST elevation 없는 심전도, v3,4,5에서 ST depression, T wave inversion"
+ ],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-45",
+ "images": [
+  "exam/images/2020-exam/p0012-1.webp"
+ ],
+ "stem_clean": "65세 여자 심와부 통증으로 내원. 일주일 전 김치 담그다가 심와부 통증이 있었으며 식은땀이 났으나 30분 후 회복된 바 있었다. 내원하여 시행한 검사에서 Troponin I 0.33 (정상치 <0.045) lipase 상승 (다른 lab 수치들 있었으나 기억나지 않으며 대체로 wnl) 보였다. 심전도가 다음과 같을 때 진단은? (심전도 : ST elevation 없는 심전도, v3,4,5 에서 st depression, t wave inversion)",
+ "options_clean": [
+  "안정협심증",
+  "불안정 협심증",
+  "NSTEMI",
+  "STEMI",
+  "비후성 심근증"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['345', 'lab', 'wnl'] extra=['3', '4', '5']"
+}

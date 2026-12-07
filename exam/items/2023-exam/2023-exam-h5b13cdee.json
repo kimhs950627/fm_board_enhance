@@ -1,0 +1,30 @@
+{
+ "src_page": 49,
+ "qnum": null,
+ "stem": "copd 치료문제 있었고 보기에 3번 salbutamol 5번 tiotropium 있었던 문제. 답이 뭘까요?",
+ "options": [
+  "salbutamol",
+  "tiotropium"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "uncertain"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h5b13cdee",
+ "stem_clean": "copd 치료문제 있었고 보기에 3번 salbutamol 5번 tiotropium 있었던 문제. 답이 뭘까요?",
+ "options_clean": [
+  "salbutamol",
+  "tiotropium"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['3', '5'] extra=[]"
+}

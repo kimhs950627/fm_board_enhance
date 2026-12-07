@@ -1,0 +1,48 @@
+{
+ "src_page": 104,
+ "qnum": "117",
+ "stem": "58세 남자가 가슴 통증으로 왔다. 어지럼증과 호흡곤란이 있다. 항고혈압제 복용 중이다. 혈압 80/50 mmHg, 호흡 20회/분, 체온 36.8℃이다. 심전도 <사진>이다. 조치는?",
+ "options": [
+  "adenosine",
+  "lidocaine",
+  "dopamine",
+  "amiodarone",
+  "cardioversion"
+ ],
+ "answer": "마) DC 카디오",
+ "answer_source": "가답안",
+ "explanation": "EKG는 QRS Complex가 계속됩니다 VT네요 BP 80/50 + 흉통, 어지럼증 등등 : 혈역학적불안정 상태 네요 Tx는 즉각적인 DC CardioVersion 입니다. [오답선지 해설] ㉮ adenosine: 상심실성 빈맥(SVT)의 치료에 사용됩니다 ㉯ lidocaine: Stable 한 VT에 써볼수 있습니다. 현재는 혈역학적 unstabale 이라 DC Cardio 부터합니다. ㉰ dopamine: 혈압낮아서 써볼수는 있겠는데 1차치료는 아니죠 ㉱ amiodarone: 현재는 혈역학적 unstabale 이라 DC Cardio 부터합니다.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "심전도 <사진>"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-117",
+ "answer_raw": "마) DC 카디오",
+ "images": [
+  "exam/images/2023-training/p0104-1.webp"
+ ],
+ "stem_raw": "58세 남자가 가슴 통증으로 왔다. 어지럼증과 호흡곤란이 있다. 항고혈압제 복용 중이다. 혈압 80/50 mmHg, 호흡 20회/분, 체온 36.8℃이다. 심전도 <사진>이다. 조치는?",
+ "stem_clean": "58세 남자가 가슴 통증으로 왔다. 어지럼증과 호흡곤란이 있다. 항고혈압제 복용 중이다. 혈압 80/50 mmHg, 호흡 20회/분, 체온 36.8℃이다. 심전도는 <사진>과 같다. 조치는?",
+ "options_raw": [
+  "adenosine",
+  "lidocaine",
+  "dopamine",
+  "amiodarone",
+  "cardioversion"
+ ],
+ "options_clean": [
+  "adenosine",
+  "lidocaine",
+  "dopamine",
+  "amiodarone",
+  "cardioversion"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,27 @@
+{
+ "src_page": 4,
+ "qnum": null,
+ "stem": "아버지 폐장암인 딸이 걱정이 되어 해야할 검사는",
+ "options": [],
+ "answer": "1",
+ "answer_source": "원문추정",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "split",
+  "추정"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-h4cf52868",
+ "answer_raw": "CA 19-9",
+ "stem_raw": "아버지 폐장암인 딸이 걱정이 되어 해야할 검사는",
+ "stem_clean": "아버지가 폐암인 딸이 걱정되어 시행해야 할 검사는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

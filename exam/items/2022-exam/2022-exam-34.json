@@ -1,0 +1,25 @@
+{
+ "src_page": 2,
+ "qnum": "34",
+ "stem": "위에 용종있는데 아빠 대장암",
+ "options": [],
+ "answer": "대장내시경 해봐야됨",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-34",
+ "answer_raw": "대장내시경 해봐야됨",
+ "stem_raw": "위에 용종있는데 아빠 대장암",
+ "stem_clean": "환자의 아버지가 대장암 병력이 있는 상태에서 용종이 발견된 경우, 다음 중 가장 적절한 것은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

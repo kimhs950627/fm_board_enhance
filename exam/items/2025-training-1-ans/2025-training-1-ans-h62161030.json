@@ -1,0 +1,36 @@
+{
+ "src_page": 13,
+ "qnum": null,
+ "stem": "19세 남자가 소변 검사에서 단백뇨가 있다고 왔다. 현재 불편한 증상은 없다. 혈압 120/80 mmHg, 맥박 70회/분, 호흡 20회/분, 체온은 36.8°C이다. 검사 결과는 다음과 같다. 조치는?\n\n혈액: Hb 14.9 g/dL, WBC 5,600/mm³,\nplatelet 175,000/mm³,\nBUN/Cr 12/0.6 mg/dL, Na⁺/K⁺/Cl⁻ 136/4.0/109 mEq/L\n소변: SG 1.018, glucose (-), protein (±),\nRBC 0-1/HPF, WBC 0-1/HPF,\n보행 후 protein (2+), 24시간 단백 600 mg",
+ "options": [
+  "추적 관찰",
+  "저용량 아스피린 경구 투여",
+  "글루코코르티코이드 경구 투여",
+  "비스테로이드소염제 경구 투여",
+  "안지오텐신전환효소억제제 경구 투여"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-h62161030",
+ "images": [
+  "exam/images/2025-training-1-ans/p0013-1.webp"
+ ],
+ "stem_clean": "19세 남자가 소변 검사에서 단백뇨가 있다고 왔다. 현재 불편한 증상은 없다. 혈압 120/80 mmHg, 맥박 70회/분, 호흡 20회/분, 체온은 36.8°C이다. 검사 결과는 다음과 같다. 조치는?\n\n혈액: Hb 14.9 g/dL, WBC 5,600/mm³,\nplatelet 175,000/mm³,\nBUN/Cr 12/0.6 mg/dL, Na⁺/K⁺/Cl⁻ 136/4.0/109 mEq/L\n소변: SG 1.018, glucose (-), protein (±),\nRBC 0-1/HPF, WBC 0-1/HPF,\n보행 후 protein (2+), 24시간 단백 600 mg",
+ "options_clean": [
+  "추적 관찰",
+  "저용량 아스피린 경구 투여",
+  "글루코코르티코이드 경구 투여",
+  "비스테로이드소염제 경구 투여",
+  "안지오텐신전환효소억제제 경구 투여"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0', '0.6', '1', '1.018', '109'] extra=[]"
+}

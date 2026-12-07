@@ -1,0 +1,34 @@
+{
+ "src_page": 24,
+ "qnum": "12",
+ "stem": "40대 여자 건강검진에서 1.5cm? 0.8cm? 오른쪽 갑상선 결절. tsh 0.05일때 다음 검사는?",
+ "options": [
+  "fu",
+  "thyroid scan",
+  "fna",
+  "lobectomy",
+  "total thyroidectomy"
+ ],
+ "answer": "나",
+ "answer_source": "원문(답 표시)",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-12",
+ "answer_raw": "나",
+ "stem_clean": "40대 여자 건강검진에서 1.5cm? 0.8cm? 오른쪽 갑상선 결절. tsh 0.05일때 다음 검사는?",
+ "options_clean": [
+  "fu",
+  "thyroid scan",
+  "fna",
+  "lobectomy",
+  "total thyroidectomy"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['tsh'] extra=['follow-up']"
+}

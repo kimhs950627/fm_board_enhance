@@ -1,0 +1,24 @@
+{
+ "src_page": 46,
+ "qnum": "86",
+ "stem": "금연하고 싶은 아저씨 근데 우울함 줄 약은? : 부프로피온",
+ "options": [],
+ "answer": "부프로피온",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-86",
+ "answer_raw": "부프로피온",
+ "stem_clean": "금연하고 싶은 아저씨 근데 우울함 줄 약은? : 부프로피온",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "option_count"
+}

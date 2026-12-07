@@ -1,0 +1,35 @@
+{
+ "src_page": 74,
+ "qnum": "84",
+ "stem": "45세 여자가 건강검진에서 고혈압, 당뇨병, 이상지질혈증을 진단받고 약을 복용한 2주 후부터 배뇨통, 잔뇨감과 빈뇨가 있다며 왔다. 혈압 130/80 mmHg, 맥박 80회/분, 호흡 14회/분, 체온 36.8℃이다. 검사 결과는 다음과 같다. 원인 약제는? 혈액: Hb 12.3 g/dL, Hct 37.0%, WBC 6,870/mm3, platelet 162,000/mm3 FBS 145 mg/dL, BUN/Cr 16/0.9 mg/dL 소변: glucose(3+), protein(±), WBC many/HPF, RBC 2-4/HPF",
+ "options": [
+  "dapagli[ozin",
+  "metformin",
+  "cobalamin",
+  "amlodipine",
+  "aspirin"
+ ],
+ "answer": "가) Dapagliwozin",
+ "answer_source": "가답안",
+ "explanation": "배뇨통 잔뇨감 빈뇨는 요로감염 혹은 세균성방광염의 가능성을 시사합니다. 다만 소변검사에서 3+과 WBC가 다수 관찰되는데 이는 SGLT2i 인 Dapagliwozin에서 볼 수 있는데요 SGLT2i 는 신장에서 당의 재흡수를 감소시켜 소변으로 당을 배출시키는데 이 과정에서 요로감염이나 소변검사 이상 결과가 나올수 있습니다. 오답선지 해설 By KMC : ㉯ metformin : 요로 감염과 관련된 부작용은 드물며 주로 위장관 부작용(복통, 설사 등)이 나타납니다. ㉰ cobalamin : 비타민 B12, 요로 감염 증상과 관련이 없으며, 배뇨 증상과도 무관합니다. ㉱ amlodipine : CCB. 주로 부작용으로 부종이나 두통이 나타날 수 있으며, 요로 감염과 관련된 부작용은 없습니다. ㉲ aspirin : 요로 감염을 일으키지 않습니다.",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-84",
+ "answer_raw": "가) Dapagliwozin",
+ "stem_clean": "45세 여자가 건강검진에서 고혈압, 당뇨병, 이상지질혈증을 진단받고 약을 복용한 2주 후부터 배뇨통, 잔뇨감과 빈뇨가 있다며 왔다. 혈압 130/80 mmHg, 맥박 80회/분, 호흡 14회/분, 체온 36.8℃이다. 검사 결과는 다음과 같다. 원인 약제는? 혈액: Hb 12.3 g/dL, Hct 37.0%, WBC 6,870/mm3, platelet 162,000/mm3 FBS 145 mg/dL, BUN/Cr 16/0.9 mg/dL 소변: glucose(3+), protein(±), WBC many/HPF, RBC 2-4/HPF",
+ "options_clean": [
+  "dapagli[ozin",
+  "metformin",
+  "cobalamin",
+  "amlodipine",
+  "aspirin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['dapagli', 'ozin'] extra=['dapagliflozin']"
+}

@@ -1,0 +1,40 @@
+{
+ "src_page": 41,
+ "qnum": "35",
+ "stem": "81세 남자가 3일 전부터 갑자기 오른쪽 발이 부어오르고 걸을 때 아프다며 왔다. 발등이 부어 발바닥을 데고 걷지 못하고 뒷꿈치로 살살 걸어다녀야 하며, 2일 전 술을 마시고 2시간 동안 쉬지 않고 걸은 적이 있다. 혈압 138/85 mmHg, 맥박 80회/분, 호흡 18회/분, 체온 36.2도 이다. 다음은 혈액검사 결과와 오른발 사진 <사진1> 과 발 이중에너지컴퓨터단층촬영 (Dual-energy CT) <사진2> 이다. 치료제는?\nWBC 9,300/mm3, ESR 28 mm/h, CRP 2.87 mg/L, 요산 7.6 mg/dL\nBUN 36.6 mg/dL, Cr 1.87 mg/dL, eGFR 38 mL/min/1.73 m2",
+ "options": [
+  "naproxen",
+  "colchicine",
+  "allopurinol",
+  "prednisolone",
+  "acetaminophen"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "[류마티스내과]\n통풍 gout\n- sx. : 1st MTP joint, recurrent typical episodes, soft tissue swelling, 과음, 생선\n- 24시간 이내 시작 하는 것이 효과적\n- dx. : 관절 천자, 듀얼 에너지 컴퓨터단층촬영 (DECT)\n- tx. : NSAIDs, glucocorticoid, colchicine cf. 한두개 관절인 경우 - 관절내 당질코르티코이드 주사\n요산수치 낮춤 - febuxostat (신기능 관계없이 사용 가능), allopurinol\n배설촉진제 - probenecid, benzbromarone\nQ. 급성 통풍 이후, 통증은 가라 앉음, 치료 어떤거? - febuxostat, allopurinol, benzbromarone\n=> 1st MTP joint pain, 급성이므로 증상 조절, Cr 높아서 NSAIDs 불가, glucocorticoid 사용",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "오른발 사진 <사진1>",
+  "발 이중에너지컴퓨터단층촬영 (Dual-energy CT) <사진2>"
+ ],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-35",
+ "answer_raw": "4",
+ "stem_clean": "81세 남자가 3일 전부터 갑자기 오른쪽 발이 부어오르고 걸을 때 아프다며 왔다. 발등이 부어 발바닥을 데고 걷지 못하고 뒷꿈치로 살살 걸어다녀야 하며, 2일 전 술을 마시고 2시간 동안 쉬지 않고 걸은 적이 있다. 혈압 138/85 mmHg, 맥박 80회/분, 호흡 18회/분, 체온 36.2도 이다. 다음은 혈액검사 결과와 오른발 사진 <사진1> 과 발 이중에너지컴퓨터단층촬영 (Dual-energy CT) <사진2> 이다. 치료제는?\nWBC 9,300/mm3, ESR 28 mm/h, CRP 2.87 mg/L, 요산 7.6 mg/dL\nBUN 36.6 mg/dL, Cr 1.87 mg/dL, eGFR 38 mL/min/1.73 m2",
+ "options_clean": [
+  "naproxen",
+  "colchicine",
+  "allopurinol",
+  "prednisolone",
+  "acetaminophen"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1.73', '1.87', '2.87', '28', '36.6'] extra=[]",
+ "images": [
+  "exam/images/2022-training/p0041-page.webp"
+ ]
+}

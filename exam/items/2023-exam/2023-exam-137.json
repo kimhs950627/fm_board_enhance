@@ -1,0 +1,25 @@
+{
+ "src_page": 47,
+ "qnum": "137",
+ "stem": "특발성 부종 조치는? 압박스타킹?",
+ "options": [],
+ "answer": "압박스타킹",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-137",
+ "answer_raw": "압박스타킹",
+ "stem_raw": "특발성 부종 조치는? 압박스타킹?",
+ "stem_clean": "특발성 부종의 치료는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

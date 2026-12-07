@@ -1,0 +1,36 @@
+{
+ "src_page": 53,
+ "qnum": "1교시 106",
+ "stem": "젊은 남자. 어제부터 시작된 왼쪽 무릎. 양쪽 손목. 손가락. 허리 통증으로 내원함. 2주전 설사로 입원했다가 퇴원했고. 퇴원 후 미열과 피로감 있었음. 현재 결막충혈(+). 무릎에는 압통 동반되었음. 치료는? Hb 11정대, wbc 1만 이하(neutrophil 64%), CRP 약간 상승, BUN/Cr 정상 (나머지 Lab 소견은 크게 이상없었던 걸로 기억합니다.) Rheumatoid factor 10, 항핵항체 음성",
+ "options": [
+  "Ceftriaxone",
+  "methotrexate",
+  "naproxen",
+  "sulfasalazine",
+  "acetaminophen"
+ ],
+ "answer": "3",
+ "answer_source": "원문(답: 3?)",
+ "explanation": "106번에 눈 관련 무슨 증상 있지 않았나요? 그거 보고 반응성 관절염으로 생각한듯..",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-1",
+ "answer_raw": "3",
+ "stem_clean": "젊은 남자. 어제부터 시작된 왼쪽 무릎. 양쪽 손목. 손가락. 허리 통증으로 내원함. 2주전 설사로 입원했다가 퇴원했고. 퇴원 후 미열과 피로감 있었음. 현재 결막충혈(+). 무릎에는 압통 동반되었음. 치료는? Hb 11정대, wbc 1만 이하(neutrophil 64%), CRP 약간 상승, BUN/Cr 정상 (나머지 Lab 소견은 크게 이상없었던 걸로 기억합니다.) Rheumatoid factor 10, 항핵항체 음성",
+ "options_clean": [
+  "Ceftriaxone",
+  "methotrexate",
+  "naproxen",
+  "sulfasalazine",
+  "acetaminophen"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['lab'] extra=[]"
+}

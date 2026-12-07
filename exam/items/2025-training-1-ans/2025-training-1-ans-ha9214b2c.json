@@ -1,0 +1,40 @@
+{
+ "src_page": 66,
+ "qnum": null,
+ "stem": "13세 남아가 왼쪽 무릎이 아프다며 왔다. 경골 조면(tibial tuberosity)부위가 아프다고 하며, 계단을 오르거나 농구를 하면서 점프를 하면 통증이 심해진다. 슬개골 약간 하방의 경골 결절부 압통, 부종이 있다. 무릎 X선 검사에서 왼쪽 경골 결절 골단 분리가 보인다. 진단은?",
+ "options": [
+  "pseudogout",
+  "patellar fracture",
+  "infrapatellar bursitis",
+  "systemic scleroderma",
+  "Osgood-Schlatter disease"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-ha9214b2c",
+ "stem_raw": "13세 남아가 왼쪽 무릎이 아프다며 왔다. 경골 조면(tibial tuberosity)부위가 아프다고 하며, 계단을 오르거나 농구를 하면서 점프를 하면 통증이 심해진다. 슬개골 약간 하방의 경골 결절부 압통, 부종이 있다. 무릎 X선 검사에서 왼쪽 경골 결절 골단 분리가 보인다. 진단은?",
+ "stem_clean": "13세 남아가 왼쪽 무릎 통증을 주소로 내원하였다. 경골 조면(tibial tuberosity) 부위가 아프다고 하며, 계단을 오르거나 농구를 하면서 점프를 하면 통증이 심해진다. 슬개골 약간 하방의 경골 결절부에 압통과 부종이 있다. 무릎 X선 검사에서 왼쪽 경골 결절 골단 분리가 보인다. 진단은?",
+ "options_raw": [
+  "pseudogout",
+  "patellar fracture",
+  "infrapatellar bursitis",
+  "systemic scleroderma",
+  "Osgood-Schlatter disease"
+ ],
+ "options_clean": [
+  "pseudogout",
+  "patellar fracture",
+  "infrapatellar bursitis",
+  "systemic scleroderma",
+  "Osgood-Schlatter disease"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "2020-training-99",
+ "division": "호흡기",
+ "topic": "총론",
+ "subtopic": "총론",
+ "confidence": 0.55,
+ "reason": "ARDS 의심, ABGA로 진단; 호흡기 응급에 가까우나 호흡기 총론 배정",
+ "reclassified": true
+}

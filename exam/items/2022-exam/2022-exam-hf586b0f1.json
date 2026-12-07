@@ -1,0 +1,25 @@
+{
+ "src_page": 49,
+ "qnum": null,
+ "stem": "# 할머니 기억력 떨어진다고 하고 가성치매 같은 증상들이나 보기에는 가성치매 없었음",
+ "options": [],
+ "answer": "우울증",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-hf586b0f1",
+ "answer_raw": "우울증",
+ "stem_raw": "# 할머니 기억력 떨어진다고 하고 가성치매 같은 증상들이나 보기에는 가성치매 없었음",
+ "stem_clean": "할머니가 기억력이 떨어진다고 하며 가성치매 같은 증상들이 있었으나, 보기에는 가성치매가 없었음.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

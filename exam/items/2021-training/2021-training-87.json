@@ -1,0 +1,37 @@
+{
+ "src_page": 108,
+ "qnum": "87",
+ "stem": "48세 남자가 3주 전부터 피곤해서 왔다. 공막에 황달이 있고, 양쪽 손바닥에 홍반이 보였다. 혈압은 120/74 mmHg, 맥박수는 분당 70회, 호흡수는 분당 16회, 체온은 36.6도 였고, 복부 진찰에서 이상소견은 없었다. 혈액검사 결과는 아래와 같다. 치료제는?\nalbumin 3.2 g/dL, AST/ALT 405/474 U/L, total bilirubin 3.9 mg/dL, PT INR 1.4, IgG anti-HAV (+), IgM anti-HAV (-), anti-HCV (-), HBsAg (+), anti-HBs (-), HBeAg (-), anti-HBe (+), HBV DNA 6,000 IU/mL",
+ "options": [
+  "adefovir",
+  "ribavirin",
+  "lamivudine",
+  "tenofovir",
+  "telbivudine"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": "[소화기내과]\n급성 바이러스 간염: 피로, 구역, 식욕부진, 복통, 황달 - 빌리루빈, AST/ALT 상승\ncf. HAV : IgM anti-HAV (초기 발병 4-12개월), IgG anti-HAV (이전 감염 의미) - 대부분 self-limited\nHBV : HBsAg (임상 증상 나타나기 2-4주 전), IgM anti-HBc (급성 B형 간염의 진단 표지자), HBeAg, HBV DNA (증식성 반영), anti-HBs (면역 의미) - HBeAg(+), HBV DNA 2만 이상 (또는 HBeAg(-) 이고 HBV DNA 2천 이상) 일 때 - AST/ALT 2배 이상이면 antiviral therapy : Entecavir (Baraclude), Tenofovir (Viread) 중 하나를 일차 치료\nHCV : 비경구, anti-HCV, HCV RNA\n** 급성 간염 감별진단 위한 검사: HBsAg, IgM anti-HBc, IgM anti-HAV, Anti-HCV (> HCV RNA)\n** B형 간염 예방접종: 0, 1, 6개월; 노출 후 예방: HBIG IM + 1주 이내 백신 접종\n** Needle stick injury : HCV, 1,6개월 후 AST/ALT, HCV RNA, anti-HCV 검사",
+ "explanation_source": "소화기내과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-87",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2021-training/p0108-1.webp"
+ ],
+ "stem_clean": "48세 남자가 3주 전부터 피곤해서 왔다. 공막에 황달이 있고, 양쪽 손바닥에 홍반이 보였다. 혈압은 120/74 mmHg, 맥박수는 분당 70회, 호흡수는 분당 16회, 체온은 36.6도 였고, 복부 진찰에서 이상소견은 없었다. 혈액검사 결과는 아래와 같다. 치료제는?\nalbumin 3.2 g/dL, AST/ALT 405/474 U/L, total bilirubin 3.9 mg/dL, PT INR 1.4, IgG anti-HAV (+), IgM anti-HAV (-), anti-HCV (-), HBsAg (+), anti-HBs (-), HBeAg (-), anti-HBe (+), HBV DNA 6,000 IU/mL",
+ "options_clean": [
+  "adefovir",
+  "ribavirin",
+  "lamivudine",
+  "tenofovir",
+  "telbivudine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1.4', '3.2', '3.9', '405', '474'] extra=[]"
+}

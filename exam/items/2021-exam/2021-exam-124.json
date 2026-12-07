@@ -1,0 +1,27 @@
+{
+ "src_page": 40,
+ "qnum": "124",
+ "stem": "쇽보 변형) 임산부 체중증가 문제 BMI 27 적절한 체중증가는?",
+ "options": [],
+ "answer": "7",
+ "answer_source": "원문",
+ "explanation": "정상 체질량 지수인 경우에는 임신 기간 중 11.5~16kg 정도의 체중증가가 적절합니다. 하지만 과체중 산모의경우 7~11.5kg, 비만 산모의 경우는 5~9kg 정도의 체중증가를 권하고 있습니다 쇽보는 BMI 21인데 27로 변형되었네요.",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "options_missing",
+  "recalled"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-124",
+ "answer_raw": "7~11.5kg",
+ "stem_raw": "쇽보 변형) 임산부 체중증가 문제 BMI 27 적절한 체중증가는?",
+ "stem_clean": "임산부 체중증가 문제: BMI 27인 임산부의 적절한 체중증가는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "src_page": 9,
+ "qnum": "58",
+ "stem": "57세 남자 환자, 특이력 없는 분으로 두통, 구토 주소로 내원하였다. BP 110/80 HR 90 BT 38.2 신경학적 검사상 kernig 징후 양성이며 뇌척수액 검사는 다음과 같았다. 뇌척수압 200mmHg PMN 1500개/mm3 glc 36mg/dl ptn 230 mg/dl 치료는?",
+ "options": [
+  "Ampicillin + ceftriaxone",
+  "Ampicillin + clindamycin",
+  "Ceftriaxone + Vancomycin",
+  "Ampicillin + Vancomycin",
+  "Ampicillin + ceftriaxone + vancomycin"
+ ],
+ "answer": "5",
+ "answer_source": "족보 유사",
+ "explanation": "세균성 수막염",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-58",
+ "answer_raw": "5",
+ "stem_clean": "57세 남자 환자, 특이력 없는 분으로 두통, 구토 주소로 내원하였다. BP 110/80 HR 90 BT 38.2 신경학적 검사상 kernig 징후 양성이며 뇌척수액 검사는 다음과 같았다. 뇌척수압 200mmHg PMN 1500개/mm3 glc 36mg/dl ptn 230 mg/dl 치료는?",
+ "options_clean": [
+  "Ampicillin + ceftriaxone",
+  "Ampicillin + clindamycin",
+  "Ceftriaxone + Vancomycin",
+  "Ampicillin + Vancomycin",
+  "Ampicillin + ceftriaxone + vancomycin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['glc', 'ptn'] extra=['glucose', 'protein']"
+}

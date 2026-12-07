@@ -1,0 +1,25 @@
+{
+ "src_page": 80,
+ "qnum": null,
+ "stem": "젊은 여성 금연약, 우울증이 있다. 금연 치료약?",
+ "options": [],
+ "answer": "부프로피온",
+ "answer_source": "가답안",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-hd819b157",
+ "answer_raw": "부프로피온",
+ "stem_raw": "젊은 여성 금연약, 우울증이 있다. 금연 치료약?",
+ "stem_clean": "젊은 여성 금연약, 우울증이 있다. 금연 치료약?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

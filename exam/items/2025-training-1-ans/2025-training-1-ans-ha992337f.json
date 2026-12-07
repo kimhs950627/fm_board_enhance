@@ -1,0 +1,49 @@
+{
+ "src_page": 71,
+ "qnum": null,
+ "stem": "18세 여자가 10일 전부터 기침과 코막힘이 있다며 왔다. 가래는 거의 없지만 목뒤로 뭐가 끈 느낌이 있다. 재채기나 오한은 없다. 얼굴 양쪽이 뻣뻣 부근에서 약간 아프다. 약국에서 약을 사서 복용하였으나 호전이 없다. 혈압 124/75 mmHg, 맥박 94회/분, 호흡 14회/분, 체온은 37.8°C이다. 후비루는 없고, 양쪽 뺨에는 압통이 있다. 양쪽 아랫턱 밑에서 림프절이 만져지고 누르면 압통이 있다. 호흡음은 정상이고 심잡음은 없다. 혈액 검사 결과는 다음과 같다. 투광 (transillumination) <사진 1>과 가슴 X선 <사진 2>, Water's view X선 <사진 3>이다. 치료는? Hb 13.5 g/dL, Hct 40.3%, WBC 10,000/mm³ (neut 54.8%, lympho 22.1%, monocyte 16.7%, eosinophil 6.3%), platelet 151,000/mm³, ESR 16 mm/hr, hs-CRP 0.86 mg/dL (참고치, <1.0)",
+ "options": [
+  "clindamycin",
+  "azithromycin",
+  "acetylcysteine",
+  "methylprednisolone",
+  "amoxicillin-clavulanate"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "코에 빨간 빛을 비추어 투광 검사하는 모습",
+  "흉부 X선 사진",
+  "부비동 Water's view X선 사진, 양쪽 상악동에 노란 원 표시, 오른쪽 아래 L 표시"
+ ],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-ha992337f",
+ "images": [
+  "exam/images/2025-training-1-ans/p0071-1.webp",
+  "exam/images/2025-training-1-ans/p0071-2.webp",
+  "exam/images/2025-training-1-ans/p0071-3.webp"
+ ],
+ "stem_raw": "18세 여자가 10일 전부터 기침과 코막힘이 있다며 왔다. 가래는 거의 없지만 목뒤로 뭐가 끈 느낌이 있다. 재채기나 오한은 없다. 얼굴 양쪽이 뻣뻣 부근에서 약간 아프다. 약국에서 약을 사서 복용하였으나 호전이 없다. 혈압 124/75 mmHg, 맥박 94회/분, 호흡 14회/분, 체온은 37.8°C이다. 후비루는 없고, 양쪽 뺨에는 압통이 있다. 양쪽 아랫턱 밑에서 림프절이 만져지고 누르면 압통이 있다. 호흡음은 정상이고 심잡음은 없다. 혈액 검사 결과는 다음과 같다. 투광 (transillumination) <사진 1>과 가슴 X선 <사진 2>, Water's view X선 <사진 3>이다. 치료는? Hb 13.5 g/dL, Hct 40.3%, WBC 10,000/mm³ (neut 54.8%, lympho 22.1%, monocyte 16.7%, eosinophil 6.3%), platelet 151,000/mm³, ESR 16 mm/hr, hs-CRP 0.86 mg/dL (참고치, <1.0)",
+ "stem_clean": "18세 여자가 10일 전부터 기침과 코막힘이 있어 왔다. 가래는 거의 없지만 목 뒤에 무언가 걸린 느낌이 있다. 재채기나 오한은 없다. 얼굴 양쪽 볼 부위가 약간 아프다. 약국에서 약을 사서 복용하였으나 호전이 없다. 혈압 124/75 mmHg, 맥박 94회/분, 호흡 14회/분, 체온 37.8°C이다. 후비루는 없고, 양쪽 뺨에 압통이 있다. 양쪽 아랫턱 밑에서 림프절이 만져지고 누르면 압통이 있다. 호흡음은 정상이고 심잡음은 없다. 혈액 검사 결과는 다음과 같다. 투광(transillumination)은 <사진 1>, 가슴 X선은 <사진 2>, Water's view X선은 <사진 3>과 같다. Hb 13.5 g/dL, Hct 40.3%, WBC 10,000/mm³(neut 54.8%, lympho 22.1%, monocyte 16.7%, eosinophil 6.3%), platelet 151,000/mm³, ESR 16 mm/hr, hs-CRP 0.86 mg/dL(참고치 <1.0). 치료는?",
+ "options_raw": [
+  "clindamycin",
+  "azithromycin",
+  "acetylcysteine",
+  "methylprednisolone",
+  "amoxicillin-clavulanate"
+ ],
+ "options_clean": [
+  "clindamycin",
+  "azithromycin",
+  "acetylcysteine",
+  "methylprednisolone",
+  "amoxicillin-clavulanate"
+ ],
+ "rewrite": "ok"
+}

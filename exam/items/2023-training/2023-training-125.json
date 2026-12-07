@@ -1,0 +1,34 @@
+{
+ "src_page": 111,
+ "qnum": "125",
+ "stem": "58세 남자 발열과 목, 전신 관절이 아프다고 왔다. 한 달 전 체중감소로 진료 후 그레이브스병을 진단 받아 메티마졸 복용을 시작하였다. 체온 39.8℃이며 구강에 궤양이 보인다. 2일 전 시행한 혈액검사 결과는 다음과 같다. 검사는? T3120 ng/dL (참고치 77~135), free T41.5 ng/dL (참고치 0.89~1.78), TSH 1.78 mIU/L (참고치 0.34~4.25)",
+ "options": [
+  "CBC",
+  "AST, AST",
+  "ANA",
+  "TPO Ab titer",
+  "TSH receptor Ab(TBII)"
+ ],
+ "answer": "가",
+ "answer_source": "가답안",
+ "explanation": "그레이브스병 진단후 메티마졸 복용중인 환자에게서, 발열, 구강궤양, 인후통 등의 증상을 호소하는 환자는 \"무과립구증\"을 의심해 볼 수 있습니다. 무과립구증(Agranulocytosis)의 경우 백혈구(과립구)가 현저히 감소하여 감염에대한 저항력이 크게떨어지고 이는 발열, 궤양, 인후통, 근육통 등의 증상을 보여주게 됩니다. 따라서 CBC검사로 WBC(Neutrophil)수치를 확인하는게 가장 먼저일 것으로 생각되어집니다. ㉯ AST, ALT: 간 기능.... ㉰ ANA: 자가면역질환... ㉱ TPO Ab titer: 갑상선염과 관련된 자가항체 검사... 현재는 메티마졸 부작용인 무과립구증의심이므로 X ㉲ TSH receptor Ab (TBII): 그레이브스병의 진단이나 재발 평가에 사용....현재는 메티마졸 부작용인 무과립구증의심이므로 X",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-125",
+ "answer_raw": "가",
+ "stem_clean": "58세 남자 발열과 목, 전신 관절이 아프다고 왔다. 한 달 전 체중감소로 진료 후 그레이브스병을 진단 받아 메티마졸 복용을 시작하였다. 체온 39.8℃이며 구강에 궤양이 보인다. 2일 전 시행한 혈액검사 결과는 다음과 같다. 검사는? T3120 ng/dL (참고치 77~135), free T41.5 ng/dL (참고치 0.89~1.78), TSH 1.78 mIU/L (참고치 0.34~4.25)",
+ "options_clean": [
+  "CBC",
+  "AST, AST",
+  "ANA",
+  "TPO Ab titer",
+  "TSH receptor Ab(TBII)"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['5', 't3120', 't41'] extra=['1.5', '120', '3', '4', 'alt']"
+}

@@ -1,0 +1,44 @@
+{
+ "src_page": 75,
+ "qnum": "45",
+ "stem": "fT4 4.70 ng/dL (정상치, 0.7-1.24), TSH <0.008 uIU/mL (정상치, 0.34-4.25), anti-thyroglobulin Ab < 11 IU/mL (정상치, <40), anti-TPO Ab < 5 U/mL (정상치, <35), thyrotropin receptor antibody < 0.6 mIU/mL (정상치, ≤1.75)",
+ "options": [
+  "TSH, Free T4 정상",
+  "Free T3",
+  "TSH 정상"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "갑상선 초음파 또는 내시경으로 보이는 목 내부 구조",
+  "내시경으로 촬영한 후두 사진",
+  "내시경으로 촬영한 위 점막의 모습",
+  "갑상선 초음파 영상"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-45",
+ "images": [
+  "exam/images/2025-training-2/p0075-page.webp"
+ ],
+ "stem_raw": "fT4 4.70 ng/dL (정상치, 0.7-1.24), TSH <0.008 uIU/mL (정상치, 0.34-4.25), anti-thyroglobulin Ab < 11 IU/mL (정상치, <40), anti-TPO Ab < 5 U/mL (정상치, <35), thyrotropin receptor antibody < 0.6 mIU/mL (정상치, ≤1.75)",
+ "stem_clean": "fT4 4.70 ng/dL (정상치, 0.7-1.24), TSH <0.008 uIU/mL (정상치, 0.34-4.25), anti-thyroglobulin Ab <11 IU/mL (정상치, <40), anti-TPO Ab <5 U/mL (정상치, <35), thyrotropin receptor antibody <0.6 mIU/mL (정상치, ≤1.75)",
+ "options_raw": [
+  "TSH, Free T4 정상",
+  "Free T3",
+  "TSH 정상"
+ ],
+ "options_clean": [
+  "TSH, Free T4 정상",
+  "Free T3",
+  "TSH 정상"
+ ],
+ "rewrite": "ok"
+}

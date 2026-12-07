@@ -1,0 +1,39 @@
+{
+ "src_page": 115,
+ "qnum": "130",
+ "stem": "40세 남자가 2주 전부터 피로, 열감, 두통, 콧물, 코막힘으로 치료를 받았으나 호전되지 않았다. 페니실린에 알레르기가 있다. 혈압 138/86 mmHg, 맥박 90회/분, 호흡 20회/분, 체온 39.0℃이다. 후비루와 오른쪽 안면부 압통이 있다. 부비동 X선 <사진>이다. 치료제는?",
+ "options": [
+  "cefadroxil",
+  "cefuroxime",
+  "levo[oxacin",
+  "clarithromycin",
+  "amoxicillin/clavulanate"
+ ],
+ "answer": "다",
+ "answer_source": "가답안",
+ "explanation": "2주이상지속된 열감 두통 코막힘 + PNS(후비루) 증상은 급성부비동염을 시사합니다. 또한 x-ray상 rt. Maxillary에 삼출물이 고여있는소견까지 보이네요 문제는 penicilin Allergy hx가 있으니 B-lactam 계 항생제 사용은 제한됩니다. 따라서 FQ계열인 레보플록사신이 답이 되겠습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "부비동 X선 <사진>"
+ ],
+ "flags": [],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-130",
+ "answer_raw": "다",
+ "images": [
+  "exam/images/2023-training/p0115-1.webp"
+ ],
+ "stem_clean": "40세 남자가 2주 전부터 피로, 열감, 두통, 콧물, 코막힘으로 치료를 받았으나 호전되지 않았다. 페니실린에 알레르기가 있다. 혈압 138/86 mmHg, 맥박 90회/분, 호흡 20회/분, 체온 39.0℃이다. 후비루와 오른쪽 안면부 압통이 있다. 부비동 X선 <사진>이다. 치료제는?",
+ "options_clean": [
+  "cefadroxil",
+  "cefuroxime",
+  "levo[oxacin",
+  "clarithromycin",
+  "amoxicillin/clavulanate"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['levo', 'oxacin'] extra=['levofloxacin']"
+}

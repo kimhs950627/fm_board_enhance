@@ -1,0 +1,43 @@
+{
+ "src_page": 86,
+ "qnum": "97",
+ "stem": "52세 여자가 갑자기 앞가슴 부위가 답답해지면서 식은땀이 나고 숨을 쉴 수 없다고 외래에 왔다. 생전 처음 겪어보는 불편감이었으나 증상은 바로 사라졌고, 그 이후에 3회 정도 같은 증상을 겪었으며 COVID-19 관련 뉴스만 듣게 되면 증상이 생기는 것 같다고 한다. 환자는 역류성식도염으로 간간히 약을 복용한다. 내원 시 KF94 마스크 3장을 겹쳐 착용하고 있었으며, COVID-19 확산으로 사회적 거리두기를 위해 외출을 최대한 삼가했고 집의 모든 창문을 닫아두어도 COVID-19 확산 불안감으로 감염이 될까 걱정이 되어 지난 6개월간 단 한 번도 외출을 하지 않았다고 한다. 치료는?",
+ "options": [
+  "bupropion",
+  "imipramine",
+  "hydroxyzine",
+  "amitriptyline",
+  "escitalopram"
+ ],
+ "answer": "마) Escitalopram",
+ "answer_source": "가답안",
+ "explanation": "현재 환자는 COVID-19 관련 뉴스를 접할 때마다 가슴이 답답하고 숨을 쉴 수 없으며 식은땀이 나는 증상을 호소하고 있습니다. 이는 공황 발작의 전형적인 증상을 보여주며 불안에 의한 신체증상의 반복, 외출기피 등은 불안장애로 볼 수 있겠습니다. 공황장애 및 불안장애의 1차 치료제는 SSRI 이므로 SSRI인 에시탈로프람을 고르면 되겠습니다. [오답선지] ㉮ Bupropion: 주로 우울증 및 금연 보조제로 사용됩니다 ㉯ Imipramine: TCA 항우울제로 공황 장애 치료에 사용될 수 있지만, SSRI보다 부작용이 많아 1차 선택 약물로는 권장되지 않습니다. ㉰ Hydroxyzine: 항히스타민제로 불안증 완화에 도움이 될 수 있지만, 단기적인 증상 완화에만 사용되며 공황의 장기 치료제는 아닙니다. ㉱ Amitriptyline: TCA 항우울제로 주로 만성 통증이나 우울증에 사용됩니다. [카페/채팅방 논의] 공황장애+특정공포증 [참고개념] 항불안제 : 불안장애/공황장애/강박장애 - BDZ Clonazepam/Diazepam /Lorazepam/Alprazolam 항히스타민제 - Buspiron (수면유도 근이완) * 부프로피온아님 항우울제일부 SSRI(Fluoxetin/Sertraline/Escitalopram/Paroxetin) - BB도 가능",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-97",
+ "answer_raw": "마) Escitalopram",
+ "stem_raw": "52세 여자가 갑자기 앞가슴 부위가 답답해지면서 식은땀이 나고 숨을 쉴 수 없다고 외래에 왔다. 생전 처음 겪어보는 불편감이었으나 증상은 바로 사라졌고, 그 이후에 3회 정도 같은 증상을 겪었으며 COVID-19 관련 뉴스만 듣게 되면 증상이 생기는 것 같다고 한다. 환자는 역류성식도염으로 간간히 약을 복용한다. 내원 시 KF94 마스크 3장을 겹쳐 착용하고 있었으며, COVID-19 확산으로 사회적 거리두기를 위해 외출을 최대한 삼가했고 집의 모든 창문을 닫아두어도 COVID-19 확산 불안감으로 감염이 될까 걱정이 되어 지난 6개월간 단 한 번도 외출을 하지 않았다고 한다. 치료는?",
+ "stem_clean": "52세 여자가 갑자기 앞가슴 부위가 답답해지면서 식은땀이 나고 숨을 쉴 수 없다고 외래에 왔다. 생전 처음 겪어보는 불편감이었으나 증상은 바로 사라졌고, 그 이후에 3회 정도 같은 증상을 겪었으며 COVID-19 관련 뉴스만 듣게 되면 증상이 생기는 것 같다고 한다. 환자는 역류성식도염으로 간간히 약을 복용한다. 내원 시 KF94 마스크 3장을 겹쳐 착용하고 있었으며, COVID-19 확산으로 사회적 거리두기를 위해 외출을 최대한 삼가했고 집의 모든 창문을 닫아두어도 COVID-19 확산 불안감으로 감염이 될까 걱정이 되어 지난 6개월간 단 한 번도 외출을 하지 않았다고 한다. 치료는?",
+ "options_raw": [
+  "bupropion",
+  "imipramine",
+  "hydroxyzine",
+  "amitriptyline",
+  "escitalopram"
+ ],
+ "options_clean": [
+  "bupropion",
+  "imipramine",
+  "hydroxyzine",
+  "amitriptyline",
+  "escitalopram"
+ ],
+ "rewrite": "ok"
+}

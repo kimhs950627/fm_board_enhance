@@ -1,0 +1,36 @@
+{
+ "src_page": 79,
+ "qnum": null,
+ "stem": "여름에 더 심해지고 겨울에 호전되는 병변: 왼쪽뺨 기미(슬라이드 사진이랑 동일) 치료는?",
+ "options": [
+  "하이드로퀴논 도포"
+ ],
+ "answer": "하이드로퀴논 도포",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "슬라이드 사진이랑 동일"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h10734b67",
+ "answer_raw": "하이드로퀴논 도포",
+ "stem_raw": "여름에 더 심해지고 겨울에 호전되는 병변: 왼쪽뺨 기미(슬라이드 사진이랑 동일) 치료는?",
+ "stem_clean": "여름에 더 심해지고 겨울에 호전되는 병변(왼쪽 뺨 기미)의 치료는?",
+ "options_raw": [
+  "하이드로퀴논 도포"
+ ],
+ "options_clean": [
+  "하이드로퀴논 도포"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam-sol/p0079-page.webp"
+ ]
+}

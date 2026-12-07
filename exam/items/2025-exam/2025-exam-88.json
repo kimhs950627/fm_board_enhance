@@ -1,0 +1,36 @@
+{
+ "src_page": 44,
+ "qnum": "88",
+ "stem": "55세 여성이 2개월 전부터 우측 어깨 통증과 힘 빠짐을 주소로 내원했다. 처음에는 가끔 아프다가, 3일 전부터 특별한 외상 없이 갑자기 통증이 심해져 밤에 잠을 깨며, 팔을 옆으로 들기 어렵다고 한다. 목 통증이나 손 저림은 없다. passive ROM은 정상이나 Active abduction 시 60도이상에서 통증을 호소, Neer impulse test시 통증을 호소한다. 진단은?",
+ "options": [
+  "어깨충돌증후군(견봉하 충돌증후군)",
+  "흉곽출구증후군(Thoracic outlet syndrome)",
+  "석회화건염(Calci`c tendinitis of rotator cuff)",
+  "견봉쇄골관절염(AC joint osteoarthritis)",
+  "상완이두건 파열(Long head of biceps tendon rupture)"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-88",
+ "images": [
+  "exam/images/2025-exam/p0044-1.webp"
+ ],
+ "stem_clean": "55세 여성이 2개월 전부터 우측 어깨 통증과 힘 빠짐을 주소로 내원했다. 처음에는 가끔 아프다가, 3일 전부터 특별한 외상 없이 갑자기 통증이 심해져 밤에 잠을 깨며, 팔을 옆으로 들기 어렵다고 한다. 목 통증이나 손 저림은 없다. passive ROM은 정상이나 Active abduction 시 60도이상에서 통증을 호소, Neer impulse test시 통증을 호소한다. 진단은?",
+ "options_clean": [
+  "어깨충돌증후군(견봉하 충돌증후군)",
+  "흉곽출구증후군(Thoracic outlet syndrome)",
+  "석회화건염(Calci`c tendinitis of rotator cuff)",
+  "견봉쇄골관절염(AC joint osteoarthritis)",
+  "상완이두건 파열(Long head of biceps tendon rupture)"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['abduction', 'active', 'calci', 'impulse', 'passive'] extra=['calcic']"
+}

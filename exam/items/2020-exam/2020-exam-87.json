@@ -1,0 +1,29 @@
+{
+ "src_page": 6,
+ "qnum": "87",
+ "stem": "불안정협심증, a.fib(?)병력 있는 65세 남자 갑작스런 복통으로 내원 ... .v/s stable (장간막 허열 같았습니다)",
+ "options": [
+  "대장내시경? 조영술?",
+  "복부씨티"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-87",
+ "stem_clean": "불안정협심증, a.fib(?)병력 있는 65세 남자 갑작스런 복통으로 내원 ... .v/s stable (장간막 허열 같았습니다)",
+ "options_clean": [
+  "대장내시경? 조영술?",
+  "복부씨티"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['fib', 'stable'] extra=[]"
+}

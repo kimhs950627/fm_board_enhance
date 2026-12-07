@@ -1,0 +1,36 @@
+{
+ "src_page": 45,
+ "qnum": "31",
+ "stem": "75세 남자가 다리가 저리며 왔다. 6개월 전부터 장을 자주 보고 누우면 양 다리가 저려서 잠을 깨곤 한다. 다리를 주무르거나 일어나서 걸으면 다시 증상이 사라진다고 하고, 낮에는 이러한 증상이 없다고 한다. 혈액검사 결과는 다음과 같다. 신경전도검사 결과는 정상이다. 치료는?\n\nHb 14.7 g/dL, WBC 7,740/mm³, platelet 173,000/mm³\nFBS 101 mg/dL, BUN/Cr 20/1.1 mg/dL,\nAST/ALT 30/33 U/L,\nTSH 1.2 mIU/L (참고치, 0.45-4.12),\nfT4 1.4 ng/dL (참고치, 0.8-2.7)",
+ "options": [
+  "modafinil",
+  "duloxetine",
+  "sumatriptan",
+  "pramipexole",
+  "ferrous sulfate"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-31",
+ "images": [
+  "exam/images/2025-training-2/p0045-1.webp"
+ ],
+ "stem_clean": "75세 남자가 다리가 저리며 왔다. 6개월 전부터 장을 자주 보고 누우면 양 다리가 저려서 잠을 깨곤 한다. 다리를 주무르거나 일어나서 걸으면 다시 증상이 사라진다고 하고, 낮에는 이러한 증상이 없다고 한다. 혈액검사 결과는 다음과 같다. 신경전도검사 결과는 정상이다. 치료는?\n\nHb 14.7 g/dL, WBC 7,740/mm³, platelet 173,000/mm³\nFBS 101 mg/dL, BUN/Cr 20/1.1 mg/dL,\nAST/ALT 30/33 U/L,\nTSH 1.2 mIU/L (참고치, 0.45-4.12),\nfT4 1.4 ng/dL (참고치, 0.8-2.7)",
+ "options_clean": [
+  "modafinil",
+  "duloxetine",
+  "sumatriptan",
+  "pramipexole",
+  "ferrous sulfate"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.45', '0.8', '1.1', '1.2', '1.4'] extra=[]"
+}

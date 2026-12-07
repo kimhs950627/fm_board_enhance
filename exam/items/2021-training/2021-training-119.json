@@ -1,0 +1,49 @@
+{
+ "src_page": 146,
+ "qnum": "119",
+ "stem": "23세 여자가 숨이 차다며 왔다. 1주일 전 감기에 걸린 후부터 숨이 차다고 한다. 10년 전부터 비염 증상이 있었다. 혈압 110/76 mmHg, 맥박은 분당 82회, 호흡수는 분당 18회, 체온 36.7도 이다. 가슴 청진에서 양 폐야에서 쌕쌕거리는 소리가 들린다. 흉부 X-선 검사 결과 정상이다. 폐기능검사 결과 FVC 는 예측치의 90%, FEV1 는 예측치의 55%, FEV1/FVC 는 55% 이다. (1가지)",
+ "options": [
+  "폐관류스캔",
+  "폐확산능검사",
+  "심혈관조영술",
+  "기관지내시경",
+  "메타콜린 유발검사",
+  "기관지동맥조영술",
+  "운동부하심전도검사",
+  "운동유발 폐기능검사",
+  "기관지확장제 반응검사",
+  "가슴 전산화단층촬영"
+ ],
+ "answer": "9",
+ "answer_source": "가답안",
+ "explanation": "천식 (Asthma) : 기도의 만성 염증 질환, 기도 과민성 증가, 가역적인 기도 폐쇄 cf. reversibility 는 COPD 와 구별됨 유발 인자 - Allergen (house dust mite), Infection, Pharmacologic agent, 운동 cf. Aspirin-sensitive asthma 증상 - 호흡곤란, 기침, 쌕쌕거림, 야간 증상 (밤중, 새벽 증상악화로 잠에서 깸) 진단 - 폐기능검사 (PFT) - obstructive lung disease (1) FEV1 > 80% -> Methacholine challenge, PC20 (FEV1 을 20% 이상 감소시키는 methacholine 농도) 측정 (2) FEV1 < 80% -> beta2-agonist 흡입 후 FEV1이 12% 이상 and 200mL 이상 증가 치료 - (1) reliever - b2-agonist (short-acting b2-agonist (albuterol, terbutaline, 금성 발작시 사용), long-acting b2-agonist (salmeterol, formoterol, 유지치료, 반드시 ICS 와 같이) 기타 - anti-cholinergics (ipratropium, tiotropium), theophylline, systemic glucocorticoid (2) controller - ICS (inhaled corticosteroid, 천식치료 1차 약제) ** 천식 조절정도 : 4주 이내 밤중증상 / 밤에 깸 / reliever 1주2회 이상 / 천식 때문에 활동 제한",
+ "explanation_source": "호흡기내과",
+ "images_hint": [],
+ "flags": [
+  "options_unusual"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-119",
+ "answer_raw": "9",
+ "images": [
+  "exam/images/2021-training/p0146-1.webp"
+ ],
+ "stem_clean": "23세 여자가 숨이 차다며 왔다. 1주일 전 감기에 걸린 후부터 숨이 차다고 한다. 10년 전부터 비염 증상이 있었다. 혈압 110/76 mmHg, 맥박은 분당 82회, 호흡수는 분당 18회, 체온 36.7도 이다. 가슴 청진에서 양 폐야에서 쌕쌕거리는 소리가 들린다. 흉부 X-선 검사 결과 정상이다. 폐기능검사 결과 FVC 는 예측치의 90%, FEV1 는 예측치의 55%, FEV1/FVC 는 55% 이다. (1가지)",
+ "options_clean": [
+  "폐관류스캔",
+  "폐확산능검사",
+  "심혈관조영술",
+  "기관지내시경",
+  "메타콜린 유발검사",
+  "기관지동맥조영술",
+  "운동부하심전도검사",
+  "운동유발 폐기능검사",
+  "기관지확장제 반응검사",
+  "가슴 전산화단층촬영"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['fvc'] extra=[]"
+}

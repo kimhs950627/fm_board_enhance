@@ -1,0 +1,39 @@
+{
+ "src_page": 77,
+ "qnum": "61",
+ "stem": "55세 남자가 수개월 전부터 소변이 붉다고 한다. 배뇨통, 빈뇨, 절박뇨는 없다. 40갑년의 흡연자이고 30년 동안 페인트공으로 일했다. 소변검사 결과는 아래와 같다. 검사는?\nprotein (+-), RBC (3+)\nWBC 0-1/HPF, RBC many/HPF, dysmorphic RBC (-)",
+ "options": [
+  "혈청 PSA",
+  "방광경검사",
+  "요세포검사",
+  "전립선 초음파",
+  "복부 X-선 촬영"
+ ],
+ "answer": "2",
+ "answer_source": "답",
+ "explanation": "[비뇨의학과 / 신장내과]\n★ 혈뇨 감별진단: 하부 요로(요로 결석, 요로 감염, 방광암, 전립선염/전립선암, 요도 손상), 상부 요로(호두까기 증후군, IgA 신병증, 사슬알균감염후 토리콩팥염 (PSGN), 급성 신우신염, 신장암), 가성혈뇨 (리팜핀 복용, 황문근육해증)\n★ 나이들고 흡연력 있는 남성의 혈뇨 -> 방광암 유의\n방광암 (Bladder cancer): 흡연, 화학물질에의 직업적 노출 (방향상아민)\n증상: 혈뇨 (가장 전형적), 신체검진, 요세포검사\n진단: 방광경검사 (cystoscopy, 가장 중요함), IVP, CT 등 - 근육 침범 안하면 비근침습방광암 (Ta, T1), 근육 침범하면 침습방광암\n치료: 비근침습방광암 (TUR-B, 재발 고위험군일 경우 intravesical therapy, BCG)\n* 방광 내 항암요법 적응증: 다발성, size > 3cm, 1년 이내 재발, 분화도 나쁜 경우, T1, 상피내암 종재 (CIS)\n답. 2) 방광경검사",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-61",
+ "answer_raw": "2) 방광경검사",
+ "images": [
+  "exam/images/2021-training/p0077-1.webp"
+ ],
+ "stem_clean": "55세 남자가 수개월 전부터 소변이 붉다고 한다. 배뇨통, 빈뇨, 절박뇨는 없다. 40갑년의 흡연자이고 30년 동안 페인트공으로 일했다. 소변검사 결과는 아래와 같다. 검사는?\nprotein (+-), RBC (3+)\nWBC 0-1/HPF, RBC many/HPF, dysmorphic RBC (-)",
+ "options_clean": [
+  "혈청 PSA",
+  "방광경검사",
+  "요세포검사",
+  "전립선 초음파",
+  "복부 X-선 촬영"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0', '1', '3', 'dysmorphic', 'hpf'] extra=[]"
+}

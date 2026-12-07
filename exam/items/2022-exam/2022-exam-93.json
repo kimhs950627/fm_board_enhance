@@ -1,0 +1,25 @@
+{
+ "src_page": 4,
+ "qnum": "93",
+ "stem": "우울증 약 10일 먹고 효과 없다는 남자",
+ "options": [],
+ "answer": "복용 지속 권유",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-93",
+ "answer_raw": "복용 지속 권유",
+ "stem_raw": "우울증 약 10일 먹고 효과 없다는 남자",
+ "stem_clean": "남자가 우울증 약을 10일 복용하였으나 효과가 없다고 한다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

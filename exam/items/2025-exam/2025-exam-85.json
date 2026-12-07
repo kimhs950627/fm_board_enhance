@@ -1,0 +1,40 @@
+{
+ "src_page": 42,
+ "qnum": "85",
+ "stem": "72세 남자가 수시간 전부터 시작된 의식저하를 주소로 응급실에 내원했다. 1년 전 폐암 말기(stage IV) 진단을 받았고, 최근 식욕부진과 변비, 갈증이 심했으며 소변량이 증가했다고 한다. 복용약에는 이뇨제는 포함되어 있지 않다. 내원 당시 BP 132/78 mmHg, HR 98회/분, RR 18회/분, BT 36.6℃, SpO₂ 97% 혈액검사 결과는 다음과 같다 WBC 7,800/μL, Hb 12.9 g/dL, Plt 220,000/μL Na 140 mEq/L, K 4.0 mEq/L, Cl 104 mEq/L, HCO₃ 25 mEq/L BUN 18 mg/dL, Cr 1.0 mg/dL, Glucose 108 mg/dL AST/ALT 22/18 IU/L Albumin 4.0 g/dL Total Ca 14.0 mg/dL P 2.2 mg/dL, Mg 1.9 mg/dL PTH 10 pg/mL 25(OH) Vit D 24 ng/mL (정상), 1,25(OH)₂ Vit D (정상) 이때 환자에게 시행할 초치료로 옳은 것을 고르시오",
+ "options": [
+  "Thiazide",
+  "0.9% saline",
+  "Glucocorticoid",
+  "PTH",
+  "Zoledronate"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-85",
+ "stem_raw": "72세 남자가 수시간 전부터 시작된 의식저하를 주소로 응급실에 내원했다. 1년 전 폐암 말기(stage IV) 진단을 받았고, 최근 식욕부진과 변비, 갈증이 심했으며 소변량이 증가했다고 한다. 복용약에는 이뇨제는 포함되어 있지 않다. 내원 당시 BP 132/78 mmHg, HR 98회/분, RR 18회/분, BT 36.6℃, SpO₂ 97% 혈액검사 결과는 다음과 같다 WBC 7,800/μL, Hb 12.9 g/dL, Plt 220,000/μL Na 140 mEq/L, K 4.0 mEq/L, Cl 104 mEq/L, HCO₃ 25 mEq/L BUN 18 mg/dL, Cr 1.0 mg/dL, Glucose 108 mg/dL AST/ALT 22/18 IU/L Albumin 4.0 g/dL Total Ca 14.0 mg/dL P 2.2 mg/dL, Mg 1.9 mg/dL PTH 10 pg/mL 25(OH) Vit D 24 ng/mL (정상), 1,25(OH)₂ Vit D (정상) 이때 환자에게 시행할 초치료로 옳은 것을 고르시오",
+ "stem_clean": "72세 남자가 수시간 전부터 시작된 의식저하를 주소로 응급실에 내원했다. 1년 전 폐암 말기(stage IV) 진단을 받았고, 최근 식욕부진과 변비, 갈증이 심했으며 소변량이 증가했다고 한다. 복용약에는 이뇨제가 포함되어 있지 않다. 내원 당시 BP 132/78 mmHg, HR 98회/분, RR 18회/분, BT 36.6℃, SpO₂ 97%였다. 혈액검사 결과는 다음과 같다. WBC 7,800/μL, Hb 12.9 g/dL, Plt 220,000/μL, Na 140 mEq/L, K 4.0 mEq/L, Cl 104 mEq/L, HCO₃ 25 mEq/L, BUN 18 mg/dL, Cr 1.0 mg/dL, Glucose 108 mg/dL, AST/ALT 22/18 IU/L, Albumin 4.0 g/dL, Total Ca 14.0 mg/dL, P 2.2 mg/dL, Mg 1.9 mg/dL, PTH 10 pg/mL, 25(OH) Vit D 24 ng/mL (정상), 1,25(OH)₂ Vit D (정상). 이때 환자에게 시행할 초치료로 옳은 것을 고르시오.",
+ "options_raw": [
+  "Thiazide",
+  "0.9% saline",
+  "Glucocorticoid",
+  "PTH",
+  "Zoledronate"
+ ],
+ "options_clean": [
+  "Thiazide",
+  "0.9% saline",
+  "Glucocorticoid",
+  "PTH",
+  "Zoledronate"
+ ],
+ "rewrite": "ok"
+}

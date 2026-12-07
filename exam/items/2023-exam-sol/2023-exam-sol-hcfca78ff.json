@@ -1,0 +1,30 @@
+{
+ "src_page": 89,
+ "qnum": null,
+ "stem": "오래누워있던 할아버지 체부백선 사진 있는 문제",
+ "options": [],
+ "answer": "체부백선",
+ "answer_source": "원문",
+ "explanation": "전형적인 사진이 있음. 할아버지는 요로감염?패혈증으로 치료받으신 히스토리가 있습니다.",
+ "explanation_source": "원문",
+ "images_hint": [
+  "체부백선 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-hcfca78ff",
+ "answer_raw": "체부백선",
+ "stem_raw": "오래누워있던 할아버지 체부백선 사진 있는 문제",
+ "stem_clean": "오래 누워 있던 할아버지의 체부백선 사진이 있는 문제",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam-sol/p0089-page.webp"
+ ]
+}

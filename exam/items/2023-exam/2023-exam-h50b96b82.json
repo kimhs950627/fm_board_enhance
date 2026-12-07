@@ -1,0 +1,35 @@
+{
+ "src_page": 33,
+ "qnum": null,
+ "stem": "urine protein+ OB++++ RBC 3-4/HPF WBC 20-29/HPF KUB(non contrast)- radiopaque left ureter stone,L3-4 CT(non contrast)- 5mm sized left ureter stone(사진에 크기 명시 안 되어 있고, 오른쪽에 15cm 눈금표시가 있었습니다)",
+ "options": [
+  "수분 공급 증가",
+  "항생제 정주",
+  "ESWL",
+  "경요도결석쇄석",
+  "경피신결석쇄석"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h50b96b82",
+ "stem_clean": "urine protein+ OB++++ RBC 3-4/HPF WBC 20-29/HPF KUB(non contrast)- radiopaque left ureter stone,L3-4 CT(non contrast)- 5mm sized left ureter stone(사진에 크기 명시 안 되어 있고, 오른쪽에 15cm 눈금표시가 있었습니다)",
+ "options_clean": [
+  "수분 공급 증가",
+  "항생제 정주",
+  "ESWL",
+  "경요도결석쇄석",
+  "경피신결석쇄석"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['15', 'contrast', 'left', 'non', 'protein'] extra=[]"
+}

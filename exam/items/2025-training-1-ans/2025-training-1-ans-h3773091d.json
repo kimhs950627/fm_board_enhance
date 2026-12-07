@@ -1,0 +1,43 @@
+{
+ "src_page": 62,
+ "qnum": null,
+ "stem": "60세 남자가 건강검진 결과 이상으로 왔다. 15년 전부터 고혈압과 당뇨병으로 candesartan 4 mg, metformin 1,000 mg, dapagliflozin 10 mg, rosuvastatin 10 mg을 복용 중이다. 40갑·년 흡연자이며, 소주를 회당 4잔, 주 2~3회 마신다. 혈압 134/82 mmHg, 맥박 108회/분, 호흡 16회/분, 체온 37.0°C이다. 혈액검사 결과는 다음과 같다. 추가할 약제는? Hb 14.6 g/dL, WBC 7,800/mm³, platelet 136,000/mm³, FBS 110 mg/dL, HbA1c 7.6%, BUN/Cr 20/1.1 mg/dL, AST/ALT/GGT 40/30/65 U/L, ALP 55 U/L, total protein/albumin 1.0/0.2 g/dL, T-C/TG/HDL-C/LDL-C 210/320/45/95 mg/dL, ESR 20 mm/hr, CRP 2.0 mg/L (참고치, <10)",
+ "options": [
+  "아스피린",
+  "클로피도그렐",
+  "오메가-3 지방산",
+  "피브레이트",
+  "에제티미브"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-h3773091d",
+ "images": [
+  "exam/images/2025-training-1-ans/p0062-page.webp"
+ ],
+ "stem_raw": "60세 남자가 건강검진 결과 이상으로 왔다. 15년 전부터 고혈압과 당뇨병으로 candesartan 4 mg, metformin 1,000 mg, dapagliflozin 10 mg, rosuvastatin 10 mg을 복용 중이다. 40갑·년 흡연자이며, 소주를 회당 4잔, 주 2~3회 마신다. 혈압 134/82 mmHg, 맥박 108회/분, 호흡 16회/분, 체온 37.0°C이다. 혈액검사 결과는 다음과 같다. 추가할 약제는? Hb 14.6 g/dL, WBC 7,800/mm³, platelet 136,000/mm³, FBS 110 mg/dL, HbA1c 7.6%, BUN/Cr 20/1.1 mg/dL, AST/ALT/GGT 40/30/65 U/L, ALP 55 U/L, total protein/albumin 1.0/0.2 g/dL, T-C/TG/HDL-C/LDL-C 210/320/45/95 mg/dL, ESR 20 mm/hr, CRP 2.0 mg/L (참고치, <10)",
+ "stem_clean": "60세 남자가 건강검진 결과 이상으로 왔다. 15년 전부터 고혈압과 당뇨병으로 candesartan 4 mg, metformin 1,000 mg, dapagliflozin 10 mg, rosuvastatin 10 mg을 복용 중이다. 40갑·년 흡연자이며, 소주를 회당 4잔, 주 2~3회 마신다. 혈압 134/82 mmHg, 맥박 108회/분, 호흡 16회/분, 체온 37.0°C이다. 혈액검사 결과는 다음과 같다. 추가할 약제는? Hb 14.6 g/dL, WBC 7,800/mm³, platelet 136,000/mm³, FBS 110 mg/dL, HbA1c 7.6%, BUN/Cr 20/1.1 mg/dL, AST/ALT/GGT 40/30/65 U/L, ALP 55 U/L, total protein/albumin 1.0/0.2 g/dL, T-C/TG/HDL-C/LDL-C 210/320/45/95 mg/dL, ESR 20 mm/hr, CRP 2.0 mg/L (참고치, <10)",
+ "options_raw": [
+  "아스피린",
+  "클로피도그렐",
+  "오메가-3 지방산",
+  "피브레이트",
+  "에제티미브"
+ ],
+ "options_clean": [
+  "아스피린",
+  "클로피도그렐",
+  "오메가-3 지방산",
+  "피브레이트",
+  "에제티미브"
+ ],
+ "rewrite": "ok"
+}

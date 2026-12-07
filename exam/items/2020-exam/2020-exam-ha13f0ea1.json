@@ -1,0 +1,25 @@
+{
+ "src_page": 20,
+ "qnum": null,
+ "stem": "ADL 중 가장 먼저 소실 되는 것?",
+ "options": [],
+ "answer": "목욕하기",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-ha13f0ea1",
+ "answer_raw": "목욕하기",
+ "stem_raw": "ADL 중 가장 먼저 소실 되는 것?",
+ "stem_clean": "ADL 중 가장 먼저 소실되는 것은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

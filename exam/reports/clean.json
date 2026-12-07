@@ -1,0 +1,372 @@
+{
+ "in": 2374,
+ "out": 2301,
+ "merged": 8,
+ "dropped": [
+  {
+   "id": "2021-exam-ha0f1490a",
+   "why": "merged_into_prev",
+   "into": "2021-exam-ha0e1c1f3"
+  },
+  {
+   "id": "2022-exam-108",
+   "why": "no_stem",
+   "stem": "삼킴 곤란 손상 신경"
+  },
+  {
+   "id": "2022-exam-109",
+   "why": "no_stem",
+   "stem": "미혼여성 임신"
+  },
+  {
+   "id": "2022-exam-119",
+   "why": "no_stem",
+   "stem": "비행기 탄 여자"
+  },
+  {
+   "id": "2022-exam-123",
+   "why": "no_stem",
+   "stem": "딸기모양 자궁경부"
+  },
+  {
+   "id": "2022-exam-124",
+   "why": "no_stem",
+   "stem": "절박성 요실금 여자"
+  },
+  {
+   "id": "2022-exam-131",
+   "why": "no_stem",
+   "stem": "술먹고 흉통"
+  },
+  {
+   "id": "2022-exam-135",
+   "why": "no_stem",
+   "stem": "HSIL"
+  },
+  {
+   "id": "2022-exam-141",
+   "why": "no_stem",
+   "stem": "COPD 악화"
+  },
+  {
+   "id": "2022-exam-52",
+   "why": "no_stem",
+   "stem": "Hb 19"
+  },
+  {
+   "id": "2022-exam-72",
+   "why": "no_stem",
+   "stem": "걍"
+  },
+  {
+   "id": "2022-exam-73",
+   "why": "no_stem",
+   "stem": "R type"
+  },
+  {
+   "id": "2022-exam-74",
+   "why": "no_stem",
+   "stem": "가피 있는 사람"
+  },
+  {
+   "id": "2022-exam-78",
+   "why": "no_stem",
+   "stem": "심첨부 수축기 심잡음"
+  },
+  {
+   "id": "2022-exam-81",
+   "why": "no_stem",
+   "stem": "조이는 듯 긴장형두통"
+  },
+  {
+   "id": "2022-exam-9",
+   "why": "no_stem",
+   "stem": "이소성 췌장"
+  },
+  {
+   "id": "2022-exam-90",
+   "why": "no_stem",
+   "stem": "나비모양 발진"
+  },
+  {
+   "id": "2022-exam-96",
+   "why": "no_stem",
+   "stem": "요양병원 사면발이"
+  },
+  {
+   "id": "2022-exam-97",
+   "why": "no_stem",
+   "stem": "안구건조증"
+  },
+  {
+   "id": "2022-exam-h07490766",
+   "why": "no_stem",
+   "stem": "월경마다 객혈"
+  },
+  {
+   "id": "2022-exam-h72fd0ffe",
+   "why": "no_stem",
+   "stem": "낯선 곳이 두려운 자"
+  },
+  {
+   "id": "2022-exam-ha0f1490a",
+   "why": "merged_into_prev",
+   "into": "2022-exam-h9c8ce287"
+  },
+  {
+   "id": "2022-exam-habf94016",
+   "why": "no_stem",
+   "stem": "3일전 혈뇨 C3정상"
+  },
+  {
+   "id": "2022-exam-hc3b3f3f4",
+   "why": "no_stem",
+   "stem": "보고 진단명?"
+  },
+  {
+   "id": "2022-exam-hd5057d33",
+   "why": "no_stem",
+   "stem": "공동이 보인다"
+  },
+  {
+   "id": "2022-exam-hee3d8d41",
+   "why": "no_stem",
+   "stem": "혈뇨. C3 정상"
+  },
+  {
+   "id": "2022-training-ha0f1490a",
+   "why": "merged_into_prev",
+   "into": "2022-training-99"
+  },
+  {
+   "id": "2022-training-ans-ha0f1490a",
+   "why": "merged_into_prev",
+   "into": "2022-training-ans-h96acda49"
+  },
+  {
+   "id": "2023-exam-139",
+   "why": "no_stem",
+   "stem": "섬망 할머니 약은?"
+  },
+  {
+   "id": "2023-exam-140",
+   "why": "no_stem",
+   "stem": "TIA 약은?"
+  },
+  {
+   "id": "2023-exam-28",
+   "why": "no_stem",
+   "stem": "sinusitis"
+  },
+  {
+   "id": "2023-exam-30",
+   "why": "no_stem",
+   "stem": "과거족보 성대결절문제"
+  },
+  {
+   "id": "2023-exam-h00c50a3a",
+   "why": "no_stem",
+   "stem": "임신 중 천식 악화"
+  },
+  {
+   "id": "2023-exam-h036b3f1f",
+   "why": "no_stem",
+   "stem": "쇼그렌 증후군 검사?"
+  },
+  {
+   "id": "2023-exam-h0898dd44",
+   "why": "no_stem",
+   "stem": "몸백선 사진"
+  },
+  {
+   "id": "2023-exam-h24bb9193",
+   "why": "no_stem",
+   "stem": "땀관종(한관종) 사진"
+  },
+  {
+   "id": "2023-exam-h30be5881",
+   "why": "no_stem",
+   "stem": "흉추쪽 등 사진 주고"
+  },
+  {
+   "id": "2023-exam-h35ea1b33",
+   "why": "no_stem",
+   "stem": "편두통 예방약"
+  },
+  {
+   "id": "2023-exam-h7b5aafbb",
+   "why": "no_stem",
+   "stem": "결막하충혈"
+  },
+  {
+   "id": "2023-exam-h8c85ef58",
+   "why": "no_stem",
+   "stem": "PMR 문제 치료는?"
+  },
+  {
+   "id": "2023-exam-hc275c52e",
+   "why": "no_stem",
+   "stem": "동전습진 사진"
+  },
+  {
+   "id": "2023-exam-he002dbf2",
+   "why": "no_stem",
+   "stem": "강박장애 치료는?"
+  },
+  {
+   "id": "2023-exam-he165ce63",
+   "why": "no_stem",
+   "stem": "장비색비강진 사진"
+  },
+  {
+   "id": "2023-exam-hf2343bfe",
+   "why": "no_stem",
+   "stem": "말초동맥질환 문제"
+  },
+  {
+   "id": "2023-exam-sol-1",
+   "why": "no_stem",
+   "stem": "주부습진 치료는?"
+  },
+  {
+   "id": "2023-exam-sol-133",
+   "why": "no_stem",
+   "stem": "새벽 저혈당"
+  },
+  {
+   "id": "2023-exam-sol-134",
+   "why": "no_stem",
+   "stem": "당뇨신경병증 치료는?"
+  },
+  {
+   "id": "2023-exam-sol-135",
+   "why": "no_stem",
+   "stem": "지방간 남환"
+  },
+  {
+   "id": "2023-exam-sol-136",
+   "why": "no_stem",
+   "stem": "재발성 다발성 궤양"
+  },
+  {
+   "id": "2023-exam-sol-137",
+   "why": "no_stem",
+   "stem": "특발성 부종 조치는?"
+  },
+  {
+   "id": "2023-exam-sol-138",
+   "why": "no_stem",
+   "stem": "당뇨위마비"
+  },
+  {
+   "id": "2023-exam-sol-139",
+   "why": "no_stem",
+   "stem": "섬망 할머니 약은?"
+  },
+  {
+   "id": "2023-exam-sol-140",
+   "why": "no_stem",
+   "stem": "TIA 약은?"
+  },
+  {
+   "id": "2023-exam-sol-29",
+   "why": "no_stem",
+   "stem": "말라리아 PBS 문제"
+  },
+  {
+   "id": "2023-exam-sol-30",
+   "why": "no_stem",
+   "stem": "과거족보 성대결절문제"
+  },
+  {
+   "id": "2023-exam-sol-33",
+   "why": "no_stem",
+   "stem": "당뇨 위마비는"
+  },
+  {
+   "id": "2023-exam-sol-4",
+   "why": "no_stem",
+   "stem": "기미 치료는?"
+  },
+  {
+   "id": "2023-exam-sol-42",
+   "why": "no_stem",
+   "stem": "지방간 남자환자"
+  },
+  {
+   "id": "2023-exam-sol-h00c50a3a",
+   "why": "no_stem",
+   "stem": "임신 중 천식 악화"
+  },
+  {
+   "id": "2023-exam-sol-h036b3f1f",
+   "why": "no_stem",
+   "stem": "쇼그렌 증후군 검사?"
+  },
+  {
+   "id": "2023-exam-sol-h0898dd44",
+   "why": "no_stem",
+   "stem": "몸백선 사진"
+  },
+  {
+   "id": "2023-exam-sol-h24bb9193",
+   "why": "no_stem",
+   "stem": "땀관종(한관종) 사진"
+  },
+  {
+   "id": "2023-exam-sol-h30be5881",
+   "why": "no_stem",
+   "stem": "흉추쪽 등 사진 주고"
+  },
+  {
+   "id": "2023-exam-sol-h35ea1b33",
+   "why": "no_stem",
+   "stem": "편두통 예방약"
+  },
+  {
+   "id": "2023-exam-sol-h8c85ef58",
+   "why": "no_stem",
+   "stem": "PMR 문제 치료는?"
+  },
+  {
+   "id": "2023-exam-sol-hbe02976b",
+   "why": "no_stem",
+   "stem": "COPD 환자 치료?"
+  },
+  {
+   "id": "2023-exam-sol-hc275c52e",
+   "why": "no_stem",
+   "stem": "동전습진 사진"
+  },
+  {
+   "id": "2023-exam-sol-he002dbf2",
+   "why": "no_stem",
+   "stem": "강박장애 치료는?"
+  },
+  {
+   "id": "2023-exam-sol-he165ce63",
+   "why": "no_stem",
+   "stem": "장비색비강진 사진"
+  },
+  {
+   "id": "2023-training-ha0f1490a",
+   "why": "merged_into_prev",
+   "into": "2023-training-99"
+  },
+  {
+   "id": "2024-exam-ha0f1490a",
+   "why": "merged_into_prev",
+   "into": "2024-exam-h92595e61"
+  },
+  {
+   "id": "2025-training-2-38",
+   "why": "merged_into_prev",
+   "into": "2025-training-2-37"
+  },
+  {
+   "id": "2025-training-2-43",
+   "why": "merged_into_prev",
+   "into": "2025-training-2-42"
+  }
+ ]
+}

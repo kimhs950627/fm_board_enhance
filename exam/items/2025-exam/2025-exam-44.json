@@ -1,0 +1,31 @@
+{
+ "src_page": 23,
+ "qnum": "44",
+ "stem": "65세 남자가 귀 안이 간지럽다는 주소로 내원하였다. 증상은 6개월 전부터 호전과 악화를 반복했고, 특히 스트레스를 받으면 더 심해진다. 열감이나 심한 통증은 없고, 분비물도 거의 없다. 적절한 치료는?",
+ "options": [
+  "국소 항진균제 연고 (terbini`ne)",
+  "국소 스테로이드(하이드로코티손) 도포",
+  "항생제 점이액 (ciproaoxacin)",
+  "경구 항생제(amoxicillin-clavulanate)"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2025-exam",
+ "id": "2025-exam-44",
+ "stem_clean": "65세 남자가 귀 안이 간지럽다는 주소로 내원하였다. 증상은 6개월 전부터 호전과 악화를 반복했고, 특히 스트레스를 받으면 더 심해진다. 열감이나 심한 통증은 없고, 분비물도 거의 없다. 적절한 치료는?",
+ "options_clean": [
+  "국소 항진균제 연고 (terbini`ne)",
+  "국소 스테로이드(하이드로코티손) 도포",
+  "항생제 점이액 (ciproaoxacin)",
+  "경구 항생제(amoxicillin-clavulanate)"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['ciproaoxacin', 'terbini'] extra=['ciprofloxacin', 'terbinafine']"
+}

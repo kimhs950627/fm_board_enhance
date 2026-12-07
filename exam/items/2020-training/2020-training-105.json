@@ -1,0 +1,39 @@
+{
+ "src_page": 133,
+ "qnum": "105",
+ "stem": "65세 여자가 1년 전부터 시작된 손과 손목 관절 통증으로 왔다. 아침에 일어나면 2시간 정도 양 손목이 뻣뻣하다고 한다. 혈압 110/80 mmHg, 맥박 72회/분, 호흡 18회/분, 체온 37.0도 이다. 혈액검사 결과는 다음과 같다. 양 손 X-선 검사 결과 관절부위에 미란과 골감소가 확인된다. 치료는?\n백혈구 8,500/mm3, 혈색소 10.3 g/dL, 혈소판 125,000/mm3\n적혈구침강속도 40 mm/시간, C-반응단백질 12.8 mg/L\n혈액요소질소/크레아티닌 18/1.2 mg/dL, 요산 6.8 mg/dL, 아스파르테이트아미노전달효소 30 U/L, 알라닌아미노전달효소 23 U/L, 류마티스인자 234 IU/mL (참고치 <15)\nHBsAg (+), anti-HBs (-), anti-HCV (-), 항핵항체 (-), 항CCP항체 (+)",
+ "options": [
+  "Rituximab",
+  "Colchicine",
+  "Leflunomide",
+  "Methotrexate",
+  "Hydroxychloroquine"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": "[류마티스내과 / 정형외과]\n관절 통증, RF(+), 항CCP항체(+) -> 류마티스 관절염 / 골관절염 의심\n류마티스성 관절염 (Rheumatoid arthritis) : 손목, MCP, PIP, swan-neck deformity (*홍추, 요추 침범x) - 말초건경 대칭적 침범, 윤활막의 염증 및 증식 - HLA-DRB1 - 6주 기간: joint 침범 개수, serology (RF, anti-CCP Ab), CRP/ESR - NSAIDs, 스테로이드, DMARDs (Methotrexate, Leflunomide, Hydroxychloroquine), anti-TNF agents (infliximab, adalimumab, etarnercept)\n=> MTX 가 B형 간염 재활성화에 영향, 답은 hydroxychloroquine\n답: 5) Hydroxychloroquine [2023/01/25 답 변경]",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [
+  "duplicate"
+ ],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-105",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2020-training/p0133-1.webp"
+ ],
+ "stem_clean": "65세 여자가 1년 전부터 시작된 손과 손목 관절 통증으로 왔다. 아침에 일어나면 2시간 정도 양 손목이 뻣뻣하다고 한다. 혈압 110/80 mmHg, 맥박 72회/분, 호흡 18회/분, 체온 37.0도 이다. 혈액검사 결과는 다음과 같다. 양 손 X-선 검사 결과 관절부위에 미란과 골감소가 확인된다. 치료는?\n백혈구 8,500/mm3, 혈색소 10.3 g/dL, 혈소판 125,000/mm3\n적혈구침강속도 40 mm/시간, C-반응단백질 12.8 mg/L\n혈액요소질소/크레아티닌 18/1.2 mg/dL, 요산 6.8 mg/dL, 아스파르테이트아미노전달효소 30 U/L, 알라닌아미노전달효소 23 U/L, 류마티스인자 234 IU/mL (참고치 <15)\nHBsAg (+), anti-HBs (-), anti-HCV (-), 항핵항체 (-), 항CCP항체 (+)",
+ "options_clean": [
+  "Rituximab",
+  "Colchicine",
+  "Leflunomide",
+  "Methotrexate",
+  "Hydroxychloroquine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1.2', '10.3', '12.8', '125000', '15'] extra=[]"
+}

@@ -1,0 +1,44 @@
+{
+ "src_page": 79,
+ "qnum": "63",
+ "stem": "62세 여자가 위암으로 위전절제술을 받은 후 5일째 수술 봉합 부위에 감염이 발생하였다. 같은 병실 다른 환자의 수술 봉합 부위에도 감염이 발생하였으며, 두 환자에서 분리된 균주는 유전적으로 동일한 VRE (vancomycin-resistant enterococci) 로 확인되었다. 매개체는?",
+ "options": [
+  "수액",
+  "문병객",
+  "의료인",
+  "수술 기구",
+  "환자 식이"
+ ],
+ "answer": "3",
+ "answer_source": "원문",
+ "explanation": "원내감염 (Nosocomial infections) : 3일 이상 입원한 경우 감염 - 요로 감염 m/c, 가장 위험한건 폐렴\nG(-) E. coli (m/c), G(+) S. aureus (MRSA)\n* 전파 경로: 의료인의 손 - 손씻기가 가장 중요 - MRSA, VRE transmission ; 알코올은 spore 없애지 못해서 C. difficile 전파를 막지 못함.",
+ "explanation_source": "감염내과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-63",
+ "answer_raw": "3",
+ "images": [
+  "exam/images/2021-training/p0079-1.webp"
+ ],
+ "stem_raw": "62세 여자가 위암으로 위전절제술을 받은 후 5일째 수술 봉합 부위에 감염이 발생하였다. 같은 병실 다른 환자의 수술 봉합 부위에도 감염이 발생하였으며, 두 환자에서 분리된 균주는 유전적으로 동일한 VRE (vancomycin-resistant enterococci) 로 확인되었다. 매개체는?",
+ "stem_clean": "62세 여자가 위암으로 위전절제술을 받은 후 5일째 수술 봉합 부위에 감염이 발생하였다. 같은 병실 다른 환자의 수술 봉합 부위에도 감염이 발생하였으며, 두 환자에서 분리된 균주는 유전적으로 동일한 VRE(vancomycin-resistant enterococci)로 확인되었다. 매개체는?",
+ "options_raw": [
+  "수액",
+  "문병객",
+  "의료인",
+  "수술 기구",
+  "환자 식이"
+ ],
+ "options_clean": [
+  "수액",
+  "문병객",
+  "의료인",
+  "수술 기구",
+  "환자 식이"
+ ],
+ "rewrite": "ok"
+}

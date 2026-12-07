@@ -1,0 +1,34 @@
+{
+ "src_page": 38,
+ "qnum": "11",
+ "stem": "72세 남자, 수시간 전부터 시작된 의식저하 주소로 응급실 내원함. 1년전 폐암 말기 진단받았음 V/s stable lab 이것저것 있었는데 다 normal range 였고 Ca 14, P 2점대, PTH 10 등이 특징이었고",
+ "options": [
+  "Thiazide",
+  "0.9% saline",
+  "Glucocorticoid",
+  "PTH",
+  "Bisphosphonate (계열의 약 이름이었습니다)"
+ ],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-11",
+ "answer_raw": "2",
+ "stem_clean": "72세 남자, 수시간 전부터 시작된 의식저하 주소로 응급실 내원함. 1년전 폐암 말기 진단받았음 V/s stable lab 이것저것 있었는데 다 normal range 였고 Ca 14, P 2점대, PTH 10 등이 특징이었고",
+ "options_clean": [
+  "Thiazide",
+  "0.9% saline",
+  "Glucocorticoid",
+  "PTH",
+  "Bisphosphonate (계열의 약 이름이었습니다)"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['lab', 'normal', 'range', 'stable'] extra=[]"
+}

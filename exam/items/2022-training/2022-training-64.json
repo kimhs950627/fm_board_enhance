@@ -1,0 +1,46 @@
+{
+ "src_page": 73,
+ "qnum": "64",
+ "stem": "62세 여자가 한달 전부터 다리가 붓는다고 왔다. 붓기는 오후에 부었다가 아침이면 빠진다고 한다. 2개월 전부터 고혈압, 당뇨병, 이상지질혈증으로 amlodipine, metformin, hydrochlorothiazide, atorvastatin, aspirin 을 복용하기 시작했다. 다리 <사진> 이다. 원인약제는?",
+ "options": [
+  "aspirin",
+  "amlodipine",
+  "metformin",
+  "atorvastatin",
+  "hydrochlorothiazide"
+ ],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": "고혈압 (Hypertension) : 치료 - \"ABCD\" ACEi/ARB, BB, CCB, DIuretics\nDiuretics - Vasodilation\nACEi/ARB - 부작용 dry cough, angioedema, hyperkalemia\nAldosterone antagonist (Spironolactone, Eplerenone) - 부작용 gynecomastia, impotence\nBB - 부작용 diabetogenic potential ; 금기 - asthma, COPD, sick sinus syndrome\nCCB - 부작용 Vushing, headache, edema\n=> edema 주요 부작용인 약제는 amlodipine (CCB)",
+ "explanation_source": "순환기내과",
+ "images_hint": [
+  "의자에 앉아 다리를 벌린 채 붓기가 있는 양쪽 다리와 신발을 촬영한 사진"
+ ],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-64",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2022-training/p0073-1.webp"
+ ],
+ "stem_raw": "62세 여자가 한달 전부터 다리가 붓는다고 왔다. 붓기는 오후에 부었다가 아침이면 빠진다고 한다. 2개월 전부터 고혈압, 당뇨병, 이상지질혈증으로 amlodipine, metformin, hydrochlorothiazide, atorvastatin, aspirin 을 복용하기 시작했다. 다리 <사진> 이다. 원인약제는?",
+ "stem_clean": "62세 여자가 한 달 전부터 다리가 붓는다고 왔다. 붓기는 오후에 부었다가 아침이면 빠진다고 한다. 2개월 전부터 고혈압, 당뇨병, 이상지질혈증으로 amlodipine, metformin, hydrochlorothiazide, atorvastatin, aspirin을 복용하기 시작했다. 다리 <사진> 이다. 원인 약제는?",
+ "options_raw": [
+  "aspirin",
+  "amlodipine",
+  "metformin",
+  "atorvastatin",
+  "hydrochlorothiazide"
+ ],
+ "options_clean": [
+  "aspirin",
+  "amlodipine",
+  "metformin",
+  "atorvastatin",
+  "hydrochlorothiazide"
+ ],
+ "rewrite": "ok"
+}

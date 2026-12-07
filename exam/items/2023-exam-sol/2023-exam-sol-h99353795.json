@@ -1,0 +1,25 @@
+{
+ "src_page": 89,
+ "qnum": null,
+ "stem": "임질 치료 후에도 증상 지속",
+ "options": [],
+ "answer": "독시사이클린",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "해설",
+ "slug": "2023-exam-sol",
+ "id": "2023-exam-sol-h99353795",
+ "answer_raw": "독시사이클린",
+ "stem_raw": "임질 치료 후에도 증상 지속",
+ "stem_clean": "임질 치료 후에도 증상이 지속되는 경우",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

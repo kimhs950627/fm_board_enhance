@@ -1,0 +1,37 @@
+{
+ "src_page": 107,
+ "qnum": "86",
+ "stem": "20세 여자가 4개월 전부터 조절되지 않는 천명과 호흡곤란으로 왔다. 평소 류코트리엔 조절제와 필요시 속효성 베타-2 항진제를 사용 중이었지만 매일 주간 증상이 있었고, 1주일에 2회 정도 야간 증상이 있었으며, 4개월 동안 응급실을 2번 방문하였다. 이를 전 응급실에서 검사한 PEF 는 75% 였다. 추가 약물은?",
+ "options": [
+  "지속형 베타-2 항진제",
+  "서방형 테오필린",
+  "경구 스테로이드제",
+  "저용량 흡입 스테로이드제",
+  "고용량 흡입 스테로이드제"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": "[호흡기내과]\n천식(Asthma) : 기도의 만성 염증 질환, 기도 과민성 증가, 가역적인 기도 폐쇄 cf. reversibility 는 COPD 와 구별됨\n유발 인자- Allergen (house dust mite), Infection, Pharmacologic agent, 운동 cf. Aspirin-sensitive asthma\n증상- 호흡곤란, 기침, 쌕쌕거림, 야간 증상 (밤중, 새벽 증상악화로 잠에서 깸)\n진단- 폐기능검사 (PFT) - obstructive lung disease\n(1) FEV1 > 80% -> Methacholine challenge, PC20 (FEV1 을 20% 이상 감소 시키는 methacholine 농도) 측정\n(2) FEV1 < 80% -> beta2-agonist 흡입 후 FEV1이 12% 이상 and 200mL 이상 증가\n치료 - (1) reliever - b2-agonist (short-acting b2-agonist (albuterol, terbutaline, 금성 발작시 사용), long-acting b2-agonist (salmeterol, formoterol, 유지치료, 반드시 ICS 와 같이)\n기타- anti-cholinergics (ipratropium, tiotropium), theophylline, systemic glucocorticoid\n(2) controller - ICS (inhaled corticosteroid, 전식치료 1차 약제)\n** 천식 조절정도: 4주 이내 낮증상 / 밤에 잠을 깸 / reliever 1주 2회 이상 / 천식 때문에 활동 제한\n=> Step up 해야 함, ICS 추가",
+ "explanation_source": "호흡기내과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-86",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2021-training/p0107-1.webp"
+ ],
+ "stem_clean": "20세 여자가 4개월 전부터 조절되지 않는 천명과 호흡곤란으로 왔다. 평소 류코트리엔 조절제와 필요시 속효성 베타-2 항진제를 사용 중이었지만 매일 주간 증상이 있었고, 1주일에 2회 정도 야간 증상이 있었으며, 4개월 동안 응급실을 2번 방문하였다. 이를 전 응급실에서 검사한 PEF 는 75% 였다. 추가 약물은?",
+ "options_clean": [
+  "지속형 베타-2 항진제",
+  "서방형 테오필린",
+  "경구 스테로이드제",
+  "저용량 흡입 스테로이드제",
+  "고용량 흡입 스테로이드제"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['pef'] extra=[]"
+}

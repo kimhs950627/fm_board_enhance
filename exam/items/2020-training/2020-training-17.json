@@ -1,0 +1,46 @@
+{
+ "src_page": 19,
+ "qnum": "17",
+ "stem": "10년 이상 당뇨병으로 치료받고 있는 73세 여자가 5일 전부터 입안이 따갑고 음식을 삼키기 어려워서 왔다. 입안 소견 <사진> 이다. 치료는?",
+ "options": [
+  "Nystatin",
+  "Acyclovir",
+  "Amoxicillin",
+  "Minocycline",
+  "Chlorhexidine"
+ ],
+ "answer": "1",
+ "answer_source": "정답",
+ "explanation": "[감염내과] Oral thrush, Oral candidiasis (칸디다성 구내염) : 칸디다 Candida albicans - 정상적으로 구강 내 있다가 감기, 전신 쇠약, 항생제 등으로 저항력 약해질 때 - 당뇨병 환자, 후천성 면역결핍증후군 환자 진단: 쉽게 떨어지지 않는 하얀 반점, 흰미경 관찰 치료: 1mL Nystatin 현탁액 (1일 4회 경구 투입) - 반응 안하면 ketoconazole, itraconazole, fluconazole 등 가능 답: 1) Nystatin",
+ "explanation_source": "감염내과",
+ "images_hint": [
+  "입안 점막이 빨갛게 염증이 생기고 흰 반점이 보이는 구강 내시경 사진"
+ ],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-17",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2020-training/p0019-page.webp"
+ ],
+ "stem_raw": "10년 이상 당뇨병으로 치료받고 있는 73세 여자가 5일 전부터 입안이 따갑고 음식을 삼키기 어려워서 왔다. 입안 소견 <사진> 이다. 치료는?",
+ "stem_clean": "10년 이상 당뇨병으로 치료받고 있는 73세 여자가 5일 전부터 입안이 따갑고 음식을 삼키기 어려워서 왔다. 입안 소견은 <사진>과 같다. 치료는?",
+ "options_raw": [
+  "Nystatin",
+  "Acyclovir",
+  "Amoxicillin",
+  "Minocycline",
+  "Chlorhexidine"
+ ],
+ "options_clean": [
+  "Nystatin",
+  "Acyclovir",
+  "Amoxicillin",
+  "Minocycline",
+  "Chlorhexidine"
+ ],
+ "rewrite": "ok"
+}

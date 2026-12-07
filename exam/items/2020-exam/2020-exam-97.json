@@ -1,0 +1,40 @@
+{
+ "src_page": 7,
+ "qnum": "97",
+ "stem": "50대 남자 우측 턱부위 피부병변으로 내원. 초기에 농포가 있었으며 1개월전 면도 후 터짐. 이후 터진 후 간지럽고 붉어지며 병변이 넓어지고 그 부위 털이 빠짐. 사진 제시. 국소치료제는?",
+ "options": [
+  "acyclovir",
+  "clindamycin 연고",
+  "tretinoin",
+  "clomitrazole 도포",
+  "hydrocortisone"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "r/o 수발백선, r/o 모창",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-97",
+ "stem_raw": "50대 남자 우측 턱부위 피부병변으로 내원. 초기에 농포가 있었으며 1개월전 면도 후 터짐. 이후 터진 후 간지럽고 붉어지며 병변이 넓어지고 그 부위 털이 빠짐. 사진 제시. 국소치료제는?",
+ "stem_clean": "50대 남자가 우측 턱 부위 피부병변으로 내원하였다. 초기에 농포가 있었으며 1개월 전 면도 후 터졌다. 이후 터진 뒤 가렵고 붉어지며 병변이 넓어지고 그 부위의 털이 빠졌다. 사진 제시. 국소치료제는?",
+ "options_raw": [
+  "acyclovir",
+  "clindamycin 연고",
+  "tretinoin",
+  "clomitrazole 도포",
+  "hydrocortisone"
+ ],
+ "options_clean": [
+  "acyclovir",
+  "clindamycin 연고",
+  "tretinoin",
+  "clomitrazole 도포",
+  "hydrocortisone"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,43 @@
+{
+ "src_page": 38,
+ "qnum": "80",
+ "stem": "52세 남자 2주전부터 전신쇠약감, 발열, 기침있어 내원하였다. Chest x-ray는 다음과 같다. 치료 조합은?",
+ "options": [
+  "Azithromycin-clarithromycin",
+  "Ceftriaxone-clindamycin",
+  "levofloxacin-doxycycline"
+ ],
+ "answer": "나",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "흉부 x-ray 사진"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-80",
+ "answer_raw": "나",
+ "images": [
+  "exam/images/2021-exam/p0038-1.webp",
+  "exam/images/2021-exam/p0038-2.webp"
+ ],
+ "stem_raw": "52세 남자 2주전부터 전신쇠약감, 발열, 기침있어 내원하였다. Chest x-ray는 다음과 같다. 치료 조합은?",
+ "stem_clean": "52세 남자가 2주 전부터 전신 쇠약감, 발열, 기침이 있어 내원하였다. Chest x-ray는 다음과 같다. 치료 조합은?",
+ "options_raw": [
+  "Azithromycin-clarithromycin",
+  "Ceftriaxone-clindamycin",
+  "levofloxacin-doxycycline"
+ ],
+ "options_clean": [
+  "Azithromycin-clarithromycin",
+  "Ceftriaxone-clindamycin",
+  "Levofloxacin-doxycycline"
+ ],
+ "rewrite": "ok"
+}

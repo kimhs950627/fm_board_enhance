@@ -1,0 +1,37 @@
+{
+ "src_page": 103,
+ "qnum": "83",
+ "stem": "35세 남자가 건강검진에서 B형간염 항원 양성으로 확인되어 왔다. 이전에 검사나 치료 받은 적은 없다고 한다. 검사 결과는 아래와 같다. 우선 고려할 치료제는?\nPT INR 1.4, AST/ALT 405/474 U/L, total bilirubin 1.9 mg/dL, Albumin 3.2 g/dL\nIgG anti-HAV (+), IgM anti-HAV (-), anti-HCV (-)\nHBsAg (+), anti-HBs (-), HBeAg (-), anti-HBe (+), HBV DNA 7.9x10^7 IU/mL",
+ "options": [
+  "Adefovir",
+  "Ribavirin",
+  "Tenofovir",
+  "Telbivudine",
+  "Lamivudine"
+ ],
+ "answer": "3",
+ "answer_source": "원문",
+ "explanation": "[소화기내과]\nAST/ALT elevation, HBsAg(+), HBV DNA 7.9x10^7 IU/mL -> 급성 간염\n* 급성 바이러스 간염: 피로, 구역, 식욕부진, 복통, 황달 - 빌리루빈, AST/ALT 상승\ncf. HAV : IgM anti-HAV (초기 발병 4-12개월), IgG anti-HAV (이전 감염 의미) - 대부분 self-limited\nHBV : HBsAg (임상 증상 나타나기 2-4주 전), IgM anti-HBc (급성 B형 간염의 진단 표지자), HBeAg, HBV DNA (증식성 반영), anti-HBs (면역 의미) - HBeAg(+), HBV DNA 2만 이상 (또는 HBeAg(-) 이고 HBV DNA 2천 이상) 일 때 - AST/ALT 2배 이상이면 antiviral therapy : Entecavir (Baraclude), Tenofovir (Viread) 중 하나를 일차 치료\nHCV : 비경구, anti-HCV, HCV RNA\n** 급성 간염 감별진단 위한 검사; HBsAg, IgM anti-HBc, IgM anti-HAV, Anti-HCV (> HCV RNA)\n** B형 간염 예방접종: 0, 1, 6개월; 노출 후 예방: HBIG IM + 1주 이내 백신 접종\n** Needle stick injury : HCV, 1,6개월 후 AST/ALT, HCV RNA, anti-HCV 검사\ncf. Lamivudine 은 면역 저하자, 소아기 감염, 비대상성 간질환일 경우 고려 - 내성 문제 (YMDD mutation)",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-83",
+ "answer_raw": "3",
+ "images": [
+  "exam/images/2020-training/p0103-1.webp"
+ ],
+ "stem_clean": "35세 남자가 건강검진에서 B형간염 항원 양성으로 확인되어 왔다. 이전에 검사나 치료 받은 적은 없다고 한다. 검사 결과는 아래와 같다. 우선 고려할 치료제는?\nPT INR 1.4, AST/ALT 405/474 U/L, total bilirubin 1.9 mg/dL, Albumin 3.2 g/dL\nIgG anti-HAV (+), IgM anti-HAV (-), anti-HCV (-)\nHBsAg (+), anti-HBs (-), HBeAg (-), anti-HBe (+), HBV DNA 7.9x10^7 IU/mL",
+ "options_clean": [
+  "Adefovir",
+  "Ribavirin",
+  "Tenofovir",
+  "Telbivudine",
+  "Lamivudine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1.4', '1.9', '10', '3.2', '405'] extra=[]"
+}

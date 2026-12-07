@@ -1,0 +1,36 @@
+{
+ "src_page": 55,
+ "qnum": "125",
+ "stem": "25세 남자가 운동후 땀을 흘리고 다음과 같은 피부병변이 발생하였다. 진단은?",
+ "options": [
+  "전풍"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "1번 보기가 백반증이었어요! 2번이 어루러기",
+ "explanation_source": "댓글",
+ "images_hint": [
+  "회색 반점 몇개 보이는 겨드랑이 쪽 사진"
+ ],
+ "flags": [
+  "discussion",
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-125",
+ "stem_raw": "25세 남자가 운동후 땀을 흘리고 다음과 같은 피부병변이 발생하였다. 진단은?",
+ "stem_clean": "25세 남자가 운동 후 땀을 흘린 뒤 다음과 같은 피부병변이 발생하였다. 진단은?",
+ "options_raw": [
+  "전풍"
+ ],
+ "options_clean": [
+  "전풍"
+ ],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2022-exam/p0055-page.webp"
+ ]
+}

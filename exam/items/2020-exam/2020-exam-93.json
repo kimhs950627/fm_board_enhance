@@ -1,0 +1,29 @@
+{
+ "src_page": 16,
+ "qnum": "93",
+ "stem": "50대 남자 우상복부 불편감, 구역. pt 24 ptn/alb 5.4/3.0, ot/pt/alp 300대, bilirubin 7.0 anti HBs + Ig M HAV -Ig GHAV + Anti HCV -, autoimmune ab - sono : fatty liver (정상치 주어짐, 소노 없음 ㅡ 서술로 주어짐)",
+ "options": [
+  "prednisolon",
+  "pentoxifylline",
+  "간이식"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-93",
+ "stem_clean": "50대 남자 우상복부 불편감, 구역. pt 24 ptn/alb 5.4/3.0, ot/pt/alp 300대, bilirubin 7.0 anti HBs + Ig M HAV -Ig GHAV + Anti HCV -, autoimmune ab - sono : fatty liver (정상치 주어짐, 소노 없음 ㅡ 서술로 주어짐)",
+ "options_clean": [
+  "prednisolon",
+  "pentoxifylline",
+  "간이식"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['alb', 'anti', 'autoimmune', 'fatty', 'ghav'] extra=['albumin', 'alt', 'anti-hbs', 'anti-hcv', 'ast']"
+}

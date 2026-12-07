@@ -1,0 +1,41 @@
+{
+ "src_page": 38,
+ "qnum": "31",
+ "stem": "32세 여자가 3일 전부터 햇빛에 많이 노출된 후, 얼굴에 붉은 발진이 생기고 가렵다고\n왔다. 얼굴의 양측으로 팥알 크기의 편평한 붉은 홍반이 있고, 반점이 있는 부위에 인설\n은 없었다. KOH 도말검사상 특별한 소견은 없었다. 적절한 국소도포제는?",
+ "options": [
+  "1% hydrocortisone",
+  "0.25% desoxymetasone",
+  "0.05% clobetasol propionate",
+  "0.1% triamcinolone acetonide",
+  "0.1% methylprednisolone aceponate"
+ ],
+ "answer": "1",
+ "answer_source": "답",
+ "explanation": "[피부과]\n일광 화상 sunburn\n- 일광욕 후, 발적, 통증, 처음 붉다가 부종, 수포\n- tx. : indomethacin (NSAIDs) / 피부과에서는 칼라민 로션, 스테로이드\n=> 문제는 '얼굴에 사용 가능한 스테로이드' 묻는거고 왕족... 1% hydrocortisone (level 7)\n0.05% clobetasol cream (5단계), 1% hydrocortisone cream (7단계), 0.1% triamcinolone\nointment (4단계), 0.1% methylprednisolone lotion (4단계)",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-31",
+ "answer_raw": "1% hydrocortisone",
+ "stem_raw": "32세 여자가 3일 전부터 햇빛에 많이 노출된 후, 얼굴에 붉은 발진이 생기고 가렵다고\n왔다. 얼굴의 양측으로 팥알 크기의 편평한 붉은 홍반이 있고, 반점이 있는 부위에 인설\n은 없었다. KOH 도말검사상 특별한 소견은 없었다. 적절한 국소도포제는?",
+ "stem_clean": "32세 여자가 3일 전부터 햇빛에 많이 노출된 후 얼굴에 붉은 발진이 생기고 가려워서 왔다. 얼굴 양측에 팥알 크기의 편평한 붉은 홍반이 있고, 반점이 있는 부위에 인설은 없었다. KOH 도말검사상 특별한 소견은 없었다. 적절한 국소도포제는?",
+ "options_raw": [
+  "1% hydrocortisone",
+  "0.25% desoxymetasone",
+  "0.05% clobetasol propionate",
+  "0.1% triamcinolone acetonide",
+  "0.1% methylprednisolone aceponate"
+ ],
+ "options_clean": [
+  "1% hydrocortisone",
+  "0.25% desoxymetasone",
+  "0.05% clobetasol propionate",
+  "0.1% triamcinolone acetonide",
+  "0.1% methylprednisolone aceponate"
+ ],
+ "rewrite": "ok"
+}

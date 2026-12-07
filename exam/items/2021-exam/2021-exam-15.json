@@ -1,0 +1,36 @@
+{
+ "src_page": 7,
+ "qnum": "15",
+ "stem": "젊은 남자 운동 후 혈뇨 나와서 내원한 환자 필요한 검사는?",
+ "options": [
+  "myoglobulin",
+  "CK"
+ ],
+ "answer": "CK",
+ "answer_source": "메모",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "ambiguous_qnum",
+  "incomplete_options",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-15",
+ "answer_raw": "CK",
+ "stem_raw": "젊은 남자 운동 후 혈뇨 나와서 내원한 환자 필요한 검사는?",
+ "stem_clean": "젊은 남자가 운동 후 혈뇨가 나와 내원하였다. 필요한 검사는?",
+ "options_raw": [
+  "myoglobulin",
+  "CK"
+ ],
+ "options_clean": [
+  "myoglobulin",
+  "CK"
+ ],
+ "rewrite": "ok"
+}

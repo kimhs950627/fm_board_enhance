@@ -1,0 +1,30 @@
+{
+ "src_page": 20,
+ "qnum": null,
+ "stem": "결절 홍반 사진 주고 누르면 통증, 진단?",
+ "options": [],
+ "answer": "결절홍반",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "결절 홍반 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-h3b188445",
+ "answer_raw": "결절홍반",
+ "stem_raw": "결절 홍반 사진 주고 누르면 통증, 진단?",
+ "stem_clean": "결절 홍반 사진을 제시하였다. 병변을 누르면 통증이 있다. 진단은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2020-exam/p0020-page.webp"
+ ]
+}

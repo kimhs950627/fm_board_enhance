@@ -1,0 +1,25 @@
+{
+ "src_page": 47,
+ "qnum": "102",
+ "stem": "한의원에서 침맞고 어쩌고?? 맞나 암튼 기흉 문제 하나 더 있었어요 (진단 맞추기)",
+ "options": [],
+ "answer": "기흉",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-102",
+ "answer_raw": "기흉",
+ "stem_raw": "한의원에서 침맞고 어쩌고?? 맞나 암튼 기흉 문제 하나 더 있었어요 (진단 맞추기)",
+ "stem_clean": "한의원에서 침을 맞은 후 발생한 기흉의 진단을 고르시오.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

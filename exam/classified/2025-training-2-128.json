@@ -1,0 +1,9 @@
+{
+ "id": "2025-training-2-128",
+ "division": "피부과",
+ "topic": "습진성 질환",
+ "subtopic": "접촉피부염",
+ "confidence": 0.55,
+ "reason": "팔꿈치 굴측 소양성 발진, 접촉력 평가; 아토피/접촉피부염 감별",
+ "reclassified": true
+}

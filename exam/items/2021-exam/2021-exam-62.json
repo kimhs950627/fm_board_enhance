@@ -1,0 +1,26 @@
+{
+ "src_page": 49,
+ "qnum": "62",
+ "stem": "대장내시경했는데 0.5cm 1.5cm 1.5cm(?) 여튼 총 세개의 폴립이 있었고 조직검사결과 모두 '저등급' 관상선종, 아스피린/클로피도그렐먹고있음 검사방법은?",
+ "options": [],
+ "answer": "3",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "fragment",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2021-exam",
+ "id": "2021-exam-62",
+ "answer_raw": "3년 fu",
+ "stem_raw": "대장내시경했는데 0.5cm 1.5cm 1.5cm(?) 여튼 총 세개의 폴립이 있었고 조직검사결과 모두 '저등급' 관상선종, 아스피린/클로피도그렐먹고있음 검사방법은?",
+ "stem_clean": "대장내시경 검사에서 0.5cm, 1.5cm, 1.5cm 크기의 폴립이 총 세 개 발견되었고, 조직검사 결과 모두 '저등급' 관상선종이었다. 환자는 아스피린/클로피도그렐을 복용 중이다. 검사 방법은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

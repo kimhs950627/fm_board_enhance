@@ -1,0 +1,41 @@
+{
+ "src_page": 12,
+ "qnum": "73",
+ "stem": "중년의 여성, 대략적으로 3-4일 이전부터 발생한 안면신경 마비 및 간헐적 이루로 내원함, 고막 사진은 다음과 같다: 전형적인 진주종 사진 주어짐",
+ "options": [
+  "acyclovir 경구투여",
+  "predisolone 경구투여? 환기관 삽입?",
+  "amoxicillin 경구투여?",
+  "안면신경감압술",
+  "유양돌기 절제술"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": "(족보 문제) 2020년 논의 글 참고: 진주종으로 인한 안면신경 마비는 유양돌기절제술이 즉시 필요하고 진주종의 제거로 손상부위의 압박을 감소시킬 수 있으므로 더이상의 안면신경감압술은 필요하지 않다.",
+ "explanation_source": "원문(족보)",
+ "images_hint": [
+  "전형적인 진주종 고막 사진"
+ ],
+ "flags": [
+  "보기 순서는 다를 수 있습니다"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-73",
+ "answer_raw": "5",
+ "stem_clean": "중년의 여성, 대략적으로 3-4일 이전부터 발생한 안면신경 마비 및 간헐적 이루로 내원함, 고막 사진은 다음과 같다: 전형적인 진주종 사진 주어짐",
+ "options_clean": [
+  "acyclovir 경구투여",
+  "predisolone 경구투여? 환기관 삽입?",
+  "amoxicillin 경구투여?",
+  "안면신경감압술",
+  "유양돌기 절제술"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['predisolone'] extra=['prednisolone']",
+ "images": [
+  "exam/images/2023-exam/p0012-page.webp"
+ ]
+}

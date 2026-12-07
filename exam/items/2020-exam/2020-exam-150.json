@@ -1,0 +1,25 @@
+{
+ "src_page": 19,
+ "qnum": "150",
+ "stem": "Isosorbide dinitrate 두통",
+ "options": [],
+ "answer": "nasids",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-150",
+ "answer_raw": "nasids",
+ "stem_raw": "Isosorbide dinitrate 두통",
+ "stem_clean": "Isosorbide dinitrate 두통",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

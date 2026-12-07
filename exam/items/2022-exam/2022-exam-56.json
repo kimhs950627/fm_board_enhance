@@ -1,0 +1,24 @@
+{
+ "src_page": 3,
+ "qnum": "56",
+ "stem": "Aspirin, clopidogrel 먹고 있는데 위궤양 발견함",
+ "options": [],
+ "answer": "PPI 추가",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-56",
+ "answer_raw": "PPI 추가",
+ "stem_clean": "Aspirin, clopidogrel 먹고 있는데 위궤양 발견함",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['aspirin', 'clopidogrel'] extra=[]"
+}

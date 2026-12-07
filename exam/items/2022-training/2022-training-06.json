@@ -1,0 +1,46 @@
+{
+ "src_page": 8,
+ "qnum": "06",
+ "stem": "80세 남자가 하지 이상 감각을 호소한다. 위궤양출혈로 12일 전부터 입원 치료 중이다.\n발가락 마비감, 장단지 통증, 둔하고 남의 살 같은 느낌이 오늘 오전부터 생겼다고 한다.\n신체검사에서 왼쪽 하지가 약간 부어 있다. 하지 <사진> 이다. 진단은?",
+ "options": [
+  "정맥염",
+  "봉와직염",
+  "급성구획증후군",
+  "심부정맥혈전증",
+  "말초동맥폐쇄"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "[순환기내과]\n심부정맥혈전증 DVT\n- 오랜 시간 누워 있거나 안움직이는 경우\n- sx. : 호흡곤란, 빈맥, 미열, 목정맥 확장\n- dx. : d-dimer, CT venography - lung scan - venous USG (DVT 진단, '병인 확인 위해')\n- tx. : (1) v/s stable 이면 LMWH, heparin -> warfarin / IVC hlter cf. LMWH : enoxaparin\n(Clexane)\n(2) unstable 이면 t-PA, embolectomy\n항응고제 이후 와파린, Dabigatran or Edoxaban(Lixiana), Rivaroxaban (Xarelto) or Apixaban\n(Prodaxa)\n=> 12일 입원 치료, \"일측 다리 부종\" 및 혈전, 감각 이상 -> DVT",
+ "explanation_source": "원문",
+ "images_hint": [
+  "하지 <사진>"
+ ],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-06",
+ "answer_raw": "4",
+ "images": [
+  "exam/images/2022-training/p0008-1.webp"
+ ],
+ "stem_raw": "80세 남자가 하지 이상 감각을 호소한다. 위궤양출혈로 12일 전부터 입원 치료 중이다.\n발가락 마비감, 장단지 통증, 둔하고 남의 살 같은 느낌이 오늘 오전부터 생겼다고 한다.\n신체검사에서 왼쪽 하지가 약간 부어 있다. 하지 <사진> 이다. 진단은?",
+ "stem_clean": "80세 남자가 하지 이상 감각을 호소한다. 위궤양 출혈로 12일 전부터 입원 치료 중이다. 발가락 마비감, 장딴지 통증, 둔하고 남의 살 같은 느낌이 오늘 오전부터 생겼다고 한다. 신체검사에서 왼쪽 하지가 약간 부어 있다. 하지 <사진> 이다. 진단은?",
+ "options_raw": [
+  "정맥염",
+  "봉와직염",
+  "급성구획증후군",
+  "심부정맥혈전증",
+  "말초동맥폐쇄"
+ ],
+ "options_clean": [
+  "정맥염",
+  "봉와직염",
+  "급성구획증후군",
+  "심부정맥혈전증",
+  "말초동맥폐쇄"
+ ],
+ "rewrite": "ok"
+}

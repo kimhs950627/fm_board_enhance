@@ -1,0 +1,47 @@
+{
+ "src_page": 147,
+ "qnum": "92",
+ "stem": "66세 여자가 alendronate를 복용한 후 근육통과 열을 일시적으로 호소하였다. 혈압 120/80 mmHg, 맥박 64회/분, 호흡 14회/분, 체온 36.8°C이다. 심전도 <사진>이다. 진단은?",
+ "options": [
+  "sinus tachycardia",
+  "premature atrial contractions",
+  "supraventricular tachycardia",
+  "complete bundle branch block",
+  "ventricular premature contractions"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "4개의 리드가 나란히 표시된 심전도 스트립. 각 리드에 P파, QRS파, T파가 보임."
+ ],
+ "flags": [
+  "image"
+ ],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2025-training-2",
+ "id": "2025-training-2-92",
+ "images": [
+  "exam/images/2025-training-2/p0147-page.webp"
+ ],
+ "stem_raw": "66세 여자가 alendronate를 복용한 후 근육통과 열을 일시적으로 호소하였다. 혈압 120/80 mmHg, 맥박 64회/분, 호흡 14회/분, 체온 36.8°C이다. 심전도 <사진>이다. 진단은?",
+ "stem_clean": "66세 여자가 alendronate를 복용한 후 근육통과 열을 일시적으로 호소하였다. 혈압 120/80 mmHg, 맥박 64회/분, 호흡 14회/분, 체온 36.8°C이다. 심전도는 <사진>과 같다. 진단은?",
+ "options_raw": [
+  "sinus tachycardia",
+  "premature atrial contractions",
+  "supraventricular tachycardia",
+  "complete bundle branch block",
+  "ventricular premature contractions"
+ ],
+ "options_clean": [
+  "sinus tachycardia",
+  "premature atrial contractions",
+  "supraventricular tachycardia",
+  "complete bundle branch block",
+  "ventricular premature contractions"
+ ],
+ "rewrite": "ok"
+}

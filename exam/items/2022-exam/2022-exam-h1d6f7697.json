@@ -1,0 +1,32 @@
+{
+ "src_page": 46,
+ "qnum": null,
+ "stem": "요양병원 가려운. 손가락 사이 굴 사진 주어짐. 치료는?",
+ "options": [
+  "permethrine"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "손가락 사이 굴 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-h1d6f7697",
+ "stem_clean": "요양병원 가려운. 손가락 사이 굴 사진 주어짐. 치료는?",
+ "options_clean": [
+  "permethrine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['permethrine'] extra=['permethrin']",
+ "images": [
+  "exam/images/2022-exam/p0046-page.webp"
+ ]
+}

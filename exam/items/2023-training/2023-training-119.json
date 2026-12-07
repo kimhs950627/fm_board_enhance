@@ -1,0 +1,42 @@
+{
+ "src_page": 106,
+ "qnum": "119",
+ "stem": "67세 여자가 어지럼증과 허리 통증으로 왔다. 허리 통증은 몇 년 전부터 있었으나 최근 2개월 전부터 심해졌다. 인근 병원에서 빈혈로 진단 받고 3개월 전부터 철분제를 복용 중이다. 검사 결과는 아래와 같다. 말초혈액도말 <사진>과 측면 요추 X선 <사진>이다. 진단은?\n혈액: Hb 8.2 g/dL, WBC 4,500/mm3, platelet 170,000/mm3, reticulocyte 1.4%, Fe 42 ug/dL (참고치 41~141), TIBC 182 ug/dL (참고치 251~406), ferritin 85 ng/mL (참고치 10~150), folate 10 ng/mL (참고치 5.4~18.0), vitamin B12 800 pg/mL (참고치 279~996), LDH 140 U/L (참고치 115~221), haptoglobin 400 mg/L (참고치 260~850), calcium 11.0 mg/dL, phosphorus 3.7 mg/dL, total bilirubin 0.6 mg/dL, total protein/albumin 6.7/2.8 g/dL, AST/ALT 27/19 U/L, BUN/Cr 12.4/1.47 mg/dL,\n대변: Stool Hb quantification 0 ng/mL",
+ "options": [
+  "림프종",
+  "악성빈혈",
+  "다발성 골수종",
+  "재생불량성 빈혈",
+  "급성 림프구성 백혈병"
+ ],
+ "answer": "다) MM",
+ "answer_source": "가답안",
+ "explanation": "PBS에서 연전현상 (엽전-적혈구, Rouleaux)가 관찰됩니다. 엽전마냥 겹쳐져있는데 이는 MM에서 혈중에 단백질이 증가하면서 RBC끼리 붙는것으로 알려져 있습니다.\n또한 X선에서 Compression Fx (MM에서 골용해성병변과 골절이 흔히 생김)\n페리틴이 정상이므로 IDA가 아닌 다른원인에의한 빈혈이고 이는 MM에서 골수침윤등으로 인해 생길 수 있습니다.\n고칼슘혈증을 보이는데 이는 MM에서 가장 흔한 소견이죠\n이정도면 MM 다발성 골수종진단이 어렵지 않으리라 생각합니다.\n[오답선지 해설] ㉮ 림프종: 음 .. 림프종도 물론 골수 침범 시 빈혈과 골통증을 일으킬 수 있긴한데, 림프절부종을 줄 것 같습니다. 또한 림프종으로 인한 고칼슘혈증이 흔하지 않죠\n㉯ 악성빈혈: 비타민 B12 결핍으로 발생, 보통 거대적혈모구 빈혈이 나타납니다. B12 정상입니다.\n㉱ 재생불량성 빈혈: 골수에서 적혈구, 백혈구, 혈소판의 생성이 모두 감소하는 질환으로, Compression Fx나 고고칼슘혈증이 나타나지 않습니다.\n㉲ 급성 림프구성 백혈병(ALL): 주로 소아에서 발생하며, 성인에서 발생할 경우 비정형적인 백혈구 증가와 골수침윤이 나타나긴합니다. 다만 고칼슘혈증이 흔하진 않습니다.\n[참고할만한 카페 / 채팅방 논의 내용] CRAB (hypercalcemia, renal failure, anemia, osteolytic bone lesion) - MM\n고령환자에서 Ca 상승 Renal 증상 Anemia Bone lesion\n답> 다",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "말초혈액도말 <사진>",
+  "측면 요추 X선 <사진>"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2023,
+ "kind": "인트레이닝",
+ "part": "문제해설",
+ "slug": "2023-training",
+ "id": "2023-training-119",
+ "answer_raw": "다) MM",
+ "images": [
+  "exam/images/2023-training/p0106-1.webp"
+ ],
+ "stem_clean": "67세 여자가 어지럼증과 허리 통증으로 왔다. 허리 통증은 몇 년 전부터 있었으나 최근 2개월 전부터 심해졌다. 인근 병원에서 빈혈로 진단 받고 3개월 전부터 철분제를 복용 중이다. 검사 결과는 아래와 같다. 말초혈액도말 <사진>과 측면 요추 X선 <사진>이다. 진단은?\n혈액: Hb 8.2 g/dL, WBC 4,500/mm3, platelet 170,000/mm3, reticulocyte 1.4%, Fe 42 ug/dL (참고치 41~141), TIBC 182 ug/dL (참고치 251~406), ferritin 85 ng/mL (참고치 10~150), folate 10 ng/mL (참고치 5.4~18.0), vitamin B12 800 pg/mL (참고치 279~996), LDH 140 U/L (참고치 115~221), haptoglobin 400 mg/L (참고치 260~850), calcium 11.0 mg/dL, phosphorus 3.7 mg/dL, total bilirubin 0.6 mg/dL, total protein/albumin 6.7/2.8 g/dL, AST/ALT 27/19 U/L, BUN/Cr 12.4/1.47 mg/dL,\n대변: Stool Hb quantification 0 ng/mL",
+ "options_clean": [
+  "림프종",
+  "악성빈혈",
+  "다발성 골수종",
+  "재생불량성 빈혈",
+  "급성 림프구성 백혈병"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0', '0.6', '1.4', '1.47', '10'] extra=[]"
+}

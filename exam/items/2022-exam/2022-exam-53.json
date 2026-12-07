@@ -1,0 +1,35 @@
+{
+ "src_page": 12,
+ "qnum": "53",
+ "stem": "물같은 설사 계속 하는 사람 처치는?",
+ "options": [
+  "로페라마이드",
+  "대변 배양"
+ ],
+ "answer": "로페라마이드",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "uncertain_answer"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-53",
+ "answer_raw": "로페라마이드",
+ "stem_raw": "물같은 설사 계속 하는 사람 처치는?",
+ "stem_clean": "물 같은 설사가 계속되는 환자의 처치는?",
+ "options_raw": [
+  "로페라마이드",
+  "대변 배양"
+ ],
+ "options_clean": [
+  "로페라마이드",
+  "대변 배양"
+ ],
+ "rewrite": "ok"
+}

@@ -1,0 +1,27 @@
+{
+ "src_page": 48,
+ "qnum": "145",
+ "stem": "Free air 보이는 x-ray",
+ "options": [],
+ "answer": "응급개복술",
+ "answer_source": "복기",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "Free air 보이는 x-ray"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-145",
+ "answer_raw": "응급개복술",
+ "stem_clean": "Free air 보이는 x-ray",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['air'] extra=[]",
+ "image_note": "그림(원문 참조): Free air 보이는 x-ray"
+}

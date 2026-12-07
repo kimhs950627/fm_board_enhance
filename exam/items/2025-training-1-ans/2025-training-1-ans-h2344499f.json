@@ -1,0 +1,41 @@
+{
+ "src_page": 1,
+ "qnum": null,
+ "stem": "28세 여자가 구역, 구토, 우상복부 통증으로 왔다. 최근 캄보디아로 함께 여행을 다녀온 친구도 비슷한 증상을 보인다고 한다. 혈압 140/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 38.5°C이다. 공막이 노랗게 보인다. 혈액검사 결과는 다음과 같다. 진단은? Hb 11.5 g/dL, WBC 8,230/mm³, platelet 140,000/mm³, AST/ALT 526/730 U/L, total/direct bilirubin 3.8/2.5 mg/dL",
+ "options": [
+  "A형간염",
+  "간흡충증",
+  "경화성 담도염",
+  "Gilbert 증후군",
+  "Dubin-Johnson 증후군"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2025,
+ "kind": "인트레이닝",
+ "part": "답",
+ "slug": "2025-training-1-ans",
+ "id": "2025-training-1-ans-h2344499f",
+ "images": [],
+ "stem_raw": "28세 여자가 구역, 구토, 우상복부 통증으로 왔다. 최근 캄보디아로 함께 여행을 다녀온 친구도 비슷한 증상을 보인다고 한다. 혈압 140/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 38.5°C이다. 공막이 노랗게 보인다. 혈액검사 결과는 다음과 같다. 진단은? Hb 11.5 g/dL, WBC 8,230/mm³, platelet 140,000/mm³, AST/ALT 526/730 U/L, total/direct bilirubin 3.8/2.5 mg/dL",
+ "stem_clean": "28세 여자가 구역, 구토, 우상복부 통증으로 내원하였다. 최근 캄보디아로 함께 여행을 다녀온 친구도 비슷한 증상을 보인다고 한다. 혈압 140/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 38.5°C이다. 공막이 노랗게 보인다. 혈액검사 결과는 다음과 같다. 진단은? Hb 11.5 g/dL, WBC 8,230/mm³, platelet 140,000/mm³, AST/ALT 526/730 U/L, total/direct bilirubin 3.8/2.5 mg/dL",
+ "options_raw": [
+  "A형간염",
+  "간흡충증",
+  "경화성 담도염",
+  "Gilbert 증후군",
+  "Dubin-Johnson 증후군"
+ ],
+ "options_clean": [
+  "A형간염",
+  "간흡충증",
+  "경화성 담도염",
+  "Gilbert 증후군",
+  "Dubin-Johnson 증후군"
+ ],
+ "rewrite": "ok"
+}

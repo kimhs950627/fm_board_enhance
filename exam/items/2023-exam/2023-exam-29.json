@@ -1,0 +1,25 @@
+{
+ "src_page": 44,
+ "qnum": "29",
+ "stem": "말라리아 PBS 문제 artesunate",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "복원"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-29",
+ "stem_raw": "말라리아 PBS 문제 artesunate",
+ "stem_clean": "말라리아 PBS 문제 artesunate",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

@@ -1,0 +1,37 @@
+{
+ "src_page": 130,
+ "qnum": "104",
+ "stem": "48세 남자가 1개월 전부터 피로하다며 왔다. 공막 황달과 경도의 간비대가 있다. 검사결과는 아래와 같다. 치료는?\nAST/ALT 550/600 U/L, albumin 3.4 g/dL\ntotal bilirubin 3.9 mg/dL, direct bilirubin 1.8 mg/dL, PT 11 sec\nHBsAg/Anti-HBs Ab (-/-), IgM/IgG Anti-HBc (-/+), IgM/IgG Anti-HAV (-/+),\nAnti-HCV (+), HCV RNA 2x10^5 IU/mL, HCV genotype 1b\nLiver biopsy: moderate inflammation with some portal and bridging fibrosis",
+ "options": [
+  "Silymarin",
+  "Tenofovir",
+  "Pegylated interferon",
+  "Pegylated interferon 과 Ribavirin",
+  "Ledipasvir/Sofosbuvir"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "[소화기내과]\n★ 피로 감별진단: 정신과(일과성 피로, 우울증, 수면장애, 만성 피로증후군), 내분비(애디슨, 갑상선저하증), 종양, 호흡기(폐결핵), 순환기(빈혈, 울혈성 심장질환), 소화기(만성 간염)\n=> AST, ALT, TBDB 모두 증가, anti-HCV(+) -> HCV hepatitis\n* 급성 바이러스 간염: 피로, 구역, 식욕부진, 복통, 황달 - 빌리루빈, AST/ALT 상승\ncf. HAV : IgM anti-HAV (초기 발병 4-12개월), IgG anti-HAV (이전 감염 의미) - 대부분 self-limited\nHBV : HBsAg (임상 증상 나타나기 2-4주 전), IgM anti-HBc (급성 B형 간염의 진단 표지자), HBeAg, HBV DNA (증식성 반영), anti-HBs (면역 의미) - HBeAg(+), HBV DNA 2만 이상 (또는 HBeAg(-) 이고 HBV DNA 2천 이상) 일 때 - AST/ALT 2배 이상이면 antiviral therapy : Entecavir (Baraclude), Tenofovir (Viread) 중 하나를 일차 치료\nHCV : 비경구, anti-HCV, HCV RNA\n만성 C형 간염 : 감염시 나이 40세 이상, 혈청에서 HCV RNA 발견되면 치료 - 표준 Pegylated interferon + Ribavirin\n*** 최근 수년간의 C형간염 치료의 방향은 인터페론 없이, 경구 투여약제인 direct acting antivirals (DAA)를 각 유전자형과 과거 치료 경험에 따라 병합 투약하는 방법으로 변하고 있다.\nDirect acting antivirals : -vir ; Sofosbuvir, velpatasvir, voxilaprevir, glecaprevir, pibrentasvir\n답. 5) Ledipasvir/Sofosbuvir",
+ "explanation_source": "소화기내과",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-104",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2020-training/p0130-1.webp"
+ ],
+ "stem_clean": "48세 남자가 1개월 전부터 피로하다며 왔다. 공막 황달과 경도의 간비대가 있다. 검사결과는 아래와 같다. 치료는?\nAST/ALT 550/600 U/L, albumin 3.4 g/dL\ntotal bilirubin 3.9 mg/dL, direct bilirubin 1.8 mg/dL, PT 11 sec\nHBsAg/Anti-HBs Ab (-/-), IgM/IgG Anti-HBc (-/+), IgM/IgG Anti-HAV (-/+),\nAnti-HCV (+), HCV RNA 2x10^5 IU/mL, HCV genotype 1b\nLiver biopsy: moderate inflammation with some portal and bridging fibrosis",
+ "options_clean": [
+  "Silymarin",
+  "Tenofovir",
+  "Pegylated interferon",
+  "Pegylated interferon 과 Ribavirin",
+  "Ledipasvir/Sofosbuvir"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1.8', '10', '11', '2', '3.4'] extra=[]"
+}

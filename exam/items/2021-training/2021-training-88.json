@@ -1,0 +1,44 @@
+{
+ "src_page": 110,
+ "qnum": "88",
+ "stem": "50세 남자가 위내시경 검사에서 위날문부 (antrum) 에서 2cm 크기의 융기형 덩이가 발견되었다. 궤양이나 반흔의 흔적은 없다. 내시경 초음파검사에서 병변은 점막에 국한되어 있고, 복부 컴퓨터단층촬영에서 복강내 림프절 침범 소견은 없다. 조직검사 결과 분화도가 높은 선암으로 확인되었다. 치료는?",
+ "options": [
+  "방사선치료",
+  "전체 위절제술",
+  "전신항암요법",
+  "부분 위절제술",
+  "내시경점막절제술"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": "[소화기내과]\n위암 (Gastric cancer) : Adenomatous polyp (전암성 병변)\n조기위암 (EGC, Early gastric cancer) : regional LN 전이 상관없이 mucosa, submucosa 에 국한된 암 (stage T1)\n진행위암 (AGC, Advanced gastric cancer) : submucosa 넘어서, Borrmann's classification (3형 ulceroinfiltrating m/c)\n검사- screening endoscopy (우리나라 40세 이상 2년마다 시행), CT, EUS (T, N staging, 민감도 특이도 가장 높음)\n* EMR (Endoscopic mucosal resection) 적응증: 완전절제 가능, LN 전이 위험 없음, 분화도 좋음, mucosa 국한\nEGC type IIa 는 2cm 이하, EGC type IIc 는 1cm 이하이며 궤양이 없음\ncf. EMR 이후 추적관찰: 처음 1년 간은 3-6개월 마다, 이후에는 1년에 1-2회 내시경 검사",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-88",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2021-training/p0110-1.webp"
+ ],
+ "stem_raw": "50세 남자가 위내시경 검사에서 위날문부 (antrum) 에서 2cm 크기의 융기형 덩이가 발견되었다. 궤양이나 반흔의 흔적은 없다. 내시경 초음파검사에서 병변은 점막에 국한되어 있고, 복부 컴퓨터단층촬영에서 복강내 림프절 침범 소견은 없다. 조직검사 결과 분화도가 높은 선암으로 확인되었다. 치료는?",
+ "stem_clean": "50세 남자가 위내시경 검사에서 위날문부(antrum)에서 2cm 크기의 융기형 덩이가 발견되었다. 궤양이나 반흔의 흔적은 없다. 내시경 초음파검사에서 병변은 점막에 국한되어 있고, 복부 컴퓨터단층촬영에서 복강 내 림프절 침범 소견은 없다. 조직검사 결과 분화도가 높은 선암으로 확인되었다. 치료는?",
+ "options_raw": [
+  "방사선치료",
+  "전체 위절제술",
+  "전신항암요법",
+  "부분 위절제술",
+  "내시경점막절제술"
+ ],
+ "options_clean": [
+  "방사선치료",
+  "전체 위절제술",
+  "전신항암요법",
+  "부분 위절제술",
+  "내시경점막절제술"
+ ],
+ "rewrite": "ok"
+}

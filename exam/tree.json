@@ -1,0 +1,4214 @@
+{
+ "built_from": "base/*.md",
+ "divisions": [
+  {
+   "division": "가정의학",
+   "topics": [
+    {
+     "topic": "일차의료와 가정의학",
+     "subtopics": [
+      "1) 일차의료의 속성",
+      "2) 일차의료의 가치"
+     ]
+    },
+    {
+     "topic": "가정의학이 전문분야로 대두하게 된 배경",
+     "subtopics": [
+      "4) 가정의학(일차의료)의 개념"
+     ]
+    },
+    {
+     "topic": "가족 중심 진료",
+     "subtopics": [
+      "1) 가족 기능 평가 도구",
+      "1) 가족 기능 평가 도구 / 가족 적응력-결속력 척도 (FACE)",
+      "부정-불안-죄책감-분노-우울-수용"
+     ]
+    },
+    {
+     "topic": "임상문제 접근 방법",
+     "subtopics": [
+      "1) 1단계: 환자의 의문 결정",
+      "2) 2단계: 단서의 탐색"
+     ]
+    },
+    {
+     "topic": "임상면담: 의사소통과 상담",
+     "subtopics": [
+      "1) 면담을 촉진시키는 면담 기법",
+      "2) 치료적 상담"
+     ]
+    },
+    {
+     "topic": "환자 교육과 순응도",
+     "subtopics": [
+      "동기변화 5단계 중 (고려전기-고려기-준비기-실행기-유지기)"
+     ]
+    },
+    {
+     "topic": "노인의학",
+     "subtopics": []
+    },
+    {
+     "topic": "호스피스, 완화 의학",
+     "subtopics": [
+      "말기 암환자 통증 관리는 경구약부터 시작"
+     ]
+    },
+    {
+     "topic": "스포츠 의학",
+     "subtopics": []
+    },
+    {
+     "topic": "여행 의학",
+     "subtopics": [
+      "클로로퀸 내성 지역에서는 메플로퀸 사용이 안전하고 효과적"
+     ]
+    },
+    {
+     "topic": "자문과 의뢰",
+     "subtopics": []
+    },
+    {
+     "topic": "근거중심의학 / 가정의학 연구",
+     "subtopics": []
+    },
+    {
+     "topic": "가정 의학 윤리",
+     "subtopics": [
+      "악행 금지의 원칙",
+      "선행의 원칙"
+     ]
+    },
+    {
+     "topic": "질병 예방과 건강 증진",
+     "subtopics": []
+    },
+    {
+     "topic": "건강 증진의 주요 영역 / 영양 / 비만",
+     "subtopics": [
+      "비만 약물",
+      "MET (Metabolic Equivalent of Task)"
+     ]
+    },
+    {
+     "topic": "건강 증진의 주요 영역 / 음주",
+     "subtopics": []
+    },
+    {
+     "topic": "건강 증진의 주요 영역 / 흡연",
+     "subtopics": [
+      "금연약"
+     ]
+    },
+    {
+     "topic": "건강 증진의 주요 영역 / 스트레스",
+     "subtopics": []
+    },
+    {
+     "topic": "흔한 증상 / 피로",
+     "subtopics": []
+    },
+    {
+     "topic": "최초접촉, 접근성",
+     "subtopics": []
+    },
+    {
+     "topic": "가족 내 관계와 역동",
+     "subtopics": []
+    }
+   ]
+  },
+  {
+   "division": "감염",
+   "topics": [
+    {
+     "topic": "항생제 사용 원칙",
+     "subtopics": []
+    },
+    {
+     "topic": "예방접종",
+     "subtopics": [
+      "HBsAg(+) 노출 시"
+     ]
+    },
+    {
+     "topic": "지역사회획득감염",
+     "subtopics": []
+    },
+    {
+     "topic": "의료관련감염",
+     "subtopics": []
+    },
+    {
+     "topic": "해외유입 감염병",
+     "subtopics": []
+    },
+    {
+     "topic": "가을철 열성질환",
+     "subtopics": []
+    },
+    {
+     "topic": "그람 양성균에 의한 질병들",
+     "subtopics": [
+      "1) 포도구균 (Staphylococcus)",
+      "2) 장구균 (Enterococcus)",
+      "3) 파상풍 (Tetanus)",
+      "4) 기타"
+     ]
+    },
+    {
+     "topic": "그람 음성균에 의한 질병들",
+     "subtopics": [
+      "1) HACEK군 및 기타 그람음성균 감염",
+      "2) 살모넬라증",
+      "3) 콜레라, 기타 비브리오증"
+     ]
+    },
+    {
+     "topic": "마이코박테리아에 의한 질환",
+     "subtopics": [
+      "1) 폐결핵",
+      "2) 폐 외 결핵"
+     ]
+    },
+    {
+     "topic": "DNA 바이러스 감염",
+     "subtopics": []
+    },
+    {
+     "topic": "DNA, RNA 호흡기 바이러스 감염",
+     "subtopics": []
+    },
+    {
+     "topic": "사람면역결핍 바이러스 감염",
+     "subtopics": [
+      "HIV 진단"
+     ]
+    },
+    {
+     "topic": "RNA 바이러스 감염",
+     "subtopics": []
+    },
+    {
+     "topic": "진균 감염",
+     "subtopics": []
+    },
+    {
+     "topic": "원충 감염",
+     "subtopics": []
+    },
+    {
+     "topic": "주요 기생충 감염",
+     "subtopics": [
+      "장내선충증 (Strongyloides stercoralis)",
+      "위선충증 (Anisakis simplex)",
+      "회충증 (Ascaris lumbricoides)",
+      "요충증 (Enterobius vermicularis)",
+      "폐흡충증 (Paragonimus westermani)",
+      "간흡충증 (Clonorchis sinensis)",
+      "유구조충증 (Taenia saginata)"
+     ]
+    },
+    {
+     "topic": "폐결핵",
+     "subtopics": []
+    }
+   ]
+  },
+  {
+   "division": "내분비",
+   "topics": [
+    {
+     "topic": "뇌하수체/시상하부 질환",
+     "subtopics": [
+      "1) 뇌하수체 기능 저하",
+      "2) 뇌하수체 전엽 질환",
+      "3) 뇌하수체 후엽 질환"
+     ]
+    },
+    {
+     "topic": "갑상선 질환",
+     "subtopics": [
+      "1) 갑상선 기능저하증",
+      "1) 갑상선 기능저하증 / 점액부종 혼수 (Myxedema coma)",
+      "2) 갑상선 기능항진증",
+      "2) 갑상선 기능항진증 / 그레이브스병",
+      "3) 갑상선염/기타 갑상선질환",
+      "3) 갑상선염/기타 갑상선질환 / 산후 갑상선염 (Postpartum Thyroiditis)",
+      "3) 갑상선염/기타 갑상선질환 / 하시모토 갑상선염 (Hashimoto disease)",
+      "3) 갑상선염/기타 갑상선질환 / 아급성 갑상선염 (Subacute thyroiditis)",
+      "3) 갑상선염/기타 갑상선질환 / Sick euthyroid syndrome",
+      "4) 갑상선 결절/갑상선 암"
+     ]
+    },
+    {
+     "topic": "부신질환",
+     "subtopics": [
+      "1) 부신피질 질환",
+      "1) 부신피질 질환 / 쿠싱증후군",
+      "1) 부신피질 질환 / 일차성 알도스테론증",
+      "1) 부신피질 질환 / 부신기능저하증 (Adrenal insufficiency)",
+      "2) 부신수질 질환",
+      "2) 부신수질 질환 / 갈색세포종"
+     ]
+    },
+    {
+     "topic": "당뇨",
+     "subtopics": [
+      "1) 진단",
+      "2) 치료",
+      "2) 치료 / Metformin",
+      "2) 치료 / SGLT2 inhibitors",
+      "2) 치료 / DPP-4 inhibitors",
+      "2) 치료 / GLP-1 receptor agonists",
+      "2) 치료 / Sulfonylurea",
+      "2) 치료 / Meglitinides",
+      "2) 치료 / Thiazolidinedione (TZD)",
+      "2) 치료 / α-glucosidase inhibitors",
+      "3) 당뇨병의 합병증: 급성 합병증",
+      "3) 당뇨병의 합병증: 급성 합병증 / Diabetic ketoacidosis (DKA)",
+      "3) 당뇨병의 합병증: 급성 합병증 / Hyperosmolar hyperglycemic state (HHS)",
+      "4) 당뇨병의 합병증: 만성 합병증"
+     ]
+    },
+    {
+     "topic": "부갑상샘 및 칼슘대사 질환",
+     "subtopics": [
+      "고칼슘혈증 치료"
+     ]
+    },
+    {
+     "topic": "골다공증",
+     "subtopics": [
+      "1차 치료제"
+     ]
+    },
+    {
+     "topic": "기타 골대사질환",
+     "subtopics": [
+      "파제트병 (Paget’s disease)"
+     ]
+    },
+    {
+     "topic": "이상지질혈증",
+     "subtopics": [
+      "statin 복용중 LFT 상승"
+     ]
+    },
+    {
+     "topic": "스타틴 근육 증상(SAMS)",
+     "subtopics": []
+    }
+   ]
+  },
+  {
+   "division": "류마티스",
+   "topics": [
+    {
+     "topic": "전신 홍반 루푸스 (SLE, Systemic Lupus Erythematosus)",
+     "subtopics": []
+    },
+    {
+     "topic": "류마티스 관절염 (RA, Rheumatoid Arthritis)",
+     "subtopics": []
+    },
+    {
+     "topic": "쇼그렌 증후군 (Sjögren's syndrome)",
+     "subtopics": []
+    },
+    {
+     "topic": "척추관절병증 (The spondyloarthritis)",
+     "subtopics": [
+      "1) 강직성 척추염 (AS, Ankylosing Spondylitis)",
+      "2) 반응성 관절염 (Reiter’s syndrome, Reactive arthritis)"
+     ]
+    },
+    {
+     "topic": "혈관염 증후군 (Vasculitis syndromes)",
+     "subtopics": []
+    },
+    {
+     "topic": "베체트 증후군 (Behcet's syndrome)",
+     "subtopics": []
+    },
+    {
+     "topic": "골관절염 (OA, Osteoarthritis)",
+     "subtopics": []
+    },
+    {
+     "topic": "통풍 (Gout)",
+     "subtopics": []
+    },
+    {
+     "topic": "기타 류마티스 질환",
+     "subtopics": []
+    }
+   ]
+  },
+  {
+   "division": "부인과",
+   "topics": [
+    {
+     "topic": "총론",
+     "subtopics": []
+    },
+    {
+     "topic": "피임",
+     "subtopics": []
+    },
+    {
+     "topic": "월경통",
+     "subtopics": []
+    },
+    {
+     "topic": "월경 과다",
+     "subtopics": []
+    },
+    {
+     "topic": "비정상 자궁출혈",
+     "subtopics": []
+    },
+    {
+     "topic": "성전파성 질환과 요로감염",
+     "subtopics": []
+    },
+    {
+     "topic": "자궁경부암",
+     "subtopics": []
+    },
+    {
+     "topic": "무월경",
+     "subtopics": []
+    },
+    {
+     "topic": "다낭성 난소 증후군",
+     "subtopics": [
+      "PCOS 대증치료"
+     ]
+    },
+    {
+     "topic": "폐경과 불임",
+     "subtopics": []
+    },
+    {
+     "topic": "생식기 사마귀",
+     "subtopics": []
+    }
+   ]
+  },
+  {
+   "division": "산과",
+   "topics": [
+    {
+     "topic": "총론",
+     "subtopics": []
+    },
+    {
+     "topic": "산전관리",
+     "subtopics": []
+    },
+    {
+     "topic": "산후관리",
+     "subtopics": []
+    },
+    {
+     "topic": "임신 중 고혈압",
+     "subtopics": []
+    },
+    {
+     "topic": "임신과 당뇨",
+     "subtopics": []
+    },
+    {
+     "topic": "임신 중 소화기 질환",
+     "subtopics": [
+      "임신부 GERD"
+     ]
+    },
+    {
+     "topic": "임신 중 호흡기 질환과 알레르기",
+     "subtopics": []
+    },
+    {
+     "topic": "임신 중 내분비 질환",
+     "subtopics": []
+    },
+    {
+     "topic": "임신 중 감염",
+     "subtopics": []
+    }
+   ]
+  },
+  {
+   "division": "소아과",
+   "topics": [
+    {
+     "topic": "총론",
+     "subtopics": []
+    },
+    {
+     "topic": "아동기 정신장애",
+     "subtopics": []
+    },
+    {
+     "topic": "소아 영양",
+     "subtopics": []
+    },
+    {
+     "topic": "신생아 질환",
+     "subtopics": [
+      "배꼽육아종",
+      "배꼽탈장",
+      "신생아 일과성 빈호흡"
+     ]
+    },
+    {
+     "topic": "결핵",
+     "subtopics": [
+      "2세~18세 밀접 접촉"
+     ]
+    },
+    {
+     "topic": "세균감염",
+     "subtopics": [
+      "성홍열 (Scarlet fever)"
+     ]
+    },
+    {
+     "topic": "바이러스 감염",
+     "subtopics": [
+      "홍역",
+      "돌발진 (장미진)",
+      "볼거리",
+      "풍진",
+      "전염성 단핵구증 (EBV)"
+     ]
+    },
+    {
+     "topic": "소화기",
+     "subtopics": [
+      "소아에서 급성 설사 치료 원칙",
+      "헤르페스 구내염",
+      "비대 날문 협착증",
+      "장중첩증",
+      "선천성 거대 결장증",
+      "라이증후군",
+      "배꼽탈장 수술 적응증"
+     ]
+    },
+    {
+     "topic": "호흡기",
+     "subtopics": [
+      "편도절제술 적응증",
+      "급성 인두염 (Acute pharyngitis)",
+      "급성 중이염",
+      "급성 후두개염 (Acute epiglottitis)",
+      "급성 세기관지염 (Acute bronchiolitis)",
+      "급성 후두염 (Croup)",
+      "비정형 폐렴"
+     ]
+    },
+    {
+     "topic": "혈액",
+     "subtopics": [
+      "소아 ITP"
+     ]
+    },
+    {
+     "topic": "신장",
+     "subtopics": [
+      "IgA 신병증",
+      "급성 간질성 신염 (Acute tubulointestinal nephritis)"
+     ]
+    },
+    {
+     "topic": "신경",
+     "subtopics": [
+      "수막알균 수막염 (Meningococcal meningitis)",
+      "간질 가족력 있는 경우 EEG 촬영을 통해 뇌전증 이행 가능성 평가"
+     ]
+    },
+    {
+     "topic": "골격계",
+     "subtopics": [
+      "고관절 일과성 활액막염"
+     ]
+    },
+    {
+     "topic": "결체조직",
+     "subtopics": [
+      "가와사키병"
+     ]
+    }
+   ]
+  },
+  {
+   "division": "소화기",
+   "topics": [
+    {
+     "topic": "위장관 주요 증상 (구역, 변비, 위장관 출혈)",
+     "subtopics": []
+    },
+    {
+     "topic": "위장관 주요 검사",
+     "subtopics": []
+    },
+    {
+     "topic": "식도 질환",
+     "subtopics": [
+      "GERD"
+     ]
+    },
+    {
+     "topic": "소화성 궤양",
+     "subtopics": [
+      "H.pylori 제균치료",
+      "H.pylori 제균치료 / 목적·적응증",
+      "H.pylori 제균치료 / 1차 치료",
+      "H.pylori 제균치료 / 2차 치료",
+      "H.pylori 제균치료 / 완치판정 & 재발평가"
+     ]
+    },
+    {
+     "topic": "GU와 H. pylori 동반 시 치료 흐름",
+     "subtopics": []
+    },
+    {
+     "topic": "제균치료 후 GERD",
+     "subtopics": []
+    },
+    {
+     "topic": "염증성 장 질환",
+     "subtopics": []
+    },
+    {
+     "topic": "Antibody 종류",
+     "subtopics": [
+      "궤양성 대장염 (UC)",
+      "크론병(CD)",
+      "참고: 비타민 yama — 시험에 빈출되는 비타민 및 희소원소들"
+     ]
+    },
+    {
+     "topic": "과민대장 증후군",
+     "subtopics": []
+    },
+    {
+     "topic": "게실 질환",
+     "subtopics": [
+      "복부 초음파: 정상 vs 비정상 소화관 소견",
+      "해부, 스캔 방법 및 탐촉자 위치",
+      "게실염과 충수염의 초음파 소견",
+      "치료"
+     ]
+    },
+    {
+     "topic": "급성 복증 (Acute abdomen)",
+     "subtopics": []
+    },
+    {
+     "topic": "장허혈",
+     "subtopics": []
+    },
+    {
+     "topic": "장 폐쇄",
+     "subtopics": []
+    },
+    {
+     "topic": "장 폐쇄 보충",
+     "subtopics": []
+    },
+    {
+     "topic": "간기능 평가",
+     "subtopics": [
+      "Gilbert's syndrome (길버트 증후군)",
+      "Wilson disease (윌슨병)",
+      "Autoimmune hepatitis (자가면역 간염)"
+     ]
+    },
+    {
+     "topic": "간염",
+     "subtopics": [
+      "1) 급성 바이러스 간염",
+      "1) 급성 바이러스 간염 / 검사 상 anti-HCV (+) 다음 검사? →  HCV-RNA 검사 시행",
+      "B형 간염 노출 시",
+      "2) 만성 B형 간염",
+      "HBeAg (+) 만성간염",
+      "HBeAg (-) 만성간염",
+      "대상성 간경변증",
+      "비대상성 간경변증",
+      "3) 만성 C형 간염",
+      "3) 만성 C형 간염 / Acute HAV",
+      "3) 만성 C형 간염 / Acute HBV",
+      "3) 만성 C형 간염 / Acute HCV"
+     ]
+    },
+    {
+     "topic": "알코올 간질환",
+     "subtopics": []
+    },
+    {
+     "topic": "비알코올 지방간질환",
+     "subtopics": []
+    },
+    {
+     "topic": "간경변증 및 합병증",
+     "subtopics": []
+    },
+    {
+     "topic": "간농양",
+     "subtopics": []
+    },
+    {
+     "topic": "담낭/담도 질환",
+     "subtopics": []
+    },
+    {
+     "topic": "급성/만성 췌장염",
+     "subtopics": []
+    },
+    {
+     "topic": "췌장암",
+     "subtopics": []
+    },
+    {
+     "topic": "항문 질환",
+     "subtopics": [
+      "치핵",
+      "탈장 치료 정리"
+     ]
+    }
+   ]
+  },
+  {
+   "division": "신경과",
+   "topics": [
+    {
+     "topic": "신경학적 검진",
+     "subtopics": [
+      "L6SO4"
+     ]
+    },
+    {
+     "topic": "어지럼증",
+     "subtopics": []
+    },
+    {
+     "topic": "기타증상",
+     "subtopics": []
+    },
+    {
+     "topic": "두통",
+     "subtopics": []
+    },
+    {
+     "topic": "뇌졸중",
+     "subtopics": []
+    },
+    {
+     "topic": "뇌전증, 실신",
+     "subtopics": []
+    },
+    {
+     "topic": "이상운동질환",
+     "subtopics": []
+    },
+    {
+     "topic": "감염질환",
+     "subtopics": []
+    },
+    {
+     "topic": "대사장애, 알코올, 영양결핍.. 관련 신경계질환",
+     "subtopics": [
+      "영양 결핍성 말초신경병증"
+     ]
+    },
+    {
+     "topic": "말초신경 / 신경이음부 / 근육 질환",
+     "subtopics": [
+      "Myotonic Muscular Dystrophy (근긴장성 근이영양증)",
+      "Lambert-Eaton Myasthenic Syndrome (LEMS)"
+     ]
+    }
+   ]
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topics": [
+    {
+     "topic": "단백뇨",
+     "subtopics": []
+    },
+    {
+     "topic": "혈뇨",
+     "subtopics": [
+      "횡문근융해증"
+     ]
+    },
+    {
+     "topic": "전해질 이상",
+     "subtopics": []
+    },
+    {
+     "topic": "급성 신손상",
+     "subtopics": []
+    },
+    {
+     "topic": "기타 콩팥 질환",
+     "subtopics": [
+      "신장결핵",
+      "IgA nephropathy"
+     ]
+    },
+    {
+     "topic": "요로감염",
+     "subtopics": [
+      "급성 단순신우신염"
+     ]
+    },
+    {
+     "topic": "성매개 감염",
+     "subtopics": [
+      "성기단순포진",
+      "매독",
+      "요도염"
+     ]
+    },
+    {
+     "topic": "전립샘염",
+     "subtopics": []
+    },
+    {
+     "topic": "부고환염 및 고환염",
+     "subtopics": []
+    },
+    {
+     "topic": "요로결석",
+     "subtopics": []
+    },
+    {
+     "topic": "양성전립샘비대증",
+     "subtopics": [
+      "배뇨장애 유발 약물 (소변 안나오면 도뇨관 삽입)"
+     ]
+    },
+    {
+     "topic": "전립샘암",
+     "subtopics": [
+      "PSA velocity 0.75ng/ml/yr 넘으면 암 위험도 증가"
+     ]
+    },
+    {
+     "topic": "요실금",
+     "subtopics": []
+    },
+    {
+     "topic": "기타 질환",
+     "subtopics": []
+    }
+   ]
+  },
+  {
+   "division": "심혈관",
+   "topics": [
+    {
+     "topic": "심혈관계 신체검사 (진찰) & 판막질환",
+     "subtopics": []
+    },
+    {
+     "topic": "확장기 잡음",
+     "subtopics": []
+    },
+    {
+     "topic": "심혈관계 증상 - 실신(syncope)",
+     "subtopics": [
+      "원인 감별(DDx)",
+      "기립성 저혈압 치료",
+      "문제 풀이 포인트"
+     ]
+    },
+    {
+     "topic": "기립성 저혈압 치료",
+     "subtopics": []
+    },
+    {
+     "topic": "심혈관계 증상 - 흉통 (Chest pain, Chest discomfort)",
+     "subtopics": []
+    },
+    {
+     "topic": "심혈관계 증상 - 부종 (Edema)",
+     "subtopics": []
+    },
+    {
+     "topic": "심전도 해석",
+     "subtopics": [
+      "Hyperkalemia"
+     ]
+    },
+    {
+     "topic": "서맥성 부정맥",
+     "subtopics": []
+    },
+    {
+     "topic": "3도 방실차단 (Complete AV block)",
+     "subtopics": []
+    },
+    {
+     "topic": "2도 방실 차단(Second degree AV block)",
+     "subtopics": []
+    },
+    {
+     "topic": "1도 방실 차단(First degree AV block)",
+     "subtopics": []
+    },
+    {
+     "topic": "빈맥성 부정맥",
+     "subtopics": []
+    },
+    {
+     "topic": "심방세동 (Atrial fibrillation, AF, A.fib)",
+     "subtopics": []
+    },
+    {
+     "topic": "급성기 치료",
+     "subtopics": []
+    },
+    {
+     "topic": "심방조동 (Atrial flutter, AFL)",
+     "subtopics": []
+    },
+    {
+     "topic": "WPW 증후군",
+     "subtopics": []
+    },
+    {
+     "topic": "급성기 심부전",
+     "subtopics": []
+    },
+    {
+     "topic": "HCMP의 HF 내원(유증상성 HCMP)",
+     "subtopics": []
+    },
+    {
+     "topic": "심부전 진단",
+     "subtopics": []
+    },
+    {
+     "topic": "폐울혈(수액 과부하)",
+     "subtopics": []
+    },
+    {
+     "topic": "만성 심부전(Chronic HF) 치료",
+     "subtopics": []
+    },
+    {
+     "topic": "비약물 치료",
+     "subtopics": []
+    },
+    {
+     "topic": "심부전 악화약물",
+     "subtopics": []
+    },
+    {
+     "topic": "심근질환",
+     "subtopics": []
+    },
+    {
+     "topic": "비후성 심근병증 (HCMP)",
+     "subtopics": []
+    },
+    {
+     "topic": "확장성 심근병증 (DCMP)",
+     "subtopics": []
+    },
+    {
+     "topic": "심낭질환",
+     "subtopics": []
+    },
+    {
+     "topic": "감염 심내막염",
+     "subtopics": []
+    },
+    {
+     "topic": "허혈성 심질환",
+     "subtopics": []
+    },
+    {
+     "topic": "안정형 협심증 (Stable angina)",
+     "subtopics": []
+    },
+    {
+     "topic": "불안정형 협심증 (Unstable angina)",
+     "subtopics": []
+    },
+    {
+     "topic": "NSTEMI (비-ST분절 상승 심근경색)",
+     "subtopics": []
+    },
+    {
+     "topic": "STEMI (ST분절 상승 심근경색)",
+     "subtopics": []
+    },
+    {
+     "topic": "공통 검사 및 기타",
+     "subtopics": []
+    },
+    {
+     "topic": "변이(이형) 협심증 (Variant angina)",
+     "subtopics": []
+    },
+    {
+     "topic": "고혈압",
+     "subtopics": [
+      "1) 진단"
+     ]
+    },
+    {
+     "topic": "일차성 알도스테론증(Primary aldosteronism)",
+     "subtopics": []
+    },
+    {
+     "topic": "쿠싱증후군",
+     "subtopics": []
+    },
+    {
+     "topic": "크롬친화세포종(Pheochromocytoma)",
+     "subtopics": []
+    },
+    {
+     "topic": "치료",
+     "subtopics": []
+    },
+    {
+     "topic": "심부정맥혈전증 / 폐색전증",
+     "subtopics": []
+    },
+    {
+     "topic": "대동맥 질환",
+     "subtopics": [
+      "대동맥류",
+      "대동맥박리(Aortic Dissection)",
+      "ABI와 말초동맥질환"
+     ]
+    },
+    {
+     "topic": "말초동맥 질환",
+     "subtopics": []
+    },
+    {
+     "topic": "기타",
+     "subtopics": []
+    }
+   ]
+  },
+  {
+   "division": "안과",
+   "topics": [
+    {
+     "topic": "건성안, 눈 충혈",
+     "subtopics": [
+      "안구건조증 끊어야 할 약?"
+     ]
+    },
+    {
+     "topic": "눈꺼풀 질환",
+     "subtopics": []
+    },
+    {
+     "topic": "결막질환",
+     "subtopics": []
+    },
+    {
+     "topic": "각막질환",
+     "subtopics": []
+    },
+    {
+     "topic": "망막질환",
+     "subtopics": [
+      "당뇨망막병증"
+     ]
+    },
+    {
+     "topic": "녹내장",
+     "subtopics": []
+    },
+    {
+     "topic": "외안근과 사시",
+     "subtopics": []
+    },
+    {
+     "topic": "기타",
+     "subtopics": []
+    }
+   ]
+  },
+  {
+   "division": "외과 총론",
+   "topics": [
+    {
+     "topic": "창상관리",
+     "subtopics": []
+    },
+    {
+     "topic": "외과적 합병증: 수술 후 발열",
+     "subtopics": []
+    },
+    {
+     "topic": "유방질환",
+     "subtopics": []
+    },
+    {
+     "topic": "정맥류",
+     "subtopics": []
+    }
+   ]
+  },
+  {
+   "division": "응급의학",
+   "topics": [
+    {
+     "topic": "소생응급의학",
+     "subtopics": []
+    },
+    {
+     "topic": "외상",
+     "subtopics": []
+    },
+    {
+     "topic": "호흡기 응급의학",
+     "subtopics": []
+    },
+    {
+     "topic": "신경 응급의학",
+     "subtopics": []
+    },
+    {
+     "topic": "중독 응급의학",
+     "subtopics": []
+    },
+    {
+     "topic": "화상",
+     "subtopics": []
+    },
+    {
+     "topic": "열",
+     "subtopics": []
+    },
+    {
+     "topic": "동상",
+     "subtopics": [
+      "동상부위 빨리 녹이는 것이 중요 →40~42도 물에 담그기"
+     ]
+    },
+    {
+     "topic": "뱀 교상 & 동물 교상",
+     "subtopics": []
+    },
+    {
+     "topic": "벌 자상",
+     "subtopics": []
+    }
+   ]
+  },
+  {
+   "division": "이비인후과",
+   "topics": [
+    {
+     "topic": "이과학",
+     "subtopics": []
+    },
+    {
+     "topic": "비과학",
+     "subtopics": [
+      "알레르기성 비염"
+     ]
+    },
+    {
+     "topic": "구강 & 인후두",
+     "subtopics": []
+    }
+   ]
+  },
+  {
+   "division": "정신과",
+   "topics": [
+    {
+     "topic": "정신병리학 - 방어기제",
+     "subtopics": [
+      "Displacement (전치)",
+      "Projection (투사)",
+      "Rationalization (합리화)",
+      "Compensation (보상)",
+      "Reaction formation (반동형성)",
+      "Repression (억압)"
+     ]
+    },
+    {
+     "topic": "기분장애",
+     "subtopics": [
+      "주요우울장애"
+     ]
+    },
+    {
+     "topic": "불안장애",
+     "subtopics": []
+    },
+    {
+     "topic": "외상 및 스트레스 관련 장애",
+     "subtopics": []
+    },
+    {
+     "topic": "강박장애",
+     "subtopics": []
+    },
+    {
+     "topic": "신체증상 및 관련 장애",
+     "subtopics": []
+    },
+    {
+     "topic": "해리성 장애",
+     "subtopics": []
+    },
+    {
+     "topic": "식사장애",
+     "subtopics": []
+    },
+    {
+     "topic": "수면장애",
+     "subtopics": []
+    },
+    {
+     "topic": "성격장애",
+     "subtopics": [
+      "회피성 성격장애 (Avoidant)",
+      "경계성 성격장애 (Borderline)",
+      "연극성 성격장애 (Histrionic)",
+      "의존성 성격장애 (Dependent)",
+      "편집성 성격장애 (Paranoid)",
+      "반사회적 성격장애 (Antisocial)"
+     ]
+    },
+    {
+     "topic": "조현병 및 기타 정신병",
+     "subtopics": [
+      "지연성 운동장애(Tardive Dyskinesia)"
+     ]
+    },
+    {
+     "topic": "물질 관련 및 중독성 장애",
+     "subtopics": [
+      "알코올 중독 약물치료"
+     ]
+    },
+    {
+     "topic": "신경인지장애",
+     "subtopics": [
+      "섬망 (Delirium)"
+     ]
+    },
+    {
+     "topic": "소아, 청소년 정신의학",
+     "subtopics": []
+    }
+   ]
+  },
+  {
+   "division": "정형외과",
+   "topics": [
+    {
+     "topic": "척추",
+     "subtopics": [
+      "척추측만증",
+      "경추신경병증",
+      "척추 압박골절"
+     ]
+    },
+    {
+     "topic": "고관절/대퇴부",
+     "subtopics": [
+      "외측 대퇴 표피 신경 포착 (Meralgia paresthetica)",
+      "대퇴골두 골 괴사증"
+     ]
+    },
+    {
+     "topic": "견갑부",
+     "subtopics": [
+      "석회화 건염 (Calcific tendinitis)",
+      "견관절 탈구",
+      "상완골 나선형 골절 → 요골신경(Radial nerve) 손상 위험"
+     ]
+    },
+    {
+     "topic": "팔꿈치",
+     "subtopics": []
+    },
+    {
+     "topic": "손과 손목",
+     "subtopics": [
+      "방아쇠 수지(Trigger Finger)",
+      "수근관 증후군 (Carpal Tunnel Syndrome)",
+      "주상골 골절 (Fracture of scaphoid)",
+      "Colles 골절 (Colles Fracture)"
+     ]
+    },
+    {
+     "topic": "무릎",
+     "subtopics": [
+      "전방십자인대 손상",
+      "반월판 연골 손상",
+      "내측 측부인대 손상",
+      "Osgood-Schlatter 병",
+      "장경대 마찰 증후군 (Iliotibial Band Syndrome)"
+     ]
+    },
+    {
+     "topic": "발과 발목",
+     "subtopics": [
+      "족저근막염(Plantar fasciitis)"
+     ]
+    },
+    {
+     "topic": "근막통증 증후군 / 섬유근통증후군",
+     "subtopics": []
+    },
+    {
+     "topic": "섬유근통 (Fibromyalgia, FM)",
+     "subtopics": []
+    },
+    {
+     "topic": "기타",
+     "subtopics": [
+      "골 파제트병 (Paget’s Disease of Bone)"
+     ]
+    }
+   ]
+  },
+  {
+   "division": "피부과",
+   "topics": [
+    {
+     "topic": "피부징후",
+     "subtopics": []
+    },
+    {
+     "topic": "물리적 피부질환",
+     "subtopics": [
+      "굳은살",
+      "티눈",
+      "족저사마귀"
+     ]
+    },
+    {
+     "topic": "광피부학",
+     "subtopics": [
+      "일광화상",
+      "열성 홍반 (Erythema Ab Igne)"
+     ]
+    },
+    {
+     "topic": "습진성 질환",
+     "subtopics": [
+      "주부습진",
+      "기저귀 피부염",
+      "칸디다에 의한 이차 감염 의심",
+      "건성습진 (Xerotic eczema)"
+     ]
+    },
+    {
+     "topic": "한포진 (물집습진, Pompholyx)",
+     "subtopics": []
+    },
+    {
+     "topic": "동전모양습진 (화폐상 습진, Nummular eczema)",
+     "subtopics": [
+      "아토피 피부염",
+      "접촉 피부염",
+      "지루 피부염"
+     ]
+    },
+    {
+     "topic": "약물발진",
+     "subtopics": []
+    },
+    {
+     "topic": "홍반 및 두드러기",
+     "subtopics": [
+      "다형홍반 (Erythema multiforme)",
+      "결절홍반 (Erythema Nodosum)",
+      "콜린성 두드러기",
+      "맥관부종(=혈관부종)"
+     ]
+    },
+    {
+     "topic": "구진비늘질환",
+     "subtopics": [
+      "만성단순태선 (Lichen simplex)",
+      "편평태선 (Lichen planus)",
+      "건선 (Psoriasis)",
+      "모공홍색잔비늘증 (Pityriasis rubra pilaris)"
+     ]
+    },
+    {
+     "topic": "세균 피부질환",
+     "subtopics": [
+      "단독 (Erysipelas)",
+      "연조직염 (Cellulitis)",
+      "오목각질융해증 (Pitted Keratolysis)",
+      "홍색음선 (Erythrasma)",
+      "간찰진 (Intertrigo)"
+     ]
+    },
+    {
+     "topic": "진균 피부질환",
+     "subtopics": [
+      "1) 머리백선 (Tinea Capitis)",
+      "2) 몸백선 (Tinea Corporis)",
+      "3) 샅백선 (Tinea Cruris)",
+      "4) 손발백선 (Tinea Manus / Tinea Pedis) - 무좀",
+      "5) 손발톱진균증 (Tinea Unguium, Onychomycosis)",
+      "6) 수염백선(Tinea barbae)",
+      "칸디다증 (Candidiasis)"
+     ]
+    },
+    {
+     "topic": "바이러스 피부질환",
+     "subtopics": [
+      "헤르페스 목구멍염 (Herpangina) - 단순포진하고 관련 없음.."
+     ]
+    },
+    {
+     "topic": "수두 (Varicella, Chicken pox)",
+     "subtopics": [
+      "수족구병 (Hand-Foot-Mouth Disease)"
+     ]
+    },
+    {
+     "topic": "동물 기생충성 피부질환",
+     "subtopics": [
+      "옴 (Scabies)"
+     ]
+    },
+    {
+     "topic": "여드름",
+     "subtopics": [
+      "보통여드름 (심상성여드름, Acne vulgaris)",
+      "응괴여드름 (Acne conglobate)"
+     ]
+    },
+    {
+     "topic": "땀샘질환",
+     "subtopics": []
+    },
+    {
+     "topic": "땀관종 (한관종, Syringoma)",
+     "subtopics": []
+    },
+    {
+     "topic": "땀악취증 (액취증, Bromhidrosis)",
+     "subtopics": []
+    },
+    {
+     "topic": "탈모",
+     "subtopics": [
+      "원형탈모증 (Alopecia areata)",
+      "안드로겐탈모증 (Androgenetic alopecia)",
+      "휴지기탈모증 (Telogen effluvium)",
+      "외상성 탈모 (Traumatic alopecia)"
+     ]
+    },
+    {
+     "topic": "기타",
+     "subtopics": [
+      "헤르페스모양 농가진 (Impetigo herpetifomins)",
+      "주사 (Rosacea)",
+      "기미 (Melasma)",
+      "흑색극세포증 (Acanthosis Nigricans)"
+     ]
+    }
+   ]
+  },
+  {
+   "division": "혈액종양",
+   "topics": [
+    {
+     "topic": "빈혈",
+     "subtopics": []
+    },
+    {
+     "topic": "철결핍 및 기타 저증식성 빈혈",
+     "subtopics": []
+    },
+    {
+     "topic": "거대적혈모구 빈혈 ⊂ 대적혈구 빈혈",
+     "subtopics": []
+    },
+    {
+     "topic": "재생불량 빈혈 (Aplastic anemia)",
+     "subtopics": []
+    },
+    {
+     "topic": "적혈구 증가증 / 골수증식성 질환",
+     "subtopics": [
+      "적혈구 증가증 (Polycythemia)",
+      "본태성 혈소판증가증 (Essential thrombocythemia)"
+     ]
+    },
+    {
+     "topic": "형질세포질환",
+     "subtopics": [
+      "다발골수종(Multiple Myeloma, MM)"
+     ]
+    },
+    {
+     "topic": "혈소판 및 혈관벽 질환",
+     "subtopics": []
+    },
+    {
+     "topic": "부종양증후군",
+     "subtopics": []
+    }
+   ]
+  },
+  {
+   "division": "호흡기",
+   "topics": [
+    {
+     "topic": "총론",
+     "subtopics": [
+      "폐기능검사",
+      "만성 기침 주요 감별진단"
+     ]
+    },
+    {
+     "topic": "천식",
+     "subtopics": [
+      "천식치료",
+      "1) 염증 조절제 (천식의 근본 치료)",
+      "2) 기관지 확장제 (증상 완화)",
+      "3) 천식 급성악화"
+     ]
+    },
+    {
+     "topic": "과민성 폐렴 / 호산구 폐침윤",
+     "subtopics": [
+      "과민성 폐렴 (Hypersensitivity pneumonitis)",
+      "호산구 폐렴 (EP)"
+     ]
+    },
+    {
+     "topic": "환경성(직업성) 폐질환",
+     "subtopics": [
+      "석면폐증 (Asbestosis)",
+      "규폐증 (Silicosis)",
+      "면분증 (Byssinosis)"
+     ]
+    },
+    {
+     "topic": "폐렴",
+     "subtopics": [
+      "1) 감염 경로에 따른 분류",
+      "2) 원인균에 따른 분류",
+      "3) 주요 폐렴의 임상적 특징",
+      "4) 입원 치료 기준 - 폐렴 중증 지표 (CURB-65)",
+      "5) 폐렴 치료"
+     ]
+    },
+    {
+     "topic": "기관지 확장증 / 폐농양",
+     "subtopics": [
+      "폐농양 (Lung abscess)",
+      "기관지확장증 (Bronchiectasis)"
+     ]
+    },
+    {
+     "topic": "COPD",
+     "subtopics": []
+    },
+    {
+     "topic": "흉수",
+     "subtopics": [
+      "Light’s criteria",
+      "흉관 삽입 적응증"
+     ]
+    },
+    {
+     "topic": "기흉",
+     "subtopics": []
+    }
+   ]
+  }
+ ],
+ "flat": [
+  {
+   "division": "가정의학",
+   "topic": "일차의료와 가정의학",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "일차의료와 가정의학",
+   "subtopic": "1) 일차의료의 속성"
+  },
+  {
+   "division": "가정의학",
+   "topic": "일차의료와 가정의학",
+   "subtopic": "2) 일차의료의 가치"
+  },
+  {
+   "division": "가정의학",
+   "topic": "가정의학이 전문분야로 대두하게 된 배경",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "가정의학이 전문분야로 대두하게 된 배경",
+   "subtopic": "4) 가정의학(일차의료)의 개념"
+  },
+  {
+   "division": "가정의학",
+   "topic": "가족 중심 진료",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "가족 중심 진료",
+   "subtopic": "1) 가족 기능 평가 도구"
+  },
+  {
+   "division": "가정의학",
+   "topic": "가족 중심 진료",
+   "subtopic": "1) 가족 기능 평가 도구 / 가족 적응력-결속력 척도 (FACE)"
+  },
+  {
+   "division": "가정의학",
+   "topic": "가족 중심 진료",
+   "subtopic": "부정-불안-죄책감-분노-우울-수용"
+  },
+  {
+   "division": "가정의학",
+   "topic": "임상문제 접근 방법",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "임상문제 접근 방법",
+   "subtopic": "1) 1단계: 환자의 의문 결정"
+  },
+  {
+   "division": "가정의학",
+   "topic": "임상문제 접근 방법",
+   "subtopic": "2) 2단계: 단서의 탐색"
+  },
+  {
+   "division": "가정의학",
+   "topic": "임상면담: 의사소통과 상담",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "임상면담: 의사소통과 상담",
+   "subtopic": "1) 면담을 촉진시키는 면담 기법"
+  },
+  {
+   "division": "가정의학",
+   "topic": "임상면담: 의사소통과 상담",
+   "subtopic": "2) 치료적 상담"
+  },
+  {
+   "division": "가정의학",
+   "topic": "환자 교육과 순응도",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "환자 교육과 순응도",
+   "subtopic": "동기변화 5단계 중 (고려전기-고려기-준비기-실행기-유지기)"
+  },
+  {
+   "division": "가정의학",
+   "topic": "노인의학",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "호스피스, 완화 의학",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "호스피스, 완화 의학",
+   "subtopic": "말기 암환자 통증 관리는 경구약부터 시작"
+  },
+  {
+   "division": "가정의학",
+   "topic": "스포츠 의학",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "여행 의학",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "여행 의학",
+   "subtopic": "클로로퀸 내성 지역에서는 메플로퀸 사용이 안전하고 효과적"
+  },
+  {
+   "division": "가정의학",
+   "topic": "자문과 의뢰",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "근거중심의학 / 가정의학 연구",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "가정 의학 윤리",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "가정 의학 윤리",
+   "subtopic": "악행 금지의 원칙"
+  },
+  {
+   "division": "가정의학",
+   "topic": "가정 의학 윤리",
+   "subtopic": "선행의 원칙"
+  },
+  {
+   "division": "가정의학",
+   "topic": "질병 예방과 건강 증진",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "건강 증진의 주요 영역 / 영양 / 비만",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "건강 증진의 주요 영역 / 영양 / 비만",
+   "subtopic": "비만 약물"
+  },
+  {
+   "division": "가정의학",
+   "topic": "건강 증진의 주요 영역 / 영양 / 비만",
+   "subtopic": "MET (Metabolic Equivalent of Task)"
+  },
+  {
+   "division": "가정의학",
+   "topic": "건강 증진의 주요 영역 / 음주",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "건강 증진의 주요 영역 / 흡연",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "건강 증진의 주요 영역 / 흡연",
+   "subtopic": "금연약"
+  },
+  {
+   "division": "가정의학",
+   "topic": "건강 증진의 주요 영역 / 스트레스",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "흔한 증상 / 피로",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "최초접촉, 접근성",
+   "subtopic": null
+  },
+  {
+   "division": "가정의학",
+   "topic": "가족 내 관계와 역동",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "항생제 사용 원칙",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "예방접종",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "예방접종",
+   "subtopic": "HBsAg(+) 노출 시"
+  },
+  {
+   "division": "감염",
+   "topic": "지역사회획득감염",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "의료관련감염",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "해외유입 감염병",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "가을철 열성질환",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "그람 양성균에 의한 질병들",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "그람 양성균에 의한 질병들",
+   "subtopic": "1) 포도구균 (Staphylococcus)"
+  },
+  {
+   "division": "감염",
+   "topic": "그람 양성균에 의한 질병들",
+   "subtopic": "2) 장구균 (Enterococcus)"
+  },
+  {
+   "division": "감염",
+   "topic": "그람 양성균에 의한 질병들",
+   "subtopic": "3) 파상풍 (Tetanus)"
+  },
+  {
+   "division": "감염",
+   "topic": "그람 양성균에 의한 질병들",
+   "subtopic": "4) 기타"
+  },
+  {
+   "division": "감염",
+   "topic": "그람 음성균에 의한 질병들",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "그람 음성균에 의한 질병들",
+   "subtopic": "1) HACEK군 및 기타 그람음성균 감염"
+  },
+  {
+   "division": "감염",
+   "topic": "그람 음성균에 의한 질병들",
+   "subtopic": "2) 살모넬라증"
+  },
+  {
+   "division": "감염",
+   "topic": "그람 음성균에 의한 질병들",
+   "subtopic": "3) 콜레라, 기타 비브리오증"
+  },
+  {
+   "division": "감염",
+   "topic": "마이코박테리아에 의한 질환",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "마이코박테리아에 의한 질환",
+   "subtopic": "1) 폐결핵"
+  },
+  {
+   "division": "감염",
+   "topic": "마이코박테리아에 의한 질환",
+   "subtopic": "2) 폐 외 결핵"
+  },
+  {
+   "division": "감염",
+   "topic": "DNA 바이러스 감염",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "DNA, RNA 호흡기 바이러스 감염",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "사람면역결핍 바이러스 감염",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "사람면역결핍 바이러스 감염",
+   "subtopic": "HIV 진단"
+  },
+  {
+   "division": "감염",
+   "topic": "RNA 바이러스 감염",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "진균 감염",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "원충 감염",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "주요 기생충 감염",
+   "subtopic": null
+  },
+  {
+   "division": "감염",
+   "topic": "주요 기생충 감염",
+   "subtopic": "장내선충증 (Strongyloides stercoralis)"
+  },
+  {
+   "division": "감염",
+   "topic": "주요 기생충 감염",
+   "subtopic": "위선충증 (Anisakis simplex)"
+  },
+  {
+   "division": "감염",
+   "topic": "주요 기생충 감염",
+   "subtopic": "회충증 (Ascaris lumbricoides)"
+  },
+  {
+   "division": "감염",
+   "topic": "주요 기생충 감염",
+   "subtopic": "요충증 (Enterobius vermicularis)"
+  },
+  {
+   "division": "감염",
+   "topic": "주요 기생충 감염",
+   "subtopic": "폐흡충증 (Paragonimus westermani)"
+  },
+  {
+   "division": "감염",
+   "topic": "주요 기생충 감염",
+   "subtopic": "간흡충증 (Clonorchis sinensis)"
+  },
+  {
+   "division": "감염",
+   "topic": "주요 기생충 감염",
+   "subtopic": "유구조충증 (Taenia saginata)"
+  },
+  {
+   "division": "감염",
+   "topic": "폐결핵",
+   "subtopic": null
+  },
+  {
+   "division": "내분비",
+   "topic": "뇌하수체/시상하부 질환",
+   "subtopic": null
+  },
+  {
+   "division": "내분비",
+   "topic": "뇌하수체/시상하부 질환",
+   "subtopic": "1) 뇌하수체 기능 저하"
+  },
+  {
+   "division": "내분비",
+   "topic": "뇌하수체/시상하부 질환",
+   "subtopic": "2) 뇌하수체 전엽 질환"
+  },
+  {
+   "division": "내분비",
+   "topic": "뇌하수체/시상하부 질환",
+   "subtopic": "3) 뇌하수체 후엽 질환"
+  },
+  {
+   "division": "내분비",
+   "topic": "갑상선 질환",
+   "subtopic": null
+  },
+  {
+   "division": "내분비",
+   "topic": "갑상선 질환",
+   "subtopic": "1) 갑상선 기능저하증"
+  },
+  {
+   "division": "내분비",
+   "topic": "갑상선 질환",
+   "subtopic": "1) 갑상선 기능저하증 / 점액부종 혼수 (Myxedema coma)"
+  },
+  {
+   "division": "내분비",
+   "topic": "갑상선 질환",
+   "subtopic": "2) 갑상선 기능항진증"
+  },
+  {
+   "division": "내분비",
+   "topic": "갑상선 질환",
+   "subtopic": "2) 갑상선 기능항진증 / 그레이브스병"
+  },
+  {
+   "division": "내분비",
+   "topic": "갑상선 질환",
+   "subtopic": "3) 갑상선염/기타 갑상선질환"
+  },
+  {
+   "division": "내분비",
+   "topic": "갑상선 질환",
+   "subtopic": "3) 갑상선염/기타 갑상선질환 / 산후 갑상선염 (Postpartum Thyroiditis)"
+  },
+  {
+   "division": "내분비",
+   "topic": "갑상선 질환",
+   "subtopic": "3) 갑상선염/기타 갑상선질환 / 하시모토 갑상선염 (Hashimoto disease)"
+  },
+  {
+   "division": "내분비",
+   "topic": "갑상선 질환",
+   "subtopic": "3) 갑상선염/기타 갑상선질환 / 아급성 갑상선염 (Subacute thyroiditis)"
+  },
+  {
+   "division": "내분비",
+   "topic": "갑상선 질환",
+   "subtopic": "3) 갑상선염/기타 갑상선질환 / Sick euthyroid syndrome"
+  },
+  {
+   "division": "내분비",
+   "topic": "갑상선 질환",
+   "subtopic": "4) 갑상선 결절/갑상선 암"
+  },
+  {
+   "division": "내분비",
+   "topic": "부신질환",
+   "subtopic": null
+  },
+  {
+   "division": "내분비",
+   "topic": "부신질환",
+   "subtopic": "1) 부신피질 질환"
+  },
+  {
+   "division": "내분비",
+   "topic": "부신질환",
+   "subtopic": "1) 부신피질 질환 / 쿠싱증후군"
+  },
+  {
+   "division": "내분비",
+   "topic": "부신질환",
+   "subtopic": "1) 부신피질 질환 / 일차성 알도스테론증"
+  },
+  {
+   "division": "내분비",
+   "topic": "부신질환",
+   "subtopic": "1) 부신피질 질환 / 부신기능저하증 (Adrenal insufficiency)"
+  },
+  {
+   "division": "내분비",
+   "topic": "부신질환",
+   "subtopic": "2) 부신수질 질환"
+  },
+  {
+   "division": "내분비",
+   "topic": "부신질환",
+   "subtopic": "2) 부신수질 질환 / 갈색세포종"
+  },
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": null
+  },
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": "1) 진단"
+  },
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": "2) 치료"
+  },
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": "2) 치료 / Metformin"
+  },
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": "2) 치료 / SGLT2 inhibitors"
+  },
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": "2) 치료 / DPP-4 inhibitors"
+  },
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": "2) 치료 / GLP-1 receptor agonists"
+  },
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": "2) 치료 / Sulfonylurea"
+  },
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": "2) 치료 / Meglitinides"
+  },
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": "2) 치료 / Thiazolidinedione (TZD)"
+  },
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": "2) 치료 / α-glucosidase inhibitors"
+  },
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": "3) 당뇨병의 합병증: 급성 합병증"
+  },
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": "3) 당뇨병의 합병증: 급성 합병증 / Diabetic ketoacidosis (DKA)"
+  },
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": "3) 당뇨병의 합병증: 급성 합병증 / Hyperosmolar hyperglycemic state (HHS)"
+  },
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": "4) 당뇨병의 합병증: 만성 합병증"
+  },
+  {
+   "division": "내분비",
+   "topic": "부갑상샘 및 칼슘대사 질환",
+   "subtopic": null
+  },
+  {
+   "division": "내분비",
+   "topic": "부갑상샘 및 칼슘대사 질환",
+   "subtopic": "고칼슘혈증 치료"
+  },
+  {
+   "division": "내분비",
+   "topic": "골다공증",
+   "subtopic": null
+  },
+  {
+   "division": "내분비",
+   "topic": "골다공증",
+   "subtopic": "1차 치료제"
+  },
+  {
+   "division": "내분비",
+   "topic": "기타 골대사질환",
+   "subtopic": null
+  },
+  {
+   "division": "내분비",
+   "topic": "기타 골대사질환",
+   "subtopic": "파제트병 (Paget’s disease)"
+  },
+  {
+   "division": "내분비",
+   "topic": "이상지질혈증",
+   "subtopic": null
+  },
+  {
+   "division": "내분비",
+   "topic": "이상지질혈증",
+   "subtopic": "statin 복용중 LFT 상승"
+  },
+  {
+   "division": "내분비",
+   "topic": "스타틴 근육 증상(SAMS)",
+   "subtopic": null
+  },
+  {
+   "division": "류마티스",
+   "topic": "전신 홍반 루푸스 (SLE, Systemic Lupus Erythematosus)",
+   "subtopic": null
+  },
+  {
+   "division": "류마티스",
+   "topic": "류마티스 관절염 (RA, Rheumatoid Arthritis)",
+   "subtopic": null
+  },
+  {
+   "division": "류마티스",
+   "topic": "쇼그렌 증후군 (Sjögren's syndrome)",
+   "subtopic": null
+  },
+  {
+   "division": "류마티스",
+   "topic": "척추관절병증 (The spondyloarthritis)",
+   "subtopic": null
+  },
+  {
+   "division": "류마티스",
+   "topic": "척추관절병증 (The spondyloarthritis)",
+   "subtopic": "1) 강직성 척추염 (AS, Ankylosing Spondylitis)"
+  },
+  {
+   "division": "류마티스",
+   "topic": "척추관절병증 (The spondyloarthritis)",
+   "subtopic": "2) 반응성 관절염 (Reiter’s syndrome, Reactive arthritis)"
+  },
+  {
+   "division": "류마티스",
+   "topic": "혈관염 증후군 (Vasculitis syndromes)",
+   "subtopic": null
+  },
+  {
+   "division": "류마티스",
+   "topic": "베체트 증후군 (Behcet's syndrome)",
+   "subtopic": null
+  },
+  {
+   "division": "류마티스",
+   "topic": "골관절염 (OA, Osteoarthritis)",
+   "subtopic": null
+  },
+  {
+   "division": "류마티스",
+   "topic": "통풍 (Gout)",
+   "subtopic": null
+  },
+  {
+   "division": "류마티스",
+   "topic": "기타 류마티스 질환",
+   "subtopic": null
+  },
+  {
+   "division": "부인과",
+   "topic": "총론",
+   "subtopic": null
+  },
+  {
+   "division": "부인과",
+   "topic": "피임",
+   "subtopic": null
+  },
+  {
+   "division": "부인과",
+   "topic": "월경통",
+   "subtopic": null
+  },
+  {
+   "division": "부인과",
+   "topic": "월경 과다",
+   "subtopic": null
+  },
+  {
+   "division": "부인과",
+   "topic": "비정상 자궁출혈",
+   "subtopic": null
+  },
+  {
+   "division": "부인과",
+   "topic": "성전파성 질환과 요로감염",
+   "subtopic": null
+  },
+  {
+   "division": "부인과",
+   "topic": "자궁경부암",
+   "subtopic": null
+  },
+  {
+   "division": "부인과",
+   "topic": "무월경",
+   "subtopic": null
+  },
+  {
+   "division": "부인과",
+   "topic": "다낭성 난소 증후군",
+   "subtopic": null
+  },
+  {
+   "division": "부인과",
+   "topic": "다낭성 난소 증후군",
+   "subtopic": "PCOS 대증치료"
+  },
+  {
+   "division": "부인과",
+   "topic": "폐경과 불임",
+   "subtopic": null
+  },
+  {
+   "division": "부인과",
+   "topic": "생식기 사마귀",
+   "subtopic": null
+  },
+  {
+   "division": "산과",
+   "topic": "총론",
+   "subtopic": null
+  },
+  {
+   "division": "산과",
+   "topic": "산전관리",
+   "subtopic": null
+  },
+  {
+   "division": "산과",
+   "topic": "산후관리",
+   "subtopic": null
+  },
+  {
+   "division": "산과",
+   "topic": "임신 중 고혈압",
+   "subtopic": null
+  },
+  {
+   "division": "산과",
+   "topic": "임신과 당뇨",
+   "subtopic": null
+  },
+  {
+   "division": "산과",
+   "topic": "임신 중 소화기 질환",
+   "subtopic": null
+  },
+  {
+   "division": "산과",
+   "topic": "임신 중 소화기 질환",
+   "subtopic": "임신부 GERD"
+  },
+  {
+   "division": "산과",
+   "topic": "임신 중 호흡기 질환과 알레르기",
+   "subtopic": null
+  },
+  {
+   "division": "산과",
+   "topic": "임신 중 내분비 질환",
+   "subtopic": null
+  },
+  {
+   "division": "산과",
+   "topic": "임신 중 감염",
+   "subtopic": null
+  },
+  {
+   "division": "소아과",
+   "topic": "총론",
+   "subtopic": null
+  },
+  {
+   "division": "소아과",
+   "topic": "아동기 정신장애",
+   "subtopic": null
+  },
+  {
+   "division": "소아과",
+   "topic": "소아 영양",
+   "subtopic": null
+  },
+  {
+   "division": "소아과",
+   "topic": "신생아 질환",
+   "subtopic": null
+  },
+  {
+   "division": "소아과",
+   "topic": "신생아 질환",
+   "subtopic": "배꼽육아종"
+  },
+  {
+   "division": "소아과",
+   "topic": "신생아 질환",
+   "subtopic": "배꼽탈장"
+  },
+  {
+   "division": "소아과",
+   "topic": "신생아 질환",
+   "subtopic": "신생아 일과성 빈호흡"
+  },
+  {
+   "division": "소아과",
+   "topic": "결핵",
+   "subtopic": null
+  },
+  {
+   "division": "소아과",
+   "topic": "결핵",
+   "subtopic": "2세~18세 밀접 접촉"
+  },
+  {
+   "division": "소아과",
+   "topic": "세균감염",
+   "subtopic": null
+  },
+  {
+   "division": "소아과",
+   "topic": "세균감염",
+   "subtopic": "성홍열 (Scarlet fever)"
+  },
+  {
+   "division": "소아과",
+   "topic": "바이러스 감염",
+   "subtopic": null
+  },
+  {
+   "division": "소아과",
+   "topic": "바이러스 감염",
+   "subtopic": "홍역"
+  },
+  {
+   "division": "소아과",
+   "topic": "바이러스 감염",
+   "subtopic": "돌발진 (장미진)"
+  },
+  {
+   "division": "소아과",
+   "topic": "바이러스 감염",
+   "subtopic": "볼거리"
+  },
+  {
+   "division": "소아과",
+   "topic": "바이러스 감염",
+   "subtopic": "풍진"
+  },
+  {
+   "division": "소아과",
+   "topic": "바이러스 감염",
+   "subtopic": "전염성 단핵구증 (EBV)"
+  },
+  {
+   "division": "소아과",
+   "topic": "소화기",
+   "subtopic": null
+  },
+  {
+   "division": "소아과",
+   "topic": "소화기",
+   "subtopic": "소아에서 급성 설사 치료 원칙"
+  },
+  {
+   "division": "소아과",
+   "topic": "소화기",
+   "subtopic": "헤르페스 구내염"
+  },
+  {
+   "division": "소아과",
+   "topic": "소화기",
+   "subtopic": "비대 날문 협착증"
+  },
+  {
+   "division": "소아과",
+   "topic": "소화기",
+   "subtopic": "장중첩증"
+  },
+  {
+   "division": "소아과",
+   "topic": "소화기",
+   "subtopic": "선천성 거대 결장증"
+  },
+  {
+   "division": "소아과",
+   "topic": "소화기",
+   "subtopic": "라이증후군"
+  },
+  {
+   "division": "소아과",
+   "topic": "소화기",
+   "subtopic": "배꼽탈장 수술 적응증"
+  },
+  {
+   "division": "소아과",
+   "topic": "호흡기",
+   "subtopic": null
+  },
+  {
+   "division": "소아과",
+   "topic": "호흡기",
+   "subtopic": "편도절제술 적응증"
+  },
+  {
+   "division": "소아과",
+   "topic": "호흡기",
+   "subtopic": "급성 인두염 (Acute pharyngitis)"
+  },
+  {
+   "division": "소아과",
+   "topic": "호흡기",
+   "subtopic": "급성 중이염"
+  },
+  {
+   "division": "소아과",
+   "topic": "호흡기",
+   "subtopic": "급성 후두개염 (Acute epiglottitis)"
+  },
+  {
+   "division": "소아과",
+   "topic": "호흡기",
+   "subtopic": "급성 세기관지염 (Acute bronchiolitis)"
+  },
+  {
+   "division": "소아과",
+   "topic": "호흡기",
+   "subtopic": "급성 후두염 (Croup)"
+  },
+  {
+   "division": "소아과",
+   "topic": "호흡기",
+   "subtopic": "비정형 폐렴"
+  },
+  {
+   "division": "소아과",
+   "topic": "혈액",
+   "subtopic": null
+  },
+  {
+   "division": "소아과",
+   "topic": "혈액",
+   "subtopic": "소아 ITP"
+  },
+  {
+   "division": "소아과",
+   "topic": "신장",
+   "subtopic": null
+  },
+  {
+   "division": "소아과",
+   "topic": "신장",
+   "subtopic": "IgA 신병증"
+  },
+  {
+   "division": "소아과",
+   "topic": "신장",
+   "subtopic": "급성 간질성 신염 (Acute tubulointestinal nephritis)"
+  },
+  {
+   "division": "소아과",
+   "topic": "신경",
+   "subtopic": null
+  },
+  {
+   "division": "소아과",
+   "topic": "신경",
+   "subtopic": "수막알균 수막염 (Meningococcal meningitis)"
+  },
+  {
+   "division": "소아과",
+   "topic": "신경",
+   "subtopic": "간질 가족력 있는 경우 EEG 촬영을 통해 뇌전증 이행 가능성 평가"
+  },
+  {
+   "division": "소아과",
+   "topic": "골격계",
+   "subtopic": null
+  },
+  {
+   "division": "소아과",
+   "topic": "골격계",
+   "subtopic": "고관절 일과성 활액막염"
+  },
+  {
+   "division": "소아과",
+   "topic": "결체조직",
+   "subtopic": null
+  },
+  {
+   "division": "소아과",
+   "topic": "결체조직",
+   "subtopic": "가와사키병"
+  },
+  {
+   "division": "소화기",
+   "topic": "위장관 주요 증상 (구역, 변비, 위장관 출혈)",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "위장관 주요 검사",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "식도 질환",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "식도 질환",
+   "subtopic": "GERD"
+  },
+  {
+   "division": "소화기",
+   "topic": "소화성 궤양",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "소화성 궤양",
+   "subtopic": "H.pylori 제균치료"
+  },
+  {
+   "division": "소화기",
+   "topic": "소화성 궤양",
+   "subtopic": "H.pylori 제균치료 / 목적·적응증"
+  },
+  {
+   "division": "소화기",
+   "topic": "소화성 궤양",
+   "subtopic": "H.pylori 제균치료 / 1차 치료"
+  },
+  {
+   "division": "소화기",
+   "topic": "소화성 궤양",
+   "subtopic": "H.pylori 제균치료 / 2차 치료"
+  },
+  {
+   "division": "소화기",
+   "topic": "소화성 궤양",
+   "subtopic": "H.pylori 제균치료 / 완치판정 & 재발평가"
+  },
+  {
+   "division": "소화기",
+   "topic": "GU와 H. pylori 동반 시 치료 흐름",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "제균치료 후 GERD",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "염증성 장 질환",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "Antibody 종류",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "Antibody 종류",
+   "subtopic": "궤양성 대장염 (UC)"
+  },
+  {
+   "division": "소화기",
+   "topic": "Antibody 종류",
+   "subtopic": "크론병(CD)"
+  },
+  {
+   "division": "소화기",
+   "topic": "Antibody 종류",
+   "subtopic": "참고: 비타민 yama — 시험에 빈출되는 비타민 및 희소원소들"
+  },
+  {
+   "division": "소화기",
+   "topic": "과민대장 증후군",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "게실 질환",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "게실 질환",
+   "subtopic": "복부 초음파: 정상 vs 비정상 소화관 소견"
+  },
+  {
+   "division": "소화기",
+   "topic": "게실 질환",
+   "subtopic": "해부, 스캔 방법 및 탐촉자 위치"
+  },
+  {
+   "division": "소화기",
+   "topic": "게실 질환",
+   "subtopic": "게실염과 충수염의 초음파 소견"
+  },
+  {
+   "division": "소화기",
+   "topic": "게실 질환",
+   "subtopic": "치료"
+  },
+  {
+   "division": "소화기",
+   "topic": "급성 복증 (Acute abdomen)",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "장허혈",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "장 폐쇄",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "장 폐쇄 보충",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "간기능 평가",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "간기능 평가",
+   "subtopic": "Gilbert's syndrome (길버트 증후군)"
+  },
+  {
+   "division": "소화기",
+   "topic": "간기능 평가",
+   "subtopic": "Wilson disease (윌슨병)"
+  },
+  {
+   "division": "소화기",
+   "topic": "간기능 평가",
+   "subtopic": "Autoimmune hepatitis (자가면역 간염)"
+  },
+  {
+   "division": "소화기",
+   "topic": "간염",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "간염",
+   "subtopic": "1) 급성 바이러스 간염"
+  },
+  {
+   "division": "소화기",
+   "topic": "간염",
+   "subtopic": "1) 급성 바이러스 간염 / 검사 상 anti-HCV (+) 다음 검사? →  HCV-RNA 검사 시행"
+  },
+  {
+   "division": "소화기",
+   "topic": "간염",
+   "subtopic": "B형 간염 노출 시"
+  },
+  {
+   "division": "소화기",
+   "topic": "간염",
+   "subtopic": "2) 만성 B형 간염"
+  },
+  {
+   "division": "소화기",
+   "topic": "간염",
+   "subtopic": "HBeAg (+) 만성간염"
+  },
+  {
+   "division": "소화기",
+   "topic": "간염",
+   "subtopic": "HBeAg (-) 만성간염"
+  },
+  {
+   "division": "소화기",
+   "topic": "간염",
+   "subtopic": "대상성 간경변증"
+  },
+  {
+   "division": "소화기",
+   "topic": "간염",
+   "subtopic": "비대상성 간경변증"
+  },
+  {
+   "division": "소화기",
+   "topic": "간염",
+   "subtopic": "3) 만성 C형 간염"
+  },
+  {
+   "division": "소화기",
+   "topic": "간염",
+   "subtopic": "3) 만성 C형 간염 / Acute HAV"
+  },
+  {
+   "division": "소화기",
+   "topic": "간염",
+   "subtopic": "3) 만성 C형 간염 / Acute HBV"
+  },
+  {
+   "division": "소화기",
+   "topic": "간염",
+   "subtopic": "3) 만성 C형 간염 / Acute HCV"
+  },
+  {
+   "division": "소화기",
+   "topic": "알코올 간질환",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "비알코올 지방간질환",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "간경변증 및 합병증",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "간농양",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "담낭/담도 질환",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "급성/만성 췌장염",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "췌장암",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "항문 질환",
+   "subtopic": null
+  },
+  {
+   "division": "소화기",
+   "topic": "항문 질환",
+   "subtopic": "치핵"
+  },
+  {
+   "division": "소화기",
+   "topic": "항문 질환",
+   "subtopic": "탈장 치료 정리"
+  },
+  {
+   "division": "신경과",
+   "topic": "신경학적 검진",
+   "subtopic": null
+  },
+  {
+   "division": "신경과",
+   "topic": "신경학적 검진",
+   "subtopic": "L6SO4"
+  },
+  {
+   "division": "신경과",
+   "topic": "어지럼증",
+   "subtopic": null
+  },
+  {
+   "division": "신경과",
+   "topic": "기타증상",
+   "subtopic": null
+  },
+  {
+   "division": "신경과",
+   "topic": "두통",
+   "subtopic": null
+  },
+  {
+   "division": "신경과",
+   "topic": "뇌졸중",
+   "subtopic": null
+  },
+  {
+   "division": "신경과",
+   "topic": "뇌전증, 실신",
+   "subtopic": null
+  },
+  {
+   "division": "신경과",
+   "topic": "이상운동질환",
+   "subtopic": null
+  },
+  {
+   "division": "신경과",
+   "topic": "감염질환",
+   "subtopic": null
+  },
+  {
+   "division": "신경과",
+   "topic": "대사장애, 알코올, 영양결핍.. 관련 신경계질환",
+   "subtopic": null
+  },
+  {
+   "division": "신경과",
+   "topic": "대사장애, 알코올, 영양결핍.. 관련 신경계질환",
+   "subtopic": "영양 결핍성 말초신경병증"
+  },
+  {
+   "division": "신경과",
+   "topic": "말초신경 / 신경이음부 / 근육 질환",
+   "subtopic": null
+  },
+  {
+   "division": "신경과",
+   "topic": "말초신경 / 신경이음부 / 근육 질환",
+   "subtopic": "Myotonic Muscular Dystrophy (근긴장성 근이영양증)"
+  },
+  {
+   "division": "신경과",
+   "topic": "말초신경 / 신경이음부 / 근육 질환",
+   "subtopic": "Lambert-Eaton Myasthenic Syndrome (LEMS)"
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "단백뇨",
+   "subtopic": null
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "혈뇨",
+   "subtopic": null
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "혈뇨",
+   "subtopic": "횡문근융해증"
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "전해질 이상",
+   "subtopic": null
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "급성 신손상",
+   "subtopic": null
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "기타 콩팥 질환",
+   "subtopic": null
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "기타 콩팥 질환",
+   "subtopic": "신장결핵"
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "기타 콩팥 질환",
+   "subtopic": "IgA nephropathy"
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "요로감염",
+   "subtopic": null
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "요로감염",
+   "subtopic": "급성 단순신우신염"
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "성매개 감염",
+   "subtopic": null
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "성매개 감염",
+   "subtopic": "성기단순포진"
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "성매개 감염",
+   "subtopic": "매독"
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "성매개 감염",
+   "subtopic": "요도염"
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "전립샘염",
+   "subtopic": null
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "부고환염 및 고환염",
+   "subtopic": null
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "요로결석",
+   "subtopic": null
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "양성전립샘비대증",
+   "subtopic": null
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "양성전립샘비대증",
+   "subtopic": "배뇨장애 유발 약물 (소변 안나오면 도뇨관 삽입)"
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "전립샘암",
+   "subtopic": null
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "전립샘암",
+   "subtopic": "PSA velocity 0.75ng/ml/yr 넘으면 암 위험도 증가"
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "요실금",
+   "subtopic": null
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "기타 질환",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "심혈관계 신체검사 (진찰) & 판막질환",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "확장기 잡음",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "심혈관계 증상 - 실신(syncope)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "심혈관계 증상 - 실신(syncope)",
+   "subtopic": "원인 감별(DDx)"
+  },
+  {
+   "division": "심혈관",
+   "topic": "심혈관계 증상 - 실신(syncope)",
+   "subtopic": "기립성 저혈압 치료"
+  },
+  {
+   "division": "심혈관",
+   "topic": "심혈관계 증상 - 실신(syncope)",
+   "subtopic": "문제 풀이 포인트"
+  },
+  {
+   "division": "심혈관",
+   "topic": "기립성 저혈압 치료",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "심혈관계 증상 - 흉통 (Chest pain, Chest discomfort)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "심혈관계 증상 - 부종 (Edema)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "심전도 해석",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "심전도 해석",
+   "subtopic": "Hyperkalemia"
+  },
+  {
+   "division": "심혈관",
+   "topic": "서맥성 부정맥",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "3도 방실차단 (Complete AV block)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "2도 방실 차단(Second degree AV block)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "1도 방실 차단(First degree AV block)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "빈맥성 부정맥",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "심방세동 (Atrial fibrillation, AF, A.fib)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "급성기 치료",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "심방조동 (Atrial flutter, AFL)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "WPW 증후군",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "급성기 심부전",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "HCMP의 HF 내원(유증상성 HCMP)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "심부전 진단",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "폐울혈(수액 과부하)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "만성 심부전(Chronic HF) 치료",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "비약물 치료",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "심부전 악화약물",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "심근질환",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "비후성 심근병증 (HCMP)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "확장성 심근병증 (DCMP)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "심낭질환",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "감염 심내막염",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "허혈성 심질환",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "안정형 협심증 (Stable angina)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "불안정형 협심증 (Unstable angina)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "NSTEMI (비-ST분절 상승 심근경색)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "STEMI (ST분절 상승 심근경색)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "공통 검사 및 기타",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "변이(이형) 협심증 (Variant angina)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "고혈압",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "고혈압",
+   "subtopic": "1) 진단"
+  },
+  {
+   "division": "심혈관",
+   "topic": "일차성 알도스테론증(Primary aldosteronism)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "쿠싱증후군",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "크롬친화세포종(Pheochromocytoma)",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "치료",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "심부정맥혈전증 / 폐색전증",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "대동맥 질환",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "대동맥 질환",
+   "subtopic": "대동맥류"
+  },
+  {
+   "division": "심혈관",
+   "topic": "대동맥 질환",
+   "subtopic": "대동맥박리(Aortic Dissection)"
+  },
+  {
+   "division": "심혈관",
+   "topic": "대동맥 질환",
+   "subtopic": "ABI와 말초동맥질환"
+  },
+  {
+   "division": "심혈관",
+   "topic": "말초동맥 질환",
+   "subtopic": null
+  },
+  {
+   "division": "심혈관",
+   "topic": "기타",
+   "subtopic": null
+  },
+  {
+   "division": "안과",
+   "topic": "건성안, 눈 충혈",
+   "subtopic": null
+  },
+  {
+   "division": "안과",
+   "topic": "건성안, 눈 충혈",
+   "subtopic": "안구건조증 끊어야 할 약?"
+  },
+  {
+   "division": "안과",
+   "topic": "눈꺼풀 질환",
+   "subtopic": null
+  },
+  {
+   "division": "안과",
+   "topic": "결막질환",
+   "subtopic": null
+  },
+  {
+   "division": "안과",
+   "topic": "각막질환",
+   "subtopic": null
+  },
+  {
+   "division": "안과",
+   "topic": "망막질환",
+   "subtopic": null
+  },
+  {
+   "division": "안과",
+   "topic": "망막질환",
+   "subtopic": "당뇨망막병증"
+  },
+  {
+   "division": "안과",
+   "topic": "녹내장",
+   "subtopic": null
+  },
+  {
+   "division": "안과",
+   "topic": "외안근과 사시",
+   "subtopic": null
+  },
+  {
+   "division": "안과",
+   "topic": "기타",
+   "subtopic": null
+  },
+  {
+   "division": "외과 총론",
+   "topic": "창상관리",
+   "subtopic": null
+  },
+  {
+   "division": "외과 총론",
+   "topic": "외과적 합병증: 수술 후 발열",
+   "subtopic": null
+  },
+  {
+   "division": "외과 총론",
+   "topic": "유방질환",
+   "subtopic": null
+  },
+  {
+   "division": "외과 총론",
+   "topic": "정맥류",
+   "subtopic": null
+  },
+  {
+   "division": "응급의학",
+   "topic": "소생응급의학",
+   "subtopic": null
+  },
+  {
+   "division": "응급의학",
+   "topic": "외상",
+   "subtopic": null
+  },
+  {
+   "division": "응급의학",
+   "topic": "호흡기 응급의학",
+   "subtopic": null
+  },
+  {
+   "division": "응급의학",
+   "topic": "신경 응급의학",
+   "subtopic": null
+  },
+  {
+   "division": "응급의학",
+   "topic": "중독 응급의학",
+   "subtopic": null
+  },
+  {
+   "division": "응급의학",
+   "topic": "화상",
+   "subtopic": null
+  },
+  {
+   "division": "응급의학",
+   "topic": "열",
+   "subtopic": null
+  },
+  {
+   "division": "응급의학",
+   "topic": "동상",
+   "subtopic": null
+  },
+  {
+   "division": "응급의학",
+   "topic": "동상",
+   "subtopic": "동상부위 빨리 녹이는 것이 중요 →40~42도 물에 담그기"
+  },
+  {
+   "division": "응급의학",
+   "topic": "뱀 교상 & 동물 교상",
+   "subtopic": null
+  },
+  {
+   "division": "응급의학",
+   "topic": "벌 자상",
+   "subtopic": null
+  },
+  {
+   "division": "이비인후과",
+   "topic": "이과학",
+   "subtopic": null
+  },
+  {
+   "division": "이비인후과",
+   "topic": "비과학",
+   "subtopic": null
+  },
+  {
+   "division": "이비인후과",
+   "topic": "비과학",
+   "subtopic": "알레르기성 비염"
+  },
+  {
+   "division": "이비인후과",
+   "topic": "구강 & 인후두",
+   "subtopic": null
+  },
+  {
+   "division": "정신과",
+   "topic": "정신병리학 - 방어기제",
+   "subtopic": null
+  },
+  {
+   "division": "정신과",
+   "topic": "정신병리학 - 방어기제",
+   "subtopic": "Displacement (전치)"
+  },
+  {
+   "division": "정신과",
+   "topic": "정신병리학 - 방어기제",
+   "subtopic": "Projection (투사)"
+  },
+  {
+   "division": "정신과",
+   "topic": "정신병리학 - 방어기제",
+   "subtopic": "Rationalization (합리화)"
+  },
+  {
+   "division": "정신과",
+   "topic": "정신병리학 - 방어기제",
+   "subtopic": "Compensation (보상)"
+  },
+  {
+   "division": "정신과",
+   "topic": "정신병리학 - 방어기제",
+   "subtopic": "Reaction formation (반동형성)"
+  },
+  {
+   "division": "정신과",
+   "topic": "정신병리학 - 방어기제",
+   "subtopic": "Repression (억압)"
+  },
+  {
+   "division": "정신과",
+   "topic": "기분장애",
+   "subtopic": null
+  },
+  {
+   "division": "정신과",
+   "topic": "기분장애",
+   "subtopic": "주요우울장애"
+  },
+  {
+   "division": "정신과",
+   "topic": "불안장애",
+   "subtopic": null
+  },
+  {
+   "division": "정신과",
+   "topic": "외상 및 스트레스 관련 장애",
+   "subtopic": null
+  },
+  {
+   "division": "정신과",
+   "topic": "강박장애",
+   "subtopic": null
+  },
+  {
+   "division": "정신과",
+   "topic": "신체증상 및 관련 장애",
+   "subtopic": null
+  },
+  {
+   "division": "정신과",
+   "topic": "해리성 장애",
+   "subtopic": null
+  },
+  {
+   "division": "정신과",
+   "topic": "식사장애",
+   "subtopic": null
+  },
+  {
+   "division": "정신과",
+   "topic": "수면장애",
+   "subtopic": null
+  },
+  {
+   "division": "정신과",
+   "topic": "성격장애",
+   "subtopic": null
+  },
+  {
+   "division": "정신과",
+   "topic": "성격장애",
+   "subtopic": "회피성 성격장애 (Avoidant)"
+  },
+  {
+   "division": "정신과",
+   "topic": "성격장애",
+   "subtopic": "경계성 성격장애 (Borderline)"
+  },
+  {
+   "division": "정신과",
+   "topic": "성격장애",
+   "subtopic": "연극성 성격장애 (Histrionic)"
+  },
+  {
+   "division": "정신과",
+   "topic": "성격장애",
+   "subtopic": "의존성 성격장애 (Dependent)"
+  },
+  {
+   "division": "정신과",
+   "topic": "성격장애",
+   "subtopic": "편집성 성격장애 (Paranoid)"
+  },
+  {
+   "division": "정신과",
+   "topic": "성격장애",
+   "subtopic": "반사회적 성격장애 (Antisocial)"
+  },
+  {
+   "division": "정신과",
+   "topic": "조현병 및 기타 정신병",
+   "subtopic": null
+  },
+  {
+   "division": "정신과",
+   "topic": "조현병 및 기타 정신병",
+   "subtopic": "지연성 운동장애(Tardive Dyskinesia)"
+  },
+  {
+   "division": "정신과",
+   "topic": "물질 관련 및 중독성 장애",
+   "subtopic": null
+  },
+  {
+   "division": "정신과",
+   "topic": "물질 관련 및 중독성 장애",
+   "subtopic": "알코올 중독 약물치료"
+  },
+  {
+   "division": "정신과",
+   "topic": "신경인지장애",
+   "subtopic": null
+  },
+  {
+   "division": "정신과",
+   "topic": "신경인지장애",
+   "subtopic": "섬망 (Delirium)"
+  },
+  {
+   "division": "정신과",
+   "topic": "소아, 청소년 정신의학",
+   "subtopic": null
+  },
+  {
+   "division": "정형외과",
+   "topic": "척추",
+   "subtopic": null
+  },
+  {
+   "division": "정형외과",
+   "topic": "척추",
+   "subtopic": "척추측만증"
+  },
+  {
+   "division": "정형외과",
+   "topic": "척추",
+   "subtopic": "경추신경병증"
+  },
+  {
+   "division": "정형외과",
+   "topic": "척추",
+   "subtopic": "척추 압박골절"
+  },
+  {
+   "division": "정형외과",
+   "topic": "고관절/대퇴부",
+   "subtopic": null
+  },
+  {
+   "division": "정형외과",
+   "topic": "고관절/대퇴부",
+   "subtopic": "외측 대퇴 표피 신경 포착 (Meralgia paresthetica)"
+  },
+  {
+   "division": "정형외과",
+   "topic": "고관절/대퇴부",
+   "subtopic": "대퇴골두 골 괴사증"
+  },
+  {
+   "division": "정형외과",
+   "topic": "견갑부",
+   "subtopic": null
+  },
+  {
+   "division": "정형외과",
+   "topic": "견갑부",
+   "subtopic": "석회화 건염 (Calcific tendinitis)"
+  },
+  {
+   "division": "정형외과",
+   "topic": "견갑부",
+   "subtopic": "견관절 탈구"
+  },
+  {
+   "division": "정형외과",
+   "topic": "견갑부",
+   "subtopic": "상완골 나선형 골절 → 요골신경(Radial nerve) 손상 위험"
+  },
+  {
+   "division": "정형외과",
+   "topic": "팔꿈치",
+   "subtopic": null
+  },
+  {
+   "division": "정형외과",
+   "topic": "손과 손목",
+   "subtopic": null
+  },
+  {
+   "division": "정형외과",
+   "topic": "손과 손목",
+   "subtopic": "방아쇠 수지(Trigger Finger)"
+  },
+  {
+   "division": "정형외과",
+   "topic": "손과 손목",
+   "subtopic": "수근관 증후군 (Carpal Tunnel Syndrome)"
+  },
+  {
+   "division": "정형외과",
+   "topic": "손과 손목",
+   "subtopic": "주상골 골절 (Fracture of scaphoid)"
+  },
+  {
+   "division": "정형외과",
+   "topic": "손과 손목",
+   "subtopic": "Colles 골절 (Colles Fracture)"
+  },
+  {
+   "division": "정형외과",
+   "topic": "무릎",
+   "subtopic": null
+  },
+  {
+   "division": "정형외과",
+   "topic": "무릎",
+   "subtopic": "전방십자인대 손상"
+  },
+  {
+   "division": "정형외과",
+   "topic": "무릎",
+   "subtopic": "반월판 연골 손상"
+  },
+  {
+   "division": "정형외과",
+   "topic": "무릎",
+   "subtopic": "내측 측부인대 손상"
+  },
+  {
+   "division": "정형외과",
+   "topic": "무릎",
+   "subtopic": "Osgood-Schlatter 병"
+  },
+  {
+   "division": "정형외과",
+   "topic": "무릎",
+   "subtopic": "장경대 마찰 증후군 (Iliotibial Band Syndrome)"
+  },
+  {
+   "division": "정형외과",
+   "topic": "발과 발목",
+   "subtopic": null
+  },
+  {
+   "division": "정형외과",
+   "topic": "발과 발목",
+   "subtopic": "족저근막염(Plantar fasciitis)"
+  },
+  {
+   "division": "정형외과",
+   "topic": "근막통증 증후군 / 섬유근통증후군",
+   "subtopic": null
+  },
+  {
+   "division": "정형외과",
+   "topic": "섬유근통 (Fibromyalgia, FM)",
+   "subtopic": null
+  },
+  {
+   "division": "정형외과",
+   "topic": "기타",
+   "subtopic": null
+  },
+  {
+   "division": "정형외과",
+   "topic": "기타",
+   "subtopic": "골 파제트병 (Paget’s Disease of Bone)"
+  },
+  {
+   "division": "피부과",
+   "topic": "피부징후",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "물리적 피부질환",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "물리적 피부질환",
+   "subtopic": "굳은살"
+  },
+  {
+   "division": "피부과",
+   "topic": "물리적 피부질환",
+   "subtopic": "티눈"
+  },
+  {
+   "division": "피부과",
+   "topic": "물리적 피부질환",
+   "subtopic": "족저사마귀"
+  },
+  {
+   "division": "피부과",
+   "topic": "광피부학",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "광피부학",
+   "subtopic": "일광화상"
+  },
+  {
+   "division": "피부과",
+   "topic": "광피부학",
+   "subtopic": "열성 홍반 (Erythema Ab Igne)"
+  },
+  {
+   "division": "피부과",
+   "topic": "습진성 질환",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "습진성 질환",
+   "subtopic": "주부습진"
+  },
+  {
+   "division": "피부과",
+   "topic": "습진성 질환",
+   "subtopic": "기저귀 피부염"
+  },
+  {
+   "division": "피부과",
+   "topic": "습진성 질환",
+   "subtopic": "칸디다에 의한 이차 감염 의심"
+  },
+  {
+   "division": "피부과",
+   "topic": "습진성 질환",
+   "subtopic": "건성습진 (Xerotic eczema)"
+  },
+  {
+   "division": "피부과",
+   "topic": "한포진 (물집습진, Pompholyx)",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "동전모양습진 (화폐상 습진, Nummular eczema)",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "동전모양습진 (화폐상 습진, Nummular eczema)",
+   "subtopic": "아토피 피부염"
+  },
+  {
+   "division": "피부과",
+   "topic": "동전모양습진 (화폐상 습진, Nummular eczema)",
+   "subtopic": "접촉 피부염"
+  },
+  {
+   "division": "피부과",
+   "topic": "동전모양습진 (화폐상 습진, Nummular eczema)",
+   "subtopic": "지루 피부염"
+  },
+  {
+   "division": "피부과",
+   "topic": "약물발진",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "홍반 및 두드러기",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "홍반 및 두드러기",
+   "subtopic": "다형홍반 (Erythema multiforme)"
+  },
+  {
+   "division": "피부과",
+   "topic": "홍반 및 두드러기",
+   "subtopic": "결절홍반 (Erythema Nodosum)"
+  },
+  {
+   "division": "피부과",
+   "topic": "홍반 및 두드러기",
+   "subtopic": "콜린성 두드러기"
+  },
+  {
+   "division": "피부과",
+   "topic": "홍반 및 두드러기",
+   "subtopic": "맥관부종(=혈관부종)"
+  },
+  {
+   "division": "피부과",
+   "topic": "구진비늘질환",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "구진비늘질환",
+   "subtopic": "만성단순태선 (Lichen simplex)"
+  },
+  {
+   "division": "피부과",
+   "topic": "구진비늘질환",
+   "subtopic": "편평태선 (Lichen planus)"
+  },
+  {
+   "division": "피부과",
+   "topic": "구진비늘질환",
+   "subtopic": "건선 (Psoriasis)"
+  },
+  {
+   "division": "피부과",
+   "topic": "구진비늘질환",
+   "subtopic": "모공홍색잔비늘증 (Pityriasis rubra pilaris)"
+  },
+  {
+   "division": "피부과",
+   "topic": "세균 피부질환",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "세균 피부질환",
+   "subtopic": "단독 (Erysipelas)"
+  },
+  {
+   "division": "피부과",
+   "topic": "세균 피부질환",
+   "subtopic": "연조직염 (Cellulitis)"
+  },
+  {
+   "division": "피부과",
+   "topic": "세균 피부질환",
+   "subtopic": "오목각질융해증 (Pitted Keratolysis)"
+  },
+  {
+   "division": "피부과",
+   "topic": "세균 피부질환",
+   "subtopic": "홍색음선 (Erythrasma)"
+  },
+  {
+   "division": "피부과",
+   "topic": "세균 피부질환",
+   "subtopic": "간찰진 (Intertrigo)"
+  },
+  {
+   "division": "피부과",
+   "topic": "진균 피부질환",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "진균 피부질환",
+   "subtopic": "1) 머리백선 (Tinea Capitis)"
+  },
+  {
+   "division": "피부과",
+   "topic": "진균 피부질환",
+   "subtopic": "2) 몸백선 (Tinea Corporis)"
+  },
+  {
+   "division": "피부과",
+   "topic": "진균 피부질환",
+   "subtopic": "3) 샅백선 (Tinea Cruris)"
+  },
+  {
+   "division": "피부과",
+   "topic": "진균 피부질환",
+   "subtopic": "4) 손발백선 (Tinea Manus / Tinea Pedis) - 무좀"
+  },
+  {
+   "division": "피부과",
+   "topic": "진균 피부질환",
+   "subtopic": "5) 손발톱진균증 (Tinea Unguium, Onychomycosis)"
+  },
+  {
+   "division": "피부과",
+   "topic": "진균 피부질환",
+   "subtopic": "6) 수염백선(Tinea barbae)"
+  },
+  {
+   "division": "피부과",
+   "topic": "진균 피부질환",
+   "subtopic": "칸디다증 (Candidiasis)"
+  },
+  {
+   "division": "피부과",
+   "topic": "바이러스 피부질환",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "바이러스 피부질환",
+   "subtopic": "헤르페스 목구멍염 (Herpangina) - 단순포진하고 관련 없음.."
+  },
+  {
+   "division": "피부과",
+   "topic": "수두 (Varicella, Chicken pox)",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "수두 (Varicella, Chicken pox)",
+   "subtopic": "수족구병 (Hand-Foot-Mouth Disease)"
+  },
+  {
+   "division": "피부과",
+   "topic": "동물 기생충성 피부질환",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "동물 기생충성 피부질환",
+   "subtopic": "옴 (Scabies)"
+  },
+  {
+   "division": "피부과",
+   "topic": "여드름",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "여드름",
+   "subtopic": "보통여드름 (심상성여드름, Acne vulgaris)"
+  },
+  {
+   "division": "피부과",
+   "topic": "여드름",
+   "subtopic": "응괴여드름 (Acne conglobate)"
+  },
+  {
+   "division": "피부과",
+   "topic": "땀샘질환",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "땀관종 (한관종, Syringoma)",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "땀악취증 (액취증, Bromhidrosis)",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "탈모",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "탈모",
+   "subtopic": "원형탈모증 (Alopecia areata)"
+  },
+  {
+   "division": "피부과",
+   "topic": "탈모",
+   "subtopic": "안드로겐탈모증 (Androgenetic alopecia)"
+  },
+  {
+   "division": "피부과",
+   "topic": "탈모",
+   "subtopic": "휴지기탈모증 (Telogen effluvium)"
+  },
+  {
+   "division": "피부과",
+   "topic": "탈모",
+   "subtopic": "외상성 탈모 (Traumatic alopecia)"
+  },
+  {
+   "division": "피부과",
+   "topic": "기타",
+   "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "기타",
+   "subtopic": "헤르페스모양 농가진 (Impetigo herpetifomins)"
+  },
+  {
+   "division": "피부과",
+   "topic": "기타",
+   "subtopic": "주사 (Rosacea)"
+  },
+  {
+   "division": "피부과",
+   "topic": "기타",
+   "subtopic": "기미 (Melasma)"
+  },
+  {
+   "division": "피부과",
+   "topic": "기타",
+   "subtopic": "흑색극세포증 (Acanthosis Nigricans)"
+  },
+  {
+   "division": "혈액종양",
+   "topic": "빈혈",
+   "subtopic": null
+  },
+  {
+   "division": "혈액종양",
+   "topic": "철결핍 및 기타 저증식성 빈혈",
+   "subtopic": null
+  },
+  {
+   "division": "혈액종양",
+   "topic": "거대적혈모구 빈혈 ⊂ 대적혈구 빈혈",
+   "subtopic": null
+  },
+  {
+   "division": "혈액종양",
+   "topic": "재생불량 빈혈 (Aplastic anemia)",
+   "subtopic": null
+  },
+  {
+   "division": "혈액종양",
+   "topic": "적혈구 증가증 / 골수증식성 질환",
+   "subtopic": null
+  },
+  {
+   "division": "혈액종양",
+   "topic": "적혈구 증가증 / 골수증식성 질환",
+   "subtopic": "적혈구 증가증 (Polycythemia)"
+  },
+  {
+   "division": "혈액종양",
+   "topic": "적혈구 증가증 / 골수증식성 질환",
+   "subtopic": "본태성 혈소판증가증 (Essential thrombocythemia)"
+  },
+  {
+   "division": "혈액종양",
+   "topic": "형질세포질환",
+   "subtopic": null
+  },
+  {
+   "division": "혈액종양",
+   "topic": "형질세포질환",
+   "subtopic": "다발골수종(Multiple Myeloma, MM)"
+  },
+  {
+   "division": "혈액종양",
+   "topic": "혈소판 및 혈관벽 질환",
+   "subtopic": null
+  },
+  {
+   "division": "혈액종양",
+   "topic": "부종양증후군",
+   "subtopic": null
+  },
+  {
+   "division": "호흡기",
+   "topic": "총론",
+   "subtopic": null
+  },
+  {
+   "division": "호흡기",
+   "topic": "총론",
+   "subtopic": "폐기능검사"
+  },
+  {
+   "division": "호흡기",
+   "topic": "총론",
+   "subtopic": "만성 기침 주요 감별진단"
+  },
+  {
+   "division": "호흡기",
+   "topic": "천식",
+   "subtopic": null
+  },
+  {
+   "division": "호흡기",
+   "topic": "천식",
+   "subtopic": "천식치료"
+  },
+  {
+   "division": "호흡기",
+   "topic": "천식",
+   "subtopic": "1) 염증 조절제 (천식의 근본 치료)"
+  },
+  {
+   "division": "호흡기",
+   "topic": "천식",
+   "subtopic": "2) 기관지 확장제 (증상 완화)"
+  },
+  {
+   "division": "호흡기",
+   "topic": "천식",
+   "subtopic": "3) 천식 급성악화"
+  },
+  {
+   "division": "호흡기",
+   "topic": "과민성 폐렴 / 호산구 폐침윤",
+   "subtopic": null
+  },
+  {
+   "division": "호흡기",
+   "topic": "과민성 폐렴 / 호산구 폐침윤",
+   "subtopic": "과민성 폐렴 (Hypersensitivity pneumonitis)"
+  },
+  {
+   "division": "호흡기",
+   "topic": "과민성 폐렴 / 호산구 폐침윤",
+   "subtopic": "호산구 폐렴 (EP)"
+  },
+  {
+   "division": "호흡기",
+   "topic": "환경성(직업성) 폐질환",
+   "subtopic": null
+  },
+  {
+   "division": "호흡기",
+   "topic": "환경성(직업성) 폐질환",
+   "subtopic": "석면폐증 (Asbestosis)"
+  },
+  {
+   "division": "호흡기",
+   "topic": "환경성(직업성) 폐질환",
+   "subtopic": "규폐증 (Silicosis)"
+  },
+  {
+   "division": "호흡기",
+   "topic": "환경성(직업성) 폐질환",
+   "subtopic": "면분증 (Byssinosis)"
+  },
+  {
+   "division": "호흡기",
+   "topic": "폐렴",
+   "subtopic": null
+  },
+  {
+   "division": "호흡기",
+   "topic": "폐렴",
+   "subtopic": "1) 감염 경로에 따른 분류"
+  },
+  {
+   "division": "호흡기",
+   "topic": "폐렴",
+   "subtopic": "2) 원인균에 따른 분류"
+  },
+  {
+   "division": "호흡기",
+   "topic": "폐렴",
+   "subtopic": "3) 주요 폐렴의 임상적 특징"
+  },
+  {
+   "division": "호흡기",
+   "topic": "폐렴",
+   "subtopic": "4) 입원 치료 기준 - 폐렴 중증 지표 (CURB-65)"
+  },
+  {
+   "division": "호흡기",
+   "topic": "폐렴",
+   "subtopic": "5) 폐렴 치료"
+  },
+  {
+   "division": "호흡기",
+   "topic": "기관지 확장증 / 폐농양",
+   "subtopic": null
+  },
+  {
+   "division": "호흡기",
+   "topic": "기관지 확장증 / 폐농양",
+   "subtopic": "폐농양 (Lung abscess)"
+  },
+  {
+   "division": "호흡기",
+   "topic": "기관지 확장증 / 폐농양",
+   "subtopic": "기관지확장증 (Bronchiectasis)"
+  },
+  {
+   "division": "호흡기",
+   "topic": "COPD",
+   "subtopic": null
+  },
+  {
+   "division": "호흡기",
+   "topic": "흉수",
+   "subtopic": null
+  },
+  {
+   "division": "호흡기",
+   "topic": "흉수",
+   "subtopic": "Light’s criteria"
+  },
+  {
+   "division": "호흡기",
+   "topic": "흉수",
+   "subtopic": "흉관 삽입 적응증"
+  },
+  {
+   "division": "호흡기",
+   "topic": "기흉",
+   "subtopic": null
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "src_page": 49,
+ "qnum": null,
+ "stem": "오래누워있던 할아버지 체부백선 사진 있는 문제(요로감염?패혈증으로 치료받은 히스토리)",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "체부백선 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h98bb2340",
+ "stem_raw": "오래누워있던 할아버지 체부백선 사진 있는 문제(요로감염?패혈증으로 치료받은 히스토리)",
+ "stem_clean": "오래 누워 지내던 할아버지의 체부백선 사진이 제시된 문제(요로감염 또는 패혈증으로 치료받은 병력)",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam/p0049-page.webp"
+ ]
+}

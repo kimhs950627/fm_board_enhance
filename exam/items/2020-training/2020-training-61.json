@@ -1,0 +1,37 @@
+{
+ "src_page": 73,
+ "qnum": "61",
+ "stem": "70세 여자가 급성 신우신염으로 ciprofloxacin 을 정주하였으나 입원 6일째 열이 떨어지지 않고 증상이 지속되었다. 입원 시 시행한 소변배양 검사 결과 Enterococcus faecalis 가 10^5 CFU/mL 이상 배양되었다. 감수성 검사 결과는 아래와 같다. 치료는?\n\n| Antibiotics | Enterococcus faecalis |\n| | MIC ㎍/mL | S/R |\n| Ampicillin | >=16 | R |\n| Ampicillin/sulbactam | >=16 | R |\n| Ciprofloxacin | >=8 | R |\n| Gentamicin high level resistance | SYN-R | R |\n| Imipenem | <=1 | S |\n| Levofloxacin | 2 | S |\n| Linezolid | 2 | S |\n| Nitrofurantoin | <=16 | S |\n| Norfloxacin | 4 | S |\n| Penicillin | 4 | S |\n| Quinupristin/dalfopristin | 4 | R |\n| Streptomicin High Level Resistance | SYN-S | S |\n| Teicoplanin | <=0.5 | S |\n| Tetracycline | >=16 | R |\n| Trimethoprim/sulfamethoxazole | <=0.5 | S |\n| Vancomycin | 1 | S |",
+ "options": [
+  "Linezolid IV 로 변경",
+  "Imipenem IV 로 변경",
+  "Vancomycin IV 로 변경",
+  "Ciprofloxacin IV 를 지속",
+  "Ampicillin+Gentamicin IV 병합요법"
+ ],
+ "answer": "2",
+ "answer_source": "원문",
+ "explanation": "항생제 감수성 결과 : 감수성 (susceptible, S) 은 추정하는 용법으로 투여했을 때 그 세균에 의한 감염증이 치료된다는 의미, 내성(resistant, R) 은 흔히 도달하는 항생제의 농도가 세균의 증식을 억제하지 못한다는 의미\nEnterococcus faecalis : Streptococcus 계열 - 치료는 Ampicillin 이 가장 선호, 기타 daptomycin, gentamicin, linezolid, nitrofurantoin, streptomycin, tigecycline, vancomycin 가능 - Penicillin 1차, vancomycin 2차, cephalosporin 안됨\n급성 신우신염 (Acute pyelonephritis) : E. coli, 장내성 감염, 해부학적 이유로 여성 흔함\n증상 : 고열, 오한, 측복부 통증, 방광염 증상, *전신 증상이 있다 cf. 급성 방광염 (acute cystitis) 는 전신 증상\n검사 : 항생제 쓰기 전 배양 검사, 항생제 감수성 검사, KUB\n치료 : Fluoroquinolone 1st, 2차 막제로는 TMP-SMX (Bactrim), oral beta-lactam\n입원분은 Nitrofurantoin, penicillin, cephalosporin 계열\n=> 문제에선 APN 으로 cipro 사용했으나, 균은 E. faecalis 나와서 변경, 항생제 내성 결과에서 Linezolid, Imipenem, Vancomycin 모두 가능 -> imipenem 으로 변경\ncf. 소변배양검사 - 10^5 CFU/mL 넘어야 유의미함",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2020-training",
+ "id": "2020-training-61",
+ "answer_raw": "2",
+ "images": [
+  "exam/images/2020-training/p0073-1.webp"
+ ],
+ "stem_clean": "70세 여자가 급성 신우신염으로 ciprofloxacin 을 정주하였으나 입원 6일째 열이 떨어지지 않고 증상이 지속되었다. 입원 시 시행한 소변배양 검사 결과 Enterococcus faecalis 가 10^5 CFU/mL 이상 배양되었다. 감수성 검사 결과는 아래와 같다. 치료는?\n\n| Antibiotics | Enterococcus faecalis |\n| | MIC ㎍/mL | S/R |\n| Ampicillin | >=16 | R |\n| Ampicillin/sulbactam | >=16 | R |\n| Ciprofloxacin | >=8 | R |\n| Gentamicin high level resistance | SYN-R | R |\n| Imipenem | <=1 | S |\n| Levofloxacin | 2 | S |\n| Linezolid | 2 | S |\n| Nitrofurantoin | <=16 | S |\n| Norfloxacin | 4 | S |\n| Penicillin | 4 | S |\n| Quinupristin/dalfopristin | 4 | R |\n| Streptomicin High Level Resistance | SYN-S | S |\n| Teicoplanin | <=0.5 | S |\n| Tetracycline | >=16 | R |\n| Trimethoprim/sulfamethoxazole | <=0.5 | S |\n| Vancomycin | 1 | S |",
+ "options_clean": [
+  "Linezolid IV 로 변경",
+  "Imipenem IV 로 변경",
+  "Vancomycin IV 로 변경",
+  "Ciprofloxacin IV 를 지속",
+  "Ampicillin+Gentamicin IV 병합요법"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.5', '1', '16', '2', '4'] extra=[]"
+}

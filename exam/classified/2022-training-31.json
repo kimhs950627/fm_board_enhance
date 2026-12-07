@@ -1,0 +1,9 @@
+{
+ "id": "2022-training-31",
+ "division": "피부과",
+ "topic": "광피부학",
+ "subtopic": "일광화상",
+ "confidence": 0.9,
+ "reason": "햇빛 노출 후 얼굴 홍반·소양, KOH 음성 → 일광화상, 얼굴용 저등급 스테로이드 선택",
+ "reclassified": true
+}

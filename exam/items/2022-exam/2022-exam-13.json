@@ -1,0 +1,25 @@
+{
+ "src_page": 1,
+ "qnum": "13",
+ "stem": "2교시 R-type 마지막 문제인 듯? 딱 결핵증상 줌 객혈, 야간발한 체중감소 있고 공동도 있다는 착한 문제",
+ "options": [],
+ "answer": "폐결핵",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "R-type",
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-13",
+ "answer_raw": "폐결핵",
+ "stem_clean": "2교시 R-type 마지막 문제인 듯? 딱 결핵증상 줌 객혈, 야간발한 체중감소 있고 공동도 있다는 착한 문제",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['2', 'r-type'] extra=[]"
+}

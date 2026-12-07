@@ -1,0 +1,25 @@
+{
+ "src_page": 19,
+ "qnum": "127",
+ "stem": "위궤양 free air",
+ "options": [],
+ "answer": "수술",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-127",
+ "answer_raw": "수술",
+ "stem_raw": "위궤양 free air",
+ "stem_clean": "위궤양으로 인한 유리 공기(free air)",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

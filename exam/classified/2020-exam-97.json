@@ -1,0 +1,9 @@
+{
+ "id": "2020-exam-97",
+ "division": "피부과",
+ "topic": "진균 피부질환",
+ "subtopic": "수염백선(Tinea barbae)",
+ "confidence": 0.85,
+ "reason": "면도 후 털 빠짐, 농포성 병변 - 수발백선/모창 의심, 항진균 도포",
+ "reclassified": true
+}

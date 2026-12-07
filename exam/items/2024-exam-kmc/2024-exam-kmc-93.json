@@ -1,0 +1,46 @@
+{
+ "src_page": 94,
+ "qnum": "93",
+ "stem": "48세 남자 환자가 수 일 전부터 열감, 통증, 부종을 동반한 다리의 병변으로 내원하였다. 사진은 다음과 같다. 발톱무좀에 잘걸린다고한다. 진단명을 고르시오.",
+ "options": [
+  "cellulitis",
+  "erysipelas",
+  "erysipeloid",
+  "acute gout",
+  "erythema nodosum"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n수일전부터 다리의 홍반 열감 통증 부종등을 보여줍니다\n사진은 홍반이 뚜렷한데 경계가 명확하지 않네요\n피부 및 피하조직의 세균감염인 Cellulitis 연조직염이 답으로 생각되어집니다\n주 원인균은 Streptococcus, Staphylococcus\n경증은 PO Cephalexin (현실에선 광범위 아목시...)\n\n4] 오답선지 해설 By KMC :\n2) erysipelas : 단독, 경계가 매우 명확한 홍반을 줍니다. Group A 감염\n3) erysipeloid : 유사단독..돼지등이 매개체입니다\n4) acute gout : MTP를 꼈겠죠? 관절이 붓습니다.\n5) erythema nodosum : 하지전면에 압통결절이 보입니다. 배쳇이나 TB 기왕력을 줄거같네요\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n- 이거 셀룰라이트였죠?\n\n6] 참고개념 : -",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "다리 피부에 붉은 반점과 부종이 있는 사진"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "문제해설",
+ "slug": "2024-exam-kmc",
+ "id": "2024-exam-kmc-93",
+ "answer_raw": "1",
+ "images": [
+  "exam/images/2024-exam-kmc/p0094-1.webp"
+ ],
+ "stem_raw": "48세 남자 환자가 수 일 전부터 열감, 통증, 부종을 동반한 다리의 병변으로 내원하였다. 사진은 다음과 같다. 발톱무좀에 잘걸린다고한다. 진단명을 고르시오.",
+ "stem_clean": "48세 남자 환자가 수일 전부터 열감, 통증, 부종을 동반한 다리의 병변으로 내원하였다. 사진은 다음과 같다. 발톱무좀에 잘 걸린다고 한다. 진단명을 고르시오.",
+ "options_raw": [
+  "cellulitis",
+  "erysipelas",
+  "erysipeloid",
+  "acute gout",
+  "erythema nodosum"
+ ],
+ "options_clean": [
+  "cellulitis",
+  "erysipelas",
+  "erysipeloid",
+  "acute gout",
+  "erythema nodosum"
+ ],
+ "rewrite": "ok"
+}

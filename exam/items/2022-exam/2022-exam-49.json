@@ -1,0 +1,34 @@
+{
+ "src_page": 12,
+ "qnum": "49",
+ "stem": "신장요로쪽 문제 같은데 보기 기억나는게 vaculitis, 무슨 nephritis, -ritis, 이런 식으로 있었고 보기중에 암도 있었던 문제",
+ "options": [
+  "vaculitis",
+  "무슨 nephritis",
+  "-ritis",
+  "암"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "vague_stem",
+  "partial_options"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-49",
+ "stem_clean": "신장요로쪽 문제 같은데 보기 기억나는게 vaculitis, 무슨 nephritis, -ritis, 이런 식으로 있었고 보기중에 암도 있었던 문제",
+ "options_clean": [
+  "vaculitis",
+  "무슨 nephritis",
+  "-ritis",
+  "암"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['nephritis', 'ritis', 'vaculitis'] extra=[]"
+}

@@ -1,0 +1,41 @@
+{
+ "src_page": 43,
+ "qnum": "36",
+ "stem": "53세 여자가 6개월 전부터 입이 바짝 마르고 목이 타는 듯한 증상으로 왔다. 가슴이 심하게 두근거리고 숨이 막힐 것 같으면서, 통제력을 잃을 것 같은 두려움이 예기치 못한 상태에서 발생하여 수분간 지속되었다. 다른 병력은 없고 복용하는 약물도 없다. 치료제는?",
+ "options": [
+  "buspirone",
+  "duloxetine",
+  "paroxetine",
+  "propranolol",
+  "escitalopram"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "[정신건강의학과]\n공황장애 panic disorder\n- 이유 없이 갑자기 불안 극도로 심해짐 - 숨이 막히고, 심장 두근대고, 죽을것 같은 공포\n- tx. : SSRI (TOC, sertraline**), 무대공포 beta-blocker (propranolol)\n기타 - venlafaxine, TCA, MAOi, BZD (급성 발작, 예기 불안)\n- 광장공포증 - 공공장소에 혼자 있기 두려움 (지하철, 시장, 교회) - 공황발작 있을 때 빨리 탈출 어려움\n=> 공황장애, 문제 SSRI 2개, 입마름 있어 paroxetine 말고 escitalopram\ncf. paroxetine : 졸림, 어지러움, 불면, 진전, 신경과민, 두통, 오심, 입마름, 변비, 설사, 사정장애, 발한, 두통, 무력증\ncf. escitalopram : 다른 SSRI (Vuoxetine, paroxetine)에 비하면 약물상호작용이 적고 약물순응도가 우수한 편",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2022-training",
+ "id": "2022-training-36",
+ "answer_raw": "5",
+ "stem_raw": "53세 여자가 6개월 전부터 입이 바짝 마르고 목이 타는 듯한 증상으로 왔다. 가슴이 심하게 두근거리고 숨이 막힐 것 같으면서, 통제력을 잃을 것 같은 두려움이 예기치 못한 상태에서 발생하여 수분간 지속되었다. 다른 병력은 없고 복용하는 약물도 없다. 치료제는?",
+ "stem_clean": "53세 여자가 6개월 전부터 입이 바짝 마르고 목이 타는 듯한 증상으로 왔다. 가슴이 심하게 두근거리고 숨이 막힐 것 같으면서, 통제력을 잃을 것 같은 두려움이 예기치 못한 상태에서 발생하여 수분간 지속되었다. 다른 병력은 없고 복용하는 약물도 없다. 치료제는?",
+ "options_raw": [
+  "buspirone",
+  "duloxetine",
+  "paroxetine",
+  "propranolol",
+  "escitalopram"
+ ],
+ "options_clean": [
+  "buspirone",
+  "duloxetine",
+  "paroxetine",
+  "propranolol",
+  "escitalopram"
+ ],
+ "rewrite": "ok"
+}

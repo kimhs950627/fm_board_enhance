@@ -1,0 +1,25 @@
+{
+ "src_page": 50,
+ "qnum": null,
+ "stem": "류마티스 증상 주고 적절한 치료는?",
+ "options": [],
+ "answer": "MTX",
+ "answer_source": "원문",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-hc92ea8d2",
+ "answer_raw": "MTX",
+ "stem_raw": "류마티스 증상 주고 적절한 치료는?",
+ "stem_clean": "류마티스 증상이 있을 때 적절한 치료는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

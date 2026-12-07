@@ -1,0 +1,31 @@
+{
+ "src_page": 44,
+ "qnum": "7",
+ "stem": "BMI 31 당뇨 환자 eGFR이 40대여서 TZD, repaglinide 중에 고민하다가 repaglinide 골랐네요 ㅠㅠ",
+ "options": [
+  "TZD",
+  "repaglinide"
+ ],
+ "answer": "repaglinide",
+ "answer_source": "복원",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete",
+  "복원"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-7",
+ "stem_clean": "BMI 31 당뇨 환자 eGFR이 40대여서 TZD, repaglinide 중에 고민하다가 repaglinide 골랐네요 ㅠㅠ",
+ "options_clean": [
+  "TZD",
+  "repaglinide"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['tzd'] extra=[]",
+ "answer_raw": "repaglinide"
+}

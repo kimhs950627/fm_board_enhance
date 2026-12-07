@@ -1,0 +1,37 @@
+{
+ "src_page": 129,
+ "qnum": "105",
+ "stem": "37세 남자가 비만 상담을 위해 왔다. 만성콩팥병, 당뇨병, 고혈압, 이상지질혈증으로 치료 중이다. 키 163 cm, 몸무게 98 kg, 혈압 136/86 mmHg 였다. 조치는?\nHb 10.5 g/dL, glucose 150 mg/dL, HbA1c 7.2%, eGFR 29 mL/min/1.73m2\nvitamin D 12 ng/mL (참고치 > 30 ng/mL)",
+ "options": [
+  "orlistat 투여",
+  "pioglitazone 투여",
+  "SGLT2 inhibitor 투여",
+  "GLP-1 receptor agonist 투여",
+  "laparoscopic adjustable gastric banding"
+ ],
+ "answer": "5",
+ "answer_source": "가답안(2023/01/29 변경)",
+ "explanation": "[가정의학과 / 외과] => 문제 BMI : 36.89, 수술 적응증에 해당되나, 수술이 먼저인지 약물치료 먼저인지는 환자 의사를 물어봐야 함...\n고도비만수술의 적응증 : 높은 BMI (BMI >35 & 비만 합병증), 식이치료 실패, 술/마약 중독자x\n고도비만수술 : (1) 식이제한술식 - 복강경 조절형 위밴드 삽입술 (LAGB, Laparoscopic adjustable gastric banding)\n실리콘 재질의 껍질 모양 밴드를 위상부에 삽입; 체중감량 효과 50-60%\n(2) 흡수제한술식 - 담도췌장우회술 (biliopancreatic diversion, BPD)\n위를 200~500mL 만 남기고 위아전절제술 subtotal gastrectomy 시행\n(3) 혼합형 술식 - 루엔와이 위우회술 (Roux-en-Y gastric bypass, RYGB)\nOrlistat : 지방을 변으로 배출시킴\nSaxenda (GLP-1 receptor agonist) : 일반적 식욕억제제 효과 없는 경우, 당뇨 예방 효과, 내장지방 주로 감소\n=> [2023/01/29 추가] GLP-1 은 eGFR 낮아서 사용하지 못합니다. / orlistat 은 지용성 비타민 흡수 감소시킵니다 (멀티비타민 같이 복용하도록 권고) / vit.D 수치까지 준결로 봐서는 수술을 의뢰한 것 같습니다 // 수술이 1차 치료로 하기에는 무리가 있습니다\n=> 저는 수술로 기도록 하겠습니다 (vit.D 준거 보면 의도가 보이네요). 작자 생각해보시고 결정하시길...",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-105",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2021-training/p0129-1.webp"
+ ],
+ "stem_clean": "37세 남자가 비만 상담을 위해 왔다. 만성콩팥병, 당뇨병, 고혈압, 이상지질혈증으로 치료 중이다. 키 163 cm, 몸무게 98 kg, 혈압 136/86 mmHg 였다. 조치는?\nHb 10.5 g/dL, glucose 150 mg/dL, HbA1c 7.2%, eGFR 29 mL/min/1.73m2\nvitamin D 12 ng/mL (참고치 > 30 ng/mL)",
+ "options_clean": [
+  "orlistat 투여",
+  "pioglitazone 투여",
+  "SGLT2 inhibitor 투여",
+  "GLP-1 receptor agonist 투여",
+  "laparoscopic adjustable gastric banding"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['1.73', '10.5', '12', '150', '2'] extra=[]"
+}

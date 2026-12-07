@@ -1,0 +1,33 @@
+{
+ "src_page": 49,
+ "qnum": null,
+ "stem": "copd 치료문제",
+ "options": [
+  "salbutamol",
+  "tiotropium"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-h2319b366",
+ "stem_raw": "copd 치료문제",
+ "stem_clean": "COPD 치료 문제",
+ "options_raw": [
+  "salbutamol",
+  "tiotropium"
+ ],
+ "options_clean": [
+  "salbutamol",
+  "tiotropium"
+ ],
+ "rewrite": "ok"
+}

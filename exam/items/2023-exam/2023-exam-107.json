@@ -1,0 +1,30 @@
+{
+ "src_page": 47,
+ "qnum": "107",
+ "stem": "SAH 사진 주고 진단은? 거미막출혈",
+ "options": [],
+ "answer": "거미막출혈",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "SAH 사진"
+ ],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-107",
+ "answer_raw": "거미막출혈",
+ "stem_raw": "SAH 사진 주고 진단은? 거미막출혈",
+ "stem_clean": "SAH 사진을 제시하였다. 진단은 무엇인가?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam-sol/p0087-page.webp"
+ ]
+}

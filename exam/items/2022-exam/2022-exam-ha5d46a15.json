@@ -1,0 +1,33 @@
+{
+ "src_page": 27,
+ "qnum": null,
+ "stem": "소아 여아 고열, 입에서 악취 구토 입안 수포? 등 진단명?",
+ "options": [
+  "헤르페스 구내염",
+  "아프타성 구내염"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-ha5d46a15",
+ "stem_raw": "소아 여아 고열, 입에서 악취 구토 입안 수포? 등 진단명?",
+ "stem_clean": "소아 여아가 고열, 입에서 악취, 구토, 입안 수포 등을 보일 때 진단명은?",
+ "options_raw": [
+  "헤르페스 구내염",
+  "아프타성 구내염"
+ ],
+ "options_clean": [
+  "헤르페스 구내염",
+  "아프타성 구내염"
+ ],
+ "rewrite": "ok"
+}

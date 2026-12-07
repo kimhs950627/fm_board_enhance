@@ -1,0 +1,39 @@
+{
+ "src_page": 61,
+ "qnum": "130",
+ "stem": "23세 남자, 고열, 두통 동반되어 있음. 피부 발진 있음. (사진 상징 앞, 뒤로 발진 있는 모습)",
+ "options": [
+  "HSP",
+  "수막구균 뇌수막염"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "등과 허리 부위에 붉은 반점과 발진이 흩어져 있는 피부 사진"
+ ],
+ "flags": [
+  "options_incomplete",
+  "split"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-130",
+ "images": [
+  "exam/images/2022-exam/p0061-1.webp"
+ ],
+ "stem_raw": "23세 남자, 고열, 두통 동반되어 있음. 피부 발진 있음. (사진 상징 앞, 뒤로 발진 있는 모습)",
+ "stem_clean": "23세 남자로 고열과 두통이 동반되어 있다. 피부 발진이 있다. (사진: 앞, 뒤로 발진이 있는 모습)",
+ "options_raw": [
+  "HSP",
+  "수막구균 뇌수막염"
+ ],
+ "options_clean": [
+  "HSP",
+  "수막구균 뇌수막염"
+ ],
+ "rewrite": "ok"
+}

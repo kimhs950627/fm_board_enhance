@@ -1,0 +1,25 @@
+{
+ "src_page": 47,
+ "qnum": "133",
+ "stem": "새벽 저혈당 : 저녁 인슐린 감량",
+ "options": [],
+ "answer": "저녁 인슐린 감량",
+ "answer_source": "회상",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [
+  "options_incomplete"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2023-exam",
+ "id": "2023-exam-133",
+ "answer_raw": "저녁 인슐린 감량",
+ "stem_raw": "새벽 저혈당 : 저녁 인슐린 감량",
+ "stem_clean": "새벽 저혈당: 저녁 인슐린 감량",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

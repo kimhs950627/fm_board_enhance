@@ -1,0 +1,46 @@
+{
+ "src_page": 138,
+ "qnum": "112",
+ "stem": "75세 여자가 양 무릎이 아프다며 왔다. 무릎 통증은 3년 전부터 시작되었으며 최근에 심해졌다. 활동하면 쑤시고 아프다가 좀 쉬면 좋아진다. 발열이나 체중변화는 없다. 3년 전 위궤양출혈로 치료받은 적이 있다. 혈압 136/80 mmHg, 맥박수 분당 92회, 호흡수 분당 18회, 체온 36.7도 이다. 안쪽 무릎이 조금 부어있고, 압통이 있다. 무릎 X-선 <사진> 이다. 치료제는?",
+ "options": [
+  "acetaminophen",
+  "naproxen",
+  "naproxen + esomeprazole",
+  "celecoxib",
+  "celecoxib + esomeprazole"
+ ],
+ "answer": "5",
+ "answer_source": "해설",
+ "explanation": "[정형외과, 류마티스내과]\n골관절염 (Osteoarthritis) : 가장 흔한 관절염 - 활동에 의해 악화, 조조강직 30분 미만, 힘이 가해지는 부위와 관절\n** 영상소견 : joint narrowing, osteophytes, sclerosis, cyst\n치료 : 비약물적 치료 (체중 감소, 부하 운동 회피), 약물 치료 (acetaminophen, NSAIDs, Intraarticular injection (steroid))\nNSAIDs 속쓰림 빈번... 대안은 선택적 COX-2 억제제\n=> 문제에서는 기존 위궤양 출혈 이력 고려하여 esomeprazole 추가 가능\n답. 4) celecoxib => 5) celecoxib + esomeprazole [2023/01/27 답 변경]\n*2020년 97번 유사",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "양쪽 무릎의 전후면 X-선 사진"
+ ],
+ "flags": [],
+ "year": 2021,
+ "kind": "인트레이닝",
+ "part": "문제",
+ "slug": "2021-training",
+ "id": "2021-training-112",
+ "answer_raw": "5",
+ "images": [
+  "exam/images/2021-training/p0138-page.webp"
+ ],
+ "stem_raw": "75세 여자가 양 무릎이 아프다며 왔다. 무릎 통증은 3년 전부터 시작되었으며 최근에 심해졌다. 활동하면 쑤시고 아프다가 좀 쉬면 좋아진다. 발열이나 체중변화는 없다. 3년 전 위궤양출혈로 치료받은 적이 있다. 혈압 136/80 mmHg, 맥박수 분당 92회, 호흡수 분당 18회, 체온 36.7도 이다. 안쪽 무릎이 조금 부어있고, 압통이 있다. 무릎 X-선 <사진> 이다. 치료제는?",
+ "stem_clean": "75세 여자가 양 무릎 통증을 주소로 내원하였다. 무릎 통증은 3년 전부터 시작되었으며 최근에 심해졌다. 활동하면 쑤시고 아프다가 좀 쉬면 좋아진다. 발열이나 체중 변화는 없다. 3년 전 위궤양 출혈로 치료받은 적이 있다. 혈압 136/80 mmHg, 맥박수 분당 92회, 호흡수 분당 18회, 체온 36.7도이다. 안쪽 무릎이 조금 부어 있고 압통이 있다. 무릎 X-선은 <사진>과 같다. 치료제는?",
+ "options_raw": [
+  "acetaminophen",
+  "naproxen",
+  "naproxen + esomeprazole",
+  "celecoxib",
+  "celecoxib + esomeprazole"
+ ],
+ "options_clean": [
+  "acetaminophen",
+  "naproxen",
+  "naproxen + esomeprazole",
+  "celecoxib",
+  "celecoxib + esomeprazole"
+ ],
+ "rewrite": "ok"
+}

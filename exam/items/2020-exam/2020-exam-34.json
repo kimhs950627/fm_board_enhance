@@ -1,0 +1,45 @@
+{
+ "src_page": 3,
+ "qnum": "34",
+ "stem": "53세 남자가 피로와 황달로 내원하였다. 복수는 없었고, 간비대, 비장비대 모두 없었다. 혈액검사와 초음파사진은 다음과 같다. 치료는? Hb 10.8 Hct 32.5% Plt. 80,000 albumin 3.5 AST/ALT 70/30 T.bil/direct bil 2.8/1.5 HBsAg(+), anti-HBs(-), HBeAg(+), anti-HBe(-) HBV 4,000 IU/ml",
+ "options": [
+  "스테로이드 투여",
+  "항바이러스제 투여",
+  "간기능개선제 투여",
+  "치료 및 추적관찰 필요없음",
+  "12개월뒤 복부초음파 및 혈액검사"
+ ],
+ "answer": null,
+ "answer_source": "없음",
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [
+  "초음파사진"
+ ],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-34",
+ "images": [
+  "exam/images/2020-exam/p0003-1.webp"
+ ],
+ "stem_raw": "53세 남자가 피로와 황달로 내원하였다. 복수는 없었고, 간비대, 비장비대 모두 없었다. 혈액검사와 초음파사진은 다음과 같다. 치료는? Hb 10.8 Hct 32.5% Plt. 80,000 albumin 3.5 AST/ALT 70/30 T.bil/direct bil 2.8/1.5 HBsAg(+), anti-HBs(-), HBeAg(+), anti-HBe(-) HBV 4,000 IU/ml",
+ "stem_clean": "53세 남자가 피로와 황달로 내원하였다. 복수는 없었고, 간비대와 비장비대도 없었다. 혈액검사와 초음파 사진은 다음과 같다. 치료는? Hb 10.8, Hct 32.5%, Plt 80,000, albumin 3.5, AST/ALT 70/30, T.bil/direct bil 2.8/1.5, HBsAg(+), anti-HBs(-), HBeAg(+), anti-HBe(-), HBV 4,000 IU/ml",
+ "options_raw": [
+  "스테로이드 투여",
+  "항바이러스제 투여",
+  "간기능개선제 투여",
+  "치료 및 추적관찰 필요없음",
+  "12개월뒤 복부초음파 및 혈액검사"
+ ],
+ "options_clean": [
+  "스테로이드 투여",
+  "항바이러스제 투여",
+  "간기능개선제 투여",
+  "치료 및 추적관찰 필요 없음",
+  "12개월 뒤 복부초음파 및 혈액검사"
+ ],
+ "rewrite": "ok"
+}

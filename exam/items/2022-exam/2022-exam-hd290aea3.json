@@ -1,0 +1,34 @@
+{
+ "src_page": 35,
+ "qnum": null,
+ "stem": "할아버지 2개월동안 2키로 감소 bmi 21 골관절염으로 치료중 자리에서 일어나 3미터 이동 후 제자리에 앉을때 24초걸림, 단어 3개 기억하게 하고 10분 뒤에 물어봤을 때 1개 대답 못함",
+ "options": [
+  "청력검사",
+  "우울척도검사",
+  "영양평가",
+  "간이정신상태검사",
+  "기저질환치료 및 물리치료"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": "표 3. 신속 선별 검사(rapid screening test)와 주요 병주에 대한 평가와 관리 - 이동성: \"Timed Get Up and Go\"검사: 20초 이내에 수행하지 못할 경우 기존의 근골격계 혹은 신경성 질환을 치료 물리 치료 의뢰",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2022-exam",
+ "id": "2022-exam-hd290aea3",
+ "answer_raw": "5",
+ "stem_clean": "할아버지 2개월동안 2키로 감소 bmi 21 골관절염으로 치료중 자리에서 일어나 3미터 이동 후 제자리에 앉을때 24초걸림, 단어 3개 기억하게 하고 10분 뒤에 물어봤을 때 1개 대답 못함",
+ "options_clean": [
+  "청력검사",
+  "우울척도검사",
+  "영양평가",
+  "간이정신상태검사",
+  "기저질환치료 및 물리치료"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['bmi'] extra=[]"
+}

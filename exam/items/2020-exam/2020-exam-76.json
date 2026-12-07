@@ -1,0 +1,33 @@
+{
+ "src_page": 15,
+ "qnum": "76",
+ "stem": "40대남 1일전부터 흉통. 수일 전 가벼운 기침 통증은 앞쪽 오른쪽에 있다. 똑바로 누웠을 때 악화, 앉으면 완화. Cxr - Rt CPA Bluntting?",
+ "options": [
+  "Ntg",
+  "Thrombolysis",
+  "Thoracentesis",
+  "Closed Thorcostomy",
+  "Pci"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-76",
+ "stem_clean": "40대남 1일전부터 흉통. 수일 전 가벼운 기침 통증은 앞쪽 오른쪽에 있다. 똑바로 누웠을 때 악화, 앉으면 완화. Cxr - Rt CPA Bluntting?",
+ "options_clean": [
+  "Ntg",
+  "Thrombolysis",
+  "Thoracentesis",
+  "Closed Thorcostomy",
+  "Pci"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['bluntting', 'cxr', 'thorcostomy'] extra=['thoracostomy']"
+}

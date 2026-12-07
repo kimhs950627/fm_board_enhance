@@ -1,0 +1,40 @@
+{
+ "src_page": 7,
+ "qnum": "99",
+ "stem": "66세 남환, 얼굴과 두피의 가려움증 주소로 내원. 이마, 코, 눈썹주위의 구진성 발진과 가려움증, 기름진 인설 동반함, 두피에도 심한 비듬과 가려움 동반. 국소도포제는?",
+ "options": [
+  "tretinoin",
+  "acyclovir",
+  "?",
+  "ketoconazole",
+  "betamethasone"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": null,
+ "explanation_source": "없음",
+ "images_hint": [],
+ "flags": [],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "문제",
+ "slug": "2020-exam",
+ "id": "2020-exam-99",
+ "stem_raw": "66세 남환, 얼굴과 두피의 가려움증 주소로 내원. 이마, 코, 눈썹주위의 구진성 발진과 가려움증, 기름진 인설 동반함, 두피에도 심한 비듬과 가려움 동반. 국소도포제는?",
+ "stem_clean": "66세 남환이 얼굴과 두피의 가려움증을 주소로 내원하였다. 이마, 코, 눈썹 주위의 구진성 발진과 가려움증, 기름진 인설이 동반되었고, 두피에도 심한 비듬과 가려움이 동반되었다. 국소 도포제는?",
+ "options_raw": [
+  "tretinoin",
+  "acyclovir",
+  "?",
+  "ketoconazole",
+  "betamethasone"
+ ],
+ "options_clean": [
+  "tretinoin",
+  "acyclovir",
+  "?",
+  "ketoconazole",
+  "betamethasone"
+ ],
+ "rewrite": "ok"
+}
