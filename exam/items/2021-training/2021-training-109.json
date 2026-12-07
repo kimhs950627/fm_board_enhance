@@ -23,7 +23,6 @@
  "slug": "2021-training",
  "id": "2021-training-109",
  "answer_raw": "5",
- "images": [],
  "stem_raw": "75세 남자가 수개월 전부터 점차 악화되는 등 통증으로 왔다. 약물치료에도 호전이 전혀 없어 시행한 척추 자기공명영상 <사진> 이다. 진단은?",
  "stem_clean": "75세 남자가 수개월 전부터 점차 악화되는 등 통증으로 왔다. 약물치료에도 호전이 전혀 없어 시행한 척추 자기공명영상 <사진>이다. 진단은?",
  "options_raw": [
@@ -41,5 +40,7 @@
   "malignant spinal metastasis"
  ],
  "rewrite": "ok",
- "image_note": "그림(원문 참조): 경추 MRI 사진"
+ "images": [
+  "exam/images/2021-training/p0135-fig1.webp"
+ ]
 }

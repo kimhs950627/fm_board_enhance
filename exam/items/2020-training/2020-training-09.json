@@ -25,7 +25,6 @@
  "slug": "2020-training",
  "id": "2020-training-09",
  "answer_raw": "2",
- "images": [],
  "stem_clean": "12세 여아가 다리에 붉은색의 다양한 크기의 붉은색 발진이 생겨서 왔다. 복통과 설사가 있으며, 발목 통증도 호소하였다. 최근에 감기약을 복용하였다. 혈액검사 결과는 다음과 같다. 진단은?\nWBC 10,000/mm3, Hb 12 g/dL, platelet 200,000mm3, ESR 30 mm/hr\nCRP 4 mg/L, BUN/Cr 20.8/1.5 mg/dL, IgA 405 mg/dL",
  "options_clean": [
   "Dermatomyositis",
@@ -36,5 +35,7 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['1.5', '10000', '20.8', '200000', '3'] extra=[]",
- "image_note": "그림(원문 참조): 다리와 팔에 붉은 반점이 퍼진 피부 사진"
+ "images": [
+  "exam/images/2020-training/p0010-fig1.webp"
+ ]
 }

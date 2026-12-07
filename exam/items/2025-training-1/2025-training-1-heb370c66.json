@@ -25,7 +25,6 @@
  "part": "문제",
  "slug": "2025-training-1",
  "id": "2025-training-1-heb370c66",
- "images": [],
  "stem_raw": "34세 여자가 손가락 관절 통증과 부종으로 왔다. 3개월 전부터 양손 모든 손가락 근위지골간관절에 통증이 생겼으며, 아침에 일어나면 뻣뻣한 느낌이 1시간 이상 지속된다. 혈압 120/70 mmHg, 맥박 72회/분, 호흡 16회/분, 체온 36.4°C이다. 오른손 <사진>이다. 혈액검사 결과는 아래와 같다. 질병 활성도의 평가지표는? Hb 11.1 g/dL, WBC 6,800/mm³, platelet 456,000/mm³, BUN/Cr 18.0/0.88 mg/dL, uric acid 5.6 mg/dL, ESR 72 mm/hr (참고치, 0-20), hs-CRP 1.41 mg/L (참고치, <0.5), rheumatoid factor 125 IU/mL (참고치, 0-14), Anti-CCP Ab 158 IU/mL (참고치, 0-7), ANA: negative, C3 135 mg/dL (참고치, 80-162), C4 32.5 mg/dL (참고치, 14-47)",
  "stem_clean": "34세 여자가 손가락 관절 통증과 부종으로 왔다. 3개월 전부터 양손 모든 손가락 근위지골간관절에 통증이 생겼으며, 아침에 일어나면 뻣뻣한 느낌이 1시간 이상 지속된다. 혈압 120/70 mmHg, 맥박 72회/분, 호흡 16회/분, 체온 36.4°C이다. 오른손 <사진>이다. 혈액검사 결과는 아래와 같다. 질병 활성도의 평가지표는? Hb 11.1 g/dL, WBC 6,800/mm³, platelet 456,000/mm³, BUN/Cr 18.0/0.88 mg/dL, uric acid 5.6 mg/dL, ESR 72 mm/hr (참고치, 0-20), hs-CRP 1.41 mg/L (참고치, <0.5), rheumatoid factor 125 IU/mL (참고치, 0-14), Anti-CCP Ab 158 IU/mL (참고치, 0-7), ANA: negative, C3 135 mg/dL (참고치, 80-162), C4 32.5 mg/dL (참고치, 14-47)",
  "options_raw": [
@@ -43,5 +42,5 @@
   "rheumatoid factor"
  ],
  "rewrite": "ok",
- "image_note": "그림(원문 참조): 손가락 관절이 붓고 붉은 오른손; 손등과 손가락에 붉은 발진이 있는 오른손 사진"
+ "image_note": "그림(원문 참조)"
 }

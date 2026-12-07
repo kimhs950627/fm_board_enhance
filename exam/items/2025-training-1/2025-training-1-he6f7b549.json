@@ -22,7 +22,6 @@
  "part": "문제",
  "slug": "2025-training-1",
  "id": "2025-training-1-he6f7b549",
- "images": [],
  "stem_raw": "66세 여자가 alendronate를 복용한 후 근육통과 열을 일시적으로 호소하였다. 혈압 120/80 mmHg, 맥박 64회/분, 호흡 14회/분, 체온은 36.8°C이다. 심전도 <사진>이다. 진단은?",
  "stem_clean": "66세 여자가 alendronate를 복용한 후 근육통과 열을 일시적으로 호소하였다. 혈압 120/80 mmHg, 맥박 64회/분, 호흡 14회/분, 체온은 36.8°C이다. 심전도는 <사진>과 같다. 진단은?",
  "options_raw": [
@@ -40,5 +39,5 @@
   "ventricular premature contractions"
  ],
  "rewrite": "ok",
- "image_note": "그림(원문 참조): 12유도 심전도 기록지"
+ "image_note": "그림(원문 참조)"
 }

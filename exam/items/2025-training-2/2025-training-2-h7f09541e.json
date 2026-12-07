@@ -19,11 +19,12 @@
  "part": "문제",
  "slug": "2025-training-2",
  "id": "2025-training-2-h7f09541e",
- "images": [],
  "stem_raw": "fT4 1.14 ng/dL (참고치, 0.8-1.7)",
  "stem_clean": "fT4 1.14 ng/dL (참고치, 0.8-1.7)",
  "options_raw": [],
  "options_clean": [],
  "rewrite": "ok",
- "image_note": "그림(원문 참조): 말초혈액 도말 사진, 다수의 적혈구와 소수의 거대혈소판 및 백혈구가 관찰됨"
+ "images": [
+  "exam/images/2025-training-2/p0015-fig1.webp"
+ ]
 }

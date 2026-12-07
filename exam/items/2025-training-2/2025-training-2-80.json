@@ -20,11 +20,12 @@
  "part": "문제",
  "slug": "2025-training-2",
  "id": "2025-training-2-80",
- "images": [],
  "stem_raw": "49세 남자가 2개월 전부터 소화불량이 있다. 직시 직후 설사를 하며, 식사량에 응식이 거의 줄어드는 느낌에 식사량이 1/3로 줄었다. 30갑-년 흡연자이며, 매일 소주 2병씩 마신다. 혈압 126/72 mmHg, 맥박 94회/분, 호흡 14회/분, 체온 36.5°C이다. 혈액검사 결과는 다음과 같다. 복부 초음파 <사진 1>과 식도위내시경 <사진 2>이다. 치료는? AST/ALT/GPT 42/30/380 U/L, total/direct bilirubin 0.44/0.13 mg/dL, total protein/albumin 8.1/4.6 g/dL, T-C/TG/HDL-C/LDL-C 155/232/66/55 mg/dL",
  "stem_clean": "49세 남자가 2개월 전부터 소화불량이 있다. 식사 직후 설사를 하며, 식사량이 1/3로 줄어들 정도로 식후 팽만감이 있다. 30갑-년 흡연자이며, 매일 소주 2병씩 마신다. 혈압 126/72 mmHg, 맥박 94회/분, 호흡 14회/분, 체온 36.5°C이다. 혈액검사 결과는 다음과 같다. 복부 초음파 <사진 1>과 식도위내시경 <사진 2>이다. 치료는? AST/ALT/GPT 42/30/380 U/L, total/direct bilirubin 0.44/0.13 mg/dL, total protein/albumin 8.1/4.6 g/dL, T-C/TG/HDL-C/LDL-C 155/232/66/55 mg/dL",
  "options_raw": [],
  "options_clean": [],
  "rewrite": "ok",
- "image_note": "그림(원문 참조): 복부 초음파 영상"
+ "images": [
+  "exam/images/2025-training-2/p0130-fig1.webp"
+ ]
 }

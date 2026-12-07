@@ -23,7 +23,6 @@
  "part": "문제",
  "slug": "2025-training-2",
  "id": "2025-training-2-60",
- "images": [],
  "stem_clean": "80세 남자가 1주일 전부터 시작된 간헐적인 발열과 오한으로 왔다. 1년 전 건강검진 수술 후 거의 정해에 누워 지내고 있으며, 의식소통은 가능하지만 정확한 발열 시점이나 복통 여부는 가늠하기 어렵다. 평소 기저치를 사용해 왔는데, 당뇨병과 고혈압으로 약물 치료 중이며, 3년 전 폐렴으로 좌측 폐엽절제술, 3년 전 방광암으로 오른쪽 요관절제술을 받았고, 경막하출혈 및 기흉의 과거력이 있다. 혈압 90/55 mmHg, 맥박 90회/분, 호흡 18회/분, 체온 38.2℃이다. 검사결과는 다음과 같다. 복부 컴퓨터단층촬영 <사진>이다. 치료는?\n\n혈액: Hb 10.2 g/dL, WBC 39,930/mm³ (Neut 93.9%), platelet 582,000/mm³, FBS 300 mg/dL, HbA1c 11.2%, BUN/Cr 24.8/1.0 mg/dL, AST/ALT 32/16 U/L, total/direct bilirubin 0.2/0.1 mg/dL, amylase 58 U/L, lactate 31.5 mg/dL (참고치, 4.5-19.8), CRP 270.3 mg/L (참고치, <10), procalcitonin 0.77 ng/mL (참고치, 0-0.1)\n소변: SG 1.067, protein (2+), nitrate (+), RBC many/HPF, WBC many/HPF",
  "options_clean": [
   "amoxicillin clavulanate",
@@ -33,5 +32,7 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['0', '0.1', '0.2', '0.77', '1.0'] extra=[]",
- "image_note": "그림(원문 참조): 복부 CT 영상"
+ "images": [
+  "exam/images/2025-training-2/p0099-fig1.webp"
+ ]
 }

@@ -24,7 +24,6 @@
  "part": "문제",
  "slug": "2025-training-1",
  "id": "2025-training-1-h0a7ca372",
- "images": [],
  "stem_clean": "46세 남자가 집에서 혈압은 괜찮은데 병원에 오면 혈압이 높다고 한다. 고혈압약으로 암로디핀 5 mg, 하이드로클로로싸이아자이드 12.5 mg을 복용하고 있다. 혈압 158/86 mmHg, 맥박 96회/분, 호흡 14회/분, 체온 36.7°C이다. 24시간 혈압 측정 결과 <사진>이다. 다음 조치는?\n\nBP MODE: Oscillometric only\n\nAWARE SUMMARY\n------------------\nTime interval excluded: 00:30 --> 07:30\n\nVALID READINGS = 43\nEXCLUDED READINGS = 1 (2.3%)\n\n               MIN  MEAN  MAX    SD    SE   CV(%)\nSYSTOLIC (mmHg)  91   135   228  18.57  2.83  13.79\nDIASTOLIC (mmHg) 45    79   145  13.95  2.13  17.56\nMAP      (mmHg)  65    97   151  14.24  2.17  14.61\nPULSE    (BPM)   53    65   157  16.02  2.44  24.72\n\nSYS values > 140 mmHg:  20.9%\nDIA values >  90 mmHg:   7.0%\n\nHighest Systolic value: 228 mmHg  11:01  2023-10-18\nHighest Diastolic value: 145 mmHg  10:41  2023-10-18\nLowest  Systolic value:  91 mmHg  23:30  2023-10-18\nLowest  Diastolic value:  45 mmHg  0:00   2023-10-19\n\n------------------\n\nSLEEP SUMMARY\n------------------\nTime interval: 00:30 --> 07:30\n\nVALID READINGS = 15\nEXCLUDED READINGS = 0 (0.0%)\n\n               MIN  MEAN  MAX    SD    SE   CV(%)\nSYSTOLIC (mmHg)  81   108   170  20.38  5.26  18.87\nDIASTOLIC (mmHg) 52    67   106  13.00  3.36  19.40\nMAP      (mmHg)  61    80   127  15.38  3.97  19.12\nPULSE    (BPM)   50    54    58   2.40  0.62   4.45\n\nSYS values > 120 mmHg:  13.3%\nDIA values >  70 mmHg:  26.7%\n\nHighest Systolic value: 170 mmHg  0:30   2023-10-19\nHighest Diastolic value: 106 mmHg  0:30   2023-10-19\nLowest  Systolic value:  81 mmHg  1:30   2023-10-19\nLowest  Diastolic value:  52 mmHg  1:30   2023-10-19",
  "options_clean": [
   "현재 약제 유지",
@@ -35,5 +34,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['0', '0.0', '0.62', '00', '01'] extra=[]",
- "image_note": "그림(원문 참조): 시간에 따른 혈당 및 인슐린 농도 그래프. 상단 그래프는 0~240 범위의 수치와 140, 120, 90, 70 눈금이 있으며, 하단 그래프는 0~600 범위의 수치와 10~9까지의 시간 축, 검은색 막대 구간이 표시됨"
+ "image_note": "그림(원문 참조)"
 }

@@ -24,7 +24,6 @@
  "part": "문제",
  "slug": "2025-training-2",
  "id": "2025-training-2-61",
- "images": [],
  "stem_clean": "Q61. 52세 여자가 1개월 전부터 등에 넓게 붉은 반점이 생기고 심하게 가렵다. 처음에는 매우작열 감도 크게 일어나 생기고 가라앉으며, 사라질 때 시원하며 작은 딱지로 떨어져 나갈 때가 있다. 이사질환검증으로 2년 전부터 fenofibrate/ezetimibe 160/10 mg 복합제를 복용 중이다. 혈압 108/68 mmHg, 맥박 84회/분, 호흡 16회/분, 체온 36.6°C이다. 검사 결과는 다음과 같다. 다음 <사진>이다. 진단은?\n\n검사: Hb 13.8 g/dL, Hct 41%,\nWBC 2,800/mm³ (monocyte 11.0%, eosinophil 0.8%)\nplatelet 200,000/mm³,\nBUN/Cr 12.7/0.73 mg/dL,\nAST/ALT 25/11 U/L,\nT-C/TG/HDL-C/LDL-C 189/92/56/113 mg/dL,\nESR 10 mm/hr, hs-CRP 0.29 mg/dL (정상치, <1.0)\n\n벼룩 KOH 도말 검사: 음성",
  "options_clean": [
   "발진",
@@ -34,5 +33,7 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['0.29', '0.73', '0.8', '1.0', '11'] extra=[]",
- "image_note": "그림(원문 참조): 사람의 등 피부에 넓게 퍼진 붉은 반점; 복부 피부에 불규칙한 홍반이 있는 사진"
+ "images": [
+  "exam/images/2025-training-2/p0102-fig1.webp"
+ ]
 }

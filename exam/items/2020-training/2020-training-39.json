@@ -23,7 +23,9 @@
  "slug": "2020-training",
  "id": "2020-training-39",
  "answer_raw": "1",
- "images": [],
+ "images": [
+  "exam/images/2020-training/p0047-fig1.webp"
+ ],
  "stem_raw": "49세 남자의 상부 위장관 내시경 <사진> 이다. 알코올성 간경변 환자이고, 토혈이나 흑색변은 없다. 혈압 120/80 mmHg, 맥박 68 회/분이다. 처치는?",
  "stem_clean": "49세 남자의 상부 위장관 내시경 사진이다. 알코올성 간경변 환자이고, 토혈이나 흑색변은 없다. 혈압 120/80 mmHg, 맥박 68회/분이다. 처치는?",
  "options_raw": [
@@ -40,6 +42,5 @@
   "Calcium channel blocker 투여",
   "Endoscopic cauterization"
  ],
- "rewrite": "ok",
- "image_note": "그림(원문 참조): 상부 위장관 내시경 사진"
+ "rewrite": "ok"
 }

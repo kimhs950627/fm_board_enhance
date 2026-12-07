@@ -24,7 +24,6 @@
  "part": "문제",
  "slug": "2025-training-2",
  "id": "2025-training-2-h8cf55205",
- "images": [],
  "stem_raw": "손가락에 난 손톱",
  "stem_clean": "손가락에 난 손톱",
  "options_raw": [
@@ -42,5 +41,5 @@
   "?"
  ],
  "rewrite": "ok",
- "image_note": "그림(원문 참조): 손으로 아기의 발을 잡고 있는 사진"
+ "image_note": "그림(원문 참조)"
 }

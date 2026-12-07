@@ -25,7 +25,6 @@
  "part": "답",
  "slug": "2025-training-1-ans",
  "id": "2025-training-1-ans-heb370c66",
- "images": [],
  "stem_clean": "34세 여자가 손가락 관절 통증과 부종으로 왔다. 3개월 전부터 양손 모든 손가락 근위지골간관절에 통증이 생겼으며, 아침에 일어나면 뻣뻣한 느낌이 1시간 이상 지속된다. 혈압 120/70 mmHg, 맥박 72회/분, 호흡 16회/분, 체온 36.4°C이다. 오른손 <사진>이다. 혈액검사 결과는 아래와 같다. 질병 활성도의 평가지표는?\n\nHb 11.1 g/dL, WBC 6,800/mm³, platelet 456,000/mm³,\nBUN/Cr 18.0/0.88 mg/dL,\nuric acid 5.6 mg/dL,\nESR 72 mm/hr (참고치, 0-20),\nhs-CRP 1.41 mg/L (참고치, <0.5),\nrheumatoid factor 125 IU/mL (참고치, 0-14),\nAnti-CCP Ab 158 IU/mL (참고치, 0-7),\nANA: negative,\nC3 135 mg/dL (참고치, 80-162),\nC4 32.5 mg/dL (참고치, 14-47)",
  "options_clean": [
   "C4",
@@ -36,5 +35,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['0', '0.5', '0.88', '1.41', '11.1'] extra=[]",
- "image_note": "그림(원문 참조): [사진: 손가락 관절이 붓고 붉은 손]; [그림: 손등과 손가락을 펼친 모습. 손가락에 결절이 보임]"
+ "image_note": "그림(원문 참조)"
 }

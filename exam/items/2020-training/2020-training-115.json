@@ -23,7 +23,6 @@
  "slug": "2020-training",
  "id": "2020-training-115",
  "answer_raw": "2",
- "images": [],
  "stem_clean": "49세 여자가 1개월 전부터 생긴 오른쪽 팔 피부 병터로 왔다. 처음 병터는 약 3cm 가량의 고리 모양으로 가려웠으나 습진 치료용 연고를 바른 후 조금 호전되다가 2주 전부터 점점 번졌다. 병터 주변의 피부 비늘을 긁어 KOH 현미경 검사를 시행하였을 때 branched hyphae 가 관찰된다. 진단은?",
  "options_clean": [
   "칸디다증",
@@ -34,5 +33,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['hyphae'] extra=[]",
- "image_note": "그림(원문 참조): 팔에 생긴 붉은 고리 모양의 피부 병터"
+ "image_note": "그림(원문 참조)"
 }

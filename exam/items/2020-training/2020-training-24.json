@@ -27,7 +27,9 @@
  "slug": "2020-training",
  "id": "2020-training-24",
  "answer_raw": "4",
- "images": [],
+ "images": [
+  "exam/images/2020-training/p0026-fig1.webp"
+ ],
  "stem_clean": "39세 여자가 검진 결과 골밀도에 이상이 있다며 왔다. 혈액 검사 결과는 다음과 같다. 골밀도 검사 <사진> 이다. 다음 시행할 검사는?\n총단백질 7.5 g/dL, 알부민 4.0 g/dL\n칼슘 11.0 mg/dL (참고치 9-10.5), 인 2.7 mg/dL (참고치 3-4.5)",
  "options_clean": [
   "비타민 D",
@@ -37,6 +39,5 @@
   "요추 자기공명영상촬영"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['10.5', '11.0', '2.7', '3', '4.0'] extra=[]",
- "image_note": "그림(원문 참조): 골밀도 검사 결과지와 요추 부위별 T-score 표; 골밀도 검사 결과지와 척추 X-ray 사진"
+ "rewrite_reject": "token_mismatch missing=['10.5', '11.0', '2.7', '3', '4.0'] extra=[]"
 }

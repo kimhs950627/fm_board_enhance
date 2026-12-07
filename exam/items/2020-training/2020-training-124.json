@@ -25,7 +25,6 @@
  "slug": "2020-training",
  "id": "2020-training-124",
  "answer_raw": "4",
- "images": [],
  "stem_clean": "70세 여자가 2일 전부터 발열, 구토, 복통과 설사가 있으며 왔다. 설사는 무르거나 물처럼 지속되어 약국에서 임의로 약을 사서 복용해도 증상 호전이 없었다. 혈압 140/100 mmHg, 맥박수 분당 90회, 체온 38.9도 이다. 복부 전반의 통증과 불편감은 있으나 압통과 반발압통은 없다. 고혈압, 고지혈증, 갑상선기능저하증으로 약물치료 중이며 평소 조절은 양호하였다. 혈액검사 결과는 아래와 같다. 복부 컴퓨터단층촬영 <사진> 이다. 진단은?\nWBC 10,360/mm3 (neutrophil 80.6%, lymphocyte 11.7%), Hb 11.4 g/dL, Hct 32.9%, platelet 175,000/mm3\nAST/ALT 29/12 U/L, BUN/Cr 29.4/1.15 mg/dL (eGFR 47 mL/min/1.73m2), Na/K 134/3.9 mmol/L, ESR 57 mm/h, CRP 34.91",
  "options_clean": [
   "대장암",
@@ -36,5 +35,7 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['1.15', '1.73', '10360', '11.4', '11.7'] extra=[]",
- "image_note": "그림(원문 참조): 복부 CT 이미지 2장"
+ "images": [
+  "exam/images/2020-training/p0155-fig1.webp"
+ ]
 }
