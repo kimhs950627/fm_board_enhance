@@ -36,7 +36,6 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['d-dimer', 'profile'] extra=[]",
- "images": [
-  "exam/images/2021-exam/p0056-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): 복부 CT 영상 두 장. 왼쪽은 간 우엽에 저음영 병변이 있고, 오른쪽은 간 좌엽에 저음영 병변이 있음; 위 사진과 유사한 CT venography? 사진 첨부되었고 진절하게 왼쪽 혈전 부위 화살표 표시되어 있음"
 }

@@ -21,9 +21,7 @@
  "slug": "2021-training",
  "id": "2021-training-03",
  "answer_raw": "2",
- "images": [
-  "exam/images/2021-training/p0003-1.webp"
- ],
+ "images": [],
  "stem_raw": "52세 여자가 최근 건망증이 심해져서 왔다. 장보기, 요리하기 등의 일상생활에 지장은 없고 기분장애도 없다. MMSE 28점, MoCA (Montreal Cognitive Assessment) 24점, CDR 0.5, 뇌 자기공명영상촬영은 정상이다. 진단은?",
  "stem_clean": "52세 여자가 최근 건망증이 심해져서 왔다. 장보기, 요리하기 등의 일상생활에 지장은 없고 기분장애도 없다. MMSE 28점, MoCA (Montreal Cognitive Assessment) 24점, CDR 0.5, 뇌 자기공명영상촬영은 정상이다. 진단은?",
  "options_raw": [

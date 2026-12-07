@@ -21,9 +21,7 @@
  "slug": "2021-training",
  "id": "2021-training-35",
  "answer_raw": "5",
- "images": [
-  "exam/images/2021-training/p0044-1.webp"
- ],
+ "images": [],
  "stem_clean": "44세 여자가 발치와 임플란트 시술을 받을 예정이다. 2년 전 감염성 심내막염으로 치료 받은 적이 있어 예방을 위해 찾아왔다. 과거 penicillin 으로 인한 두드러기로 고생한 적이 있다. 예방적 항생제는?",
  "options_clean": [
   "필요 없음",

@@ -33,7 +33,6 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=[] extra=['tachycardia']",
- "images": [
-  "exam/images/2024-exam-kmc/p0050-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): EKG: normal sinus tachycardia"
 }

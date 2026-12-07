@@ -28,7 +28,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['aspiraion', 'cyst'] extra=[]",
- "images": [
-  "exam/images/2022-exam/p0043-page.webp"
- ]
+ "images": []
 }

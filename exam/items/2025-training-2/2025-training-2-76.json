@@ -24,9 +24,7 @@
  "part": "문제",
  "slug": "2025-training-2",
  "id": "2025-training-2-76",
- "images": [
-  "exam/images/2025-training-2/p0124-page.webp"
- ],
+ "images": [],
  "stem_raw": "45세 여자가 하복부가 아프다. 최근 배뇨가 불규칙하며 피로감도 한다. 혈소판 수치 및 혈액 검사 결과는 다음과 같다. 골반 초음파 사진 1, 2-이다. 초음파 결과 Hb 11.5 g/dL, WBC 9,500/mm³, platelet 230,000/mm³, BUN/Cr 20/1.2 mg/dL, AST/ALT 40/40 U/L, total protein/albumin 7.8/4.5 g/dL, TSH 0.42 mIU/L (정상치, 0.34~4.25), CA125 45 U/mL (정상치, <35), CA19-9 30 U/mL (정상치, <37)",
  "stem_clean": "45세 여자가 하복부 통증을 호소한다. 최근 배뇨가 불규칙하고 피로감이 있다. 혈소판 수치 및 혈액 검사 결과는 다음과 같다. 골반 초음파 사진 1, 2이다. 초음파 결과 Hb 11.5 g/dL, WBC 9,500/mm³, platelet 230,000/mm³, BUN/Cr 20/1.2 mg/dL, AST/ALT 40/40 U/L, total protein/albumin 7.8/4.5 g/dL, TSH 0.42 mIU/L (정상치, 0.34~4.25), CA125 45 U/mL (정상치, <35), CA19-9 30 U/mL (정상치, <37)",
  "options_raw": [
@@ -41,5 +39,6 @@
   "자궁벽 두께가 얇다",
   "내막선이 불명확하거나 얇다"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조): 골반 초음파 사진; 자궁내막 두께를 측정한 초음파 영상"
 }

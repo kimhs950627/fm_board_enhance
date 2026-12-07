@@ -19,9 +19,7 @@
  "part": "문제",
  "slug": "2025-training-2",
  "id": "2025-training-2-66",
- "images": [
-  "exam/images/2025-training-2/p0110-1.webp"
- ],
+ "images": [],
  "stem_clean": "50세 여자가 1개월 전부터 서서히 생긴 두통과 피로감으로 왔다. 6개월 전부터 생리 주기가 당겨졌으며, 일주일에 지나도 계속 피가 비친다. 생리량은 저녁 2일 동안 평소보다 더 많이 사용했다. 혈압 128/74 mmHg, 맥박 88회/분, 호흡 14회/분, 체온 36.3°C이다. 혈액검사 결과는 다음과 같다. 치료는?\nHb 9.0 g/dL, WBC 4,800/mm³, platelet 424,000/mm³,\nMCV 65.8 fL, MCH 19.6 pg, MCHC 29.7 g/dL, RDW 19.3%,\niron 20 µg/dL (참고치, 41-141),\nTIBC 375 µg/dL (참고치, 300-360),\nferritin 8.3 ng/mL (참고치, 10-150)\n*약물용량 주의",
  "options_clean": [
   "ferrous sulfate 경구 투여",

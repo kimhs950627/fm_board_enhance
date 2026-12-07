@@ -21,9 +21,7 @@
  "slug": "2020-training",
  "id": "2020-training-60",
  "answer_raw": "2",
- "images": [
-  "exam/images/2020-training/p0072-1.webp"
- ],
+ "images": [],
  "stem_raw": "가임기 여성이 신경관 결손을 예방하기 위해 섭취해야 하는 엽산의 하루 최소 권장용량은?",
  "stem_clean": "가임기 여성이 신경관 결손을 예방하기 위해 섭취해야 하는 엽산의 하루 최소 권장용량은?",
  "options_raw": [

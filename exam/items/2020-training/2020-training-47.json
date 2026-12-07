@@ -23,9 +23,7 @@
  "slug": "2020-training",
  "id": "2020-training-47",
  "answer_raw": "2",
- "images": [
-  "exam/images/2020-training/p0056-1.webp"
- ],
+ "images": [],
  "stem_raw": "특발성 혈소판 감소성 자반증 (Idiopathic Thrombocytopenic Purpura) 이 있어 스테로이드 치료를 받은 환자가 재발되어 비장절제술을 받을 예정이다. 수술전 필요한 조치는?",
  "stem_clean": "특발성 혈소판 감소성 자반증(Idiopathic Thrombocytopenic Purpura)이 있어 스테로이드 치료를 받은 환자가 재발되어 비장절제술을 받을 예정이다. 수술 전 필요한 조치는?",
  "options_raw": [

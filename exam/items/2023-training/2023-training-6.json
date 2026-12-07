@@ -42,7 +42,6 @@
   "분만 후 수술"
  ],
  "rewrite": "ok",
- "images": [
-  "exam/images/2023-training/p0005-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): 경부 초음파 <사진>"
 }

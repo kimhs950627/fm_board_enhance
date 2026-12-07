@@ -21,9 +21,7 @@
  "slug": "2021-training",
  "id": "2021-training-98",
  "answer_raw": "1",
- "images": [
-  "exam/images/2021-training/p0120-1.webp"
- ],
+ "images": [],
  "stem_clean": "생리주기가 28일로 규칙적인 여성이 임신여부 확인을 위해 왔다. 소변 임신반응검사가 양성이고 마지막 월경은 2021년 6월 1일부터 6월 7일까지 하였을 때 분만예정일은?",
  "options_clean": [
   "2022년 03월 08일",

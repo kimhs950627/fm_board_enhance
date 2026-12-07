@@ -23,7 +23,5 @@
  "options_clean": [],
  "rewrite": "raw",
  "rewrite_reject": "option_count",
- "images": [
-  "exam/images/2023-exam-sol/p0086-page.webp"
- ]
+ "images": []
 }

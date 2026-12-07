@@ -20,9 +20,7 @@
  "part": "문제",
  "slug": "2025-training-2",
  "id": "2025-training-2-77",
- "images": [
-  "exam/images/2025-training-2/p0126-1.webp"
- ],
+ "images": [],
  "stem_clean": "48세 남자가 3주 전부터 피로감이 있다. 혈압 120/74 mmHg, 맥박 70회/분, 호흡 16회/분, 체온 36.6°C이다. **경피에 접촉한 뒤** 오한, 열감, 근육통이 발생한 뒤 호전된 과거력이 있다. 복부진찰에서 이상은 없다. 혈액검사 결과는 다음과 같다. 치료제는?\n\nAST/ALT 405/474 IU/L,\ntotal/direct bilirubin 3.9/0.8 mg/dL,\ntotal protein/albumin 6.0/3.2 g/dL,\nPT INR 1.4, aPTT 34.0 s,\nIgG anti-HAV (+), IgM anti-HAV (-), anti-HCV (-),\nHBsAg (+), anti-HBs (-), HBeAg (-), anti-HBe (+),\nHBV DNA 15,000 IU/mL",
  "options_clean": [
   "adefovir",

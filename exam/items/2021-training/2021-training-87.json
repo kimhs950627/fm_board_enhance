@@ -21,9 +21,7 @@
  "slug": "2021-training",
  "id": "2021-training-87",
  "answer_raw": "4",
- "images": [
-  "exam/images/2021-training/p0108-1.webp"
- ],
+ "images": [],
  "stem_clean": "48세 남자가 3주 전부터 피곤해서 왔다. 공막에 황달이 있고, 양쪽 손바닥에 홍반이 보였다. 혈압은 120/74 mmHg, 맥박수는 분당 70회, 호흡수는 분당 16회, 체온은 36.6도 였고, 복부 진찰에서 이상소견은 없었다. 혈액검사 결과는 아래와 같다. 치료제는?\nalbumin 3.2 g/dL, AST/ALT 405/474 U/L, total bilirubin 3.9 mg/dL, PT INR 1.4, IgG anti-HAV (+), IgM anti-HAV (-), anti-HCV (-), HBsAg (+), anti-HBs (-), HBeAg (-), anti-HBe (+), HBV DNA 6,000 IU/mL",
  "options_clean": [
   "adefovir",

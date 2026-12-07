@@ -29,7 +29,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['hazziness', 'rll'] extra=[]",
- "images": [
-  "exam/images/2023-exam/p0041-page.webp"
- ]
+ "images": []
 }

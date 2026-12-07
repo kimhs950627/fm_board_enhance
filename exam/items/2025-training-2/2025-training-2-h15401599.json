@@ -26,9 +26,7 @@
  "part": "문제",
  "slug": "2025-training-2",
  "id": "2025-training-2-h15401599",
- "images": [
-  "exam/images/2025-training-2/p0205-page.webp"
- ],
+ "images": [],
  "stem_raw": "T3 65.8 ng/dL (정상치, 76-190),\nprolactin 80 µg/L (정상치, <20)",
  "stem_clean": "T3 65.8 ng/dL (정상치, 76-190), prolactin 80 µg/L (정상치, <20)",
  "options_raw": [
@@ -45,5 +43,6 @@
   "경막외출혈",
   "뇌하수체선종"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조): 뇌 CT 및 MRI 영상 4장; 뇌 CT 및 MRI 영상 4개; 뇌 MRI 사진 두 장(관상면과 시상면)"
 }

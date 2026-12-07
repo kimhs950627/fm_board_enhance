@@ -32,7 +32,6 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['3.2'] extra=['3.2.']",
- "images": [
-  "exam/images/2024-exam-kmc/p0074-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): 흉부 X선 사진. 왼쪽 폐 하엽 부위에 붉은 원이 그려져 있다."
 }

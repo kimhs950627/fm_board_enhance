@@ -23,9 +23,7 @@
  "slug": "2020-exam",
  "id": "2020-exam-103",
  "answer_raw": "1",
- "images": [
-  "exam/images/2020-exam/p0008-page.webp"
- ],
+ "images": [],
  "stem_raw": "다형홍반 사진(손바닥) 30/F 재발되는 피부병변으로 왔다. 간지럽지 않고 가만두고 2주정도 지나면 사라지는 양상이었다. 재발을 막는 약은 무엇인가?",
  "stem_clean": "다형홍반 사진(손바닥)을 보이는 30세 여성이 재발되는 피부병변으로 내원하였다. 병변은 간지럽지 않고 가만두면 2주 정도 지나 사라지는 양상이었다. 재발을 막는 약은 무엇인가?",
  "options_raw": [
@@ -42,5 +40,6 @@
   "erythromycin",
   "cyclophosphamide"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조): 다형홍반 사진(손바닥)"
 }

@@ -25,7 +25,5 @@
  "options_clean": [],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['cxr'] extra=[]",
- "images": [
-  "exam/images/2021-exam/p0037-page.webp"
- ]
+ "images": []
 }

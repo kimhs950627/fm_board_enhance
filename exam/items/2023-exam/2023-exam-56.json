@@ -24,7 +24,5 @@
  "options_clean": [],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['honeycomb'] extra=[]",
- "images": [
-  "exam/images/2023-exam-sol/p0085-page.webp"
- ]
+ "images": []
 }

@@ -23,9 +23,7 @@
  "slug": "2020-training",
  "id": "2020-training-32",
  "answer_raw": "3",
- "images": [
-  "exam/images/2020-training/p0036-1.webp"
- ],
+ "images": [],
  "stem_raw": "26세 여자가 스키를 타고 내려오다 넘어진 후 오른쪽 무릎에 심한 통증을 느껴 걸을 수 없었다. 오른쪽 무릎 관절에 부종이 있으며, Lachman 검사는 양성이다. 손상받은 구조물은?",
  "stem_clean": "26세 여자가 스키를 타고 내려오다 넘어진 후 오른쪽 무릎에 심한 통증을 느껴 걸을 수 없었다. 오른쪽 무릎 관절에 부종이 있으며, Lachman 검사는 양성이다. 손상받은 구조물은?",
  "options_raw": [

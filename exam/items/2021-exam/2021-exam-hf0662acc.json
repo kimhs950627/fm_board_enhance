@@ -31,7 +31,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['kerley', 'xray'] extra=[]",
- "images": [
-  "exam/images/2021-exam/p0052-page.webp"
- ]
+ "images": []
 }

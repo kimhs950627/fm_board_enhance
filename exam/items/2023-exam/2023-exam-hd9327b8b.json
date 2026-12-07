@@ -23,7 +23,5 @@
  "options_clean": [],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['uterus'] extra=[]",
- "images": [
-  "exam/images/2023-exam/p0049-page.webp"
- ]
+ "images": []
 }

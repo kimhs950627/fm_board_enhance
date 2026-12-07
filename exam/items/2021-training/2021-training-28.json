@@ -21,9 +21,7 @@
  "slug": "2021-training",
  "id": "2021-training-28",
  "answer_raw": "5",
- "images": [
-  "exam/images/2021-training/p0034-1.webp"
- ],
+ "images": [],
  "stem_clean": "62세 남자가 1개월 전부터 정강이와 발등이 붓는다고 왔다. 3년 전부터 뇌경색으로 항혈소판제와 고혈압제를 복용중이다. 고혈압으로 telmisartan 을 복용중인데, 2개월 전부터 혈압이 높아 amlodipine 을 추가로 복용하고 있다. 최근 1개월 동안 약 4 kg 의 체중 증가가 있었다. 혈압 102/60 mmHg, 맥박수는 분당 74회, 체온 36.7도 이다. 진단은?",
  "options_clean": [
   "림프부종",

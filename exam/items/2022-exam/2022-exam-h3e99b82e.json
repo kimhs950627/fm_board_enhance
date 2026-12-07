@@ -29,7 +29,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['contracutre'] extra=['contracture']",
- "images": [
-  "exam/images/2022-exam/p0044-page.webp"
- ]
+ "images": []
 }

@@ -21,9 +21,7 @@
  "slug": "2025-training-2",
  "id": "2025-training-2-69",
  "answer_raw": "3",
- "images": [
-  "exam/images/2025-training-2/p0114-1.webp"
- ],
+ "images": [],
  "stem_raw": "40세 여자가 열감 및 피로가 있으며 1년 전부터 월경량이 감소하면서 반면에 전신부종 및 체중증가, 배뇨장애를 보이고 있다. 말초혈액 검사 결과는 다음과 같다. 진단은? Hb 14 g/dL, WBC 6,800/mm³, platelet 29,000/mm³",
  "stem_clean": "40세 여자가 열감 및 피로가 있으며 1년 전부터 월경량이 감소하면서 반면에 전신부종 및 체중증가, 배뇨장애를 보이고 있다. 말초혈액 검사 결과는 다음과 같다. 진단은? Hb 14 g/dL, WBC 6,800/mm³, platelet 29,000/mm³",
  "options_raw": [

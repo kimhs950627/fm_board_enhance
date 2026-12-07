@@ -36,7 +36,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['367'] extra=['36.7']",
- "images": [
-  "exam/images/2025-exam/p0024-page.webp"
- ]
+ "images": []
 }

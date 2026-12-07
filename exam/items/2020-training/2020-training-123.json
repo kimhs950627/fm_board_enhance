@@ -21,9 +21,7 @@
  "slug": "2020-training",
  "id": "2020-training-123",
  "answer_raw": "3",
- "images": [
-  "exam/images/2020-training/p0154-1.webp"
- ],
+ "images": [],
  "stem_raw": "50세 남자가 등산하다 뱀에 물렸다. 발적, 종창, 출혈은 관찰되지 않는다. 조치는?",
  "stem_clean": "50세 남자가 등산하다가 뱀에 물렸다. 발적, 종창, 출혈은 관찰되지 않는다. 조치는?",
  "options_raw": [

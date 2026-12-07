@@ -29,7 +29,6 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['brain'] extra=[]",
- "images": [
-  "exam/images/2022-exam/p0020-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): brain ct 사진"
 }

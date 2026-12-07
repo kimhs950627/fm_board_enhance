@@ -23,9 +23,7 @@
  "slug": "2020-training",
  "id": "2020-training-29",
  "answer_raw": "2",
- "images": [
-  "exam/images/2020-training/p0032-1.webp"
- ],
+ "images": [],
  "stem_clean": "30세 남자가 2년 전 부터 근무력감, 감각 이상, 야뇨를 주소로 내원하였다. 1년 전 부터 고혈압을 진단받고 이뇨제를 복용하였으나, 복용 후 증상이 악화되어 6개월만에 약은 중단하였다. 혈압 140/100 mmHg, 맥박수는 분당 80회, 호흡수는 분당 18회였고 검사소견은 아래와 같다. 우선 시행할 검사는?\nBUN/Cr 12/1.2 mg/dL, 혈청 Na 140 mEq/L, K 2.8 mEq/L, Cl 100 mEq/L, plasma renin activity 0.1 ng/mL/hr (정상 1-2.5 ng/mL/hr), aldosterone 40 ng/dL (참고치 < 15 ng/dL)",
  "options_clean": [
   "Low dose dexamethasone suppression test",

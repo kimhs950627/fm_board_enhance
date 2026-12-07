@@ -23,9 +23,7 @@
  "slug": "2020-training",
  "id": "2020-training-05",
  "answer_raw": "2",
- "images": [
-  "exam/images/2020-training/p0005-1.webp"
- ],
+ "images": [],
  "stem_clean": "27세 남자가 5일 전 필리핀에서 귀국한 후부터 고열, 오한, 두통과 근육통이 생겨 왔다. 혈압 110/84mmHg, 맥박수 분당 58회, 호흡수 분당 20회, 체온은 40도이다. 장음은 감소되어 있고, 오른쪽 아랫배 압통이 있으며, 복부에 희미한 발진이 있다. 복부 초음파 검사에서 간비대 외 이상 소견은 없다. 혈액 검사는 다음과 같다. 처치는?\nWBC 3,800/mm3, Hb 11.4 g/dL, platelet 150,000/mm3\nAST 60 U/L, ALT 68 U/L, GGT 40 U/L, total bilirubin 1.0 mg/dL",
  "options_clean": [
   "심장초음파",

@@ -880,3 +880,22 @@ html.fmhl-on .sheet { padding-bottom: 132px; }
   border-left: 3px solid var(--color-accent-quiet); padding: 8px 12px; margin: 0 0 12px;
   border-radius: 4px; word-break: keep-all;
 }
+
+/* 문제 메모 */
+.memowrap { margin-top: 10px; border-top: 1px dashed var(--color-border); padding-top: 8px; }
+.memobtn {
+  font: inherit; font-size: 13px; padding: 6px 12px; cursor: pointer;
+  border: 1px solid var(--color-border); border-radius: 999px;
+  background: var(--color-paper); color: var(--color-text-2);
+}
+.memobtn.has-memo { border-color: var(--color-accent); color: var(--color-accent); font-weight: 700; }
+.memobtn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.memobody { margin-top: 8px; }
+.memoinput {
+  width: 100%; box-sizing: border-box; padding: 10px 12px; font: inherit; font-size: 15px;
+  line-height: 1.6; border: 1.5px solid var(--color-border); border-radius: 8px;
+  background: var(--color-paper); color: var(--color-text-1); resize: vertical;
+  font-family: inherit;
+}
+.memoinput:focus { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.memostatus { font-size: 11.5px; color: var(--color-text-3); margin-top: 4px; min-height: 14px; }

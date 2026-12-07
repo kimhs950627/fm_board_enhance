@@ -23,9 +23,7 @@
  "slug": "2021-training",
  "id": "2021-training-78",
  "answer_raw": "1",
- "images": [
-  "exam/images/2021-training/p0098-1.webp"
- ],
+ "images": [],
  "stem_clean": "85세 남자가 검진 결과 빈혈이 확인되어 왔다. 현재 당뇨병, 고혈압과 류마티스 관절염으로 약물치료 중이고, 잘 조절되고 있다고 한다. 검사결과는 아래와 같다. 진단은?\nWBC 3,730/mm3, Hb 9.8 g/dL, Hct 29.2%, platelet 212,000/mm3,\nMCV 96.1 fl (참고치 80-96), MCH 32.4 pg (참고치 27-31),\nMCH 33.7 g/dL (참고치 32-36), ferritin 48.2 ng/mL (참고치 13-150),\niron 66.8 ug/dL (참고치 33-193), vitamin B12 1,276.0 pg/mL (참고치 187-883),\nfolate 11.3 ng/mL (참고치 3.1-20.5)",
  "options_clean": [
   "대적혈구 빈혈",

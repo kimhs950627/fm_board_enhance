@@ -22,9 +22,7 @@
  "part": "문제",
  "slug": "2025-training-2",
  "id": "2025-training-2-106",
- "images": [
-  "exam/images/2025-training-2/p0166-page.webp"
- ],
+ "images": [],
  "stem_clean": "41세 남자가 건강검진에서 콜레스테롤 수치가 높다 하고, 3개월 전부터 등산을 할 때 가슴이 아픈 호소 하였다. 흡연력은 없다. 주 5회 30분 정도 밝은 걸음을 하며, 일 1회 정도 2잔 정도 술을 마신다. 폭주 2개월 전 1-2회 정도 다이어트 중이다. 혈압은 130/85 mmHg, 맥박 70회/분, 호흡 16회/분, 체온 36.5°C이다. 눈꺼풀 위에 황색판종이 관찰되었다. 혈액검사 결과는 다음과 같다. <보기> 참조. 진단은?\n| T-C/ TG/HDL-C/LDL-C 290/210/30/232 mg/dL |",
  "options_clean": [
   "LDL mutation",
@@ -34,5 +32,6 @@
   "apolipoprotein steatolytic enzyme"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['210', '232', '290', 'apoipoprotein', 'hdl-c'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['210', '232', '290', 'apoipoprotein', 'hdl-c'] extra=[]",
+ "image_note": "그림(원문 참조): 발목 앞쪽과 아킬레스건 부위에 황색판종이 보이는 사진"
 }

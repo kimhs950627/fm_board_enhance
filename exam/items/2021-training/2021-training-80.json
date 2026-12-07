@@ -21,9 +21,7 @@
  "slug": "2021-training",
  "id": "2021-training-80",
  "answer_raw": "5",
- "images": [
-  "exam/images/2021-training/p0101-1.webp"
- ],
+ "images": [],
  "stem_clean": "50세 남자가 우상복부 불쾌감과 피로감으로 왔다. 과거 25년간 매일 소주 2병을 마셨다고 한다. 진찰에서 특이소견은 없었으며 복부 초음파에서 간에코가 전반적으로 증가된 소견을 보였다. 혈액검사 결과는 아래와 같다. 진단은? 백혈구 11,000/mm3, 혈소판 170,000/mm3, 혈색소 11.5 g/dL, AST/ALT 350/120 U/L, lipase 90 U/L, Cr 0.9 mg/dL, amylase 120 U/L, lipase 90 U/L, IgM anti-HAV (-), HBsAg (-), Anti-HBs (+), IgM anti-HBc (-), Anti HCV (+), HCV RNA (-)",
  "options_clean": [
   "급성 A형 간염",

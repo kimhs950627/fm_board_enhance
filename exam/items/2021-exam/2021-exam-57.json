@@ -35,7 +35,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=[] extra=['mmhg']",
- "images": [
-  "exam/images/2021-exam/p0020-page.webp"
- ]
+ "images": []
 }

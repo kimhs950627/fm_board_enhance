@@ -34,7 +34,6 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['2022', 'ancaw', 'lab'] extra=[]",
- "images": [
-  "exam/images/2024-exam-kmc/p0023-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): 내시경 사진들(원본족보); Sigmoidoscopy: 직장에서부터 상부 20cm까지 부종, 홍반, 출혈, 궤양, 연속적 병변"
 }

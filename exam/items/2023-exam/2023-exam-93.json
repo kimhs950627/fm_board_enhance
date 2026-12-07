@@ -33,7 +33,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['59', 'rtx'] extra=['59.']",
- "images": [
-  "exam/images/2023-exam-sol/p0037-1.webp"
- ]
+ "images": []
 }

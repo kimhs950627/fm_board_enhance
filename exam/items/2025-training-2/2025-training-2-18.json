@@ -20,9 +20,7 @@
  "part": "문제",
  "slug": "2025-training-2",
  "id": "2025-training-2-18",
- "images": [
-  "exam/images/2025-training-2/p0022-1.webp"
- ],
+ "images": [],
  "stem_raw": "예방에 대한 설명 중 일치부, 관련된 것은?\n최근에는 \"테보다 예방 효과가 긴장성이 큰 약학적 치료보다 환자를 보호하는 행동\" 에 대한 관심이 커지고 있다.",
  "stem_clean": "예방에 대한 설명 중 일치하는 것은?",
  "options_raw": [

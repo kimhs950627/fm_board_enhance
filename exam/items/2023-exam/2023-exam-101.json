@@ -23,7 +23,5 @@
  "options_clean": [],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['thymoma'] extra=[]",
- "images": [
-  "exam/images/2023-exam-sol/p0087-page.webp"
- ]
+ "images": []
 }

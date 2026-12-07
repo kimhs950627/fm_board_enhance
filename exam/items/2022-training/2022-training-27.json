@@ -36,8 +36,7 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['0.34', '0.7', '1.9', '10', '10.4'] extra=[]",
- "images": [
-  "exam/images/2022-training/p0032-page.webp"
- ],
- "answer_raw": "3) 데노수맙 피하주사? 4) 이반드로네이트?***"
+ "images": [],
+ "answer_raw": "3) 데노수맙 피하주사? 4) 이반드로네이트?***",
+ "image_note": "그림(원문 참조): [그림: 요추 골밀도 측정 영상과 T-score 그래프]; [그림: 대퇴 경부 골밀도 측정 영상과 T-score 그래프]"
 }

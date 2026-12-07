@@ -29,7 +29,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['hazziness', 'rll', 'rul'] extra=['haziness']",
- "images": [
-  "exam/images/2023-exam-sol/p0080-page.webp"
- ]
+ "images": []
 }

@@ -23,9 +23,6 @@
  "options_clean": [],
  "rewrite": "raw",
  "rewrite_reject": "option_count",
- "images": [
-  "exam/images/2023-exam/p0044-page.webp",
-  "exam/images/2023-exam-sol/p0084-page.webp"
- ],
+ "images": [],
  "answer_raw": "니켈"
 }

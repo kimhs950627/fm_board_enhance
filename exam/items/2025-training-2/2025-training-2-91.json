@@ -20,9 +20,7 @@
  "part": "문제",
  "slug": "2025-training-2",
  "id": "2025-training-2-91",
- "images": [
-  "exam/images/2025-training-2/p0146-1.webp"
- ],
+ "images": [],
  "stem_raw": "노인의 기억장애에서 임상생활 수행 능력 저하를 예방하는 방법은? (점)",
  "stem_clean": "노인의 기억장애에서 임상생활 수행 능력 저하를 예방하는 방법은?",
  "options_raw": [

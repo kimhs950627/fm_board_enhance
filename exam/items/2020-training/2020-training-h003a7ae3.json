@@ -23,9 +23,7 @@
  "slug": "2020-training",
  "id": "2020-training-h003a7ae3",
  "answer_raw": "1",
- "images": [
-  "exam/images/2020-training/p0152-1.webp"
- ],
+ "images": [],
  "stem_clean": "76세 여자가 건강검진에서 아래와 같은 소견으로 왔다. 적절한 조치는?\nTSH 3.24 umIU/L (참고치 0.34-4.25), T3 54.1 ng/dL (참고치 77-135), free T4 1.6 ng/dL (참고치 0.70-1.24)",
  "options_clean": [
   "추적관찰",

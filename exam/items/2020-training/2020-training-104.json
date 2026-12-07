@@ -21,9 +21,7 @@
  "slug": "2020-training",
  "id": "2020-training-104",
  "answer_raw": "5",
- "images": [
-  "exam/images/2020-training/p0130-1.webp"
- ],
+ "images": [],
  "stem_clean": "48세 남자가 1개월 전부터 피로하다며 왔다. 공막 황달과 경도의 간비대가 있다. 검사결과는 아래와 같다. 치료는?\nAST/ALT 550/600 U/L, albumin 3.4 g/dL\ntotal bilirubin 3.9 mg/dL, direct bilirubin 1.8 mg/dL, PT 11 sec\nHBsAg/Anti-HBs Ab (-/-), IgM/IgG Anti-HBc (-/+), IgM/IgG Anti-HAV (-/+),\nAnti-HCV (+), HCV RNA 2x10^5 IU/mL, HCV genotype 1b\nLiver biopsy: moderate inflammation with some portal and bridging fibrosis",
  "options_clean": [
   "Silymarin",

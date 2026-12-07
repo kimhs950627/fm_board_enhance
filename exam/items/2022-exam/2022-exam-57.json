@@ -33,7 +33,6 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['peeudoclaudication', 'slr', 'spine', 'x-ray'] extra=['pseudoclaudication']",
- "images": [
-  "exam/images/2022-exam/p0020-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): spine X-ray"
 }

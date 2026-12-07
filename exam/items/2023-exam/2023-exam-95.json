@@ -33,7 +33,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['1112'] extra=['11', '12', 'mmhg']",
- "images": [
-  "exam/images/2023-exam-sol/p0076-1.webp"
- ]
+ "images": []
 }

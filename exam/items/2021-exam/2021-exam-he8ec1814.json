@@ -34,7 +34,6 @@
   "ciprofloxacin"
  ],
  "rewrite": "ok",
- "images": [
-  "exam/images/2021-exam/p0013-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): 흉부 x-ray"
 }

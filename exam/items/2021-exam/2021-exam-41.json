@@ -35,7 +35,6 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['104.'] extra=['104']",
- "images": [
-  "exam/images/2021-exam/p0035-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): 얼굴 전반적으로 부은 사진; 명치-상복부 주변 혈관 피멍게 피부에 비치는 사진; 엑스레이 Chest PA 및 lateral 얘매했음"
 }

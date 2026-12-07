@@ -11,6 +11,7 @@
   var state = {};
   try { state = JSON.parse(localStorage.getItem(STATE_KEY) || "{}"); } catch (e) { state = {}; }
   state.ans = state.ans || {};
+  state.memo = state.memo || {};
   var save = function () { try { localStorage.setItem(STATE_KEY, JSON.stringify(state)); } catch (e) {} };
 
   var items = [];
@@ -58,7 +59,11 @@
         ? '<div class="exam-expl"><div class="exam-explhead">해설 <span class="exam-src">' + esc(it.exsrc || "원문") + "</span></div><p>" +
           esc(expl).replace(/\n/g, "<br>") + "</p></div>"
         : '<p class="exam-noexpl">해설 없음</p>') +
-      "</div></details></article>";
+      "</div></details>" +
+      '<div class="memowrap"><button class="memobtn" data-memo="' + esc(it.id) + '">✎ 메모</button>' +
+      '<div class="memobody" id="imemo-' + esc(it.id) + '" hidden>' +
+      '<textarea class="memoinput" rows="3" placeholder="이 문제에 대한 메모 (자동 저장)"></textarea>' +
+      '<div class="memostatus"></div></div></div></article>";
   }
 
   function cards() { return Array.prototype.slice.call(root.querySelectorAll(".exam-q")); }
@@ -161,6 +166,35 @@
     if (rev) rev.open = true;
   });
 
+  root.addEventListener("click", function (e) {
+    var b = e.target.closest(".memobtn");
+    if (!b) return;
+    var box = document.getElementById("imemo-" + b.dataset.memo);
+    if (!box) return;
+    box.hidden = !box.hidden;
+    if (!box.hidden) {
+      var ta = box.querySelector(".memoinput");
+      if (ta && !ta.value) ta.value = state.memo[b.dataset.memo] || "";
+      if (ta) ta.focus();
+    }
+  });
+
+  root.addEventListener("input", function (e) {
+    var ta = e.target.closest(".memoinput");
+    if (!ta) return;
+    var id = ta.closest(".memobody").id.replace(/^imemo-/, "");
+    state.memo[id] = ta.value;
+    save();
+    var st = ta.parentNode.querySelector(".memostatus");
+    if (st) {
+      st.textContent = ta.value.trim() ? "저장됨" : "지움";
+      clearTimeout(st._t);
+      st._t = setTimeout(function () { st.textContent = ""; }, 1200);
+    }
+    var btn = document.querySelector('.memobtn[data-memo="' + id + '"]');
+    if (btn) btn.classList.toggle("has-memo", !!ta.value.trim());
+  });
+
   document.addEventListener("click", function (e) {
     var m = e.target.closest("#examModes .chip");
     if (m) setMode(m.dataset.mode);
@@ -191,6 +225,14 @@
       root.innerHTML = items.map(itemHtml).join("");
       buildFilters();
       restore();
+      Object.keys(state.memo).forEach(function (id) {
+        var box = document.getElementById('imemo-' + id);
+        if (!box) return;
+        var ta = box.querySelector('.memoinput');
+        if (ta) ta.value = state.memo[id] || '';
+        var btn = document.querySelector('.memobtn[data-memo="' + id + '"]');
+        if (btn && state.memo[id]) btn.classList.add('has-memo');
+      });
       setMode("all");
     })
     .catch(function () {

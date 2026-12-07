@@ -21,9 +21,7 @@
  "slug": "2021-training",
  "id": "2021-training-40",
  "answer_raw": "2",
- "images": [
-  "exam/images/2021-training/p0051-1.webp"
- ],
+ "images": [],
  "stem_raw": "25세 간호사가 활동성 결핵 환자에게 노출되어 시행한 IGRA (interferon-gamma release assay) 검사 결과가 양성이다. 과거 결핵을 치료받은 적이 없으며, 기침, 가래, 발한은 없다. 조치는?",
  "stem_clean": "25세 간호사가 활동성 결핵 환자에게 노출된 후 시행한 IGRA(interferon-gamma release assay) 검사 결과가 양성이다. 과거에 결핵을 치료받은 적이 없으며, 기침, 가래, 발한은 없다. 조치는?",
  "options_raw": [

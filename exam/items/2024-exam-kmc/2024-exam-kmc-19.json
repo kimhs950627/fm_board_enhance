@@ -33,7 +33,6 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['cystic', 'nodule', 'partially', 'tft', 'thyroid'] extra=[]",
- "images": [
-  "exam/images/2024-exam-kmc/p0020-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): 초음파 (사진) : partially cystic? 이며 Isoechghenic한 악성화 소견은 안보이는느낌"
 }

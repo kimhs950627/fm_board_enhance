@@ -21,9 +21,7 @@
  "slug": "2020-training",
  "id": "2020-training-26",
  "answer_raw": "4",
- "images": [
-  "exam/images/2020-training/p0029-1.webp"
- ],
+ "images": [],
  "stem_clean": "68세 남자가 3일 전부터 숨이 심하게 차서 왔다. 7년 전부터 만성폐쇄폐질환으로 치\n료 중이며, 최근 감기에 걸린 후 숨이 더 차다고 한다. 45 갑년 흡연자이다. 혈압은\n120/80 mmHg, 호흡수는 분당 24회, 체온은 36.5도 이다. 의식은 명료하다. 동맥혈\n가스분석 결과는 아래와 같다. 조치는?\npH 7.35, PaCO2 53 mmHg, PaO2 54 mmHg, HCO3- 30meq/L",
  "options_clean": [
   "산소 투여 유지",

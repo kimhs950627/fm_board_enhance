@@ -35,7 +35,6 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "option_count",
- "images": [
-  "exam/images/2022-exam/p0029-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): CXR 사진"
 }

@@ -21,9 +21,7 @@
  "slug": "2020-training",
  "id": "2020-training-76",
  "answer_raw": "3",
- "images": [
-  "exam/images/2020-training/p0093-1.webp"
- ],
+ "images": [],
  "stem_raw": "흡연자에서 폐암 발생의 위험을 높일 수 있어 고용량 복용 시 주의해야 하는 비타민은?",
  "stem_clean": "흡연자에서 폐암 발생 위험을 높일 수 있어 고용량 복용 시 주의해야 하는 비타민은?",
  "options_raw": [

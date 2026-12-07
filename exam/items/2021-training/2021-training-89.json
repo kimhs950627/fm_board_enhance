@@ -21,9 +21,7 @@
  "slug": "2021-training",
  "id": "2021-training-89",
  "answer_raw": "3",
- "images": [
-  "exam/images/2021-training/p0111-1.webp"
- ],
+ "images": [],
  "stem_clean": "인플루엔자 유행시기에 전날 병원을 방문했던 환자가 influenza type A/H1N1 에 감염되었음이 확인되었다. 당시 진료한 35세 의료인은 현재 열, 기침, 콧물 등의 증상이 전혀 없고, 특이 병력도 없다. 올해 인플루엔자 예방접종을 아직 시행받지 않았다. 조치는?",
  "options_clean": [
   "rimantadine",

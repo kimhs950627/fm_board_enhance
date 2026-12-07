@@ -23,9 +23,7 @@
  "slug": "2021-training",
  "id": "2021-training-42",
  "answer_raw": "4",
- "images": [
-  "exam/images/2021-training/p0054-1.webp"
- ],
+ "images": [],
  "stem_raw": "50세 남자가 sildenafil 복용 후 4시간 이상 발기가 지속되면서, 음경 통증이 심해져서 왔다. 조치는?",
  "stem_clean": "50세 남자가 sildenafil 복용 후 4시간 이상 발기가 지속되면서 음경 통증이 심해져서 왔다. 조치는?",
  "options_raw": [

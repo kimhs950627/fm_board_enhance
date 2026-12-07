@@ -25,9 +25,7 @@
  "slug": "2020-training",
  "id": "2020-training-117",
  "answer_raw": "1",
- "images": [
-  "exam/images/2020-training/p0145-page.webp"
- ],
+ "images": [],
  "stem_raw": "37세 남자가 2일 전부터 오른쪽 배꼽 주위가 아파서 왔다. 어제부터 구역이 동반되었고 설사나 배뇨관련 증상은 없다. 혈압 120/76 mmHg, 맥박수 분당 90회, 호흡수 분당 22회, 체온은 37.3도 이다. 장음은 저하되었고, 복부 압통과 갈비척추각 압통은 명확하지 않다. 혈액 및 소변 검사 결과와 복부 X-선 <사진>은 아래와 같다. 진단은? 혈액: Hb 14.9 g/dL, WBC 11,600/mm3 (neutrophil 62%, lymphocyte 35%), platelet 175,000/mm3, BUN/Cr 14/0.8 mg/dL, Na/K/Cl 136/4.0/109 mEq/L 소변 : SG 1.018, protein (+), RBC 5-10/HPF, WBC 3-4/HPF",
  "stem_clean": "37세 남자가 2일 전부터 오른쪽 배꼽 주위가 아파서 왔다. 어제부터 구역이 동반되었고 설사나 배뇨 관련 증상은 없다. 혈압 120/76 mmHg, 맥박수 분당 90회, 호흡수 분당 22회, 체온은 37.3도이다. 장음은 저하되었고, 복부 압통과 갈비척추각 압통은 명확하지 않다. 혈액 및 소변 검사 결과와 복부 X-선 <사진>은 아래와 같다. 진단은? 혈액: Hb 14.9 g/dL, WBC 11,600/mm3 (neutrophil 62%, lymphocyte 35%), platelet 175,000/mm3, BUN/Cr 14/0.8 mg/dL, Na/K/Cl 136/4.0/109 mEq/L 소변: SG 1.018, protein (+), RBC 5-10/HPF, WBC 3-4/HPF",
  "options_raw": [
@@ -44,5 +42,6 @@
   "급성담낭염",
   "급성췌장염"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조): 복부 X-선 사진"
 }

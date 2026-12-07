@@ -23,9 +23,7 @@
  "slug": "2020-training",
  "id": "2020-training-06",
  "answer_raw": "5",
- "images": [
-  "exam/images/2020-training/p0006-1.webp"
- ],
+ "images": [],
  "stem_clean": "35세 여자가 2개월 전부터 폐결핵으로 isoniazid, ethambutol, rifampin, pyrazinamide 를 복용중이다. 다음은 약제 감수성 결과이다. 치료는?\nisoniazid : R ethambutol : S rifampin : S pyrazinamide : S",
  "options_clean": [
   "염 절제술",

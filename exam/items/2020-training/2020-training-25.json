@@ -23,9 +23,7 @@
  "slug": "2020-training",
  "id": "2020-training-25",
  "answer_raw": "4",
- "images": [
-  "exam/images/2020-training/p0028-page.webp"
- ],
+ "images": [],
  "stem_clean": "65세 남자가 복통으로 왔다. 2일 전 오른쪽 배가 숨을 못 쉴 정도로 아파 응급실에서\n진통제 주사를 맞고 증상이 호전되었다. 혈액검사는 다음과 같다. 복부 초음파 <사진\n> 이다. 조치는?\nWBC 15,900/mm3, Hb 13 g/dL, platelet 150,000/mm3\nAst/ALT/ALP/GGT 27/25/193/30 U/L\ntotal/direct bilirubin 0.82/0.27 mg/dL",
  "options_clean": [
   "ERCP 시행",
@@ -35,5 +33,6 @@
   "6개월 후 초음파 검사"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.27', '0.82', '13', '150000', '15900'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.27', '0.82', '13', '150000', '15900'] extra=[]",
+ "image_note": "그림(원문 참조): 복부 초음파 사진"
 }

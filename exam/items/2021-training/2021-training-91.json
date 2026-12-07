@@ -23,9 +23,7 @@
  "slug": "2021-training",
  "id": "2021-training-91",
  "answer_raw": "4",
- "images": [
-  "exam/images/2021-training/p0112-1.webp"
- ],
+ "images": [],
  "stem_clean": "45세 여자가 갑자기 발생한 오른쪽 상복부 통증으로 왔다. 발열 및 오한, 황달이 동반되어 있고, 혈압은 110/60 mmHg, 맥박수는 분당 90회, 호흡수는 분당 20회, 체온은 38.8도 였다. 매우 아파보였고 하는 말라있으며, 복부 초음파에서 담낭과 담관에 결석이 보이고 총담관이 확장된 소견을 보였다. 검사 소견은 다음과 같았으며, 입원 후 수액요법과 경험적 항생제 치료를 시작하였다. 다음 조치는?\nWBC 16,800/mm3, Hb 13.3 g/dL, Hct 40.1%, platelet 235,000/mm3\ntotal/direct bilirubin 11/9 mg/dL, AST/ALT 45/38 U/L,\nalkaline phosphatase 650 U/L",
  "options_clean": [
   "observation",

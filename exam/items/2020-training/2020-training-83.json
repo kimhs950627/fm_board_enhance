@@ -21,9 +21,7 @@
  "slug": "2020-training",
  "id": "2020-training-83",
  "answer_raw": "3",
- "images": [
-  "exam/images/2020-training/p0103-1.webp"
- ],
+ "images": [],
  "stem_clean": "35세 남자가 건강검진에서 B형간염 항원 양성으로 확인되어 왔다. 이전에 검사나 치료 받은 적은 없다고 한다. 검사 결과는 아래와 같다. 우선 고려할 치료제는?\nPT INR 1.4, AST/ALT 405/474 U/L, total bilirubin 1.9 mg/dL, Albumin 3.2 g/dL\nIgG anti-HAV (+), IgM anti-HAV (-), anti-HCV (-)\nHBsAg (+), anti-HBs (-), HBeAg (-), anti-HBe (+), HBV DNA 7.9x10^7 IU/mL",
  "options_clean": [
   "Adefovir",

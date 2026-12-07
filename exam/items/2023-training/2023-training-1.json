@@ -35,7 +35,6 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['aicd'] extra=['acid']",
- "images": [
-  "exam/images/2023-training/p0001-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): 복부 컴퓨터단층촬영 <사진>"
 }

@@ -23,9 +23,7 @@
  "slug": "2021-training",
  "id": "2021-training-58",
  "answer_raw": "2",
- "images": [
-  "exam/images/2021-training/p0073-page.webp"
- ],
+ "images": [],
  "stem_raw": "60세 남자가 수년 전부터 가끔 소량의 희색 가래가 생겨서 왔다. 23갑년 흡연자로 30대에 10년간 대리석 가공업을 했다. 혈압 120/82 mmHg, 맥박수는 분당 82회, 호흡수는 분당 16회, 체온은 36.3도 였다. 흉부 청진에서 호흡음은 정상이었다. 흉부 X-선 <사진> 이다. 진단은?",
  "stem_clean": "60세 남자가 수년 전부터 가끔 소량의 회색 가래가 생겨서 왔다. 23갑년 흡연자로 30대에 10년간 대리석 가공업을 했다. 혈압 120/82 mmHg, 맥박수는 분당 82회, 호흡수는 분당 16회, 체온은 36.3도였다. 흉부 청진에서 호흡음은 정상이었다. 흉부 X-선은 <사진>과 같다. 진단은?",
  "options_raw": [
@@ -42,5 +40,6 @@
   "pulmonary tuberculosis",
   "hypersensitivity pneumonitis"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조): 흉부 X선 사진"
 }

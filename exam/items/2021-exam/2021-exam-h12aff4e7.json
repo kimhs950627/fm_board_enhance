@@ -31,7 +31,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['12', '13', '3'] extra=[]",
- "images": [
-  "exam/images/2021-exam/p0010-page.webp"
- ]
+ "images": []
 }

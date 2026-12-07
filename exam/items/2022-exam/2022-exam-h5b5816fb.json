@@ -24,7 +24,5 @@
  "options_clean": [],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['knee', 'lat'] extra=[]",
- "images": [
-  "exam/images/2022-exam/p0044-page.webp"
- ]
+ "images": []
 }

@@ -21,9 +21,7 @@
  "slug": "2021-training",
  "id": "2021-training-65",
  "answer_raw": "1",
- "images": [
-  "exam/images/2021-training/p0080-1.webp"
- ],
+ "images": [],
  "stem_clean": "22세 여자가 3개월 전부터 계속된 우울감, 흥미상실, 불면으로 왔다. 3개월 전 두달 동안 지속된 기분고양, 과대사고, 사고비약으로 입원한 적이 있었다. 검사 결과는 아래와 같다. 치료제는?\nWBC 2,900/mm3, Hb 12.6 g/dL, platelet 184,000/mm3\nAST/ALT 78/98 U/L, BUN/Cr 18.0/0.8 mg/dL, Na+/K+ 140/4.5 mEq/L\nTSH 3.18 uIU/mL, free T4 1.02 ng/dL",
  "options_clean": [
   "lithium",

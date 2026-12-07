@@ -21,9 +21,7 @@
  "slug": "2020-training",
  "id": "2020-training-118",
  "answer_raw": "1",
- "images": [
-  "exam/images/2020-training/p0148-1.webp"
- ],
+ "images": [],
  "stem_clean": "25세 남자가 황달 수치가 높다고 왔다. 특별한 자각 증상은 없었다. 추가 검사 결과는 다음과 같다. 진단은?\nAST/ALT 23/26 U/L, total/direct bilirubin 1.9/0.3 mg/dL,\nHBsAg/Ab(-/-), reticulocyte 1%",
  "options_clean": [
   "Gilbert's syndrome",

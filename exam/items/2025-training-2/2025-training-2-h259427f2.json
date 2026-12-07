@@ -28,9 +28,7 @@
  "part": "문제",
  "slug": "2025-training-2",
  "id": "2025-training-2-h259427f2",
- "images": [
-  "exam/images/2025-training-2/p0131-page.webp"
- ],
+ "images": [],
  "stem_raw": "호, 최근 36.5도C. [판독불가]상 [판독불가]상 [판독불가]상 [판독불가]상 [판독불가]상 AST/ALT/GPT 42/30/380 U/L, total/direct bilirubin 0.44/0.13 mg/dL, total protein/albumin 8.1/4.6 g/dL, T-C/TG/HDL-C/LDL-C 155/232/66/55 mg/dL",
  "stem_clean": "호, 최근 36.5도C. [판독불가]상 [판독불가]상 [판독불가]상 [판독불가]상 [판독불가]상 AST/ALT/GPT 42/30/380 U/L, total/direct bilirubin 0.44/0.13 mg/dL, total protein/albumin 8.1/4.6 g/dL, T-C/TG/HDL-C/LDL-C 155/232/66/55 mg/dL",
  "options_raw": [
@@ -47,5 +45,6 @@
   "esomeprazole",
   "?block"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조): 복부 초음파 영상; 내시경으로 촬영한 위 점막의 궤양 및 출혈 소견; 내시경으로 촬영한 위 점막 이미지"
 }

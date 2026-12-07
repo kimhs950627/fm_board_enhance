@@ -31,7 +31,6 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['calcification'] extra=[]",
- "images": [
-  "exam/images/2024-exam-kmc/p0014-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): 복부 CT (사진을 제시함, 담낭 벽의 두께가 약간 증가한 소견 + 췌장 내 석회화(calcification) 소견)"
 }

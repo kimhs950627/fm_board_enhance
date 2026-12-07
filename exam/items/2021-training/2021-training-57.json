@@ -25,9 +25,7 @@
  "slug": "2021-training",
  "id": "2021-training-57",
  "answer_raw": "5",
- "images": [
-  "exam/images/2021-training/p0071-page.webp"
- ],
+ "images": [],
  "stem_clean": "20세 여자가 1년 전부터 반복되는 기침, 코막힘, 두통, 안면 통증으로 왔다. 타병원에서 시행한 PFT 에서 fEV1=80.1% 였고, 기관지확장제에 6.4% 호전을 보였다. 부비동 X-선 <사진>은 다음과 같다. 부비동 컴퓨터단층촬영에서 부비강내 용종이 보였다. 적절한 조치는?",
  "options_clean": [
   "항히스타민제 복용",
@@ -37,5 +35,6 @@
   "부비동 내시경 수술"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['pft'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['pft'] extra=[]",
+ "image_note": "그림(원문 참조): 부비동 X-선 사진. 원형으로 확대된 부비동 부위가 보이며, 좌측에 'R' 표시가 있음"
 }

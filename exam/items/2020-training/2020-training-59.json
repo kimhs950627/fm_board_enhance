@@ -21,9 +21,7 @@
  "slug": "2020-training",
  "id": "2020-training-59",
  "answer_raw": "3",
- "images": [
-  "exam/images/2020-training/p0071-1.webp"
- ],
+ "images": [],
  "stem_raw": "32세 여자가 자궁경부세포진검사에서 ASC-US (Atypical squamous cells of undetermined significance), HPV 16 양성으로 확인되었다. 조치는?",
  "stem_clean": "32세 여자가 자궁경부세포진검사에서 ASC-US(Atypical squamous cells of undetermined significance), HPV 16 양성으로 확인되었다. 조치는?",
  "options_raw": [

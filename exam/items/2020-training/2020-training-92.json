@@ -21,9 +21,7 @@
  "slug": "2020-training",
  "id": "2020-training-92",
  "answer_raw": "1",
- "images": [
-  "exam/images/2020-training/p0115-1.webp"
- ],
+ "images": [],
  "stem_raw": "철분제 복용 후 발생한 위장 장애에 대한 적절한 조치는?",
  "stem_clean": "철분제 복용 후 발생한 위장 장애에 대한 적절한 조치는?",
  "options_raw": [

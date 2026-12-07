@@ -33,7 +33,6 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['0.3', '1.2', '11.2', '130', '144'] extra=[]",
- "images": [
-  "exam/images/2024-exam-kmc/p0013-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): 복부컴퓨터단층촬영 <사진>"
 }

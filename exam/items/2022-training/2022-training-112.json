@@ -24,7 +24,6 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "ok",
- "images": [
-  "exam/images/2022-training/p0127-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): [그림: 세로축이 0~120인 선 그래프. 가로축에 Pre, 5, 15, 35, 75, 155, Post가 표시되어 있고, 초록색 점선이 100에서 시작해 80 근처까지 떨어진 후 다시 100 근처로 올라간다.]"
 }

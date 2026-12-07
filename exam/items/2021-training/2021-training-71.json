@@ -21,9 +21,7 @@
  "slug": "2021-training",
  "id": "2021-training-71",
  "answer_raw": "3",
- "images": [
-  "exam/images/2021-training/p0089-1.webp"
- ],
+ "images": [],
  "stem_clean": "40세 남자가 어제부터 갑자기 우측 귀가 들리지 않는다고 왔다. 과거에 다친 적은 없었으나, 한 달 전 감기를 앓았다고 한다. 이경 진찰에서 이상 소견은 없고, 청력 검사 결과는 아래와 같다. 조치는?\nRinne 검사 : 우측 귀 - 공기전도 > 골전도\n좌측 귀 - 공기전도 > 골전도\nWeber 검사 : 좌측 귀로 편위",
  "options_clean": [
   "보청기 사용",

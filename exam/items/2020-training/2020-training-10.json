@@ -21,9 +21,7 @@
  "slug": "2020-training",
  "id": "2020-training-10",
  "answer_raw": "4",
- "images": [
-  "exam/images/2020-training/p0011-1.webp"
- ],
+ "images": [],
  "stem_clean": "58세 여자가 1개월 전부터 목, 어깨, 엉덩이가 아프다며 왔다. 자고 나면 아침에 목이 뻣뻣하다고 한다. 팔다리의 감각과 근력은 정상이며, 심부건반사도 정상이다. 목과 허리의 X-선 검사 결과는 정상이다. 혈액 검사 결과는 다음과 같다. 진단은?\n백혈구 5,500/mm3, 혈색소 9.8 g/dL, 혈소판 600,000/mm3, 적혈구침강속도 60 mm/시간, 요산 6.0 mg/dL\n류마티스인자 음성",
  "options_clean": [
   "Gouty arthritis",

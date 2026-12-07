@@ -21,9 +21,7 @@
  "slug": "2020-training",
  "id": "2020-training-103",
  "answer_raw": "2",
- "images": [
-  "exam/images/2020-training/p0128-1.webp"
- ],
+ "images": [],
  "stem_raw": "23세 여자가 이틀 전 화장품을 바꾼 후, 얼굴에 구진과 홍반이 동반되면서 가려웠다. 적절한 국소 스테로이드 제제는?",
  "stem_clean": "23세 여자가 이틀 전 화장품을 바꾼 후 얼굴에 구진과 홍반이 동반되면서 가려웠다. 적절한 국소 스테로이드 제제는?",
  "options_raw": [

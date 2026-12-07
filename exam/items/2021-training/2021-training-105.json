@@ -21,9 +21,7 @@
  "slug": "2021-training",
  "id": "2021-training-105",
  "answer_raw": "5",
- "images": [
-  "exam/images/2021-training/p0129-1.webp"
- ],
+ "images": [],
  "stem_clean": "37세 남자가 비만 상담을 위해 왔다. 만성콩팥병, 당뇨병, 고혈압, 이상지질혈증으로 치료 중이다. 키 163 cm, 몸무게 98 kg, 혈압 136/86 mmHg 였다. 조치는?\nHb 10.5 g/dL, glucose 150 mg/dL, HbA1c 7.2%, eGFR 29 mL/min/1.73m2\nvitamin D 12 ng/mL (참고치 > 30 ng/mL)",
  "options_clean": [
   "orlistat 투여",

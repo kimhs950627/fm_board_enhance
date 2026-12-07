@@ -35,7 +35,6 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['alendronate'] extra=[]",
- "images": [
-  "exam/images/2022-training/p0075-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): 심전도 <사진>"
 }

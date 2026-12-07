@@ -25,9 +25,7 @@
  "slug": "2021-training",
  "id": "2021-training-67",
  "answer_raw": "5",
- "images": [
-  "exam/images/2021-training/p0085-page.webp"
- ],
+ "images": [],
  "stem_raw": "54세 남자가 어제부터 생긴 발열, 오한, 빈뇨, 회음부 통증으로 왔다. 체온은 39도 이다. 혈액검사에서 WBC 16,000/mm3, CRP 9 mg/dL, 소변검사에서 WBC many/HPF, RBC 40/HPF 이다. 치료는?",
  "stem_clean": "54세 남자가 어제부터 생긴 발열, 오한, 빈뇨, 회음부 통증으로 왔다. 체온은 39도이다. 혈액검사에서 WBC 16,000/mm3, CRP 9 mg/dL, 소변검사에서 WBC many/HPF, RBC 40/HPF이다. 치료는?",
  "options_raw": [
@@ -44,5 +42,6 @@
   "cefuroxime 6주",
   "levofloxacin 6주"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조): 활력징후 모니터 화면"
 }

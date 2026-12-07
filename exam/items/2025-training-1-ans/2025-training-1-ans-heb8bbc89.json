@@ -22,9 +22,7 @@
  "part": "답",
  "slug": "2025-training-1-ans",
  "id": "2025-training-1-ans-heb8bbc89",
- "images": [
-  "exam/images/2025-training-1-ans/p0064-page.webp"
- ],
+ "images": [],
  "stem_clean": "52세 여자가 열이 나고 왼쪽팔이 부었다며 왔다. 하루 전부터 하루 종일 열감이 있고 집에서 열을 재어보니 37.6°C까지 측정되었다. 오한이 동반된다. 6일 전 폐렴구균 예방접종을 맞은 뒤부터 주사 부위에 통증이 심하고 컨디션이 좋지 않았으나 참고 있었다. 이상지질혈증으로 복약 중이며 페니실린계 항생제에 아나필락시스 병력이 있다. 혈압 126/86 mmHg, 맥박 96회/분, 호흡 16회/분, 체온 37.7°C이다. 왼쪽 어깨 예방접종 주사부위가 빨갛게 붓고 열감이 느껴진다. 단단하며 압통이 있다. 혈액검사 결과는 다음과 같다. 왼쪽 어깨 <사진> 이다. 치료는?\n\nHb 12.8 g/dL, WBC 11,800/mm³ (Neut 80%),\nplatelet 144,000/mm³,\nFBS 118 mg/dL, HbA1c 6.4%,\nBUN/Cr 20/0.8 mg/dL,\nNa⁺/K⁺/Cl⁻ 142/5.0/110 mEq/L, Ca/P 10.0/4.1 mg/dL\nAST/ALT/GGT 30/34/30 U/L, ALP 60 U/L,\ntotal/direct bilirubin 1.0/0.2 mg/dL,\nT-C/TG/HDL-C/LDL-C 200/153/45/62 mg/dL,\nESR 48 mm/hr, CRP 35.2 mg/L (참고치, <10)",
  "options_clean": [
   "cefazolin 정맥 주사",
@@ -34,5 +32,6 @@
   "roxithromycin 경구 투여"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.2', '0.8', '1.0', '10', '10.0'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.2', '0.8', '1.0', '10', '10.0'] extra=[]",
+ "image_note": "그림(원문 참조): 왼쪽 어깨 부위가 붉게 붓고 열감이 있는 사진"
 }

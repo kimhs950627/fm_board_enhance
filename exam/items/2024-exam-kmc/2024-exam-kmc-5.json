@@ -23,9 +23,7 @@
  "slug": "2024-exam-kmc",
  "id": "2024-exam-kmc-5",
  "answer_raw": "3",
- "images": [
-  "exam/images/2024-exam-kmc/p0006-page.webp"
- ],
+ "images": [],
  "stem_raw": "이런느낌의 가계도였습니다, 기억을 더듬어 제작 가계도문제, 맞는서술을 고르시오",
  "stem_clean": "다음 가계도에 대한 설명으로 맞는 것은?",
  "options_raw": [
@@ -42,5 +40,6 @@
   "엄마와 아들은 소원한 관계이다.",
   "부부 갈등 문제가 있다."
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조): 가계도. 왼쪽 위 사각형 62, 오른쪽 위 원 56, 아래 왼쪽 사각형 32, 아래 가운데 원 28, 아래 오른쪽 원. By KMC 표시"
 }

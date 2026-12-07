@@ -23,9 +23,7 @@
  "slug": "2021-training",
  "id": "2021-training-61",
  "answer_raw": "2) 방광경검사",
- "images": [
-  "exam/images/2021-training/p0077-1.webp"
- ],
+ "images": [],
  "stem_clean": "55세 남자가 수개월 전부터 소변이 붉다고 한다. 배뇨통, 빈뇨, 절박뇨는 없다. 40갑년의 흡연자이고 30년 동안 페인트공으로 일했다. 소변검사 결과는 아래와 같다. 검사는?\nprotein (+-), RBC (3+)\nWBC 0-1/HPF, RBC many/HPF, dysmorphic RBC (-)",
  "options_clean": [
   "혈청 PSA",

@@ -21,9 +21,7 @@
  "slug": "2020-training",
  "id": "2020-training-90",
  "answer_raw": "4",
- "images": [
-  "exam/images/2020-training/p0113-1.webp"
- ],
+ "images": [],
  "stem_raw": "임신부에서 권장되는 적절한 체중 증가량의 결정 기준은?",
  "stem_clean": "임신부에서 권장되는 적절한 체중 증가량의 결정 기준은?",
  "options_raw": [

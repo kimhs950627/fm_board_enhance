@@ -23,9 +23,7 @@
  "slug": "2021-training",
  "id": "2021-training-83",
  "answer_raw": "2",
- "images": [
-  "exam/images/2021-training/p0104-1.webp"
- ],
+ "images": [],
  "stem_raw": "1세 남아가 왼쪽 고환이 만져지지 않는다고 왔다. 조치는?",
  "stem_clean": "1세 남아가 왼쪽 고환이 만져지지 않는다고 왔다. 조치는?",
  "options_raw": [

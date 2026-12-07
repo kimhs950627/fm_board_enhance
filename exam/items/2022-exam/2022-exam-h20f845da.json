@@ -18,11 +18,10 @@
  "part": "문제",
  "slug": "2022-exam",
  "id": "2022-exam-h20f845da",
- "images": [
-  "exam/images/2022-exam/p0047-page.webp"
- ],
+ "images": [],
  "stem_clean": "Mohs Surgery",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['surgery'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['surgery'] extra=[]",
+ "image_note": "그림(원문 참조): 피부 단면도. Visible lesion on skin, Epidermis, Dermis 표시. 1. First thin layer removed, 2. Another thin layer removed, 3. Another thin layer removed, 4. Final layer of cancer removed 단계별 삭제 과정"
 }

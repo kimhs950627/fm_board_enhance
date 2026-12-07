@@ -23,9 +23,7 @@
  "slug": "2020-training",
  "id": "2020-training-73",
  "answer_raw": "5",
- "images": [
-  "exam/images/2020-training/p0087-1.webp"
- ],
+ "images": [],
  "stem_raw": "기존 1차 진료 (primary medical care) 와 구별되는 일차보건의료 (primary health care) 의 속성으로 알맞은 것은?",
  "stem_clean": "기존 1차 진료(primary medical care)와 구별되는 일차보건의료(primary health care)의 속성으로 알맞은 것은?",
  "options_raw": [

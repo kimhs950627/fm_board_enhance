@@ -23,9 +23,7 @@
  "slug": "2020-training",
  "id": "2020-training-19",
  "answer_raw": "5",
- "images": [
-  "exam/images/2020-training/p0020-1.webp"
- ],
+ "images": [],
  "stem_clean": "48세 남자가 6개월 전부터 피곤하다며 왔다. 식욕이 없어 최근 3개월 동안 체중이 3kg 줄었다고 한다. 흡연과 음주는 하지 않으며, 특별한 과거 병력도 없다. 혈압 120/80 mmHg, 맥박수 분당 90회, 호흡수 분당 16회, 체온 36.8도 이다. 결막이 창백하였다. 혈액검사 결과는 아래와 같다. 필요한 검사는?\nWBC 5,200/mm3, RBC 2.5 x 10^6/mm3, Hb 7.5g/dL, Hct 23.0%, platelet 195,000/mm3\nMCV 119.0 fL (참고치 79-93.3), MCH 36.0 pg/cell (참고치 26.7-31.9), MCHC 33.0 g/dL (참고치 32.3-35.9)\nReticulocyte count 0.4% (참고치 0.8-2.3)\n말초혈액퍼바림검사 : anisocyte, poikilocytosis",
  "options_clean": [
   "혈청 철",

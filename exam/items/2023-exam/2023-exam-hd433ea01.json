@@ -26,7 +26,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['x-ray'] extra=[]",
- "images": [
-  "exam/images/2023-exam/p0043-page.webp"
- ]
+ "images": []
 }

@@ -35,7 +35,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['predisolone'] extra=['prednisolone']",
- "images": [
-  "exam/images/2023-exam/p0012-page.webp"
- ]
+ "images": []
 }

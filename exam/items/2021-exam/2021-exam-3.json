@@ -35,7 +35,6 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['80000.', 'biopsy'] extra=['80000']",
- "images": [
-  "exam/images/2021-exam/p0065-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): PBS 사진"
 }

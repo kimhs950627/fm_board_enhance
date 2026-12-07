@@ -31,9 +31,7 @@
  "slug": "2020-training",
  "id": "2020-training-53",
  "answer_raw": "1",
- "images": [
-  "exam/images/2020-training/p0064-1.webp"
- ],
+ "images": [],
  "stem_raw": "50세 여자가 어지럽고 힘이 없다고 왔다. 혈액 검사 결과는 다음과 같다. 한 가지를 고르시오.\nRBC 2,510,000/mm3, Hb 7.5 g/dL, Hct 24%, MCV 120 fL, MCH 31 pg, MCHC 33%\nWBC 7,600/mm3 (neutrophil 62%, eosinophil 5%, basophil 1%, monocyte 10%, lymphocyte 22%)\nplatelet 127,000/mm3, reticulocyte 0.6%, ferritin 100 ng/L",
  "stem_clean": "50세 여자가 어지럽고 힘이 없다고 왔다. 혈액 검사 결과는 다음과 같다. 한 가지를 고르시오.\nRBC 2,510,000/mm3, Hb 7.5 g/dL, Hct 24%, MCV 120 fL, MCH 31 pg, MCHC 33%\nWBC 7,600/mm3 (neutrophil 62%, eosinophil 5%, basophil 1%, monocyte 10%, lymphocyte 22%)\nplatelet 127,000/mm3, reticulocyte 0.6%, ferritin 100 ng/L",
  "options_raw": [

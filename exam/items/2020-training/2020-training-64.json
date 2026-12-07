@@ -23,9 +23,7 @@
  "slug": "2020-training",
  "id": "2020-training-64",
  "answer_raw": "5",
- "images": [
-  "exam/images/2020-training/p0077-1.webp"
- ],
+ "images": [],
  "stem_clean": "45세 남자가 건강검진 결과 요산 8.0 mg/dL 이래 왔다. 통풍관절염의 병력은 없으며, 고혈압으로 티아지드를 복용하고 있다. 음주와 흡연은 하지 않는다. 키 170 cm, 몸무게 85 kg 이다. 치료는?",
  "options_clean": [
   "Allopurinol",

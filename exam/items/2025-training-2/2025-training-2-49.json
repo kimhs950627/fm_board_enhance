@@ -21,9 +21,7 @@
  "slug": "2025-training-2",
  "id": "2025-training-2-49",
  "answer_raw": "2",
- "images": [
-  "exam/images/2025-training-2/p0083-1.webp"
- ],
+ "images": [],
  "stem_clean": "65세 남자가 2개월 전부터 전신 쇠약감이 있다. 5 kg 체중감소가 있었고, 혈청 크레아티닌에 중등도 증가 소견이 동반된 단백뇨가 발견되었다. 가슴 X선 검사에서 종격동에 종괴가 보였고, 혈청 검사 결과는 다음과 같다. 진단은?\n\nHb 10.2 g/dL, WBC 4,200/mm³, platelet 120,000/mm³,\nNa⁺/K⁺ 138/4.2 mEq/L, Ca 13.5 mg/dL, CRAB\ntotal protein/albumin 9.6/2.7 g/dL",
  "options_clean": [
   "급성세뇨관괴사",

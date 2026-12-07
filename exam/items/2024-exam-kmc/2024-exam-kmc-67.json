@@ -24,9 +24,7 @@
  "slug": "2024-exam-kmc",
  "id": "2024-exam-kmc-67",
  "answer_raw": "5",
- "images": [
-  "exam/images/2024-exam-kmc/p0068-page.webp"
- ],
+ "images": [],
  "stem_raw": "1시간동안200ml 객혈. 기도확보했는데 객혈이 지속 조치는?",
  "stem_clean": "1시간 동안 200 mL 객혈이 발생하였다. 기도 확보 후에도 객혈이 지속될 때의 조치는?",
  "options_raw": [
@@ -43,5 +41,6 @@
   "폐동맥색전술",
   "기관지내시경"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조): Massive Hemoptysis에서 시작하여 Stable 여부에 따라 No, Emergent IR and CT surgery consult, Bronchoscopy, Unstable, Surgery, Stable, MDCT, Positive, IR for BAE, Negative, Admit to ICU로 이어지는 대량 객혈 알고리즘 순서도; FIGURE 63-2. Algorithm for massive hemoptysis."
 }

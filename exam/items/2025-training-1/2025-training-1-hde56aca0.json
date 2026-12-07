@@ -22,9 +22,7 @@
  "part": "문제",
  "slug": "2025-training-1",
  "id": "2025-training-1-hde56aca0",
- "images": [
-  "exam/images/2025-training-1/p0059-page.webp"
- ],
+ "images": [],
  "stem_raw": "39세 여자가 건강검진으로 시행한 식도위내시경 <사진>이다. 진단은?",
  "stem_clean": "39세 여자가 건강검진으로 시행한 식도위내시경 사진이다. 진단은?",
  "options_raw": [
@@ -41,5 +39,6 @@
   "angiodysplasia",
   "ectopic pancreas"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조): 식도위내시경 사진. 점막에 붉은빛의 돌출된 병변이 보임"
 }

@@ -21,9 +21,7 @@
  "slug": "2021-training",
  "id": "2021-training-29",
  "answer_raw": "1",
- "images": [
-  "exam/images/2021-training/p0035-1.webp"
- ],
+ "images": [],
  "stem_raw": "20세 여자가 주로 아침에 발생하는 발작적인 재채기, 코막힘, 수양성 콧물, 가려움증으로 왔다. 아토피 피부염이 있었으며, MAST (multiple antigen simultaneous test) 에서 여러 가지 꽃가루에 강한 양성 반응을 나타냈다. 가장 좋은 치료는?",
  "stem_clean": "20세 여자가 주로 아침에 발생하는 발작적인 재채기, 코막힘, 수양성 콧물, 가려움증으로 내원하였다. 아토피 피부염 병력이 있었으며, MAST(multiple antigen simultaneous test)에서 여러 가지 꽃가루에 강한 양성 반응을 나타냈다. 가장 좋은 치료는?",
  "options_raw": [

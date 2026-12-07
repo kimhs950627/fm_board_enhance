@@ -33,7 +33,6 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['0.34', '0.70', '1.24', '139.0', '139.80'] extra=[]",
- "images": [
-  "exam/images/2023-training/p0061-page.webp"
- ]
+ "images": [],
+ "image_note": "그림(원문 참조): 가슴 X선: 심비대, 폐 부종"
 }

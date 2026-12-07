@@ -23,9 +23,7 @@
  "slug": "2021-training",
  "id": "2021-training-99",
  "answer_raw": "4",
- "images": [
-  "exam/images/2021-training/p0121-1.webp"
- ],
+ "images": [],
  "stem_clean": "68세 남자가 숨이 차서 왔다. 40갑년의 흡연력으로, 10년 전 만성폐쇄성폐질환이 의심된다고 들었으나 특별한 치료는 받지 않았다. 혈액검사 결과는 아래와 같다. 조치는?\n혈액검사 : WBC 11,800/mm3, Hb 15.5 g/dL, Hct 42.0%, platelet 297,000/mm3\n동맥혈가스분석 : pH 7.309, PaCO2 63.0 mmHg, PaO2 65.5 mmHg, HCO3- 34.0 mmol/L",
  "options_clean": [
   "IV steroid",

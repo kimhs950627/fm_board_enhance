@@ -19,12 +19,11 @@
  "part": "문제",
  "slug": "2025-training-2",
  "id": "2025-training-2-13",
- "images": [
-  "exam/images/2025-training-2/p0015-page.webp"
- ],
+ "images": [],
  "stem_raw": "생후 70일 남아가 배꼽에 뭐가 만져진다며 왔다. 배꼽 <사진>이다. 치료는?",
  "stem_clean": "생후 70일 된 남아가 배꼽에 만져지는 것이 있다며 내원하였다. 배꼽 <사진>이다. 치료는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조): 영아의 배꼽 부위를 손으로 벌려 촬영한 사진. 배꼽 안쪽으로 붉은 돌기 같은 조직이 보임"
 }
