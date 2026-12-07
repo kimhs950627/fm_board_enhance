@@ -326,6 +326,9 @@ function build() {
   <div class="searchbox"><input id="divSearch" type="search" placeholder="대단원 검색"></div>
   <div class="card-grid" id="divList">${divCards}</div>
   <div id="conceptBody"></div>
+  <div id="conceptDocs">
+${conceptHtml}
+  </div>
 </div>
 
 <div class="panel" id="panel-quiz">

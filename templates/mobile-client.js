@@ -36,14 +36,25 @@
 
   /* ---------- 개념 탭 ---------- */
   function showDivision(div) {
-    $$(".concept-block").forEach(b => { b.hidden = b.dataset.div !== div; });
-    $("#divList").hidden = true;
-    $("#divSearch").parentNode.hidden = true;
+    $$(".concept-block").forEach(b => {
+      b.hidden = b.dataset.div !== div;
+      b.style.display = b.dataset.div === div ? "block" : "none";
+    });
+    // hidden 속성만으로는 display:grid 가 이긴다 → style 로 직접 감춘다
+    const list = $("#divList");
+    list.hidden = true;
+    list.style.display = "none";
+    const sb = $("#divSearch").parentNode;
+    sb.hidden = true;
+    sb.style.display = "none";
     $("#conceptBody").innerHTML = '<button class="chip" id="backDiv">← 대단원 목록</button>';
     $("#backDiv").onclick = () => {
       $("#conceptBody").innerHTML = "";
-      $("#divList").hidden = false;
-      $("#divSearch").parentNode.hidden = false;
+      list.hidden = false;
+      list.style.display = "";
+      sb.hidden = false;
+      sb.style.display = "";
+      $$(".concept-block").forEach(b => { b.hidden = true; b.style.display = "none"; });
       $("#mobTitle").textContent = "개념";
     };
     $("#mobTitle").textContent = div;
