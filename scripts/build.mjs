@@ -731,6 +731,10 @@ function buildIndex(tree, base, css) {
     </div>
     <div class="exam-filters" id="examYearFilters" hidden></div>
     <div class="exam-filters" id="examDivFilters" hidden></div>
+    <div class="memosync">
+      <button class="chip" data-memo-sync>메모 동기화</button>
+      <span class="memostate" id="memoSyncState">이 기기에만</span>
+    </div>
     <p class="exam-count" id="examCount"></p>
   </div>
   <div id="examList" class="exam-list"></div>
@@ -782,10 +786,11 @@ ${extraRows}
 })();
 </script>`;
 
+  const memoScript = fs.readFileSync(path.join(TEMPLATES, "memo-sync.js"), "utf8");
   const examScript = fs.readFileSync(path.join(TEMPLATES, "exam-index.js"), "utf8");
   return buildPage({
     title: "가정의학과 기출 개념 단권화",
-    body: body + `<script>${examScript}</script>`,
+    body: body + `<script>${memoScript}</script><script>${examScript}</script>`,
     css,
     page: "index",
   });

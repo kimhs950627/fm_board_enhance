@@ -349,6 +349,10 @@ function build() {
     <button class="chip" data-kind="전문의시험">기출</button>
     <button class="chip" data-kind="인트레이닝">인트레이닝</button>
   </div>
+  <div class="memosync">
+    <button class="chip" data-memo-sync>메모 동기화</button>
+    <span class="memostate" id="memoSyncState">이 기기에만</span>
+  </div>
   <div id="quizCount" class="qcount"></div>
   <div id="quizList">${itemsHtml}</div>
 </div>
@@ -369,6 +373,7 @@ function build() {
   <button class="tab" role="tab" aria-selected="false" data-panel="search"><span class="ico">🔎</span>검색</button>
 </nav>
 
+<script src="memo-sync.js"></script>
 <script src="mobile-client.js"></script>
 </body>
 </html>
@@ -378,6 +383,7 @@ function build() {
   fs.writeFileSync(path.join(DIST, "index.html"), html, "utf8");
   fs.writeFileSync(path.join(DIST, "items.json"), JSON.stringify(itemsData), "utf8");
   fs.copyFileSync(path.join(TEMPLATES, "mobile-client.js"), path.join(DIST, "mobile-client.js"));
+  fs.copyFileSync(path.join(TEMPLATES, "memo-sync.js"), path.join(DIST, "memo-sync.js"));
   fs.cpSync(path.join(EXAM, "images"), path.join(DIST, "assets", "images"), { recursive: true });
   if (fs.existsSync(path.join(BASE, "assets"))) {
     // 개념 그림은 모바일 해상도로 줄여서 복사한다(원본 52MB → 수 MB)

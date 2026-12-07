@@ -9,7 +9,6 @@
   let state = {};
   try { state = JSON.parse(localStorage.getItem(STATE_KEY) || "{}"); } catch (e) { state = {}; }
   state.ans = state.ans || {};
-  state.memo = state.memo || {};
   const save = () => { try { localStorage.setItem(STATE_KEY, JSON.stringify(state)); } catch (e) {} };
 
   let ITEMS = [];
@@ -213,13 +212,17 @@
   }
 
   /* ---------- 메모 ---------- */
+  function memoText(id) {
+    return window.FMMemo ? FMMemo.get(id) : "";
+  }
+
   function toggleMemo(id) {
     const box = document.getElementById("memo-" + id);
     if (!box) return;
     box.hidden = !box.hidden;
     if (!box.hidden) {
       const ta = box.querySelector(".memoinput");
-      if (ta && !ta.value) ta.value = state.memo[id] || "";
+      if (ta && !ta.value) ta.value = memoText(id);
       if (ta) ta.focus();
     }
   }
@@ -229,8 +232,10 @@
     if (!ta) return;
     const id = ta.closest(".memobody").id.replace(/^memo-/, "");
     const val = ta.value;
-    state.memo[id] = val;
-    save();
+    ta.dataset.dirty = "1";
+    if (window.FMMemo) FMMemo.set(id, val);
+    const btn = document.querySelector('.memobtn[data-memo="' + id + '"]');
+    if (btn) btn.classList.toggle("has-memo", !!val.trim());
     const st = ta.parentNode.querySelector(".memostatus");
     if (st) {
       st.textContent = val.trim() ? "저장됨" : "지움";
@@ -240,14 +245,31 @@
   }
 
   function restoreMemo() {
-    Object.keys(state.memo).forEach(id => {
+    if (!window.FMMemo) return;
+    const all = FMMemo.all();
+    Object.keys(all).forEach(id => {
       const box = document.getElementById("memo-" + id);
       if (!box) return;
       const ta = box.querySelector(".memoinput");
-      if (ta) ta.value = state.memo[id] || "";
+      if (ta) ta.value = (all[id] && all[id].text) || "";
       const btn = document.querySelector('.memobtn[data-memo="' + id + '"]');
-      if (btn && state.memo[id]) btn.classList.add("has-memo");
+      if (btn) btn.classList.add("has-memo");
     });
+    FMMemo.bind(document.getElementById("memoSyncState"));
+    FMMemo.onChange((changed) => {
+      const again = FMMemo.all();
+      Object.keys(again).forEach(id => {
+        const text = (again[id] && again[id].text) || "";
+        const btn = document.querySelector('.memobtn[data-memo="' + id + '"]');
+        if (btn) btn.classList.toggle("has-memo", !!text);
+        const box = document.getElementById("memo-" + id);
+        if (!box) return;
+        const ta = box.querySelector(".memoinput");
+        // 다른 기기에서 들어온 값만 채운다(입력 중인 값을 덮지 않도록)
+        if (ta && text && !ta.value && !ta.dataset.dirty) ta.value = text;
+      });
+    });
+    FMMemo.pull();
   }
 
   /* ---------- 오답 ---------- */

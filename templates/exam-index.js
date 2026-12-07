@@ -11,7 +11,6 @@
   var state = {};
   try { state = JSON.parse(localStorage.getItem(STATE_KEY) || "{}"); } catch (e) { state = {}; }
   state.ans = state.ans || {};
-  state.memo = state.memo || {};
   var save = function () { try { localStorage.setItem(STATE_KEY, JSON.stringify(state)); } catch (e) {} };
 
   var items = [];
@@ -63,7 +62,7 @@
       '<div class="memowrap"><button class="memobtn" data-memo="' + esc(it.id) + '">✎ 메모</button>' +
       '<div class="memobody" id="imemo-' + esc(it.id) + '" hidden>' +
       '<textarea class="memoinput" rows="3" placeholder="이 문제에 대한 메모 (자동 저장)"></textarea>' +
-      '<div class="memostatus"></div></div></div></article>";
+      '<div class="memostatus"></div></div></div></article>';
   }
 
   function cards() { return Array.prototype.slice.call(root.querySelectorAll(".exam-q")); }
@@ -174,7 +173,7 @@
     box.hidden = !box.hidden;
     if (!box.hidden) {
       var ta = box.querySelector(".memoinput");
-      if (ta && !ta.value) ta.value = state.memo[b.dataset.memo] || "";
+      if (ta && !ta.value) ta.value = (window.FMMemo ? FMMemo.get(b.dataset.memo) : "");
       if (ta) ta.focus();
     }
   });
@@ -183,8 +182,7 @@
     var ta = e.target.closest(".memoinput");
     if (!ta) return;
     var id = ta.closest(".memobody").id.replace(/^imemo-/, "");
-    state.memo[id] = ta.value;
-    save();
+    if (window.FMMemo) FMMemo.set(id, ta.value);
     var st = ta.parentNode.querySelector(".memostatus");
     if (st) {
       st.textContent = ta.value.trim() ? "저장됨" : "지움";
@@ -225,14 +223,18 @@
       root.innerHTML = items.map(itemHtml).join("");
       buildFilters();
       restore();
-      Object.keys(state.memo).forEach(function (id) {
-        var box = document.getElementById('imemo-' + id);
-        if (!box) return;
-        var ta = box.querySelector('.memoinput');
-        if (ta) ta.value = state.memo[id] || '';
-        var btn = document.querySelector('.memobtn[data-memo="' + id + '"]');
-        if (btn && state.memo[id]) btn.classList.add('has-memo');
-      });
+      if (window.FMMemo) {
+        var mm = FMMemo.all();
+        Object.keys(mm).forEach(function (id) {
+          var box = document.getElementById('imemo-' + id);
+          if (!box) return;
+          var ta = box.querySelector('.memoinput');
+          if (ta) ta.value = (mm[id] && mm[id].text) || '';
+          var btn = document.querySelector('.memobtn[data-memo="' + id + '"]');
+          if (btn && mm[id] && mm[id].text) btn.classList.add('has-memo');
+        });
+        FMMemo.pull();
+      }
       setMode("all");
     })
     .catch(function () {
