@@ -131,10 +131,17 @@
   function setMode(m) {
     mode = m; randomSet = null;
     $$("#quizModes .mode").forEach(b => b.classList.toggle("on", b.dataset.mode === m));
-    $("#yearFilters").hidden = m !== "year";
-    $("#divFilters").hidden = m !== "subject";
-    $("#randomBar").hidden = m !== "random";
-    $("#kindFilters").hidden = m === "random";
+    const show = (sel, on) => {
+      const el = $(sel);
+      el.hidden = !on;
+      el.style.display = on ? "flex" : "none";
+    };
+    show("#yearFilters", m === "year");
+    show("#divFilters", m === "subject");
+    show("#kindFilters", m === "all");
+    const rb = $("#randomBar");
+    rb.hidden = m !== "random";
+    rb.style.display = m === "random" ? "" : "none";
     if (m === "random") { $("#yearFilters").hidden = true; $("#divFilters").hidden = true; }
     if (m === "year" || m === "subject" || m === "random") { yearFilter = "*"; divFilter = "*"; }
     if (m === "random") {

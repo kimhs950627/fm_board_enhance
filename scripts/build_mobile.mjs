@@ -211,7 +211,7 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
 .qimgs { display: grid; gap: 8px; margin: 0 0 12px; }
 .qimgs img { max-width: 100%; height: auto; border-radius: 8px; border: var(--hairline);
   background: var(--color-paper); }
-.filters { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 10px; margin-bottom: 6px;
+.filters { display: flex; flex-wrap: wrap; gap: 8px; overflow-x: auto; padding-bottom: 10px; margin-bottom: 6px;
   scrollbar-width: none; }
 .filters::-webkit-scrollbar { display: none; }
 .chip { flex: 0 0 auto; padding: 7px 13px; border-radius: 999px; border: 1px solid var(--color-border);
