@@ -20,9 +20,6 @@
  "slug": "2023-exam",
  "id": "2023-exam-11",
  "answer_raw": "5",
- "images": [
-  "exam/images/2023-exam/p0022-1.webp"
- ],
  "stem_clean": "20대 여자가 목이 아파서 약을 먹었으나 호전되지 않았다 편도 삼출물 있었으며 경부 림프절 압통 있었다. 시행한 혈액 검사 상에서 Hbv lab wbc lymphocyte monocyte 분포",
  "options_clean": [
   "항생제",
@@ -31,5 +28,6 @@
   "이부프로펜"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['hbv', 'lab'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['hbv', 'lab'] extra=[]",
+ "image_note": "그림(원문 참조)"
 }

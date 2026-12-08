@@ -25,9 +25,6 @@
  "slug": "2023-training",
  "id": "2023-training-36",
  "answer_raw": "IV 아데노신",
- "images": [
-  "exam/images/2023-training/p0033-1.webp"
- ],
  "stem_raw": "24세 여자가 가슴이 떨리고, 숨이 차며 어지러워서 응급실로 왔다. 이런 증상은 이번이 처음으로 혈압 96/68 mmHg, 맥박 156회/분, 호흡 24회/분, 체온 36.5℃이다. 심전도 <사진>이다. 조치는?",
  "stem_clean": "24세 여자가 가슴이 떨리고, 숨이 차며 어지러워서 응급실로 왔다. 이런 증상은 이번이 처음으로, 혈압 96/68 mmHg, 맥박 156회/분, 호흡 24회/분, 체온 36.5℃이다. 심전도는 <사진>과 같다. 조치는?",
  "options_raw": [
@@ -44,5 +41,9 @@
   "adenosine 정맥 주사",
   "metoprolol 경구 투여"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-training/p0034-m1.webp",
+  "exam/images/2023-training/p0034-m2.webp"
+ ]
 }

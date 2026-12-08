@@ -35,5 +35,9 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['10', '13600', '14.0', '15.9', '210000'] extra=[]",
- "image_note": "그림(원문 참조)"
+ "images": [
+  "exam/images/2025-training-1/p0051-m1.webp",
+  "exam/images/2025-training-1/p0051-m2.webp",
+  "exam/images/2025-training-1/p0052-m3.webp"
+ ]
 }

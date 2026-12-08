@@ -22,9 +22,6 @@
  "part": "문제",
  "slug": "2025-training-1",
  "id": "2025-training-1-hdaef6844",
- "images": [
-  "exam/images/2025-training-1/p0008-2.webp"
- ],
  "stem_raw": "40세 남자가 어제부터 열이 나고 온몸이 아프다며 왔다. 기침과 콧물이 있고 침 삼킬 때 목이 아프다. 7살 아들이 5일 전 비슷한 증상이 있었고, 감기약 복용 후 호전 중이다. 혈압 120/80 mmHg, 맥박 78회/분, 호흡 20회/분, 체온 39.2°C이다. 혈액검사 결과는 다음과 같다. 가슴 X선 <사진>이다. 추가 검사는? Hb 12.8 g/dL, WBC 4,600/mm³ (Neutro 42%, Lympho 45%), platelet 167,000/mm³, BUN/Cr 7.0/0.6 mg/dL, AST/ALT 28/31 U/L, CRP 5 mg/L (참고치, <10)",
  "stem_clean": "40세 남자가 어제부터 열이 나고 온몸이 아프다며 왔다. 기침과 콧물이 있고 침 삼킬 때 목이 아프다. 7살 아들이 5일 전 비슷한 증상이 있었고, 감기약 복용 후 호전 중이다. 혈압 120/80 mmHg, 맥박 78회/분, 호흡 20회/분, 체온 39.2°C이다. 혈액검사 결과는 다음과 같다. 가슴 X선 <사진>이다. 추가 검사는? Hb 12.8 g/dL, WBC 4,600/mm³ (Neutro 42%, Lympho 45%), platelet 167,000/mm³, BUN/Cr 7.0/0.6 mg/dL, AST/ALT 28/31 U/L, CRP 5 mg/L (참고치, <10)",
  "options_raw": [
@@ -41,5 +38,10 @@
   "legionella antibody",
   "Widal test"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2025-training-1/p0008-m1.webp",
+  "exam/images/2025-training-1/p0009-m2.webp",
+  "exam/images/2025-training-1/p0009-m3.webp"
+ ]
 }

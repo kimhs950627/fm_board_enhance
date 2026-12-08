@@ -23,9 +23,6 @@
  "slug": "2023-exam",
  "id": "2023-exam-92",
  "answer_raw": "3",
- "images": [
-  "exam/images/2023-exam/p0015-1.webp"
- ],
  "stem_raw": "61세 남자 건강검진 이상소견으로 내원함. 다음 해야할 검사는?",
  "stem_clean": "61세 남자가 건강검진에서 이상 소견을 보여 내원하였다. 다음으로 시행해야 할 검사는?",
  "options_raw": [
@@ -42,5 +39,6 @@
   "1년 후 추적검사",
   "식도 24시간 pH 검사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조)"
 }

@@ -20,9 +20,6 @@
  "part": "문제",
  "slug": "2022-exam",
  "id": "2022-exam-94",
- "images": [
-  "exam/images/2022-exam/p0027-1.webp"
- ],
  "stem_clean": "1교시 94번(99번인가..?) 30대 여자환자 변을 볼때 피가 묻어나서 내원. 통증은 없다. 대장내시경 주어짐. 굳이.. 찾아오자면 이런느낌인데 ㅠㅠ 잘모르겠습니다.",
  "options_clean": [
   "치핵",
@@ -32,5 +29,6 @@
   "항문탈출"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['1', '94', '99'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['1', '94', '99'] extra=[]",
+ "image_note": "그림(원문 참조)"
 }

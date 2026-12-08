@@ -39,5 +39,7 @@
   "알레르기접촉피부염"
  ],
  "rewrite": "ok",
- "image_note": "그림(원문 참조)"
+ "images": [
+  "exam/images/2025-training-1/p0082-m1.webp"
+ ]
 }

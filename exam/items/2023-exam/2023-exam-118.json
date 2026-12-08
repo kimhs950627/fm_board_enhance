@@ -24,9 +24,6 @@
  "part": "문제",
  "slug": "2023-exam",
  "id": "2023-exam-118",
- "images": [
-  "exam/images/2023-exam/p0019-1.webp"
- ],
  "stem_clean": "류마티스 관절염 있어 mtx 스테로이드 복용 중인 여자 환자, 골밀도검사 사진 제시되고 골다공증 소견. 치료는? (댓글로 받은 추가정보1: 골다공증 여성 폐경전 여성으로, normal curve에서 거의 3SD 벗어났고 z-score도 -3점대. femur사진은 주어지지 않음. 골다공증 골절력은 없었는데, 폐경 전 여성인데도 osteoporosis 심한 초고위험군으로 골형성제를 줘야하나 고민되는 문제였다고) (댓글 추가정보2: 30대 중후반 여성)",
  "options_clean": [
   "Raloxifene",
@@ -36,5 +33,6 @@
   "Romosozumab"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['1', '2', 'mtx', 'normal', 'osteoporosis'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['1', '2', 'mtx', 'normal', 'osteoporosis'] extra=[]",
+ "image_note": "그림(원문 참조)"
 }

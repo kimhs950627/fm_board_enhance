@@ -45,5 +45,7 @@
   "?block"
  ],
  "rewrite": "ok",
- "image_note": "그림(원문 참조)"
+ "images": [
+  "exam/images/2025-training-2/p0131-m1.webp"
+ ]
 }

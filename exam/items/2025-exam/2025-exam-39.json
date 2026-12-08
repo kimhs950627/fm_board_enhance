@@ -20,9 +20,6 @@
  "part": "문제",
  "slug": "2025-exam",
  "id": "2025-exam-39",
- "images": [
-  "exam/images/2025-exam/p0021-1.webp"
- ],
  "stem_clean": "58세 남자가 6개월 전부터 점차 악화되는 배뇨 증상으로 내원하였다. 소변 줄기가 약해지고, 배뇨 시작이 늦어지며, 소변을 본 뒤에도 잔뇨감이 있다. 절박뇨나 요실금은 없다. 발열, 배뇨통, 혈뇨도 없다. 직장수지검사(DRE): 정상 U/A : 감염 소견 없음 PSA 2.0 ng/mL 배뇨 후 잔뇨량(PVR) 150 mL 다음 중 이 환자에게 가장 적절한 초기 약물치료는?",
  "options_clean": [
   "Oxybutynin",
@@ -32,5 +29,6 @@
   "Sildena`l"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['sildena'] extra=['sildenafil']"
+ "rewrite_reject": "token_mismatch missing=['sildena'] extra=['sildenafil']",
+ "image_note": "그림(원문 참조)"
 }

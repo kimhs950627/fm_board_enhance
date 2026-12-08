@@ -25,5 +25,8 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "ok",
- "image_note": "그림(원문 참조): 손바닥에 붉은 반점과 수포가 있는 모습"
+ "images": [
+  "exam/images/2021-exam/p0041-m1.webp",
+  "exam/images/2021-exam/p0042-m2.webp"
+ ]
 }

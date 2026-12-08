@@ -20,9 +20,6 @@
  "part": "문제",
  "slug": "2025-exam",
  "id": "2025-exam-67",
- "images": [
-  "exam/images/2025-exam/p0034-1.webp"
- ],
  "stem_clean": "34세여성 화재현장에서 불이 몸에 옮겨붙으며 옷이 약간 팔다리에 붙어있는 상태로 내원하였다, v/s stable 현재 몸에 옷이 일부 붙어있고 우측 팔,다리에 수포 약간 있었다. 치료는?",
  "options_clean": [
   "수포 흡인",
@@ -32,5 +29,6 @@
   "옷을 전부 벗긴후 hexachloride로 소독"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['stable'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['stable'] extra=[]",
+ "image_note": "그림(원문 참조)"
 }

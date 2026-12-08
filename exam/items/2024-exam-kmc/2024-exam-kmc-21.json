@@ -23,7 +23,9 @@
  "slug": "2024-exam-kmc",
  "id": "2024-exam-kmc-21",
  "answer_raw": "1",
- "images": [],
+ "images": [
+  "exam/images/2024-exam-kmc/p0022-m1.webp"
+ ],
  "stem_clean": "50대 남자가 건강검진에서 분변잠혈검사(+) 나와서 대장내시경 실시하였다. 내장내시경상 용종12개 발견되었고, 조직검사상 전부 tubuloadenoma, low grade dysplasia 확인되었다. 이후 다음 대장내시경f/u 주기는?",
  "options_clean": [
   "1년 뒤 대장내시경 확인",
@@ -33,6 +35,5 @@
   "10년 뒤 대장내시경 확인"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['dysplasia'] extra=[]",
- "image_note": "그림(원문 참조): High quality baseline colonoscopy 상자에서 여러 폴립 소견이 화살표로 Recommendations for post-polypectomy surveillance 상자로 이어지는 추적 검사 주기 도표. >10 Adenomas는 1 year, Adenoma ≥10 mm·5-10 Adenomas·Adenoma with villous or tubulovillous·Adenoma with high-grade dysplasia·Traditional serrated adenoma·Sessile serrated lesion with dysplasia·Serrated polyp ≥10 mm·≥5 Sessile serrated lesions은 3 years, 3-4 Adenomas·3-4 Sessile serrated lesions은 5-5 years, Colonoscopy without high-risk findings은 5-10 years로 표시됨"
+ "rewrite_reject": "token_mismatch missing=['dysplasia'] extra=[]"
 }

@@ -20,9 +20,6 @@
  "part": "문제",
  "slug": "2025-exam",
  "id": "2025-exam-36",
- "images": [
-  "exam/images/2025-exam/p0019-1.webp"
- ],
  "stem_clean": "50대 남자 5일간 지속되는 딸꾹질로 내원, 이전에 위암으로 subtotal gastrectomy 시행한 병력 존재. 과음, 과식하면 나타난다고 하며 한달에 몇 번씩 (1-2번) 재발한다고 함. 치료는?",
  "options_clean": [
   "금식",
@@ -32,5 +29,9 @@
   "클로르프로마진"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['gastrectomy'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['gastrectomy'] extra=[]",
+ "images": [
+  "exam/images/2025-exam/p0020-m1.webp",
+  "exam/images/2025-exam/p0020-m2.webp"
+ ]
 }

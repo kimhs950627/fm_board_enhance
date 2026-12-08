@@ -23,7 +23,5 @@
  "options_clean": [],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['anti'] extra=[]",
- "images": [
-  "exam/images/2023-exam-sol/p0088-1.webp"
- ]
+ "image_note": "그림(원문 참조)"
 }

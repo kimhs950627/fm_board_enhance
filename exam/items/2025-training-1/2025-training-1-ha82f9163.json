@@ -22,9 +22,6 @@
  "part": "문제",
  "slug": "2025-training-1",
  "id": "2025-training-1-ha82f9163",
- "images": [
-  "exam/images/2025-training-1/p0021-1.webp"
- ],
  "stem_raw": "34세 여자가 자주 발생하는 편두통으로 왔다. 대학 졸업 때부터 두통이 시작되었다. 가계도에서 환자의 딸과 가장 가까운 관계인 사람은?",
  "stem_clean": "34세 여자가 자주 발생하는 편두통으로 왔다. 대학 졸업 때부터 두통이 시작되었다. 가계도에서 환자의 딸과 가장 가까운 관계인 사람은?",
  "options_raw": [
@@ -41,5 +38,8 @@
   "친정 어머니",
   "친정 아버지"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2025-training-1/p0021-m1.webp"
+ ]
 }

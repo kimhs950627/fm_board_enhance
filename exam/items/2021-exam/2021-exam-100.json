@@ -22,9 +22,6 @@
  "slug": "2021-exam",
  "id": "2021-exam-100",
  "answer_raw": "마",
- "images": [
-  "exam/images/2021-exam/p0041-1.webp"
- ],
  "stem_clean": "18세 남자가 식빵에 딸기잼 발라먹고 갑자기 호흡곤란 생겨서 응급실 내원함 혈압 80/50으로 떨어지고 SpO2 88% 체크되었다. 조치 후 혈압 정상으로 돌아왔을 때 이 사람이 퇴원하고 다녀야 할 것은 무엇인가?",
  "options_clean": [
   "경구 항히스타민제",
@@ -33,5 +30,6 @@
   "에피네프린 주사"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['spo2'] extra=['2']"
+ "rewrite_reject": "token_mismatch missing=['spo2'] extra=['2']",
+ "image_note": "그림(원문 참조)"
 }

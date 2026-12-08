@@ -21,9 +21,6 @@
  "slug": "2024-exam",
  "id": "2024-exam-87",
  "answer_raw": "3",
- "images": [
-  "exam/images/2024-exam/p0059-1.webp"
- ],
  "stem_clean": "60세 남자, 시행한 대장내시경 상 distal T colon 0.8cm / sig. colon 1.5cm polyp 발견, 둘다 조직검사상 focal high grade dysplasia 를 일부 포함한 관상선종으로 나왔을 때 올바른 처치는?",
  "options_clean": [
   "경과관찰",
@@ -33,5 +30,6 @@
   "전결장절제술"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['colon', 'dysplasia', 'polyp', 'sig'] extra=['sigmoid', 'transverse']"
+ "rewrite_reject": "token_mismatch missing=['colon', 'dysplasia', 'polyp', 'sig'] extra=['sigmoid', 'transverse']",
+ "image_note": "그림(원문 참조)"
 }

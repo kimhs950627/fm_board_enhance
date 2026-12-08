@@ -33,5 +33,8 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['hyphae'] extra=[]",
- "image_note": "그림(원문 참조)"
+ "images": [
+  "exam/images/2020-training/p0144-m1.webp",
+  "exam/images/2020-training/p0144-m2.webp"
+ ]
 }

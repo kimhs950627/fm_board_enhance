@@ -42,6 +42,8 @@
   "척추 X선 검사 추적"
  ],
  "rewrite": "ok",
- "images": [],
- "image_note": "그림(원문 참조): 척추 X선 <사진>"
+ "images": [
+  "exam/images/2023-training/p0048-m1.webp",
+  "exam/images/2023-training/p0048-m2.webp"
+ ]
 }

@@ -1,0 +1,1636 @@
+{
+ "stats": {
+  "ok": 145,
+  "nocand": 26,
+  "nomatch": 72,
+  "error": 0
+ },
+ "details": [
+  {
+   "slug": "2020-exam",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2020-exam/p0003-m1.webp"
+   ]
+  },
+  {
+   "slug": "2020-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2020-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2020-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2020-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2020-training/p0082-m1.webp"
+   ]
+  },
+  {
+   "slug": "2020-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2020-training/p0080-m1.webp",
+    "exam/images/2020-training/p0080-m2.webp"
+   ]
+  },
+  {
+   "slug": "2020-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2020-training/p0120-m1.webp",
+    "exam/images/2020-training/p0120-m2.webp",
+    "exam/images/2020-training/p0121-m3.webp"
+   ]
+  },
+  {
+   "slug": "2020-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2020-training/p0019-m1.webp",
+    "exam/images/2020-training/p0019-m2.webp"
+   ]
+  },
+  {
+   "slug": "2020-training",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2020-training",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2020-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2020-training/p0151-m1.webp",
+    "exam/images/2020-training/p0151-m2.webp"
+   ]
+  },
+  {
+   "slug": "2020-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2020-training/p0153-m1.webp",
+    "exam/images/2020-training/p0153-m2.webp"
+   ]
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2021-exam/p0057-m1.webp"
+   ]
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2021-exam/p0041-m1.webp",
+    "exam/images/2021-exam/p0042-m2.webp"
+   ]
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2021-exam/p0019-m1.webp",
+    "exam/images/2021-exam/p0019-m2.webp"
+   ]
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2021-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2021-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2021-training/p0143-m1.webp",
+    "exam/images/2021-training/p0144-m2.webp"
+   ]
+  },
+  {
+   "slug": "2021-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2021-training/p0133-m1.webp",
+    "exam/images/2021-training/p0133-m2.webp",
+    "exam/images/2021-training/p0134-m3.webp"
+   ]
+  },
+  {
+   "slug": "2021-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2021-training/p0152-m1.webp",
+    "exam/images/2021-training/p0153-m2.webp"
+   ]
+  },
+  {
+   "slug": "2021-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2021-training/p0071-m1.webp",
+    "exam/images/2021-training/p0071-m2.webp",
+    "exam/images/2021-training/p0072-m3.webp"
+   ]
+  },
+  {
+   "slug": "2021-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2021-training/p0026-m1.webp"
+   ]
+  },
+  {
+   "slug": "2021-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2021-training/p0065-m1.webp",
+    "exam/images/2021-training/p0065-m2.webp"
+   ]
+  },
+  {
+   "slug": "2021-training",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2021-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2021-training/p0100-m1.webp"
+   ]
+  },
+  {
+   "slug": "2021-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2021-training/p0078-m1.webp"
+   ]
+  },
+  {
+   "slug": "2021-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2021-training/p0073-m1.webp"
+   ]
+  },
+  {
+   "slug": "2021-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2021-training/p0143-m1.webp",
+    "exam/images/2021-training/p0144-m2.webp"
+   ]
+  },
+  {
+   "slug": "2022-exam",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2022-exam",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2022-exam",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2022-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2022-exam",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-exam/p0032-m1.webp",
+    "exam/images/2022-exam/p0032-m2.webp"
+   ]
+  },
+  {
+   "slug": "2022-exam",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2022-exam",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2022-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2022-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2022-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2022-exam",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-exam/p0047-m1.webp",
+    "exam/images/2022-exam/p0047-m2.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0004-m1.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0128-m1.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0121-m1.webp",
+    "exam/images/2022-training/p0121-m2.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0113-m1.webp",
+    "exam/images/2022-training/p0113-m2.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0007-m1.webp",
+    "exam/images/2022-training/p0007-m2.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0011-m1.webp",
+    "exam/images/2022-training/p0011-m2.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0016-m1.webp",
+    "exam/images/2022-training/p0016-m2.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0051-m1.webp",
+    "exam/images/2022-training/p0051-m2.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0033-m1.webp",
+    "exam/images/2022-training/p0033-m2.webp",
+    "exam/images/2022-training/p0033-m3.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0044-m1.webp",
+    "exam/images/2022-training/p0044-m2.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0042-m1.webp",
+    "exam/images/2022-training/p0042-m2.webp",
+    "exam/images/2022-training/p0042-m3.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0049-m1.webp",
+    "exam/images/2022-training/p0049-m2.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0128-m1.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0110-m1.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0076-m1.webp",
+    "exam/images/2022-training/p0076-m2.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0071-m1.webp",
+    "exam/images/2022-training/p0071-m2.webp"
+   ]
+  },
+  {
+   "slug": "2022-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2022-training/p0096-m1.webp",
+    "exam/images/2022-training/p0096-m2.webp"
+   ]
+  },
+  {
+   "slug": "2023-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2023-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2023-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2023-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2023-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2023-exam",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-exam/p0010-m1.webp"
+   ]
+  },
+  {
+   "slug": "2023-exam",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-exam/p0026-m1.webp"
+   ]
+  },
+  {
+   "slug": "2023-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2023-exam",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-exam/p0019-m1.webp"
+   ]
+  },
+  {
+   "slug": "2023-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2023-exam-sol",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0002-m1.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0011-m1.webp",
+    "exam/images/2023-training/p0011-m2.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0103-m1.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2023-training",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0012-m1.webp",
+    "exam/images/2023-training/p0012-m2.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0101-m1.webp",
+    "exam/images/2023-training/p0101-m2.webp",
+    "exam/images/2023-training/p0101-m3.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0023-m1.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0013-m1.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0028-m1.webp",
+    "exam/images/2023-training/p0028-m2.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0014-m1.webp",
+    "exam/images/2023-training/p0014-m2.webp",
+    "exam/images/2023-training/p0014-m3.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0029-m1.webp",
+    "exam/images/2023-training/p0029-m2.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0048-m1.webp",
+    "exam/images/2023-training/p0048-m2.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0038-m1.webp",
+    "exam/images/2023-training/p0038-m2.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0006-m1.webp",
+    "exam/images/2023-training/p0006-m2.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0033-m1.webp",
+    "exam/images/2023-training/p0033-m2.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0034-m1.webp",
+    "exam/images/2023-training/p0034-m2.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0060-m1.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0067-m1.webp"
+   ]
+  },
+  {
+   "slug": "2023-training",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2023-training/p0080-m1.webp",
+    "exam/images/2023-training/p0080-m2.webp"
+   ]
+  },
+  {
+   "slug": "2024-exam",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2024-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2024-exam-kmc",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2024-exam-kmc",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2024-exam-kmc",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2024-exam-kmc",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2024-exam-kmc",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2024-exam-kmc",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2024-exam-kmc",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2024-exam-kmc/p0049-m1.webp"
+   ]
+  },
+  {
+   "slug": "2024-exam-kmc",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2024-exam-kmc/p0022-m1.webp"
+   ]
+  },
+  {
+   "slug": "2024-exam-kmc",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2024-exam-kmc",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2024-exam-kmc/p0072-m1.webp",
+    "exam/images/2024-exam-kmc/p0072-m2.webp"
+   ]
+  },
+  {
+   "slug": "2024-exam-kmc",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2024-exam-kmc",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-exam/p0006-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-exam/p0012-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-exam/p0020-m1.webp",
+    "exam/images/2025-exam/p0020-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-exam",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-exam/p0033-m1.webp",
+    "exam/images/2025-exam/p0033-m2.webp",
+    "exam/images/2025-exam/p0033-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0042-m1.webp",
+    "exam/images/2025-training-1/p0042-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0051-m1.webp",
+    "exam/images/2025-training-1/p0051-m2.webp",
+    "exam/images/2025-training-1/p0052-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0002-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0013-m1.webp",
+    "exam/images/2025-training-1/p0013-m2.webp",
+    "exam/images/2025-training-1/p0013-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0040-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0030-m1.webp",
+    "exam/images/2025-training-1/p0030-m2.webp",
+    "exam/images/2025-training-1/p0031-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0010-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0018-m1.webp",
+    "exam/images/2025-training-1/p0018-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0034-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0058-m1.webp",
+    "exam/images/2025-training-1/p0058-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0062-m1.webp",
+    "exam/images/2025-training-1/p0062-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0028-m1.webp",
+    "exam/images/2025-training-1/p0028-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0082-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0003-m1.webp",
+    "exam/images/2025-training-1/p0003-m2.webp",
+    "exam/images/2025-training-1/p0004-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0048-m1.webp",
+    "exam/images/2025-training-1/p0048-m2.webp",
+    "exam/images/2025-training-1/p0049-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0028-m1.webp",
+    "exam/images/2025-training-1/p0028-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0015-m1.webp",
+    "exam/images/2025-training-1/p0015-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0056-m1.webp",
+    "exam/images/2025-training-1/p0056-m2.webp",
+    "exam/images/2025-training-1/p0056-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0021-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0052-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0052-m1.webp",
+    "exam/images/2025-training-1/p0052-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0008-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0080-m1.webp",
+    "exam/images/2025-training-1/p0080-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0008-m1.webp",
+    "exam/images/2025-training-1/p0009-m2.webp",
+    "exam/images/2025-training-1/p0009-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0017-m1.webp",
+    "exam/images/2025-training-1/p0017-m2.webp",
+    "exam/images/2025-training-1/p0018-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0083-m1.webp",
+    "exam/images/2025-training-1/p0083-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0080-m1.webp",
+    "exam/images/2025-training-1/p0080-m2.webp",
+    "exam/images/2025-training-1/p0081-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0064-m1.webp",
+    "exam/images/2025-training-1/p0065-m2.webp",
+    "exam/images/2025-training-1/p0065-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0059-m1.webp",
+    "exam/images/2025-training-1/p0059-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0032-m1.webp",
+    "exam/images/2025-training-1/p0032-m2.webp",
+    "exam/images/2025-training-1/p0032-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-1",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1/p0073-m1.webp",
+    "exam/images/2025-training-1/p0073-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0041-m1.webp",
+    "exam/images/2025-training-1-ans/p0042-m2.webp",
+    "exam/images/2025-training-1-ans/p0042-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0040-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0034-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0051-m1.webp",
+    "exam/images/2025-training-1-ans/p0051-m2.webp",
+    "exam/images/2025-training-1-ans/p0052-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0010-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0051-m1.webp",
+    "exam/images/2025-training-1-ans/p0052-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0002-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0028-m1.webp",
+    "exam/images/2025-training-1-ans/p0028-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0080-m1.webp",
+    "exam/images/2025-training-1-ans/p0080-m2.webp",
+    "exam/images/2025-training-1-ans/p0081-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0062-m1.webp",
+    "exam/images/2025-training-1-ans/p0062-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0013-m1.webp",
+    "exam/images/2025-training-1-ans/p0013-m2.webp",
+    "exam/images/2025-training-1-ans/p0013-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0082-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0048-m1.webp",
+    "exam/images/2025-training-1-ans/p0048-m2.webp",
+    "exam/images/2025-training-1-ans/p0049-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0028-m1.webp",
+    "exam/images/2025-training-1-ans/p0028-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0015-m1.webp",
+    "exam/images/2025-training-1-ans/p0015-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0032-m1.webp",
+    "exam/images/2025-training-1-ans/p0032-m2.webp",
+    "exam/images/2025-training-1-ans/p0032-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0056-m1.webp",
+    "exam/images/2025-training-1-ans/p0056-m2.webp",
+    "exam/images/2025-training-1-ans/p0056-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0008-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0052-m1.webp",
+    "exam/images/2025-training-1-ans/p0052-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0008-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0021-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0083-m1.webp",
+    "exam/images/2025-training-1-ans/p0083-m2.webp",
+    "exam/images/2025-training-1-ans/p0084-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0017-m1.webp",
+    "exam/images/2025-training-1-ans/p0017-m2.webp",
+    "exam/images/2025-training-1-ans/p0018-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0059-m1.webp",
+    "exam/images/2025-training-1-ans/p0059-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0080-m1.webp",
+    "exam/images/2025-training-1-ans/p0080-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0064-m1.webp",
+    "exam/images/2025-training-1-ans/p0065-m2.webp",
+    "exam/images/2025-training-1-ans/p0065-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-1-ans/p0073-m1.webp",
+    "exam/images/2025-training-1-ans/p0073-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-1-ans",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0161-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0175-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0162-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0190-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0196-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0048-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0054-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0079-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0203-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0089-m1.webp",
+    "exam/images/2025-training-2/p0090-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0076-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0093-m1.webp",
+    "exam/images/2025-training-2/p0093-m2.webp",
+    "exam/images/2025-training-2/p0094-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0081-m1.webp",
+    "exam/images/2025-training-2/p0082-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0115-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "nocand",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0108-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0148-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0138-m1.webp",
+    "exam/images/2025-training-2/p0139-m2.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0205-m1.webp",
+    "exam/images/2025-training-2/p0205-m2.webp",
+    "exam/images/2025-training-2/p0205-m3.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "nomatch",
+   "paths": null
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0131-m1.webp"
+   ]
+  },
+  {
+   "slug": "2025-training-2",
+   "kind": "ok",
+   "paths": [
+    "exam/images/2025-training-2/p0016-m1.webp"
+   ]
+  }
+ ]
+}

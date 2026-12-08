@@ -23,8 +23,7 @@
  "slug": "2025-training-1-ans",
  "id": "2025-training-1-ans-h91e93a67",
  "images": [
-  "exam/images/2025-training-1-ans/p0053-1.webp",
-  "exam/images/2025-training-1-ans/p0053-2.webp"
+  "exam/images/2025-training-1-ans/p0053-1-c.webp"
  ],
  "stem_raw": "산과력 0-0-0-0인 40세 임신 34주 임신부가 오늘 오전에 하혈이 있어서 왔다. 하혈 당시 통증은 없었다. 산부인과 초음파 <사진>이다. 진단은?",
  "stem_clean": "산과력 0-0-0-0인 40세 임신 34주 임신부가 오늘 오전에 하혈이 있어서 왔다. 하혈 당시 통증은 없었다. 산부인과 초음파 사진은 다음과 같다. 진단은?",

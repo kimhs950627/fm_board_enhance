@@ -23,6 +23,8 @@
  "options_clean": [],
  "rewrite": "raw",
  "rewrite_reject": "empty",
- "images": [],
- "image_note": "그림(원문 참조): 워터마크 'KMC 2025.02'가 대각선으로 표시된 빈 표"
+ "images": [
+  "exam/images/2024-exam-kmc/p0072-m1.webp",
+  "exam/images/2024-exam-kmc/p0072-m2.webp"
+ ]
 }

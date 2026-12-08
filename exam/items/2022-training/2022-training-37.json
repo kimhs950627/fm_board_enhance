@@ -35,6 +35,8 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['antiplatelet', 'change', 'counterpulation', 'enhanced', 'external'] extra=[]",
- "images": [],
- "image_note": "그림(원문 참조): 관상동맥 CT 사진"
+ "images": [
+  "exam/images/2022-training/p0044-m1.webp",
+  "exam/images/2022-training/p0044-m2.webp"
+ ]
 }

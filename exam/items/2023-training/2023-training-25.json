@@ -35,6 +35,7 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['0.34', '1.3', '110', '14.0', '220'] extra=[]",
- "images": [],
- "image_note": "그림(원문 참조): 발 <사진>"
+ "images": [
+  "exam/images/2023-training/p0023-m1.webp"
+ ]
 }

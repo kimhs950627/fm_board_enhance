@@ -22,7 +22,9 @@
  "part": "문제",
  "slug": "2025-exam",
  "id": "2025-exam-11",
- "images": [],
+ "images": [
+  "exam/images/2025-exam/p0006-m1.webp"
+ ],
  "stem_raw": "다음가계도를 보고 틀린 것을 고르시오",
  "stem_clean": "다음 가계도를 보고 틀린 것을 고르시오.",
  "options_raw": [
@@ -39,6 +41,5 @@
   "환자의 자식은 일란성 쌍둥이다.",
   "환자는 동거 중이다."
  ],
- "rewrite": "ok",
- "image_note": "그림(원문 참조): 가계도"
+ "rewrite": "ok"
 }

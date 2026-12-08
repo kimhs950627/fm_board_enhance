@@ -40,5 +40,9 @@
   "기관지확장증"
  ],
  "rewrite": "ok",
- "image_note": "그림(원문 참조)"
+ "images": [
+  "exam/images/2025-training-1/p0013-m1.webp",
+  "exam/images/2025-training-1/p0013-m2.webp",
+  "exam/images/2025-training-1/p0013-m3.webp"
+ ]
 }

@@ -22,7 +22,11 @@
  "part": "문제",
  "slug": "2025-training-1",
  "id": "2025-training-1-heb8bbc89",
- "images": [],
+ "images": [
+  "exam/images/2025-training-1/p0064-m1.webp",
+  "exam/images/2025-training-1/p0065-m2.webp",
+  "exam/images/2025-training-1/p0065-m3.webp"
+ ],
  "stem_raw": "52세 여자가 열이 나고 왼쪽팔이 부었다며 왔다. 하루 전부터 하루 종일 열감이 있고 집에서 열을 재어보니 37.6°C까지 측정되었다. 오한이 동반된다. 6일 전 폐렴구균 예방접종을 맞은 뒤부터 주사 부위에 통증이 심하고 컨디션이 좋지 않았으나 참고 있었다. 이상지질혈증으로 복약 중이며 페니실린계 항생제에 아나필락시스 병력이 있다. 혈압 126/86 mmHg, 맥박 96회/분, 호흡 16회/분, 체온 37.7°C이다. 왼쪽 어깨 예방접종 주사부위가 빨갛게 붓고 열감이 느껴진다. 단단하며 압통이 있다. 혈액검사 결과는 다음과 같다. 왼쪽 어깨 <사진> 이다. 치료는? Hb 12.8 g/dL, WBC 11,800/mm³ (Neut 80%), platelet 144,000/mm³, FBS 118 mg/dL, HbA1c 6.4%, BUN/Cr 20/0.8 mg/dL, Na⁺/K⁺/Cl⁻ 142/5.0/110 mEq/L, Ca/P 10.0/4.1 mg/dL AST/ALT/GGT 30/34/30 U/L, ALP 60 U/L, total/direct bilirubin 1.0/0.2 mg/dL, T-C/TG/HDL-C/LDL-C 200/153/45/62 mg/dL, ESR 48 mm/hr, CRP 35.2 mg/L (참고치, <10)",
  "stem_clean": "52세 여자가 열이 나고 왼쪽 팔이 부었다며 내원하였다. 하루 전부터 하루 종일 열감이 있었고 집에서 체온을 재어보니 37.6°C까지 측정되었다. 오한이 동반된다. 6일 전 폐렴구균 예방접종을 맞은 뒤부터 주사 부위에 통증이 심하고 컨디션이 좋지 않았으나 참고 있었다. 이상지질혈증으로 복약 중이며 페니실린계 항생제에 아나필락시스 병력이 있다. 혈압 126/86 mmHg, 맥박 96회/분, 호흡 16회/분, 체온 37.7°C이다. 왼쪽 어깨 예방접종 주사 부위가 빨갛게 붓고 열감이 느껴진다. 단단하며 압통이 있다. 혈액검사 결과는 다음과 같다. 왼쪽 어깨 <사진>이다. 치료는? Hb 12.8 g/dL, WBC 11,800/mm³ (Neut 80%), platelet 144,000/mm³, FBS 118 mg/dL, HbA1c 6.4%, BUN/Cr 20/0.8 mg/dL, Na⁺/K⁺/Cl⁻ 142/5.0/110 mEq/L, Ca/P 10.0/4.1 mg/dL, AST/ALT/GGT 30/34/30 U/L, ALP 60 U/L, total/direct bilirubin 1.0/0.2 mg/dL, T-C/TG/HDL-C/LDL-C 200/153/45/62 mg/dL, ESR 48 mm/hr, CRP 35.2 mg/L (참고치 <10)",
  "options_raw": [
@@ -39,6 +43,5 @@
   "ciprofloxacin 경구 투여",
   "roxithromycin 경구 투여"
  ],
- "rewrite": "ok",
- "image_note": "그림(원문 참조): 왼쪽 어깨에 붉게 부어오른 피부를 손으로 만지고 있는 사진"
+ "rewrite": "ok"
 }

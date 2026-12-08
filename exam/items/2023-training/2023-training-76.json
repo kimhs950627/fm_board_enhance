@@ -21,9 +21,6 @@
  "slug": "2023-training",
  "id": "2023-training-76",
  "answer_raw": "다",
- "images": [
-  "exam/images/2023-training/p0067-1.webp"
- ],
  "stem_raw": "55세 여자가 건강검진에서 RPR 양성이라고 하여 왔다. 열, 오한, 피부 발진, 성기 궤양 등의 증상은 없다. 첫 임신 때 매독 검사 양성으로 페니실린 주사를 3번 맞은 적은 있다. 3년 전부터 고혈압과 당뇨병 이상지질혈증으로 약물 복용을 하고 있다. 혈액검사는 다음과 같다. 조치는? FTA-ABS IgG (+) FTA-ABS IgM (-) VDRL titer 1:16",
  "stem_clean": "55세 여자가 건강검진에서 RPR 양성이라고 하여 왔다. 열, 오한, 피부 발진, 성기 궤양 등의 증상은 없다. 첫 임신 때 매독 검사 양성으로 페니실린 주사를 3번 맞은 적이 있다. 3년 전부터 고혈압, 당뇨병, 이상지질혈증으로 약물을 복용하고 있다. 혈액검사는 다음과 같다. 조치는? FTA-ABS IgG (+), FTA-ABS IgM (-), VDRL titer 1:16",
  "options_raw": [
@@ -40,5 +37,6 @@
   "6개월 후 TPPA IgG 정량 검사",
   "6개월 후 FTA-ABS IgG 정량 검사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조)"
 }

@@ -34,6 +34,9 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['1.73', '1.87', '2.87', '28', '36.6'] extra=[]",
- "images": [],
- "image_note": "그림(원문 참조): 오른발 사진 <사진1>; 발 이중에너지컴퓨터단층촬영 (Dual-energy CT) <사진2>"
+ "images": [
+  "exam/images/2022-training/p0042-m1.webp",
+  "exam/images/2022-training/p0042-m2.webp",
+  "exam/images/2022-training/p0042-m3.webp"
+ ]
 }

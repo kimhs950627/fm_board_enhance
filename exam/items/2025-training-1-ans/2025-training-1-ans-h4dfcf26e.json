@@ -39,5 +39,8 @@
   "prednisolone"
  ],
  "rewrite": "ok",
- "image_note": "그림(원문 참조)"
+ "images": [
+  "exam/images/2025-training-1-ans/p0062-m1.webp",
+  "exam/images/2025-training-1-ans/p0062-m2.webp"
+ ]
 }

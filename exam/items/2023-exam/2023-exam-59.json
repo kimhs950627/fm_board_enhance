@@ -36,6 +36,7 @@
   "Primidone"
  ],
  "rewrite": "ok",
- "images": [],
- "image_note": "그림(원문 참조): 손으로 그린 듯한 불규칙한 동심원 형태의 선 그림"
+ "images": [
+  "exam/images/2023-exam/p0010-m1.webp"
+ ]
 }

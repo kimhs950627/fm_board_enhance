@@ -20,9 +20,6 @@
  "part": "문제",
  "slug": "2025-exam",
  "id": "2025-exam-66",
- "images": [
-  "exam/images/2025-exam/p0033-1.webp"
- ],
  "stem_raw": "35세 여자 우울하고 담배가 유일하게 사는 낙이라며 하루 3갑의 담배를 핀다. 금연을 생각할 때 1차약제로 적합한 것은?",
  "stem_clean": "35세 여자가 우울하고 담배가 유일하게 사는 낙이라며 하루 3갑의 담배를 피운다. 금연을 생각할 때 1차 약제로 적합한 것은?",
  "options_raw": [
@@ -39,5 +36,6 @@
   "citalopram",
   "mirtazapine"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조)"
 }

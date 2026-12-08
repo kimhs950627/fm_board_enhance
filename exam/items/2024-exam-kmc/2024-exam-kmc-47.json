@@ -34,6 +34,7 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['ray'] extra=['air', 'x-ray']",
- "images": [],
- "image_note": "그림(원문 참조): 눈에 실핏줄 보이는 사진; 부비동x ray: 약간의air ﬂuid level?"
+ "images": [
+  "exam/images/2024-exam-kmc/p0049-m1.webp"
+ ]
 }

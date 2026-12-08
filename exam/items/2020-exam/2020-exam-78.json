@@ -21,9 +21,6 @@
  "slug": "2020-exam",
  "id": "2020-exam-78",
  "answer_raw": "4",
- "images": [
-  "exam/images/2020-exam/p0015-1.webp"
- ],
  "stem_clean": "50세 남자 178cm 80kg 요산 8.2(정상3-7) 고혈압과 고지혈증이 있어서 thiazide와 atovastatin치료 하고 있었다. 다음 중 옳은 것은? Thiazide를 losartan으로 바꾼다. (족보 문제였습니다)",
  "options_clean": [
   "allopurinol 투여",
@@ -33,5 +30,6 @@
   "ator 를 중단(??확실치않음)"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['arb', 'ator', 'chlorothiaxide'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['arb', 'ator', 'chlorothiaxide'] extra=[]",
+ "image_note": "그림(원문 참조)"
 }

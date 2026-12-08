@@ -20,9 +20,6 @@
  "part": "문제",
  "slug": "2025-training-1",
  "id": "2025-training-1-h8f84cb1a",
- "images": [
-  "exam/images/2025-training-1/p0015-1.webp"
- ],
  "stem_clean": "35세 남자가 구역, 식욕부진, 소화불량으로 왔다. 10갑·년 흡연자이며, 회당 소주 2병씩 주 3회 마신다. 혈압 125/85 mmHg, 맥박 96회/분, 호흡 18회/분, 체온은 36.5°C이다. 명치에 경미한 압통이 있다. 혈액검사 결과는 다음과 같다. 다음 검사는?\nHb 9.0 g/dL, Hct 36%, WBC 5,200/mm³, platelet 380,000/mm³, MCV 80fL (참고치, 79-93.3), MCH 27pg/cell (참고치, 26.7-31.9), MCHC 33g/dL (참고치, 32.3-35.9), RDW 12% (참고치, <14.5), reticulocyte 2.0% (참고치, 0.8-2.3), AST/ALT 27/20 U/L, Na⁺/K⁺ 146/3.6 mEq/L, TSH 3.4 mIU/L (참고치, 0.34-4.25), fT4 1.21 ng/dL (참고치, 0.7-1.24)",
  "options_clean": [
   "식도위내시경",
@@ -32,5 +29,6 @@
   "복부 컴퓨터단층촬영"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.34', '0.7', '0.8', '1.21', '1.24'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.34', '0.7', '0.8', '1.21', '1.24'] extra=[]",
+ "image_note": "그림(원문 참조)"
 }

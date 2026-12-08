@@ -42,6 +42,8 @@
   "재택 산소 치료"
  ],
  "rewrite": "ok",
- "images": [],
- "image_note": "그림(원문 참조): 흉부 X선 사진"
+ "images": [
+  "exam/images/2022-training/p0121-m1.webp",
+  "exam/images/2022-training/p0121-m2.webp"
+ ]
 }

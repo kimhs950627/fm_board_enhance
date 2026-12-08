@@ -32,5 +32,8 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['210', '232', '290', 'hdl-c', 'ldl-c'] extra=[]",
- "image_note": "그림(원문 참조)"
+ "images": [
+  "exam/images/2025-training-1/p0080-m1.webp",
+  "exam/images/2025-training-1/p0080-m2.webp"
+ ]
 }

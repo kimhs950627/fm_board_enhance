@@ -19,9 +19,6 @@
  "part": "문제",
  "slug": "2025-exam",
  "id": "2025-exam-29",
- "images": [
-  "exam/images/2025-exam/p0016-1.webp"
- ],
  "stem_clean": "37세 여자가 6개월 전부터 생리양이 많아지고 피부에 멍이 잘 들어 왔다. 피부에 점상 출혈이 있고, 잇몸이나 점막 출혈은 없으며, 비장종대는 없다. Hb 9.5 g/dL, WBC 8,500/mm3, Platelet 35,000/mm3 이었고, 간기능 검사는 정상이며, 임신 반응검사는 음성이다. 조치는?",
  "options_clean": [
   "경과관찰",
@@ -30,5 +27,6 @@
   "말초혈액도말검사"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['3']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['3']",
+ "image_note": "그림(원문 참조)"
 }

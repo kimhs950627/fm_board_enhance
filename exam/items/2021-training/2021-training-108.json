@@ -23,7 +23,11 @@
  "slug": "2021-training",
  "id": "2021-training-108",
  "answer_raw": "3",
- "images": [],
+ "images": [
+  "exam/images/2021-training/p0133-m1.webp",
+  "exam/images/2021-training/p0133-m2.webp",
+  "exam/images/2021-training/p0134-m3.webp"
+ ],
  "stem_raw": "65세 남자가 발열, 오한, 기침, 가래로 왔다. 지난 주에 독감으로 2일간 oseltamivir를 복용했다고 한다. 혈압은 150/90 mmHg, 맥박수는 분당 90회, 호흡수는 분당 24회, 체온은 38.3도 였으며, 우측 폐 하부에서 흡기시에 '빠지직' 소리가 들렸다. 흉부 X-선 <사진> 이다. 원인균은?",
  "stem_clean": "65세 남자가 발열, 오한, 기침, 가래로 왔다. 지난 주에 독감으로 2일간 oseltamivir를 복용했다고 한다. 혈압은 150/90 mmHg, 맥박수는 분당 90회, 호흡수는 분당 24회, 체온은 38.3도였으며, 우측 폐 하부에서 흡기 시에 '빠지직' 소리가 들렸다. 흉부 X-선은 <사진>과 같다. 원인균은?",
  "options_raw": [
@@ -40,6 +44,5 @@
   "M. tuberculosis",
   "M. pneumoniae"
  ],
- "rewrite": "ok",
- "image_note": "그림(원문 참조): 흉부 X-선 사진"
+ "rewrite": "ok"
 }

@@ -20,9 +20,6 @@
  "slug": "2021-exam",
  "id": "2021-exam-hc084d8f4",
  "answer_raw": "Topiramate",
- "images": [
-  "exam/images/2021-exam/p0031-1.webp"
- ],
  "stem_raw": "옆잇거리는 두통잇는 여자. 월경 전에 심해지고, 최근에 거의 매일? 심해짐. 척시 비만및 기타 치료제?",
  "stem_clean": "옆잇거리는 두통이 있는 여자. 월경 전에 심해지고, 최근에 거의 매일 심해짐. 척시 비만 및 기타 치료제?",
  "options_raw": [
@@ -37,5 +34,6 @@
   "TCA",
   "콜고루"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조)"
 }

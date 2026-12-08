@@ -40,6 +40,8 @@
   "metatarsal bone fracture"
  ],
  "rewrite": "ok",
- "images": [],
- "image_note": "그림(원문 참조): 발의 전후면 및 측면 X-ray 사진 두 장"
+ "images": [
+  "exam/images/2022-training/p0096-m1.webp",
+  "exam/images/2022-training/p0096-m2.webp"
+ ]
 }

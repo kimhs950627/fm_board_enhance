@@ -18,10 +18,12 @@
  "part": "문제",
  "slug": "2025-training-2",
  "id": "2025-training-2-54",
- "images": [],
+ "images": [
+  "exam/images/2025-training-2/p0089-m1.webp",
+  "exam/images/2025-training-2/p0090-m2.webp"
+ ],
  "stem_clean": "60세 여자가 10일 전부터 허리가 꺾였다며 다리 힘이 나빠진다. 3개월 전부터 열감이 나빠진다. 다뇨와 다음(多尿)이 있다. 키 154 cm, 몸무게 45 kg이다. 혈압 130/90 mmHg, 맥박 96회/분, 호흡 18회/분, 체온 36.5℃이다. 금식과 체위에 따른 검사 결과는 다음과 같다. 객관적 검사 소견은 [그림: 복부 CT 사진]과 같다. 진단은?\n\nHb 12.1 g/dL, WBC 7,000/mm³, platelet 520,000/mm³,\nBUN/Cr 22/1.1 mg/dL, eGFR 88 mL/min/1.73 m²,\nAST/ALT 340/250 U/L,\ntotal/direct bilirubin 24.0/15.0 mg/dL,\nCA19-9 200 U/mL",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['1.1', '1.73', '12.1', '15.0', '200'] extra=[]",
- "image_note": "그림(원문 참조): 복부 CT 사진"
+ "rewrite_reject": "token_mismatch missing=['1.1', '1.73', '12.1', '15.0', '200'] extra=[]"
 }

@@ -23,9 +23,6 @@
  "slug": "2021-exam",
  "id": "2021-exam-33",
  "answer_raw": "PTSD",
- "images": [
-  "exam/images/2021-exam/p0008-1.webp"
- ],
  "stem_clean": "30세 여자, 하루종일 울고 인생 허무하다는 증상. 환자는 오랜 시간 거실을 배회하고 식욕감소 증상 동반됨. 10개월전 임신 18주차 유산하였고, 유산전 무거운 물건들었던 것 때문에 생각하겨 유산된 상황을 떠올리며 죄책감을 가지고 있고 유산시 느꼈던 복통을 반복해 느낌. 진단은? (2014년 전문의 시험과 동일)",
  "options_clean": [
   "주요 우울증",
@@ -35,5 +32,6 @@
   "정신분열병"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['2014'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['2014'] extra=[]",
+ "image_note": "그림(원문 참조)"
 }

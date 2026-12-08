@@ -42,6 +42,8 @@
   "anti-CCP Ab"
  ],
  "rewrite": "ok",
- "images": [],
- "image_note": "그림(원문 참조): 뼈 스캔 <사진>"
+ "images": [
+  "exam/images/2022-training/p0016-m1.webp",
+  "exam/images/2022-training/p0016-m2.webp"
+ ]
 }

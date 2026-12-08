@@ -24,7 +24,10 @@
  "part": "문제",
  "slug": "2025-training-1",
  "id": "2025-training-1-h880705ab",
- "images": [],
+ "images": [
+  "exam/images/2025-training-1/p0028-m1.webp",
+  "exam/images/2025-training-1/p0028-m2.webp"
+ ],
  "stem_clean": "30세 남자가 1시간 전 갑자기 호흡곤란이 생겨서 왔다. 가슴 답답함이 있고 식은땀이 난다. 과거력에서 특이 병력은 없고, 음주와 흡연은 하지 않는다. 키 167 cm, 몸무게 72 kg이다. 혈압 160/100 mmHg, 맥박 128회/분, 호흡 24회/분, 체온 36.9°C이다. 심음과 호흡음은 정상이다. 검사 결과는 다음과 같다. 가슴 컴퓨터단층촬영 <영상>이다. 진단은?\n\n혈액: Hb 16.1 g/dL,\n      WBC 8,590/mm³ (Neut 72.1%),\n      platelet 292,000/mm³,\n      FBS 112 mg/dL, HbA1c 5.1%,\n      BUN/Cr 12.2/0.5 mg/dL,\n      Na⁺/K⁺/Cl⁻ 135/4.8/108 mEq/L,\n      AST/ALT/GTP 16/26/63 U/L,\n      T-C/TG/HDL-C/LDL-C 240/50/70/118 mg/dL,\n      ESR 6 mm/hr, CRP 2.6 mg/L (참고치, <10),\n      CK/CK-MB 91 IU/L/4 ng/mL (참고치, 46-171/0~5.0),\n      Troponin-T 0.074 ng/mL (참고치, <0.1),\n      NT-pro BNP 6,760 pg/mL (참고치, <285),\n      D-dimer 10.09 µg/mL (참고치 0~0.5)\n동맥혈가스분석: pH 7.37, PaO₂ 78 mmHg, PaCO₂ 32 mmHg,\n                  HCO₃⁻ 21.4 mmol/L",
  "options_clean": [
   "기흉",
@@ -34,6 +37,5 @@
   "상대정맥증후군"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0', '0.074', '0.1', '0.5', '10'] extra=[]",
- "image_note": "그림(원문 참조): 목 부위 CT 영상"
+ "rewrite_reject": "token_mismatch missing=['0', '0.074', '0.1', '0.5', '10'] extra=[]"
 }

@@ -25,8 +25,7 @@
  "id": "2023-exam-18",
  "images": [
   "exam/images/2023-exam/p0024-1.webp",
-  "exam/images/2023-exam/p0024-2.webp",
-  "exam/images/2023-exam/p0024-3.webp"
+  "exam/images/2023-exam/p0024-2.webp"
  ],
  "stem_clean": "63세 여자 건강검진상 chest xray 이상으로 내원. 비염 병력으로 가끔 기침 있는거 말고 다른 병력은 언급되지 않음. chest CT검사 시행하여 다음과 같은 소견 관찰됨. 다음 검사는?",
  "options_clean": [

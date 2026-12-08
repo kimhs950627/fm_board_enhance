@@ -42,6 +42,8 @@
   "Staphylococci"
  ],
  "rewrite": "ok",
- "images": [],
- "image_note": "그림(원문 참조): 발에 <사진>과 같은 병변"
+ "images": [
+  "exam/images/2022-training/p0071-m1.webp",
+  "exam/images/2022-training/p0071-m2.webp"
+ ]
 }

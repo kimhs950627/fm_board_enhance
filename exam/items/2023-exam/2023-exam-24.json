@@ -23,7 +23,9 @@
  "slug": "2023-exam",
  "id": "2023-exam-24",
  "answer_raw": "1",
- "images": [],
+ "images": [
+  "exam/images/2023-exam/p0026-m1.webp"
+ ],
  "stem_raw": "65세남자 chest ct에서 다음과같은 종양 있어서 1년후?추적 chest ct 했는데 크기변화없이 관찰되었다 무증상(체중감소 발열 등). 진단은?",
  "stem_clean": "65세 남자가 chest CT에서 다음과 같은 종양이 있어 1년 후 추적 chest CT를 시행하였는데 크기 변화 없이 관찰되었다. 무증상(체중감소, 발열 등)이다. 진단은?",
  "options_raw": [
@@ -40,6 +42,5 @@
   "중피종",
   "sarcoidosis"
  ],
- "rewrite": "ok",
- "image_note": "그림(원문 참조): 흉부 CT 이미지. 노란 화살표가 종격동 부위를 가리킴"
+ "rewrite": "ok"
 }

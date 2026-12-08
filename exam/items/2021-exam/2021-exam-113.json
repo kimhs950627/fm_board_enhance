@@ -20,9 +20,6 @@
  "part": "문제",
  "slug": "2021-exam",
  "id": "2021-exam-113",
- "images": [
-  "exam/images/2021-exam/p0017-1.webp"
- ],
  "stem_raw": "피곤하고 관절통 있고, 얼굴 뺨 발진 등의 증상 있는 사람. 검사소견은 ANA(+), anti-dsDNA(+), anti-sm(+)",
  "stem_clean": "피곤하고 관절통이 있으며 얼굴 뺨에 발진 등의 증상이 있는 사람이다. 검사소견은 ANA(+), anti-dsDNA(+), anti-sm(+)이다.",
  "options_raw": [
@@ -33,5 +30,6 @@
   "SLE",
   "RA"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "image_note": "그림(원문 참조)"
 }

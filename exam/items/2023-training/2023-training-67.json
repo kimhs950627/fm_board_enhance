@@ -43,6 +43,7 @@
   "수술"
  ],
  "rewrite": "ok",
- "images": [],
- "image_note": "그림(원문 참조): 부비동 X선 사진; 뇌 컴퓨터단층촬영 사진"
+ "images": [
+  "exam/images/2023-training/p0060-m1.webp"
+ ]
 }

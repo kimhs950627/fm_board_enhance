@@ -23,7 +23,9 @@
  "slug": "2021-training",
  "id": "2021-training-79",
  "answer_raw": "2",
- "images": [],
+ "images": [
+  "exam/images/2021-training/p0100-m1.webp"
+ ],
  "stem_raw": "67세 여자가 피로와 호흡곤란으로 왔다. 3년 전 위암으로 위부분절제술을 받았다. 혈액검사 결과와 말초혈액패바른검사 <사진> 이다. 치료는? WBC 3,200/mm3, Hb 9.0 g/dL, Hct 24.5%, platelet 190,000/mm3, MCV 68 fL (참고치 79~93.3), MCH 24 pg/cell (참고치 26.7-31.9), MCHC 29 g/dL (참고치 32.3~35.9), ferritin 5 ug/mL",
  "stem_clean": "67세 여자가 피로와 호흡곤란으로 왔다. 3년 전 위암으로 위부분절제술을 받았다. 혈액검사 결과와 말초혈액바른검사는 <사진>과 같다. 치료는? WBC 3,200/mm3, Hb 9.0 g/dL, Hct 24.5%, platelet 190,000/mm3, MCV 68 fL (참고치 79~93.3), MCH 24 pg/cell (참고치 26.7~31.9), MCHC 29 g/dL (참고치 32.3~35.9), ferritin 5 ug/mL",
  "options_raw": [
@@ -40,6 +42,5 @@
   "비타민 B12 근육주사",
   "적혈구생성인자 정맥주사"
  ],
- "rewrite": "ok",
- "image_note": "그림(원문 참조): 말초혈액 도말 사진 - 적혈구들이 서로 붙어있고 중심이 창백한 소구성 저색소성 적혈구 소견"
+ "rewrite": "ok"
 }

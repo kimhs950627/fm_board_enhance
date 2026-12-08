@@ -23,9 +23,6 @@
  "slug": "2022-exam",
  "id": "2022-exam-27",
  "answer_raw": "2",
- "images": [
-  "exam/images/2022-exam/p0033-1.webp"
- ],
  "stem_clean": "25세남자 전날과음 후 새벽에하지마비생김 이전에도 일년에 3~4번 경험 했는데 저절로 좋아짐 바이탈정상 심부건반사 소실?감소? 관찰됨 우선시행할검사는?",
  "options_clean": [
   "혈당",
@@ -35,5 +32,6 @@
   "뇌씨티"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['1']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['1']",
+ "image_note": "그림(원문 참조)"
 }

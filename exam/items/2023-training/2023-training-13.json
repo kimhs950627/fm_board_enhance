@@ -24,9 +24,6 @@
  "slug": "2023-training",
  "id": "2023-training-13",
  "answer_raw": "Rt. lateral femoral condyle depressed fracture",
- "images": [
-  "exam/images/2023-training/p0011-1.webp"
- ],
  "stem_clean": "20세 남자가 오토바이 사고 후 무릎 통증으로 응급실로 왔다. 혈압 146/92 mmHg, 맥박 92회/분, 호흡 16회/분, 체온 36.5℃이다. 오른쪽 안쪽 무릎이 부어있고, 압통이 있다. 무릎 X선 <사진>이다. 진단은?",
  "options_clean": [
   "Rt. patellar fracture",
@@ -36,5 +33,9 @@
   "Rt. lateral femoral condyle depressed fracture"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['zbular'] extra=['fibular']"
+ "rewrite_reject": "token_mismatch missing=['zbular'] extra=['fibular']",
+ "images": [
+  "exam/images/2023-training/p0012-m1.webp",
+  "exam/images/2023-training/p0012-m2.webp"
+ ]
 }

@@ -23,7 +23,7 @@
  "slug": "2025-training-1-ans",
  "id": "2025-training-1-ans-h09f59c0f",
  "images": [
-  "exam/images/2025-training-1-ans/p0043-1.webp"
+  "exam/images/2025-training-1-ans/p0043-1-c.webp"
  ],
  "stem_raw": "52세 남자가 안저검사 이상으로 왔다. 8년 전부터 당뇨병으로 약물 복용중이다. 시력은 좌안 1.0, 우안 1.0이며, 안압은 좌안 19 mmHg, 우안 15 mmHg이다. 안저검사 <사진>이다. 진단은?",
  "stem_clean": "52세 남자가 안저검사 이상으로 왔다. 8년 전부터 당뇨병으로 약물 복용 중이다. 시력은 좌안 1.0, 우안 1.0이며, 안압은 좌안 19 mmHg, 우안 15 mmHg이다. 안저검사 소견은 <사진>과 같다. 진단은?",

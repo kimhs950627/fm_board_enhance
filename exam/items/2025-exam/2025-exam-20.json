@@ -24,9 +24,6 @@
  "part": "문제",
  "slug": "2025-exam",
  "id": "2025-exam-20",
- "images": [
-  "exam/images/2025-exam/p0011-1.webp"
- ],
  "stem_clean": "4세 남아가 2주 전부터 창백해 보인다고 내원하였다. 평소에도 얼굴이 누렇다는 말을 종종 들었고, 감기 증상 이후로 쉽게 처지고 숨이 찬다고 한다. 어머니 어릴 때부터 빈혈이 있었다고 한다. 결막이 창백하고 비장이 촉지된다. 혈액검사결과와 PBS 사진이다.\nHb 6.3 g/dL, Hct 19%\nMCV 86 fL(정상), MCHC 37 g/dL(상승)\nReticulocyte 0.2% (감소)\nTotal bilirubin 3.8 mg/dL / Direct bilirubin 0.9 mg/dL\nDirect antiglobulin test(Coombs) 음성\n말초혈액도말검사 : <사진>\n다음 중 가장 적절한 초기 처치는?",
  "options_clean": [
   "비장절제술",
@@ -36,5 +33,8 @@
   "엽산보충"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['rbc']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['rbc']",
+ "images": [
+  "exam/images/2025-exam/p0012-m1.webp"
+ ]
 }

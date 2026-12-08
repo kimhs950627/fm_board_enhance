@@ -42,5 +42,7 @@
   "hypersensitivity pneumonitis"
  ],
  "rewrite": "ok",
- "image_note": "그림(원문 참조): 가슴 X선 사진"
+ "images": [
+  "exam/images/2023-training/p0067-m1.webp"
+ ]
 }

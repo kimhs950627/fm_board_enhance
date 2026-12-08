@@ -35,5 +35,9 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['366'] extra=['36.6']",
- "image_note": "그림(원문 참조): 다리와 발의 부종 및 피부 변화를 보여주는 사진; 골반 부위의 CT 영상"
+ "images": [
+  "exam/images/2025-exam/p0033-m1.webp",
+  "exam/images/2025-exam/p0033-m2.webp",
+  "exam/images/2025-exam/p0033-m3.webp"
+ ]
 }

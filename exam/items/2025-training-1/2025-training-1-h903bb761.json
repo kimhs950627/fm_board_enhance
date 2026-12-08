@@ -25,7 +25,7 @@
  "id": "2025-training-1-h903bb761",
  "images": [
   "exam/images/2025-training-1/p0031-1.webp",
-  "exam/images/2025-training-1/p0031-2.webp"
+  "exam/images/2025-training-1/p0031-2-c.webp"
  ],
  "stem_raw": "45세 여자가 아랫배가 아파서 왔다. 최근 생리가 불규칙하며 피로하다고 한다. 평소 복용 중인 약은 없다. 혈압 120/70 mmHg, 맥박 90회/분, 호흡 16회/분, 체온은 36.8°C이다. 혈액검사 결과는 다음과 같다. 골반 초음파 <사진 1, 2>이다. 조치는? Hb 11.5 g/dL, WBC 9,500/mm³, platelet 230,000/mm³, BUN/Cr 20/1.2 mg/dL, AST/ALT 40/40 U/L, total protein/albumin 7.8/4.5 g/dL, TSH 0.42 mIU/L (참고치, 0.34~4.25), CA125 45 U/mL (참고치, <35), CA19-9 30 U/mL (참고치, <37)",
  "stem_clean": "45세 여자가 아랫배 통증으로 내원하였다. 최근 생리가 불규칙하고 피로감을 호소한다. 평소 복용 중인 약은 없다. 혈압 120/70 mmHg, 맥박 90회/분, 호흡 16회/분, 체온 36.8°C이다. 혈액검사 결과는 다음과 같다. 골반 초음파 <사진 1, 2>를 시행하였다. 조치는? Hb 11.5 g/dL, WBC 9,500/mm³, platelet 230,000/mm³, BUN/Cr 20/1.2 mg/dL, AST/ALT 40/40 U/L, total protein/albumin 7.8/4.5 g/dL, TSH 0.42 mIU/L (참고치, 0.34~4.25), CA125 45 U/mL (참고치, <35), CA19-9 30 U/mL (참고치, <37)",

@@ -43,6 +43,9 @@
   "지방종"
  ],
  "rewrite": "ok",
- "images": [],
- "image_note": "그림(원문 참조): 유방촬영술 <사진>; 초음파 <사진>"
+ "images": [
+  "exam/images/2023-training/p0101-m1.webp",
+  "exam/images/2023-training/p0101-m2.webp",
+  "exam/images/2023-training/p0101-m3.webp"
+ ]
 }

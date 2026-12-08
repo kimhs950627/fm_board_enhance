@@ -43,5 +43,9 @@
   "뇌하수체선종"
  ],
  "rewrite": "ok",
- "image_note": "그림(원문 참조)"
+ "images": [
+  "exam/images/2025-training-2/p0205-m1.webp",
+  "exam/images/2025-training-2/p0205-m2.webp",
+  "exam/images/2025-training-2/p0205-m3.webp"
+ ]
 }

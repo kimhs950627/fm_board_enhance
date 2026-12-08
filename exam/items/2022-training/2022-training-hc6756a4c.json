@@ -42,6 +42,7 @@
   "면역 치료"
  ],
  "rewrite": "ok",
- "images": [],
- "image_note": "그림(원문 참조): 세로축이 0~120인 선 그래프. 가로축은 Pre, 5, 15, 35, 75, 155, Post 지점을 나타내며, 측정값이 점선으로 연결되어 있다."
+ "images": [
+  "exam/images/2022-training/p0128-m1.webp"
+ ]
 }

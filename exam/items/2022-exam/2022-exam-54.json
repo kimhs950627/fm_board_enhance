@@ -31,6 +31,8 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['000', '6', 'hb12', 'plt110', 'wbc4600'] extra=['110000', '12.6', '4600', 'plt', 'wbc']",
- "images": [],
- "image_note": "그림(원문 참조): 팔에 생긴 붉은 피부 병변 사진; 위팔에 흐릿한 멍자국"
+ "images": [
+  "exam/images/2022-exam/p0032-m1.webp",
+  "exam/images/2022-exam/p0032-m2.webp"
+ ]
 }
