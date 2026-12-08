@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:36:09.282Z",
+ "updated": "2026-12-08T15:44:51.289Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -92,6 +92,14 @@
   "2021-exam-127": {
    "text": "\n\n\n정답은 3번(2주 뒤 재검)입니다. 접촉 후 IgG/IgM이 모두 음성이면 감수성자이고, 초기 혈청검사만으로는 잠복기 감염을 배제할 수 없습니다. 접촉 후 약 3주(14~21일, 최소 7일)에 IgG와 IgM을 다시 검사해 무증상 1차 감염을 확인합니다.[1][2]\n\n- 1번 안심시키기: IgG 음성은 면역이 없다는 뜻이므로 부적절합니다. 항체는 감염 후 약 2주 이내에 나타나므로 접촉 직후 검사가 음성이어도 감염을 배제할 수 없습니다.[3]\n\n- 2번 면역글로불린: 풍진에서는 표준 치료로 확립되어 있지 않습니다. 임신부 노출 후 면역글로불린이 태아 감염을 확실히 막는다는 근거는 없습니다. 태아 감염을 예방하지는 못하더라도 임상 증상을 줄여 감염을 가릴 수 있어서, 거부하는 경우가 아니라면 일반적으로 권하지 않습니다.\n\n추가 사항\n\n- MMR 생백신: 임신 중에는 금기입니다. 감수성이 확인되면 분만 후 퇴원 전에 접종하고, 접종 후 28일간 피임하도록 상담합니다.[4]\n\n- IgM 해석: 위양성이 15~50%로 많습니다. 양성이면 IgG avidity 등을 함께 보고 노출력, 발진, 백신 접종력과 종합해 해석합니다.[5]\n\n- 임신 8주: 풍진 감염 시 선천성 풍진 증후군 위험이 가장 높은 시기입니다. 재검에서 감염이 확인되면 전문 클리닉에서 상담합니다.\n\n\n재검에서 IgM 양성이나 IgG 전환이 확인되면 태아 감염 진단 방법과 상담 내용을 살펴보시겠습니까?\n\nReferences\n\nGuide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases: 2024 Update by the Infectious Diseases Society of America (IDSA) and the American Society for Microbiology (ASM). Miller JM, Binnicker MJ, Campbell S, et al. Clinical Infectious Diseases : An Official Publication of the Infectious Diseases Society of America. 2024;:ciae104. doi:10.1093/cid/ciae104.\n\nRubella and pregnancy: diagnosis, management and outcomes. Bouthry E, Picone O, Hamdi G, et al. Prenatal Diagnosis. 2014;34(13):1246-53. doi:10.1002/pd.4467.\n\nRubella. Winter AK, Moss WJ. Lancet (London, England). 2022;399(10332):1336-1346. doi:10.1016/S0140-6736(21)02691-X.\n\nPrevention of Measles, Rubella, Congenital Rubella Syndrome, and Mumps, 2013: Summary Recommendations of the Advisory Committee on Immunization Practices (ACIP). Huong Q. McLean, Amy Parker Fiebelkorn, Jonathan L. Temte, Gregory S. Wallace. Advisory Committee on Immunization Practices.\n\nISUOG Practice Guidelines: role of ultrasound in congenital infection. Khalil A, Sotiriadis A, Chaoui R, et al. Ultrasound in Obstetrics & Gynecology : The Official Journal of the International Society of Ultrasound in Obstetrics and Gynecology. 2020;56(1):128-151. doi:10.1002/uog.21991.\n\n",
    "updated": "2026-12-08T15:29:33.582Z"
+  },
+  "2021-exam-23": {
+   "text": "Dirty wound, 마지막 백신접종 5년이상 경과, 기초접종 완료\n= tig는 필요없고 백신만",
+   "updated": "2026-12-08T15:37:04.676Z"
+  },
+  "2021-exam-29": {
+   "text": "실제로는 tenofovir가 first line\nPeg는 ",
+   "updated": "2026-12-08T15:44:48.914Z"
   }
  },
  "cases": {
