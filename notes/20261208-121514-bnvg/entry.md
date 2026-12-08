@@ -2,6 +2,7 @@
 id: 20261208-121514-bnvg
 title: IBS Tx
 created: 2026-12-08T12:15:14
+merged: true
 division: 소화기
 topics: 과민대장 증후군
 ---
