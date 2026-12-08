@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:29:20.227Z",
+ "updated": "2026-12-08T03:32:25.849Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -36,6 +36,10 @@
   "2023-exam-76": {
    "text": "Bb와 DHP CCB는 병용X",
    "updated": "2026-12-08T03:17:32.005Z"
+  },
+  "2023-exam-59": {
+   "text": "\n\n\nPrimidone이 우선 선택입니다. 천식이 있으면 비선택적 β-차단제인 propranolol은 기관지수축 위험 때문에 피해야 합니다. 임상 양상(동작 시 악화, 나선 그리기 이상, 가족력)은 본태성 떨림에 합당합니다. 이 환자는 제시된 그림을 직접 확인하지 못했으므로, 갑상선 기능항진증, 약물 유발 떨림, 카페인 과다 등 이차 원인 배제는 선행되어야 합니다. 천식 치료제(특히 SABA/β2 작용제, 테오필린)는 떨림을 악화시킬 수 있으므로 함께 점검해야 합니다.[1][2][3][4]\n\n약물 치료\n\n- Primidone: 1차 약제로, 떨림 진폭을 약 60% 줄입니다. 저용량(저녁 25~62.5 mg)으로 시작해 수 주에 걸쳐 천천히 증량하면 초기 부작용(어지럼, 오심, 졸림, 운동실조)을 줄일 수 있습니다. 유효 용량은 보통 250 mg/일 이하이며, 최대 250~750 mg/일까지 쓰입니다. 포르피린증에서는 금기입니다.[1][3][4][5]\n\n- Topiramate: 2차 약제로, 25~100 mg 하루 2회입니다. 200 mg/일을 넘으면 집중력 저하, 감각이상, 오심 때문에 순응도가 떨어집니다. 신장결석 병력이 있으면 피해야 합니다.[5]\n\n- 그 외: alprazolam, gabapentin은 AAN 기준 Level B(probably effective)입니다. 단, alprazolam은 진정과 의존성 위험이 있습니다.[6]\n\n- 선택적 β1-차단제(atenolol 등): 근거가 제한적이고 천식 환자에서는 신중해야 합니다. 비선택적 β-차단제는 천식 환자에게 금기입니다.[2][4]\n\n가임기 여성에서 확인할 점\n\n- Primidone(페노바르비탈로 대사)과 topiramate는 모두 최기형성 위험이 있습니다. 임신 계획과 피임 여부를 확인해야 합니다.\n\n- 두 약제 모두 호르몬 피임제의 효과를 떨어뜨릴 수 있습니다(효소 유도).\n\n비약물 치료와 기타\n\n- 카페인과 과음을 피하고, 작업치료와 보조기구(무거운 식기 등)를 쓰도록 합니다.[5]\n\n- 약물에 반응이 없는 중증 환자는 DBS나 thalamotomy 같은 시상 표적 시술을 고려합니다.[5]\n\n\nWould you like to explore 임신 가능성이 있는 가임기 여성의 본태성 떨림에서 primidone과 topiramate의 대안과 안전성을 살펴보시겠습니까?\n\nReferences\n\nEssential Tremor. Haubenberger D, Hallett M. The New England Journal of Medicine. 2018;378(19):1802-1810. doi:10.1056/NEJMcp1707928.\n\nTreatment for Essential Tremor: A Systematic Review and Bayesian Model-Based Network Meta-Analysis of RCTs. Zhang J, Yan R, Cui Y, Su D, Feng T. EClinicalMedicine. 2024;77:102889. doi:10.1016/j.eclinm.2024.102889.\n\nIs essential tremor a single entity?. Hopfner F, Deuschl G. European Journal of Neurology. 2018;25(1):71-82. doi:10.1111/ene.13454.\n\nTreatment of Hyperkinetic Movement Disorders. Jankovic J. The Lancet. Neurology. 2009;8(9):844-56. doi:10.1016/S1474-4422(09)70183-8.\n\nEssential Tremor. Elias WJ, Shah BB. JAMA. 2024;332(5):418-419. doi:10.1001/jama.2024.7475.\n\nEvidence-Based Guideline Update: Treatment of Essential Tremor: Report of the Quality Standards Subcommittee of the American Academy of Neurology. Zesiewicz TA, Elble RJ, Louis ED, et al. Neurology. 2011;77(19):1752-5. doi:10.1212/WNL.0b013e318236f0fd.\n\n",
+   "updated": "2026-12-08T03:32:23.720Z"
   }
  }
 }
