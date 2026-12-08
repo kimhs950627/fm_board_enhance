@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:22:44.295Z",
+ "updated": "2026-12-08T15:25:42.884Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -84,6 +84,10 @@
   "2021-exam-1": {
    "text": "\n\n\n정답은 3번(naproxen)입니다. 이 환자는 장염 후 2주에 급성으로 발생한 비대칭성 관절염, 결막염, 요통이 있어 반응성 관절염(Reiter 증후군)으로 판단합니다. RF와 ANA가 음성이어서 류마티스관절염과 루푸스는 가능성이 낮습니다. 초기 치료로는 휴식과 NSAIDs를 씁니다.[1][2]\n\n보기별 판단\n\n- 3번 naproxen (정답): NSAIDs가 1차 약물 치료이며, 허용되는 최대 용량으로 사용합니다. NSAIDs 간 우열은 뚜렷하지 않습니다. 경과는 대개 자limiting이며 12개월 이내에 호전됩니다. 2가지 계열의 NSAIDs가 실패하면 3~4주 후 csDMARD를 고려합니다.[2][1]\n\n- 4번 sulfasalazine: NSAIDs에 실패한 경우나 만성 반응성 관절염(대개 3개월 이상)에서 쓰는 2차 약물입니다. NSAIDs 불응 134명 대상 대조연구에서 반응률은 63%로 위약군 47%보다 높았으나 차이는 20% 미만이었습니다.[2]\n\n- 2번 methotrexate: 효능 근거가 부족하며 난치성이나 중증 경우에 한정합니다.[1][2]\n\n- 1번 ceftriaxone: 현재는 설사가 이미 호전되어 장염에 대한 항생제 근거가 약합니다. 장염 후 반응성 관절염에서 항생제의 관절 효과는 입증되지 않았습니다. 요도염이나 자궁경부염 같은 활동성 감염이 확인되면 그 감염을 치료합니다.[2]\n\n- 5번 acetaminophen: 보조 진통제입니다. 염증성 관절염에는 NSAIDs를 우선 사용합니다.[2]\n\n추가 사항\n\n- 무릎 관절 삼출이 있으면 관절천자를 하여 화농성 관절염과 통풍을 감별하고, 단일 관절 증상에는 관절 내 스테로이드 주사를 쓸 수 있습니다.[3]\n\n- 다관절염이 심하거나 NSAIDs에 반응하지 않으면 전신 스테로이드를 씁니다.[4]\n\n- 성접촉 병력이 있으면 Chlamydia 검사를 시행하고, HLA-B27은 보조적 참고용입니다.\n\n- NSAIDs 사용 시 신기능, 위장관 출혈 위험을 확인합니다.\n\n\nNSAIDs에 반응하지 않는 반응성 관절염에서 sulfasalazine, 스테로이드, TNF 억제제의 단계적 선택을 살펴보시겠습니까?\n\nReferences\n\nSpondyloarthropathies. Kim AR, Van Weezep J, Silva TW. American Family Physician. 2026;114(3):262-270.\n\nReactive Arthritis: Treatment Challenges and Future Perspectives. Wendling D, Prati C, Chouk M, Verhoeven F. Current Rheumatology Reports. 2020;22(7):29. doi:10.1007/s11926-020-00904-9.\n\nAntibiotics for reactive arthritis. Chokkalingam Siva, Elizabeth Tanjong Ghogomu, Xiaohong Zhou, et al. Cochrane Database of Systematic Reviews. 2006. doi:10.1002/14651858.cd006078.\n\nExpanding the spectrum of reactive arthritis (ReA): classic ReA and infection-related arthritis including poststreptococcal ReA, Poncet’s disease, and iBCG-induced ReA. Taniguchi Y, Nishikawa H, Yoshida T, et al. Rheumatology International. 2021;41(8):1387-1398. doi:10.1007/s00296-021-04879-3.\n\n",
    "updated": "2026-12-08T15:22:41.921Z"
+  },
+  "2021-exam-108": {
+   "text": "\n\n\n정답은 1번(이중에너지 CT, DECT)으로 보는 것이 문제 의도에 가장 부합합니다. 임상적으로는 관절액 편광현미경에서 침상형 음성 복굴절 MSU 결정을 확인하는 것이 확진의 gold standard입니다. 그러나 보기에 관절천자가 없고, 발 사진은 제시되지 않아 확인하지 못했습니다. 통풍이 의심되나 관절천자가 어렵거나 불가능할 때는 DECT와 초음파로 MSU 침착을 확인할 수 있습니다.[1][2][3]\n\n상황 판단\n\n- 한쪽 엄지발가락(1st MTP)과 4번째 중족지 통증은 급성 통풍 양상입니다. 탈수와 운동은 유발 인자로 볼 수 있습니다. 사진은 확인하지 못했지만, 발적과 부종이 있는 급성 관절염일 것으로 추정합니다.\n\n- 요산 8.0 mg/dL은 진단에 충분하지 않습니다. 고요산혈증은 남성의 20% 이상에서 보이며, 급성 발작 중에는 요산이 정상일 수 있습니다. 재검은 발작 소실 후 2~4주에 합니다.[1][3]\n\n보기별 판단\n\n- 1번 DECT (정답): 민감도 0.90, 특이도 0.83이며, 급성 초발 통풍에서 위음성이 많습니다. 2015 ACR/EULAR 분류기준에도 포함되어 있습니다. 음성이어도 통풍을 배제할 수 없습니다.[4][5][1]\n\n- 4번 단순 X-선: 초진 때는 대개 정상이며, 만성 통풍의 미란(overhanging edge)을 볼 때 유용합니다. 확진 검사는 아닙니다.[1][3]\n\n- 2번 24시간 뇨 요산: 요산 과다배설 여부를 평가하는 검사이며 진단에는 쓰이지 않습니다.\n\n- 3번 류마티스 인자: 류마티스관절염 감별용입니다.\n\n- 5번 골스캔: 특이도가 낮아 통풍 진단에 쓰지 않습니다.\n\n실제 임상 접근\n\n- 관절천자를 먼저 시도하고, 화농성 관절염과 가성통풍(CPPD, 양성 복굴절, 마름모형 결정)을 감별합니다.[2][3]\n\n- 관절천자가 불가능하면 전형적인 임상 소견(podagra)만으로 진단할 수 있습니다. 이때 ACR/EULAR 분류기준이나 진단 점수를 보조로 씁니다.[1]\n\n\n급성 통풍 발작에서 colchicine, NSAIDs, 스테로이드 선택과 요산강하제 시작 시점을 살펴보시겠습니까?\n\n\n\n\nReferences\n\nGout. Dalbeth N, Gosling AL, Gaffo A, Abhishek A. Lancet (London, England). 2021;397(10287):1843-1855. doi:10.1016/S0140-6736(21)00569-9.\n\nGout. Neogi T. Annals of Internal Medicine. 2016;165(1):ITC1-ITC16. doi:10.7326/AITC201607050.\n\nGout. Mikuls TR. The New England Journal of Medicine. 2022;387(20):1877-1887. doi:10.1056/NEJMcp2203385.\n\nDual-Energy CT for the Diagnosis of Gout: An Accuracy and Diagnostic Yield Study. Bongartz T, Glazebrook KN, Kavros SJ, et al. Annals of the Rheumatic Diseases. 2015;74(6):1072-7. doi:10.1136/annrheumdis-2013-205095.\n\nA novel parameter derived from post-processing procedure of dual energy CT for identification of gout. Xiang C, Zhang H, Wu G. Scientific Reports. 2021;11(1):21548. doi:10.1038/s41598-021-01100-0.\n\n",
+   "updated": "2026-12-08T15:25:40.630Z"
   }
  },
  "cases": {
@@ -198,6 +202,10 @@
   "2022-exam-hff02b69a": {
    "st": "on",
    "t": "2026-12-08T13:03:44.213Z"
+  },
+  "2021-exam-10": {
+   "st": "on",
+   "t": "2026-12-08T15:23:40.170Z"
   }
  }
 }
