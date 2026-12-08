@@ -243,9 +243,17 @@ function shiftHeadings(html) {
 }
 
 function markdownToHtml(note) {
-  // 제목 앞에 빈 줄이 없으면 pandoc 이 앞 목록 항목에 삼켜 계층이 사라진다
-  const source = expandTableText(fs.readFileSync(path.join(note.dir, note.file), "utf8"))
-    .replace(/([^\n])\n(#{2,3} )/g, "$1\n\n$2");
+  const raw = expandTableText(fs.readFileSync(path.join(note.dir, note.file), "utf8"))
+    // 제목 앞에 빈 줄이 없으면 pandoc 이 앞 목록 항목에 삼켜 계층이 사라진다
+    .replace(/([^\n])\n(#{2,3} )/g, "$1\n\n$2")
+    // 라벨 줄("최초접촉, 접근성") 바로 뒤에 불릿이 오면 pandoc 이 한 문단으로 합쳐
+    // '-' 가 글자로 남는다. 목록 앞에 빈 줄을 넣어 목록으로 살린다.
+    .replace(/(^|\n)([^\n\-*+>#|][^\n]*)\n(?=(?:[-*+] |\d+\. ))/g, "$1$2\n\n")
+    // 들여쓴 하위 목록 앞에도 빈 줄이 없으면 부모 불릿에 붙는다
+    .replace(/(^|\n)( *[-*+] [^\n]*)\n(?= +[-*+] )/g, "$1$2\n")
+    // 목록 항목 다음에 들여쓰지 않은 라벨 줄("포괄성")이 오면 앞 항목에 흡수된다
+    .replace(/(^|\n)( *[-*+] [^\n]*)\n(?=[^\n\s\-*+>#|])/g, "$1$2\n\n");
+  const source = raw;
   const result = spawnSync(
     "pandoc",
     [

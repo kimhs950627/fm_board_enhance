@@ -962,3 +962,10 @@ html.fmhl-on .sheet { padding-bottom: 132px; }
 }
 .uidinput:focus { outline: 2px solid var(--color-focus); outline-offset: 1px; }
 .uidmsg { font-size: 11.5px; color: var(--color-accent); }
+
+/* 목록 라벨 — 짧은 문단이 목록 바로 앞뒤에 오면 소제목처럼 보이게 */
+.sheet p:has(+ ul), .sheet p:has(+ ol) {
+  font-weight: 700;
+  color: var(--color-accent-strong);
+  margin-bottom: 0.15em;
+}

@@ -140,8 +140,7 @@
       '<img class="qimg" src="' + esc(src) + '" alt="문제 그림" loading="lazy">').join("");
     const hasAns = Boolean(String(it.answer || "").trim());
     const expl = it.explanation || "";
-    return '<article class="q" id="' + esc(it.id) + '"' +
-      ' data-id="' + esc(it.id) + '"' +
+    return '<article class="q" data-id="' + esc(it.id) + '"' +
       ' data-div="' + esc(it.div) + '"' +
       ' data-kind="' + esc(it.kind) + '"' +
       ' data-year="' + esc(it.year) + '">' +
@@ -163,7 +162,7 @@
       '<div class="memowrap">' +
       '<button class="casebtn" data-case="' + esc(it.id) + '">☆ 리뷰 케이스</button>' +
       '<button class="memobtn" data-memo="' + esc(it.id) + '">✎ 메모</button>' +
-      '<div class="memobody" id="memo-' + esc(it.id) + '" hidden>' +
+      '<div class="memobody" hidden>' +
       '<textarea class="memoinput" placeholder="이 문제에 대한 메모 (자동 저장)" rows="3"></textarea>' +
       '<div class="memostatus"></div>' +
       '</div></div>' +
@@ -270,14 +269,15 @@
 
   function restore() {
     Object.keys(state.ans).forEach(id => {
-      const card = document.getElementById(id);
-      if (!card) return;
       const a = state.ans[id];
-      const btn = card.querySelector('.opt[data-opt="' + a.picked + '"]');
-      const correctBtn = card.querySelector('.opt[data-correct]');
-      if (btn) btn.classList.add("picked");
-      if (btn && !a.correct) btn.classList.add("wrong");
-      if (correctBtn) correctBtn.classList.add("is-correct");
+      // 같은 문항이 여러 목록에 있으므로 카드마다 복원한다
+      document.querySelectorAll('.q[data-id="' + id + '"]').forEach(card => {
+        const btn = card.querySelector('.opt[data-opt="' + a.picked + '"]');
+        const correctBtn = card.querySelector('.opt[data-correct]');
+        if (btn) btn.classList.add("picked");
+        if (btn && !a.correct) btn.classList.add("wrong");
+        if (correctBtn) correctBtn.classList.add("is-correct");
+      });
     });
   }
 
@@ -286,8 +286,19 @@
     return window.FMMemo ? FMMemo.get(id) : "";
   }
 
+  function memoBox(id) {
+    // 같은 문항이 여러 목록(문제/소단원/리뷰)에 렌더되므로 id 가 아니라 카드로 찾는다.
+    // 화면에 보이는 패널 안의 카드를 우선한다.
+    const visible = [...document.querySelectorAll('.q[data-id="' + id + '"]')].filter(c => {
+      const panel = c.closest(".panel");
+      return panel && panel.classList.contains("on");
+    });
+    const card = visible[0] || document.querySelector('.q[data-id="' + id + '"]');
+    return card ? card.querySelector(".memobody") : null;
+  }
+
   function toggleMemo(id) {
-    const box = document.getElementById("memo-" + id);
+    const box = memoBox(id);
     if (!box) return;
     box.hidden = !box.hidden;
     if (!box.hidden) {
@@ -300,7 +311,7 @@
   function onMemoInput(e) {
     const ta = e.target.closest(".memoinput");
     if (!ta) return;
-    const id = ta.closest(".memobody").id.replace(/^memo-/, "");
+    const id = ta.closest(".q").dataset.id;
     const val = ta.value;
     ta.dataset.dirty = "1";
     if (window.FMMemo) FMMemo.set(id, val);
@@ -318,10 +329,11 @@
     if (!window.FMMemo) return;
     const all = FMMemo.all();
     Object.keys(all).forEach(id => {
-      const box = document.getElementById("memo-" + id);
-      if (!box) return;
-      const ta = box.querySelector(".memoinput");
-      if (ta) ta.value = (all[id] && all[id].text) || "";
+      const text = (all[id] && all[id].text) || "";
+      document.querySelectorAll('.q[data-id="' + id + '"]').forEach(card => {
+        const ta = card.querySelector(".memoinput");
+        if (ta && !ta.dataset.dirty) ta.value = text;
+      });
       const btn = document.querySelector('.memobtn[data-memo="' + id + '"]');
       if (btn) btn.classList.add("has-memo");
     });
@@ -366,11 +378,11 @@
         const text = (again[id] && again[id].text) || "";
         const btn = document.querySelector('.memobtn[data-memo="' + id + '"]');
         if (btn) btn.classList.toggle("has-memo", !!text);
-        const box = document.getElementById("memo-" + id);
-        if (!box) return;
-        const ta = box.querySelector(".memoinput");
-        // 다른 기기에서 들어온 값만 채운다(입력 중인 값을 덮지 않도록)
-        if (ta && text && !ta.value && !ta.dataset.dirty) ta.value = text;
+        document.querySelectorAll('.q[data-id="' + id + '"]').forEach(card => {
+          const ta = card.querySelector(".memoinput");
+          // 다른 기기에서 들어온 값만 채운다(입력 중인 값을 덮지 않도록)
+          if (ta && text && !ta.value && !ta.dataset.dirty) ta.value = text;
+        });
       });
     });
     FMMemo.pull();
@@ -496,7 +508,7 @@
 
   function jumpTo(id) {
     showPanel("quiz");
-    const q = document.getElementById(id);
+    const q = document.querySelector('#panel-quiz .q[data-id="' + id + '"]') || document.querySelector('.q[data-id="' + id + '"]');
     if (q) q.scrollIntoView({ block: "start", behavior: "smooth" });
   }
 
