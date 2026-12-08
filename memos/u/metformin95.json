@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:26:57.227Z",
+ "updated": "2026-12-08T15:29:36.666Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -88,6 +88,10 @@
   "2021-exam-108": {
    "text": "\n\n\n정답은 1번(이중에너지 CT, DECT)으로 보는 것이 문제 의도에 가장 부합합니다. 임상적으로는 관절액 편광현미경에서 침상형 음성 복굴절 MSU 결정을 확인하는 것이 확진의 gold standard입니다. 그러나 보기에 관절천자가 없고, 발 사진은 제시되지 않아 확인하지 못했습니다. 통풍이 의심되나 관절천자가 어렵거나 불가능할 때는 DECT와 초음파로 MSU 침착을 확인할 수 있습니다.[1][2][3]\n\n상황 판단\n\n- 한쪽 엄지발가락(1st MTP)과 4번째 중족지 통증은 급성 통풍 양상입니다. 탈수와 운동은 유발 인자로 볼 수 있습니다. 사진은 확인하지 못했지만, 발적과 부종이 있는 급성 관절염일 것으로 추정합니다.\n\n- 요산 8.0 mg/dL은 진단에 충분하지 않습니다. 고요산혈증은 남성의 20% 이상에서 보이며, 급성 발작 중에는 요산이 정상일 수 있습니다. 재검은 발작 소실 후 2~4주에 합니다.[1][3]\n\n보기별 판단\n\n- 1번 DECT (정답): 민감도 0.90, 특이도 0.83이며, 급성 초발 통풍에서 위음성이 많습니다. 2015 ACR/EULAR 분류기준에도 포함되어 있습니다. 음성이어도 통풍을 배제할 수 없습니다.[4][5][1]\n\n- 4번 단순 X-선: 초진 때는 대개 정상이며, 만성 통풍의 미란(overhanging edge)을 볼 때 유용합니다. 확진 검사는 아닙니다.[1][3]\n\n- 2번 24시간 뇨 요산: 요산 과다배설 여부를 평가하는 검사이며 진단에는 쓰이지 않습니다.\n\n- 3번 류마티스 인자: 류마티스관절염 감별용입니다.\n\n- 5번 골스캔: 특이도가 낮아 통풍 진단에 쓰지 않습니다.\n\n실제 임상 접근\n\n- 관절천자를 먼저 시도하고, 화농성 관절염과 가성통풍(CPPD, 양성 복굴절, 마름모형 결정)을 감별합니다.[2][3]\n\n- 관절천자가 불가능하면 전형적인 임상 소견(podagra)만으로 진단할 수 있습니다. 이때 ACR/EULAR 분류기준이나 진단 점수를 보조로 씁니다.[1]\n\n\n급성 통풍 발작에서 colchicine, NSAIDs, 스테로이드 선택과 요산강하제 시작 시점을 살펴보시겠습니까?\n\n\n\n\nReferences\n\nGout. Dalbeth N, Gosling AL, Gaffo A, Abhishek A. Lancet (London, England). 2021;397(10287):1843-1855. doi:10.1016/S0140-6736(21)00569-9.\n\nGout. Neogi T. Annals of Internal Medicine. 2016;165(1):ITC1-ITC16. doi:10.7326/AITC201607050.\n\nGout. Mikuls TR. The New England Journal of Medicine. 2022;387(20):1877-1887. doi:10.1056/NEJMcp2203385.\n\nDual-Energy CT for the Diagnosis of Gout: An Accuracy and Diagnostic Yield Study. Bongartz T, Glazebrook KN, Kavros SJ, et al. Annals of the Rheumatic Diseases. 2015;74(6):1072-7. doi:10.1136/annrheumdis-2013-205095.\n\nA novel parameter derived from post-processing procedure of dual energy CT for identification of gout. Xiang C, Zhang H, Wu G. Scientific Reports. 2021;11(1):21548. doi:10.1038/s41598-021-01100-0.\n\n",
    "updated": "2026-12-08T15:25:40.630Z"
+  },
+  "2021-exam-127": {
+   "text": "\n\n\n정답은 3번(2주 뒤 재검)입니다. 접촉 후 IgG/IgM이 모두 음성이면 감수성자이고, 초기 혈청검사만으로는 잠복기 감염을 배제할 수 없습니다. 접촉 후 약 3주(14~21일, 최소 7일)에 IgG와 IgM을 다시 검사해 무증상 1차 감염을 확인합니다.[1][2]\n\n- 1번 안심시키기: IgG 음성은 면역이 없다는 뜻이므로 부적절합니다. 항체는 감염 후 약 2주 이내에 나타나므로 접촉 직후 검사가 음성이어도 감염을 배제할 수 없습니다.[3]\n\n- 2번 면역글로불린: 풍진에서는 표준 치료로 확립되어 있지 않습니다. 임신부 노출 후 면역글로불린이 태아 감염을 확실히 막는다는 근거는 없습니다. 태아 감염을 예방하지는 못하더라도 임상 증상을 줄여 감염을 가릴 수 있어서, 거부하는 경우가 아니라면 일반적으로 권하지 않습니다.\n\n추가 사항\n\n- MMR 생백신: 임신 중에는 금기입니다. 감수성이 확인되면 분만 후 퇴원 전에 접종하고, 접종 후 28일간 피임하도록 상담합니다.[4]\n\n- IgM 해석: 위양성이 15~50%로 많습니다. 양성이면 IgG avidity 등을 함께 보고 노출력, 발진, 백신 접종력과 종합해 해석합니다.[5]\n\n- 임신 8주: 풍진 감염 시 선천성 풍진 증후군 위험이 가장 높은 시기입니다. 재검에서 감염이 확인되면 전문 클리닉에서 상담합니다.\n\n\n재검에서 IgM 양성이나 IgG 전환이 확인되면 태아 감염 진단 방법과 상담 내용을 살펴보시겠습니까?\n\nReferences\n\nGuide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases: 2024 Update by the Infectious Diseases Society of America (IDSA) and the American Society for Microbiology (ASM). Miller JM, Binnicker MJ, Campbell S, et al. Clinical Infectious Diseases : An Official Publication of the Infectious Diseases Society of America. 2024;:ciae104. doi:10.1093/cid/ciae104.\n\nRubella and pregnancy: diagnosis, management and outcomes. Bouthry E, Picone O, Hamdi G, et al. Prenatal Diagnosis. 2014;34(13):1246-53. doi:10.1002/pd.4467.\n\nRubella. Winter AK, Moss WJ. Lancet (London, England). 2022;399(10332):1336-1346. doi:10.1016/S0140-6736(21)02691-X.\n\nPrevention of Measles, Rubella, Congenital Rubella Syndrome, and Mumps, 2013: Summary Recommendations of the Advisory Committee on Immunization Practices (ACIP). Huong Q. McLean, Amy Parker Fiebelkorn, Jonathan L. Temte, Gregory S. Wallace. Advisory Committee on Immunization Practices.\n\nISUOG Practice Guidelines: role of ultrasound in congenital infection. Khalil A, Sotiriadis A, Chaoui R, et al. Ultrasound in Obstetrics & Gynecology : The Official Journal of the International Society of Ultrasound in Obstetrics and Gynecology. 2020;56(1):128-151. doi:10.1002/uog.21991.\n\n",
+   "updated": "2026-12-08T15:29:33.582Z"
   }
  },
  "cases": {
@@ -222,6 +226,10 @@
   "2021-exam-124": {
    "st": "on",
    "t": "2026-12-08T15:26:55.405Z"
+  },
+  "2021-exam-127": {
+   "st": "on",
+   "t": "2026-12-08T15:29:34.666Z"
   }
  }
 }
