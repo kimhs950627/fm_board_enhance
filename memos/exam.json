@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:00:58.355Z",
+ "updated": "2026-12-08T10:07:43.839Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -52,6 +52,14 @@
   "2022-exam-114": {
    "text": "재팽창성 폐부종(REPE)은 허탈된 폐가 기흉이나 흉수 배액 후 급속히 재팽창된 뒤 발생하는 드문 합병증입니다. 치료는 주로 지지요법(산소, 필요 시 비침습적 환기)이며, 예방은 배액 속도와 양을 조절하는 것입니다. 증상은 경미한 기침부터 호흡부전과 혈역학적 불안정까지 다양합니다.[1][2]\n\n병태생리\n\n- 기전은 다인자성이며 불명확합니다. 급격한 흉막강 압력 변화, 허탈 기간, 폐혈관 투과성 증가가 관여합니다.[3]\n\n- 장기간 허탈된 폐는 저산소성 혈관수축으로 혈류가 감소해 있습니다. 재팽창 시 활성산소가 생성되고 호중구 침윤과 IL-8 분비가 일어나 모세혈관 투과성이 증가합니다. 계면활성제 감소도 기여합니다.[4]\n\n- 보통 환측에 편측성으로 발생합니다. CT에서는 동측 간유리음영, 소엽간 중격 비후, 국소 경화, 잔여 무기폐가 보이며 분포는 불균일할 수 있습니다.[4]\n\n- 드물게 양측성 부종도 보고되었습니다.[4]\n\n위험인자\n\n- 환자 요인: 젊은 연령(20–39세)과 당뇨가 언급되나, 연구마다 결과가 상반됩니다. 수행능력(ECOG PS ≥3)이 나쁘면서 1.5 L 이상 배액한 경우 위험이 증가했습니다.[3][5]\n\n- 허탈 요인: 1주 이상 지속된 허탈, 큰 기흉(특히 긴장성 기흉 또는 흉수 동반)이 해당합니다.[3][1]\n\n- 배액량:\n\n- 1 L 초과 시 위험 증가를 시사하는 연구가 있고, 1.5 L 초과 시 발생률이 높았다는 보고도 있습니다.[3]\n\n- 영국흉부학회(BTS) 지침은 첫 1시간 내 1.5 L 초과 배액을 권고하지 않습니다.[3]\n\n- 복수 천자는 3 L 초과 시 위험이 높습니다.[3]\n\n- 흉막압: 종료 시 흉막압이 −20 cmH₂O 미만이면 위험이 증가한다고 제안됩니다. 다만 근거는 오래된 동물 기흉 모델에 기반합니다. 또한 절대 배액량보다 흉막압의 총 변화량이 더 중요할 수 있습니다.[3][6]\n\n- 대규모 후향 코호트(10,344건)에서 증상 제한 흡인 흉강천자의 REPE 발생률은 0.08%였습니다.[5]\n\n예방\n\n- 배액 중 지속적인 기침, 호흡곤란, 흉부 압박감이 생기면 중단하고 폐부종을 평가합니다.[7]\n\n- 큰 흉수는 유치 카테터로 분할 배액을 고려합니다.[3]\n\n- 흉막압 측정(manometry)을 사용할 수 있습니다. Feller-Kopman 등은 흉막압이 −20 cmH₂O 아래로 떨어지지 않는 한 완전 배액을 권고합니다.[3]\n\n- 장기간 허탈된 큰 기흉에서는 서서히 재팽창시키고, 흡인(suction)은 피하거나 신중히 적용합니다.\n\n치료\n\n- 지지요법: 산소 투여가 기본이며, 저산소증은 대개 24시간 내 저산소증이 호전됩니다. 중증에서는 고유량 비강캐뉼라(HFNC)나 CPAP이 효과적이었습니다. 호흡부전이 진행하면 기계환기가 필요합니다.[6][3][1]\n\n- 이뇨제: 저혈량 소견이 없을 때만 사용합니다. 저혈량이면 수액이나 혈장 확장제, 승압제가 더 적절합니다. 급성 상황에서는 경구보다 정맥 또는 피하 푸로세미드를 권장합니다. 한 증례에서 푸로세미드 40 mg 정맥 투여 후 증상이 빠르게 호전되었습니다.[3]\n\n- 기타 보고: 환측 측와위, 배액한 흉수의 재주입(rapid pleural space reexpansion, 2례), 메틸프레드니솔론 1000 mg/일 3일 펄스(증례 보고) 등이 있습니다. 모두 근거 수준은 낮습니다.[3]\n\n- 증상 완화: 오피오이드로 호흡 노력과 기침을 줄이고, 불안이 심하면 벤조디아제핀을 고려합니다. 비침습적 환기 여부는 환자의 치료 목표와 소생 선호도에 따라 정합니다.[3]\n\n\n재팽창성 폐부종에서 이뇨제와 스테로이드의 근거 수준과 사용 시점을 살펴보시겠습니까?\n\nReferences\n\nRe-Expansion Pulmonary Edema as a Life-Threatening Complication in Massive, Long-Standing Pneumothorax: A Case Series and Literature Review. Cusumano G, La Via L, Terminella A, Sorbello M. Journal of Clinical Medicine. 2024;13(9):2667. doi:10.3390/jcm13092667.\n\nReexpansion Pulmonary Edema in Pediatrics. Hirsch AW, Nagler J. Pediatric Emergency Care. 2018;34(3):216-220. doi:10.1097/PEC.0000000000001435.\n\nReexpansion Pulmonary Edema Following Palliative Thoracentesis in a Home Care Setting. Arnold T, Bausewein C, Feddersen B. Journal of Palliative Medicine. 2026;29(3):404-408. doi:10.1089/jpm.2025.0064.\n\nImaging findings of pulmonary edema: Part 2. Infrequent or unusual pulmonary edema with definitive imaging findings. Tsuchiya N, Griffin L, Yamashiro T, et al. Acta Radiologica (Stockholm, Sweden : 1987). 2020;61(2):195-203. doi:10.1177/0284185119856880.\n\nComplications Following Symptom-Limited Thoracentesis Using Suction. Sagar AES, Landaeta MF, Adrianza AM, et al. The European Respiratory Journal. 2020;56(5):1902356. doi:10.1183/13993003.02356-2019.\n\nDoes This Patient Have an Exudative Pleural Effusion?: The Rational Clinical Examination Systematic Review. Wilcox ME, Chong CA, Stanbrook MB, et al. JAMA. 2014;311(23):2422-31. doi:10.1001/jama.2014.5552.\n\nThoracentesis. Alexandra J. Lopez, MD, Yu Maw Htwe, MD. Journal of Medical Insight (JOMI).\n\n",
    "updated": "2026-12-08T09:57:30.820Z"
+  },
+  "2022-exam-142": {
+   "text": "세균성 흉수로 배액",
+   "updated": "2026-12-08T10:01:30.438Z"
+  },
+  "2022-exam-25": {
+   "text": "질",
+   "updated": "2026-12-08T10:07:43.790Z"
   }
  },
  "cases": {
@@ -102,6 +110,14 @@
   "2022-exam-139": {
    "st": "on",
    "t": "2026-12-08T10:00:56.257Z"
+  },
+  "2022-exam-142": {
+   "st": "on",
+   "t": "2026-12-08T10:01:33.595Z"
+  },
+  "2022-exam-25": {
+   "st": "on",
+   "t": "2026-12-08T10:07:41.566Z"
   }
  }
 }
