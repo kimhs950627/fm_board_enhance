@@ -326,6 +326,40 @@
       if (btn) btn.classList.add("has-memo");
     });
     FMMemo.bind(document.getElementById("memoSyncState"));
+    const uidEl = document.getElementById("memoUid");
+    const uidIn = document.getElementById("memoUidInput");
+    const uidBtn = document.getElementById("memoUidSave");
+    const uidMsg = document.getElementById("memoUidMsg");
+    function refreshUid() {
+      if (uidEl) uidEl.textContent = FMMemo.uid();
+      if (uidIn) uidIn.value = FMMemo.uid();
+    }
+    refreshUid();
+    if (uidBtn) {
+      const apply = async () => {
+        const r = FMMemo.setUid(uidIn.value);
+        if (!r.ok) { uidMsg.textContent = r.reason; return; }
+        uidMsg.textContent = "저장됨 · " + r.path;
+        refreshUid();
+        await FMMemo.pull();
+        restoreMemo();
+        renderReview();
+        syncAllCaseBtns();
+      };
+      uidBtn.onclick = apply;
+      if (uidIn) uidIn.onkeydown = e => { if (e.key === "Enter") apply(); };
+    }
+    const imp = document.getElementById("memoImportLegacy");
+    if (imp) {
+      imp.onclick = async () => {
+        imp.disabled = true;
+        const r = await FMMemo.importLegacy();
+        imp.disabled = false;
+        imp.textContent = r.ok ? "가져옴 " + r.added + "건" : "가져오기 실패";
+        if (r.ok) { restoreMemo(); renderReview(); syncAllCaseBtns(); }
+        setTimeout(() => { imp.textContent = "공용 파일에서 가져오기"; }, 3000);
+      };
+    }
     FMMemo.onChange((changed) => {
       const again = FMMemo.all();
       Object.keys(again).forEach(id => {

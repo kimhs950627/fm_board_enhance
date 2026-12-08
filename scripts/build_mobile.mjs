@@ -386,6 +386,16 @@ ${conceptHtml}
     <button class="chip" data-memo-sync>메모 동기화</button>
     <span class="memostate" id="memoSyncState">이 기기에만</span>
   </div>
+  <div class="memosync memosync-user">
+    <span class="uidlabel">내 ID</span>
+    <input id="memoUidInput" class="uidinput" type="text" maxlength="40" placeholder="예: kimhs">
+    <button class="chip" id="memoUidSave">변경</button>
+  </div>
+  <div class="memosync memosync-user">
+    <code id="memoUid">…</code>
+    <span class="uidmsg" id="memoUidMsg"></span>
+    <button class="chip" id="memoImportLegacy">공용 파일에서 가져오기</button>
+  </div>
   <div id="quizCount" class="qcount"></div>
   <div id="quizList">${itemsHtml}</div>
 </div>

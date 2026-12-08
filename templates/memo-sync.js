@@ -17,7 +17,55 @@
   var OWNER = "kimhs950627";
   var REPO = "fm_board_enhance";
   var BRANCH = "main";
-  var PATH = "memos/exam.json";
+  var PATH_LEGACY = "memos/exam.json";
+  var UID_KEY = "fm_uid";
+  var PATH = "memos/exam.json";   // setPath() 가 덮어쓴다
+
+  /* 이 브라우저의 사용자 ID. 기기마다 하나 만들고 localStorage 에 남긴다.
+   * 같은 브라우저(폰·PC 각각)는 자기 파일만 건드리므로 서로 덮어쓰지 않는다. */
+  function makeUid() {
+    var t = Date.now().toString(36);
+    var r = "";
+    try {
+      var a = new Uint8Array(6);
+      (window.crypto || window.msCrypto).getRandomValues(a);
+      for (var i = 0; i < a.length; i++) r += a[i].toString(16).padStart(2, "0");
+    } catch (e) {
+      r = Math.random().toString(16).slice(2, 14);
+    }
+    return "u" + t + r.slice(0, 8);
+  }
+
+  function uid() {
+    var v = "";
+    try { v = localStorage.getItem(UID_KEY) || ""; } catch (e) { v = ""; }
+    if (!v) {
+      v = makeUid();
+      try { localStorage.setItem(UID_KEY, v); } catch (e) {}
+    }
+    return v;
+  }
+
+  function setPath() {
+    PATH = "memos/u/" + uid() + ".json";
+  }
+
+  /* 사용자가 직접 ID 를 지정한다. 안전한 문자만 허용한다. */
+  function setUid(raw) {
+    var v = String(raw || "").trim().toLowerCase().replace(/[^a-z0-9_-]/g, "-").replace(/-+/g, "-");
+    if (v.length < 3) return { ok: false, reason: "3자 이상이어야 합니다" };
+    if (v.length > 40) v = v.slice(0, 40);
+    try { localStorage.setItem(UID_KEY, v); } catch (e) { return { ok: false, reason: "저장 실패" }; }
+    setPath();
+    return { ok: true, uid: v, path: PATH };
+  }
+
+  /* 입력할 수 있는지 미리 검사한다 */
+  function checkUid(raw) {
+    var v = String(raw || "").trim().toLowerCase().replace(/[^a-z0-9_-]/g, "-").replace(/-+/g, "-");
+    if (v.length < 3) return { ok: false, value: v, reason: "3자 이상" };
+    return { ok: true, value: v.slice(0, 40) };
+  }
 
   var memos = {};
   var cases = {};
@@ -273,6 +321,30 @@
     await push();
   }
 
+  /* ---------- 예전 공용 파일에서 가져오기 ---------- */
+  function legacyApiUrl() {
+    return "https://api.github.com/repos/" + OWNER + "/" + REPO + "/contents/" + PATH_LEGACY;
+  }
+  async function importLegacy() {
+    try {
+      var res = await fetch(legacyApiUrl() + "?ref=" + encodeURIComponent(BRANCH) + "&t=" + Date.now(),
+        { headers: headers(), cache: "no-store" });
+      if (!res.ok) return { ok: false, reason: "공용 파일을 읽지 못했습니다 (" + res.status + ")" };
+      var data = await res.json();
+      var d = parse(fromBase64(data.content));
+      var before = Object.keys(memos).length + Object.keys(getCases()).length;
+      memos = merge(memos, d.memos || {});
+      cases = mergeCases(cases, d.cases || {});
+      saveLocal();
+      emit(null);
+      var after = Object.keys(memos).length + Object.keys(getCases()).length;
+      await push();
+      return { ok: true, added: after - before, total: after };
+    } catch (e) {
+      return { ok: false, reason: String(e) };
+    }
+  }
+
   /* ---------- 버튼 ---------- */
   function bind(statusEl) {
     if (statusEl) {
@@ -291,6 +363,7 @@
   }
 
   loadLocal();
+  setPath();
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", bindButtons);
   } else {
@@ -336,6 +409,9 @@
 
   window.FMMemo = {
     getCases: getCases, isCase: isCase, toggleCase: toggleCase, setCases: setCases,
+    uid: uid, setUid: setUid, checkUid: checkUid, path: function () { return PATH; },
+    /* 예전 공용 파일(memos/exam.json)에서 내 것으로 가져온다 */
+    importLegacy: importLegacy,
     get: get, set: set, all: all, onChange: onChange,
     bind: bind, syncNow: syncNow, pull: pull, push: push,
     hasToken: function () { return !!readToken(); },

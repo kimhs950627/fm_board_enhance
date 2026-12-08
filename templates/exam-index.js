@@ -255,6 +255,34 @@
             b.textContent = on ? "★ 리뷰 케이스" : "☆ 리뷰 케이스";
           });
         });
+        var uidEl = document.getElementById("memoUid");
+        var uidIn = document.getElementById("memoUidInput");
+        var uidBtn = document.getElementById("memoUidSave");
+        var uidMsg = document.getElementById("memoUidMsg");
+        function refreshUid() {
+          if (uidEl) uidEl.textContent = FMMemo.uid();
+          if (uidIn) uidIn.value = FMMemo.uid();
+        }
+        refreshUid();
+        if (uidBtn) {
+          uidBtn.onclick = async function () {
+            var r = FMMemo.setUid(uidIn.value);
+            if (!r.ok) { uidMsg.textContent = r.reason; return; }
+            uidMsg.textContent = "저장됨 · " + r.path;
+            refreshUid();
+            await FMMemo.pull();
+          };
+        }
+        var impEl = document.getElementById("memoImportLegacy");
+        if (impEl) {
+          impEl.onclick = async function () {
+            impEl.disabled = true;
+            var res = await FMMemo.importLegacy();
+            impEl.disabled = false;
+            impEl.textContent = res.ok ? "가져옴 " + res.added + "건" : "가져오기 실패";
+            setTimeout(function () { impEl.textContent = "공용 파일에서 가져오기"; }, 3000);
+          };
+        }
         FMMemo.pull();
       }
       setMode("all");
