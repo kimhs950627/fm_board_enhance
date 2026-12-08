@@ -969,3 +969,12 @@ html.fmhl-on .sheet { padding-bottom: 132px; }
   color: var(--color-accent-strong);
   margin-bottom: 0.15em;
 }
+
+/* 리뷰 탭 사용자 영역 */
+.rvuser { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; }
+.rvusers { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.rvuser-chip { font-size: 12.5px; }
+.rvuser-chip.on { background: var(--color-accent); border-color: var(--color-accent); color: #fff; font-weight: 700; }
+
+/* 기출 탭 리뷰 도구모음 */
+.casetools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 14px; }

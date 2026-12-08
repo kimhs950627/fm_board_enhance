@@ -345,6 +345,53 @@
     }
   }
 
+  /* ---------- 다른 사용자 불러오기 ----------
+   * memos/u/ 아래 파일 목록을 읽어 사용자 ID 를 모은다.
+   * 특정 사용자의 리뷰 케이스를 '보기 전용'으로 가져와 화면에만 얹는다(내 파일은 안 건드림).
+   */
+  function userDirUrl() {
+    return "https://api.github.com/repos/" + OWNER + "/" + REPO + "/contents/memos/u";
+  }
+  function userFileUrl(name) {
+    return "https://api.github.com/repos/" + OWNER + "/" + REPO + "/contents/memos/u/" + encodeURIComponent(name);
+  }
+
+  async function listUsers() {
+    try {
+      var res = await fetch(userDirUrl() + "?ref=" + encodeURIComponent(BRANCH) + "&t=" + Date.now(),
+        { headers: headers(), cache: "no-store" });
+      if (!res.ok) return { ok: false, reason: "목록을 읽지 못했습니다 (" + res.status + ")", users: [] };
+      var arr = await res.json();
+      if (!Array.isArray(arr)) return { ok: true, users: [] };
+      var users = arr
+        .filter(function (x) { return x.type === "file" && /\.json$/.test(x.name); })
+        .map(function (x) { return x.name.replace(/\.json$/, ""); });
+      return { ok: true, users: users };
+    } catch (e) {
+      return { ok: false, reason: String(e), users: [] };
+    }
+  }
+
+  /* 남의 리뷰 케이스만 읽어 온다(내 저장소에는 쓰지 않는다) */
+  async function fetchUserCases(uidStr) {
+    try {
+      var res = await fetch(userFileUrl(uidStr + ".json") + "?ref=" + encodeURIComponent(BRANCH) + "&t=" + Date.now(),
+        { headers: headers(), cache: "no-store" });
+      if (!res.ok) return { ok: false, reason: "읽지 못했습니다 (" + res.status + ")", cases: [] };
+      var data = await res.json();
+      var d = parse(fromBase64(data.content));
+      var cc = d.cases || {};
+      var ids = Object.keys(cc).filter(function (id) {
+        var v = cc[id];
+        if (typeof v === "string") return true;
+        return v && v.st === "on";
+      });
+      return { ok: true, user: uidStr, cases: ids };
+    } catch (e) {
+      return { ok: false, reason: String(e), cases: [] };
+    }
+  }
+
   /* ---------- 버튼 ---------- */
   function bind(statusEl) {
     if (statusEl) {
@@ -410,6 +457,7 @@
   window.FMMemo = {
     getCases: getCases, isCase: isCase, toggleCase: toggleCase, setCases: setCases,
     uid: uid, setUid: setUid, checkUid: checkUid, path: function () { return PATH; },
+    listUsers: listUsers, fetchUserCases: fetchUserCases,
     /* 예전 공용 파일(memos/exam.json)에서 내 것으로 가져온다 */
     importLegacy: importLegacy,
     get: get, set: set, all: all, onChange: onChange,

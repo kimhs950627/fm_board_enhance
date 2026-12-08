@@ -339,28 +339,8 @@
     });
     FMMemo.bind(document.getElementById("memoSyncState"));
     const uidEl = document.getElementById("memoUid");
-    const uidIn = document.getElementById("memoUidInput");
-    const uidBtn = document.getElementById("memoUidSave");
-    const uidMsg = document.getElementById("memoUidMsg");
-    function refreshUid() {
-      if (uidEl) uidEl.textContent = FMMemo.uid();
-      if (uidIn) uidIn.value = FMMemo.uid();
-    }
-    refreshUid();
-    if (uidBtn) {
-      const apply = async () => {
-        const r = FMMemo.setUid(uidIn.value);
-        if (!r.ok) { uidMsg.textContent = r.reason; return; }
-        uidMsg.textContent = "저장됨 · " + r.path;
-        refreshUid();
-        await FMMemo.pull();
-        restoreMemo();
-        renderReview();
-        syncAllCaseBtns();
-      };
-      uidBtn.onclick = apply;
-      if (uidIn) uidIn.onkeydown = e => { if (e.key === "Enter") apply(); };
-    }
+    if (uidEl) uidEl.textContent = FMMemo.uid();
+    FMMemo.onChange(() => { if (uidEl) uidEl.textContent = FMMemo.uid(); });
     const imp = document.getElementById("memoImportLegacy");
     if (imp) {
       imp.onclick = async () => {
@@ -390,10 +370,24 @@
 
   /* ---------- 리뷰 케이스 ---------- */
   let reviewMode = "div", reviewN = 0, reviewPick = null;
+  let viewUser = null;            // 남의 케이스를 보는 중이면 그 ID
+  let viewCaseIds = [];           // 보기 전용 케이스 목록
 
   function reviewItems() {
+    if (viewUser) return ITEMS.filter(it => viewCaseIds.indexOf(it.id) >= 0);
     const on = window.FMMemo ? FMMemo.getCases() : {};
     return ITEMS.filter(it => on[it.id]);
+  }
+
+  function userBar() {
+    const me = window.FMMemo ? FMMemo.uid() : "";
+    return '<div class="rvuser">' +
+      '<span class="uidlabel">내 ID</span>' +
+      '<input id="rvUid" class="uidinput" type="text" maxlength="40" value="' + esc(me) + '">' +
+      '<button class="chip" id="rvUidSave">등록</button>' +
+      '<button class="chip" id="rvLoad">다른 사용자</button>' +
+      '<span class="uidmsg" id="rvMsg"></span>' +
+      '</div><div id="rvUsers" class="rvusers"></div>';
   }
 
   function renderReview() {
@@ -437,7 +431,8 @@
         '" inputmode="numeric"><span>문항</span><button class="chip" id="rvGo">섞기</button></div>'
       : "";
 
-    const head = '<p class="qcount">담은 문제 ' + all.length + "문항</p>" + bar + pickbar;
+    const head = userBar() + '<p class="qcount">' + (viewUser ? esc(viewUser) + " 님의 담은 문제 " : "담은 문제 ") +
+      all.length + "문항" + (viewUser ? ' <button class="chip" id="rvBackMine">내 것 보기</button>' : "") + "</p>" + bar + pickbar;
 
     if (list) {
       host.innerHTML = head + (list.length ? list.map(itemHtml).join("") : '<div class="empty-state">없음</div>');
@@ -457,6 +452,11 @@
   }
 
   function toggleCase(id) {
+    if (viewUser) {          // 남의 케이스를 보는 중에는 편집하지 않는다
+      const msg = $("#rvMsg");
+      if (msg) msg.textContent = "보기 전용입니다";
+      return;
+    }
     if (window.FMMemo) FMMemo.toggleCase(id);
     syncAllCaseBtns();
     if (currentPanel === "review") renderReview();
@@ -600,6 +600,56 @@
         if (e.target.closest("#rvGo")) {
           const n = Math.max(1, Number($("#rvN").value) || 10);
           reviewN = n; reviewPick = null; renderReview();
+        }
+        if (e.target.closest("#rvUidSave")) {
+          const input = $("#rvUid");
+          const r = FMMemo.setUid(input.value);
+          const msg = $("#rvMsg");
+          if (!r.ok) { if (msg) msg.textContent = r.reason; return; }
+          if (msg) msg.textContent = "등록됨 · " + r.path;
+          // 새 ID 의 파일을 불러와 내 케이스·메모를 맞춘다
+          (async () => {
+            await FMMemo.pull();
+            restoreMemo();
+            syncAllCaseBtns();
+            renderReview();
+          })();
+          return;
+        }
+        if (e.target.closest("#rvLoad")) {
+          const box = $("#rvUsers");
+          const msg = $("#rvMsg");
+          if (!box) return;
+          if (msg) msg.textContent = "불러오는 중…";
+          FMMemo.listUsers().then(res => {
+            if (!res.ok) { if (msg) msg.textContent = res.reason; return; }
+            if (msg) msg.textContent = res.users.length + "명";
+            box.innerHTML = res.users.length
+              ? res.users.map(u => '<button class="chip rvuser-chip' + (u === viewUser ? " on" : "") +
+                  '" data-user="' + esc(u) + '">' + esc(u) + "</button>").join("")
+              : '<span class="uidmsg">아직 등록된 사용자가 없습니다.</span>';
+          });
+          return;
+        }
+        const u = e.target.closest("[data-user]");
+        if (u) {
+          const who = u.dataset.user;
+          const msg = $("#rvMsg");
+          if (msg) msg.textContent = who + " 불러오는 중…";
+          FMMemo.fetchUserCases(who).then(res => {
+            if (!res.ok) { if (msg) msg.textContent = res.reason; return; }
+            viewUser = who;
+            viewCaseIds = res.cases.slice();
+            reviewPick = null;
+            if (msg) msg.textContent = who + " · " + viewCaseIds.length + "문항";
+            renderReview();
+          });
+          return;
+        }
+        if (e.target.closest("#rvBackMine")) {
+          viewUser = null; viewCaseIds = []; reviewPick = null;
+          renderReview();
+          return;
         }
       });
       rv.addEventListener("input", onMemoInput);

@@ -166,6 +166,80 @@
     if (rev) rev.open = true;
   });
 
+  var viewUser = null, viewCaseIds = [];
+
+  function caseOnly(on) {
+    var ids = viewUser ? viewCaseIds : Object.keys(window.FMMemo ? FMMemo.getCases() : {});
+    var set = {};
+    ids.forEach(function (id) { set[id] = 1; });
+    Array.prototype.forEach.call(root.querySelectorAll(".exam-q"), function (q) {
+      if (!on) { q.hidden = false; return; }
+      q.hidden = !set[q.dataset.id];
+    });
+    document.getElementById("examCount").textContent = on ? ids.length + "문항" : cards().length + "문항";
+  }
+
+  /* 리뷰 케이스 도구모음 */
+  function mountCaseTools() {
+    var bar = document.querySelector(".exam-toolbar");
+    if (!bar || document.getElementById("caseTools")) return;
+    var box = document.createElement("div");
+    box.id = "caseTools";
+    box.className = "casetools";
+    box.innerHTML =
+      '<span class="uidlabel">내 ID</span>' +
+      '<input id="ixUid" class="uidinput" type="text" maxlength="40">' +
+      '<button class="chip" id="ixUidSave">등록</button>' +
+      '<button class="chip" id="ixLoad">다른 사용자</button>' +
+      '<button class="chip" id="ixMine">내 리뷰만</button>' +
+      '<span class="uidmsg" id="ixMsg"></span>' +
+      '<div class="rvusers" id="ixUsers"></div>';
+    bar.parentNode.insertBefore(box, bar);
+    var uidIn = document.getElementById("ixUid");
+    uidIn.value = window.FMMemo ? FMMemo.uid() : "";
+
+    document.getElementById("ixUidSave").onclick = async function () {
+      var r = FMMemo.setUid(uidIn.value);
+      var msg = document.getElementById("ixMsg");
+      if (!r.ok) { msg.textContent = r.reason; return; }
+      msg.textContent = "등록됨 · " + r.path;
+      uidIn.value = FMMemo.uid();
+      await FMMemo.pull();
+      viewUser = null; viewCaseIds = [];
+      caseOnly(true);
+    };
+    document.getElementById("ixMine").onclick = function () {
+      viewUser = null; viewCaseIds = [];
+      caseOnly(true);
+    };
+    document.getElementById("ixLoad").onclick = async function () {
+      var msg = document.getElementById("ixMsg");
+      msg.textContent = "불러오는 중…";
+      var res = await FMMemo.listUsers();
+      if (!res.ok) { msg.textContent = res.reason; return; }
+      msg.textContent = res.users.length + "명";
+      var boxU = document.getElementById("ixUsers");
+      boxU.innerHTML = res.users.length
+        ? res.users.map(function (u) {
+            return '<button class="chip rvuser-chip" data-ixuser="' + esc(u) + '">' + esc(u) + "</button>";
+          }).join("")
+        : '<span class="uidmsg">아직 등록된 사용자가 없습니다.</span>';
+    };
+    box.addEventListener("click", async function (e) {
+      var u = e.target.closest("[data-ixuser]");
+      if (!u) return;
+      var msg = document.getElementById("ixMsg");
+      var who = u.dataset.ixuser;
+      msg.textContent = who + " 불러오는 중…";
+      var res = await FMMemo.fetchUserCases(who);
+      if (!res.ok) { msg.textContent = res.reason; return; }
+      viewUser = who;
+      viewCaseIds = res.cases.slice();
+      msg.textContent = who + " · " + viewCaseIds.length + "문항";
+      caseOnly(true);
+    });
+  }
+
   root.addEventListener("click", function (e) {
     var c = e.target.closest(".casebtn");
     if (c) {
@@ -232,6 +306,7 @@
       items = data;
       root.innerHTML = items.map(itemHtml).join("");
       buildFilters();
+      mountCaseTools();
       restore();
       if (window.FMMemo) {
         var mm = FMMemo.all();
@@ -256,23 +331,7 @@
           });
         });
         var uidEl = document.getElementById("memoUid");
-        var uidIn = document.getElementById("memoUidInput");
-        var uidBtn = document.getElementById("memoUidSave");
-        var uidMsg = document.getElementById("memoUidMsg");
-        function refreshUid() {
-          if (uidEl) uidEl.textContent = FMMemo.uid();
-          if (uidIn) uidIn.value = FMMemo.uid();
-        }
-        refreshUid();
-        if (uidBtn) {
-          uidBtn.onclick = async function () {
-            var r = FMMemo.setUid(uidIn.value);
-            if (!r.ok) { uidMsg.textContent = r.reason; return; }
-            uidMsg.textContent = "저장됨 · " + r.path;
-            refreshUid();
-            await FMMemo.pull();
-          };
-        }
+        if (uidEl) uidEl.textContent = FMMemo.uid();
         var impEl = document.getElementById("memoImportLegacy");
         if (impEl) {
           impEl.onclick = async function () {
