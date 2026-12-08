@@ -59,7 +59,8 @@
           esc(expl).replace(/\n/g, "<br>") + "</p></div>"
         : '<p class="exam-noexpl">해설 없음</p>') +
       "</div></details>" +
-      '<div class="memowrap"><button class="memobtn" data-memo="' + esc(it.id) + '">✎ 메모</button>' +
+      '<div class="memowrap"><button class="casebtn" data-case="' + esc(it.id) + '">☆ 리뷰 케이스</button>' +
+      '<button class="memobtn" data-memo="' + esc(it.id) + '">✎ 메모</button>' +
       '<div class="memobody" id="imemo-' + esc(it.id) + '" hidden>' +
       '<textarea class="memoinput" rows="3" placeholder="이 문제에 대한 메모 (자동 저장)"></textarea>' +
       '<div class="memostatus"></div></div></div></article>';
@@ -166,6 +167,14 @@
   });
 
   root.addEventListener("click", function (e) {
+    var c = e.target.closest(".casebtn");
+    if (c) {
+      if (window.FMMemo) FMMemo.toggleCase(c.dataset.case);
+      var on = window.FMMemo ? FMMemo.isCase(c.dataset.case) : false;
+      c.classList.toggle("on", on);
+      c.textContent = on ? "★ 리뷰 케이스" : "☆ 리뷰 케이스";
+      return;
+    }
     var b = e.target.closest(".memobtn");
     if (!b) return;
     var box = document.getElementById("imemo-" + b.dataset.memo);
@@ -232,6 +241,18 @@
           if (ta) ta.value = (mm[id] && mm[id].text) || '';
           var btn = document.querySelector('.memobtn[data-memo="' + id + '"]');
           if (btn && mm[id] && mm[id].text) btn.classList.add('has-memo');
+        });
+        Object.keys(FMMemo.getCases()).forEach(function (id) {
+          var b = document.querySelector('.casebtn[data-case="' + id + '"]');
+          if (b) { b.classList.add("on"); b.textContent = "★ 리뷰 케이스"; }
+        });
+        FMMemo.onChange(function () {
+          var cc = FMMemo.getCases();
+          Array.prototype.forEach.call(document.querySelectorAll(".casebtn"), function (b) {
+            var on = !!cc[b.dataset.case];
+            b.classList.toggle("on", on);
+            b.textContent = on ? "★ 리뷰 케이스" : "☆ 리뷰 케이스";
+          });
         });
         FMMemo.pull();
       }

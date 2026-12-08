@@ -12,6 +12,7 @@
   "use strict";
 
   var KEY = "fm_memos_v1";
+  var CASE_KEY = "fm_cases_v1";
   var TOKEN_KEY = "fm_gh_token";
   var OWNER = "kimhs950627";
   var REPO = "fm_board_enhance";
@@ -19,6 +20,7 @@
   var PATH = "memos/exam.json";
 
   var memos = {};
+  var cases = {};
   var sha = null;
   var timer = null;
   var syncing = false;
@@ -35,10 +37,16 @@
       memos = raw ? JSON.parse(raw) : {};
       if (!memos || typeof memos !== "object") memos = {};
     } catch (e) { memos = {}; }
+    try {
+      var raw2 = localStorage.getItem(CASE_KEY);
+      cases = raw2 ? JSON.parse(raw2) : {};
+      if (!cases || typeof cases !== "object") cases = {};
+    } catch (e) { cases = {}; }
   }
 
   function saveLocal() {
     try { localStorage.setItem(KEY, JSON.stringify(memos)); } catch (e) {}
+    try { localStorage.setItem(CASE_KEY, JSON.stringify(cases)); } catch (e) {}
   }
 
   function nowIso() { return new Date().toISOString(); }
@@ -105,7 +113,7 @@
   function parse(txt) {
     try {
       var d = JSON.parse(txt);
-      return (d && d.memos) || {};
+      return { memos: (d && d.memos) || {}, cases: (d && d.cases) || {} };
     } catch (e) { return {}; }
   }
 
@@ -134,24 +142,27 @@
   async function pull() {
     try {
       // 토큰이 있으면 Contents API 로 읽는다 — raw CDN 은 최대 몇 분 옛 판을 준다.
-      var remote = null;
+      var remote = { memos: {}, cases: {} };
+      var have = false;
       if (readToken()) {
         var api = await fetch(apiUrl() + "?ref=" + encodeURIComponent(BRANCH), { headers: headers() });
         if (api.ok) {
           var data = await api.json();
           sha = data.sha || sha;
           remote = parse(fromBase64(data.content));
+          have = true;
         }
       }
-      if (!remote) {
+      if (!have) {
         var res = await fetch(rawUrl(), { cache: "no-store" });
         if (!res.ok) return false;
         remote = parse(await res.text());
       }
-      var before = Object.keys(memos).length;
-      memos = merge(memos, remote);
+      var before = Object.keys(memos).length + Object.keys(cases).length;
+      memos = merge(memos, remote.memos || {});
+      cases = merge(cases, remote.cases || {});
       saveLocal();
-      if (Object.keys(memos).length !== before) emit(null);
+      if (Object.keys(memos).length + Object.keys(cases).length !== before) emit(null);
       return true;
     } catch (e) { return false; }
   }
@@ -168,7 +179,9 @@
       if (cur.ok) {
         var data = await cur.json();
         sha = data.sha || sha;
-        memos = merge(parse(fromBase64(data.content)), memos);
+        var pd = parse(fromBase64(data.content));
+        memos = merge(pd.memos || {}, memos);
+        cases = merge(pd.cases || {}, cases);
         saveLocal();
       } else if (cur.status === 401 || cur.status === 403) {
         setStatus("토큰을 확인하세요");
@@ -177,9 +190,9 @@
       }
 
       var putOnce = function (baseSha) {
-        var body = JSON.stringify({ updated: nowIso(), memos: memos }, null, 1);
+        var body = JSON.stringify({ updated: nowIso(), memos: memos, cases: cases }, null, 1);
         var payload = {
-          message: "memo: 기출 문제 메모 " + Object.keys(memos).length + "건",
+          message: "memo: 메모 " + Object.keys(memos).length + "건 · 리뷰 " + Object.keys(cases).length + "건",
           content: toBase64(body),
           branch: BRANCH,
         };
@@ -196,7 +209,9 @@
         var again = await fetch(apiUrl() + "?ref=" + encodeURIComponent(BRANCH), { headers: h });
         if (again.ok) {
           var fresh = await again.json();
-          memos = merge(parse(fromBase64(fresh.content)), memos);
+          var fpd = parse(fromBase64(fresh.content));
+          memos = merge(fpd.memos || {}, memos);
+          cases = merge(fpd.cases || {}, cases);
           saveLocal();
           emit(null);
           put = await putOnce(fresh.sha);
@@ -267,7 +282,24 @@
     bindButtons();
   }
 
+  /* ---------- 리뷰 케이스 ---------- */
+  function getCases() { return cases; }
+  function isCase(id) { return !!cases[id]; }
+  function toggleCase(id) {
+    if (cases[id]) delete cases[id];
+    else cases[id] = nowIso();
+    saveLocal();
+    queue();
+    return !!cases[id];
+  }
+  function setCases(obj) {
+    cases = obj && typeof obj === "object" ? obj : {};
+    saveLocal();
+    queue();
+  }
+
   window.FMMemo = {
+    getCases: getCases, isCase: isCase, toggleCase: toggleCase, setCases: setCases,
     get: get, set: set, all: all, onChange: onChange,
     bind: bind, syncNow: syncNow, pull: pull, push: push,
     hasToken: function () { return !!readToken(); },

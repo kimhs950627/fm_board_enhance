@@ -931,3 +931,21 @@ html.fmhl-on .sheet { padding-bottom: 132px; }
   width: 100%; height: calc(100vh - var(--tab-h) - 120px);
   border: 0; background: var(--color-surface-0); display: block;
 }
+
+/* 리뷰 케이스 */
+.casebtn {
+  font: inherit; font-size: 13px; padding: 6px 12px; margin-right: 6px; cursor: pointer;
+  border: 1px solid var(--color-border); border-radius: 999px;
+  background: var(--color-paper); color: var(--color-text-2);
+}
+.casebtn.on { border-color: var(--color-accent); background: var(--color-accent); color: #fff; font-weight: 700; }
+.casebtn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.rvmodes { margin-bottom: 10px; }
+.rvdiv { margin: 0 0 18px; border-top: var(--hairline); padding-top: 8px; }
+.rvdiv > summary {
+  cursor: pointer; font-size: 15px; font-weight: 700; padding: 6px 0 10px;
+  color: var(--color-accent-strong); list-style: none;
+}
+.rvdiv > summary::-webkit-details-marker { display: none; }
+.rvdiv > summary::before { content: "▾ "; }
+.rvdiv:not([open]) > summary::before { content: "▸ "; }

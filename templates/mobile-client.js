@@ -9,6 +9,7 @@
   let state = {};
   try { state = JSON.parse(localStorage.getItem(STATE_KEY) || "{}"); } catch (e) { state = {}; }
   state.ans = state.ans || {};
+
   const save = () => { try { localStorage.setItem(STATE_KEY, JSON.stringify(state)); } catch (e) {} };
 
   let ITEMS = [];
@@ -24,13 +25,16 @@
   }
 
   /* ---------- 탭 ---------- */
-  const TITLES = { concept: "개념", quiz: "문제", wrong: "오답", search: "검색" };
+  const TITLES = { concept: "개념", quiz: "문제", review: "리뷰 케이스", wrong: "오답", search: "검색" };
+  let currentPanel = "concept";
   function showPanel(name) {
+    currentPanel = name;
     $$(".panel").forEach(p => p.classList.toggle("on", p.id === "panel-" + name));
     $$(".tab").forEach(t => t.setAttribute("aria-selected", String(t.dataset.panel === name)));
     $("#mobTitle").textContent = TITLES[name] || "";
     if (name !== "quiz") $("#mobProgress").textContent = "";
     if (name === "wrong") renderWrong();
+    if (name === "review") renderReview();
     window.scrollTo(0, 0);
   }
 
@@ -157,6 +161,7 @@
         : '<p class="noexpl">해설 없음</p>') +
       '</div></details>' +
       '<div class="memowrap">' +
+      '<button class="casebtn" data-case="' + esc(it.id) + '">☆ 리뷰 케이스</button>' +
       '<button class="memobtn" data-memo="' + esc(it.id) + '">✎ 메모</button>' +
       '<div class="memobody" id="memo-' + esc(it.id) + '" hidden>' +
       '<textarea class="memoinput" placeholder="이 문제에 대한 메모 (자동 저장)" rows="3"></textarea>' +
@@ -337,6 +342,102 @@
     FMMemo.pull();
   }
 
+  /* ---------- 리뷰 케이스 ---------- */
+  let reviewMode = "div", reviewN = 0, reviewPick = null;
+
+  function reviewItems() {
+    const on = window.FMMemo ? FMMemo.getCases() : {};
+    return ITEMS.filter(it => on[it.id]);
+  }
+
+  function renderReview() {
+    const host = $("#reviewBody");
+    if (!host) return;
+    const all = reviewItems();
+    if (!all.length) {
+      host.innerHTML = '<div class="empty-state">아직 담은 문제가 없습니다.<br>문제 카드의 <b>☆ 리뷰 케이스</b>를 누르면 여기에 모입니다.</div>';
+      return;
+    }
+    // 단원별 묶음
+    const byDiv = {};
+    all.forEach(it => { (byDiv[it.div] = byDiv[it.div] || []).push(it); });
+    const divs = Object.keys(byDiv).sort((a, b) => a.localeCompare(b, "ko"));
+
+    let list;
+    if (reviewMode === "all") list = all;
+    else if (reviewMode === "pick") {
+      const n = Math.max(1, Math.min(reviewN || all.length, all.length));
+      if (!reviewPick) {
+        reviewPick = all.slice();
+        for (let i = reviewPick.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const t = reviewPick[i]; reviewPick[i] = reviewPick[j]; reviewPick[j] = t;
+        }
+        reviewPick = reviewPick.slice(0, n);
+      }
+      list = reviewPick;
+    } else {
+      list = null;
+    }
+
+    const bar =
+      '<div class="modes rvmodes">' +
+      '<button class="mode' + (reviewMode === "div" ? " on" : "") + '" data-rvmode="div">단원별</button>' +
+      '<button class="mode' + (reviewMode === "all" ? " on" : "") + '" data-rvmode="all">전체</button>' +
+      '<button class="mode' + (reviewMode === "pick" ? " on" : "") + '" data-rvmode="pick">N개 뽑기</button>' +
+      '</div>';
+    const pickbar = reviewMode === "pick"
+      ? '<div class="randrow"><input id="rvN" type="number" min="1" value="' + (reviewN || Math.min(10, all.length)) +
+        '" inputmode="numeric"><span>문항</span><button class="chip" id="rvGo">섞기</button></div>'
+      : "";
+
+    const head = '<p class="qcount">담은 문제 ' + all.length + "문항</p>" + bar + pickbar;
+
+    if (list) {
+      host.innerHTML = head + (list.length ? list.map(itemHtml).join("") : '<div class="empty-state">없음</div>');
+    } else {
+      // 단원별: 대단원마다 접기
+      host.innerHTML = head + divs.map(d =>
+        '<details class="rvdiv" open><summary>' + esc(d) + ' <span class="tl-count">' + byDiv[d].length + '문항</span></summary>' +
+        byDiv[d].map(itemHtml).join("") + '</details>').join("");
+    }
+    restore();
+    restoreMemo();
+    restoreCases();
+  }
+
+  function isCase(id) {
+    return window.FMMemo ? FMMemo.isCase(id) : false;
+  }
+
+  function toggleCase(id) {
+    if (window.FMMemo) FMMemo.toggleCase(id);
+    syncCaseBtn(id);
+    if (currentPanel === "review") renderReview();
+  }
+
+  function syncCaseBtn(id) {
+    const on = isCase(id);
+    document.querySelectorAll('.casebtn[data-case="' + id + '"]').forEach(b => {
+      b.classList.toggle("on", on);
+      b.textContent = on ? "★ 리뷰 케이스" : "☆ 리뷰 케이스";
+    });
+  }
+
+  function restoreCases() {
+    if (!window.FMMemo) return;
+    const all = FMMemo.getCases();
+    Object.keys(all).forEach(id => syncCaseBtn(id));
+    FMMemo.onChange(() => {
+      const again = FMMemo.getCases();
+      document.querySelectorAll(".casebtn").forEach(b => {
+        const on = !!again[b.dataset.case];
+        b.classList.toggle("on", on);
+        b.textContent = on ? "★ 리뷰 케이스" : "☆ 리뷰 케이스";
+      });
+    });
+  }
+
   /* ---------- 오답 ---------- */
   function renderWrong() {
     const box = $("#wrongList");
@@ -394,6 +495,8 @@
     $("#topicQuiz").addEventListener("click", e => {
       const b = e.target.closest(".memobtn");
       if (b) { toggleMemo(b.dataset.memo); b.classList.add("has-memo"); }
+      const c = e.target.closest(".casebtn");
+      if (c) toggleCase(c.dataset.case);
     });
     $("#topicQuiz").addEventListener("input", onMemoInput);
     $("#divSearch").oninput = e => {
@@ -409,6 +512,8 @@
     $("#quizList").addEventListener("click", e => {
       const b = e.target.closest(".memobtn");
       if (b) { toggleMemo(b.dataset.memo); b.classList.add("has-memo"); }
+      const c = e.target.closest(".casebtn");
+      if (c) toggleCase(c.dataset.case);
     });
     $("#quizList").addEventListener("input", onMemoInput);
     $$("#kindFilters .chip").forEach(c => c.onclick = () => {
@@ -434,6 +539,22 @@
       if (j) jumpTo(j.dataset.jump);
     });
     $("#qSearch").oninput = e => doSearch(e.target.value);
+    const rv = $("#panel-review");
+    if (rv) {
+      rv.addEventListener("click", e => {
+        const b = e.target.closest(".memobtn");
+        if (b) { toggleMemo(b.dataset.memo); b.classList.add("has-memo"); }
+        const c = e.target.closest(".casebtn");
+        if (c) toggleCase(c.dataset.case);
+        const m = e.target.closest("[data-rvmode]");
+        if (m) { reviewMode = m.dataset.rvmode; reviewPick = null; renderReview(); }
+        if (e.target.closest("#rvGo")) {
+          const n = Math.max(1, Number($("#rvN").value) || 10);
+          reviewN = n; reviewPick = null; renderReview();
+        }
+      });
+      rv.addEventListener("input", onMemoInput);
+    }
   }
 
   async function boot() {
@@ -450,6 +571,7 @@
     buildFilters();
     restore();
     restoreMemo();
+    restoreCases();
     setMode("all");
     setConceptView();
   }

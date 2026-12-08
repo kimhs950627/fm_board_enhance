@@ -146,7 +146,7 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
 
 .tabs {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
-  display: grid; grid-template-columns: repeat(4, 1fr);
+  display: grid; grid-template-columns: repeat(5, 1fr);
   background: var(--color-surface-1);
   border-top: var(--hairline);
   padding-bottom: env(safe-area-inset-bottom);
@@ -205,7 +205,7 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
 .noexpl { font-size: 13px; color: var(--color-text-3); }
 
 /* 필터 */
-.modes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 10px; }
+.modes { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 10px; }
 .mode { min-height: 40px; border: 1.5px solid var(--color-border); border-radius: 8px;
   background: var(--color-paper); font-size: 13px; color: var(--color-text-2); cursor: pointer; font-family: inherit; }
 .mode.on { background: var(--color-accent); border-color: var(--color-accent); color: #fff; font-weight: 700; }
@@ -390,6 +390,10 @@ ${conceptHtml}
   <div id="quizList">${itemsHtml}</div>
 </div>
 
+<div class="panel" id="panel-review">
+  <div id="reviewBody"></div>
+</div>
+
 <div class="panel" id="panel-wrong">
   <div id="wrongList"></div>
 </div>
@@ -402,6 +406,7 @@ ${conceptHtml}
 <nav class="tabs" role="tablist">
   <button class="tab" role="tab" aria-selected="true" data-panel="concept"><span class="ico">📖</span>개념</button>
   <button class="tab" role="tab" aria-selected="false" data-panel="quiz"><span class="ico">✏️</span>문제</button>
+  <button class="tab" role="tab" aria-selected="false" data-panel="review"><span class="ico">★</span>리뷰</button>
   <button class="tab" role="tab" aria-selected="false" data-panel="wrong"><span class="ico">🔁</span>오답</button>
   <button class="tab" role="tab" aria-selected="false" data-panel="search"><span class="ico">🔎</span>검색</button>
 </nav>
