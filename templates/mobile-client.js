@@ -412,7 +412,7 @@
 
   function toggleCase(id) {
     if (window.FMMemo) FMMemo.toggleCase(id);
-    syncCaseBtn(id);
+    syncAllCaseBtns();
     if (currentPanel === "review") renderReview();
   }
 
@@ -424,18 +424,21 @@
     });
   }
 
+  function syncAllCaseBtns() {
+    if (!window.FMMemo) return;
+    const all = FMMemo.getCases();
+    document.querySelectorAll(".casebtn").forEach(b => {
+      const on = !!all[b.dataset.case];
+      b.classList.toggle("on", on);
+      b.textContent = on ? "★ 리뷰 케이스" : "☆ 리뷰 케이스";
+    });
+  }
+
   function restoreCases() {
     if (!window.FMMemo) return;
     const all = FMMemo.getCases();
     Object.keys(all).forEach(id => syncCaseBtn(id));
-    FMMemo.onChange(() => {
-      const again = FMMemo.getCases();
-      document.querySelectorAll(".casebtn").forEach(b => {
-        const on = !!again[b.dataset.case];
-        b.classList.toggle("on", on);
-        b.textContent = on ? "★ 리뷰 케이스" : "☆ 리뷰 케이스";
-      });
-    });
+    FMMemo.onChange(() => syncAllCaseBtns());
   }
 
   /* ---------- 오답 ---------- */

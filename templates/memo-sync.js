@@ -117,6 +117,21 @@
     } catch (e) { return {}; }
   }
 
+  /* 케이스 병합 — t 가 더 늦은 쪽을 남긴다(off 도 유효한 상태) */
+  function mergeCases(a, b) {
+    var out = {};
+    [a, b].forEach(function (src) {
+      Object.keys(src || {}).forEach(function (id) {
+        var cand = src[id];
+        if (typeof cand === "string") cand = { st: "on", t: cand };
+        var cur = out[id];
+        if (!cur) { out[id] = cand; return; }
+        if ((Date.parse(cand.t) || 0) >= (Date.parse(cur.t) || 0)) out[id] = cand;
+      });
+    });
+    return out;
+  }
+
   /* id 별로 updated 가 더 늦은 쪽을 남긴다 */
   function merge(a, b) {
     var out = {};
@@ -160,7 +175,7 @@
       }
       var before = Object.keys(memos).length + Object.keys(cases).length;
       memos = merge(memos, remote.memos || {});
-      cases = merge(cases, remote.cases || {});
+      cases = mergeCases(cases, remote.cases || {});
       saveLocal();
       if (Object.keys(memos).length + Object.keys(cases).length !== before) emit(null);
       return true;
@@ -181,7 +196,7 @@
         sha = data.sha || sha;
         var pd = parse(fromBase64(data.content));
         memos = merge(pd.memos || {}, memos);
-        cases = merge(pd.cases || {}, cases);
+        cases = mergeCases(pd.cases || {}, cases);
         saveLocal();
       } else if (cur.status === 401 || cur.status === 403) {
         setStatus("토큰을 확인하세요");
@@ -192,7 +207,7 @@
       var putOnce = function (baseSha) {
         var body = JSON.stringify({ updated: nowIso(), memos: memos, cases: cases }, null, 1);
         var payload = {
-          message: "memo: 메모 " + Object.keys(memos).length + "건 · 리뷰 " + Object.keys(cases).length + "건",
+          message: "memo: 메모 " + Object.keys(memos).length + "건 · 리뷰 " + Object.keys(getCases()).length + "건",
           content: toBase64(body),
           branch: BRANCH,
         };
@@ -211,7 +226,7 @@
           var fresh = await again.json();
           var fpd = parse(fromBase64(fresh.content));
           memos = merge(fpd.memos || {}, memos);
-          cases = merge(fpd.cases || {}, cases);
+          cases = mergeCases(fpd.cases || {}, cases);
           saveLocal();
           emit(null);
           put = await putOnce(fresh.sha);
@@ -283,17 +298,38 @@
   }
 
   /* ---------- 리뷰 케이스 ---------- */
-  function getCases() { return cases; }
-  function isCase(id) { return !!cases[id]; }
+  /* 케이스는 {id: {st:"on"|"off", t:ISO}} 로 둔다.
+   * 지울 때 항목을 없애면 서버 판과 병합할 때 되살아나므로 'off' 표시를 남긴다. */
+  function caseState(id) {
+    var c = cases[id];
+    if (!c) return null;
+    if (typeof c === "string") return { st: "on", t: c };   // 옛 형식 호환
+    return c;
+  }
+  function getCases() {
+    var out = {};
+    Object.keys(cases).forEach(function (id) {
+      var st = caseState(id);
+      if (st && st.st === "on") out[id] = st.t;
+    });
+    return out;
+  }
+  function isCase(id) {
+    var st = caseState(id);
+    return !!st && st.st === "on";
+  }
   function toggleCase(id) {
-    if (cases[id]) delete cases[id];
-    else cases[id] = nowIso();
+    var on = !isCase(id);
+    cases[id] = { st: on ? "on" : "off", t: nowIso() };
     saveLocal();
     queue();
-    return !!cases[id];
+    return on;
   }
   function setCases(obj) {
-    cases = obj && typeof obj === "object" ? obj : {};
+    cases = {};
+    Object.keys(obj || {}).forEach(function (id) {
+      cases[id] = { st: "on", t: obj[id] };
+    });
     saveLocal();
     queue();
   }

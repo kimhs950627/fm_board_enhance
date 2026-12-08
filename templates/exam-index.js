@@ -169,10 +169,11 @@
   root.addEventListener("click", function (e) {
     var c = e.target.closest(".casebtn");
     if (c) {
-      if (window.FMMemo) FMMemo.toggleCase(c.dataset.case);
-      var on = window.FMMemo ? FMMemo.isCase(c.dataset.case) : false;
-      c.classList.toggle("on", on);
-      c.textContent = on ? "★ 리뷰 케이스" : "☆ 리뷰 케이스";
+      var on = window.FMMemo ? FMMemo.toggleCase(c.dataset.case) : false;
+      Array.prototype.forEach.call(document.querySelectorAll('.casebtn[data-case="' + c.dataset.case + '"]'), function (b) {
+        b.classList.toggle("on", on);
+        b.textContent = on ? "★ 리뷰 케이스" : "☆ 리뷰 케이스";
+      });
       return;
     }
     var b = e.target.closest(".memobtn");
