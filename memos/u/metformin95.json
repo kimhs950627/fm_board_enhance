@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:05:55.277Z",
+ "updated": "2026-12-09T03:11:49.480Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -114,12 +114,16 @@
    "updated": "2026-12-09T02:43:43.472Z"
   },
   "2021-exam-h88fa44c5": {
-   "text": "APN 항생제치료 한국기준 정리\n국소요로감염-nitrofurantoin, quinolone\nsystemic 요로감염(apn)- 중증(sepsis)일 경우 ceftriaxone이나 pip-taz, 아닐 경우 quinolone",
-   "updated": "2026-12-09T03:05:53.337Z"
+   "text": "APN 항생제치료 한국기준 정리\n국소요로감염-nitrofurantoin, quinolone\nsystemic 요로감염(apn)- 중증(sepsis)일 경우 ceftriaxone이나 pip-taz, 아닐 경우 quinolone/TMP-SMX ",
+   "updated": "2026-12-09T03:06:48.092Z"
   },
   "2021-exam-h9a0d1f38": {
    "text": "간부전과 신부전에 상관없이 SGLT2i는 사용가능",
    "updated": "2026-12-09T03:00:01.499Z"
+  },
+  "2021-exam-hcbd444f2": {
+   "text": "\n\n\n대부분의 DVT 환자에서는 헤파린(LMWH/UFH)보다 apixaban 같은 DOAC이 선호됩니다. 다만 이는 \"헤파린 단독 치료보다 우월하다\"는 직접 비교 결과가 아니라, 표준 치료인 헤파린→warfarin 전략 대비 효과는 동등하고 출혈이 적다는 근거에 따른 것입니다.\n\n근거\n\n- AMPLIFY에서 apixaban은 enoxaparin/warfarin과 재발 예방 효과가 비슷했고 주요 출혈은 69% 적었습니다.[1]\n\n- Apixaban은 enoxaparin/warfarin 대비 주요 출혈 또는 임상적으로 의미 있는 비주요 출혈(CRNM)이 56% 적었습니다.[2]\n\n- 치명적 부위 출혈은 0.1% vs 0.5%였습니다.[2]\n\n- 여러 가이드라인과 리뷰는 특수 상황을 제외한 대부분의 DVT에서 DOAC을 선호 약제로 권고합니다.[3][4][5]\n\n- 2026 AHA/ACC PE 가이드라인도 DOAC이 LMWH→VKA와 효과는 비슷하고 주요 출혈은 적다고 정리합니다.[6]\n\n\n\n헤파린이 오히려 적절한 경우\n\n- 카테터 기반 치료 예정이거나 빠른 중단이 필요한 경우: UFH가 선호될 수 있습니다.[5]\n\n- 중증 신기능 저하: 초기 치료로 UFH를 사용하고 이후 warfarin으로 전환합니다.[3]\n\n- 임신, APS, 약가 부담으로 순응도 저하가 우려되는 경우: LMWH(±warfarin)를 사용합니다.[3][5]\n\n- 활성 암: LMWH와 Xa 억제제 모두 선택지입니다. DOAC은 재발이 32% 적지만 주요 출혈은 36% 높았습니다(메타분석). 위장관 암에서는 출혈 위험에 유의해야 합니다.[4]\n\n- HIT 의심 또는 확진: 헤파린을 피하고 argatroban 또는 fondaparinux를 사용합니다.[7]\n\n헤파린 간 비교\n\n- LMWH가 UFH보다 재발과 주요 출혈이 적습니다. 6개월 재발률은 3.6% vs 6.3%, 주요 출혈은 1.0% vs 2.1%였습니다.[5]\n\n- eGFR ≥30 mL/min이면 헤파린 중에서는 LMWH가 선호됩니다.[4]\n\n\n활성 암 환자의 DVT에서 apixaban과 LMWH 중 선택 기준을 살펴보시겠습니까?\n\nReferences\n\nOral Apixaban for the Treatment of Acute Venous Thromboembolism. Agnelli G, Buller HR, Cohen A, et al. The New England Journal of Medicine. 2013;369(9):799-808. doi:10.1056/NEJMoa1302507.\n\nApixaban: A Review in Venous Thromboembolism. Greig SL, Garnock-Jones KP. Drugs. 2016;76(15):1493-1504. doi:10.1007/s40265-016-0644-6.\n\nDeep Venous Thrombosis. Duffett L. Annals of Internal Medicine. 2022;175(9):ITC129-ITC144. doi:10.7326/AITC202209200.\n\nVenous Thromboembolism. Khan F, Tritschler T, Kahn SR, Rodger MA. Lancet (London, England). 2021;398(10294):64-77. doi:10.1016/S0140-6736(20)32658-1.\n\nDiagnosis and Treatment of Lower Extremity Venous Thromboembolism: A Review. Chopard R, Albertsen IE, Piazza G. JAMA. 2020;324(17):1765-1776. doi:10.1001/jama.2020.17272.\n\n2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Creager MA, Barnes GD, Giri J, et al. Journal of the American College of Cardiology. 2026;87(13):1626-1710. doi:10.1016/j.jacc.2025.11.005.\n\nInternational Clinical Practice Guideline Recommendations for Acute Pulmonary Embolism: Harmony, Dissonance, and Silence. Zuin M, Bikdeli B, Ballard-Hernandez J, et al. Journal of the American College of Cardiology. 2024;84(16):1561-1577. doi:10.1016/j.jacc.2024.07.044.\n\n",
+   "updated": "2026-12-09T03:11:47.179Z"
   }
  },
  "cases": {
@@ -290,6 +294,10 @@
   "2021-exam-hacb8440c": {
    "st": "off",
    "t": "2026-12-09T03:00:35.137Z"
+  },
+  "2021-exam-hcbd444f2": {
+   "st": "on",
+   "t": "2026-12-09T03:11:45.681Z"
   }
  }
 }
