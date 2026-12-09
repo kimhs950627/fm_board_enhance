@@ -1011,3 +1011,14 @@ html.fmhl-on .sheet { padding-bottom: 132px; }
   background: rgba(13, 108, 135, 0.18);
   box-shadow: inset 0 -2px 0 rgba(13, 108, 135, 0.55);
 }
+
+/* 두 번 탭 시작점 표시 */
+.fmhl-anchor {
+  display: inline-block;
+  width: 2px;
+  height: 1.1em;
+  vertical-align: -0.15em;
+  background: var(--color-accent);
+  box-shadow: 0 0 0 2px rgba(13, 108, 135, 0.25);
+  border-radius: 1px;
+}
