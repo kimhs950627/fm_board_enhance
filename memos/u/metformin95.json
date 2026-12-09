@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:53:28.412Z",
+ "updated": "2026-12-09T14:53:31.074Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -168,6 +168,10 @@
   "2021-exam-h883bb222": {
    "text": "클로나제팜은 RLS에 쓰이는 비도파민계 약물이지만 남용 위험과 주간 졸림 때문에 표준 치료로 보지 않고, 도파민 작용제(pramipexole, ropinirole, rotigotine)가 오랫동안 1차 약제였습니다. 다만 최신 지침(2025 AASM 등)에서는 장기 증강(augmentation) 위험 때문에 ￼ gabapentinoid(gabapentin, gabapentin enacarbil, pregabalin)가 1차 약제이고, 도파민 작용제는 매일 쓰는 표준 치료로 권고되지 않습니다. 보기에 gabapentinoid가 없는 시험 문제라면 pramipexole을 고르면 되지만, 실제 임상에서는 gabapentinoid를 먼저 씁니다",
    "updated": "2026-12-09T14:17:34.421Z"
+  },
+  "2021-training-121": {
+   "text": "\n\n\n9번, 전두측두엽치매(behavioral variant FTD)가 가장 가능성이 높습니다.\n\n- 연령과 경과: 50대 중반에 발병했습니다. 전두측두엽변성은 65세 미만 치매의 최대 26%를 차지하고, 유병률은 60대에 정점입니다.[1]\n\n- 성격 변화: 엄격한 윤리 교사였던 환자가 병식 없이 사회적 규범에서 벗어난 행동을 합니다. 교무실 흡연과 반바지 출근은 탈억제입니다. 씻지 않는 것은 무감동과 위생 소홀입니다. 쓰레기를 주워 오는 것은 강박적·반복적 행동으로 볼 수 있습니다. 이 증상들은 bvFTD의 핵심 특징입니다.[2][3]\n\n- 병식 결여: \"편해서\"라고 합리화합니다. bvFTD 환자는 자신의 행동에 병식이 거의 없습니다.[3]\n\n- 기억력 보존: 초기에는 기억, 시공간 능력이 비교적 보존되고 행동 변화가 먼저 나타납니다. 선별검사 점수도 정상일 수 있습니다. 이 점이 알츠하이머병과 구별됩니다.[4]\n\n감별\n\n- 알츠하이머치매(10): 초기부터 기억장애가 두드러집니다.\n\n- 레비소체치매(8): 환시, 인지 변동, 파킨슨증이 특징입니다.\n\n- 다발경색치매(7): 계단식 악화와 국소 신경학적 징후가 있습니다.\n\n- 우울증(2): 무감동이 우울증으로 오인될 수 있으나, 이 환자는 정서적 고통과 병식이 없습니다.[3]\n\n- 섬망(1), 알코올뇌병증(3): 의식 변화나 급성 경과, 알코올력이 없습니다.\n\n- 성격장애(4, 5, 6): 55세에 성격이 급격히 변했으므로 해당되지 않습니다. 성격장애는 청소년기나 초기 성인기부터 지속됩니다.\n\n\nWould you like to explore which tests, such as MRI, FDG-PET, or neurofilament light chain, to prioritize when bvFTD is suspected?\n\n\n\n\nReferences\n\nNeurofilament Light Chain and Differentiation of Behavioral Variant Frontotemporal Dementia From Psychiatric Disorders: A Systematic Review. Davydow DS, Brasfield M, Morrow CB, et al. JAMA Psychiatry. 2026;83(1):85-98. doi:10.1001/jamapsychiatry.2025.2429.\n\nFourteen years later: Reviewing the diagnostic criteria for behavioral‐variant frontotemporal dementia. Piguet O, Clarke AJ, Foxe D, et al. Alzheimer's & Dementia : The Journal of the Alzheimer's Association. 2025;21(8):e70604. doi:10.1002/alz.70604.\n\nFrontotemporal Dementia. Bang J, Spina S, Miller BL. Lancet (London, England). 2015;386(10004):1672-82. doi:10.1016/S0140-6736(15)00461-4.\n\nContextual Social Cognition and the Behavioral Variant of Frontotemporal Dementia. Ibañez A, Manes F. Neurology. 2012;78(17):1354-62. doi:10.1212/WNL.0b013e3182518375.\n\n",
+   "updated": "2026-12-09T14:53:28.585Z"
   }
  },
  "cases": {
