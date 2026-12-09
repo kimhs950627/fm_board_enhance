@@ -17,6 +17,9 @@
 
   var CFG = window.FMHL_CFG || {};
   var COLORS = ["#f7e07a", "#b8e6b4", "#f6c2d4", "#bcd8f5"];
+  // 종류별 기본색 — 형광펜 위에 밑줄을 그어도 보이도록 밑줄은 진한 잉크색을 쓴다
+  var DEFAULT_COLOR = { hl: "#f7e07a", u: "#0d6c87", w: "#0d6c87", erase: "#f7e07a" };
+  var userColor = {};   // 사용자가 고른 색(종류별)
   var TYPES = { hl: "형광펜", u: "밑줄", w: "물결 밑줄" };
   var TAGS = { hl: "mark", u: "span", w: "span" };
   var pagePath = CFG.page || decodeURIComponent(location.pathname.replace(/^\/+/, "")).replace(/\.html?$/i, "");
@@ -28,8 +31,13 @@
   var container =
     document.querySelector("article.note") || document.querySelector("main.sheet") || document.body;
   var items = [];
-  var mode = "hl"; // hl | u | w | erase
+  var mode = "view"; // view(아무 도구 없음) | hl | u | w | erase
   var color = COLORS[0];
+
+  function colorFor(type) {
+    var t = TYPES[type] ? type : "hl";
+    return userColor[t] || DEFAULT_COLOR[t] || COLORS[0];
+  }
   var selectedId = null;
   var bar = null;
   var countEl = null;
@@ -457,11 +465,12 @@
       return item.id === selectedId;
     });
     var usedType = previous ? previous.t : mode;
-    var usedColor = previous ? previous.c : color;
+    var usedColor = previous ? previous.c : (userColor[usedType] || DEFAULT_COLOR[usedType] || COLORS[0]);
     var id = "h" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 6);
     var now = Date.now();
 
-    // 새 범위와 겹치는 기존 표시는 지운다(다시 칠하기 = 범위 재지정)
+    // 같은 종류(형광펜/밑줄/물결)가 겹치면 그것만 대체한다.
+    // 다른 종류는 그대로 둔다 — 형광펜 위에 밑줄을 겹쳐 그을 수 있다.
     var kept = [];
     items.forEach(function (item) {
       if (item.d) {
@@ -472,7 +481,8 @@
         kept.push({ id: item.id, s: item.s, e: item.e, t: item.t, c: item.c, q: "", ts: now, d: 1 });
         return;
       }
-      if (item.e <= range.s || item.s >= range.e) {
+      var overlaps = item.s < range.e && item.e > range.s;
+      if (!overlaps || item.t !== usedType) {
         kept.push(item);
         return;
       }
@@ -581,6 +591,8 @@
     if (hint) {
       if (hintOverride) {
         hint.textContent = hintOverride;
+      } else if (mode === "view") {
+        hint.textContent = selectedId ? "고른 곳 · 도구를 눌러 종류를 바꾼다" : "도구를 골라 칠한다";
       } else if (isTouch()) {
         hint.textContent =
           mode === "erase"
@@ -598,8 +610,11 @@
     bar.querySelectorAll("[data-mode]").forEach(function (button) {
       button.classList.toggle("is-on", button.dataset.mode === mode);
     });
+    var activeColor = selectedId
+      ? (items.find(function (e) { return e.id === selectedId; }) || {}).c
+      : colorFor(mode === "view" ? "hl" : mode);
     bar.querySelectorAll("[data-color]").forEach(function (button) {
-      button.classList.toggle("is-on", button.dataset.color === color);
+      button.classList.toggle("is-on", button.dataset.color === activeColor);
     });
   }
 
@@ -635,17 +650,24 @@
 
     bar.querySelectorAll("[data-mode]").forEach(function (button) {
       button.addEventListener("click", function () {
-        if (selectedId && button.dataset.mode !== "erase") {
-          mode = button.dataset.mode;
+        var next = button.dataset.mode;
+        // 고른 표시가 있으면 그 표시의 종류를 바꾸는 동작을 우선한다
+        if (selectedId && next !== "erase" && next !== "view") {
+          mode = next;
           retype(mode);
+          updateHint();
           return;
         }
-        setMode(button.dataset.mode);
+        setMode(next);
       });
     });
     bar.querySelectorAll("[data-color]").forEach(function (button) {
       button.addEventListener("click", function () {
         color = button.dataset.color;
+        var t = selectedId
+          ? ((items.find(function (e) { return e.id === selectedId; }) || {}).t || (mode === "view" ? "hl" : mode))
+          : (mode === "view" ? "hl" : mode);
+        userColor[t] = color;
         if (selectedId) {
           var item = items.find(function (entry) {
             return entry.id === selectedId;
@@ -684,14 +706,19 @@
       document.documentElement.classList.remove("fmhl-on");
     });
     document.documentElement.classList.add("fmhl-on");
+    document.documentElement.classList.toggle("fmhl-tool", mode !== "view");
     updateHint();
     updateCount();
   }
 
   function setMode(next) {
-    mode = next;
+    // 같은 버튼을 다시 누르면 도구를 놓는다(보기 모드)
+    mode = (next === mode || next === "view") ? "view" : next;
+    if (mode !== "view") color = colorFor(mode);
     bar.hidden = false;
     document.documentElement.classList.add("fmhl-on");
+    // 도구가 없으면 본문은 평소처럼 선택·복사할 수 있게 한다
+    document.documentElement.classList.toggle("fmhl-tool", mode !== "view");
     updateHint();
   }
 
@@ -735,6 +762,10 @@
       return;
     }
     if (bar && bar.hidden) bar.hidden = false;
+    if (mode === "view") {
+      // 도구를 고르지 않았으면 그냥 선택만 남긴다(복사·붙여넣기 가능)
+      return;
+    }
     if (mode === "erase") {
       removeOverlapping(range);
       window.getSelection().removeAllRanges();
@@ -845,13 +876,20 @@
     if (wasDrag) return;   // 끌기는 무시한다(길게 누르기 메뉴 회피)
 
     var el = event.target.closest && event.target.closest("[data-hl]");
-    if (el) {
+    if (el && mode === "erase") {
       event.preventDefault();
-      if (mode === "erase") { removeById(el.dataset.hl); return; }
+      removeById(el.dataset.hl);
+      return;
+    }
+    // 보기 모드에서만 기존 표시를 '고르기'로 쓴다. 도구가 켜져 있으면
+    // 이미 칠한 글자 위에서도 새 범위를 시작할 수 있어야 겹쳐 그을 수 있다.
+    if (el && mode === "view") {
+      event.preventDefault();
       select(el.dataset.hl);
       return;
     }
 
+    if (mode === "view") return;   // 도구를 고르기 전에는 본문을 건드리지 않는다
     var caret = caretAt(t.clientX, t.clientY);
     if (!caret) return;
     event.preventDefault();
@@ -884,6 +922,7 @@
       removeById(el.dataset.hl);
       return;
     }
+    if (mode !== "view") return;   // 도구가 켜져 있으면 선택 대신 칠하기로 넘긴다
     select(el.dataset.hl);
   });
 
