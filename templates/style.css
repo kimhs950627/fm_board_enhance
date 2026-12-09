@@ -978,3 +978,4 @@ html.fmhl-on .sheet { padding-bottom: 132px; }
 
 /* 기출 탭 리뷰 도구모음 */
 .casetools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 14px; }
+.quizuserbar { margin: 0 0 10px; }

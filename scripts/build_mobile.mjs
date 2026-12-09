@@ -362,6 +362,7 @@ ${conceptHtml}
 </div>
 
 <div class="panel" id="panel-quiz">
+  <div id="quizUserBar" class="quizuserbar"></div>
   <div class="modes" id="quizModes">
     <button class="mode on" data-mode="all">전체</button>
     <button class="mode" data-mode="year">연도별</button>

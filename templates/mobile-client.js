@@ -379,15 +379,73 @@
     return ITEMS.filter(it => on[it.id]);
   }
 
-  function userBar() {
+  function userBar(p) {
+    p = p || "rv";
     const me = window.FMMemo ? FMMemo.uid() : "";
     return '<div class="rvuser">' +
       '<span class="uidlabel">내 ID</span>' +
-      '<input id="rvUid" class="uidinput" type="text" maxlength="40" value="' + esc(me) + '">' +
-      '<button class="chip" id="rvUidSave">등록</button>' +
-      '<button class="chip" id="rvLoad">다른 사용자</button>' +
-      '<span class="uidmsg" id="rvMsg"></span>' +
-      '</div><div id="rvUsers" class="rvusers"></div>';
+      '<input id="' + p + 'Uid" class="uidinput" type="text" maxlength="40" value="' + esc(me) + '">' +
+      '<button class="chip" id="' + p + 'UidSave">등록</button>' +
+      '<button class="chip" id="' + p + 'Load">다른 사용자</button>' +
+      '<span class="uidmsg" id="' + p + 'Msg"></span>' +
+      '</div><div id="' + p + 'Users" class="rvusers"></div>';
+  }
+
+  /* 사용자 도구 처리 — 리뷰·문제 탭이 같은 함수를 쓴다 */
+  function bindUserTools(p) {
+    const uidIn = $("#" + p + "Uid");
+    const uidBtn = $("#" + p + "UidSave");
+    const loadBtn = $("#" + p + "Load");
+    const msg = $("#" + p + "Msg");
+    const box = $("#" + p + "Users");
+    const setMsg = t => { if (msg) msg.textContent = t; };
+
+    if (uidBtn) uidBtn.onclick = async () => {
+      const r = FMMemo.setUid(uidIn.value);
+      if (!r.ok) { setMsg(r.reason); return; }
+      setMsg("등록됨 · " + r.path);
+      syncAllUidInputs();
+      await FMMemo.pull();
+      restoreMemo();
+      syncAllCaseBtns();
+      syncAllUidInputs();
+      if (currentPanel === "review") renderReview();
+    };
+    if (loadBtn) loadBtn.onclick = async () => {
+      setMsg("불러오는 중…");
+      const res = await FMMemo.listUsers();
+      if (!res.ok) { setMsg(res.reason); return; }
+      setMsg(res.users.length + "명");
+      if (!box) return;
+      box.innerHTML = res.users.length
+        ? res.users.map(u => '<button class="chip rvuser-chip' + (u === viewUser ? " on" : "") +
+            '" data-user="' + esc(u) + '">' + esc(u) + "</button>").join("")
+        : '<span class="uidmsg">아직 등록된 사용자가 없습니다.</span>';
+    };
+    if (box) box.onclick = async (e) => {
+      const u = e.target.closest("[data-user]");
+      if (!u) return;
+      const who = u.dataset.user;
+      setMsg(who + " 불러오는 중…");
+      const res = await FMMemo.fetchUserCases(who);
+      if (!res.ok) { setMsg(res.reason); return; }
+      viewUser = who;
+      viewCaseIds = res.cases.slice();
+      setMsg(who + " · " + viewCaseIds.length + "문항");
+      document.querySelectorAll(".rvuser-chip").forEach(c => c.classList.toggle("on", c.dataset.user === who));
+      if (currentPanel === "review") renderReview();
+      else showPanel("review");
+    };
+  }
+
+  function syncAllUidInputs() {
+    if (!window.FMMemo) return;
+    const me = FMMemo.uid();
+    document.querySelectorAll(".uidinput").forEach(i => {
+      if (document.activeElement !== i) i.value = me;
+    });
+    const el = document.getElementById("memoUid");
+    if (el) el.textContent = me;
   }
 
   function renderReview() {
@@ -445,6 +503,7 @@
     restore();
     restoreMemo();
     restoreCases();
+    bindUserTools("rv");
   }
 
   function isCase(id) {
@@ -588,6 +647,9 @@
       if (j) jumpTo(j.dataset.jump);
     });
     $("#qSearch").oninput = e => doSearch(e.target.value);
+    const qb = $("#quizUserBar");
+    if (qb) { qb.innerHTML = userBar("qz"); bindUserTools("qz"); }
+
     const rv = $("#panel-review");
     if (rv) {
       rv.addEventListener("click", e => {
@@ -600,51 +662,6 @@
         if (e.target.closest("#rvGo")) {
           const n = Math.max(1, Number($("#rvN").value) || 10);
           reviewN = n; reviewPick = null; renderReview();
-        }
-        if (e.target.closest("#rvUidSave")) {
-          const input = $("#rvUid");
-          const r = FMMemo.setUid(input.value);
-          const msg = $("#rvMsg");
-          if (!r.ok) { if (msg) msg.textContent = r.reason; return; }
-          if (msg) msg.textContent = "등록됨 · " + r.path;
-          // 새 ID 의 파일을 불러와 내 케이스·메모를 맞춘다
-          (async () => {
-            await FMMemo.pull();
-            restoreMemo();
-            syncAllCaseBtns();
-            renderReview();
-          })();
-          return;
-        }
-        if (e.target.closest("#rvLoad")) {
-          const box = $("#rvUsers");
-          const msg = $("#rvMsg");
-          if (!box) return;
-          if (msg) msg.textContent = "불러오는 중…";
-          FMMemo.listUsers().then(res => {
-            if (!res.ok) { if (msg) msg.textContent = res.reason; return; }
-            if (msg) msg.textContent = res.users.length + "명";
-            box.innerHTML = res.users.length
-              ? res.users.map(u => '<button class="chip rvuser-chip' + (u === viewUser ? " on" : "") +
-                  '" data-user="' + esc(u) + '">' + esc(u) + "</button>").join("")
-              : '<span class="uidmsg">아직 등록된 사용자가 없습니다.</span>';
-          });
-          return;
-        }
-        const u = e.target.closest("[data-user]");
-        if (u) {
-          const who = u.dataset.user;
-          const msg = $("#rvMsg");
-          if (msg) msg.textContent = who + " 불러오는 중…";
-          FMMemo.fetchUserCases(who).then(res => {
-            if (!res.ok) { if (msg) msg.textContent = res.reason; return; }
-            viewUser = who;
-            viewCaseIds = res.cases.slice();
-            reviewPick = null;
-            if (msg) msg.textContent = who + " · " + viewCaseIds.length + "문항";
-            renderReview();
-          });
-          return;
         }
         if (e.target.closest("#rvBackMine")) {
           viewUser = null; viewCaseIds = []; reviewPick = null;
