@@ -72,6 +72,7 @@
   var sha = null;
   var timer = null;
   var syncing = false;
+  var dirty = false;
   var listeners = [];
   var statusEls = [];
 
@@ -234,27 +235,14 @@
   }
 
   async function push() {
-    if (syncing) return;
+    if (syncing) { dirty = true; return; }
     var token = readToken();
     if (!token) { setStatus("이 기기에만"); return; }
     syncing = true;
+    dirty = false;
     setStatus("동기화 중…");
     try {
       var h = headers();
-      var cur = await fetch(apiUrl() + "?ref=" + encodeURIComponent(BRANCH), { headers: h });
-      if (cur.ok) {
-        var data = await cur.json();
-        sha = data.sha || sha;
-        var pd = parse(fromBase64(data.content));
-        memos = merge(pd.memos || {}, memos);
-        cases = mergeCases(pd.cases || {}, cases);
-        saveLocal();
-      } else if (cur.status === 401 || cur.status === 403) {
-        setStatus("토큰을 확인하세요");
-        syncing = false;
-        return;
-      }
-
       var putOnce = function (baseSha) {
         var body = JSON.stringify({ updated: nowIso(), memos: memos, cases: cases }, null, 1);
         var payload = {
@@ -270,18 +258,27 @@
         });
       };
 
-      var put = await putOnce(sha);
-      if (put.status === 409) {
-        var again = await fetch(apiUrl() + "?ref=" + encodeURIComponent(BRANCH), { headers: h });
-        if (again.ok) {
-          var fresh = await again.json();
-          var fpd = parse(fromBase64(fresh.content));
-          memos = merge(fpd.memos || {}, memos);
-          cases = mergeCases(fpd.cases || {}, cases);
+      // Contents API GET 은 60초 캐시된다. 캐시된 sha 로 PUT 하면 409 가 계속 나므로
+      // no-store + 타임스탬프로 새 sha 를 받고, 충돌하면 다시 합쳐 재시도한다.
+      var put = null;
+      for (var attempt = 0; attempt < 3; attempt += 1) {
+        var cur = await fetch(apiUrl() + "?ref=" + encodeURIComponent(BRANCH) + "&t=" + Date.now(),
+          { headers: h, cache: "no-store" });
+        if (cur.ok) {
+          var data = await cur.json();
+          sha = data.sha || sha;
+          var pd = parse(fromBase64(data.content));
+          memos = merge(pd.memos || {}, memos);
+          cases = mergeCases(pd.cases || {}, cases);
           saveLocal();
-          emit(null);
-          put = await putOnce(fresh.sha);
+        } else if (cur.status === 401 || cur.status === 403) {
+          setStatus("토큰을 확인하세요");
+          syncing = false;
+          return;
         }
+        put = await putOnce(sha);
+        if (put.status !== 409) break;
+        if (attempt < 2) await new Promise(function (r) { setTimeout(r, 400 * (attempt + 1)); });
       }
       if (put.ok) {
         var saved = await put.json().catch(function () { return {}; });
@@ -295,6 +292,10 @@
       setStatus("동기화 실패");
     }
     syncing = false;
+    if (dirty) {
+      dirty = false;
+      push();
+    }
   }
 
   function queue() {

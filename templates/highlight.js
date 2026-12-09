@@ -37,6 +37,7 @@
   var memoryOnly = false;
   var remoteSha = null;
   var syncing = false;
+  var dirty = false; // 동기화 중에 새로 칠한 것이 있으면 끝난 뒤 한 번 더 올린다
   var syncTimer = null;
 
   // ---------- 저장 ----------
@@ -179,28 +180,25 @@
       setStatus("동기화 안 됨", "off");
       return;
     }
-    if (syncing) return;
+    if (syncing) {
+      dirty = true; // 지금 도는 동기화가 끝나면 다시 올린다
+      return;
+    }
     syncing = true;
+    dirty = false;
     setStatus("동기화 중…", "");
     try {
-      // 서버 판과 내 판을 합친 뒤 커밋한다(다른 기기에서 칠한 것도 살린다)
-      var remote = [];
-      var sha = remoteSha;
       var headers = authHeaders();
-      var current = await fetch(apiUrl() + "?ref=" + encodeURIComponent(CFG.branch || "main"), { headers: headers });
-      if (current.ok) {
-        var data = await current.json();
-        sha = data.sha || sha;
-        remote = fromRaw(fromBase64(data.content));
-      } else if (current.status === 401 || current.status === 403) {
-        setStatus("토큰을 확인하세요", "off");
-        syncing = false;
-        return;
-      }
-      var merged = mergeItems(remote, items);
-      items = merged;
-      storeLocal();
-      render();
+
+      // GitHub Contents API 는 GET 응답을 60초 캐시한다. sha 를 그 캐시에서 다시 읽으면
+      // 409 가 계속 나므로 no-store + 타임스탬프로 매번 새로 받는다.
+      var fetchCurrent = async function () {
+        var response = await fetch(
+          apiUrl() + "?ref=" + encodeURIComponent(CFG.branch || "main") + "&t=" + Date.now(),
+          { headers: headers, cache: "no-store" },
+        );
+        return response;
+      };
 
       var putOnce = async function (baseSha) {
         var body = JSON.stringify({ page: pagePath, updated: new Date().toISOString(), items: items }, null, 1);
@@ -216,21 +214,30 @@
         });
       };
 
-      var put = await putOnce(sha);
-      // 다른 기기가 먼저 올렸으면(409) 그 판을 다시 받아 합치고 한 번 더 시도한다
-      if (put.status === 409) {
-        var again = await fetch(apiUrl() + "?ref=" + encodeURIComponent(CFG.branch || "main"), { headers: headers });
-        if (again.ok) {
-          var fresh = await again.json();
-          items = mergeItems(fromRaw(fromBase64(fresh.content)), items);
+      var put = null;
+      var sha = remoteSha;
+      // 커밋 충돌(409)은 최대 3번까지 다시 받아 합치고 재시도한다
+      for (var attempt = 0; attempt < 3; attempt += 1) {
+        var current = await fetchCurrent();
+        if (current.ok) {
+          var data = await current.json();
+          sha = data.sha || sha;
+          items = mergeItems(fromRaw(fromBase64(data.content)), items);
           storeLocal();
           render();
-          put = await putOnce(fresh.sha);
+        } else if (current.status === 401 || current.status === 403) {
+          setStatus("토큰을 확인하세요", "off");
+          syncing = false;
+          return;
         }
+        put = await putOnce(sha);
+        if (put.status !== 409) break;
+        if (attempt < 2) await new Promise(function (r) { setTimeout(r, 400 * (attempt + 1)); });
       }
-      if (!put.ok) {
-        var detail = await put.json().catch(function () { return {}; });
-        setStatus(put.status === 401 || put.status === 403 ? "토큰 권한 필요" : put.status + " " + (detail.message || "저장 실패"), "off");
+
+      if (!put || !put.ok) {
+        var detail = put ? await put.json().catch(function () { return {}; }) : {};
+        setStatus(put && (put.status === 401 || put.status === 403) ? "토큰 권한 필요" : (put ? put.status : "?") + " " + (detail.message || "저장 실패"), "off");
       } else {
         var saved = await put.json().catch(function () { return {}; });
         remoteSha = saved.content && saved.content.sha ? saved.content.sha : remoteSha;
@@ -240,6 +247,11 @@
       setStatus("동기화 실패", "off");
     }
     syncing = false;
+    // 동기화 중에 더 칠했으면 그대로 다시 올린다
+    if (dirty) {
+      dirty = false;
+      pushRemote();
+    }
   }
 
   function queueSync() {
@@ -382,32 +394,31 @@
   function render() {
     clearMarks();
     var text = textOf();
-    var list = liveItems()
-      .filter(function (item) {
-        return text.slice(item.s, item.e).length > 0;
-      })
-      .sort(function (a, b) {
-        return a.s - b.s;
-      });
+    var list = liveItems().sort(function (a, b) {
+      return a.s - b.s;
+    });
 
-    // 글자가 바뀐 페이지는 저장된 오프셋이 어긋난다 — 인용문으로 위치를 다시 찾는다
+    // 글자가 바뀐 페이지는 저장된 오프셋이 어긋난다 — 인용문으로 위치를 다시 찾는다.
+    // 못 찾았다고 지우지 않는다(다른 빌드를 보고 있을 뿐일 수 있다). 그 판에서는 안 그리고 다음에 다시 찾는다.
+    var miss = new Set();
+    var moved = false;
     list.forEach(function (item) {
       if (!item.q) return;
       if (text.slice(item.s, item.s + item.q.length) === item.q) return;
       var found = findQuote(text, item);
       if (found === null) {
-        item.d = 1;
-        item.ts = Date.now();
-        item.q = "";
+        miss.add(item.id);
         return;
       }
       item.e = Math.min(text.length, found + (item.e - item.s));
       item.s = found;
+      moved = true;
     });
+    if (moved) storeLocal();
 
     list
       .filter(function (item) {
-        return !item.d && text.slice(item.s, item.e).trim();
+        return !miss.has(item.id) && text.slice(item.s, item.e).trim();
       })
       .sort(function (a, b) {
         return b.s - a.s;
