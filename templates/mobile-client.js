@@ -315,13 +315,19 @@
     const id = ta.closest(".q").dataset.id;
     const val = ta.value;
     ta.dataset.dirty = "1";
-    if (window.FMMemo) FMMemo.set(id, val);
-    syncMemoPreview(id);
+    // 타이핑 중에는 저장·미리보기를 미룬다. 손이 멈추면 한 번만 반영한다.
+    if (window.FMMemo) FMMemo.set(id, val, { silent: true });
+    clearTimeout(ta._pv);
+    ta._pv = setTimeout(() => { syncMemoPreview(id); }, 500);
     const st = ta.parentNode.querySelector(".memostatus");
     if (st) {
-      st.textContent = val.trim() ? "저장됨" : "지움";
       clearTimeout(st._t);
-      st._t = setTimeout(() => { st.textContent = ""; }, 1200);
+      st.textContent = "";
+      st._t = setTimeout(() => {
+        st.textContent = val.trim() ? "저장됨" : "지움";
+        clearTimeout(st._t2);
+        st._t2 = setTimeout(() => { st.textContent = ""; }, 1200);
+      }, 500);
     }
   }
 

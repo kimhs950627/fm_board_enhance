@@ -93,10 +93,32 @@
     } catch (e) { cases = {}; }
   }
 
+  var localTimer = null;
+  var localDirty = false;
+
   function saveLocal() {
+    localDirty = true;
+    if (localTimer) return;
+    // 타이핑 중에는 쓰지 않고, 손이 멈추면 한 번만 쓴다.
+    // 이전에는 글자마다 전체 JSON 을 문자열화해 입력이 느렸다.
+    localTimer = setTimeout(function () {
+      flushLocal();
+    }, 400);
+  }
+
+  function flushLocal() {
+    if (localTimer) { clearTimeout(localTimer); localTimer = null; }
+    if (!localDirty) return;
+    localDirty = false;
     try { localStorage.setItem(KEY, JSON.stringify(memos)); } catch (e) {}
     try { localStorage.setItem(CASE_KEY, JSON.stringify(cases)); } catch (e) {}
   }
+
+  // 페이지를 떠나기 전에는 반드시 쓴다
+  window.addEventListener("beforeunload", flushLocal);
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "hidden") flushLocal();
+  });
 
   function nowIso() { return new Date().toISOString(); }
 
@@ -106,16 +128,22 @@
     return m && m.text ? m.text : "";
   }
 
-  function set(id, text) {
+  function set(id, text, opts) {
+    var silent = opts && opts.silent;
     if (!text || !text.trim()) {
-      if (memos[id]) { delete memos[id]; saveLocal(); emit(id); queue(); }
+      if (memos[id]) {
+        delete memos[id];
+        saveLocal();
+        if (!silent) emit(id);
+        queue();
+      }
       return;
     }
     var prev = memos[id] || {};
     if (prev.text === text) return;
     memos[id] = { text: text, updated: nowIso() };
     saveLocal();
-    emit(id);
+    if (!silent) emit(id);
     queue();
   }
 
