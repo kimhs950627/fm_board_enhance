@@ -159,6 +159,7 @@
         ? '<div class="expl"><div class="explhead">해설 <span class="exsrc">' + esc(it.exsrc || "원문") + '</span></div><p>' + esc(expl).replace(/\n/g, "<br>") + '</p></div>'
         : '<p class="noexpl">해설 없음</p>') +
       '</div></details>' +
+      '<p class="memo-preview" data-preview="' + esc(it.id) + '" hidden></p>' +
       '<div class="memowrap">' +
       '<button class="casebtn" data-case="' + esc(it.id) + '">☆ 리뷰 케이스</button>' +
       '<button class="memobtn" data-memo="' + esc(it.id) + '">✎ 메모</button>' +
@@ -315,14 +316,26 @@
     const val = ta.value;
     ta.dataset.dirty = "1";
     if (window.FMMemo) FMMemo.set(id, val);
-    const btn = document.querySelector('.memobtn[data-memo="' + id + '"]');
-    if (btn) btn.classList.toggle("has-memo", !!val.trim());
+    syncMemoPreview(id);
     const st = ta.parentNode.querySelector(".memostatus");
     if (st) {
       st.textContent = val.trim() ? "저장됨" : "지움";
       clearTimeout(st._t);
       st._t = setTimeout(() => { st.textContent = ""; }, 1200);
     }
+  }
+
+  function syncMemoPreview(id) {
+    const text = memoText(id);
+    document.querySelectorAll('.q[data-id="' + id + '"]').forEach(card => {
+      const pv = card.querySelector(".memo-preview");
+      if (!pv) return;
+      if (text) { pv.textContent = "📝 " + text.replace(/\s+/g, " ").slice(0, 120); pv.hidden = false; }
+      else { pv.textContent = ""; pv.hidden = true; }
+    });
+    document.querySelectorAll('.memobtn[data-memo="' + id + '"]').forEach(b => {
+      b.classList.toggle("has-memo", !!text);
+    });
   }
 
   function restoreMemo() {
@@ -334,8 +347,7 @@
         const ta = card.querySelector(".memoinput");
         if (ta && !ta.dataset.dirty) ta.value = text;
       });
-      const btn = document.querySelector('.memobtn[data-memo="' + id + '"]');
-      if (btn) btn.classList.add("has-memo");
+      syncMemoPreview(id);
     });
     FMMemo.bind(document.getElementById("memoSyncState"));
     const uidEl = document.getElementById("memoUid");
@@ -352,16 +364,15 @@
         setTimeout(() => { imp.textContent = "공용 파일에서 가져오기"; }, 3000);
       };
     }
-    FMMemo.onChange((changed) => {
+    FMMemo.onChange(() => {
       const again = FMMemo.all();
       Object.keys(again).forEach(id => {
         const text = (again[id] && again[id].text) || "";
-        const btn = document.querySelector('.memobtn[data-memo="' + id + '"]');
-        if (btn) btn.classList.toggle("has-memo", !!text);
+        syncMemoPreview(id);
         document.querySelectorAll('.q[data-id="' + id + '"]').forEach(card => {
           const ta = card.querySelector(".memoinput");
           // 다른 기기에서 들어온 값만 채운다(입력 중인 값을 덮지 않도록)
-          if (ta && text && !ta.value && !ta.dataset.dirty) ta.value = text;
+          if (ta && text && !ta.dataset.dirty && ta.value !== text) ta.value = text;
         });
       });
     });

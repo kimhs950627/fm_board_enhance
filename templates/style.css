@@ -979,3 +979,11 @@ html.fmhl-on .sheet { padding-bottom: 132px; }
 /* 기출 탭 리뷰 도구모음 */
 .casetools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 14px; }
 .quizuserbar { margin: 0 0 10px; }
+
+/* 메모 미리보기 — 접힌 카드에서도 보이게 */
+.memo-preview {
+  margin: 10px 0 0; padding: 8px 12px; font-size: 13.5px; line-height: 1.55;
+  color: var(--color-text-2); background: var(--color-surface-1);
+  border-left: 3px solid var(--color-accent); border-radius: 4px;
+  word-break: keep-all; white-space: pre-wrap;
+}

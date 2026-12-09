@@ -221,11 +221,14 @@
         if (!res.ok) return false;
         remote = parse(await res.text());
       }
-      var before = Object.keys(memos).length + Object.keys(cases).length;
+      // 개수가 아니라 '내용이 바뀌었는지'로 판단한다.
+      // 다른 기기에서 같은 문항 메모를 고치면 개수는 그대로라 예전엔 화면이 안 바뀌었다.
+      var beforeSig = JSON.stringify({ m: memos, c: cases });
       memos = merge(memos, remote.memos || {});
       cases = mergeCases(cases, remote.cases || {});
+      var afterSig = JSON.stringify({ m: memos, c: cases });
       saveLocal();
-      if (Object.keys(memos).length + Object.keys(cases).length !== before) emit(null);
+      if (afterSig !== beforeSig) emit(null);
       return true;
     } catch (e) { return false; }
   }
