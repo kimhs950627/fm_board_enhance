@@ -734,11 +734,111 @@
     setTimeout(onSelectEnd, 0);
   });
 
-  document.addEventListener("touchend", function (event) {
-    if (bar && bar.contains(event.target)) return;
-    if (onMark(event.target) && window.getSelection().isCollapsed) return;
-    setTimeout(onSelectEnd, 260);
-  });
+  /* ---------- 모바일 터치 드래그 선택 ----------
+   * 휴대폰에서 길게 누르면 브라우저가 '복사·공유' 메뉴를 띄우고 시스템 선택 핸들이
+   * 생겨 여러 단어를 한 번에 칠할 수 없다. 그래서 본문에서는 브라우저 선택을 막고
+   * (user-select:none), 손가락 누른 지점~뗀 지점을 우리가 직접 범위로 만든다.
+   */
+  var touchAnchor = null;
+
+  function caretAt(x, y) {
+    // 좌표 → (노드, 오프셋). 브라우저별 API 를 모두 시도한다.
+    var range = null;
+    if (document.caretRangeFromPoint) {
+      range = document.caretRangeFromPoint(x, y);
+    } else if (document.caretPositionFromPoint) {
+      var pos = document.caretPositionFromPoint(x, y);
+      if (pos) {
+        range = document.createRange();
+        range.setStart(pos.offsetNode, pos.offset);
+        range.collapse(true);
+      }
+    }
+    if (!range) return null;
+    if (!container.contains(range.startContainer)) return null;
+    return { node: range.startContainer, offset: range.startOffset };
+  }
+
+  function rangeFromPoints(a, b) {
+    var s = caretAt(a.x, a.y);
+    var e = caretAt(b.x, b.y);
+    if (!s || !e) return null;
+    var so = offsetOf(s.node, s.offset);
+    var eo = offsetOf(e.node, e.offset);
+    if (so === null || eo === null) return null;
+    if (eo < so) { var t = so; so = eo; eo = t; }
+    if (eo - so < 1) return null;
+    if (!textOf().slice(so, eo).trim()) return null;
+    return { s: so, e: eo };
+  }
+
+  container.addEventListener("touchstart", function (event) {
+    if (mode === "erase") return;
+    if (event.touches.length !== 1) return;
+    var t = event.touches[0];
+    touchAnchor = { x: t.clientX, y: t.clientY };
+  }, { passive: true });
+
+  container.addEventListener("touchmove", function (event) {
+    if (!touchAnchor) return;
+    if (event.touches.length !== 1) return;
+    // 드래그 중 페이지가 스크롤되지 않게 막는다(선택에 집중)
+    if (event.cancelable) event.preventDefault();
+    var t = event.touches[0];
+    var rng = rangeFromPoints(touchAnchor, { x: t.clientX, y: t.clientY });
+    highlightPreview(rng);
+  }, { passive: false });
+
+  container.addEventListener("touchend", function (event) {
+    if (!touchAnchor) return;
+    var t = event.changedTouches && event.changedTouches[0];
+    var rng = t ? rangeFromPoints(touchAnchor, { x: t.clientX, y: t.clientY }) : null;
+    touchAnchor = null;
+    clearPreview();
+    if (!rng) return;
+    if (event.cancelable) event.preventDefault();
+    if (mode === "erase") removeOverlapping(rng);
+    else paint(rng);
+  }, { passive: false });
+
+  // 미리보기 — 실제로 칠하기 전에 어디가 선택됐는지 보여 준다
+  var previewMarks = [];
+  function clearPreview() {
+    previewMarks.forEach(function (el) {
+      var parent = el.parentNode;
+      if (!parent) return;
+      while (el.firstChild) parent.insertBefore(el.firstChild, el);
+      parent.removeChild(el);
+    });
+    previewMarks = [];
+  }
+
+  function highlightPreview(range) {
+    clearPreview();
+    if (!range) return;
+    var walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null);
+    var pos = 0;
+    var node;
+    while ((node = walker.nextNode())) {
+      var len = node.nodeValue.length;
+      var start = pos;
+      var end = pos + len;
+      pos = end;
+      if (end <= range.s || start >= range.e) continue;
+      var from = Math.max(range.s, start) - start;
+      var to = Math.min(range.e, end) - start;
+      if (to <= from) continue;
+      try {
+        var r = document.createRange();
+        r.setStart(node, from);
+        r.setEnd(node, to);
+        var mark = document.createElement("span");
+        mark.className = "fmhl-preview";
+        r.surroundContents(mark);
+        previewMarks.push(mark);
+      } catch (e) { /* 경계가 요소에 걸치면 건너뛴다 */ }
+    }
+  }
 
   container.addEventListener("click", function (event) {
     var el = event.target.closest && event.target.closest("[data-hl]");
