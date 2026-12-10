@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:54:26.995Z",
+ "updated": "2026-12-10T01:58:38.090Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -188,6 +188,10 @@
   "2022-training-120": {
    "text": "# 1형으로 보기에는 조증삽화의 증상이 더 경하고\n# 2형으로 보기에는 우울삽화의 증상이 경하다\n이럴 때 순환장애!\n\n정답: 4. 순환성 장애(cyclothymic disorder)\n\n3년간(성인 기준 2년 이상) 경조증 증상은 있으나 경조증 삭초 기준을 충족하지 못하고, 우울 증상도 주요우울삽화 기준에 미치지 못하는 상태가 주기적으로 반복되며, 직업 기능이 유지되는 점이 핵심이다. DSM-5-TR에서는 증상이 없는 기간이 2개월을 넘지 않아야 하고, 증상이 경조증·우울 기간의 절반 이상 존재해야 한다.\n\n각 보기 감별\n\n- 제I형 양극성 장애: 완전한 조증 삭화가 필요하다. 조증은 현저한 기능 장애나 입원, 정신병적 증상을 동반하거나 최소 1주 지속된다. 직장생활에 지장이 없다는 점과 맞지 않는다.\n\n- 제II형 양극성 장애: 경조증 삭화(최소 4일)와 주요우울삽화(2주 이상)가 모두 필요하다. 이 환자는 우울 증상이 3년간 지속된 위축·의기소침 정도로 기술되어 있어, 기준을 충족하는 주요우울삽화가 있었다는 근거가 없다. 문제에서 기능 유지와 경미한 증상이 강조되었으므로 순환성 장애가 더 적합하다. 다만 실제 임상에서는 과거 주요우울삽화 병력을 반드시 확인해야 하며, 병력이 있으면 제II형이 된다.\n\n- 지속성 우울장애: 만성 우울이 중심이며, 경조증 양상이 있으면 해당되지 않는다.\n\n- 경계성 성격장애: 대인관계 불안정, 정체성 혼란, 자해와 같은 광범위한 패턴이 특징이며, 수일 이상 지속되는 기분 삭화와는 다르다.\n\n임상 참고\n\n- 불면증으로 내원했으므로 수면 감소가 '피곤하지 않은' 상태인지(경조증의 감소된 수면욕구)를 확인한다.\n\n- 물질 사용, 갑상선 질환 등 기질적 원인을 배제한다.\n\n- 순환성 장애는 이후 제I형/제II형 양극성 장애로 진행할 위험이 있어 추적 관찰이 필요하다. 항우울제 단독 사용은 기분 불안정을 악화시킬 수 있다.\n\n\n순환성 장애의 치료 전략(기분안정제 사용 여부와 항우울제 주의점)을 살펴보시겠습니까?\n\n",
    "updated": "2026-12-10T01:49:46.500Z"
+  },
+  "2023-exam-126": {
+   "text": "\n\n\n전환장애(기능성 신경학적 증상 장애)가 더 적합하다. 갈등 직후 쓰러지는 운동·감각·의식 기능의 변화가 있고, 증상이 가족과의 갈등과 시간적으로 밀접하며, 병원에서 남편 손을 잡고 웃으며 걱정 없는 태도를 보이는 점(la belle indifférence)이 전형적인 시험 포인트다. 쓰러진 양상은 심인성 가성실신으로 볼 수 있고, 이는 전환장애 범주로 간주된다.[1][2]\n\n감별 요점\n\n- 전환장애: DSM-5-TR에서 신경학적 증상(운동·감각 증상, 간질·실신·혼수를 닮은 반응 없음 삽화 포함)이 있고, 임상 소견이 알려진 신경학적·내과적 질환과 양립하지 않을 때 진단한다. 배제 진단이 아니라 양성 소견에 근거한다. 스트레스·외상은 시간적 연관성이 시사되지만 필수 조건은 아니다.[3]\n\n- 해리성 장애: 의식·기억·정체성·지각의 통합 붕괴가 핵심이다. 해리성 정체감 장애, 이인증/비현실감 장애, 해리성 기억상실(해리성 둔주 포함)이 여기에 속한다. 이 환자는 정체성 변화나 기억 소실이 없어 해당하지 않는다.[4]\n\n- 분류 차이: DSM-5는 두 질환을 별도로 분류하지만, ICD-10은 전환장애를 해리성 장애에 포함한다. 해리 증상(이인증, 비현실감, 기억상실)이 전환 증상에 동반되기도 한다.[4][3]\n\nla belle indifférence 주의점\n\n전환장애와 연관되지만 특이적이지 않아 진단 근거로 쓰면 안 된다. 시험에서는 단서로 쓰이나, 실제 임상에서는 이차 이득 역시 비특이적이다.[3]\n\n임상 확인 사항\n\n- 심인성 가성실신의 단서: 눈을 감고 있음, 창백·발한 없음, 발작 시간이 길고(5~30분) 빈도가 높음, 활력징후와 EEG 정상.[1][5]\n\n- 진짜 실신(부정맥, 혈관미주신경성), 간질 등 기질적 원인을 먼저 배제한다. 심전도와 활력징후 확인이 필수다.\n\n- 꾀병·인위성 장애와는 구별한다. 전환장애는 비의도적 반응이다.[1][6]\n\n\n전환장애(기능성 신경학적 증상 장애)의 치료 전략(설명, 심리치료, 약물 역할)을 살펴보시겠습니까?\n\nReferences\n\n2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. Shen WK, Sheldon RS, Benditt DG, et al. Journal of the American College of Cardiology. 2017;70(5):e39-e110. doi:10.1016/j.jacc.2017.03.003.\n\nPsychogenic Pseudosyncope: Diagnosis and Management. Raj V, Rowe AA, Fleisch SB, et al. Autonomic Neuroscience : Basic & Clinical. 2014;184:66-72. doi:10.1016/j.autneu.2014.05.003.\n\nDiagnostic and Statistical Manual of Mental Disorders. Dilip V. Jeste, Jeffrey A. Lieberman, David Fassler, et al. American Psychiatric Association (2022).\n\nPsychosocial interventions for conversion and dissociative disorders in adults. Christina A Ganslev, Ole Jakob Storebø, Henriette E Callesen, et al. Cochrane Database of Systematic Reviews. 2020. doi:10.1002/14651858.cd005331.pub3.\n\n2018 ESC Guidelines for the Diagnosis and Management of Syncope. Brignole M, Moya A, de Lange FJ, et al. European Heart Journal. 2018;39(21):1883-1948. doi:10.1093/eurheartj/ehy037.\n\nCurrent Concepts in Diagnosis and Treatment of Functional Neurological Disorders. Espay AJ, Aybek S, Carson A, et al. JAMA Neurology. 2018;75(9):1132-1141. doi:10.1001/jamaneurol.2018.1264.\n\n",
+   "updated": "2026-12-10T01:58:35.685Z"
   }
  },
  "cases": {
@@ -430,6 +434,10 @@
   "2023-exam-127": {
    "st": "on",
    "t": "2026-12-10T01:54:24.338Z"
+  },
+  "2023-exam-126": {
+   "st": "on",
+   "t": "2026-12-10T01:58:34.224Z"
   }
  }
 }
