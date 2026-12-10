@@ -24,7 +24,13 @@ const ROOT = path.resolve(import.meta.dirname, "..");
 const BASE = path.join(ROOT, "base");
 const NOTES = path.join(ROOT, "notes");
 const OUT = path.join(BASE, "CHANGELOG.json");
-const TODAY = new Date().toISOString().slice(0, 10);
+// KST 오늘 날짜 — toISOString() 은 UTC 라 새벽 병합이 전날로 밀린다.
+const TODAY = new Intl.DateTimeFormat("en-CA", {
+  timeZone: "Asia/Seoul",
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+}).format(new Date());
 
 function git(args) {
   const result = spawnSync("git", ["-c", "core.quotepath=false", ...args], {
