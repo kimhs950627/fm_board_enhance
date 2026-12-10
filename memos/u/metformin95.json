@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:30:16.385Z",
+ "updated": "2026-12-10T14:31:19.248Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -240,6 +240,10 @@
   "2020-training-22": {
    "text": "\n\n\n정답은 1번(2세까지 관찰)입니다. 이전 답변에서 4번(고위결찰술)을 최적이라고 한 것은 정정합니다. 9개월 영아의 무증상 교통성 음낭수종은 우선 관찰하는 것이 표준입니다.\n\n진단: 통증이 없고 크기가 시간에 따라 변하며 투광검사에서 빛이 투과되므로 교통성 음낭수종입니다. 열린 복막초상돌기가 원인입니다. 이 시기에는 복막초상돌기가 저절로 닫혀 수종이 소실되는 경우가 많습니다.\n\n관리\n\n- 무증상이면 생후 12~24개월(2세)까지 관찰합니다. 이 기간에 대부분 자연 소실됩니다.\n\n- 수술(서혜부 접근 고위결찰술)은 2세 이후에도 지속될 때 시행합니다.\n\n- 다음 경우에는 조기 수술을 고려합니다.\n\n- 서혜부 탈장이 동반되었거나 의심될 때\n\n- 수종이 매우 크고 긴장되어 있을 때\n\n- 크기가 급격히 커지거나 불편감이 있을 때\n\n다른 보기가 틀린 이유\n\n- 항생제(2번): 감염이 아니므로 적응이 되지 않습니다.\n\n- 주사기 흡인(3번): 복막초상돌기가 열려 있어 재발하고, 감염 위험이 있습니다.\n\n- 고환고정술(5번): 고환 염전 등에서 시행하는 수술이며, 음낭수종의 치료가 아닙니다.\n\n- 고위결찰술(4번): 2세 이전의 무증상 교통성 음낭수종에는 우선 적용하지 않습니다.\n\n주의: 갑작스러운 통증, 단단한 종괴, 환납되지 않는 경우에는 감돈 탈장이나 고환 염전을 배제하기 위한 응급 평가가 필요합니다.\n\n\nWould you like to explore how to evaluate for a coexisting inguinal hernia in a communicating hydrocele?\n\n",
    "updated": "2026-12-10T14:30:14.146Z"
+  },
+  "2021-exam-24": {
+   "text": "\n\nPractice Guideline\n\n\nThe United States Centers for Disease Control and Prevention recommends benzathine penicillin G 2.4 million units IM as a single dose for early latent syphilis. Three weekly doses (7.2 million units total) are reserved for late latent syphilis.[1]\n\n\n정답은 1번(페니실린 1회)입니다.\n\n병기 판단: 증상이 8개월 전에 있었으므로 감염 시점이 최근 12개월 이내로 확인되어 조기 잠복매독(early latent)으로 분류합니다. 조기 매독(1기, 2기, 조기 잠복)은 benzathine penicillin G 2.4 million units를 1회 근주합니다. 감염 후 1년을 넘겼거나 시기를 알 수 없는 후기 잠복매독이 3회 투여(1주 간격) 대상입니다.[2]\n\n다른 보기\n\n- 2번(페니실린 3회): 후기 잠복매독 또는 감염 시기를 알 수 없는 잠복매독에 사용합니다. 이 환자는 시기가 확인되므로 해당하지 않습니다.\n\n- 3번(Aqueous penicillin): 신경매독, 안매독, 이독성 매독에 정맥 투여합니다. 신경학적, 안과적, 청각 증상이 없으므로 해당하지 않습니다.[2]\n\n참고 사항\n\n- HIV 감염 여부와 관계없이 조기 매독의 권고 요법은 같습니다.[3]\n\n- 치료 후 비트레포네마 항체가를 3~6개월마다 추적합니다. HIV 감염자는 3개월마다 추적합니다.[2][3]\n\n- 페니실린 알레르기가 있으면 doxycycline 100 mg 하루 2회 14일이 대체 요법입니다. 알레르기 평가 후 탈감작 및 penicillin 투여도 고려합니다.[2]\n\n\nWould you like to explore how latent syphilis of unknown duration is treated and when a cerebrospinal fluid examination is indicated?\n\n\n\n\nReferences\n\nSexually Transmitted Infections Treatment Guidelines, 2021. Workowski KA, Bachmann LH, Chan PA, et al. MMWR. Recommendations and Reports : Morbidity and Mortality Weekly Report. Recommendations and Reports. 2021;70(4):1-187. doi:10.15585/mmwr.rr7004a1.\n\nSyphilis: A Review. Chevalier FJ, Bacon O, Johnson KA, Cohen SE. JAMA. 2025;334(21):1927-1940. doi:10.1001/jama.2025.17362.\n\nGuidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV. Constance Benson, John Brooks, Shireesha Dhanireddy, et al. Office of AIDS Research Advisory Council (2026).\n\n",
+   "updated": "2026-12-10T14:31:18.857Z"
   }
  },
  "cases": {
@@ -530,6 +534,10 @@
   "2020-training-22": {
    "st": "on",
    "t": "2026-12-10T14:28:43.922Z"
+  },
+  "2021-exam-24": {
+   "st": "on",
+   "t": "2026-12-10T14:31:16.589Z"
   }
  }
 }
