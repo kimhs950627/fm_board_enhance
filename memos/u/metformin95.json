@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:54:45.302Z",
+ "updated": "2026-12-10T03:07:00.191Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -216,6 +216,10 @@
   "2025-exam-83": {
    "text": "전환장애\n치료는 로라제팜",
    "updated": "2026-12-10T02:54:42.854Z"
+  },
+  "2025-training-1-ans-h3e0d01a4": {
+   "text": "\n\n\n정답은 3번 alprazolam입니다. MRI 촬영 중(밀폐공포 상황) 갑자기 심계항진, 질식감, 어지럼, 죽을 것 같은 공포가 나타나 검사를 중단했으므로 공황발작에 해당합니다. 활력징후와 심전도가 정상이어서 부정맥 등 기질적 원인은 가능성이 낮습니다. 급성 증상은 효과가 빠른 benzodiazepine으로 조절합니다.[1] Alprazolam은 공황장애에 FDA 승인을 받은 benzodiazepine입니다. 위약 대비 반응률이 높고 NNT는 약 4입니다.[2][1][3]\n\n\n\n오답 해설\n\n- 1번 fluoxetine: 공황장애의 장기 유지치료 1차 약물(SSRI)이지만, 효과 발현까지 수 주가 걸려 급성 발작에는 쓰지 않습니다. 초기에 불안이 일시적으로 악화될 수 있어 낮은 용량으로 시작합니다.\n\n- 2번 buspirone: 범불안장애에 쓰며 작용 발현이 느리고 공황발작에는 효과가 부족합니다.\n\n- 4번 propranolol: 수행불안의 신체 증상(떨림, 두근거림)에 쓰며, 공황장애의 1차 치료는 아닙니다.\n\n- 5번 risperidone: 항정신병 약물이며 공황발작에는 적응증이 아닙니다.\n\n참고 사항\n\n- 밀폐공포가 있는 환자의 MRI 전 불안 조절에는 benzodiazepine 전처치를 씁니다. 저용량 비강 midazolam은 경구 midazolam보다 검사 완료율이 높았습니다(97% 대 50%).[4]\n\n- Benzodiazepine은 의존성과 내성 위험이 있어 단기간만 쓰고, 장기 치료는 SSRI와 인지행동치료로 합니다. 이 경우 SSRI 효과가 나타날 때까지 benzodiazepine을 다리 역할로 병용할 수 있습니다.\n\n\nWould you like to explore how to combine a benzodiazepine when starting an SSRI for long-term panic disorder treatment, and when to taper it?\n\nReferences\n\nAnxiety Disorders: A Review. Szuhany KL, Simon NM. JAMA. 2022;328(24):2431-2445. doi:10.1001/jama.2022.22744.\n\nAlprazolam. Food and Drug Administration. Updated date: 2023-01-18.\n\nBenzodiazepines versus placebo for panic disorder in adults. Johanna Breilmann, Francesca Girlanda, Giuseppe Guaiana, et al. Cochrane Database of Systematic Reviews. 2019. doi:10.1002/14651858.cd010677.pub2.\n\nLow-Dose Intranasal Versus Oral Midazolam for Routine Body MRI of Claustrophobic Patients. Tschirch FT, Göpfert K, Fröhlich JM, Brunner G, Weishaupt D. European Radiology. 2007;17(6):1403-10. doi:10.1007/s00330-006-0457-1.\n\n",
+   "updated": "2026-12-10T03:06:57.819Z"
   }
  },
  "cases": {
