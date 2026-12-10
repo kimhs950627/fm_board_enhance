@@ -124,14 +124,22 @@
 
   function optionHtml(it) {
     const opts = it.options || [];
-    const m = String(it.answer || "").match(/(\d)/);
-    const ansIdx = m ? Number(m[1]) - 1 : -1;
+    const ai = Number.isInteger(it.answerIndex) ? it.answerIndex
+      : (String(it.answer || "").match(/^[1-9]$/) ? Number(it.answer) - 1 : -1);
     return opts.map((o, i) => {
-      const corr = i === ansIdx ? " data-correct" : "";
+      const corr = i === ai ? " data-correct" : "";
       return '<button class="opt" data-opt="' + (i + 1) + '"' + corr + '>' +
         '<span class="on">' + (i + 1) + '</span>' +
         '<span class="ot">' + esc(o) + '</span></button>';
     }).join("");
+  }
+
+  function answerLabel(it) {
+    const ans = String(it.answer || "").trim();
+    const ai = Number.isInteger(it.answerIndex) ? it.answerIndex : -1;
+    if (ai < 0) return ans || "원문에 없음";
+    const opt = (it.options || [])[ai] || "";
+    return (ai + 1) + (opt ? " · " + opt : "");
   }
 
   function itemHtml(it) {
@@ -154,7 +162,7 @@
       (it.flags && it.flags.length ? '<span class="flag">' + esc(it.flags.join(",")) + '</span>' : "") +
       '</div>' +
       '<details class="reveal"><summary>정답' + (expl ? " · 해설" : "") + '</summary>' +
-      '<div class="ansbox"><p class="ans">정답 <b>' + (hasAns ? esc(it.answer) : "원문에 없음") + '</b></p>' +
+      '<div class="ansbox"><p class="ans">정답 <b>' + (hasAns || Number.isInteger(it.answerIndex) ? esc(answerLabel(it)) : "원문에 없음") + '</b></p>' +
       (expl
         ? '<div class="expl"><div class="explhead">해설 <span class="exsrc">' + esc(it.exsrc || "원문") + '</span></div><p>' + esc(expl).replace(/\n/g, "<br>") + '</p></div>'
         : '<p class="noexpl">해설 없음</p>') +

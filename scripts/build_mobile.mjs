@@ -72,6 +72,93 @@ function loadItems() {
 
 const KIND_LABEL = (it) => `${it.year} / ${it.kind}`;
 
+/* ---------- 정답 번호 복원 ----------
+ * answer 는 원문 복원 상태에 따라
+ *   - "2"      : 번호
+ *   - "가/나/다…", "㉠/㉮…", "a/b/c…" : 보기 기호
+ *   - "risperidone", "림프부종" : 보기 내용
+ *   - null     : 답란 없음(해설에만 단서)
+ * 로 섞여 있다. 보기와 대조해 실제 정답 번호를 되살린다.
+ * 우선순위: 번호가 있을 때 해설이 명시한 최종 답 > 번호.
+ *           번호가 없을 때 보기 내용 일치 > 해설 단서.
+ */
+const KOR_ORD = { 가: 1, 나: 2, 다: 3, 라: 4, 마: 5, 사: 6, 아: 7, 자: 8, 차: 9, 카: 10 };
+const CIRC_ORD = {
+  "㉠": 1, "㉡": 2, "㉢": 3, "㉣": 4, "㉤": 5, "㉥": 6, "㉦": 7, "㉧": 8, "㉨": 9, "㉩": 10,
+  "㉮": 1, "㉯": 2, "㉰": 3, "㉱": 4, "㉲": 5, "㉳": 6, "㉴": 7, "㉵": 8, "㉶": 9, "㉷": 10,
+};
+const ASCII_ORD = { a: 1, b: 2, c: 3, d: 4, e: 5 };
+
+function normTxt(v = "") {
+  return String(v).toLowerCase().replace(/[\s.,()[\]{}_/·:;"'`~!?\-]/g, "");
+}
+
+// 해설에서 "정답 2)" "답. 3)" "-> 4)" 처럼 명시된 최종 답
+function explanationIndex(it, n) {
+  const e = it.explanation || "";
+  if (!e || n <= 0) return -1;
+  const arrow = [...e.matchAll(/(?:->|=>|→|➔)[ \t]*([1-9])[ \t]*[).]/g)];
+  if (arrow.length) {
+    const i = Number(arrow[arrow.length - 1][1]) - 1;
+    if (i >= 0 && i < n) return i;
+  }
+  const cue = [...e.matchAll(/(?:정답|답)[ \t]*[.:：)]?[ \t]*([1-9])[ \t]*\)/g)];
+  if (cue.length) {
+    const i = Number(cue[cue.length - 1][1]) - 1;
+    if (i >= 0 && i < n) return i;
+  }
+  return -1;
+}
+
+function isSubseq(a, b) {
+  let j = 0;
+  for (const ch of b) if (ch === a[j]) j++;
+  return j === a.length;
+}
+
+// 보기 내용으로 정답 번호 찾기
+function textIndex(answer, opts) {
+  const a = String(answer || "").trim();
+  if (!a || !opts.length) return -1;
+  const om = a.match(/^([가-힣]|[㉠-㉯]|[A-Ea-e])$/);
+  if (om) {
+    const no = KOR_ORD[om[1]] || CIRC_ORD[om[1]] || ASCII_ORD[om[1].toLowerCase()];
+    if (no && no <= opts.length) return no - 1;
+  }
+  const na = normTxt(a);
+  if (!na) return -1;
+  const norms = opts.map(normTxt);
+  const exact = norms.findIndex((x) => x === na);
+  if (exact >= 0) return exact;
+  const inOpt = norms.map((x, i) => (x && na.includes(x) ? i : -1)).filter((i) => i >= 0);
+  const hasAns = norms.map((x, i) => (x && x.includes(na) ? i : -1)).filter((i) => i >= 0);
+  if (inOpt.length === 1) return inOpt[0];
+  if (hasAns.length === 1) return hasAns[0];
+  if (/^[A-Za-z]{2,6}$/.test(a)) {
+    const A = a.toUpperCase();
+    const ac = opts
+      .map((o, i) => ({ i, ini: (String(o).match(/[A-Za-z]+/g) || []).map((w) => w[0]).join("").toUpperCase() }))
+      .filter((x) => x.ini === A);
+    if (ac.length === 1) return ac[0].i;
+  }
+  const sub = norms.map((x, i) => (x.length > na.length && isSubseq(na, x) ? i : -1)).filter((i) => i >= 0);
+  if (sub.length === 1) return sub[0];
+  return -1;
+}
+
+// 0-based 정답 보기 index. 모르면 null.
+function resolveAnswerIndex(it, opts) {
+  const n = opts.length;
+  if (!n) return null;
+  const ans = String(it.answer || "").trim();
+  const numeric = /^[1-9]$/.test(ans) ? Number(ans) - 1 : -1;
+  const expl = explanationIndex(it, n);
+  if (numeric >= 0 && numeric < n) return expl >= 0 ? expl : numeric;
+  const text = textIndex(ans, opts);
+  if (text >= 0) return text;
+  return expl >= 0 ? expl : null;
+}
+
 function optionList(it) {
   const opts = it.options_clean || it.options_raw || it.options || [];
   const ansRaw = (it.answer || "").trim();
@@ -284,17 +371,21 @@ function build() {
   // 문항은 JSON 으로 빼고 브라우저가 렌더한다(파일 크기·메모리 한계 회피)
   const itemsMain = items.filter((it) => (it.cls && it.cls.division) !== "기타");
   const itemsOther = items.filter((it) => (it.cls && it.cls.division) === "기타");
-  const itemsData = [...itemsMain, ...itemsOther].map((it) => ({
-    id: it.id, qnum: it.qnum, stem: it.stem_clean || it.stem,
-    options: it.options_clean || it.options || [],
-    answer: it.answer, explanation: it.explanation, exsrc: it.explanation_source,
-    year: it.year, kind: it.kind, images: (it.images || []).map((s2) => s2.replace(/^exam\//, "assets/")),
-    imageNote: it.image_note || null,
-    div: (it.cls && it.cls.division) || "기타",
-    topic: (it.cls && it.cls.topic) || "기타",
-    sub: (it.cls && it.cls.subtopic) || null,
-    flags: it.flags || [],
-  }));
+  const itemsData = [...itemsMain, ...itemsOther].map((it) => {
+    const options = it.options_clean || it.options || [];
+    return {
+      id: it.id, qnum: it.qnum, stem: it.stem_clean || it.stem,
+      options,
+      answer: it.answer, explanation: it.explanation, exsrc: it.explanation_source,
+      answerIndex: resolveAnswerIndex(it, options),
+      year: it.year, kind: it.kind, images: (it.images || []).map((s2) => s2.replace(/^exam\//, "assets/")),
+      imageNote: it.image_note || null,
+      div: (it.cls && it.cls.division) || "기타",
+      topic: (it.cls && it.cls.topic) || "기타",
+      sub: (it.cls && it.cls.subtopic) || null,
+      flags: it.flags || [],
+    };
+  });
   const itemsHtml = "";
   const divCounts = {};
   for (const it of items) {

@@ -24,14 +24,22 @@
 
   function optHtml(it) {
     var opts = it.options || [];
-    var m = String(it.answer || "").match(/(\d)/);
-    var ai = m ? Number(m[1]) - 1 : -1;
+    var ai = Number.isInteger(it.answerIndex) ? it.answerIndex
+      : (String(it.answer || "").match(/^[1-9]$/) ? Number(it.answer) - 1 : -1);
     return opts.map(function (o, i) {
       return '<button class="exam-opt" data-opt="' + (i + 1) + '"' +
         (i === ai ? " data-correct" : "") + '>' +
         '<span class="n">' + (i + 1) + '</span>' +
         '<span class="t">' + esc(o) + "</span></button>";
     }).join("");
+  }
+
+  function answerLabel(it) {
+    var ans = String(it.answer || "").trim();
+    var ai = Number.isInteger(it.answerIndex) ? it.answerIndex : -1;
+    if (ai < 0) return ans || "원문에 없음";
+    var opt = (it.options || [])[ai] || "";
+    return (ai + 1) + (opt ? " · " + opt : "");
   }
 
   function itemHtml(it) {
@@ -53,7 +61,7 @@
       (it.flags && it.flags.length ? '<span class="exam-flag">' + esc(it.flags.join(",")) + "</span>" : "") +
       "</div>" +
       '<details class="exam-reveal"><summary>정답' + (expl ? " · 해설" : "") + "</summary>" +
-      '<div class="exam-ans"><p>정답 <b>' + (hasAns ? esc(it.answer) : "원문에 없음") + "</b></p>" +
+      '<div class="exam-ans"><p>정답 <b>' + (hasAns || Number.isInteger(it.answerIndex) ? esc(answerLabel(it)) : "원문에 없음") + "</b></p>" +
       (expl
         ? '<div class="exam-expl"><div class="exam-explhead">해설 <span class="exam-src">' + esc(it.exsrc || "원문") + "</span></div><p>" +
           esc(expl).replace(/\n/g, "<br>") + "</p></div>"
