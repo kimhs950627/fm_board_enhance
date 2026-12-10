@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:58:38.090Z",
+ "updated": "2026-12-10T02:18:15.646Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -192,6 +192,10 @@
   "2023-exam-126": {
    "text": "\n\n\n전환장애(기능성 신경학적 증상 장애)가 더 적합하다. 갈등 직후 쓰러지는 운동·감각·의식 기능의 변화가 있고, 증상이 가족과의 갈등과 시간적으로 밀접하며, 병원에서 남편 손을 잡고 웃으며 걱정 없는 태도를 보이는 점(la belle indifférence)이 전형적인 시험 포인트다. 쓰러진 양상은 심인성 가성실신으로 볼 수 있고, 이는 전환장애 범주로 간주된다.[1][2]\n\n감별 요점\n\n- 전환장애: DSM-5-TR에서 신경학적 증상(운동·감각 증상, 간질·실신·혼수를 닮은 반응 없음 삽화 포함)이 있고, 임상 소견이 알려진 신경학적·내과적 질환과 양립하지 않을 때 진단한다. 배제 진단이 아니라 양성 소견에 근거한다. 스트레스·외상은 시간적 연관성이 시사되지만 필수 조건은 아니다.[3]\n\n- 해리성 장애: 의식·기억·정체성·지각의 통합 붕괴가 핵심이다. 해리성 정체감 장애, 이인증/비현실감 장애, 해리성 기억상실(해리성 둔주 포함)이 여기에 속한다. 이 환자는 정체성 변화나 기억 소실이 없어 해당하지 않는다.[4]\n\n- 분류 차이: DSM-5는 두 질환을 별도로 분류하지만, ICD-10은 전환장애를 해리성 장애에 포함한다. 해리 증상(이인증, 비현실감, 기억상실)이 전환 증상에 동반되기도 한다.[4][3]\n\nla belle indifférence 주의점\n\n전환장애와 연관되지만 특이적이지 않아 진단 근거로 쓰면 안 된다. 시험에서는 단서로 쓰이나, 실제 임상에서는 이차 이득 역시 비특이적이다.[3]\n\n임상 확인 사항\n\n- 심인성 가성실신의 단서: 눈을 감고 있음, 창백·발한 없음, 발작 시간이 길고(5~30분) 빈도가 높음, 활력징후와 EEG 정상.[1][5]\n\n- 진짜 실신(부정맥, 혈관미주신경성), 간질 등 기질적 원인을 먼저 배제한다. 심전도와 활력징후 확인이 필수다.\n\n- 꾀병·인위성 장애와는 구별한다. 전환장애는 비의도적 반응이다.[1][6]\n\n\n전환장애(기능성 신경학적 증상 장애)의 치료 전략(설명, 심리치료, 약물 역할)을 살펴보시겠습니까?\n\nReferences\n\n2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. Shen WK, Sheldon RS, Benditt DG, et al. Journal of the American College of Cardiology. 2017;70(5):e39-e110. doi:10.1016/j.jacc.2017.03.003.\n\nPsychogenic Pseudosyncope: Diagnosis and Management. Raj V, Rowe AA, Fleisch SB, et al. Autonomic Neuroscience : Basic & Clinical. 2014;184:66-72. doi:10.1016/j.autneu.2014.05.003.\n\nDiagnostic and Statistical Manual of Mental Disorders. Dilip V. Jeste, Jeffrey A. Lieberman, David Fassler, et al. American Psychiatric Association (2022).\n\nPsychosocial interventions for conversion and dissociative disorders in adults. Christina A Ganslev, Ole Jakob Storebø, Henriette E Callesen, et al. Cochrane Database of Systematic Reviews. 2020. doi:10.1002/14651858.cd005331.pub3.\n\n2018 ESC Guidelines for the Diagnosis and Management of Syncope. Brignole M, Moya A, de Lange FJ, et al. European Heart Journal. 2018;39(21):1883-1948. doi:10.1093/eurheartj/ehy037.\n\nCurrent Concepts in Diagnosis and Treatment of Functional Neurological Disorders. Espay AJ, Aybek S, Carson A, et al. JAMA Neurology. 2018;75(9):1132-1141. doi:10.1001/jamaneurol.2018.1264.\n\n",
    "updated": "2026-12-10T01:58:35.685Z"
+  },
+  "2023-exam-45": {
+   "text": "\n\n\n순수 SSRI 중에는 당뇨병성 다발신경병증 통증에 권고되는 약제가 없다. 근거가 있는 항우울제는 SNRI(두록세틴, 벤라팍신)와 TCA(아미트립틸린)다. SSRI 계열(플루옥세틴, 파록세틴, 시탈로프람 등)은 근거가 부족해 권고되지 않는다. 이는 임상 지식에 근거한 설명이다.\n\nSNRI\n\n- 두록세틴은 1차 약제이며 가장 근거가 많다. 미국 신경과학회(AAN) 가이드라인은 위약보다 통증을 개선할 가능성이 높다고 평가한다(SMD 0.50, 중등도 효과). 미국 FDA가 당뇨병성 신경병증 통증에 승인한 약은 두록세틴과 프레가발린뿐이다.[1][2]\n\n- 용량은 40~60 mg/일에서 효과가 정점에 이르고, 120 mg/일은 추가 이득이 없으며 20 mg/일은 효과가 없다. 간기능 장애, 조절되지 않는 고혈압, 심혈관질환에서는 악화될 수 있고, 신기능 저하 시에는 용량 조절이나 회피가 필요하다. 흔한 부작용은 오심, 구갈, 어지러움, 졸림이다.[3][4]\n\n- 벤라팍신(150~225 mg 고용량, NNT 4.5)은 위약보다 효과적이었다. 다만 두록세틴이 실패하거나 내약성이 없을 때 고려하고, QTc 연장 때문에 심전도 모니터링이 필요하며, 한 RCT에서 심전도 이상이 보고되어 선호되지 않는다.[5][6][4]\n\n- 데스벤라팍신은 근거가 제한적이다(SMD 0.25, 낮은 확신도).[1]\n\nTCA\n\n- 아미트립틸린(25~150 mg/일)은 1차 약제로 남아 있지만 근거의 질이 낮다. 두록세틴과 통증 반응률이 비슷했다(59% 대 55%). 항콜린성 부작용은 아미트립틸린이 더 많았다.[3]\n\n- 고령자와 심혈관 동반질환자에서는 기립성 저혈압, 요저류, QTc 연장 때문에 주의가 필요하다.[6]\n\n병용 시 주의\n\n- SNRI에 SSRI나 TCA를 더하거나 MAO 억제제를 쓰면 세로토닌 증후군 위험이 있어 피한다. 가바펜티노이드와는 병용할 수 있으며, 졸림을 줄이려면 서서히 증량한다.[5]\n\n- 우울증이 동반된 환자는 SNRI 하나로 두 질환을 함께 치료할 수 있다.[5]\n\n\n당뇨병성 신경병증 통증에서 두록세틴, 프레가발린, 아미트립틸린 중 1차 약제를 선택하는 기준을 살펴보시겠습니까?\n\nReferences\n\nOral and Topical Treatment of Painful Diabetic Polyneuropathy: Practice Guideline Update Summary: Report of the AAN Guideline Subcommittee. Price R, Smith D, Franklin G, et al. Neurology. 2022;98(1):31-43. doi:10.1212/WNL.0000000000013038.\n\nDiabetic Neuropathies. Anandan C, Horak H, Patel K, AANEM. Muscle & Nerve. 2025;72(6):1223-1234. doi:10.1002/mus.70015.\n\nDiabetic Peripheral Neuropathy: Prevention and Treatment. Bragg S, Marrison ST, Haley S. American Family Physician. 2024;109(3):226-232.\n\nPathogenesis, diagnosis and clinical management of diabetic sensorimotor peripheral neuropathy. Sloan G, Selvarajah D, Tesfaye S. Nature Reviews. Endocrinology. 2021;17(7):400-420. doi:10.1038/s41574-021-00496-z.\n\nEvidence-Based Treatment of Painful Diabetic Neuropathy: a Systematic Review. D'Souza RS, Barman R, Joseph A, Abd-Elsayed A. Current Pain and Headache Reports. 2022;26(8):583-594. doi:10.1007/s11916-022-01061-7.\n\nCurrent Strategies for the Management of Painful Diabetic Neuropathy. Staudt MD, Prabhala T, Sheldon BL, et al. Journal of Diabetes Science and Technology. 2022;16(2):341-352. doi:10.1177/1932296820951829.\n\n",
+   "updated": "2026-12-10T02:18:12.979Z"
   }
  },
  "cases": {
@@ -438,6 +442,10 @@
   "2023-exam-126": {
    "st": "on",
    "t": "2026-12-10T01:58:34.224Z"
+  },
+  "2023-exam-45": {
+   "st": "on",
+   "t": "2026-12-10T02:18:11.618Z"
   }
  }
 }
