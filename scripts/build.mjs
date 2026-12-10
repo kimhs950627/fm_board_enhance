@@ -652,16 +652,34 @@ function buildIndex(tree, base, css, changelog) {
   // 기출 문항 수 + 필터 목록(폰 뷰어와 같은 데이터).
   // 문항 본체(items.json)는 Load 를 눌러야 받는다 — 첫 화면에는 이 작은 메타만 싣는다.
   let examCount = 0;
-  let examMeta = { count: 0, divs: [], years: [] };
+  let examMeta = { count: 0, divs: [], years: [], topics: {} };
   try {
     const p = path.join(ROOT, "exam", "items.json");
     if (fs.existsSync(p)) {
       const items = JSON.parse(fs.readFileSync(p, "utf8"));
       examCount = items.length;
+      // items.json 에는 분류가 없다 — 대단원·소단원은 exam/classified 에서 읽는다.
+      const classifiedDir = path.join(ROOT, "exam", "classified");
+      const topics = {};
+      for (const item of items) {
+        const file = path.join(classifiedDir, `${item.id}.json`);
+        let cls = null;
+        try { cls = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : null; } catch { cls = null; }
+        const division = (cls && cls.division) || "기타";
+        const topic = (cls && cls.topic && cls.topic !== "기타") ? cls.topic : "";
+        (topics[division] ||= {});
+        if (topic) topics[division][topic] = (topics[division][topic] || 0) + 1;
+      }
       examMeta = {
         count: items.length,
-        divs: [...new Set(items.map((item) => item.div))].filter(Boolean).sort((a, b) => String(a).localeCompare(String(b), "ko")),
+        divs: Object.keys(topics).sort(compareDivisions),
         years: [...new Set(items.map((item) => `${item.year}|${item.kind}`))].sort((a, b) => String(b).localeCompare(String(a))),
+        topics: Object.fromEntries(
+          Object.entries(topics).map(([division, counts]) => [
+            division,
+            Object.keys(counts).sort((a, b) => String(a).localeCompare(String(b), "ko")),
+          ]),
+        ),
       };
     }
   } catch { examCount = 0; }
@@ -869,6 +887,7 @@ ${recentRows}
     </div>
     <div class="exam-filters" id="examYearFilters" hidden></div>
     <div class="exam-filters" id="examDivFilters" hidden></div>
+    <div class="exam-filters" id="examTopicFilters" hidden></div>
     <button class="chip chip-load" id="examLoad" type="button">문제 Load</button>
     <div class="memosync">
       <button class="chip" data-memo-sync>메모 동기화</button>

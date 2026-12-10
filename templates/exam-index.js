@@ -16,7 +16,7 @@
   var meta = window.FM_EXAM_META || { count: 0, divs: [], years: [] };
   var items = [];
   var loaded = false;
-  var kind = "*", div = "*", year = "*", mode = "all", randomSet = null;
+  var kind = "*", div = "*", topic = "*", year = "*", mode = "all", randomSet = null;
 
   function esc(v) {
     return String(v == null ? "" : v)
@@ -52,7 +52,8 @@
     var hasAns = !!String(it.answer || "").trim();
     var expl = it.explanation || "";
     return '<article class="exam-q" id="' + esc(it.id) + '" data-id="' + esc(it.id) + '"' +
-      ' data-div="' + esc(it.div) + '" data-kind="' + esc(it.kind) + '" data-year="' + esc(it.year) + '">' +
+      ' data-div="' + esc(it.div) + '" data-kind="' + esc(it.kind) + '" data-year="' + esc(it.year) + '"' +
+      ' data-topic="' + esc(it.topic || "") + '">' +
       '<div class="exam-qhead"><span class="exam-badge">' + badge + '</span>' +
       '<span class="exam-qno">' + esc(it.qnum || "") + "</span></div>" +
       '<p class="exam-stem">' + esc(it.stem) + "</p>" +
@@ -81,6 +82,7 @@
   function matches(q) {
     return (kind === "*" || q.dataset.kind === kind) &&
            (div === "*" || q.dataset.div === div) &&
+           (topic === "*" || q.dataset.topic === topic) &&
            (year === "*" || q.dataset.year === year);
   }
 
@@ -109,6 +111,27 @@
         return '<button class="chip" data-year="' + esc(p[0]) + '" data-ykind="' + esc(p[1]) + '">' +
           esc(p[0]) + " " + (p[1] === "전문의시험" ? "기출" : "인트") + "</button>";
       }).join("");
+    renderTopics("*");
+  }
+
+  // 대단원을 고르면 그 소단원 목록을 채운다.
+  function renderTopics(division) {
+    var box = document.getElementById("examTopicFilters");
+    if (!box) return;
+    var topics = (meta.topics && meta.topics[division]) || [];
+    if (division === "*" || !topics.length) {
+      box.innerHTML = "";
+      box.hidden = true;
+      box.style.display = "none";
+      return;
+    }
+    box.innerHTML =
+      '<button class="chip on" data-topic="*">소단원 전체</button>' +
+      topics.map(function (t) {
+        return '<button class="chip" data-topic="' + esc(t) + '">' + esc(t) + "</button>";
+      }).join("");
+    box.hidden = false;
+    box.style.display = "";
   }
 
   function setMode(m) {
@@ -121,7 +144,14 @@
     document.getElementById("examYearFilters").style.display = m === "year" ? "" : "none";
     document.getElementById("examDivFilters").style.display = m === "subject" ? "" : "none";
     document.getElementById("examRandRow").hidden = m !== "random";
-    if (m !== "all") { year = "*"; div = "*"; }
+    if (m !== "subject") {
+      var tb = document.getElementById("examTopicFilters");
+      if (tb) { tb.hidden = true; tb.style.display = "none"; }
+      topic = "*";
+    } else if (div !== "*") {
+      renderTopics(div);
+    }
+    if (m !== "all") { year = "*"; div = "*"; topic = "*"; }
     if (!loaded) return;
     if (m === "random") { runRandom(); return; }
     apply();
@@ -296,8 +326,18 @@
     var d = e.target.closest("#examDivFilters .chip");
     if (d) {
       div = d.dataset.div;
+      topic = "*";
       Array.prototype.forEach.call(document.querySelectorAll("#examDivFilters .chip"), function (x) {
         x.classList.toggle("on", x === d);
+      });
+      renderTopics(div);
+      apply();
+    }
+    var t = e.target.closest("#examTopicFilters .chip");
+    if (t) {
+      topic = t.dataset.topic;
+      Array.prototype.forEach.call(document.querySelectorAll("#examTopicFilters .chip"), function (x) {
+        x.classList.toggle("on", x === t);
       });
       apply();
     }
