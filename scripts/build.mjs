@@ -887,7 +887,7 @@ ${recentRows}
     </div>
     <div class="exam-filters" id="examYearFilters" hidden></div>
     <div class="exam-filters" id="examDivFilters" hidden></div>
-    <div class="exam-filters" id="examTopicFilters" hidden></div>
+    <div class="exam-filters exam-filters-sub" id="examTopicFilters" hidden></div>
     <button class="chip chip-load" id="examLoad" type="button">문제 Load</button>
     <div class="memosync">
       <button class="chip" data-memo-sync>메모 동기화</button>

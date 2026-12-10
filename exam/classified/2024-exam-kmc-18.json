@@ -1,7 +1,7 @@
 {
  "id": "2024-exam-kmc-18",
  "division": "혈액종양",
- "topic": "거대적혈모구 빈혈",
+ "topic": "거대적혈모구 빈혈 ⊂ 대적혈구 빈혈",
  "subtopic": "엽산 결핍",
  "confidence": 0.7,
  "reason": "folate 저하 빈혈, 엽산 보충",

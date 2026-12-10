@@ -1,7 +1,7 @@
 {
  "id": "2022-exam-85",
  "division": "내분비",
- "topic": "이상지질혈증(statin 복용중 LFT 상승)",
+ "topic": "이상지질혈증",
  "subtopic": "이상지질혈증(statin 복용중 LFT 상승)",
  "confidence": 0.6,
  "reason": "고혈압·당뇨·고지혈증 환자의 지질약 조절 → statin 증량",

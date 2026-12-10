@@ -102,6 +102,7 @@
     var divs = meta.divs || [];
     var years = meta.years || [];
     document.getElementById("examDivFilters").innerHTML =
+      '<span class="filter-legend">대단원</span>' +
       '<button class="chip on" data-div="*">대단원 전체</button>' +
       divs.map(function (d) { return '<button class="chip" data-div="' + esc(d) + '">' + esc(d) + "</button>"; }).join("");
     document.getElementById("examYearFilters").innerHTML =
@@ -126,6 +127,7 @@
       return;
     }
     box.innerHTML =
+      '<span class="filter-legend">소단원</span>' +
       '<button class="chip on" data-topic="*">소단원 전체</button>' +
       topics.map(function (t) {
         return '<button class="chip" data-topic="' + esc(t) + '">' + esc(t) + "</button>";

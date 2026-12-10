@@ -1,7 +1,7 @@
 {
  "id": "2025-training-1-h73506f56",
  "division": "소화기",
- "topic": "식도 질환(GERD)",
+ "topic": "식도 질환",
  "subtopic": "식도 질환(GERD)",
  "confidence": 0.55,
  "reason": "음식 역류감, 소화불량, 내시경 소견 - GERD 치료제(esomeprazole) 선택",

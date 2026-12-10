@@ -1737,6 +1737,38 @@ body[data-page="index"] .empty {
   .recent-row { grid-template-columns: minmax(0, 1fr); gap: 6px; }
 }
 
+/* 과목별 — 대단원 줄과 소단원 줄을 구분한다 */
+.exam-filters { align-items: center; }
+.filter-legend {
+  flex: none;
+  align-self: center;
+  margin-right: 4px;
+  padding-right: 9px;
+  border-right: 1px solid var(--color-border-strong);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: var(--color-text-3);
+}
+.exam-filters-sub {
+  margin: 2px 0 10px;
+  padding: 10px 0 0 14px;
+  border-top: 1px dashed var(--color-border);
+  border-left: 2px solid var(--color-accent-quiet);
+}
+.exam-filters-sub .chip {
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 4px 10px;
+  color: var(--color-text-2);
+}
+.exam-filters-sub .chip.on {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-text-on-accent);
+  font-weight: 700;
+}
+
 /* hidden 속성이 display:flex 규칙에 먹히지 않게 한다 */
 .exam-randrow[hidden], .exam-filters[hidden], .tab-panel[hidden] { display: none !important; }
 
