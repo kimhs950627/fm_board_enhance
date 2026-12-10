@@ -2,6 +2,7 @@
 id: 20261210-000802-23zb
 title: Bpd, spr, schizophreniform
 created: 2026-12-10T00:08:02
+merged: true
 division: 정신과
 topics: 조현병 및 기타 정신병
 ---
