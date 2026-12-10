@@ -1,8 +1,9 @@
 {
  "id": "2022-exam-h20f845da",
- "division": "기타",
+ "division": "피부과",
  "topic": "기타",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "Mohs 수술 - 피부과 종양 절제이나 트리에 명확 항목 없음"
+ "confidence": 0.6,
+ "reason": "Mohs 미세도식 수술 — 피부암",
+ "reclassified": "2026-12-11"
 }

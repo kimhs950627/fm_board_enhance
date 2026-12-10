@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-76",
- "division": "기타",
- "topic": "기타",
+ "division": "부인과",
+ "topic": "총론",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "하복부 통증, 골반 초음파 소견 불명확"
+ "confidence": 0.6,
+ "reason": "하복부통증·월경불순·난소종괴 의심 초음파",
+ "reclassified": "2026-12-11"
 }

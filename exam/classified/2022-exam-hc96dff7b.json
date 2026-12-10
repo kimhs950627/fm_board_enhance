@@ -1,8 +1,9 @@
 {
  "id": "2022-exam-hc96dff7b",
- "division": "기타",
+ "division": "정형외과",
  "topic": "기타",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "경골 피로골절 - 정형외과 기타/부위 불확실"
+ "confidence": 0.8,
+ "reason": "무용수 경골 피질 비후 = 피로골절",
+ "reclassified": "2026-12-11"
 }

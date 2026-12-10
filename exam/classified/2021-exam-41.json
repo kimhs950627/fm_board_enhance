@@ -1,8 +1,9 @@
 {
  "id": "2021-exam-41",
- "division": "기타",
- "topic": "기타",
+ "division": "호흡기",
+ "topic": "총론",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "경부 림프절병변, 비결핵 항산균/결핵 감별 검사 선택"
+ "confidence": 0.6,
+ "reason": "얼굴·목 부종 + 종격 압박 = SVC 증후군, 흉부 CT",
+ "reclassified": "2026-12-11"
 }

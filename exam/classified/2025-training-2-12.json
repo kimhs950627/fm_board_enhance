@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-12",
- "division": "기타",
- "topic": "기타",
+ "division": "혈액종양",
+ "topic": "철결핍 및 기타 저증식성 빈혈",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "소구성 빈혈 소견과 가려움·피로 증상 문항"
+ "confidence": 0.85,
+ "reason": "소구성 빈혈(MCV 78) — 말초혈액 도말",
+ "reclassified": "2026-12-11"
 }

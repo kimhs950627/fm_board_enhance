@@ -1,8 +1,9 @@
 {
  "id": "2025-training-1-ans-h0b1b76f7",
- "division": "기타",
- "topic": "기타",
+ "division": "호흡기",
+ "topic": "총론",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "객혈, 흡연력, CT 후 확진검사(기관지내시경)"
+ "confidence": 0.9,
+ "reason": "객혈·40갑년 — 기관지내시경 확진",
+ "reclassified": "2026-12-11"
 }

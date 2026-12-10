@@ -1,8 +1,9 @@
 {
  "id": "2023-exam-101",
- "division": "기타",
- "topic": "기타",
+ "division": "호흡기",
+ "topic": "총론",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "흉선종(종격동 종양)은 호흡기 트리에 명확한 항목 없음"
+ "confidence": 0.8,
+ "reason": "전종격 흉선종",
+ "reclassified": "2026-12-11"
 }

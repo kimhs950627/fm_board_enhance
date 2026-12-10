@@ -1,8 +1,9 @@
 {
  "id": "2023-exam-24",
- "division": "기타",
- "topic": "기타",
+ "division": "호흡기",
+ "topic": "총론",
  "subtopic": null,
- "confidence": 0.35,
- "reason": "종격동 종양 감별(흉선종/림프종/기관지낭종 등), 특정 항목 불명확"
+ "confidence": 0.85,
+ "reason": "종격동 종양, 1년 추적 무변화 — 흉선종",
+ "reclassified": "2026-12-11"
 }

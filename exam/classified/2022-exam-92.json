@@ -1,8 +1,9 @@
 {
  "id": "2022-exam-92",
- "division": "기타",
- "topic": "기타",
+ "division": "호흡기",
+ "topic": "총론",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "SPN 고위험 흡연자 다음 검사, 폐결절 접근"
+ "confidence": 0.9,
+ "reason": "40갑년 흡연자 고립성 폐결절(SPN) — 추적/PET",
+ "reclassified": "2026-12-11"
 }

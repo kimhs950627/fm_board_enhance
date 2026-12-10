@@ -1,8 +1,9 @@
 {
  "id": "2023-exam-128",
- "division": "기타",
- "topic": "기타",
+ "division": "신경과",
+ "topic": "뇌졸중",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "뇌 MRI 병변 위치(다리뇌) - 뇌졸중 관련 가능"
+ "confidence": 0.8,
+ "reason": "뇌 MRI 병변 — 교뇌",
+ "reclassified": "2026-12-11"
 }

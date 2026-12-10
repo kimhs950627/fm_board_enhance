@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-59",
- "division": "기타",
- "topic": "기타",
+ "division": "정형외과",
+ "topic": "근막통증 증후군 / 섬유근통증후군",
  "subtopic": null,
  "confidence": 0.5,
- "reason": "목·팔 통증, 경추 관련 감별"
+ "reason": "목·팔 통증, 경부 자세 이상 — 근막통증 추정",
+ "reclassified": "2026-12-11"
 }

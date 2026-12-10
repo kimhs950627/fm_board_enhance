@@ -1,8 +1,9 @@
 {
  "id": "2020-exam-60",
- "division": "기타",
- "topic": "기타",
+ "division": "정신과",
+ "topic": "신경인지장애",
  "subtopic": null,
- "confidence": 0.2,
- "reason": "내용 불명(족보 참조)"
+ "confidence": 0.7,
+ "reason": "가성치매(우울증성 인지장애) 감별",
+ "reclassified": "2026-12-11"
 }

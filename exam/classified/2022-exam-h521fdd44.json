@@ -1,8 +1,9 @@
 {
  "id": "2022-exam-h521fdd44",
- "division": "기타",
- "topic": "기타",
+ "division": "이비인후과",
+ "topic": "이과학",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "귀 아래 낭종 - 재발성, 절제 여부. 피부/이비인후 불확실"
+ "confidence": 0.6,
+ "reason": "귀 아래 재발성 낭종 — 절제",
+ "reclassified": "2026-12-11"
 }

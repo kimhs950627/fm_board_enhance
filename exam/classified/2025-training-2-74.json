@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-74",
- "division": "기타",
- "topic": "기타",
+ "division": "내분비",
+ "topic": "이상지질혈증",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "맥박 108, 추가검사 선택 불명확"
+ "confidence": 0.7,
+ "reason": "LDL 210·흡연·당뇨 — 이상지질혈증 평가",
+ "reclassified": "2026-12-11"
 }

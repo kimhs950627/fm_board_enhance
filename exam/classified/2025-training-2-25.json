@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-25",
- "division": "기타",
- "topic": "기타",
+ "division": "소아과",
+ "topic": "세균감염",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "백일해 치료 후 등원 시점(격리 해제) 판단"
+ "confidence": 0.85,
+ "reason": "백일해 항생제 치료 후 등원 시점",
+ "reclassified": "2026-12-11"
 }

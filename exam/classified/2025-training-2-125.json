@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-125",
- "division": "기타",
- "topic": "기타",
+ "division": "감염",
+ "topic": "그람 음성균에 의한 질병들",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "8주 지속 기침, 흉부 X선 문항이나 진단명 불명확"
+ "confidence": 0.85,
+ "reason": "발작성 기침·흡기 whoop = 백일해",
+ "reclassified": "2026-12-11"
 }

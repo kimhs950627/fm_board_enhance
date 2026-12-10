@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-2",
- "division": "기타",
- "topic": "기타",
+ "division": "호흡기",
+ "topic": "총론",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "기침/가래, Hb 18/Hct 55 - 폐질환 감별 불확실"
+ "confidence": 0.55,
+ "reason": "기침·가래·발열 + 적혈구증가, 호흡기 질환 감별",
+ "reclassified": "2026-12-11"
 }

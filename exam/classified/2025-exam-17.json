@@ -1,8 +1,9 @@
 {
  "id": "2025-exam-17",
- "division": "기타",
- "topic": "기타",
+ "division": "소화기",
+ "topic": "급성 복증 (Acute abdomen)",
  "subtopic": null,
- "confidence": 0.35,
- "reason": "감돈성 서혜부 탈장으로 응급수술 문항이나 트리에 탈장 항목이 없음"
+ "confidence": 0.9,
+ "reason": "감돈성 서혜부 탈장 — 응급수술",
+ "reclassified": "2026-12-11"
 }

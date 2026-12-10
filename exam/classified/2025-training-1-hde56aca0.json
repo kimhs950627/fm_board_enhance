@@ -1,8 +1,9 @@
 {
  "id": "2025-training-1-hde56aca0",
- "division": "기타",
- "topic": "기타",
+ "division": "소화기",
+ "topic": "위장관 주요 검사",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "내시경 사진 소견 진단(이소성 췌장 등), 적절 세부 분류 불확실"
+ "confidence": 0.85,
+ "reason": "식도위내시경 우연 병변 — 이소성 췌장",
+ "reclassified": "2026-12-11"
 }

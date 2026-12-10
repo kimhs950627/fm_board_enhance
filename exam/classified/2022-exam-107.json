@@ -1,8 +1,9 @@
 {
  "id": "2022-exam-107",
- "division": "기타",
- "topic": "기타",
+ "division": "산과",
+ "topic": "산전관리",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "하복부 통증과 질출혈 여자 - 부인과 총론으로 추정되나 구체적 질환 불명"
+ "confidence": 0.8,
+ "reason": "하복부 통증 + 질출혈 = 자궁외임신",
+ "reclassified": "2026-12-11"
 }

@@ -1,8 +1,9 @@
 {
  "id": "2025-exam-8",
- "division": "기타",
- "topic": "기타",
+ "division": "호흡기",
+ "topic": "총론",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "흉막 기저부 종괴 감별(중피종/폐암), 호흡기 종양 분류 불명확"
+ "confidence": 0.85,
+ "reason": "흉막 기저 종괴, CEA 상승 — 폐암/흉막종양 감별",
+ "reclassified": "2026-12-11"
 }

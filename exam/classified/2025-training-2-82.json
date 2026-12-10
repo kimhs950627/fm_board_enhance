@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-82",
- "division": "기타",
- "topic": "기타",
+ "division": "호흡기",
+ "topic": "환경성(직업성) 폐질환",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "진행성 호흡곤란, 흡연력, 간질성 폐질환 감별이나 확실치 않음"
+ "confidence": 0.8,
+ "reason": "기존 동일문항(2022-training-25)과 동일 분류 — ILD",
+ "reclassified": "2026-12-11"
 }

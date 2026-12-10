@@ -1,8 +1,9 @@
 {
  "id": "2021-training-19",
- "division": "기타",
- "topic": "기타",
+ "division": "감염",
+ "topic": "의료관련감염",
  "subtopic": null,
- "confidence": 0.3,
- "reason": "항생제 후 위막성 대장염 - 트리에 적절 항목 없음"
+ "confidence": 0.8,
+ "reason": "수술 후 항생제 사용 7일째 C. difficile 위막성 대장염",
+ "reclassified": "2026-12-11"
 }

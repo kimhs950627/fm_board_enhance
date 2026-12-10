@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-120",
- "division": "기타",
- "topic": "기타",
+ "division": "호흡기",
+ "topic": "총론",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "폐결절 조직검사상 선암종 진단 문항, 세부 분류 불명확"
+ "confidence": 0.9,
+ "reason": "폐선암 뼈 전이 — 조직학적 형",
+ "reclassified": "2026-12-11"
 }

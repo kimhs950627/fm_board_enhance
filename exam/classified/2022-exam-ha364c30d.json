@@ -1,8 +1,9 @@
 {
  "id": "2022-exam-ha364c30d",
- "division": "기타",
- "topic": "기타",
+ "division": "호흡기",
+ "topic": "총론",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "월경과 연관된 객혈(월경성 객혈)로 호흡기 총론에 배정"
+ "confidence": 0.8,
+ "reason": "월경 주기성 객혈 = 폐 자궁내막증",
+ "reclassified": "2026-12-11"
 }

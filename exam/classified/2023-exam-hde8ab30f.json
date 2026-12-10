@@ -1,8 +1,9 @@
 {
  "id": "2023-exam-hde8ab30f",
- "division": "기타",
- "topic": "기타",
+ "division": "호흡기",
+ "topic": "총론",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "PFT 제한성 패턴, 특정 질환 불명확"
+ "confidence": 0.85,
+ "reason": "흡연자 제한성 폐기능 = IPF",
+ "reclassified": "2026-12-11"
 }

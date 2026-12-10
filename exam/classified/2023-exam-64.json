@@ -1,8 +1,9 @@
 {
  "id": "2023-exam-64",
- "division": "기타",
- "topic": "기타",
+ "division": "응급의학",
+ "topic": "소생응급의학",
  "subtopic": null,
- "confidence": 0.3,
- "reason": "수혈 부작용 대처 - 트리에 수혈 관련 항목 없음"
+ "confidence": 0.8,
+ "reason": "수혈 시작 10분 후 저혈압 = 급성 수혈반응, 수혈 중지",
+ "reclassified": "2026-12-11"
 }

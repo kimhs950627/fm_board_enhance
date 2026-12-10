@@ -1,8 +1,9 @@
 {
  "id": "2022-exam-he88bc12f",
- "division": "기타",
- "topic": "기타",
+ "division": "신경과",
+ "topic": "기타증상",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "만성 경막하출혈은 신경계 질환이나 트리에 외상/출혈 항목 부재"
+ "confidence": 0.8,
+ "reason": "만성 경막하출혈",
+ "reclassified": "2026-12-11"
 }

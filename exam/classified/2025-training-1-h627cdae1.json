@@ -1,8 +1,9 @@
 {
  "id": "2025-training-1-h627cdae1",
- "division": "기타",
- "topic": "기타",
+ "division": "피부과",
+ "topic": "구진비늘질환",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "손바닥/손등 과각화성 발진 감별"
+ "confidence": 0.85,
+ "reason": "손바닥 과각화성 발진 — 기존 동일문항과 동일 분류",
+ "reclassified": "2026-12-11"
 }

@@ -1,8 +1,9 @@
 {
  "id": "2025-training-1-h308821f2",
- "division": "기타",
- "topic": "기타",
+ "division": "호흡기",
+ "topic": "총론",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "폐암 병기 및 치료, 호흡기 종양"
+ "confidence": 0.9,
+ "reason": "폐선암 뼈 전이 4기 — 항암화학요법(중복)",
+ "reclassified": "2026-12-11"
 }

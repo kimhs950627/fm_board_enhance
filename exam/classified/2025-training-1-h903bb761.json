@@ -1,8 +1,9 @@
 {
  "id": "2025-training-1-h903bb761",
- "division": "기타",
- "topic": "기타",
+ "division": "부인과",
+ "topic": "비정상 자궁출혈",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "하복통, 불규칙 생리, 골반 초음파 이상, CA125 상승 → 부인과 종괴 평가"
+ "confidence": 0.7,
+ "reason": "하복부통증·월경불순 — 골반초음파 후 조치(중복)",
+ "reclassified": "2026-12-11"
 }

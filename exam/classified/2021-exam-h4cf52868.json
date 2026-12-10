@@ -1,8 +1,9 @@
 {
  "id": "2021-exam-h4cf52868",
- "division": "기타",
- "topic": "기타",
+ "division": "가정의학",
+ "topic": "질병 예방과 건강 증진",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "가족력 기반 암 검진 상담"
+ "confidence": 0.9,
+ "reason": "폐암 가족력 상담 — 검진",
+ "reclassified": "2026-12-11"
 }

@@ -1,8 +1,9 @@
 {
  "id": "2025-exam-36",
- "division": "기타",
- "topic": "기타",
+ "division": "소화기",
+ "topic": "위장관 주요 증상 (구역, 변비, 위장관 출혈)",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "난치성 딸꾹질, 클로르프로마진; 적합 항목 불명확"
+ "confidence": 0.8,
+ "reason": "위절제 후 재발성 딸꾹질 — chlorpromazine",
+ "reclassified": "2026-12-11"
 }

@@ -1,8 +1,9 @@
 {
  "id": "2022-exam-53",
- "division": "기타",
- "topic": "기타",
+ "division": "소화기",
+ "topic": "위장관 주요 증상 (구역, 변비, 위장관 출혈)",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "물같은 설사 처치(로페라마이드/대변배양) - 급성 설사 접근"
+ "confidence": 0.75,
+ "reason": "물설사 대증치료 — loperamide",
+ "reclassified": "2026-12-11"
 }

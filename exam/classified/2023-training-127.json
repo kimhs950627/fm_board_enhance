@@ -1,8 +1,9 @@
 {
  "id": "2023-training-127",
- "division": "기타",
- "topic": "기타",
+ "division": "신경과",
+ "topic": "이상운동질환",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "의식변화·고열·경직, 신경이완제악성증후군 의심이나 분류 불확실"
+ "confidence": 0.8,
+ "reason": "metoclopramide 후 고열·강직·CK 상승 = 악성신경이완증후군",
+ "reclassified": "2026-12-11"
 }

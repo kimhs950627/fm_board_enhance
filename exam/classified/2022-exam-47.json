@@ -1,8 +1,9 @@
 {
  "id": "2022-exam-47",
- "division": "기타",
- "topic": "기타",
+ "division": "호흡기",
+ "topic": "폐렴",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "수두 후 폐렴 항생제 선택, 감염 맥락이나 세부 불명확"
+ "confidence": 0.8,
+ "reason": "수두 후 폐렴, 항생제 선택",
+ "reclassified": "2026-12-11"
 }

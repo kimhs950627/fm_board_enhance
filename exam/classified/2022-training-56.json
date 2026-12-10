@@ -1,8 +1,9 @@
 {
  "id": "2022-training-56",
- "division": "기타",
- "topic": "기타",
+ "division": "부인과",
+ "topic": "총론",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "BRCA1 예방적 난소난관절제술, 트리에 적절 항목 불명확"
+ "confidence": 0.75,
+ "reason": "BRCA1 유전성 난소암 고위험 — 예방적 난소난관 절제",
+ "reclassified": "2026-12-11"
 }

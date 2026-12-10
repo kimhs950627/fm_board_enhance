@@ -1,8 +1,9 @@
 {
  "id": "2021-exam-24",
- "division": "기타",
- "topic": "기타",
+ "division": "신장, 비뇨기",
+ "topic": "성매개 감염",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "매독 치료(성매개감염)로 추정되나 정보 부족"
+ "confidence": 0.8,
+ "reason": "매독 치료(페니실린)",
+ "reclassified": "2026-12-11"
 }

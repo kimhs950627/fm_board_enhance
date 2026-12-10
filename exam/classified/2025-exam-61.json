@@ -1,8 +1,9 @@
 {
  "id": "2025-exam-61",
- "division": "기타",
- "topic": "기타",
+ "division": "감염",
+ "topic": "의료관련감염",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "항생제 후 C. difficile 설사 의심, 분류 불확실"
+ "confidence": 0.85,
+ "reason": "입원 중 광범위 항생제 후 물설사 = C. difficile, 독소 PCR",
+ "reclassified": "2026-12-11"
 }

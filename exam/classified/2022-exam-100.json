@@ -1,8 +1,9 @@
 {
  "id": "2022-exam-100",
- "division": "기타",
- "topic": "기타",
+ "division": "정형외과",
+ "topic": "발과 발목",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "발톱 손상 처치, 정확한 분류 불확실"
+ "confidence": 0.8,
+ "reason": "외상성 조갑하혈종 — 조갑천공",
+ "reclassified": "2026-12-11"
 }

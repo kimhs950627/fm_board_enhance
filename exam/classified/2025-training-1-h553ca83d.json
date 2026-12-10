@@ -1,8 +1,9 @@
 {
  "id": "2025-training-1-h553ca83d",
- "division": "기타",
- "topic": "기타",
+ "division": "소아과",
+ "topic": "세균감염",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "백일해 격리/등원 시점, 예방접종 관련 가능하나 불확실"
+ "confidence": 0.85,
+ "reason": "백일해 치료 후 등원 시점(중복)",
+ "reclassified": "2026-12-11"
 }

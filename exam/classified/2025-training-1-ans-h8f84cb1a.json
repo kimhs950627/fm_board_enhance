@@ -1,8 +1,9 @@
 {
  "id": "2025-training-1-ans-h8f84cb1a",
- "division": "기타",
- "topic": "기타",
+ "division": "소화기",
+ "topic": "위장관 주요 검사",
  "subtopic": null,
- "confidence": 0.55,
- "reason": "소화불량·빈혈에서 식도위내시경 선택"
+ "confidence": 0.85,
+ "reason": "소구성 빈혈 + 소화불량 — 식도위내시경",
+ "reclassified": "2026-12-11"
 }

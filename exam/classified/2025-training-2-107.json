@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-107",
- "division": "기타",
+ "division": "피부과",
  "topic": "기타",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "손 색소침착 질환, 분류 불명확"
+ "confidence": 0.6,
+ "reason": "손 갈색 침착, 자극·손상 후 색소침착",
+ "reclassified": "2026-12-11"
 }

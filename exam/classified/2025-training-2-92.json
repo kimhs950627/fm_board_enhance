@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-92",
- "division": "기타",
- "topic": "기타",
+ "division": "심혈관",
+ "topic": "심전도 해석",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "심전도 사진 언급, 부정맥 감별이나 불확실"
+ "confidence": 0.9,
+ "reason": "alendronate 후 부정맥 — 심전도 판독",
+ "reclassified": "2026-12-11"
 }

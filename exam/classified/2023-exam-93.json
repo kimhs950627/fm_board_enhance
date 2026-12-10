@@ -1,8 +1,9 @@
 {
  "id": "2023-exam-93",
- "division": "기타",
- "topic": "기타",
+ "division": "부인과",
+ "topic": "자궁경부암",
  "subtopic": null,
- "confidence": 0.35,
- "reason": "림프부종 의심이나 분류 불확실"
+ "confidence": 0.8,
+ "reason": "자궁경부암 수술·방사선 후 단측 림프부종",
+ "reclassified": "2026-12-11"
 }

@@ -1,8 +1,9 @@
 {
  "id": "2023-exam-sol-hde8ab30f",
- "division": "기타",
- "topic": "기타",
+ "division": "호흡기",
+ "topic": "총론",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "흡연 남자 제한성 폐기능, 진폐 등 감별 불명확"
+ "confidence": 0.85,
+ "reason": "흡연자 제한성 폐기능 = IPF(중복)",
+ "reclassified": "2026-12-11"
 }

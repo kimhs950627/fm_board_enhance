@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-h259427f2",
- "division": "기타",
- "topic": "기타",
+ "division": "소화기",
+ "topic": "간경변증 및 합병증",
  "subtopic": null,
- "confidence": 0.2,
- "reason": "판독불가 정보 다수, 문항 맥락 불충분"
+ "confidence": 0.45,
+ "reason": "GGT 380·지질 이상, 판독불가 — 간경변/문맥압 항진 추정",
+ "reclassified": "2026-12-11"
 }

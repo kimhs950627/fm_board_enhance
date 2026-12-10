@@ -1,8 +1,9 @@
 {
  "id": "2021-exam-h55922e16",
- "division": "기타",
- "topic": "기타",
+ "division": "피부과",
+ "topic": "구진비늘질환",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "발진만 남은 상태 경과관찰 - 바이러스 발진 추정"
+ "confidence": 0.65,
+ "reason": "전구증상 후 체간 발진 = 장미색비강진, 경과관찰",
+ "reclassified": "2026-12-11"
 }

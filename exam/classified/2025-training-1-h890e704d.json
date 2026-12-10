@@ -1,8 +1,9 @@
 {
  "id": "2025-training-1-h890e704d",
- "division": "기타",
- "topic": "기타",
+ "division": "정신과",
+ "topic": "소아, 청소년 정신의학",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "자해/자상 행동, 따돌림 스트레스. 우선조치 자살사고 확인 문제이나 분류상 자해는 외상 및 스트레스 관련 장애로 배정"
+ "confidence": 0.9,
+ "reason": "15세 자해 — 자살사고 확인",
+ "reclassified": "2026-12-11"
 }

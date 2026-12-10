@@ -1,8 +1,9 @@
 {
  "id": "2022-exam-26",
- "division": "기타",
- "topic": "기타",
+ "division": "이비인후과",
+ "topic": "비과학",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "급성 부비동염 추정이나 문항 내용 불확실"
+ "confidence": 0.5,
+ "reason": "급성 부비동염 추정, 정보 부족",
+ "reclassified": "2026-12-11"
 }

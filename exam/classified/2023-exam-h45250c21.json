@@ -1,8 +1,9 @@
 {
  "id": "2023-exam-h45250c21",
- "division": "기타",
- "topic": "기타",
+ "division": "소화기",
+ "topic": "위장관 주요 증상 (구역, 변비, 위장관 출혈)",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "만성 딸꾹질 치료 — 위장관 증상 항목에 근접하나 불확실"
+ "confidence": 0.85,
+ "reason": "딸꾹질 — 기존 동일문항과 동일 분류",
+ "reclassified": "2026-12-11"
 }

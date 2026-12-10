@@ -1,8 +1,9 @@
 {
  "id": "2023-exam-sol-h91d3afb4",
- "division": "기타",
- "topic": "기타",
+ "division": "호흡기",
+ "topic": "총론",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "폐결절 spiculated 평가; 폐결절 항목이 트리에 없어 총론으로"
+ "confidence": 0.9,
+ "reason": "spiculated 폐결절 — 경피적 조직검사",
+ "reclassified": "2026-12-11"
 }

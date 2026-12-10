@@ -1,8 +1,9 @@
 {
  "id": "2022-exam-h94d08000",
- "division": "기타",
- "topic": "기타",
+ "division": "이비인후과",
+ "topic": "이과학",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "귀 뒤 낭종 흡인 후 치료(절제), 피부과 기타"
+ "confidence": 0.6,
+ "reason": "이개 혈종/낭종, 흡인 후 재발 — 스테로이드 주입",
+ "reclassified": "2026-12-11"
 }

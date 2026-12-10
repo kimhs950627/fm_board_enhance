@@ -1,8 +1,9 @@
 {
  "id": "2022-exam-89",
- "division": "기타",
- "topic": "기타",
+ "division": "심혈관",
+ "topic": "심부정맥혈전증 / 폐색전증",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "흉통·호흡곤란·수포음, 폐렴 감별 검사이나 정보 불충분"
+ "confidence": 0.6,
+ "reason": "흉통·호흡곤란, CXR 정상 — 폐색전증 의심 흉부 CT",
+ "reclassified": "2026-12-11"
 }

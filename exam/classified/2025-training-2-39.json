@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-39",
- "division": "기타",
- "topic": "기타",
+ "division": "호흡기",
+ "topic": "총론",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "기침, 흡연력, 청진상 당음, 혈전 검사 선택 - 폐렴/기관지 확장증 감별"
+ "confidence": 0.7,
+ "reason": "객혈·40갑년 — 기관지내시경",
+ "reclassified": "2026-12-11"
 }

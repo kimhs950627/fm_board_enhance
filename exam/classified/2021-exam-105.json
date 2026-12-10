@@ -1,8 +1,9 @@
 {
  "id": "2021-exam-105",
- "division": "기타",
- "topic": "기타",
+ "division": "정형외과",
+ "topic": "무릎",
  "subtopic": null,
- "confidence": 0.2,
- "reason": "정보 부족"
+ "confidence": 0.75,
+ "reason": "무릎 부종·열감, 관절액 백혈구 다수 = 화농성 관절염",
+ "reclassified": "2026-12-11"
 }

@@ -1,8 +1,9 @@
 {
  "id": "2022-exam-45",
- "division": "기타",
- "topic": "기타",
+ "division": "소아과",
+ "topic": "신장",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "잠복고환은 소아 비뇨기 질환, 트리에 명확한 항목 없음"
+ "confidence": 0.9,
+ "reason": "10개월 잠복고환 — 조기 수술",
+ "reclassified": "2026-12-11"
 }

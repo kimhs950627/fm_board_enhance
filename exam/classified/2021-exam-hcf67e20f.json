@@ -1,8 +1,9 @@
 {
  "id": "2021-exam-hcf67e20f",
- "division": "기타",
- "topic": "기타",
+ "division": "감염",
+ "topic": "예방접종",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "인플루엔자 유행 시 천식환자 관리 - 예방적 항바이러스제"
+ "confidence": 0.8,
+ "reason": "인플루엔자 유행 중 천식 고위험군 예방적 oseltamivir",
+ "reclassified": "2026-12-11"
 }

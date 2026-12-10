@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-54",
- "division": "기타",
- "topic": "기타",
+ "division": "소화기",
+ "topic": "췌장암",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "다뇨·고혈압·부신 종괴 의심되나 진단 불명확"
+ "confidence": 0.85,
+ "reason": "등통증·체중감소·CA19-9 상승·폐쇄성 황달 = 췌장암",
+ "reclassified": "2026-12-11"
 }

@@ -1,8 +1,9 @@
 {
  "id": "2023-exam-sol-hf456d977",
- "division": "기타",
- "topic": "기타",
+ "division": "부인과",
+ "topic": "자궁경부암",
  "subtopic": null,
- "confidence": 0.3,
- "reason": "방사선 치료 후 단측 하지 부종 - 림프부종/림프관 폐쇄 의심이나 트리에 적합한 분류 불명확"
+ "confidence": 0.85,
+ "reason": "자궁경부암 방사선치료 후 림프부종(중복)",
+ "reclassified": "2026-12-11"
 }

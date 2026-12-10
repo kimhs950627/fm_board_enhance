@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-h8cf55205",
- "division": "기타",
+ "division": "정형외과",
  "topic": "기타",
  "subtopic": null,
- "confidence": 0.15,
- "reason": "줄기 불명확, 선택지 맥락 불일치"
+ "confidence": 0.4,
+ "reason": "손톱·고관절 탈구 보기 혼재, 정보 부족",
+ "reclassified": "2026-12-11"
 }

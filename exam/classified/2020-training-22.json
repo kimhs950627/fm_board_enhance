@@ -1,8 +1,9 @@
 {
  "id": "2020-training-22",
- "division": "기타",
- "topic": "기타",
+ "division": "소아과",
+ "topic": "신장",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "소아 음낭수종 관찰, 소아과 영역이나 세부 소주제 불명확"
+ "confidence": 0.85,
+ "reason": "9개월 음낭수종 — 투과조명 양성, 2세 이전 관찰",
+ "reclassified": "2026-12-11"
 }

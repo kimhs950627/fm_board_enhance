@@ -1,8 +1,9 @@
 {
  "id": "2025-exam-18",
- "division": "기타",
- "topic": "기타",
+ "division": "소화기",
+ "topic": "위장관 주요 검사",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "검진내시경 소견에 따른 조치 선택, 정확한 병변 불명확"
+ "confidence": 0.8,
+ "reason": "검진내시경 병변 — 조직검사",
+ "reclassified": "2026-12-11"
 }

@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-85",
- "division": "기타",
- "topic": "기타",
+ "division": "신장, 비뇨기",
+ "topic": "전해질 이상",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "심전도 사진 언급, 부정맥 치료 선택으로 추정되나 불확실"
+ "confidence": 0.8,
+ "reason": "losartan·NSAID 후 저혈압·서맥 — 고칼륨혈증 의심",
+ "reclassified": "2026-12-11"
 }

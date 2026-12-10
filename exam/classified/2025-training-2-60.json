@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-60",
- "division": "기타",
- "topic": "기타",
+ "division": "신장, 비뇨기",
+ "topic": "요로감염",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "요로감염 의심, 항생제 선택 문항"
+ "confidence": 0.85,
+ "reason": "요양·와상 노인 발열, 농뇨·질산염 양성 = 요로감염 패혈증",
+ "reclassified": "2026-12-11"
 }

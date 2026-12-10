@@ -1,8 +1,9 @@
 {
  "id": "2021-exam-h661ddeb2",
- "division": "기타",
- "topic": "기타",
+ "division": "정형외과",
+ "topic": "손과 손목",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "손등 결절(결절종) 처치"
+ "confidence": 0.85,
+ "reason": "손등 결절 = 결절종(ganglion), 수술",
+ "reclassified": "2026-12-11"
 }

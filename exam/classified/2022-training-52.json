@@ -1,8 +1,9 @@
 {
  "id": "2022-training-52",
- "division": "기타",
- "topic": "기타",
+ "division": "감염",
+ "topic": "의료관련감염",
  "subtopic": null,
- "confidence": 0.3,
- "reason": "C. difficile 대장염, 트리 분류에 적절 항목 불명확"
+ "confidence": 0.85,
+ "reason": "수술 후 C. difficile, metronidazole 실패 — 경구 vancomycin",
+ "reclassified": "2026-12-11"
 }

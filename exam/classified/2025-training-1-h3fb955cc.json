@@ -1,8 +1,9 @@
 {
  "id": "2025-training-1-h3fb955cc",
- "division": "기타",
- "topic": "기타",
+ "division": "내분비",
+ "topic": "스타틴 근육 증상(SAMS)",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "당뇨 환자 어지럼/피로 원인 감별(저혈당 등)"
+ "confidence": 0.85,
+ "reason": "rosuvastatin 복용 중 CK 884 상승(중복)",
+ "reclassified": "2026-12-11"
 }

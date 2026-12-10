@@ -1,8 +1,9 @@
 {
  "id": "2025-training-2-103",
- "division": "기타",
- "topic": "기타",
+ "division": "신경과",
+ "topic": "두통",
  "subtopic": null,
- "confidence": 0.4,
- "reason": "두통과 가계도 문항, 내용 불명확"
+ "confidence": 0.8,
+ "reason": "대학생 때부터 두통, 가족력 — 편두통",
+ "reclassified": "2026-12-11"
 }

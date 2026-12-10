@@ -1,8 +1,9 @@
 {
  "id": "2025-training-1-h74f6e14e",
- "division": "기타",
- "topic": "기타",
+ "division": "정신과",
+ "topic": "신경인지장애",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "노인 기억력 저하 및 우울 증상 평가"
+ "confidence": 0.7,
+ "reason": "노인 기억력 저하·무기력 — 인지기능 평가",
+ "reclassified": "2026-12-11"
 }

@@ -1,8 +1,9 @@
 {
  "id": "2022-exam-34",
- "division": "기타",
- "topic": "기타",
+ "division": "소화기",
+ "topic": "위장관 주요 검사",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "위 용종과 가족력(대장암) - 대장내시경 적응"
+ "confidence": 0.8,
+ "reason": "위 용종 + 대장암 가족력 — 대장내시경",
+ "reclassified": "2026-12-11"
 }

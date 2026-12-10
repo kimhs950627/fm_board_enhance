@@ -1,8 +1,9 @@
 {
  "id": "2025-training-1-hf517b176",
- "division": "기타",
- "topic": "기타",
+ "division": "소화기",
+ "topic": "위장관 주요 검사",
  "subtopic": null,
- "confidence": 0.5,
- "reason": "대장내시경 이상 소견 조치"
+ "confidence": 0.85,
+ "reason": "대장내시경 이상 — 추적검사",
+ "reclassified": "2026-12-11"
 }
