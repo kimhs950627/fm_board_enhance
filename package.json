@@ -10,6 +10,7 @@
     "build": "node scripts/build.mjs",
     "build:html": "node scripts/build.mjs --no-pdf",
     "base": "python3 scripts/build_base.py",
-    "watch": "node scripts/build.mjs --watch"
+    "watch": "node scripts/build.mjs --watch",
+    "pdf:exam": "node scripts/build_exam_pdf.mjs"
   }
 }

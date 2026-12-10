@@ -590,10 +590,38 @@
       }).join("");
   }
 
+  // 검색·오답에서 고른 문항으로 이동한다.
+  // 필터(연도·대단원·랜덤)에 가려진 카드는 hidden 이라 scrollIntoView 가 0으로 튀거나
+  // 아무 일도 하지 않는다 — 먼저 전체 보기로 되돌리고 나서 그 카드로 스크롤한다.
+  function resetView() {
+    mode = "all"; randomSet = null;
+    kindFilter = "*"; divFilter = "*"; yearFilter = "*";
+    $$("#quizModes .mode").forEach(b => b.classList.toggle("on", b.dataset.mode === "all"));
+    $$("#divFilters .chip").forEach(x => x.classList.toggle("on", x.dataset.div === "*"));
+    $$("#yearFilters .chip").forEach(x => x.classList.toggle("on", x.dataset.year === "*"));
+    $$("#kindFilters .chip").forEach(x => x.classList.toggle("on", x.dataset.kind === "*"));
+    ["#yearFilters", "#divFilters"].forEach(sel => {
+      const el = $(sel);
+      if (el) { el.hidden = true; el.style.display = "none"; }
+    });
+    const rb = $("#randomBar");
+    if (rb) { rb.hidden = true; rb.style.display = "none"; }
+    applyView();
+  }
+
   function jumpTo(id) {
+    if (!byId.has(id)) return;
+    resetView();
     showPanel("quiz");
-    const q = document.querySelector('#panel-quiz .q[data-id="' + id + '"]') || document.querySelector('.q[data-id="' + id + '"]');
-    if (q) q.scrollIntoView({ block: "start", behavior: "smooth" });
+    const q = document.querySelector('#panel-quiz .q[data-id="' + id + '"]');
+    if (!q) return;
+    q.hidden = false;
+    requestAnimationFrame(() => {
+      // smooth 는 3만 px 를 넘는 거리에서 수 초씩 끌다 멈춘다 — 즉시 이동하고 깜빡임으로 표시한다
+      q.scrollIntoView({ block: "start", behavior: "auto" });
+      q.classList.add("q-hit");
+      setTimeout(() => q.classList.remove("q-hit"), 1800);
+    });
   }
 
   /* ---------- 검색 ---------- */

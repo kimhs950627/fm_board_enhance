@@ -72,6 +72,13 @@ jobs:
         if: hashFiles('exam/items.json') != ''
         run: node scripts/build_mobile.mjs
 
+      # 기출문제 PDF 두 권(단원별·연도별) — 메모(memos/u)를 함께 인쇄한다
+      - name: Build exam PDFs
+        if: hashFiles('dist/mobile/items.json') != ''
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: node scripts/build_exam_pdf.mjs
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3

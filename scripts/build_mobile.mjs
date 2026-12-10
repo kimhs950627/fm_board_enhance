@@ -17,6 +17,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
+import { compareDivisions } from "./division-order.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const EXAM = path.join(ROOT, "exam");
@@ -254,6 +255,13 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
   background: var(--color-paper);
   border: var(--hairline); border-radius: 10px;
   padding: 16px; margin: 0 0 14px;
+  scroll-margin-top: 72px; /* sticky 헤더에 제목이 가리지 않게 */
+}
+.q-hit { animation: qhit 1.8s ease-out; }
+@keyframes qhit {
+  0% { box-shadow: 0 0 0 0 rgba(13, 108, 135, 0.55); }
+  30% { box-shadow: 0 0 0 4px rgba(13, 108, 135, 0.35); }
+  100% { box-shadow: 0 0 0 0 rgba(13, 108, 135, 0); }
 }
 .qhead { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 10px; }
 .qbadge { font-size: 11.5px; color: var(--color-accent-strong); background: var(--color-accent-quiet);
@@ -362,7 +370,7 @@ function build() {
   const divisions = tree.divisions.map((d) => {
     const file = divFiles.find((f) => path.basename(f, ".md") === d.division);
     return { division: d.division, file, topics: d.topics.map((t) => t.topic) };
-  });
+  }).sort((a, b) => compareDivisions(a.division, b.division));
 
   // 소단원 제목 → dist/base/*.html 의 앵커 id
   const anchors = {};

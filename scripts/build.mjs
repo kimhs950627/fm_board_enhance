@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { pathToFileURL } from "node:url";
+import { compareDivisions } from "./division-order.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const NOTES = path.join(ROOT, "notes");
@@ -116,9 +117,6 @@ function loadNotes() {
 // base: docx 를 옮긴 '기본 교재'. 기록(note)과 별개로 매일 갱신된다.
 function loadBase() {
   if (!fs.existsSync(BASE)) return [];
-  const taxonomy = loadTaxonomy();
-  const order = taxonomy ? Object.keys(taxonomy) : [];
-  const rank = (name) => (order.indexOf(name) === -1 ? Number.MAX_SAFE_INTEGER : order.indexOf(name));
   return fs
     .readdirSync(BASE)
     .filter((name) => name.endsWith(".md"))
@@ -135,10 +133,7 @@ function loadBase() {
         body,
       };
     })
-    .sort((a, b) => {
-      const diff = rank(a.division) - rank(b.division);
-      return diff !== 0 ? diff : a.division.localeCompare(b.division, "ko");
-    });
+    .sort((a, b) => compareDivisions(a.division, b.division));
 }
 
 // 입력 앱에서 `<table> … </table>` 를 글자로 적었을 때 표로 바꾼다.
@@ -654,11 +649,21 @@ ${tocRows}
 }
 
 function buildIndex(tree, base, css, changelog) {
-  // 기출 문항 수(폰 뷰어와 같은 데이터)
+  // 기출 문항 수 + 필터 목록(폰 뷰어와 같은 데이터).
+  // 문항 본체(items.json)는 Load 를 눌러야 받는다 — 첫 화면에는 이 작은 메타만 싣는다.
   let examCount = 0;
+  let examMeta = { count: 0, divs: [], years: [] };
   try {
     const p = path.join(ROOT, "exam", "items.json");
-    if (fs.existsSync(p)) examCount = JSON.parse(fs.readFileSync(p, "utf8")).length;
+    if (fs.existsSync(p)) {
+      const items = JSON.parse(fs.readFileSync(p, "utf8"));
+      examCount = items.length;
+      examMeta = {
+        count: items.length,
+        divs: [...new Set(items.map((item) => item.div))].filter(Boolean).sort((a, b) => String(a).localeCompare(String(b), "ko")),
+        years: [...new Set(items.map((item) => `${item.year}|${item.kind}`))].sort((a, b) => String(b).localeCompare(String(a))),
+      };
+    }
   } catch { examCount = 0; }
 
   const flatNotes = [
@@ -795,7 +800,8 @@ function buildIndex(tree, base, css, changelog) {
   </a>
   <nav class="masthead-nav" aria-label="바로가기">
     <a href="new.html">새 기록</a>
-    <a href="pdf/fm_board_all.pdf">PDF</a>
+    <a href="pdf/fm_board_all.pdf">단원정리 PDF</a>
+    <a href="pdf/exam_by_division.pdf">기출 PDF</a>
     <a href="mobile/index.html">폰 뷰어</a>
   </nav>
 </header>
@@ -805,9 +811,11 @@ function buildIndex(tree, base, css, changelog) {
     <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>전문의시험 · 인트레이닝 대비</p>
     <h1>매일 새벽,<br><em>한 권으로 합쳐지는</em><br>가정의학 기출</h1>
     <p class="hero-lede">기출에서 뽑은 개념을 단원별 기본 교재에 붙이고, 아직 합치지 않은 기록은 따로 모읍니다. 새 기록은 다음 새벽에 교재로 들어갑니다.</p>
-    <div class="hero-actions">
+    <div class="hero-actions" id="pdf">
       <a class="btn btn-primary" href="new.html">새 기록 쓰기</a>
-      <a class="btn" href="pdf/fm_board_all.pdf">전체 PDF 열기</a>
+      <a class="btn" href="pdf/fm_board_all.pdf">단원정리 PDF</a>
+      <a class="btn" href="pdf/exam_by_division.pdf">단원별 기출 PDF</a>
+      <a class="btn" href="pdf/exam_by_year.pdf">연도별 기출 PDF</a>
     </div>
   </div>
   <aside class="hero-card" aria-label="교재 현황">
@@ -861,6 +869,7 @@ ${recentRows}
     </div>
     <div class="exam-filters" id="examYearFilters" hidden></div>
     <div class="exam-filters" id="examDivFilters" hidden></div>
+    <button class="chip chip-load" id="examLoad" type="button">문제 Load</button>
     <div class="memosync">
       <button class="chip" data-memo-sync>메모 동기화</button>
       <span class="memostate" id="memoSyncState">이 기기에만</span>
@@ -974,7 +983,7 @@ ${logRows}
   const examScript = fs.readFileSync(path.join(TEMPLATES, "exam-index.js"), "utf8");
   return buildPage({
     title: "가정의학과 기출 개념 단권화",
-    body: body + `<script>${memoScript}</script><script>${examScript}</script>`,
+    body: body + `<script>${memoScript}</script><script>window.FM_EXAM_META=${JSON.stringify(examMeta).replace(/</g, "\\u003c")};</script><script>${examScript}</script>`,
     css,
     page: "index",
     highlight: false,

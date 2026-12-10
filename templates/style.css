@@ -1736,3 +1736,26 @@ body[data-page="index"] .empty {
 
   .recent-row { grid-template-columns: minmax(0, 1fr); gap: 6px; }
 }
+
+/* hidden 속성이 display:flex 규칙에 먹히지 않게 한다 */
+.exam-randrow[hidden], .exam-filters[hidden], .tab-panel[hidden] { display: none !important; }
+
+/* 기출 Load 전 안내 */
+.chip-load {
+  background: var(--color-surface-inverse);
+  border-color: var(--color-surface-inverse);
+  color: var(--color-text-on-inverse);
+  font-weight: 700;
+  padding: 7px 14px;
+}
+.chip-load:hover { background: var(--color-text-2); border-color: var(--color-text-2); }
+.chip-load:disabled { opacity: .6; cursor: default; }
+.exam-gate {
+  border: 1px dashed var(--color-border-strong);
+  border-radius: 10px;
+  background: var(--color-paper);
+  padding: 28px 26px;
+  max-width: 62ch;
+}
+.exam-gate-title { margin: 0 0 8px; font-weight: 700; font-size: 15px; }
+.exam-gate-body { margin: 0; font-size: 13.5px; line-height: 1.7; color: var(--color-text-2); }

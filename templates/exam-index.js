@@ -13,7 +13,9 @@
   state.ans = state.ans || {};
   var save = function () { try { localStorage.setItem(STATE_KEY, JSON.stringify(state)); } catch (e) {} };
 
+  var meta = window.FM_EXAM_META || { count: 0, divs: [], years: [] };
   var items = [];
+  var loaded = false;
   var kind = "*", div = "*", year = "*", mode = "all", randomSet = null;
 
   function esc(v) {
@@ -83,6 +85,7 @@
   }
 
   function apply() {
+    if (!loaded) return;
     var shown = cards().filter(matches);
     if (mode === "random" && randomSet) shown = shown.filter(function (q) { return randomSet[q.dataset.id]; });
     var set = {};
@@ -91,12 +94,11 @@
     document.getElementById("examCount").textContent = shown.length + "문항";
   }
 
+  // 필터 목록은 빌드 때 구운 작은 메타(window.FM_EXAM_META)에서 만든다.
+  // items.json(수 MB)은 Load 를 누를 때만 받는다.
   function buildFilters() {
-    var cs = cards();
-    var divs = Array.from(new Set(cs.map(function (q) { return q.dataset.div; })))
-      .sort(function (a, b) { return a.localeCompare(b, "ko"); });
-    var years = Array.from(new Set(cs.map(function (q) { return q.dataset.year + "|" + q.dataset.kind; })))
-      .sort(function (a, b) { return b.localeCompare(a); });
+    var divs = meta.divs || [];
+    var years = meta.years || [];
     document.getElementById("examDivFilters").innerHTML =
       '<button class="chip on" data-div="*">대단원 전체</button>' +
       divs.map(function (d) { return '<button class="chip" data-div="' + esc(d) + '">' + esc(d) + "</button>"; }).join("");
@@ -120,11 +122,13 @@
     document.getElementById("examDivFilters").style.display = m === "subject" ? "" : "none";
     document.getElementById("examRandRow").hidden = m !== "random";
     if (m !== "all") { year = "*"; div = "*"; }
+    if (!loaded) return;
     if (m === "random") { runRandom(); return; }
     apply();
   }
 
   function runRandom() {
+    if (!loaded) return;
     var pool = cards().filter(matches);
     if (!pool.length) { document.getElementById("examCount").textContent = "0문항"; return; }
     var input = document.getElementById("examRandN");
@@ -177,6 +181,7 @@
   var viewUser = null, viewCaseIds = [];
 
   function caseOnly(on) {
+    if (!loaded) return;
     var ids = viewUser ? viewCaseIds : Object.keys(window.FMMemo ? FMMemo.getCases() : {});
     var set = {};
     ids.forEach(function (id) { set[id] = 1; });
@@ -308,53 +313,92 @@
     if (e.target.closest("#examRandGo")) runRandom();
   });
 
-  fetch("mobile/items.json")
-    .then(function (r) { return r.json(); })
-    .then(function (data) {
-      items = data;
-      root.innerHTML = items.map(itemHtml).join("");
-      buildFilters();
-      mountCaseTools();
-      restore();
-      if (window.FMMemo) {
-        var mm = FMMemo.all();
-        Object.keys(mm).forEach(function (id) {
-          var box = document.getElementById('imemo-' + id);
-          if (!box) return;
-          var ta = box.querySelector('.memoinput');
-          if (ta) ta.value = (mm[id] && mm[id].text) || '';
-          var btn = document.querySelector('.memobtn[data-memo="' + id + '"]');
-          if (btn && mm[id] && mm[id].text) btn.classList.add('has-memo');
-        });
-        Object.keys(FMMemo.getCases()).forEach(function (id) {
-          var b = document.querySelector('.casebtn[data-case="' + id + '"]');
-          if (b) { b.classList.add("on"); b.textContent = "★ 리뷰 케이스"; }
-        });
-        FMMemo.onChange(function () {
-          var cc = FMMemo.getCases();
-          Array.prototype.forEach.call(document.querySelectorAll(".casebtn"), function (b) {
-            var on = !!cc[b.dataset.case];
-            b.classList.toggle("on", on);
-            b.textContent = on ? "★ 리뷰 케이스" : "☆ 리뷰 케이스";
+  function renderGate() {
+    var n = meta.count ? meta.count.toLocaleString("en-US") + "문항" : "문항";
+    root.innerHTML =
+      '<div class="exam-gate">' +
+      '<p class="exam-gate-title">' + n + '이 아직 메모리에 올라가지 않았습니다</p>' +
+      '<p class="exam-gate-body">위에서 <b>내 ID</b>와 <b>전체 · 연도별 · 과목별 · 랜덤 N개</b> 중 하나를 고른 뒤 ' +
+      '<b>문제 Load</b>를 누르면 그때 문항을 내려받습니다. 처음부터 전부 그리지 않아 첫 화면이 가볍습니다.</p>' +
+      '</div>';
+    var count = document.getElementById("examCount");
+    if (count) count.textContent = n + " · Load 대기";
+  }
+
+  function loadItems() {
+    if (loaded || root.dataset.loading) return;
+    root.dataset.loading = "1";
+    var btn = document.getElementById("examLoad");
+    if (btn) { btn.disabled = true; btn.textContent = "불러오는 중…"; }
+    var count = document.getElementById("examCount");
+    if (count) count.textContent = "문항 내려받는 중…";
+    fetch("mobile/items.json", { cache: "force-cache" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        items = data;
+        root.innerHTML = items.map(itemHtml).join("");
+        loaded = true;
+        delete root.dataset.loading;
+        if (btn) { btn.disabled = false; btn.textContent = "다시 Load"; }
+        restore();
+        if (window.FMMemo) {
+          var mm = FMMemo.all();
+          Object.keys(mm).forEach(function (id) {
+            var box = document.getElementById("imemo-" + id);
+            if (!box) return;
+            var ta = box.querySelector(".memoinput");
+            if (ta) ta.value = (mm[id] && mm[id].text) || "";
+            var mb = document.querySelector('.memobtn[data-memo="' + id + '"]');
+            if (mb && mm[id] && mm[id].text) mb.classList.add("has-memo");
           });
-        });
-        var uidEl = document.getElementById("memoUid");
-        if (uidEl) uidEl.textContent = FMMemo.uid();
-        var impEl = document.getElementById("memoImportLegacy");
-        if (impEl) {
-          impEl.onclick = async function () {
-            impEl.disabled = true;
-            var res = await FMMemo.importLegacy();
-            impEl.disabled = false;
-            impEl.textContent = res.ok ? "가져옴 " + res.added + "건" : "가져오기 실패";
-            setTimeout(function () { impEl.textContent = "공용 파일에서 가져오기"; }, 3000);
-          };
+          Object.keys(FMMemo.getCases()).forEach(function (id) {
+            var b = document.querySelector('.casebtn[data-case="' + id + '"]');
+            if (b) { b.classList.add("on"); b.textContent = "★ 리뷰 케이스"; }
+          });
+          FMMemo.onChange(function () {
+            var cc = FMMemo.getCases();
+            Array.prototype.forEach.call(document.querySelectorAll(".casebtn"), function (b) {
+              var on = !!cc[b.dataset.case];
+              b.classList.toggle("on", on);
+              b.textContent = on ? "★ 리뷰 케이스" : "☆ 리뷰 케이스";
+            });
+          });
+          var uidEl = document.getElementById("memoUid");
+          if (uidEl) uidEl.textContent = FMMemo.uid();
+          var impEl = document.getElementById("memoImportLegacy");
+          if (impEl) {
+            impEl.onclick = async function () {
+              impEl.disabled = true;
+              var res = await FMMemo.importLegacy();
+              impEl.disabled = false;
+              impEl.textContent = res.ok ? "가져옴 " + res.added + "건" : "가져오기 실패";
+              setTimeout(function () { impEl.textContent = "공용 파일에서 가져오기"; }, 3000);
+            };
+          }
+          FMMemo.pull();
         }
-        FMMemo.pull();
-      }
-      setMode("all");
-    })
-    .catch(function () {
-      root.innerHTML = '<p class="empty">문항 데이터를 불러오지 못했습니다. 빌드가 끝났는지 확인하세요.</p>';
-    });
+        if (mode === "random") runRandom(); else apply();
+      })
+      .catch(function () {
+        delete root.dataset.loading;
+        loaded = false;
+        if (btn) { btn.disabled = false; btn.textContent = "문제 Load"; }
+        root.innerHTML = '<p class="empty">문항 데이터를 불러오지 못했습니다. 빌드가 끝났는지 확인하세요.</p>';
+      });
+  }
+
+  function bootExam() {
+    buildFilters();
+    renderGate();
+    mountCaseTools();
+    var loadBtn = document.getElementById("examLoad");
+    if (loadBtn) loadBtn.addEventListener("click", loadItems);
+    if (window.FMMemo) {
+      var uidEl = document.getElementById("memoUid");
+      if (uidEl) uidEl.textContent = FMMemo.uid();
+    }
+    setMode("all");
+  }
+
+  bootExam();
 })();
