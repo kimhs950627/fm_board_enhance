@@ -1,0 +1,875 @@
+{
+ "note": "기본 교재 업데이트 기록 — git 이력에서 자동 생성. 야간 병합 뒤 갱신된다.",
+ "days": [
+  {
+   "date": "2026-12-10",
+   "commits": [
+    "nightly: 계층 정리·기록 병합"
+   ],
+   "divisions": [
+    {
+     "name": "정신과",
+     "added": 6,
+     "removed": 0
+    }
+   ],
+   "notes": [
+    {
+     "title": "Bpd, spr, schizophreniform",
+     "division": "정신과",
+     "topics": "조현병 및 기타 정신병"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "commits": [
+    "feat(memo): 사용자별 파일 분리 + ID 직접 지정, 가정의학 위계 수정",
+    "nightly: 계층 정리·기록 병합",
+    "fix(base): 정신과 기분장애 계층 정리 — ● 제거, 소단원 승격"
+   ],
+   "divisions": [
+    {
+     "name": "정신과",
+     "added": 29,
+     "removed": 13
+    },
+    {
+     "name": "소화기",
+     "added": 7,
+     "removed": 0
+    },
+    {
+     "name": "가정의학",
+     "added": 3,
+     "removed": 2
+    }
+   ],
+   "notes": [
+    {
+     "title": "IBS Tx",
+     "division": "소화기",
+     "topics": "과민대장 증후군"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "commits": [
+    "nightly: 계층 정리·기록 병합"
+   ],
+   "divisions": [
+    {
+     "name": "심혈관",
+     "added": 21,
+     "removed": 19
+    }
+   ],
+   "notes": []
+  },
+  {
+   "date": "2026-12-06",
+   "commits": [
+    "nightly: 계층 정리·기록 병합"
+   ],
+   "divisions": [
+    {
+     "name": "심혈관",
+     "added": 77,
+     "removed": 56
+    },
+    {
+     "name": "소화기",
+     "added": 23,
+     "removed": 8
+    },
+    {
+     "name": "가정의학",
+     "added": 6,
+     "removed": 4
+    }
+   ],
+   "notes": [
+    {
+     "title": "chronic hepatitis",
+     "division": "소화기",
+     "topics": "간염"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "commits": [
+    "fix(소화기): 초음파 이미지 10장이 빌드에서 빠지던 문제",
+    "feat(base): 소화기·심혈관 의미 병합 — 원본+내 기록을 한 글로 합침",
+    "hierarchy: 계층 정리 재개 — 22개 소단원 불릿 들여쓰기 정리",
+    "fix(normalize_hierarchy): 승격 레벨 고정·경계 무시·고아 제목 3개 버그 제거",
+    "fix(base): 전수 구조 점검 — 뒤집힌 계층 6곳·잘못 승격된 껍데기 7곳 교정",
+    "fix(병합): 이미지 덮어쓰기·섹션 재작성 두 원인 제거",
+    "fix: 야간 병합이 막히던 세 곳 — 표기 검사·대단원 상속·빌드 재트리거",
+    "nightly: 계층 정리·기록 병합"
+   ],
+   "divisions": [
+    {
+     "name": "소화기",
+     "added": 489,
+     "removed": 371
+    },
+    {
+     "name": "심혈관",
+     "added": 168,
+     "removed": 106
+    },
+    {
+     "name": "내분비",
+     "added": 95,
+     "removed": 68
+    },
+    {
+     "name": "소아과",
+     "added": 47,
+     "removed": 48
+    },
+    {
+     "name": "피부과",
+     "added": 39,
+     "removed": 40
+    },
+    {
+     "name": "가정의학",
+     "added": 39,
+     "removed": 26
+    },
+    {
+     "name": "이비인후과",
+     "added": 9,
+     "removed": 9
+    },
+    {
+     "name": "정형외과",
+     "added": 7,
+     "removed": 7
+    },
+    {
+     "name": "호흡기",
+     "added": 7,
+     "removed": 5
+    },
+    {
+     "name": "정신과",
+     "added": 4,
+     "removed": 3
+    },
+    {
+     "name": "응급의학",
+     "added": 2,
+     "removed": 3
+    },
+    {
+     "name": "산과",
+     "added": 1,
+     "removed": 1
+    },
+    {
+     "name": "혈액종양",
+     "added": 1,
+     "removed": 1
+    }
+   ],
+   "notes": [
+    {
+     "title": "게실염, appe 및 기타 RLQ pain 유발가능 질환들, 초음파소견과 같이",
+     "division": "소화기",
+     "topics": "게실 질환"
+    },
+    {
+     "title": "장폐쇄",
+     "division": "소화기",
+     "topics": "장 폐쇄"
+    },
+    {
+     "title": "Acute Viral hepatitis",
+     "division": "소화기",
+     "topics": "간염"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "commits": [
+    "nightly: 계층 정리·기록 병합"
+   ],
+   "divisions": [
+    {
+     "name": "소화기",
+     "added": 59,
+     "removed": 8
+    }
+   ],
+   "notes": [
+    {
+     "title": "IBS",
+     "division": "소화기",
+     "topics": "과민대장 증후군"
+    },
+    {
+     "title": "항문질환",
+     "division": "소화기",
+     "topics": "항문 질환, 탈장"
+    },
+    {
+     "title": "간기능평가 (총론)",
+     "division": "소화기",
+     "topics": "간기능 평가"
+    },
+    {
+     "title": "prophylaxis of viral hepatitis (post exposure pro.)",
+     "division": "소화기",
+     "topics": "간염"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "commits": [
+    "nightly: 계층 정리·기록 병합",
+    "fix(소화기): 제균 1차 치료 그림·소단원 계층 복원",
+    "structure: 산과·부인과 소단원 분리"
+   ],
+   "divisions": [
+    {
+     "name": "산과",
+     "added": 45,
+     "removed": 18
+    },
+    {
+     "name": "부인과",
+     "added": 34,
+     "removed": 11
+    },
+    {
+     "name": "소화기",
+     "added": 24,
+     "removed": 8
+    }
+   ],
+   "notes": [
+    {
+     "title": "총론 내용 정리",
+     "division": "소화기",
+     "topics": "위장관 주요 증상 (구역"
+    },
+    {
+     "title": "염증성 장질환",
+     "division": "소화기",
+     "topics": "염증성 장 질환"
+    },
+    {
+     "title": "IBS 환자안내문",
+     "division": "소화기",
+     "topics": "염증성 장 질환"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "commits": [
+    "nightly: 계층 정리·기록 병합",
+    "fix(base): 심혈관 제외 전 단원 재추출 — 표·그림 복원, 가짜 소단원 정리",
+    "fix(base): 호흡기 재추출 — docx 표·그림·줄바꿈 복원"
+   ],
+   "divisions": [
+    {
+     "name": "피부과",
+     "added": 403,
+     "removed": 344
+    },
+    {
+     "name": "내분비",
+     "added": 194,
+     "removed": 215
+    },
+    {
+     "name": "소아과",
+     "added": 159,
+     "removed": 176
+    },
+    {
+     "name": "호흡기",
+     "added": 153,
+     "removed": 148
+    },
+    {
+     "name": "가정의학",
+     "added": 145,
+     "removed": 152
+    },
+    {
+     "name": "소화기",
+     "added": 174,
+     "removed": 117
+    },
+    {
+     "name": "정신과",
+     "added": 101,
+     "removed": 115
+    },
+    {
+     "name": "감염",
+     "added": 106,
+     "removed": 86
+    },
+    {
+     "name": "정형외과",
+     "added": 107,
+     "removed": 84
+    },
+    {
+     "name": "혈액종양",
+     "added": 87,
+     "removed": 95
+    },
+    {
+     "name": "신장, 비뇨기",
+     "added": 76,
+     "removed": 63
+    },
+    {
+     "name": "이비인후과",
+     "added": 47,
+     "removed": 82
+    },
+    {
+     "name": "신경과",
+     "added": 37,
+     "removed": 53
+    },
+    {
+     "name": "안과",
+     "added": 33,
+     "removed": 40
+    },
+    {
+     "name": "류마티스",
+     "added": 36,
+     "removed": 33
+    },
+    {
+     "name": "응급의학",
+     "added": 34,
+     "removed": 29
+    },
+    {
+     "name": "부인과",
+     "added": 21,
+     "removed": 40
+    },
+    {
+     "name": "산과",
+     "added": 18,
+     "removed": 35
+    },
+    {
+     "name": "외과 총론",
+     "added": 20,
+     "removed": 22
+    }
+   ],
+   "notes": [
+    {
+     "title": "식도질환",
+     "division": "소화기",
+     "topics": "식도 질환"
+    },
+    {
+     "title": "peptic ulcer with H pylori",
+     "division": "소화기",
+     "topics": "소화성 궤양"
+    },
+    {
+     "title": "염증성 장질환",
+     "division": "소화기",
+     "topics": "염증성 장 질환"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "commits": [
+    "nightly: 계층 정리·기록 병합"
+   ],
+   "divisions": [
+    {
+     "name": "심혈관",
+     "added": 1,
+     "removed": 1
+    }
+   ],
+   "notes": []
+  },
+  {
+   "date": "2026-11-29",
+   "commits": [
+    "fix(polish): 소문자 영문 서술어를 내용 누락으로 오판하던 검사 수정"
+   ],
+   "divisions": [
+    {
+     "name": "심혈관",
+     "added": 37,
+     "removed": 3
+    }
+   ],
+   "notes": [
+    {
+     "title": "DVT/PE",
+     "division": "심혈관",
+     "topics": "심부정맥혈전증 / 폐색전증"
+    },
+    {
+     "title": "대동맥질환 내용추가",
+     "division": "심혈관",
+     "topics": "대동맥 질환"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "commits": [
+    "nightly: 계층 정리·기록 병합",
+    "content(가정의학): ADL·IADL·평가도구를 소단원으로 분리"
+   ],
+   "divisions": [
+    {
+     "name": "가정의학",
+     "added": 17,
+     "removed": 8
+    }
+   ],
+   "notes": []
+  },
+  {
+   "date": "2026-11-27",
+   "commits": [
+    "content(가정의학): 진단 휴리스틱 5종 분리, 금연약 중복 통합, 일차의료 속성 묶음 정리",
+    "hierarchy: 60개 묶음 제목을 ## 중분류로 세우고 자식을 내림",
+    "structure: 전수조사 도구 + 제목·빈 줄·중복 정리",
+    "fix(polish): 목록 번호·서식 표식을 내용 누락으로 오판하던 문제"
+   ],
+   "divisions": [
+    {
+     "name": "심혈관",
+     "added": 53,
+     "removed": 28
+    },
+    {
+     "name": "가정의학",
+     "added": 47,
+     "removed": 28
+    },
+    {
+     "name": "피부과",
+     "added": 20,
+     "removed": 25
+    },
+    {
+     "name": "소화기",
+     "added": 16,
+     "removed": 26
+    },
+    {
+     "name": "내분비",
+     "added": 17,
+     "removed": 24
+    },
+    {
+     "name": "소아과",
+     "added": 12,
+     "removed": 19
+    },
+    {
+     "name": "안과",
+     "added": 15,
+     "removed": 8
+    },
+    {
+     "name": "정신과",
+     "added": 10,
+     "removed": 9
+    },
+    {
+     "name": "호흡기",
+     "added": 8,
+     "removed": 11
+    },
+    {
+     "name": "감염",
+     "added": 9,
+     "removed": 8
+    },
+    {
+     "name": "이비인후과",
+     "added": 12,
+     "removed": 2
+    },
+    {
+     "name": "정형외과",
+     "added": 7,
+     "removed": 7
+    },
+    {
+     "name": "신장, 비뇨기",
+     "added": 3,
+     "removed": 4
+    },
+    {
+     "name": "혈액종양",
+     "added": 3,
+     "removed": 4
+    },
+    {
+     "name": "신경과",
+     "added": 7,
+     "removed": 0
+    },
+    {
+     "name": "부인과",
+     "added": 0,
+     "removed": 3
+    },
+    {
+     "name": "응급의학",
+     "added": 0,
+     "removed": 3
+    },
+    {
+     "name": "류마티스",
+     "added": 1,
+     "removed": 1
+    }
+   ],
+   "notes": [
+    {
+     "title": "HTN",
+     "division": "심혈관",
+     "topics": "고혈압"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "commits": [
+    "nightly: 계층 정리·기록 병합"
+   ],
+   "divisions": [
+    {
+     "name": "심혈관",
+     "added": 43,
+     "removed": 4
+    },
+    {
+     "name": "감염",
+     "added": 5,
+     "removed": 3
+    },
+    {
+     "name": "피부과",
+     "added": 5,
+     "removed": 3
+    },
+    {
+     "name": "내분비",
+     "added": 3,
+     "removed": 1
+    }
+   ],
+   "notes": [
+    {
+     "title": "심내막염 특이케이스 및 예방적 항생제",
+     "division": "심혈관",
+     "topics": "감염 심내막염"
+    },
+    {
+     "title": "Ischemic heart disease 진단과 치료",
+     "division": "심혈관",
+     "topics": "허혈성 심질환"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "commits": [
+    "hierarchy: 로컬 잔여 회차 마무리 (소아과·신경과)",
+    "nightly: 계층 정리·기록 병합",
+    "hierarchy: 2차 API 회차 — 8개 대단원 추가 정리",
+    "fix: 병합된 노트의 front matter 가 base 섹션에 섞이던 문제",
+    "hierarchy: 전수 API 회차 — 13개 대단원 소단원 계층 정리",
+    "hierarchy: API 회차 — 10개 소단원 계층 정리",
+    "merge: 새 기록 4건을 API 로 병합 + 흉통 소단원 신설",
+    "merge: 4 note(s) into base",
+    "hierarchy: 전수 패스 결과 반영 (6개 대단원) + 줄바꿈 LF 고정",
+    "triage: polish 4 note(s)",
+    "hierarchy: 회차 2 — 당뇨병 치료를 약제별 소단원으로, 피부과 세균질환 정리",
+    "hierarchy: 번호 라벨(①…④)도 소단원으로 승격 + 회차당 3개",
+    "fix: 제목 앞 빈 줄 누락으로 '###' 가 본문에 새던 문제",
+    "hierarchy: LLM 회차 1 — 내분비 '당뇨병 치료', 피부과 '기타' 정리",
+    "base: 심방세동·심방조동·WPW 계층 정리 + 편집기 홈 버튼",
+    "typeset: ASCII 기호를 실제 기호로 (-> →, ^2 ², >= ≥)",
+    "base: 전수 계층 점검 — 평평한 불릿에서 소단원 151개 승격",
+    "merge: 3 note(s) into base",
+    "merge: 어제 기록 3건을 base 로 병합 (LLM, cmdc deepseek-v4.1-flash low)",
+    "triage: polish 1 note(s)",
+    "book: 목차·쪽번호·러닝헤드가 있는 인쇄물로 조판 + 소단원 재분류"
+   ],
+   "divisions": [
+    {
+     "name": "피부과",
+     "added": 488,
+     "removed": 324
+    },
+    {
+     "name": "내분비",
+     "added": 296,
+     "removed": 178
+    },
+    {
+     "name": "심혈관",
+     "added": 255,
+     "removed": 157
+    },
+    {
+     "name": "호흡기",
+     "added": 217,
+     "removed": 175
+    },
+    {
+     "name": "소아과",
+     "added": 225,
+     "removed": 147
+    },
+    {
+     "name": "소화기",
+     "added": 174,
+     "removed": 113
+    },
+    {
+     "name": "가정의학",
+     "added": 135,
+     "removed": 91
+    },
+    {
+     "name": "정신과",
+     "added": 123,
+     "removed": 75
+    },
+    {
+     "name": "정형외과",
+     "added": 103,
+     "removed": 57
+    },
+    {
+     "name": "감염",
+     "added": 90,
+     "removed": 67
+    },
+    {
+     "name": "혈액종양",
+     "added": 78,
+     "removed": 52
+    },
+    {
+     "name": "신경과",
+     "added": 68,
+     "removed": 45
+    },
+    {
+     "name": "신장, 비뇨기",
+     "added": 64,
+     "removed": 45
+    },
+    {
+     "name": "이비인후과",
+     "added": 74,
+     "removed": 33
+    },
+    {
+     "name": "류마티스",
+     "added": 50,
+     "removed": 16
+    },
+    {
+     "name": "부인과",
+     "added": 21,
+     "removed": 11
+    },
+    {
+     "name": "산과",
+     "added": 22,
+     "removed": 10
+    },
+    {
+     "name": "안과",
+     "added": 20,
+     "removed": 7
+    },
+    {
+     "name": "외과 총론",
+     "added": 16,
+     "removed": 10
+    },
+    {
+     "name": "응급의학",
+     "added": 14,
+     "removed": 12
+    }
+   ],
+   "notes": [
+    {
+     "title": "이상지질혈증 — 스타틴 관련 근육 증상(SAMS)",
+     "division": "",
+     "topics": ""
+    },
+    {
+     "title": "당뇨병 진단 — HbA1c 함정",
+     "division": "",
+     "topics": ""
+    },
+    {
+     "title": "실신 — 기전과 원인 감별",
+     "division": "심혈관",
+     "topics": "심혈관계 증상 - 실신(syncope)"
+    },
+    {
+     "title": "chest discomfort/pain",
+     "division": "심혈관",
+     "topics": "심혈관계 증상 - 흉통 (Chest pain, Chest discomfort)"
+    },
+    {
+     "title": "서맥부정맥",
+     "division": "심혈관",
+     "topics": "서맥성 부정맥"
+    },
+    {
+     "title": "HF",
+     "division": "심혈관",
+     "topics": "심부전"
+    },
+    {
+     "title": "가역적 심근확장",
+     "division": "심혈관",
+     "topics": "심근질환"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "commits": [
+    "design: 교재 표면을 clinical-cool 토큰으로 다시 조판 + 일일 작업 조기 종료",
+    "base: 소단원 병합(총론·기타) + 중복 소제목 제거 + 불릿 중첩 복원",
+    "feat: docx 기반 기본 교재(base) + 대단원/소단원 선택 + PDF 북마크"
+   ],
+   "divisions": [
+    {
+     "name": "피부과",
+     "added": 501,
+     "removed": 167
+    },
+    {
+     "name": "호흡기",
+     "added": 385,
+     "removed": 197
+    },
+    {
+     "name": "내분비",
+     "added": 289,
+     "removed": 69
+    },
+    {
+     "name": "심혈관",
+     "added": 300,
+     "removed": 28
+    },
+    {
+     "name": "가정의학",
+     "added": 283,
+     "removed": 39
+    },
+    {
+     "name": "정신과",
+     "added": 223,
+     "removed": 42
+    },
+    {
+     "name": "소아과",
+     "added": 242,
+     "removed": 17
+    },
+    {
+     "name": "소화기",
+     "added": 228,
+     "removed": 22
+    },
+    {
+     "name": "감염",
+     "added": 204,
+     "removed": 40
+    },
+    {
+     "name": "신장, 비뇨기",
+     "added": 154,
+     "removed": 12
+    },
+    {
+     "name": "혈액종양",
+     "added": 124,
+     "removed": 30
+    },
+    {
+     "name": "정형외과",
+     "added": 132,
+     "removed": 2
+    },
+    {
+     "name": "신경과",
+     "added": 129,
+     "removed": 2
+    },
+    {
+     "name": "응급의학",
+     "added": 81,
+     "removed": 7
+    },
+    {
+     "name": "안과",
+     "added": 73,
+     "removed": 8
+    },
+    {
+     "name": "부인과",
+     "added": 70,
+     "removed": 7
+    },
+    {
+     "name": "산과",
+     "added": 58,
+     "removed": 4
+    },
+    {
+     "name": "이비인후과",
+     "added": 61,
+     "removed": 1
+    },
+    {
+     "name": "류마티스",
+     "added": 54,
+     "removed": 3
+    },
+    {
+     "name": "외과 총론",
+     "added": 36,
+     "removed": 6
+    }
+   ],
+   "notes": []
+  }
+ ]
+}

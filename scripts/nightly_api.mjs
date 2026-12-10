@@ -86,6 +86,10 @@ async function main() {
     log(`${script}: ${result.out.split("\n").slice(-1).join("")}`);
   }
 
+  // ③.5 기본 교재 업데이트 기록 — 오늘 병합분까지 base/CHANGELOG.json 에 남긴다
+  const changelog = node("scripts/build_changelog.mjs");
+  log(changelog.out.split("\n").slice(-1).join(""));
+
   // ④ 빌드 검증
   const build = node("scripts/build.mjs", ["--no-pdf"]);
   if (!build.ok) {

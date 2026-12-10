@@ -287,7 +287,7 @@ function markdownToHtml(note) {
     });
 }
 
-function buildPage({ title, body, css, nav = "", page = "" }) {
+function buildPage({ title, body, css, nav = "", page = "", highlight = true }) {
   return `<!doctype html>
 <html lang="ko">
 <head>
@@ -298,11 +298,11 @@ function buildPage({ title, body, css, nav = "", page = "" }) {
 ${css}
 </style>
 </head>
-<body>
+<body${page ? ` data-page="${escapeHtml(page)}"` : ""}>
 <main class="sheet">
 ${nav}${body}
 </main>
-${page ? highlightScript(page) : ""}
+${page && highlight ? highlightScript(page) : ""}
 </body>
 </html>
 `;
@@ -653,7 +653,7 @@ ${tocRows}
   });
 }
 
-function buildIndex(tree, base, css) {
+function buildIndex(tree, base, css, changelog) {
   // 기출 문항 수(폰 뷰어와 같은 데이터)
   let examCount = 0;
   try {
@@ -681,13 +681,21 @@ function buildIndex(tree, base, css) {
         .slice(0, 110),
     );
 
+  const itemTotal = base.reduce((sum, entry) => sum + entry.headings.length, 0);
+  const maxHeadings = Math.max(1, ...base.map((entry) => entry.headings.length));
+
   const baseRows = base
-    .map(
-      (entry) => `<li>
-      <a class="title" href="base/${encodeURIComponent(entry.slug)}.html">${escapeHtml(entry.division)}</a>
-      <span class="links"><span>${entry.headings.length}개 항목</span><a href="base/${encodeURIComponent(entry.slug)}.html">HTML</a></span>
-    </li>`,
-    )
+    .map((entry, index) => {
+      const share = Math.round((entry.headings.length / maxHeadings) * 100);
+      return `<li class="division-card">
+      <a href="base/${encodeURIComponent(entry.slug)}.html">
+        <span class="division-index" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span>
+        <span class="division-name">${escapeHtml(entry.division)}</span>
+        <span class="division-count">${entry.headings.length}<span class="unit">항목</span></span>
+        <span class="division-bar" aria-hidden="true"><span style="width:${share}%"></span></span>
+      </a>
+    </li>`;
+    })
     .join("\n");
 
   const extraRows = live
@@ -710,22 +718,136 @@ function buildIndex(tree, base, css) {
     })
     .join("\n");
 
+  const days = (changelog && Array.isArray(changelog.days) ? changelog.days : []).filter((day) => day.divisions?.length || day.notes?.length);
+  const lastUpdate = days.length ? days[0].date : "";
+  const weekdays = ["일", "월", "화", "수", "목", "금", "토"];
+  const dateLabel = (date) => {
+    const [y, m, d] = String(date).split("-").map(Number);
+    if (!y || !m || !d) return escapeHtml(date);
+    const weekday = weekdays[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
+    return `${y}.${String(m).padStart(2, "0")}.${String(d).padStart(2, "0")} <span class="log-weekday">${weekday}</span>`;
+  };
+
+  const logRows = days
+    .map((day, index) => {
+      const nightly = (day.commits || []).some((commit) => /nightly|새벽/i.test(commit));
+      const divisions = (day.divisions || [])
+        .map(
+          (division) => `<li class="log-change">
+          <span class="log-div">${escapeHtml(division.name)}</span>
+          ${division.added ? `<span class="log-delta add">+${division.added}</span>` : ""}
+          ${division.removed ? `<span class="log-delta del">−${division.removed}</span>` : ""}
+        </li>`,
+        )
+        .join("");
+      const notes = (day.notes || [])
+        .map(
+          (note) => `<li class="log-note">${note.division ? `<span class="log-note-div">${escapeHtml(note.division)}</span>` : ""}<span class="log-note-title">${escapeHtml(note.title)}</span></li>`,
+        )
+        .join("");
+      const commits = (day.commits || [])
+        .filter((commit) => !/^nightly/i.test(commit))
+        .map((commit) => `<li>${escapeHtml(commit)}</li>`)
+        .join("");
+      return `<li class="log-day${index >= 6 ? " is-extra" : ""}">
+      <div class="log-date">${dateLabel(day.date)}</div>
+      <div class="log-body">
+        <div class="log-tags">
+          ${nightly ? `<span class="log-tag auto">새벽 자동 병합</span>` : ""}
+          ${commits ? `<span class="log-tag manual">직접 수정</span>` : ""}
+        </div>
+        ${divisions ? `<ul class="log-changes">${divisions}</ul>` : ""}
+        ${notes ? `<ul class="log-notes">${notes}</ul>` : ""}
+        ${commits ? `<ul class="log-commits">${commits}</ul>` : ""}
+      </div>
+    </li>`;
+    })
+    .join("\n");
+
+  const recentRows = days
+    .slice(0, 3)
+    .map((day) => {
+      const nightly = (day.commits || []).some((commit) => /nightly|새벽/i.test(commit));
+      const divisions = (day.divisions || [])
+        .slice(0, 6)
+        .map(
+          (division) => `<span class="log-change"><span class="log-div">${escapeHtml(division.name)}</span>${division.added ? `<span class="log-delta add">+${division.added}</span>` : ""}${division.removed ? `<span class="log-delta del">−${division.removed}</span>` : ""}</span>`,
+        )
+        .join("");
+      const noteTitles = (day.notes || [])
+        .slice(0, 2)
+        .map((note) => `<span class="recent-note">${escapeHtml(note.title)}</span>`)
+        .join("");
+      return `<li class="recent-row">
+        <span class="recent-date">${dateLabel(day.date)}</span>
+        <span class="recent-body">${nightly ? `<span class="log-tag auto">새벽 자동 병합</span>` : `<span class="log-tag manual">직접 수정</span>`}${divisions}${noteTitles}</span>
+      </li>`;
+    })
+    .join("\n");
+
   const built = new Date();
   const builtLabel = `${built.getFullYear()}년 ${built.getMonth() + 1}월 ${built.getDate()}일 ${String(built.getHours()).padStart(2, "0")}:${String(built.getMinutes()).padStart(2, "0")} 빌드`;
 
-  const body = `<h1>가정의학과 기출 개념 단권화</h1>
-<p class="lede">기본 교재 ${base.length}단원 · 아직 합치지 않은 기록 ${live.length}건. 빌드는 ${builtLabel}.</p>
-<p class="lede no-print"><a href="new.html">새 기록 쓰기</a> · <a href="pdf/fm_board_all.pdf">전체 PDF 열기</a></p>
+  const body = `<header class="masthead">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true">FM</span>
+    <span class="brand-name">가정의학과 기출 개념 단권화</span>
+  </a>
+  <nav class="masthead-nav" aria-label="바로가기">
+    <a href="new.html">새 기록</a>
+    <a href="pdf/fm_board_all.pdf">PDF</a>
+    <a href="mobile/index.html">폰 뷰어</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>전문의시험 · 인트레이닝 대비</p>
+    <h1>매일 새벽,<br><em>한 권으로 합쳐지는</em><br>가정의학 기출</h1>
+    <p class="hero-lede">기출에서 뽑은 개념을 단원별 기본 교재에 붙이고, 아직 합치지 않은 기록은 따로 모읍니다. 새 기록은 다음 새벽에 교재로 들어갑니다.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="new.html">새 기록 쓰기</a>
+      <a class="btn" href="pdf/fm_board_all.pdf">전체 PDF 열기</a>
+    </div>
+  </div>
+  <aside class="hero-card" aria-label="교재 현황">
+    <div class="hero-card-head">
+      <span>현재 교재</span>
+      <span class="pulse"><span class="pulse-dot" aria-hidden="true"></span>새벽 자동 병합</span>
+    </div>
+    <dl class="stats">
+      <div class="stat"><dt>기본 교재</dt><dd>${base.length}<span class="stat-unit">단원</span></dd></div>
+      <div class="stat"><dt>정리 항목</dt><dd>${itemTotal.toLocaleString("en-US")}</dd></div>
+      <div class="stat"><dt>기출 문항</dt><dd>${examCount.toLocaleString("en-US")}</dd></div>
+      <div class="stat"><dt>미병합 기록</dt><dd>${live.length}</dd></div>
+    </dl>
+    <p class="hero-card-foot">${lastUpdate ? `기본 교재 마지막 갱신 ${lastUpdate.replace(/-/g, ".")} · ${builtLabel}` : `${builtLabel}`}</p>
+  </aside>
+</section>
+
+${
+  days.length
+    ? `<section class="recent-updates" aria-labelledby="recent-title">
+  <div class="recent-head">
+    <h2 id="recent-title">최근 업데이트</h2>
+    <a href="#log" class="recent-more">업데이트 로그 전체 보기 →</a>
+  </div>
+  <ol class="recent-list">
+${recentRows}
+  </ol>
+</section>`
+    : ""
+}
 
 <div class="tabs" role="tablist" aria-label="보기 선택">
   <button class="tab" role="tab" id="tab-base" aria-controls="panel-base" aria-selected="true">기본 교재<span class="tab-count">${base.length}</span></button>
   <button class="tab" role="tab" id="tab-exam" aria-controls="panel-exam" aria-selected="false">기출 문제<span class="tab-count">${examCount}</span></button>
   <button class="tab" role="tab" id="tab-extra" aria-controls="panel-extra" aria-selected="false">추가 내용<span class="tab-count">${live.length}</span></button>
+  <button class="tab" role="tab" id="tab-log" aria-controls="panel-log" aria-selected="false">업데이트 로그<span class="tab-count">${days.length}</span></button>
 </div>
 
 <section class="tab-panel" id="panel-exam" role="tabpanel" aria-labelledby="tab-exam" tabindex="0" hidden>
   <p class="panel-lede">전문의시험·인트레이닝 ${examCount}문항. 문제를 고르면 정답과 해설이 열리고, 그림은 원문에서 잘라 붙였습니다.</p>
-  <p class="panel-lede no-print"><a href="mobile/index.html">폰 전용 뷰어 열기 →</a></p>
   <div class="exam-toolbar">
     <div class="exam-modes" id="examModes">
       <button class="chip on" data-mode="all">전체</button>
@@ -755,10 +877,18 @@ function buildIndex(tree, base, css) {
 </section>
 
 <section class="tab-panel" id="panel-base" role="tabpanel" aria-labelledby="tab-base" tabindex="0">
-  <p class="panel-lede">단원별 기본 정리. 밤사이 새 기록이 여기에 합쳐진다.</p>
-  <ul class="doc-list">
+  <div class="panel-head">
+    <p class="panel-lede">단원별 기본 정리. 밤사이 새 기록이 여기에 합쳐지고, 바뀐 내역은 업데이트 로그에 남습니다.</p>
+    ${
+      base.length > 8
+        ? `<label class="filter"><span class="filter-label">단원 찾기</span><input id="divFilter" type="search" placeholder="예: 소화기, 심혈관" autocomplete="off"></label>`
+        : ""
+    }
+  </div>
+  <ul class="division-grid">
 ${baseRows}
   </ul>
+  <p class="filter-empty" id="divFilterEmpty" hidden>해당하는 단원이 없습니다.</p>
 </section>
 
 <section class="tab-panel" id="panel-extra" role="tabpanel" aria-labelledby="tab-extra" tabindex="0" hidden>
@@ -772,10 +902,23 @@ ${extraRows}
 }
 </section>
 
+<section class="tab-panel" id="panel-log" role="tabpanel" aria-labelledby="tab-log" tabindex="0" hidden>
+  <p class="panel-lede">기본 교재가 언제 어떻게 바뀌었는지 남기는 기록. git 이력에서 소급해 채웠고, 이후로는 새벽 병합이 끝날 때마다 자동으로 갱신된다. <span class="log-legend"><span class="log-delta add">+</span> 추가 줄 <span class="log-delta del">−</span> 정리한 줄</span></p>
+  ${
+    days.length
+      ? `<ol class="timeline">
+${logRows}
+  </ol>
+  ${days.length > 6 ? `<button class="btn btn-quiet" id="logMore" type="button">이전 기록 더 보기 (${days.length - 6}일)</button>` : ""}`
+      : `<p class="empty">아직 기록이 없습니다. 새벽 병합이 끝나면 여기에 쌓입니다.</p>`
+  }
+</section>
+
 <script>
 (function () {
   const tabs = [...document.querySelectorAll(".tab")];
   const panels = tabs.map((tab) => document.getElementById(tab.getAttribute("aria-controls")));
+  const names = tabs.map((tab) => tab.getAttribute("aria-controls").replace("panel-", ""));
   function select(index, focus) {
     tabs.forEach((tab, i) => {
       const on = i === index;
@@ -783,8 +926,7 @@ ${extraRows}
       tab.tabIndex = on ? 0 : -1;
       panels[i].hidden = !on;
     });
-    const hash = ["base", "exam", "extra"][index] || "base";
-    history.replaceState(null, "", "#" + hash);
+    history.replaceState(null, "", "#" + names[index]);
     if (focus) tabs[index].focus();
   }
   tabs.forEach((tab, i) => {
@@ -795,8 +937,36 @@ ${extraRows}
       select((i + (event.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length, true);
     });
   });
-  const start = location.hash === "#exam" ? 1 : location.hash === "#extra" ? 2 : 0;
+  const start = Math.max(0, names.indexOf(location.hash.slice(1)));
   select(start);
+  window.addEventListener("hashchange", () => {
+    const index = names.indexOf(location.hash.slice(1));
+    if (index >= 0) select(index);
+  });
+
+  const filter = document.getElementById("divFilter");
+  if (filter) {
+    const cards = [...document.querySelectorAll(".division-card")];
+    const empty = document.getElementById("divFilterEmpty");
+    filter.addEventListener("input", () => {
+      const query = filter.value.trim().toLowerCase();
+      let shown = 0;
+      cards.forEach((card) => {
+        const hit = !query || card.textContent.toLowerCase().includes(query);
+        card.hidden = !hit;
+        if (hit) shown += 1;
+      });
+      if (empty) empty.hidden = shown > 0;
+    });
+  }
+
+  const more = document.getElementById("logMore");
+  if (more) {
+    more.addEventListener("click", () => {
+      document.querySelectorAll(".log-day.is-extra").forEach((day) => day.classList.remove("is-extra"));
+      more.remove();
+    });
+  }
 })();
 </script>`;
 
@@ -807,6 +977,7 @@ ${extraRows}
     body: body + `<script>${memoScript}</script><script>${examScript}</script>`,
     css,
     page: "index",
+    highlight: false,
   });
 }
 
@@ -816,6 +987,13 @@ function build() {
   const taxonomy = loadTaxonomy();
   const notes = loadNotes();
   const base = loadBase();
+  const changelogPath = path.join(BASE, "CHANGELOG.json");
+  let changelog = null;
+  try {
+    if (fs.existsSync(changelogPath)) changelog = JSON.parse(fs.readFileSync(changelogPath, "utf8"));
+  } catch {
+    changelog = null;
+  }
 
   // dist/mobile 은 build_mobile.mjs 가 만든다 — 여기서 지우면 사라지므로 보존한다
   const mobileBackup = path.join(ROOT, ".mobile-backup");
@@ -900,7 +1078,7 @@ ${note.html}
     fs.writeFileSync(path.join(DIST, "new.html"), editor, "utf8");
   }
 
-  fs.writeFileSync(path.join(DIST, "index.html"), buildIndex(tree, base, css), "utf8");
+  fs.writeFileSync(path.join(DIST, "index.html"), buildIndex(tree, base, css, changelog), "utf8");
 
   if (chrome && (notes.length || base.length)) {
     const bookPath = path.join(HTML_DIR, "_book.html");
