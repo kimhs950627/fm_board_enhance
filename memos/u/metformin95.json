@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:01:55.650Z",
+ "updated": "2026-12-10T01:44:18.746Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -180,6 +180,10 @@
   "2022-exam-h9c8ce287": {
    "text": "\n\n\n두 약물 중에서는 risperidone이 선호되며, 약물치료는 비약물적 중재와 유발 요인 교정 후에도 호전이 없거나 본인·타인에게 위해 위험이 클 때 최소 용량·최단 기간으로만 사용하는 것이 원칙이다. 유럽신경학회(EAN) 가이드라인은 약물치료가 필요할 때 haloperidol보다 비정형 항정신병약을 약하게 권고하며, 그중 risperidone을 1차 선택으로 고려할 수 있다고 한다.[1]\n\n1단계: 원인 평가와 비약물적 중재\n\n- 공격성은 통증, 변비·요저류, 감염(요로감염, 폐렴), 탈수, 수면 부족, 환경 변화 같은 신체 요인이나 약물 부작용(항콜린제, 벤조디아제핀, 오피오이드 등)으로 생길 수 있다. 섬망 가능성도 평가해야 한다.[1]\n\n- 현재 복용 약물 중 유발 가능한 약을 점검한다. 콜린에스테라제 억제제나 memantine 조정이 필요한지도 검토한다.\n\n- 환경 조정, 규칙적인 일과, 유발 상황 파악, 보호자 교육 같은 비약물적 중재를 먼저 시행한다. 항정신병약은 이런 조치가 효과가 없거나 심각한 자해·타해 위험이 있을 때 사용한다.[1]\n\n2단계: 약물을 쓴다면 risperidone 우선\n\n- Risperidone 같은 비비정형 항정신병약은 위약보다 행동 증상을 줄이지만 haloperidol은 그렇지 못했다. 대규모 관찰연구에서는 haloperidol이 비정형 약보다 사망률, 폐렴, 심혈관질환 위험이 높았다.[1]\n\n- Cochrane 리뷰에서도 haloperidol의 초조 감소 효과는 불확실하고 기껏해야 중등도이며, risperidone은 초조를 약간 줄이는 정도로 평가됐다.[2]\n\n- Haloperidol은 추체외로증상(EPS) 위험도 더 크므로, 급성 응급 진정 같은 제한적 상황이 아니면 지속 사용은 피한다.\n\n- 치매 환자 대상 용량은 소량으로 시작해 천천히 늘린다. 흔히 0.25~0.5 mg/일로 시작하며, 일반적으로 1 mg/일 이하가 권장된다. 위 검색 결과의 허가 용량은 정신분열병 등 다른 적응증 기준이다.[3]\n\n안전성: 반드시 보호자와 공유\n\n- 치매 관련 정신병이 있는 고령자에서 모든 항정신병약은 사망 위험 증가에 대한 boxed warning이 있다. 위약 대비 사망 위험이 1.6~1.7배이고, 10주 시험에서 사망률은 약 4.5% 대 2.6%였다. 사망 원인은 주로 심혈관(심부전, 돌연사)이나 감염(폐렴)이었다.[4]\n\n- Risperidone은 치매 관련 정신병에 허가된 약이 아니며, 뇌혈관 이상반응(뇌졸중, TIA)이 위약보다 유의하게 많았다.[3]\n\n- 2026년 개별 환자 자료 메타분석에서 risperidone은 뇌혈관 사건 위험을 4배 이상, 주요 심혈관 사건 위험을 2배 높였다. 추체외로증상과 상기도 감염은 주로 4주 이후 나타났고, 파킨슨증과 인지 저하도 악화시켰다. 저자들은 치료 기간을 4주 이하로 제한할 것을 권고한다.[5]\n\n\n\n모니터링과 중단\n\n- 투약 전에 심혈관·뇌혈관 위험, 기립저혈압, 파킨슨증 여부(특히 루이소체 치매는 항정신병약에 극도로 민감할 수 있음), QT 간격을 확인한다.\n\n- 약 4주 이내에 효과를 재평가하고, 호전되면 점진적 감량·중단을 시도한다. 장기 처방 시에도 사망 위험은 계속 높다.[1]\n\n- 위해 위험이 있거나 증상이 심각하다면 위 절차와 별개로 신속히 평가해야 한다.\n\n\nWould you like to explore risperidone의 치매 환자 시작 용량, 증량 속도, 감량·중단 시점?\n\nReferences\n\nA European Academy of Neurology guideline on medical management issues in dementia. Frederiksen KS, Cooper C, Frisoni GB, et al. European Journal of Neurology. 2020;27(10):1805-1820. doi:10.1111/ene.14412.\n\nAntipsychotics for agitation and psychosis in people with Alzheimer's disease and vascular dementia. Viktoria Mühlbauer, Ralph Möhler, Martin N Dichter, et al. Cochrane Database of Systematic Reviews. 2021. doi:10.1002/14651858.cd013304.pub2.\n\nRisperidone. Food and Drug Administration. Updated date: 2025-02-13.\n\nRisperidone. Food and Drug Administration. Updated date: 2026-11-03.\n\nMultiple Adverse Outcomes Associated with Risperidone in People with Dementia: An Individual Participant Data Meta-Analysis. Le HT, Lau ECY, Lu CY, et al. CNS Drugs. 2026;40(5):697-708. doi:10.1007/s40263-026-01282-z.\n\n",
    "updated": "2026-12-09T15:01:53.009Z"
+  },
+  "2022-exam-hf87f297b": {
+   "text": "강玄1.",
+   "updated": "2026-12-10T01:44:16.346Z"
   }
  },
  "cases": {
