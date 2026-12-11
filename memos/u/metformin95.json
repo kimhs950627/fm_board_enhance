@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:26:22.280Z",
+ "updated": "2026-12-11T16:29:35.470Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -260,6 +260,10 @@
   "2020-training-33": {
    "text": "\n- \"수술할 만큼 중증인가, 그러나 너무 심해서 위험하지는 않은가\" → 이걸 가르는 검사가 FEV1 예측치임.\n- NETT 기준: **FEV1 ≤45% 예측치**여야 적응(너무 경하면 수술 이득 없음), **FEV1 ≤20% + 균질 폐기종 또는 DLCO ≤20%**면 고위험군으로 제외.\n- 참고로 이 환자는 금연 6개월로 NETT 금연 요건 경계선이지만, 문항이 묻는 건 그게 아님.\n- X-선에서 **우상엽 국한(상엽 우세·이질성)** 이 이미 확인됨 → 수술에 유리한 형태 조건은 충족된 상태. 즉 \"어디를 자를지\"는 이미 정해져 관류스캔의 몫이 아님.\n**나머지가 아닌 이유**\n- 폐관류스캔 — 표적 부위·이질성 확인용(\"어디를\"), 적응 결정 1차 검사 아님.\n- PaO2 ≥45 / PaCO2 ≤60 — 안전성 배제 cutoff.\n- FVC — LVRS 선정 기준 아님(과팽창은 TLC·RV).\n\n이번엔 OE와 pplx 둘 다 5번으로 일치함. 결정지원이며 최종 판단은 담당 임상의 몫임.",
    "updated": "2026-12-11T16:23:24.148Z"
+  },
+  "2021-exam-76": {
+   "text": "\n\n\n정답은 5번, indacaterol + tiotropium(LABA+LAMA)입니다. 이 환자는 COPD로 추정되며, 중등도 이상 증상(경사로·빠른 걸음에서 호흡곤란, mMRC 약 2)과 1년 전 입원(중증 악화)이 있습니다. 이에 따라 GOLD 그룹 E에 해당하고, 그룹 E의 초기 치료로는 LABA+LAMA가 권고됩니다.[1][2]\n\n근거\n\n- GOLD는 지난 1년간 중등도 이상 악화가 1회 이상 있으면 증상 정도와 관계없이 그룹 E로 분류합니다. 이 그룹의 초기 치료는 LABA+LAMA입니다.[3]\n\n- 그룹 E에서 LABA+LAMA는 단일 기관지확장제보다 악화 감소 효과가 가장 높은 순위였습니다(Cochrane 네트워크 메타분석).[1]\n\n- 혈중 호산구가 300 cells/µL 이상이면 LABA+LAMA+ICS를 고려합니다.[1]\n\n- 천식이 동반되면 ICS가 필수입니다.[1]\n\n오답 근거\n\n- salbutamol(1), ipratropium(2): 단시간 작용 기관지확장제는 증상 완화용 rescue 약제입니다. 유지요법으로는 부적절합니다.[1]\n\n- indacaterol(3) 단독: INVIGORATE 연구에서 악화 위험이 높은 환자의 악화 감소 효과가 tiotropium보다 낮았습니다(연간 악화 0.90 vs 0.73).[2]\n\n- tiotropium(4) 단독: LABA 단독보다는 우수하지만, 그룹 E의 초기 치료로는 이중 기관지확장제가 권고됩니다.[2]\n\n참고: 2021년 시험 당시의 GOLD 2021 분류에서도 입원 악화 병력이 있으면 그룹 D로, LABA+LAMA가 우선 권고되는 치료였습니다. 따라서 정답은 같습니다. 진단 확정에는 기관지확장제 투여 후 FEV1/FVC < 0.7인 폐활량검사가 필요합니다.\n\n\nLABA+LAMA 치료 중에도 악화가 지속될 때 ICS 추가 기준(호산구 수치)을 알아보시겠습니까?\n\n\n\n\nReferences\n\nGlobal Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease (2027 Report). Global Initiative for Chronic Obstructive Lung Disease. Global Initiative for Chronic Obstructive Lung Disease.\n\nInhaled Pharmacotherapy for Stable COPD. Nowalk NC, Davis AM, Wolfe KS. JAMA. 2025;334(4):356-357. doi:10.1001/jama.2025.7651.\n\nKey recommendations for primary care from the 2026 GOLD update. Alvar Agustí, Marc Vila, Antoni Sisó-Almirall, et al. npj Primary Care Respiratory Medicine. 2026.\n\n",
+   "updated": "2026-12-11T16:29:33.273Z"
   }
  },
  "cases": {
