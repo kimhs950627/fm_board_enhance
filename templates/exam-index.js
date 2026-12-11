@@ -47,7 +47,8 @@
   function itemHtml(it) {
     var badge = esc(it.div) + (it.sub ? " · " + esc(it.sub) : (it.topic && it.topic !== "기타" ? " · " + esc(it.topic) : ""));
     var imgs = (it.images || []).map(function (src) {
-      return '<img src="' + esc(src.replace(/^assets\//, "")) + '" alt="문제 그림" loading="lazy">';
+      // 목록 페이지는 dist/ 루트에 있으므로 그림은 mobile/ 아래를 가리킨다.
+      return '<img src="' + esc("mobile/" + String(src).replace(/^\/?assets\//, "assets/")) + '" alt="문제 그림" loading="lazy">';
     }).join("");
     var hasAns = !!String(it.answer || "").trim();
     var expl = it.explanation || "";
@@ -70,6 +71,7 @@
           esc(expl).replace(/\n/g, "<br>") + "</p></div>"
         : '<p class="exam-noexpl">해설 없음</p>') +
       "</div></details>" +
+      '<p class="memo-preview" data-preview="' + esc(it.id) + '" hidden></p>' +
       '<div class="memowrap"><button class="casebtn" data-case="' + esc(it.id) + '">☆ 리뷰 케이스</button>' +
       '<button class="memobtn" data-memo="' + esc(it.id) + '">✎ 메모</button>' +
       '<div class="memobody" id="imemo-' + esc(it.id) + '" hidden>' +
@@ -212,6 +214,45 @@
 
   var viewUser = null, viewCaseIds = [];
 
+  /* 메모 미리보기 — 접힌 카드에서도 메모가 보이게 한다 (모바일과 동일). */
+  function syncMemoPreview(id) {
+    var text = window.FMMemo ? (FMMemo.get(id) || "") : "";
+    Array.prototype.forEach.call(document.querySelectorAll('.exam-q[data-id="' + id + '"]'), function (q) {
+      var pv = q.querySelector(".memo-preview");
+      if (!pv) return;
+      if (text) {
+        pv.textContent = "📝 " + String(text).replace(/\s+/g, " ").slice(0, 120);
+        pv.hidden = false;
+      } else {
+        pv.textContent = "";
+        pv.hidden = true;
+      }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.memobtn[data-memo="' + id + '"]'), function (b) {
+      b.classList.toggle("has-memo", !!text);
+    });
+  }
+
+  /* 지금 보고 있는 케이스 집합 — 내 리뷰 또는 다른 사용자의 리뷰. */
+  function markedSet() {
+    var set = {};
+    if (viewUser) {
+      viewCaseIds.forEach(function (id) { set[id] = 1; });
+    } else if (window.FMMemo) {
+      set = FMMemo.getCases();
+    }
+    return set;
+  }
+
+  function syncAllCaseBtns() {
+    var cc = markedSet();
+    Array.prototype.forEach.call(document.querySelectorAll(".casebtn"), function (b) {
+      var on = !!cc[b.dataset.case];
+      b.classList.toggle("on", on);
+      b.textContent = on ? "★ 리뷰 케이스" : "☆ 리뷰 케이스";
+    });
+  }
+
   function caseOnly(on) {
     if (!loaded) return;
     var ids = viewUser ? viewCaseIds : Object.keys(window.FMMemo ? FMMemo.getCases() : {});
@@ -222,6 +263,7 @@
       q.hidden = !set[q.dataset.id];
     });
     document.getElementById("examCount").textContent = on ? ids.length + "문항" : cards().length + "문항";
+    syncAllCaseBtns();
   }
 
   /* 리뷰 케이스 도구모음 */
@@ -311,7 +353,9 @@
     var ta = e.target.closest(".memoinput");
     if (!ta) return;
     var id = ta.closest(".memobody").id.replace(/^imemo-/, "");
+    ta.dataset.dirty = "1";
     if (window.FMMemo) FMMemo.set(id, ta.value);
+    syncMemoPreview(id);
     var st = ta.parentNode.querySelector(".memostatus");
     if (st) {
       st.textContent = ta.value.trim() ? "저장됨" : "지움";
@@ -390,20 +434,21 @@
             if (!box) return;
             var ta = box.querySelector(".memoinput");
             if (ta) ta.value = (mm[id] && mm[id].text) || "";
-            var mb = document.querySelector('.memobtn[data-memo="' + id + '"]');
-            if (mb && mm[id] && mm[id].text) mb.classList.add("has-memo");
+            syncMemoPreview(id);
           });
-          Object.keys(FMMemo.getCases()).forEach(function (id) {
-            var b = document.querySelector('.casebtn[data-case="' + id + '"]');
-            if (b) { b.classList.add("on"); b.textContent = "★ 리뷰 케이스"; }
-          });
+          syncAllCaseBtns();
           FMMemo.onChange(function () {
-            var cc = FMMemo.getCases();
-            Array.prototype.forEach.call(document.querySelectorAll(".casebtn"), function (b) {
-              var on = !!cc[b.dataset.case];
-              b.classList.toggle("on", on);
-              b.textContent = on ? "★ 리뷰 케이스" : "☆ 리뷰 케이스";
+            // 다른 기기에서 들어온 메모·케이스도 즉시 반영한다.
+            var again = FMMemo.all();
+            Object.keys(again).forEach(function (id) {
+              syncMemoPreview(id);
+              var box = document.getElementById("imemo-" + id);
+              if (!box) return;
+              var ta = box.querySelector(".memoinput");
+              // 입력 중인 값을 덮지 않는다.
+              if (ta && !ta.dataset.dirty) ta.value = (again[id] && again[id].text) || "";
             });
+            syncAllCaseBtns();
           });
           var uidEl = document.getElementById("memoUid");
           if (uidEl) uidEl.textContent = FMMemo.uid();
