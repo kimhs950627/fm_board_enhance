@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:58:00.728Z",
+ "updated": "2026-12-11T16:58:10.296Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -266,8 +266,8 @@
    "updated": "2026-12-11T16:29:33.273Z"
   },
   "2021-exam-77": {
-   "text": "GINA에 따르면, 주간 증상 2회이상/\n\n\n정답은 5번, ICS 감량 + LABA 지속입니다. 주 1회 정도의 주간 증상은 GINA의 증상 조절 기준(주간 증상 주 2회 이하)에 해당합니다. 야간 증상과 악화가 없으므로 이 환자는 잘 조절된 상태로 볼 수 있습니다. 조절이 2~3개월 이상 유지되고 폐기능이 안정되면 단계 하향을 고려합니다.[1]\n\n근거\n\n- ICS 용량 감량: ICS를 3개월 간격으로 25~50%씩 줄이는 방법은 대부분의 환자에서 가능하고 안전합니다(Evidence A). 중등도 이상 용량 ICS-LABA를 쓰는 환자는 LABA를 유지한 채 ICS 성분을 50% 줄이는 방법이 권고됩니다.[1]\n\n- LABA 중단은 피함: LABA를 중단하면 악화될 수 있다고 경고합니다(Evidence A). 중간 용량 ICS-LABA 환자를 대상으로 한 연구에서 LABA 중단은 폐기능 저하와 입원 증가를 동반했습니다.[1]\n\n- ICS 중단은 피함: ICS를 완전히 끊으면 악화 위험이 유의하게 증가합니다(Evidence A). 따라서 1번(ICS 지속, LABA 중단), 3번, 4번은 오답입니다. 2번(ICS 지속, LABA 감량)은 LABA를 줄이는 방식이 표준 단계 하향 전략이 아니므로 오답입니다.[1]\n\n임상 시 주의점\n\n- 단계 하향은 치료적 시도로 간주합니다. 호흡기 감염이 없는 시기를 고르고, 증상과 PEF를 모니터링하며, 필요할 때 이전 용량으로 돌아갈 수 있게 준비합니다.[1]\n\n- 저용량 ICS-LABA 환자를 대상으로 한 무작위 시험에서는 LABA 중단군과 1일 1회 감량군 모두 유지군 대비 비열등성이 입증되지 않았습니다. 치료 실패율은 약 9%였습니다. 따라서 단계 하향 후에는 면밀한 추적이 필요합니다.[2]\n\n- 이 문제처럼 현재 용량이 명시되지 않은 경우, 시험의 의도는 ICS를 줄이고 LABA는 유지하는 것으로 풀이됩니다.\n\n\n저용량 ICS-LABA까지 단계 하향한 뒤 추가로 줄이는 방법(1일 1회 투여, 필요시 ICS-포르모테롤 전환)을 알아보시겠습니까?\n\nReferences\n\nGINA 2026 Strategy Report. Global Initiative for Asthma. 2026.\n\nPragmatic Randomized Controlled Trial for Stepping Down Asthma Controller Treatment in Patients Controlled With Low-Dose Inhaled Corticosteroid and Long-Acting Β-Agonist: Step-Down of Intervention and Grade in Moderate Asthma Study. Kim SH, Lee T, Jang AS, et al. The Journal of Allergy and Clinical Immunology. In Practice. 2021;9(10):3638-3646.e3. doi:10.1016/j.jaip.2021.04.042.\n\n",
-   "updated": "2026-12-11T16:57:58.720Z"
+   "text": "GINA에 따르면, 주간 증상 2회이상/활동제한 1회이상/야\n\n\n정답은 5번, ICS 감량 + LABA 지속입니다. 주 1회 정도의 주간 증상은 GINA의 증상 조절 기준(주간 증상 주 2회 이하)에 해당합니다. 야간 증상과 악화가 없으므로 이 환자는 잘 조절된 상태로 볼 수 있습니다. 조절이 2~3개월 이상 유지되고 폐기능이 안정되면 단계 하향을 고려합니다.[1]\n\n근거\n\n- ICS 용량 감량: ICS를 3개월 간격으로 25~50%씩 줄이는 방법은 대부분의 환자에서 가능하고 안전합니다(Evidence A). 중등도 이상 용량 ICS-LABA를 쓰는 환자는 LABA를 유지한 채 ICS 성분을 50% 줄이는 방법이 권고됩니다.[1]\n\n- LABA 중단은 피함: LABA를 중단하면 악화될 수 있다고 경고합니다(Evidence A). 중간 용량 ICS-LABA 환자를 대상으로 한 연구에서 LABA 중단은 폐기능 저하와 입원 증가를 동반했습니다.[1]\n\n- ICS 중단은 피함: ICS를 완전히 끊으면 악화 위험이 유의하게 증가합니다(Evidence A). 따라서 1번(ICS 지속, LABA 중단), 3번, 4번은 오답입니다. 2번(ICS 지속, LABA 감량)은 LABA를 줄이는 방식이 표준 단계 하향 전략이 아니므로 오답입니다.[1]\n\n임상 시 주의점\n\n- 단계 하향은 치료적 시도로 간주합니다. 호흡기 감염이 없는 시기를 고르고, 증상과 PEF를 모니터링하며, 필요할 때 이전 용량으로 돌아갈 수 있게 준비합니다.[1]\n\n- 저용량 ICS-LABA 환자를 대상으로 한 무작위 시험에서는 LABA 중단군과 1일 1회 감량군 모두 유지군 대비 비열등성이 입증되지 않았습니다. 치료 실패율은 약 9%였습니다. 따라서 단계 하향 후에는 면밀한 추적이 필요합니다.[2]\n\n- 이 문제처럼 현재 용량이 명시되지 않은 경우, 시험의 의도는 ICS를 줄이고 LABA는 유지하는 것으로 풀이됩니다.\n\n\n저용량 ICS-LABA까지 단계 하향한 뒤 추가로 줄이는 방법(1일 1회 투여, 필요시 ICS-포르모테롤 전환)을 알아보시겠습니까?\n\nReferences\n\nGINA 2026 Strategy Report. Global Initiative for Asthma. 2026.\n\nPragmatic Randomized Controlled Trial for Stepping Down Asthma Controller Treatment in Patients Controlled With Low-Dose Inhaled Corticosteroid and Long-Acting Β-Agonist: Step-Down of Intervention and Grade in Moderate Asthma Study. Kim SH, Lee T, Jang AS, et al. The Journal of Allergy and Clinical Immunology. In Practice. 2021;9(10):3638-3646.e3. doi:10.1016/j.jaip.2021.04.042.\n\n",
+   "updated": "2026-12-11T16:58:10.251Z"
   }
  },
  "cases": {
