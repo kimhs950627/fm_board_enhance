@@ -2,6 +2,41 @@
  "note": "기본 교재 업데이트 기록 — git 이력에서 자동 생성. 야간 병합 뒤 갱신된다.",
  "days": [
   {
+   "date": "2026-12-11",
+   "commits": [
+    "feat(home): 홈페이지 재설계 + 기본 교재 업데이트 로그"
+   ],
+   "divisions": [
+    {
+     "name": "신경과",
+     "added": 49,
+     "removed": 0
+    },
+    {
+     "name": "소화기",
+     "added": 12,
+     "removed": 0
+    },
+    {
+     "name": "정신과",
+     "added": 3,
+     "removed": 2
+    }
+   ],
+   "notes": [
+    {
+     "title": "LC 및 그 합병증 (1)",
+     "division": "소화기",
+     "topics": "간경변증 및 합병증"
+    },
+    {
+     "title": "어지럼증 공략",
+     "division": "신경과",
+     "topics": "어지럼증"
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "commits": [
     "nightly: 계층 정리·기록 병합"

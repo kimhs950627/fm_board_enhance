@@ -2,6 +2,7 @@
 id: 20261211-030306-q2vg
 title: 어지럼증 공략
 created: 2026-12-11T03:03:06
+merged: true
 division: 신경과
 topics: 어지럼증
 ---

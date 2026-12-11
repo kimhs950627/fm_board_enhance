@@ -2,6 +2,7 @@
 id: 20261211-115551-qrbi
 title: LC 및 그 합병증 (1)
 created: 2026-12-11T11:55:51
+merged: true
 division: 소화기
 topics: 간경변증 및 합병증
 ---
