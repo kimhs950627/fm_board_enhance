@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:22:12.470Z",
+ "updated": "2026-12-11T16:22:50.347Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -258,8 +258,8 @@
    "updated": "2026-12-10T18:04:59.683Z"
   },
   "2020-training-33": {
-   "text": "\n\n\n정답: 1. 폐관류스캔\n\n이 환자는 GOLD 3~4기에 해당하는 중증 폐기종으로 보입니다. 금연했고 반복 악화로 입원했으며, 일상생활에 지장을 줄 정도로 숨이 찹니다. 흉부 X-선에서는 우상엽에 국한된 폐기종이 있습니다. 이런 환자에서 폐용적감소술(LVRS)은 상엽 우세 폐기종이면서 운동능력이 낮을 때 생존 이득이 있습니다. 이 환자는 상엽 국한 병변이라 이 조건에 부합할 가능성이 높습니다.[1][2][3]\n\n폐관류스캔은 폐기종이 있는 부위가 실제로 관류가 저하된 병변인지 확인합니다. 이를 통해 병변 분포가 불균일한지(이질성)와 절제할 표적 부위를 판단하고, 수술 여부를 결정합니다. 흉부 CT와 함께 쓰이며, 과거 연구에서도 CT와 관류스캔을 진단에 함께 사용했습니다. 병변이 균질한 폐기종이면 LVRS의 이득이 적고 위험이 큽니다.[4][1][3]\n\n다른 보기들은 수술 여부를 가르는 결정적 검사로 보기 어렵습니다.\n\n- PaO2, PaCO2: 수술 전 평가에서 확인하는 항목이지만 기준 이상이면 선별에서 제외하는 보조 지표입니다. 예를 들어 PaCO2가 60 mmHg 이하여야 하고, PaO2는 45 mmHg 이상이어야 합니다. 폐기종 분포를 알려주지는 못합니다.[5]\n\n- FVC, FEV1 예측치: FEV1이 20~45% 범위인지 확인합니다. FEV1 20% 이하는 균질한 폐기종이거나 DLCO 20% 이하일 때 사망 위험이 높습니다. 이 환자는 병변이 상엽에 국한되어 있어 이런 위험군에는 해당하지 않습니다.[5][1][3]\n\n이 문항은 병변 분포와 표적 부위를 확인하는 영상검사를 묻는 것으로 보고 1번으로 판단했습니다. 다만 PaCO2도 선별 기준의 하나이므로 출제 의도가 다를 가능성은 남습니다.\n\n\nWould you like to explore how to choose between endobronchial valves and LVRS in a candidate like this?\n\nReferences\n\nGlobal Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease (2027 Report). Global Initiative for Chronic Obstructive Lung Disease. Global Initiative for Chronic Obstructive Lung Disease.\n\nThe National Emphysema Treatment Trial (NETT): Part I: Lessons Learned About Emphysema. Criner GJ, Cordova F, Sternberg AL, Martinez FJ. American Journal of Respiratory and Critical Care Medicine. 2011;184(7):763-70. doi:10.1164/rccm.201103-0454CI.\n\nLung Volume Reduction for Emphysema. Shah PL, Herth FJ, van Geffen WH, Deslee G, Slebos DJ. The Lancet. Respiratory Medicine. 2017;5(2):147-156. doi:10.1016/S2213-2600(16)30221-1.\n\nLung volume reduction surgery for diffuse emphysema. Joseph EM van Agteren, Kristin V Carson, Leong Ung Tiong, et al. Cochrane Database of Systematic Reviews. 2016. doi:10.1002/14651858.cd001001.pub3.\n\nSurgical lung volume reduction eligibility in an emphysema patient pool referred for endoscopic treatment. Vandervelde CM, Hartman JE, Klooster K, et al. BMC Pulmonary Medicine. 2025;25(1):479. doi:10.1186/s12890-025-03954-w.\n\n",
-   "updated": "2026-12-11T11:38:15.603Z"
+   "text": "맞음. 정정하면 **답은 5) FEV1 예측치**임. 내 앞선 답이 틀렸음.\n\n**문항 논리**\n- X-선에서 **우상엽 국한(상엽 우세·이질성)** 이 이미 확인됨 → 수술에 유리한 형태 조건은 충족된 상태. 즉 \"어디를 자를지\"는 이미 정해져 관류스캔의 몫이 아님.\n- 남은 판단은 **\"수술할 만큼 중증인가, 그러나 너무 심해서 위험하지는 않은가\"** → 이걸 가르는 검사가 FEV1 예측치임.\n- NETT 기준: **FEV1 ≤45% 예측치**여야 적응(너무 경하면 수술 이득 없음), **FEV1 ≤20% + 균질 폐기종 또는 DLCO ≤20%**면 고위험군으로 제외.\n- 참고로 이 환자는 금연 6개월로 NETT 금연 요건 경계선이지만, 문항이 묻는 건 그게 아님.\n\n**나머지가 아닌 이유**\n- 폐관류스캔 — 표적 부위·이질성 확인용(\"어디를\"), 적응 결정 1차 검사 아님.\n- PaO2 ≥45 / PaCO2 ≤60 — 안전성 배제 cutoff.\n- FVC — LVRS 선정 기준 아님(과팽창은 TLC·RV).\n\n이번엔 OE와 pplx 둘 다 5번으로 일치함. 결정지원이며 최종 판단은 담당 임상의 몫임.",
+   "updated": "2026-12-11T16:22:47.651Z"
   }
  },
  "cases": {
