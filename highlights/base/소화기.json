@@ -1,6 +1,6 @@
 {
  "page": "base/소화기",
- "updated": "2026-12-12T11:03:39.354Z",
+ "updated": "2026-12-12T11:05:44.190Z",
  "items": [
   {
    "id": "hmx4vo9hm-ue1z",
@@ -470,6 +470,16 @@
    "c": "#f7e07a",
    "q": "진단: Anti-HCV antibody(screening), HCV RNA(확진검사) titer",
    "ts": 1797073417170,
+   "d": 0
+  },
+  {
+   "id": "hmxkb6rj9-y2zm",
+   "s": 13389,
+   "e": 13428,
+   "t": "hl",
+   "c": "#f7e07a",
+   "q": "Chronic Hep C는 HCV RNA가 6개월 이상 지속될 때로 정",
+   "ts": 1797073542117,
    "d": 0
   }
  ]
