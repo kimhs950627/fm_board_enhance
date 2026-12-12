@@ -1,6 +1,6 @@
 {
  "page": "base/소화기",
- "updated": "2026-12-12T10:57:36.184Z",
+ "updated": "2026-12-12T10:57:55.718Z",
  "items": [
   {
    "id": "hmx4vo9hm-ue1z",
@@ -350,6 +350,16 @@
    "c": "#f7e07a",
    "q": "x-ray 상 높이가 다른 다수의 level(step-ladder sign, stepladder)이 보임.",
    "ts": 1797073054461,
+   "d": 0
+  },
+  {
+   "id": "hmxkawqan-a8a3",
+   "s": 9873,
+   "e": 9913,
+   "t": "hl",
+   "c": "#f7e07a",
+   "q": "치료: 수액공급, 비위관 삽입, cancer에 의할 경우 stent 삽입",
+   "ts": 1797073073951,
    "d": 0
   }
  ]
