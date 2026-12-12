@@ -1,6 +1,6 @@
 {
  "page": "base/소화기",
- "updated": "2026-12-12T10:58:37.604Z",
+ "updated": "2026-12-12T11:01:44.281Z",
  "items": [
   {
    "id": "hmx4vo9hm-ue1z",
@@ -420,6 +420,16 @@
    "c": "#f7e07a",
    "q": "sigmoidoscopy를 통한 non-op reductio",
    "ts": 1797073115839,
+   "d": 0
+  },
+  {
+   "id": "hmxkb1ma2-w0hc",
+   "s": 12798,
+   "e": 12850,
+   "t": "hl",
+   "c": "#f7e07a",
+   "q": "anti-HBc는 IgM이 급/만성 감별 value가 있어 IgM anti-HBc를 따로 보고",
+   "ts": 1797073302026,
    "d": 0
   }
  ]
