@@ -1,6 +1,6 @@
 {
  "page": "base/소화기",
- "updated": "2026-12-12T10:52:59.344Z",
+ "updated": "2026-12-12T10:54:15.255Z",
  "items": [
   {
    "id": "hmx4vo9hm-ue1z",
@@ -280,6 +280,16 @@
    "c": "#bcd8f5",
    "q": "concerning feature는 벽비후, 무경성, 유의한 성장이다; GB stone 동반, Age > 50, 여러 용종은 일률적인 악성화 f",
    "ts": 1797072777107,
+   "d": 0
+  },
+  {
+   "id": "hmxkarzuw-955p",
+   "s": 8873,
+   "e": 8964,
+   "t": "hl",
+   "c": "#f7e07a",
+   "q": "충수염·게실염의 medical treatment로 ceftriaxone + metronidazole 혹은 piperacillin/tazobact",
+   "ts": 1797072853064,
    "d": 0
   }
  ]
