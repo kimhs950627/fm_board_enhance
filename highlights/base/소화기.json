@@ -1,6 +1,6 @@
 {
  "page": "base/소화기",
- "updated": "2026-12-12T10:58:33.979Z",
+ "updated": "2026-12-12T10:58:37.604Z",
  "items": [
   {
    "id": "hmx4vo9hm-ue1z",
@@ -410,6 +410,16 @@
    "c": "#f7e07a",
    "q": "치료: rectal tube",
    "ts": 1797073112140,
+   "d": 0
+  },
+  {
+   "id": "hmxkaxmm7-ckc2",
+   "s": 10035,
+   "e": 10068,
+   "t": "hl",
+   "c": "#f7e07a",
+   "q": "sigmoidoscopy를 통한 non-op reductio",
+   "ts": 1797073115839,
    "d": 0
   }
  ]
