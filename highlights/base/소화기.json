@@ -1,6 +1,6 @@
 {
  "page": "base/소화기",
- "updated": "2026-12-12T10:58:10.075Z",
+ "updated": "2026-12-12T10:58:15.282Z",
  "items": [
   {
    "id": "hmx4vo9hm-ue1z",
@@ -390,6 +390,16 @@
    "c": "#f7e07a",
    "q": "구불창자꼬임 (Sigmoid volvulus",
    "ts": 1797073088330,
+   "d": 0
+  },
+  {
+   "id": "hmxkax58e-3vqy",
+   "s": 9964,
+   "e": 9980,
+   "t": "hl",
+   "c": "#f7e07a",
+   "q": "coffee-bean sign",
+   "ts": 1797073093310,
    "d": 0
   }
  ]
