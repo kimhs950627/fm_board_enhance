@@ -16,7 +16,9 @@
   var meta = window.FM_EXAM_META || { count: 0, divs: [], years: [] };
   var items = [];
   var loaded = false;
-  var kind = "*", div = "*", topic = "*", year = "*", mode = "all", randomSet = null;
+  // 세 필터는 서로 독립이다 — 각각 0개(전체) 이상 고를 수 있고, 함께 걸린다.
+  var divSel = {}, topicSel = {}, yearSel = {};
+  var randomOn = false, randomSet = null;
 
   function esc(v) {
     return String(v == null ? "" : v)
@@ -81,21 +83,52 @@
 
   function cards() { return Array.prototype.slice.call(root.querySelectorAll(".exam-q")); }
 
+  function anySel(sel) {
+    for (var k in sel) { if (sel[k]) return true; }
+    return false;
+  }
+
+  function selected(sel) {
+    return Object.keys(sel).filter(function (k) { return sel[k]; });
+  }
+
+  function yearKey(q) { return q.dataset.year + "|" + q.dataset.kind; }
+
   function matches(q) {
-    return (kind === "*" || q.dataset.kind === kind) &&
-           (div === "*" || q.dataset.div === div) &&
-           (topic === "*" || q.dataset.topic === topic) &&
-           (year === "*" || q.dataset.year === year);
+    if (anySel(divSel) && !divSel[q.dataset.div]) return false;
+    if (anySel(topicSel) && !topicSel[q.dataset.topic]) return false;
+    if (anySel(yearSel) && !yearSel[yearKey(q)]) return false;
+    return true;
   }
 
   function apply() {
     if (!loaded) return;
-    var shown = cards().filter(matches);
-    if (mode === "random" && randomSet) shown = shown.filter(function (q) { return randomSet[q.dataset.id]; });
+    var pool = cards().filter(matches);
+    var shown = pool;
+    if (randomOn && randomSet) {
+      shown = pool.filter(function (q) { return randomSet[q.dataset.id]; });
+    }
     var set = {};
     shown.forEach(function (q) { set[q.dataset.id] = 1; });
     cards().forEach(function (q) { q.hidden = !set[q.dataset.id]; });
-    document.getElementById("examCount").textContent = shown.length + "문항";
+    document.getElementById("examCount").textContent = randomOn
+      ? pool.length + "문항 중 " + shown.length + "개 (랜덤)"
+      : pool.length + "문항";
+  }
+
+  function syncChips(sel, boxSel) {
+    Array.prototype.forEach.call(document.querySelectorAll(boxSel + " .chip"), function (b) {
+      var on;
+      if (b.dataset.div != null) {
+        on = b.dataset.div === "*" ? !anySel(sel) : !!sel[b.dataset.div];
+      } else if (b.dataset.topic != null) {
+        on = b.dataset.topic === "*" ? !anySel(sel) : !!sel[b.dataset.topic];
+      } else {
+        var k = b.dataset.year === "*" ? "*" : b.dataset.year + "|" + (b.dataset.ykind || "");
+        on = k === "*" ? !anySel(sel) : !!sel[k];
+      }
+      b.classList.toggle("on", on);
+    });
   }
 
   // 필터 목록은 빌드 때 구운 작은 메타(window.FM_EXAM_META)에서 만든다.
@@ -105,67 +138,67 @@
     var years = meta.years || [];
     document.getElementById("examDivFilters").innerHTML =
       '<span class="filter-legend">대단원</span>' +
-      '<button class="chip on" data-div="*">대단원 전체</button>' +
+      '<button class="chip" data-div="*">대단원 전체</button>' +
       divs.map(function (d) { return '<button class="chip" data-div="' + esc(d) + '">' + esc(d) + "</button>"; }).join("");
     document.getElementById("examYearFilters").innerHTML =
-      '<button class="chip on" data-year="*">전체 연도</button>' +
+      '<span class="filter-legend">연도</span>' +
+      '<button class="chip" data-year="*">전체 연도</button>' +
       years.map(function (y) {
         var p = y.split("|");
         return '<button class="chip" data-year="' + esc(p[0]) + '" data-ykind="' + esc(p[1]) + '">' +
           esc(p[0]) + " " + (p[1] === "전문의시험" ? "기출" : "인트") + "</button>";
       }).join("");
-    renderTopics("*");
+    syncChips(divSel, "#examDivFilters");
+    syncChips(yearSel, "#examYearFilters");
+    renderTopics();
   }
 
-  // 대단원을 고르면 그 소단원 목록을 채운다.
-  function renderTopics(division) {
+  // 대단원이 하나라도 골라져 있으면, 고른 대단원들의 소단원을 합쳐서 보여준다.
+  function renderTopics() {
     var box = document.getElementById("examTopicFilters");
     if (!box) return;
-    var topics = (meta.topics && meta.topics[division]) || [];
-    if (division === "*" || !topics.length) {
+    var ds = selected(divSel);
+    if (!ds.length) {
+      topicSel = {};
       box.innerHTML = "";
       box.hidden = true;
       box.style.display = "none";
       return;
     }
+    var seen = {}, topics = [];
+    ds.forEach(function (d) {
+      ((meta.topics && meta.topics[d]) || []).forEach(function (t) {
+        if (!seen[t]) { seen[t] = 1; topics.push(t); }
+      });
+    });
+    // 고른 대단원이 바뀌어 사라진 소단원은 선택에서 뺀다.
+    Object.keys(topicSel).forEach(function (t) { if (!seen[t]) delete topicSel[t]; });
     box.innerHTML =
       '<span class="filter-legend">소단원</span>' +
-      '<button class="chip on" data-topic="*">소단원 전체</button>' +
+      '<button class="chip" data-topic="*">소단원 전체</button>' +
       topics.map(function (t) {
         return '<button class="chip" data-topic="' + esc(t) + '">' + esc(t) + "</button>";
       }).join("");
+    syncChips(topicSel, "#examTopicFilters");
     box.hidden = false;
     box.style.display = "";
   }
 
-  function setMode(m) {
-    mode = m; randomSet = null;
-    Array.prototype.forEach.call(document.querySelectorAll("#examModes .chip"), function (b) {
-      b.classList.toggle("on", b.dataset.mode === m);
-    });
-    document.getElementById("examYearFilters").hidden = m !== "year";
-    document.getElementById("examDivFilters").hidden = m !== "subject";
-    document.getElementById("examYearFilters").style.display = m === "year" ? "" : "none";
-    document.getElementById("examDivFilters").style.display = m === "subject" ? "" : "none";
-    document.getElementById("examRandRow").hidden = m !== "random";
-    if (m !== "subject") {
-      var tb = document.getElementById("examTopicFilters");
-      if (tb) { tb.hidden = true; tb.style.display = "none"; }
-      topic = "*";
-    } else if (div !== "*") {
-      renderTopics(div);
-    }
-    if (m !== "all") { year = "*"; div = "*"; topic = "*"; }
-    if (!loaded) return;
-    if (m === "random") { runRandom(); return; }
+  // 필터가 바뀌면 다시 그린다. 랜덤이 켜져 있으면 새 조건 안에서 다시 뽑는다.
+  function refreshRandom() {
+    if (randomOn) { runRandom(); return; }
     apply();
   }
 
   function runRandom() {
     if (!loaded) return;
     var pool = cards().filter(matches);
-    if (!pool.length) { document.getElementById("examCount").textContent = "0문항"; return; }
     var input = document.getElementById("examRandN");
+    if (!pool.length) {
+      randomSet = {};
+      apply();
+      return;
+    }
     var n = Math.max(1, Math.min(Number(input.value) || 20, pool.length));
     input.value = n;
     var arr = pool.slice();
@@ -178,7 +211,19 @@
     randomSet = {};
     picked.forEach(function (q) { randomSet[q.dataset.id] = 1; });
     apply();
-    root.scrollIntoView({ block: "start", behavior: "smooth" });
+  }
+
+  function resetFilters() {
+    divSel = {}; topicSel = {}; yearSel = {};
+    randomOn = false; randomSet = null;
+    var on = document.getElementById("examRandOn");
+    if (on) on.checked = false;
+    var row = document.getElementById("examRandRow");
+    if (row) { row.hidden = true; row.style.display = "none"; }
+    syncChips(divSel, "#examDivFilters");
+    syncChips(yearSel, "#examYearFilters");
+    renderTopics();
+    apply();
   }
 
   function restore() {
@@ -367,36 +412,63 @@
   });
 
   document.addEventListener("click", function (e) {
-    var m = e.target.closest("#examModes .chip");
-    if (m) setMode(m.dataset.mode);
     var d = e.target.closest("#examDivFilters .chip");
     if (d) {
-      div = d.dataset.div;
-      topic = "*";
-      Array.prototype.forEach.call(document.querySelectorAll("#examDivFilters .chip"), function (x) {
-        x.classList.toggle("on", x === d);
-      });
-      renderTopics(div);
-      apply();
+      var dv = d.dataset.div;
+      if (dv === "*") {
+        divSel = {};
+      } else if (divSel[dv]) {
+        delete divSel[dv];
+      } else {
+        divSel[dv] = 1;
+      }
+      syncChips(divSel, "#examDivFilters");
+      renderTopics();
+      refreshRandom();
+      return;
     }
     var t = e.target.closest("#examTopicFilters .chip");
     if (t) {
-      topic = t.dataset.topic;
-      Array.prototype.forEach.call(document.querySelectorAll("#examTopicFilters .chip"), function (x) {
-        x.classList.toggle("on", x === t);
-      });
-      apply();
+      var tv = t.dataset.topic;
+      if (tv === "*") {
+        topicSel = {};
+      } else if (topicSel[tv]) {
+        delete topicSel[tv];
+      } else {
+        topicSel[tv] = 1;
+      }
+      syncChips(topicSel, "#examTopicFilters");
+      refreshRandom();
+      return;
     }
     var y = e.target.closest("#examYearFilters .chip");
     if (y) {
-      year = y.dataset.year;
-      kind = y.dataset.ykind || "*";
-      Array.prototype.forEach.call(document.querySelectorAll("#examYearFilters .chip"), function (x) {
-        x.classList.toggle("on", x === y);
-      });
-      apply();
+      var yv = y.dataset.year;
+      if (yv === "*") {
+        yearSel = {};
+      } else {
+        var key = yv + "|" + (y.dataset.ykind || "");
+        if (yearSel[key]) delete yearSel[key]; else yearSel[key] = 1;
+      }
+      syncChips(yearSel, "#examYearFilters");
+      refreshRandom();
+      return;
     }
-    if (e.target.closest("#examRandGo")) runRandom();
+    if (e.target.closest("#examReset")) { resetFilters(); return; }
+    if (e.target.closest("#examRandGo")) { if (randomOn) runRandom(); return; }
+  });
+
+  document.addEventListener("change", function (e) {
+    if (e.target.closest("#examRandN")) {
+      if (randomOn) runRandom();
+      return;
+    }
+    if (!e.target.closest("#examRandOn")) return;
+    randomOn = !!e.target.checked;
+    randomSet = null;
+    var row = document.getElementById("examRandRow");
+    if (row) { row.hidden = !randomOn; row.style.display = randomOn ? "" : "none"; }
+    if (randomOn) runRandom(); else apply();
   });
 
   function renderGate() {
@@ -464,7 +536,7 @@
           }
           FMMemo.pull();
         }
-        if (mode === "random") runRandom(); else apply();
+        if (randomOn) runRandom(); else apply();
       })
       .catch(function () {
         delete root.dataset.loading;
@@ -484,7 +556,8 @@
       var uidEl = document.getElementById("memoUid");
       if (uidEl) uidEl.textContent = FMMemo.uid();
     }
-    setMode("all");
+    var randOn = document.getElementById("examRandOn");
+    if (randOn) randOn.checked = randomOn;
   }
 
   bootExam();

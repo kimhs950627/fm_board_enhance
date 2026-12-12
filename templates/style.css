@@ -810,7 +810,9 @@ html.fmhl-on .sheet { padding-bottom: 132px; }
 
 /* ===== 기출 문제 탭 (목록 페이지) ===== */
 .exam-toolbar { margin: 4px 0 16px; }
-.exam-modes { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.exam-modes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+.exam-randtoggle { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--color-text-2); cursor: pointer; }
+.exam-randtoggle input { width: 16px; height: 16px; accent-color: var(--color-accent); }
 .exam-randrow { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
 .exam-randrow input {
   width: 90px; padding: 8px 12px; font-size: 15px; text-align: center;

@@ -17,7 +17,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
-import { compareDivisions } from "./division-order.mjs";
+import { compareDivisions, DIVISION_ORDER } from "./division-order.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const EXAM = path.join(ROOT, "exam");
@@ -304,6 +304,9 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
 .mode { min-height: 40px; border: 1.5px solid var(--color-border); border-radius: 8px;
   background: var(--color-paper); font-size: 13px; color: var(--color-text-2); cursor: pointer; font-family: inherit; }
 .mode.on { background: var(--color-accent); border-color: var(--color-accent); color: #fff; font-weight: 700; }
+.filterhead { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 10px; }
+.randtoggle { display: flex; align-items: center; gap: 6px; font-size: 14px; color: var(--color-text-2); }
+.randtoggle input { width: 18px; height: 18px; accent-color: var(--color-accent); }
 .randrow { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
 .randrow input { width: 84px; min-height: 42px; padding: 8px 12px; font-size: 16px; text-align: center;
   border: 1.5px solid var(--color-border); border-radius: 8px; background: var(--color-paper);
@@ -462,11 +465,9 @@ ${conceptHtml}
 
 <div class="panel" id="panel-quiz">
   <div id="quizUserBar" class="quizuserbar"></div>
-  <div class="modes" id="quizModes">
-    <button class="mode on" data-mode="all">전체</button>
-    <button class="mode" data-mode="year">연도별</button>
-    <button class="mode" data-mode="subject">과목별</button>
-    <button class="mode" data-mode="random">랜덤 N개</button>
+  <div class="filterhead" id="quizModes">
+    <button class="chip" id="quizReset">전체 초기화</button>
+    <label class="randtoggle"><input type="checkbox" id="randOn"> 랜덤 N개</label>
   </div>
   <div id="randomBar" hidden>
     <div class="randrow">
@@ -475,10 +476,10 @@ ${conceptHtml}
       <button class="chip" id="randGo">섞기</button>
     </div>
   </div>
-  <div class="filters" id="yearFilters" hidden></div>
-  <div class="filters" id="divFilters" hidden></div>
+  <div class="filters" id="yearFilters"></div>
+  <div class="filters" id="divFilters"></div>
   <div class="filters" id="kindFilters">
-    <button class="chip on" data-kind="*">전체</button>
+    <button class="chip" data-kind="*">전체</button>
     <button class="chip" data-kind="전문의시험">기출</button>
     <button class="chip" data-kind="인트레이닝">인트레이닝</button>
   </div>
@@ -518,6 +519,7 @@ ${conceptHtml}
 </nav>
 
 <script src="memo-sync.js"></script>
+<script>window.FM_DIV_ORDER=${JSON.stringify(DIVISION_ORDER)};</script>
 <script src="mobile-client.js"></script>
 </body>
 </html>

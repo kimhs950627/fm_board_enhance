@@ -179,68 +179,94 @@
   }
 
   /* ---------- 필터/모드 ---------- */
-  let kindFilter = "*", divFilter = "*", yearFilter = "*", mode = "all", randomSet = null;
+  // 세 필터는 독립 다중 선택이다 — 0개(전체) 이상 고르고 함께 걸 수 있다.
+  let divSel = {}, yearSel = {}, kindSel = {};
+  let randomOn = false, randomSet = null;
 
   function cards() { return $$("#quizList .q"); }
 
+  function anySel(sel) {
+    for (const k in sel) { if (sel[k]) return true; }
+    return false;
+  }
+
+  function yearKey(q) { return q.dataset.year + "|" + q.dataset.kind; }
+
   function matches(q) {
-    return (kindFilter === "*" || q.dataset.kind === kindFilter) &&
-           (divFilter === "*" || q.dataset.div === divFilter) &&
-           (yearFilter === "*" || q.dataset.year === yearFilter);
+    if (anySel(divSel) && !divSel[q.dataset.div]) return false;
+    if (anySel(yearSel) && !yearSel[yearKey(q)]) return false;
+    if (anySel(kindSel) && !kindSel[q.dataset.kind]) return false;
+    return true;
   }
 
   function applyView() {
-    let shown = cards().filter(matches);
-    if (mode === "random" && randomSet) shown = shown.filter(q => randomSet.has(q.dataset.id));
+    const pool = cards().filter(matches);
+    const shown = (randomOn && randomSet) ? pool.filter(q => randomSet.has(q.dataset.id)) : pool;
     const set = new Set(shown);
     cards().forEach(q => { q.hidden = !set.has(q); });
-    $("#quizCount").textContent = shown.length + "문항";
+    $("#quizCount").textContent = randomOn
+      ? pool.length + "문항 중 " + shown.length + "개 (랜덤)"
+      : pool.length + "문항";
     $("#mobProgress").textContent = shown.length ? shown.length + "문항" : "";
+  }
+
+  function syncChips(sel, boxSel) {
+    $$(boxSel + " .chip").forEach(b => {
+      let on;
+      if (b.dataset.div != null) {
+        on = b.dataset.div === "*" ? !anySel(sel) : !!sel[b.dataset.div];
+      } else if (b.dataset.kind != null) {
+        on = b.dataset.kind === "*" ? !anySel(sel) : !!sel[b.dataset.kind];
+      } else {
+        const k = b.dataset.year === "*" ? "*" : b.dataset.year + "|" + (b.dataset.ykind || "");
+        on = k === "*" ? !anySel(sel) : !!sel[k];
+      }
+      b.classList.toggle("on", on);
+    });
   }
 
   function buildFilters() {
     const cs = cards();
-    const divs = Array.from(new Set(cs.map(q => q.dataset.div))).sort((a, b) => a.localeCompare(b, "ko"));
+    const order = window.FM_DIV_ORDER || [];
+    const rank = {};
+    order.forEach((d, i) => { rank[d] = i; });
+    const divs = Array.from(new Set(cs.map(q => q.dataset.div)))
+      .sort((a, b) => {
+        const ra = a in rank ? rank[a] : order.length;
+        const rb = b in rank ? rank[b] : order.length;
+        return ra !== rb ? ra - rb : a.localeCompare(b, "ko");
+      });
     const years = Array.from(new Set(cs.map(q => q.dataset.year + "|" + q.dataset.kind)))
       .sort((a, b) => b.localeCompare(a));
-    $("#divFilters").innerHTML = '<button class="chip on" data-div="*">대단원 전체</button>' +
+    $("#divFilters").innerHTML = '<button class="chip" data-div="*">대단원 전체</button>' +
       divs.map(d => '<button class="chip" data-div="' + esc(d) + '">' + esc(d) + '</button>').join("");
-    $("#yearFilters").innerHTML = '<button class="chip on" data-year="*">전체 연도</button>' +
+    $("#yearFilters").innerHTML = '<button class="chip" data-year="*">전체 연도</button>' +
       years.map(y => {
         const p = y.split("|");
         return '<button class="chip" data-year="' + esc(p[0]) + '" data-ykind="' + esc(p[1]) + '">' +
           esc(p[0]) + " " + KIND_SHORT(p[1]) + "</button>";
       }).join("");
+    syncChips(divSel, "#divFilters");
+    syncChips(yearSel, "#yearFilters");
+    syncChips(kindSel, "#kindFilters");
   }
 
-  function setMode(m) {
-    mode = m; randomSet = null;
-    $$("#quizModes .mode").forEach(b => b.classList.toggle("on", b.dataset.mode === m));
-    const show = (sel, on) => {
-      const el = $(sel);
-      el.hidden = !on;
-      el.style.display = on ? "flex" : "none";
-    };
-    show("#yearFilters", m === "year");
-    show("#divFilters", m === "subject");
-    show("#kindFilters", m === "all");
+  function resetFilters() {
+    divSel = {}; yearSel = {}; kindSel = {};
+    randomOn = false; randomSet = null;
+    const on = $("#randOn");
+    if (on) on.checked = false;
     const rb = $("#randomBar");
-    rb.hidden = m !== "random";
-    rb.style.display = m === "random" ? "" : "none";
-    if (m === "random") { $("#yearFilters").hidden = true; $("#divFilters").hidden = true; }
-    if (m === "year" || m === "subject" || m === "random") { yearFilter = "*"; divFilter = "*"; }
-    if (m === "random") {
-      kindFilter = "*";
-      $$("#kindFilters .chip").forEach(x => x.classList.toggle("on", x.dataset.kind === "*"));
-      runRandom();
-      return;
-    }
+    if (rb) { rb.hidden = true; rb.style.display = "none"; }
+    syncChips(divSel, "#divFilters");
+    syncChips(yearSel, "#yearFilters");
+    syncChips(kindSel, "#kindFilters");
     applyView();
   }
 
   function runRandom() {
     const pool = cards().filter(matches);
-    if (!pool.length) { $("#quizCount").textContent = "0문항"; return; }
+    if (!pool.length) { randomSet = new Set(); applyView(); return; }
     const input = $("#randN");
     const n = Math.max(1, Math.min(Number(input.value) || 20, pool.length));
     input.value = n;
@@ -256,6 +282,10 @@
     randomSet = new Set(picked.map(q => q.dataset.id));
     applyView();
     window.scrollTo(0, 0);
+  }
+
+  function refreshRandom() {
+    if (randomOn) runRandom(); else applyView();
   }
 
   /* ---------- 채점 ---------- */
@@ -594,18 +624,15 @@
   // 필터(연도·대단원·랜덤)에 가려진 카드는 hidden 이라 scrollIntoView 가 0으로 튀거나
   // 아무 일도 하지 않는다 — 먼저 전체 보기로 되돌리고 나서 그 카드로 스크롤한다.
   function resetView() {
-    mode = "all"; randomSet = null;
-    kindFilter = "*"; divFilter = "*"; yearFilter = "*";
-    $$("#quizModes .mode").forEach(b => b.classList.toggle("on", b.dataset.mode === "all"));
-    $$("#divFilters .chip").forEach(x => x.classList.toggle("on", x.dataset.div === "*"));
-    $$("#yearFilters .chip").forEach(x => x.classList.toggle("on", x.dataset.year === "*"));
-    $$("#kindFilters .chip").forEach(x => x.classList.toggle("on", x.dataset.kind === "*"));
-    ["#yearFilters", "#divFilters"].forEach(sel => {
-      const el = $(sel);
-      if (el) { el.hidden = true; el.style.display = "none"; }
-    });
+    divSel = {}; yearSel = {}; kindSel = {};
+    randomOn = false; randomSet = null;
+    const on = $("#randOn");
+    if (on) on.checked = false;
     const rb = $("#randomBar");
     if (rb) { rb.hidden = true; rb.style.display = "none"; }
+    syncChips(divSel, "#divFilters");
+    syncChips(yearSel, "#yearFilters");
+    syncChips(kindSel, "#kindFilters");
     applyView();
   }
 
@@ -666,9 +693,16 @@
         c.hidden = Boolean(q) && !c.querySelector("h3").textContent.includes(q);
       });
     };
-    $$("#quizModes .mode").forEach(b => b.onclick = () => setMode(b.dataset.mode));
-    $("#randGo").onclick = runRandom;
-    $("#randN").onchange = runRandom;
+    $("#quizReset").onclick = resetFilters;
+    $("#randOn").onchange = e => {
+      randomOn = !!e.target.checked;
+      randomSet = null;
+      const rb = $("#randomBar");
+      if (rb) { rb.hidden = !randomOn; rb.style.display = randomOn ? "" : "none"; }
+      refreshRandom();
+    };
+    $("#randGo").onclick = () => { if (randomOn) runRandom(); };
+    $("#randN").onchange = () => { if (randomOn) runRandom(); };
     $("#quizList").addEventListener("click", onOptClick);
     $("#quizList").addEventListener("click", e => {
       const b = e.target.closest(".memobtn");
@@ -677,24 +711,38 @@
       if (c) toggleCase(c.dataset.case);
     });
     $("#quizList").addEventListener("input", onMemoInput);
-    $$("#kindFilters .chip").forEach(c => c.onclick = () => {
-      kindFilter = c.dataset.kind;
-      $$("#kindFilters .chip").forEach(x => x.classList.toggle("on", x === c));
-      applyView();
-    });
     document.addEventListener("click", e => {
+      const k = e.target.closest("#kindFilters .chip");
+      if (k) {
+        const kv = k.dataset.kind;
+        if (kv === "*") kindSel = {};
+        else if (kindSel[kv]) delete kindSel[kv];
+        else kindSel[kv] = 1;
+        syncChips(kindSel, "#kindFilters");
+        refreshRandom();
+        return;
+      }
       const d = e.target.closest("#divFilters .chip");
       if (d) {
-        divFilter = d.dataset.div;
-        $$("#divFilters .chip").forEach(x => x.classList.toggle("on", x === d));
-        applyView();
+        const dv = d.dataset.div;
+        if (dv === "*") divSel = {};
+        else if (divSel[dv]) delete divSel[dv];
+        else divSel[dv] = 1;
+        syncChips(divSel, "#divFilters");
+        refreshRandom();
+        return;
       }
       const y = e.target.closest("#yearFilters .chip");
       if (y) {
-        yearFilter = y.dataset.year;
-        kindFilter = y.dataset.ykind || "*";
-        $$("#yearFilters .chip").forEach(x => x.classList.toggle("on", x === y));
-        applyView();
+        const yv = y.dataset.year;
+        if (yv === "*") yearSel = {};
+        else {
+          const key = yv + "|" + (y.dataset.ykind || "");
+          if (yearSel[key]) delete yearSel[key]; else yearSel[key] = 1;
+        }
+        syncChips(yearSel, "#yearFilters");
+        refreshRandom();
+        return;
       }
       const j = e.target.closest("[data-jump]");
       if (j) jumpTo(j.dataset.jump);
@@ -741,7 +789,7 @@
     restore();
     restoreMemo();
     restoreCases();
-    setMode("all");
+    applyView();
     setConceptView();
   }
 

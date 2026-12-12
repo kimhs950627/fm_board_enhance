@@ -876,17 +876,15 @@ ${recentRows}
   <p class="panel-lede">전문의시험·인트레이닝 ${examCount}문항. 문제를 고르면 정답과 해설이 열리고, 그림은 원문에서 잘라 붙였습니다.</p>
   <div class="exam-toolbar">
     <div class="exam-modes" id="examModes">
-      <button class="chip on" data-mode="all">전체</button>
-      <button class="chip" data-mode="year">연도별</button>
-      <button class="chip" data-mode="subject">과목별</button>
-      <button class="chip" data-mode="random">랜덤 N개</button>
+      <button class="chip" id="examReset" type="button">전체 초기화</button>
+      <label class="exam-randtoggle"><input type="checkbox" id="examRandOn"> 랜덤 N개</label>
     </div>
     <div class="exam-randrow" id="examRandRow" hidden>
       <input id="examRandN" type="number" min="1" value="20" inputmode="numeric" aria-label="랜덤 문항 수">
       <button class="chip" id="examRandGo">섞기</button>
     </div>
-    <div class="exam-filters" id="examYearFilters" hidden></div>
-    <div class="exam-filters" id="examDivFilters" hidden></div>
+    <div class="exam-filters" id="examYearFilters"></div>
+    <div class="exam-filters" id="examDivFilters"></div>
     <div class="exam-filters exam-filters-sub" id="examTopicFilters" hidden></div>
     <button class="chip chip-load" id="examLoad" type="button">문제 Load</button>
     <div class="memosync">
