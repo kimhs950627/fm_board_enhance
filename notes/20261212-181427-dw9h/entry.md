@@ -2,6 +2,7 @@
 id: 20261212-181427-dw9h
 title: 담낭용종 정리
 created: 2026-12-12T18:14:27
+merged: true
 division: 소화기
 topics: 담낭/담도 질환
 ---

@@ -2,6 +2,7 @@
 id: 20261212-113908-466i
 title: 두통
 created: 2026-12-12T11:39:08
+merged: true
 division: 신경과
 topics: 두통
 ---

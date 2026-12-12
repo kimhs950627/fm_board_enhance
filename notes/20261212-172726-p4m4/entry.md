@@ -2,6 +2,7 @@
 id: 20261212-172726-p4m4
 title: LC 및 그 합병증 (2)
 created: 2026-12-12T17:27:26
+merged: true
 division: 소화기
 topics: 간경변증 및 합병증
 ---
