@@ -71,12 +71,21 @@ async function main() {
     log("위계 정리 동결 (FM_HIERARCHY_LIMIT=0) → 병합만 수행");
   }
 
-  // ② 새 기록 다듬기(polished.md) → 병합
+  // ② 새 기록 다듬기(polished.md) → 병합(A → A*)
   if (process.env.FM_MERGE !== "0") {
     const polish = node("scripts/polish_api.mjs");
     log(polish.out.split("\n").slice(-6).join(" | "));
     merge = node("scripts/merge_api.mjs");
     log(merge.out.split("\n").slice(-6).join(" | "));
+  }
+
+  // ②.5 A* 재작성 뒤 내용 보존 검사 — 수치·고유명·제목·분량이 줄면 커밋하지 않는다
+  const content = run("python3", ["scripts/check_content.py", "--changed", "--quiet"]);
+  log(`내용 보존: ${content.out.trim().split("\n").slice(-1).join("")}`);
+  if (!content.ok) {
+    log("내용 보존 검사 실패 → 커밋 중단");
+    await notify("fm_board_enhance 04:00 실패 — A* 병합 내용 보존 검사");
+    process.exit(1);
   }
 
   // ③ 결정적 정리: 기호 조판 → 규칙 승격

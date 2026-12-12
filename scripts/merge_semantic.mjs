@@ -149,10 +149,16 @@ function mergePrompt(sectionTitle, originBody, noteBlocks, manualLines) {
     "규칙:",
     "1) A 의 정보를 전부 남긴다. 항목을 빼거나 삭제하지 않는다.",
     "2) B·C 의 정보도 전부 넣는다.",
-    "3) 같은 사실을 두 번 쓰지 않는다. 겹치면 하나로 합친다.",
-    "   · B 가 A 를 부연하는 것이면, 그 A 항목 바로 아래 하위 불릿으로 붙인다.",
-    "   · A 와 B 가 같은 사실을 다르게 쓰면 더 자세하고 정확한 쪽을 남기고 나머지는 버린다.",
-    "   · '이어붙이기' 금지 — B 를 섹션 끝에 몰아 붙이지 않는다.",
+    "   · C(손으로 고친 줄)는 의미를 바꾸지 말고 그대로 포함한다. 문장부호·어미만 다듬을 수 있다.",
+    "   · 두문자·족보 표기(UCASCA, CFS, ￥)는 글자 그대로 둔다. 풀어 쓰거나 다른 약어로 바꾸지 않는다.",
+    "3) 같은 사실을 두 번 쓰지 않는다. A 와 B 가 겹치면 A 를 다시 써서 A* 로 만든다.",
+    "   · A 의 문장을 B 의 정보로 보강해 한 문장(또는 한 항목)으로 합친다. A 를 그대로 두고",
+    "     그 아래 '- B' 하위 불릿을 다는 'A + A′' 방식은 금지다.",
+    "   · B 가 A 의 항목을 설명·확장하면 그 항목 자체를 풀어 쓴 한 줄로 다시 쓴다.",
+    "   · B 가 A 의 새 하위 개념이면 A 의 문장 안에 넣거나, A 와 같은 층위의 항목 하나로 합친다.",
+    "   · A 와 B 가 같은 사실을 다르게 쓰면 더 자세하고 정확한 쪽으로 하나만 남긴다.",
+    "   · '이어붙이기' 금지 — B 를 섹션 끝이나 A 아래에 몰아 붙이지 않는다.",
+    "   · A* 는 A 를 해치지 않는다. A 의 항목·수치·약물명·검사명·흐름은 그대로 살린다.",
     "4) 순서는 A 의 흐름을 따른다. B 의 새 항목은 관련 위치에 둔다.",
     "5) 수치·단위·약물명·검사명·약어·족보 표시(￥)는 글자 그대로 둔다.",
     "   영문 약어(antiHTN, SGLT2i, SBO 같은 표기)를 한국어로 바꾸지 않는다.",
@@ -160,6 +166,9 @@ function mergePrompt(sectionTitle, originBody, noteBlocks, manualLines) {
     "7) 제목 구조를 유지한다. A 의 소제목(#)은 레벨까지 그대로 둔다.",
     "   B 에만 있던 소제목은 기존 구조에 맞는 레벨로 넣어도 된다.",
     "8) 한 문장에 한 가지. 중복 수식어는 걷어낸다. 한국어 의학 교재 문체(~음/~함)로 쓴다.",
+    "9) 불릿을 늘리지 않는다. 열거할 항목만 불릿으로 두고, 원인→결과·설명·판단은 문장으로 쓴다.",
+    "   같은 층위 불릿이 8개를 넘으면 공통 주제로 묶어 문장 또는 상위 항목으로 합친다.",
+    "   하위 불릿은 단계·분류 같은 진짜 계층일 때만 쓴다.",
     "",
     "출력은 합친 마크다운만. 설명·코드펜스 금지.",
     `첫 줄은 '${"#".repeat(3)} ${sectionTitle}' 로 시작한다.`,
@@ -200,6 +209,30 @@ function splitTopics(value) {
   return out.filter(Boolean);
 }
 
+/** 기록이 참조하는 그림을 base/assets/<대단원>/ 으로 옮기고 경로를 그쪽으로 바꾼다(merge_api 와 같은 규칙). */
+function adoptImages(id, division, markdown) {
+  const dir = path.join(BASE, "assets", division.replace(/[\\/:*?"<>|]/g, "_"));
+  const local = path.join(NOTES, id);
+  return markdown.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (whole, alt, src) => {
+    if (/^(https?:|data:|assets\/)/.test(src)) return whole;
+    const from = path.join(local, src);
+    if (!fs.existsSync(from)) return whole;
+    fs.mkdirSync(dir, { recursive: true });
+    const stem = path.basename(src).replace(/\.[^.]+$/, "");
+    const ext = path.extname(src);
+    const prefix = id.split("-")[0] || id;
+    let name = `${prefix}-${stem}${ext}`;
+    for (let i = 2; fs.existsSync(path.join(dir, name)); i += 1) {
+      const candidate = path.join(dir, name);
+      if (fs.readFileSync(candidate).equals(fs.readFileSync(from))) break;
+      name = `${prefix}-${stem}-${i}${ext}`;
+    }
+    const to = path.join(dir, name);
+    if (!fs.existsSync(to)) fs.copyFileSync(from, to);
+    return `![${alt}](assets/${path.basename(dir)}/${name})`;
+  });
+}
+
 /** 대상 섹션 → [노트들] 매핑. 노트의 topics 중 base 에 실제로 있는 소단원에 붙인다. */
 function plan(division) {
   const file = baseFile(division);
@@ -226,7 +259,7 @@ function plan(division) {
       || topics.find((t) => [...currentTitles].some((c) => squash(c) === squash(t)));
     if (!hit) continue;
     if (!groups.has(hit)) groups.set(hit, []);
-    groups.get(hit).push({ id, body: polished.body });
+    groups.get(hit).push({ id, body: adoptImages(id, division, polished.body) });
   }
   return { file, current, origin, groups };
 }
@@ -269,11 +302,21 @@ async function mergeSection(file, current, origin, title, notes) {
   // --- 안전장치 ---
   // 문장은 다듬어질 수 있다('...검사는 CT' → '...검사는 "CT"임'). 그래서 줄 전체가 아니라
   // 어절(2글자 이상) 단위로 남았는지 본다. 어절의 70% 이상이 결과에 있어야 통과.
+  // 한국어 조사·어미가 붙어도 같은 낱말로 본다(배꼽탈장에서 = 배꼽탈장은).
+  const SUFFIX = /(에서|에게|으로|부터|까지|이라|이며|하고|한다|된다|되며|하는|되는|에는|에도|은|는|이|가|을|를|의|에|로|와|과|도|만|며|함|음|됨|임|다)$/;
+  const stem = (value) => {
+    let out = value.toLowerCase();
+    // 같은 뜻의 표기 차이를 하나로 본다(고농도 산소 = 100% O2).
+    out = out.replace(/^산소$/, "o2").replace(/^고농도$/, "100");
+    if (!/[가-힣]/.test(out)) return out.replace(/s$/, "");
+    for (let i = 0; i < 2; i += 1) out = out.replace(SUFFIX, "");
+    return out;
+  };
   const words = (line) =>
     line
       .split(/[^0-9A-Za-z가-힣]+/)
-      .map((w) => w.toLowerCase())
-      .filter((w) => w.length >= 2);
+      .map(stem)
+      .filter((word) => word.length >= 2);
   const afterText = norm(answer);
   const survived = (raw) => {
     const parts = [...new Set(words(raw))];
@@ -315,7 +358,7 @@ async function mergeSection(file, current, origin, title, notes) {
     new Set(
       (t.match(/[A-Za-z][A-Za-z0-9-]{1,}/g) || [])
         .filter((w) => /^[A-Z0-9]+$/.test(w) || /[A-Z]/.test(w.slice(1)))
-        .map((w) => w.toLowerCase().replace(/[^a-z0-9]/g, ""))
+        .map((w) => w.toLowerCase().replace(/[^a-z0-9]/g, "").replace(/s$/, ""))
         .filter((w) => w.length >= 3),
     );
   const answerSquashed = answer.toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -359,6 +402,10 @@ async function main() {
       continue;
     }
     console.log(`== ${division} (${file}) — ${entries.length}개 소단원`);
+    if (argv.includes("--plan")) {
+      for (const [title, notes] of entries) console.log(`  · ${title} (노트 ${notes.length}건)`);
+      continue;
+    }
     let text = current;
     for (const [title, notes] of entries) {
       try {

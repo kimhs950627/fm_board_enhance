@@ -2,8 +2,10 @@
 /**
  * merge_api.mjs — 새 기록(polished.md)을 base 의 해당 소단원 안으로 병합한다.
  *
- * 병합은 **덧붙이기 전용**이다. 기존 줄은 건드리지 않고 새 기록만 섹션 끝에 붙인다.
- * (모델에게 섹션을 통째로 다시 쓰게 하면 기존 문장·계층이 조용히 바뀐다.)
+ * 병합은 **A → A\*** 방식이다. 새 기록이 기존 줄과 겹치면 그 줄을 다시 써서 하나로 합치고,
+ * 겹치지 않는 새 사실만 관련 위치에 넣는다. 기존 줄 아래에 보충 불릿을 다는 A + A′ 는 금지다.
+ * 모델이 섹션을 통째로 다시 쓰므로, 기존 항목·수치·약물명·이미지가 남았는지 검사하고
+ * 실패하면 파일을 되돌린다.
  * check_content.py 를 통과해야 남기고, 실패하면 파일을 되돌린다.
  * 성공하면 entry.md 에 merged: true 를 찍는다.
  *
@@ -13,6 +15,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
+import { complete } from "./llm.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const NOTES = path.join(ROOT, "notes");
@@ -216,47 +219,102 @@ async function mergeOne(id) {
   const range = sectionRange(text, title.title);
   const note = frontMatter(path.join(NOTES, id, "polished.md")).body.trim();
 
-  // 병합은 덧붙이기 전용이다. 모델이 섹션을 통째로 다시 쓰면 기존 문장·계층이 조용히 바뀌었고
-  // (2026-12-05: '### 치료' 승격, 빈 '#### 진단 및 감별' 생성) 실제로 내용이 날아갔다.
-  // 기존 줄은 한 글자도 건드리지 않고, 새 기록만 섹션 끝에 계층에 맞춰 붙인다.
-  const indent = "#".repeat(Math.min(range.level + 1, 6));
-  const sectionText = range.lines.slice(range.start, range.end).join("\n");
-  // 이미 섹션에 있는 문장은 다시 붙이지 않는다(같은 기록이 두 번 병합되지 않게).
-  const norm = (s) => s.replace(/[\s\-*[\]{}`>]/g, "").toLowerCase();
-  const seen = new Set(
-    sectionText
-      .split("\n")
-      .map((line) => norm(line.replace(/^#{1,6}\s+/, "")))
-      .filter((s) => s.length > 8),
-  );
-  const demoted = note
-    .split("\n")
-    .map((line) => {
-      const m = /^(#{1,6})\s+(.*)$/.exec(line);
-      if (!m) return line;
-      return `${indent} ${m[2]}`;
-    })
-    .filter((line) => {
-      const key = norm(line.replace(/^#{1,6}\s+/, "").replace(/^-\s*/, ""));
-      return key.length <= 8 || !seen.has(key);
-    })
-    .join("\n");
-  const adopted = adoptImages(id, division, demoted).trim();
+  const sectionText = range.lines.slice(range.start, range.end).join("\n").trim();
+  const adopted = adoptImages(id, division, note).trim();
   if (!adopted) return { ok: false, reason: "병합할 본문 없음" };
 
-  const before = text;
-  const head = range.lines.slice(0, range.end).join("\n").replace(/\s+$/, "");
-  const tail = range.lines.slice(range.end).join("\n");
-  const updated = `${head}\n\n${adopted}\n${tail ? `\n${tail}` : ""}`;
+  // A → A*: 기존 섹션과 새 기록을 하나의 글로 다시 쓴다. 기존 줄 아래에 보충 불릿을 달지 않는다.
+  const prompt = [
+    "너는 한국어 의학 교재의 편집자다. 시험장에서 읽을 소단원 하나를 정리한다.",
+    "",
+    "재료는 둘이다.",
+    "  A. 지금 교재의 소단원 — 이 내용은 하나도 빠뜨리면 안 된다.",
+    "  B. 새로 쓴 기록 — A 를 보충하거나 새 사실을 더한다.",
+    "",
+    "목표: A 와 B 를 하나의 글로 합쳐, 사람이 처음부터 읽어도 이해되는 글로 만든다.",
+    "",
+    "규칙:",
+    "1) A 의 정보를 전부 남긴다. 항목을 빼거나 삭제하지 않는다.",
+    "2) B 의 정보도 전부 넣는다.",
+    "3) 같은 사실을 두 번 쓰지 않는다. 겹치면 A 를 다시 써서 A* 로 만든다.",
+    "   · A 의 문장을 B 의 정보로 보강해 한 문장(또는 한 항목)으로 합친다.",
+    "   · A 를 그대로 두고 그 아래 '- B' 보충 불릿을 다는 'A + A′' 방식은 금지다.",
+    "   · B 가 A 의 항목을 설명·확장하면 그 항목 자체를 풀어 쓴 한 줄로 다시 쓴다.",
+    "   · A 와 B 가 같은 사실을 다르게 쓰면 더 자세하고 정확한 쪽으로 하나만 남긴다.",
+    "4) 순서는 A 의 흐름을 따른다. B 의 새 항목은 관련 위치에 둔다.",
+    "5) 수치·단위·약물명·검사명·약어·족보 표시(￥)는 글자 그대로 둔다.",
+    "   영문 약어(antiHTN, SGLT2i, SBO 같은 표기)를 한국어로 바꾸지 않는다.",
+    "6) 이미지(![](…))는 원래 있던 위치 근처에 둔다. 새로 만들지 않는다.",
+    "7) 제목 구조를 유지한다. A 의 소제목(#)은 레벨까지 그대로 둔다.",
+    "8) 한 문장에 한 가지. 중복 수식어는 걷어낸다. 한국어 의학 교재 문체(~음/~함)로 쓴다.",
+    "9) 불릿을 늘리지 않는다. 열거할 항목만 불릿으로 두고, 원인→결과·설명·판단은 문장으로 쓴다.",
+    "   같은 층위 불릿이 8개를 넘으면 공통 주제로 묶어 문장 또는 상위 항목으로 합친다.",
+    "   하위 불릿은 단계·분류 같은 진짜 계층일 때만 쓴다.",
+    "",
+    "출력은 합친 마크다운만. 설명·코드펜스 금지.",
+    `첫 줄은 '${"#".repeat(range.level)} ${title.title}' 로 시작한다.`,
+    "",
+    "=== A. 지금 교재의 소단원 ===",
+    "```markdown",
+    sectionText,
+    "```",
+    "",
+    "=== B. 새 기록 ===",
+    "```markdown",
+    adopted,
+    "```",
+  ].join("\n");
+
+  const stripFence = (value) => value.replace(/^```(?:markdown)?\n/, "").replace(/\n```$/, "").trim();
+  const answer = stripFence(await complete(prompt, { maxTokens: 24000 }));
+  if (!answer.trim()) return { ok: false, reason: "빈 응답" };
+  if (!new RegExp(`^#{${range.level}}\\s+`).test(answer)) return { ok: false, reason: "형식 위반" };
+
+  // --- 안전장치: 문장은 다듬어질 수 있으므로 어절 단위로 남았는지 본다(70% 이상).
+  const SUFFIX = /(에서|에게|으로|부터|까지|이라|이며|하고|한다|된다|되며|하는|되는|에는|에도|은|는|이|가|을|를|의|에|로|와|과|도|만|며|함|음|됨|임|다)$/;
+  const stem = (value) => {
+    let out = value.toLowerCase();
+    if (!/[가-힣]/.test(out)) return out.replace(/s$/, "");
+    for (let i = 0; i < 2; i += 1) out = out.replace(SUFFIX, "");
+    return out;
+  };
+  const words = (line) =>
+    line
+      .split(/[^0-9A-Za-z가-힣]+/)
+      .map(stem)
+      .filter((word) => word.length >= 2);
+  const afterText = answer.replace(/[^0-9A-Za-z가-힣]/g, "").toLowerCase();
+  const survived = (raw) => {
+    const parts = [...new Set(words(raw))];
+    if (!parts.length) return true;
+    const hits = parts.filter((word) => afterText.includes(word)).length;
+    return hits / parts.length >= 0.7;
+  };
+  const contentLines = (value) =>
+    value
+      .split("\n")
+      .map((line) => line.trim())
+      .filter((line) => line.length >= 8 && !line.startsWith("![") && !line.startsWith("#"));
+
+  const lost = [...contentLines(sectionText), ...contentLines(adopted)].filter((line) => !survived(line));
+  if (lost.length) return { ok: false, reason: `내용 사라짐: ${lost[0].slice(0, 60)}` };
+
+  const images = (value) => new Set([...value.matchAll(/!\[[^\]]*\]\(([^)\s]+)/g)].map((match) => match[1]));
+  const lostImages = [...images(`${sectionText}\n${adopted}`)].filter((src) => !images(answer).has(src));
+  if (lostImages.length) return { ok: false, reason: `이미지 사라짐: ${lostImages[0]}` };
+
+  const nums = (value) => new Set(value.match(/\d+(?:[.,]\d+)?/g) || []);
+  const afterNums = nums(answer);
+  const lostNums = [...nums(`${sectionText}\n${adopted}`)].filter((value) => !afterNums.has(value));
+  if (lostNums.length) return { ok: false, reason: `수치 사라짐: ${lostNums.slice(0, 4).join(",")}` };
+
+  const head = range.lines.slice(0, range.start).join("\n").replace(/\s+$/, "");
+  const tail = range.lines.slice(range.end).join("\n").replace(/^\s+/, "");
+  const updated = `${head}\n\n${answer}\n${tail ? `\n${tail}` : ""}`;
   fs.writeFileSync(filePath, updated, "utf8");
 
-  if (!preserves(before, updated)) {
-    fs.writeFileSync(filePath, before, "utf8");
-    return { ok: false, reason: "내용 삭제 감지" };
-  }
-
   markMerged(id);
-  return { ok: true, reason: `'${title.title}' 에 덧붙임` };
+  return { ok: true, reason: `'${title.title}' 에 A* 병합` };
 }
 
 async function main() {
