@@ -166,17 +166,17 @@ function mergePrompt(sectionTitle, originBody, noteBlocks, manualLines) {
     "7) 제목 구조를 유지한다. A 의 소제목(#)은 레벨까지 그대로 둔다.",
     "   B 에만 있던 소제목은 기존 구조에 맞는 레벨로 넣어도 된다.",
     "8) 한 문장에 한 가지. 중복 수식어는 걷어낸다. 한국어 의학 교재 문체(~음/~함)로 쓴다.",
-    "9) 불릿을 늘리지 않는다. 열거할 항목만 불릿으로 두고, 원인→결과·설명·판단은 문장으로 쓴다.",
-    "   같은 층위 불릿이 8개를 넘으면 공통 주제로 묶어 문장 또는 상위 항목으로 합친다.",
-    "   하위 불릿은 단계·분류 같은 진짜 계층일 때만 쓴다.",
-    "10) 소단원 본문은 **3~5개의 주제 블록**으로 나눈다. 한 덩어리 문단으로 몰아 쓰지 않는다.",
-    "   · 블록 라벨은 병태생리·원인/위험인자·증상·진단·감별·치료·예후 중 해당하는 것을 쓴다.",
-    "   · 각 블록은 '**라벨:**' 로 시작하는 2~4문장짜리 문단 또는 짧은 불릿 묶음이다.",
-    "   · 비슷한 문장끼리 같은 블록에 모으고, 블록 사이는 빈 줄로 띄운다.",
-    "   · 블록이 5문장을 넘으면 다시 나눈다. 한 블록은 한 가지 질문에만 답한다.",
-    "   · 블록은 3~5개로 유지한다. 같은 라벨을 두 번 쓰지 않는다.",
-    "     내용이 많으면 '**치료(급성기):**'처럼 하위 라벨로 나눠 블록 수 안에서 해결한다.",
-    "   · 기존 소제목(#)이 있으면 그 아래에서 블록을 나눈다.",
+    "9) 꼭지 안의 하위 주제는 불릿 하나로 묶는다. 불릿 하나가 3~4문장이 되게 쓴다.",
+    "   · 한 문장짜리 불릿을 연달아 늘어놓지 않는다. 짧은 항목은 한 불릿으로 합친다.",
+    "   · 약물 목록·수치처럼 단순 열거는 한 불릿 안에서 쉼표·세미콜론으로 잇는다.",
+    "10) 소단원 본문은 **3~5개의 꼭지**로 나눈다. 꼭지는 병태생리·원인/위험인자·증상·진단·감별·치료·예후다.",
+    "   · 꼭지는 '**라벨:**' 한 줄로 열고, 그 아래에 하위 주제 불릿을 둔다.",
+    "   · 같은 라벨을 두 번 쓰지 않는다. 내용이 많으면 '**치료:**' 하나 아래 불릿을 늘린다.",
+    "   · 꼭지 안의 불릿은 서로 다른 하위 주제여야 한다. 같은 주제를 쪼개 여러 불릿으로 만들지 않는다.",
+    "11) 서로 다른 치료/감별 대상은 한 문단에 뭉치지 말고 각각 별도 불릿으로 쓴다.",
+    "   · 예: IBS 치료는 'IBS-D'·'IBS-C'·'통증우세형'을 각각 불릿 하나로 쓴다.",
+    "   · 예: 감별은 질환마다 불릿 하나로 쓰고, 그 안에 특징·진단·치료를 3~4문장으로 담는다.",
+    "   · 기존 소제목(#)이 있으면 그 아래에서 꼭지를 나눈다.",
     "",
     "출력은 합친 마크다운만. 설명·코드펜스 금지.",
     `첫 줄은 '${"#".repeat(3)} ${sectionTitle}' 로 시작한다.`,
@@ -333,11 +333,13 @@ async function mergeSection(file, current, origin, title, notes) {
     return hits / parts.length >= 0.7;
   };
   // 짧은 줄('외래 - ciprofloxacin…' 같은 15~20자)도 놓치지 않도록 8자 이상을 본다.
+  // 괄호 안 영문 정식명은 빠져도, 괄호 앞 한국어 이름이 남으면 통과시킨다(예: SBP 정식명).
+  const survivedLine = (line) => survived(line) || (line.includes("(") && survived(line.split("(")[0]));
   const lostOrigin = originBody
     .split("\n")
     .map((l) => l.trim())
     .filter((l) => l.length >= 8 && !l.startsWith("![") && !l.startsWith("#"))
-    .filter((l) => !survived(l));
+    .filter((l) => !survivedLine(l));
   if (lostOrigin.length) {
     return { ok: false, reason: `원본 내용 사라짐: ${lostOrigin[0].slice(0, 60)}` };
   }
@@ -349,7 +351,7 @@ async function mergeSection(file, current, origin, title, notes) {
     return { ok: false, reason: `이미지 사라짐: ${lostImages[0]}` };
   }
 
-  const lostManual = manual.filter((raw) => !survived(raw));
+  const lostManual = manual.filter((raw) => !survivedLine(raw));
   if (lostManual.length) {
     return { ok: false, reason: `손편집 내용 사라짐: ${lostManual[0].slice(0, 60)}` };
   }
