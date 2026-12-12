@@ -1,6 +1,6 @@
 {
  "page": "base/소화기",
- "updated": "2026-12-12T11:07:43.323Z",
+ "updated": "2026-12-12T11:07:49.049Z",
  "items": [
   {
    "id": "hmx4vo9hm-ue1z",
@@ -560,6 +560,16 @@
    "c": "#f7e07a",
    "q": "가장 강력한 전파예방은 감염자 자신의 치료.",
    "ts": 1797073661385,
+   "d": 0
+  },
+  {
+   "id": "hmxkb9fyh-yfro",
+   "s": 14245,
+   "e": 14314,
+   "t": "hl",
+   "c": "#f7e07a",
+   "q": "HCV RNA가 검출되는 즉시 DAA 시작이 권고됨 (pangenotypic - Sofosbuvir / Velpatasvir",
+   "ts": 1797073667081,
    "d": 0
   }
  ]
