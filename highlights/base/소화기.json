@@ -1,6 +1,6 @@
 {
  "page": "base/소화기",
- "updated": "2026-12-12T10:54:15.255Z",
+ "updated": "2026-12-12T10:54:52.632Z",
  "items": [
   {
    "id": "hmx4vo9hm-ue1z",
@@ -290,6 +290,16 @@
    "c": "#f7e07a",
    "q": "충수염·게실염의 medical treatment로 ceftriaxone + metronidazole 혹은 piperacillin/tazobact",
    "ts": 1797072853064,
+   "d": 0
+  },
+  {
+   "id": "hmxkasswd-o0o5",
+   "s": 9190,
+   "e": 9197,
+   "t": "hl",
+   "c": "#f7e07a",
+   "q": "appe OP",
+   "ts": 1797072890701,
    "d": 0
   }
  ]
