@@ -1,6 +1,6 @@
 {
  "page": "base/소화기",
- "updated": "2026-12-12T11:02:05.039Z",
+ "updated": "2026-12-12T11:03:39.354Z",
  "items": [
   {
    "id": "hmx4vo9hm-ue1z",
@@ -460,6 +460,16 @@
    "c": "#f7e07a",
    "q": "급성: HBsAg와 IgM anti-HBc가 모두 양성",
    "ts": 1797073323159,
+   "d": 0
+  },
+  {
+   "id": "hmxkb434i-tg41",
+   "s": 13272,
+   "e": 13325,
+   "t": "hl",
+   "c": "#f7e07a",
+   "q": "진단: Anti-HCV antibody(screening), HCV RNA(확진검사) titer",
+   "ts": 1797073417170,
    "d": 0
   }
  ]
