@@ -33,13 +33,30 @@ const CHROME_CANDIDATES = [
   "/usr/bin/google-chrome",
   "/usr/bin/chromium",
   "/usr/bin/chromium-browser",
-  `${process.env.HOME || ""}/.cache/ms-playwright/chromium_headless_shell-1248/chrome-linux/chrome-headless-shell`,
   "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
   "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
 ].filter(Boolean);
 
+/* Playwright 가 내려받은 Chromium — 버전 폴더 이름이 바뀌므로 찾아서 쓴다. */
+function playwrightChrome() {
+  const base = path.join(process.env.HOME || "", ".cache", "ms-playwright");
+  if (!fs.existsSync(base)) return null;
+  const names = fs.readdirSync(base).sort().reverse();
+  for (const name of names) {
+    if (!/^(chromium|chromium_headless_shell)-/.test(name)) continue;
+    const dir = path.join(base, name);
+    for (const sub of fs.readdirSync(dir)) {
+      for (const exe of ["chrome", "chrome-headless-shell"]) {
+        const candidate = path.join(dir, sub, exe);
+        if (fs.existsSync(candidate)) return candidate;
+      }
+    }
+  }
+  return null;
+}
+
 function findChrome() {
-  return CHROME_CANDIDATES.find((p) => fs.existsSync(p)) ?? null;
+  return CHROME_CANDIDATES.find((p) => fs.existsSync(p)) ?? playwrightChrome();
 }
 
 function esc(value) {
@@ -104,7 +121,7 @@ function answerIndex(item) {
   return -1;
 }
 
-function questionHtml(item, memos) {
+function questionHtml(item, memos, imgMap = {}) {
   const ai = answerIndex(item);
   const options = (item.options || [])
     .map((option, index) => {
@@ -113,8 +130,15 @@ function questionHtml(item, memos) {
       return `<li class="opt${correct}"><span class="n">${n}</span><span class="t">${esc(option)}</span></li>`;
     })
     .join("");
+  // 그림은 dist/mobile/assets/... 에 있다. 이 HTML 은 dist/pdf/ 에 임시로 쓰므로
+  // ../assets 로 두면 dist/assets 를 찾아 전부 깨진다.
+  // pdf_exam_images.py 가 만든 인쇄용 JPEG 가 있으면 그쪽(_img/)을 쓴다.
   const images = (item.images || [])
-    .map((src) => `<figure class="qimg"><img src="../${esc(String(src).replace(/^assets\//, "assets/"))}" alt="문제 그림"></figure>`)
+    .map((raw) => {
+      const src = String(raw).replace(/^(\.\/)+/, "");
+      const target = imgMap[src] ? `_img/${esc(imgMap[src])}` : `../mobile/${esc(src)}`;
+      return `<figure class="qimg"><img src="${target}" alt="문제 그림"></figure>`;
+    })
     .join("");
   const memo = memos[item.id];
   const answerText = ai >= 0 ? `${ai + 1}` : String(item.answer || "").trim() || "원문에 없음";
@@ -161,12 +185,14 @@ const PRINT_CSS = `
   .cover-lede { max-width: 120mm; margin: 0; font-size: 11pt; color: var(--soft); }
   .cover-meta { margin-top: 6mm; padding-top: 4mm; border-top: 1px solid var(--line); font-size: 9pt; color: var(--muted); }
 
-  .group { break-before: page; }
+  .group { break-before: page; position: relative; }
   .group-title {
     display: flex; align-items: baseline; justify-content: space-between; gap: 6mm;
     margin: 0 0 5mm; padding-bottom: 2.5mm; border-bottom: 2px solid var(--ink);
     font-size: 15pt; letter-spacing: -.02em;
   }
+  /* PDF 북마크용 투명 표식 — 화면·인쇄에서는 안 보이고 텍스트층에만 남는다 */
+  .pdfmark { position: absolute; top: 0; left: 0; font-size: 1px; color: #fff; pointer-events: none; }
   .group-count { font-size: 9pt; font-weight: 400; color: var(--muted); }
 
   .q { padding: 0 0 4.5mm; margin: 0 0 4.5mm; border-bottom: 1px solid var(--line); }
@@ -197,10 +223,10 @@ const PRINT_CSS = `
   p, li { orphans: 2; widows: 2; }
 `;
 
-function documentHtml({ title, kicker, lede, groups, total, memoInfo }) {
+function documentHtml({ title, kicker, lede, groups, total, memoInfo, imgMap = {} }) {
   const built = new Date();
   const heads = groups
-    .map((group) => `<section class="group"><h2 class="group-title"><span>${esc(group.title)}</span><span class="group-count">${group.items.length}문항</span></h2>${group.items.map((item) => questionHtml(item, memoInfo.memos)).join("")}</section>`)
+    .map((group) => `<section class="group">${group.marker ? `<span class="pdfmark" aria-hidden="true">${esc(group.marker)}</span>` : ""}<h2 class="group-title"><span>${esc(group.title)}</span><span class="group-count">${group.items.length}문항</span></h2>${group.items.map((item) => questionHtml(item, memoInfo.memos, imgMap)).join("")}</section>`)
     .join("\n");
   return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>${esc(title)}</title><style>${PRINT_CSS}</style></head>
 <body>
@@ -233,6 +259,52 @@ function printPdf(chrome, htmlPath, pdfPath) {
   }
 }
 
+/* Chrome 은 북마크(아웃라인)를 만들지 않는다 — pdf_outline.py 가 PDF 를 열어 심는다.
+ * 제목이 아니라 투명 표식(⟦D01⟧)으로 쪽을 찾으므로 제목 글자가 겹쳐도 안전하다. */
+function addOutline(pdfPath, items) {
+  if (!items.length) return;
+  const specPath = `${pdfPath}.outline.json`;
+  fs.writeFileSync(specPath, JSON.stringify({ items }), "utf8");
+  try {
+    const result = spawnSync("python3", [path.join(ROOT, "scripts", "pdf_outline.py"), pdfPath, specPath], {
+      cwd: ROOT,
+      encoding: "utf8",
+    });
+    if (result.status !== 0) {
+      const detail = (result.stderr || result.stdout || "").trim().split("\n").slice(-3).join(" ");
+      throw new Error(`PDF 북마크 생성 실패: ${detail}`);
+    }
+    if (result.stdout.trim()) console.log(result.stdout.trim());
+  } finally {
+    fs.rmSync(specPath, { force: true });
+  }
+}
+
+/* 기출 그림을 인쇄용 JPEG 로 줄여 dist/pdf/_img 에 만든다.
+ * 실패해도 빌드는 계속한다(그때는 원본 webp 를 ../mobile 에서 바로 쓴다). */
+function prepareImages() {
+  const outDir = path.join(PDF_DIR, "_img");
+  const mapPath = path.join(PDF_DIR, "_img.map.json");
+  const result = spawnSync(
+    "python3",
+    [path.join(ROOT, "scripts", "pdf_exam_images.py"), ITEMS_FILE, outDir, mapPath],
+    { cwd: ROOT, encoding: "utf8" },
+  );
+  if (result.stdout && result.stdout.trim()) console.log(result.stdout.trim());
+  if (result.status !== 0) {
+    console.warn(`! 그림 축소 실패 — 원본 그림으로 인쇄한다: ${(result.stderr || "").trim().slice(-200)}`);
+    fs.rmSync(mapPath, { force: true });
+    return {};
+  }
+  try {
+    return readJson(mapPath);
+  } catch {
+    return {};
+  } finally {
+    fs.rmSync(mapPath, { force: true });
+  }
+}
+
 function qnumValue(item) {
   const n = Number(String(item.qnum || "").replace(/[^0-9]/g, ""));
   return Number.isFinite(n) ? n : 0;
@@ -252,6 +324,7 @@ function main() {
   const items = readJson(ITEMS_FILE);
   const memoInfo = loadMemos();
   fs.mkdirSync(PDF_DIR, { recursive: true });
+  const imgMap = prepareImages();
 
   const divisionGroups = new Map();
   for (const item of items) {
@@ -264,7 +337,8 @@ function main() {
     .map(([name, list]) => ({
       title: name,
       items: list.slice().sort((a, b) => a.year - b.year || qnumValue(a) - qnumValue(b) || String(a.id).localeCompare(String(b.id))),
-    }));
+    }))
+    .map((group, index) => ({ ...group, marker: `⟦D${String(index + 1).padStart(2, "0")}⟧` }));
 
   const yearGroups = new Map();
   for (const item of items) {
@@ -276,16 +350,32 @@ function main() {
     .sort((a, b) => String(b[0]).localeCompare(String(a[0])))
     .map(([key, list]) => {
       const [year, kind] = key.split("|");
+      const label = `${year} ${kind === "전문의시험" ? "전문의시험" : "인트레이닝"}`;
       return {
-        title: `${year} ${kind === "전문의시험" ? "전문의시험" : "인트레이닝"}`,
+        year: String(year),
+        kind: kind === "전문의시험" ? "전문의시험" : "인트레이닝",
+        title: label,
         items: list.slice().sort((a, b) => qnumValue(a) - qnumValue(b) || String(a.id).localeCompare(String(b.id))),
       };
-    });
+    })
+    .map((group, index) => ({ ...group, marker: `⟦Y${String(index + 1).padStart(2, "0")}⟧` }));
+
+  /* 연도별 책갈피는 2단계 — 1단계 연도, 2단계 인트레이닝/전문의시험. */
+  const yearOutline = [];
+  let currentYear = "";
+  for (const group of byYear) {
+    if (group.year !== currentYear) {
+      currentYear = group.year;
+      yearOutline.push({ level: 1, title: `${group.year}년`, marker: group.marker });
+    }
+    yearOutline.push({ level: 2, title: group.kind, marker: group.marker });
+  }
 
   const jobs = [
     {
       file: "exam_by_division.pdf",
       html: "_exam_by_division.html",
+      outline: byDivision.map((group) => ({ level: 1, title: group.title, marker: group.marker })),
       doc: documentHtml({
         title: "단원별 기출문제",
         kicker: "가정의학과 기출 · 단원별",
@@ -293,11 +383,13 @@ function main() {
         groups: byDivision,
         total: items.length,
         memoInfo,
+        imgMap,
       }),
     },
     {
       file: "exam_by_year.pdf",
       html: "_exam_by_year.html",
+      outline: yearOutline,
       doc: documentHtml({
         title: "연도별 기출문제",
         kicker: "가정의학과 기출 · 연도별",
@@ -305,6 +397,7 @@ function main() {
         groups: byYear,
         total: items.length,
         memoInfo,
+        imgMap,
       }),
     },
   ];
@@ -315,11 +408,13 @@ function main() {
     fs.writeFileSync(htmlPath, job.doc, "utf8");
     try {
       printPdf(chrome, htmlPath, pdfPath);
+      addOutline(pdfPath, job.outline);
       console.log(`${job.file}: ${Math.round(fs.statSync(pdfPath).size / 1024)}KB`);
     } finally {
       fs.rmSync(htmlPath, { force: true });
     }
   }
+  fs.rmSync(path.join(PDF_DIR, "_img"), { recursive: true, force: true });
   console.log(`기출 PDF 완료 — 단원별 ${byDivision.length}묶음 · 연도별 ${byYear.length}묶음 · 메모 ${Object.keys(memoInfo.memos).length}건(${memoInfo.source})`);
 }
 

@@ -42,23 +42,30 @@ def main() -> int:
 
     for item in items:
         title = " ".join(str(item.get("title", "")).split())
-        if not title:
+        marker = " ".join(str(item.get("marker", "")).split())
+        if not title and not marker:
             continue
-        needle = title[:30]
         page = None
-        for pno in range(cursor, doc.page_count):
-            # 줄 전체가 제목과 같아야 한다 — 표지의 '가정의학과 전문의' 같은 부분 일치를 막는다
-            lines = [line.strip() for line in doc[pno].get_text().split("\n")]
-            if title in lines:
-                page = pno
-                break
+        # 투명 표식이 있으면 그것으로 쪽을 찾는다 — 제목 글자가 다른 줄과 겹쳐도 안전하다.
+        if marker:
+            for pno in range(cursor, doc.page_count):
+                if marker in doc[pno].get_text():
+                    page = pno
+                    break
+        if page is None and title:
+            for pno in range(cursor, doc.page_count):
+                # 줄 전체가 제목과 같아야 한다 — 표지의 '가정의학과 전문의' 같은 부분 일치를 막는다
+                lines = [line.strip() for line in doc[pno].get_text().split("\n")]
+                if title in lines:
+                    page = pno
+                    break
         if page is None:
             continue
 
         level = int(item.get("level") or 1)
         level = max(1, min(level, last_level + 1))
         last_level = level
-        toc.append([level, title, page + 1])
+        toc.append([level, title or marker, page + 1])
         cursor = page
 
     if not toc:

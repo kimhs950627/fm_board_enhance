@@ -1,6 +1,10 @@
 name: build-and-deploy
 
 on:
+  # 메모는 언제든 바뀌므로 그날 판으로 기출 PDF 두 권을 새로 인쇄한다.
+  # 21:00 UTC = 06:00 KST — nightly(04:00 KST) 커밋이 끝난 뒤.
+  schedule:
+    - cron: "0 21 * * *"
   push:
     branches: [main]
     paths:
@@ -54,7 +58,7 @@ jobs:
           test "$(fc-list :lang=ko | wc -l)" -gt 0
 
       - name: Install PDF outline tool
-        run: python3 -m pip install --break-system-packages --quiet pymupdf
+        run: python3 -m pip install --break-system-packages --quiet pymupdf pillow
 
       - uses: browser-actions/setup-chrome@v1
         id: chrome
@@ -72,7 +76,8 @@ jobs:
         if: hashFiles('exam/items.json') != ''
         run: node scripts/build_mobile.mjs
 
-      # 기출문제 PDF 두 권(단원별·연도별) — 메모(memos/u)를 함께 인쇄한다
+      # 기출문제 PDF 두 권(단원별·연도별) — 메모(memos/u)를 함께 인쇄한다.
+      # 매일 06:00 KST schedule 로도 돌아서, 메모가 언제 바뀌었든 그날 판으로 다시 인쇄된다.
       - name: Build exam PDFs
         if: hashFiles('dist/mobile/items.json') != ''
         env:
