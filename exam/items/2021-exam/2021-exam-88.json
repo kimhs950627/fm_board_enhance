@@ -9,8 +9,8 @@
  ],
  "answer": "2",
  "answer_source": "pplx",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "32세 남자의 요도 분비물과 요도 끝 발적, 배양에서 세포내 쌍구균 음성이라는 정보만으로 치료를 확정할 수 없다. 근거 문서에는 성매개 감염의 진단·치료 내용이 없어 세프트리악손과 아지트로마이신, 독시사이클린 등의 선택 기준을 제시할 수 없다. 문항에 기록된 정답은 참고할 수 있으나 근거 문서 범위 밖이므로 해설 근거로 사용하지 않는다. 따라서 정답은 확정하지 않고, 요도염은 원인 병원체 확인과 임상 맥락에 따라 치료한다는 일반 원칙만 둔다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "kr",
  "images_hint": [],
  "flags": [
   "options_incomplete"

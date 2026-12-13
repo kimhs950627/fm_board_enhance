@@ -10,8 +10,8 @@
  ],
  "answer": "2",
  "answer_source": "pplx",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "가슴관삽관이 정답이다. 증상이 거의 없는 환자에서는 보존적 관찰이 가능하지만[2][4], 호흡곤란이 있는 경우에는 입원 치료가 우선이다[2][4]. 단순흡인은 임상적으로 안정적인 환자에서 고려되며[3], 흉관은 흡인 실패 또는 흡인 적응이 안 되는 경우 시행한다[3]. VATS와 개흉수술은 지속적 공기 누출이나 재발 방지에 고려하는 치료로 초기 처치가 아니다[2][3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "번호미상"

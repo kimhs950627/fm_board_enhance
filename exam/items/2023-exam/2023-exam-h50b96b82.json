@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "pplx",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2번 항생제 정주이다. 다만 근거 문서에는 요로결석에서 항생제 정주를 1차 치료로 권고하는 내용이 없어 이 정답의 직접 근거는 문서 범위에서 확인되지 않는다[1][5]. 문서는 통증에 NSAID나 아편유사제를 쓰고, 5 mm 이상이거나 신장에 가까운 큰 결석은 제거가 필요할 수 있으며, 무증상 작은 결석은 추적 관찰할 수 있다고 한다[5][6][7]. 수분 섭취는 소변량 2–2.5 L 이상을 목표로 권고되지만[7], 이 문항의 정답을 수분 공급 증가로 확정할 근거는 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
  "images_hint": [],
  "flags": [
   "split"

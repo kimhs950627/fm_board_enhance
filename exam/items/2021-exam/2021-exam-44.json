@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문 표기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3번 해리장애이다. 사망한 남편이 살아 있다며 혼란스러운 모습을 보였으나 의식은 있었고 수시간 후 회복되었으며 진찰·혈액·뇌 CT상 특이사항이 없었다는 점에서, 신체적 원인을 충분히 평가해 배제한 뒤 DSM-5-TR 기준으로 진단하는 해리장애에 부합한다[1][2][3]. 망상장애나 정신분열병은 이 문서의 해리장애 하위 진단 체계와 다른 범주이고, 전환장애와의 세부 감별 기준은 제시된 근거에 없다[1][2][3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "answer_uncertain"

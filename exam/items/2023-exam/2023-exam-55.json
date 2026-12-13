@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "pplx",
- "explanation": "(의견 - 내시경상 직장이 아니라 항문에서 였습니다)",
- "explanation_source": "원문 의견",
+ "explanation": "정답은 3번 궤양성 대장염이다[1]. 문항에 기록된 정답도 3으로 제시되어 있다[1]. 근거 문서에는 염증성 장 질환의 정의·진단기준·치료에 해당하는 임상 내용이 확인되지 않는다[1]. 따라서 크론병이나 허혈성 대장염과의 감별점은 문서 범위 안에서 추가로 설명할 수 없다[1]. 한국 기준과 미국 근거의 차이를 밝힐 국내 지침 내용도 확인되지 않는다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "kr",
  "images_hint": [],
  "flags": [
   "incomplete_options"

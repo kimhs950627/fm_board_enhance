@@ -9,8 +9,8 @@
  ],
  "answer": "atropine 투여",
  "answer_source": "작성자 추정",
- "explanation": "p268 기출문제집 설명 보니 atropine 인것 같은데 맞는 확실히는..",
- "explanation_source": "기출문제집",
+ "explanation": "기록된 정답은 atropine 투여이나, 근거 문서에는 NTG 복용 후 저혈압의 처치나 atropine 적응이 제시되지 않아 확정할 수 없습니다. STEMI는 지속적 허혈 증상과 연속 두 유도 이상의 ST분절 상승으로 임상 진단하며, V2–V3는 연령·성별별 기준을 적용합니다[1][2][3]. 심전도가 초기 진단의 핵심이고 심근 MRI는 급성기 진단에 통상 쓰지 않습니다[4][5]. 국내 지침 발췌에도 해당 치료·금기 내용이 없어 한국 기준과의 차이도 판단할 수 없습니다[6].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "uncertain"

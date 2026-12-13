@@ -13,10 +13,10 @@
   "GnRH agonist",
   "Levonogestrel-IUS"
  ],
- "answer": null,
+ "answer": "4",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 4) NSAIDS이다. 국내 지침은 초경 직후 과다월경 조절이 필요할 때 NSAIDs로 일시적 조절을 시도할 수 있다고 하며, 16세는 2차 성징 완성 이후로 짧은 기간 경구 피임제도 상의 후 고려할 수 있다[1]. 다만 장기 경구 피임제는 축 억제로 월경량 감소나 무월경을 초래할 수 있어[1] 빠른 일시 조절에는 NSAIDs가 적절하다. 경구 피임제(3)는 단기 사용 고려 대상이나 장기 사용 주의가 필요하다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "kr",
  "images_hint": [],
  "flags": [
   "R-type",

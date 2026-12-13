@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "pplx",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답을 근거 문서만으로 확정할 수 없어 answer는 null로 둔다[1]. 구진비늘질환은 단일 질환이 아니라 여러 질환을 포함하는 피부 양상이므로 지루각화증인지 건선인지 등을 먼저 감별해야 한다[1]. 제시된 근거에는 이 병변의 진단 기준이나 감별에 필요한 임상 내용이 없고, 국내 지침 발췌에도 관련 임상 내용이 없다[1]. 따라서 지루각화증을 정답으로 단정하지 않고 개념 설명만 제시한다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "split",

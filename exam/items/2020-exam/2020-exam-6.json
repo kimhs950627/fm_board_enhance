@@ -15,8 +15,8 @@
  ],
  "answer": "9",
  "answer_source": "oe",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "기록된 정답은 9) Levonogestrel-IUS이다. 제공된 국내 지침 범위에서는 45세 월경과다의 장기 약물 선택을 직접 규정하지 않으므로, 간효소 상승과 월경 불규칙만으로 다른 전신 호르몬제를 확정할 근거는 제한적이다[2]. 따라서 문서 범위 내에서는 기록된 정답 9를 따르되, 장기 사용 전 전문의 상담이 필요하다는 일반 원칙만 적용한다[2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "kr",
  "images_hint": [],
  "flags": [
   "R-type",

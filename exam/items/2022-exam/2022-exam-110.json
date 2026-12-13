@@ -9,8 +9,8 @@
  ],
  "answer": "1",
  "answer_source": "pplx",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1) 코위관 감압이다. 충수절제술 후 복통과 장 팽만은 장폐쇄를 의심하게 하며, 우선 금식과 정맥 수액·전해질 보충 및 코위관 흡인 등 보존적 치료를 시행한다[5][6]. 개복술은 기계적 폐쇄의 원칙적 치료이나 수술 시점 판단이 중요해 초기 감압을 대체하지 않는다[3][7].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "options_incomplete"

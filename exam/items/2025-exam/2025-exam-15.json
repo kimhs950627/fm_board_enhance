@@ -10,8 +10,8 @@
  ],
  "answer": "2",
  "answer_source": "pplx",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2번이다. 고관절 통증과 절뚝거림은 문진·진찰과 단순 X-ray로 평가를 시작하고 관절 내 원인과 관절 외 원인을 감별하는 것이 핵심이다[1][4]. 다만 제시된 근거에는 일과성 고관절 활액막염의 NSAIDs 투여 및 활동 제한을 직접 뒷받침하는 내용이 없어, 이 선택지는 기록된 정답으로만 제시한다. 즉시 관절 배농이나 교정절골술은 근거 문서에서 이 환아의 적응으로 확인되지 않는다[5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "split"

@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "pplx",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 5) 만성단순태선(Lichen simplex chronicus)이다[1]. 아토피 피부염 병력과 수개월간 밤마다 심하게 긁은 병력, 경계가 비교적 뚜렷한 갈색 태선화 판과 긁은 자국이 국소적으로 나타난 점이 만성단순태선에 부합한다[1]. 발열 등 전신 증상이 없고 체부와 사지에 유사 병변이 없다는 점도 국소성 병변으로 설명된다[1]. 기록된 정답도 5로 제시되어 있어 다른 선택지보다 우선한다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "kr",
  "images_hint": [],
  "flags": [
   "split"

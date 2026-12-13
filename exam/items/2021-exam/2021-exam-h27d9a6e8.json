@@ -11,8 +11,8 @@
  ],
  "answer": "3,4",
  "answer_source": "pplx",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "근거 문서에는 요로감염의 정의, 진단기준, 치료 약물, 용량에 관한 임상 내용이 없습니다. 따라서 제시된 소변검사와 CRP만으로 항생제 선택을 확정할 수 없습니다. 문항에 기록된 정답은 3,4로 표시되어 있으나 근거 문서로 선택 이유를 뒷받침할 수는 없습니다. 국내 기준도 제시되지 않아 문서 범위에서는 정답 확정을 보류합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "kr",
  "images_hint": [],
  "flags": [
   "no_qnum"

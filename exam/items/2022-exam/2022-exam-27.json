@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "제시된 근거 문서에는 말초신경·신경이음부·근육 질환의 임상 내용이 없어 정답을 확정할 수 없습니다[1]. 따라서 반복성 하지마비에서 어떤 검사를 우선할지는 근거 범위에서 단정하지 않습니다[1]. 기록된 정답은 참고할 수 있으나 근거 문서만으로 해설하지 않습니다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "kr",
  "images_hint": [],
  "flags": [
   "split"

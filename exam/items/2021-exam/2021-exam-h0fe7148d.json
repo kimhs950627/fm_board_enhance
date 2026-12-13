@@ -15,8 +15,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "문항의 임상 정보가 R-type 5-6번으로만 제시되어 질환을 특정할 수 없고, 근거 문서에도 해당 분류나 감별 기준이 없습니다[1][2]. 따라서 보기 중 정답을 확정할 수 없습니다. 노인의학 범위에서도 이 문항에 직접 대응하는 진단·치료 기준은 확인되지 않습니다[1][5]. 원문 문항과 국내 지침을 직접 확인해야 합니다[2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
  "images_hint": [],
  "flags": [
   "option_bank",

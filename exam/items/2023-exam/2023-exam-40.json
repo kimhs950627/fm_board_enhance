@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "pplx",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "기록된 정답은 4번 자궁내장치(IUD)이다[7]. 다만 근거 문서에는 IUD나 무월경 치료에 대한 직접 언급이 없어 기전과 적응은 문서 범위에서 확정할 수 없다[7]. 문서에서는 PCOS를 당뇨병과 심혈관 질환 위험이 높은 대사증후군의 한 형태로 보아 대사 평가가 중요하다고만 제시한다[7].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "split"

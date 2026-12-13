@@ -10,8 +10,8 @@
  ],
  "answer": "1",
  "answer_source": "pplx",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "근거 문서만으로는 정답을 확정할 수 없습니다. 제시된 자료는 피부과 기타 항목의 질환별 진단기준이나 감별 기준을 포함하지 않고, 신경섬유종증과 다른 결절성 질환을 구분할 임상 근거도 제공하지 않습니다[1]. 따라서 기록된 정답 1을 근거 문서 범위 안에서 검증할 수 없어 개념 설명만 남깁니다[1]. 실제 진단은 피부과 전문의 상담이 필요하다는 원칙만 확인됩니다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "split"

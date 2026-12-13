@@ -129,6 +129,13 @@ async function pplxBrief(div, topic) {
   return text;
 }
 
+/* 진행률은 Discord 웹훅으로 남긴다(discord-noti). */
+function notifyProgress(message) {
+  try {
+    spawnSync("discord-noti", [message], { encoding: "utf8", timeout: 60000 });
+  } catch { /* 알림 실패는 무시 */ }
+}
+
 /* ---------- 해설 생성 ---------- */
 
 function promptFor(brief, krBrief, rows) {
@@ -258,7 +265,9 @@ async function main() {
 
   let done = 0;
   let failed = 0;
+  let index = 0;
   for (const group of targets) {
+    index += 1;
     // 근거: OE → pplx → (아래) 국내 지침 발췌. 하나도 없으면 모델 지식으로 쓴다.
     let brief = null;
     try {
@@ -287,6 +296,7 @@ async function main() {
       failed += group.rows.length;
       continue;
     }
+    notifyProgress(`fm_board_enhance 해설 ${index}/${targets.length} 주제 — 누적 ${done}문항 저장`);
     const rows = LIMIT ? group.rows.slice(0, LIMIT) : group.rows;
     for (let i = 0; i < rows.length; i += PER_TOPIC) {
       const batch = rows.slice(i, i + PER_TOPIC);
@@ -305,6 +315,7 @@ async function main() {
     }
   }
   log(`끝 — 저장 ${done} · 실패 ${failed}`);
+  notifyProgress(`fm_board_enhance 해설 생성 완료 — 저장 ${done}건 · 실패 ${failed}건`);
 }
 
 main().catch((error) => {

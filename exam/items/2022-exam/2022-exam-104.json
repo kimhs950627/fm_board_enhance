@@ -9,8 +9,8 @@
  ],
  "answer": "가스트린 검사",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "근거 문서에는 가스트린 검사나 24시간 산도검사에 관한 내용이 없어 정답을 확정할 수 없습니다. 문서 범위에서는 소화성궤양 등에서 H. pylori 검사가 권고되고[3], 항체검사는 제균 확인에 쓰지 않는다고만 제시됩니다[2]. 따라서 이 근거만으로는 제시된 선지 중 적절한 검사를 판단할 수 없습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "fragment"

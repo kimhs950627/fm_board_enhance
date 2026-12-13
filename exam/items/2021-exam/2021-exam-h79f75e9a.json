@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "pplx",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2번 azithromycin이다. 20세 남성이고 활력징후가 안정적이며 양폐하엽 침윤이 있는 외래 폐렴 임상상이므로 중증도 평가 후 외래 치료를 고려한다[1][2]. 근거 문서에는 외래 항생제 선택의 세부 기준이 없어 azithromycin이 macrolide 계열이라는 점 이상은 단정하지 않는다[1][2]. amoxicillin과 ceftriaxone은 문서 범위에서 이 임상상의 선택 근거가 제시되지 않았다[1][2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "no_answer"

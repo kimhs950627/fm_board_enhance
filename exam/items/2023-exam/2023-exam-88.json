@@ -11,8 +11,8 @@
  ],
  "answer": "안심시키기",
  "answer_source": "원문",
- "explanation": "impression : 2교시 88번 : 성장통\nplan : 2교시 88번 : 병력상 성장통이 의심되므로 안심시키고 경과관찰 함.",
- "explanation_source": "원문",
+ "explanation": "제시된 근거 문서에는 이 소아 골격계 통증 문항의 임상 양상과 선택지에 대한 진단·치료 내용이 포함되어 있지 않습니다[1][2][3][4]. 따라서 정답 선지를 확정할 수 있는 근거가 부족합니다. 기록된 정답인 안심시키기도 근거 문서만으로는 검증되지 않습니다. 소아 골격계 질환은 특정 진단에 따라 접근이 달라지므로 전문의 평가가 필요하다는 일반 원칙만 서술할 수 있습니다[3][4].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "option_order_uncertain"

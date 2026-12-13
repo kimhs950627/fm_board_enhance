@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "pplx",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "근거 문서에는 요로감염 관련 임상 내용이 없어 80세 여성의 옆구리 통증과 소변검사 소견만으로 항생제를 확정할 수 없습니다. 문항에 기록된 정답은 3으로 표시되어 있으나 근거 문서에는 ceftriaxone 선택을 뒷받침하는 진단기준이나 치료 지침이 없습니다. 따라서 문서 범위에서는 개념 설명만 가능하고 정답 확정은 보류합니다. 국내 지침도 요로감염 내용을 제공하지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "kr",
  "images_hint": [],
  "flags": [
   "split"

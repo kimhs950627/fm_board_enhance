@@ -9,8 +9,8 @@
  ],
  "answer": "FMS? rheumatica poly?",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1번 스테로이드이다. 전신 근육통에서 ESR 상승은 섬유근통의 진단 소견이 아니라 모방 질환 감별 검사에서 염증성 질환을 시사하므로 스테로이드 치료를 우선한다[3]. 섬유근통은 압통점이 없어도 진단 가능하고 두통이 없어도 배제되지 않는다[1][3]. TCA와 가바펜틴은 섬유근통의 보조 약물로 제시되나[4], ESR 상승이 있는 염증성 감별 상황을 설명하지 못한다[3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
  "images_hint": [],
  "flags": [
   "answer_uncertain"

@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2번으로, 음주 한도 초과 시 단기 중재를 제공하는 접근에 부합한다[4]. 환자가 건강상 필요성은 이미 알고 직업상 어려움을 호소하므로, 끊을 때와 마실 때의 장점을 함께 논의해 양가감정을 탐색하는 동기강화 상담이 적절하다[2]. 4번의 경고나 5번의 강권은 이미 알고 있는 환자에게 일방적 설득이 되어 문서의 단기 중재·동기강화 취지와 거리가 있다[4][2]. 1번과 3번도 환자의 상황과 치료 준비도를 먼저 반영하지 않아 우선순위가 아니다[4][2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "uncertain_answer"

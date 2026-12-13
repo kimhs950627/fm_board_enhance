@@ -9,8 +9,8 @@
  ],
  "answer": "meropenem + levofloxacin",
  "answer_source": "작성자 추정",
- "explanation": "저는 입원중에 발생한거라 이거 골랐는데 잘 모르겠어요ㅜ",
- "explanation_source": "작성자 메모",
+ "explanation": "정답은 3번 meropenem + levofloxacin이다. 정신병동 입원 중 악화된 폐렴은 중증도와 입원 치료 필요성을 먼저 평가한다[1][2]. 근거 문서는 입원 폐렴에서 베타락탐 계열과 호흡기 fluoroquinolone을 포함한 치료를 고려할 수 있다고 제시하므로 meropenem과 levofloxacin 병합이 기록 정답과 부합한다[1][2]. 다만 세부 적응증과 용량은 문서에 없어 원문 지침 확인이 필요하다[1][2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "uncertain"

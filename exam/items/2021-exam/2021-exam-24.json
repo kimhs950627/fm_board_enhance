@@ -9,8 +9,8 @@
  ],
  "answer": "2",
  "answer_source": "pplx",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "제공된 근거 문서는 알PDF 제품 소개와 기능 안내만 포함하고 매독의 병기·치료 기준을 담고 있지 않다. 따라서 8개월 전 증상 후 무치료 경과라는 정보만으로 페니실린 투여 횟수를 근거 문서 안에서 확정할 수 없다. 문항에 기록된 정답은 참고할 수 있으나 근거 문서 범위 밖이므로 해설의 근거로 삼지 않는다. 정답은 확정하지 않고, 매독 치료는 병기와 임상 상황에 따라 결정된다는 일반 원칙만 서술한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "kr",
  "images_hint": [],
  "flags": [
   "recalled",

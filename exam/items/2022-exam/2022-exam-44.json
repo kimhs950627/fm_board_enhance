@@ -10,8 +10,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답을 확정할 수 없습니다. 제시된 근거는 임신 중 내분비 질환에서 호르몬 해석이 달라지고 정상 임신 증상과 겹쳐 진단이 어렵다는 점만 확인됩니다[1][2]. 대한갑상선학회 권고안이 임신 중·산후 갑상선 질환을 다룬다는 범위는 있으나[3], 임신 중 유두암의 수술·추적·약물 치료 선택을 뒷받침하는 내용은 없습니다. 따라서 기록된 정답 5도 선지 구성과 맞지 않아 확정하지 않고, 산과·내분비 전문의 상담이 필요하다는 개념 설명만 제시합니다[3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -11,8 +11,8 @@
  ],
  "answer": "PTSD",
  "answer_source": "원문 표시(불확실)",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "제공된 근거에는 외상 및 스트레스 관련 장애의 정의·진단기준·치료 내용이 없어 정답을 확정할 수 없다[1]. 문항에 기록된 정답은 PTSD로 제시되어 있으나, 근거 문서만으로는 주요 우울증이나 급성스트레스 장애와의 감별을 설명할 수 없다[1]. 따라서 이 해설은 개념 설명만 하며 정답 선지는 확정하지 않는다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "kr",
  "images_hint": [],
  "flags": [
   "uncertain_answer"

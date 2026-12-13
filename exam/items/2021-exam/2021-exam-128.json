@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "근거 문서는 신생아 호흡곤란과 청색증이 출생 후 12~24시간 내 나타날 수 있고 동맥관 단락과 관련될 수 있다고만 설명한다[1][2]. 일과성 빈호흡의 진단 기준이나 방사선 소견, 산소 반응에 따른 감별은 제시하지 않아 정답을 확정할 수 없다[1][2]. 따라서 신생아 초기 호흡곤란은 감별이 필요하다는 일반 원칙만 설명한다[1][2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "split"

@@ -11,8 +11,8 @@
  ],
  "answer": "fibrates",
  "answer_source": "작성자",
- "explanation": "lab 다른 수치들도 있었으나 기억은 안나고 TG가 높아 fibrates 골랐습니다.",
- "explanation_source": "작성자",
+ "explanation": "정답은 5번 fibrates이다. 중성지방이 400 mg/dL 이상이면 LDL-C를 직접 측정하도록 권고하며[2], 스타틴이 1차 선택약제라는 기본 원칙은 있으나[1] 이 문항의 높은 중성지방혈증에서는 fibrate가 필요한 처치로 기록되어 있다. ezetimibe 등 대안 약제의 구체적 근거는 이 문서에서 확인되지 않는다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
  "images_hint": [],
  "flags": [
   "1교시"

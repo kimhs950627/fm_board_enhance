@@ -9,10 +9,10 @@
   "기존약증량",
   "arb로 변경"
  ],
- "answer": null,
+ "answer": "1",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1번 ccb로 변경이다. ACE 억제제와 ARB는 태아 기형과 양수과소 때문에 임신 중 금기이므로 임신을 계획하면 즉시 다른 약제로 대체합니다[1][2][5]. 유지요법의 1차 약제는 labetalol 또는 nifedipine이며 nifedipine은 CCB이므로 변경 대상으로 적절합니다[1][2]. 일반적 베타차단제에는 atenolol처럼 권고되지 않는 약제가 포함될 수 있어 단순히 bb로 변경한다고 답하기는 어렵습니다[1][2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2022,

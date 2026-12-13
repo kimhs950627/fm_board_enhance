@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "gemini",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "제공된 근거는 손목터널증후군의 진단과 치료를 중심으로 정리되어 있어 노뼈끝 골절의 상방 전위나 골밀도 수치에 따른 치료 선택을 다루지 않는다[1]. 따라서 이 문항의 정답은 근거 범위 안에서 확정할 수 없다. 보기별 도수정복·석고 고정·경피 고정·금속판 고정의 적응증은 문서에 제시되지 않았으므로 일반 원칙만으로 정답을 단정하지 않는다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "recall",
