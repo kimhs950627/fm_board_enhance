@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:21:05.893Z",
+ "updated": "2026-12-13T05:21:15.959Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -284,6 +284,10 @@
   "2023-training-80": {
    "text": "이전에 반복적으로 보인 6mm 이하 폐결절이므로 category II, annual LDCT f/u",
    "updated": "2026-12-13T05:14:05.029Z"
+  },
+  "2025-exam-75": {
+   "text": "\n\n\n정답은 4번, 석면폐증(Asbestosis)입니다. 수개월에 걸쳐 진행하는 운동 시 호흡곤란과 마른기침, 양측 폐기저부의 미세 수포음, 석회화된 흉막판이 함께 있으면 석면 노출에 의한 미만성 간질성 폐섬유화에 가장 부합합니다. 광산 근무 중 석면에 노출되었을 가능성이 높습니다.\n\n근거\n\n- 석면폐증의 임상 진단 기준은 신뢰할 만한 석면 노출력, 적절한 잠복기, 폐섬유화의 영상 소견, 폐활량·확산능 감소, 양측 후방 흡기 수포음입니다.[1]\n\n- 잠복기는 보통 15~20년입니다. 이 환자는 20년간 광산에서 일했으므로 맞습니다.[2]\n\n- 흉막판은 양측 후하방 벽측 흉막과 횡격막 면에 분포하며, 석면 노출의 표지자입니다. 단순 흉부 X선에서 석회화된 흉막판이 보이면 석면 노출을 강하게 시사합니다.[3]\n\n- 석면폐증 환자의 69.1%에서 흉막판이 있었고, 과민성 폐렴에서는 없었습니다.[4]\n\n오답 감별\n\n- 규폐증: 상엽과 후방 우세의 결절성 음영이 특징이고, 흉막판은 특징적 소견이 아닙니다. 이 환자의 소견은 기저부 우세 망상 섬유화와 흉막판이어서 맞지 않습니다.\n\n- 진폐증: 석면폐증을 포함하는 상위 범주의 용어입니다. 가장 구체적인 진단은 석면폐증입니다.\n\n- 폐암: 30갑년 흡연력과 석면 노출이 겹쳐 위험이 크게 높아지는 합병증이며 추적 관찰이 필요합니다. 그러나 이 임상 양상(미세 수포음, 기저부 섬유화)의 주된 진단은 아닙니다.[1]\n\n- 과민성 폐렴: 채소밭 일(곰팡이·유기 항원)이 혼동을 줄 수 있습니다. 그러나 흉막판은 석면 노출에 특징적인 소견이고, 과민성 폐렴에서는 관찰되지 않았습니다.[4]\n\n다음 단계\n\n- HRCT, 폐기능검사(제한성 장애, DLCO 감소)를 시행합니다.\n\n- 다른 원인의 간질성 폐질환을 배제합니다. 확진을 위해 폐생검이 일상적으로 필요하지는 않습니다.[2]\n\n- 특이 약물치료는 없습니다. 금연, 추가 노출 차단, 저산소증 시 산소 투여, 인플루엔자·폐렴구균 백신 접종을 시행합니다.[2]\n\n- 폐암과 중피종 발생에 대한 감시가 필요합니다.\n\n\n석면폐증에 흡연력이 겹친 이 환자에서 폐암 선별검사를 어떻게 할지 알아보시겠습니까?\n\nReferences\n\nPulmonary Complications of Asbestos Exposure. Lordi GM, Reichman LB. American Family Physician. 1993;48(8):1471-7.\n\nBiological Responses to Asbestos Inhalation and Pathogenesis of Asbestos-Related Benign and Malignant Disease. Solbes E, Harper RW. Journal of Investigative Medicine : The Official Publication of the American Federation for Clinical Research. 2018;66(4):721-727. doi:10.1136/jim-2017-000628.\n\nCase 20-1997. Scully RE, Mark EJ, McNeely WF, Ebeling SH, Phillips LD. The New England Journal of Medicine. 1997;336(26):1895-903. doi:10.1056/NEJM199706263362608.\n\nHigh-resolution computed tomography features of asbestosis versus fibrotic hypersensitivity pneumonitis: an observational study. Ma R, Li S, Wang Y, et al. BMC Pulmonary Medicine. 2022;22(1):207. doi:10.1186/s12890-022-01967-3.\n\n",
+   "updated": "2026-12-13T05:21:13.272Z"
   }
  },
  "cases": {
