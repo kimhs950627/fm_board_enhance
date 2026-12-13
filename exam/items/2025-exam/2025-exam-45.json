@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "pplx",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "제시된 근거 문서는 부신기능부전과 부신 우연종 중심이며 갈색세포종의 진단 검사를 다루지 않습니다[1][4]. 국내 지침 발췌도 부신 수질의 카테콜아민 분비만 설명할 뿐 검사 선택은 제시하지 않습니다. 따라서 24시간 요 메타네프린 검사를 근거 범위 안에서 확정할 수 없습니다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "option_block_precedes_stem",

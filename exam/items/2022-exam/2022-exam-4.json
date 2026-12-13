@@ -9,8 +9,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "음성예측도 96% 니까, 검사음성일때 질병일 확률은 4%로 손쉽게 푸는 문제였네요..!",
- "explanation_source": "원문",
+ "explanation": "음성예측도 96%는 검사 음성일 때 질병이 없을 확률이 96%라는 뜻이다. 따라서 검사 음성일 때 질병이 있을 확률은 100%−96%=4%이며 2번이 정답이다. 기록된 정답 4는 선택지 번호가 아니라 4% 값을 가리킨 것으로 해석된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "split"

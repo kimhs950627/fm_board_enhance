@@ -9,8 +9,8 @@
  ],
  "answer": "2",
  "answer_source": "gemini",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "유방암으로 타목시펜을 복용 중인 환자에서는 호르몬요법이 금기이므로 혈관운동증상 치료에 사용하지 않습니다[4][8]. 호르몬 민감성 암에서는 호르몬요법을 피하는 것이 원칙이며[4][8], 이 경우 비호르몬 대안으로 SSRI/SNRI를 사용할 수 있습니다[4][8]. 플루옥세틴은 SSRI에 해당하므로 정답입니다. 티볼론은 호르몬요법에 해당하여 피해야 하고, 부스피론은 근거 문서에서 혈관운동증상 치료제로 제시되지 않았습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "ocr",

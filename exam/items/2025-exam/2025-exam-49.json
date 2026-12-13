@@ -10,8 +10,8 @@
  ],
  "answer": "4",
  "answer_source": "pplx",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "제시된 근거에는 포괄성·지속성·첫의료접촉·조정기능의 정의나 전문의 의뢰 상황을 판단할 기준이 없습니다. 따라서 정답을 확정할 수 없고 기록된 정답에 의존하지 않습니다. 각 질환을 여러 전문의에게 의뢰한 상황을 일차의료 가치로 해석하는 내용도 근거에서 확인되지 않습니다. 정답 선지를 확정하려면 각 가치의 정의와 상황 적용 기준이 필요하지만 근거에는 그 내용이 없습니다. 한국 지침과의 차이도 제시되지 않았습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "기출_2022"

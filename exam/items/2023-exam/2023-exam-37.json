@@ -11,8 +11,8 @@
  ],
  "answer": "2,3",
  "answer_source": "pplx",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "근거 문서에는 쿠싱 증후군의 진단 검사로 고용량 덱사메타손 억제 검사나 24시간 소변 코티솔 검사가 제시되어 있지 않습니다. 문서는 부신 우연종과 경도 자율 코르티솔 분비 평가에서 1 mg 덱사메타손 억제 검사를 언급할 뿐입니다[4][5][6]. 따라서 기록된 정답 2,3을 근거 범위 안에서 확정할 수 없습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "incomplete_option"
