@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기가 제시되지 않아 정답 번호를 확정하지 않는다. 땀관종(eccrine poroma)은 땀샘 관 상피에서 기원하는 양성 부속기 종양으로 손바닥·발바닥에 붉은 구진이나 결절로 발생하고 압통과 출혈이 흔하다. 한관종(syringoma)은 눈꺼풀 주변의 작은 살색 구진으로 임상 양상이 달라 감별이 필요하다. 확진은 조직검사이며 악성 땀관암(porocarcinoma)과의 감별이 중요하다. 양성이면 경과관찰하거나 미용 목적으로 절제한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "땀관종 사진"
  ],

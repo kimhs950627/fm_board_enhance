@@ -9,8 +9,8 @@
  ],
  "answer": "나",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "흉부 X선에서 우측 중상부에 벽이 두꺼운 원형 음영(공동성 병변)이 보이고 2주간 발열·기침·쇠약이 있어 폐농양이 가장 합당하다. 폐농양의 경험적 치료는 혐기균과 구강 연쇄구균, 그람음성균을 함께 덮어야 하므로 ceftriaxone에 clindamycin을 병용하는 조합이 적절하다. azithromycin-clarithromycin은 같은 계열 중복으로 혐기균을 덮지 못하고, levofloxacin-doxycycline도 혐기균 억제가 불충분하다. 선호되는 1차 요법은 ampicillin-sulbactam이며 공동이 줄어 안정될 때까지 수주간 지속한다. 결핵·악성종양 감별을 위해 객담 AFB 도말과 흉부 CT를 함께 시행한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "흉부 x-ray 사진"
  ],

@@ -9,10 +9,10 @@
   "ESD",
   "위전절제술"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "medical-qa",
+ "explanation": "위 체부 2.5cm의 함몰성 병변에서 조직검사상 점액을 가득 머금은 인환세포(반지세포)가 보여 미분화형 조기위암으로 판단된다. 미분화형 조기위암의 내시경점막하박리술 적응은 점막에 국한되고 궤양이 없으며 크기가 2cm 이하일 때이므로 2.5cm 병변은 적응을 벗어나 수술이 원칙이다. 수술 전 초음파내시경과 복부 CT로 림프절 전이와 점막하 침범 여부를 평가한 뒤 위절제와 림프절 곽청을 시행한다. EMR·ESD는 적응 기준을 충족하는 분화형 점막암에서 시행하며, PPI나 제균치료만으로는 치료가 되지 않는다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "내시경 소견",
   "조직검사 소견"

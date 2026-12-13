@@ -9,10 +9,10 @@
   "항바이러스제 경구 투여",
   "안검연과 나란하게 절개 배농"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "medical-qa",
+ "explanation": "눈꺼풀의 발적과 부종, 압통이 점점 심해지는 양상은 포도알균에 의한 맥립종(다래끼)에 합당하다. 초기 치료는 온찜질을 5~10분씩 하루 여러 번 시행하고 안검을 청결하게 유지하는 것으로, 대부분 1~2주 내 자연 배농된다. 절개배농은 보존치료에도 커지거나 심한 압통이 지속될 때, 농양이 뚜렷하게 형성되었을 때 시행하며 초기 치료로는 적절하지 않다. 전신 항생제는 주위로 퍼지는 감염이나 심한 경우에 제한하고, 집에서 짜거나 찌르지 않도록 교육한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "왼쪽 눈과 오른쪽 아래 눈꺼풀에 붉은 부종이 있는 눈 사진 두 장"
  ],

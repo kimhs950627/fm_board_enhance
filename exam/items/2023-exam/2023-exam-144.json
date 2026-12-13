@@ -5,8 +5,8 @@
  "options": [],
  "answer": "아지스로마이신",
  "answer_source": "복기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기가 제시되지 않아 정답 번호를 확정하지 않는다. 임신부의 쯔쯔가무시증은 azithromycin(500mg 1일 1회 3일 또는 1g 단회)을 우선 사용하며 태아에 대한 안전성 근거가 상대적으로 양호하다. Doxycycline은 태아 치아 착색과 골 성장 억제 우려로 원칙적으로 회피하지만, 중증 리케차 감염에서는 단기 투여가 이득이 크다고 알려져 있다. 발열과 반점, 가피(eschar)를 확인하고 조기에 치료를 시작해야 중증 합병증을 줄일 수 있다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [],
  "flags": [
   "options_incomplete"

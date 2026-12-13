@@ -9,10 +9,10 @@
   "동전건선",
   "어루러기"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "medical-qa",
+ "explanation": "젊은 성인의 전신에 1~2cm 크기의 인설을 동반한 홍반성 구진이 다수 흩어진 양상은 물방울모양건선에 합당하다. 물방울모양건선은 연쇄구균 인후염 후에 흔히 발생하고 아토피피부염이나 천식의 가족력과도 연관되며, 인설을 벗기면 점상출혈이 나타난다. 장미색비강진은 모체반과 크리스마스트리 배열을 보이고, 지루피부염은 얼굴·두피의 기름진 인설, 어루러기는 KOH에서 균사가 확인된다. 국소 스테로이드와 보습제로 치료하고 재발 시 인후 감염 여부를 확인한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "피부에 붉은 반점과 인설이 있으며 자로 병변 크기를 측정하는 모습"
  ],

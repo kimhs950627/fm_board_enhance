@@ -9,10 +9,10 @@
   "ciprofloxacin 경구 투여",
   "prednisolone 크림 도포"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "medical-qa",
+ "explanation": "긁은 자리에 병변이 생기고 함께 놀던 소아들에게서 동일 병변이 발생한 점은 전염성 농가진(impetigo)을 시사함. 두피와 목에 다발성 병변이 있고 황색 딱지가 동반되어 국소 항생제보다 전신 항생제가 적절함. 1차 선택은 cephalexin 같은 경구 1세대 cephalosporin이며, 페니실린 과민반응이 있으면 macrolide를 고려함. acyclovir는 herpes, tetracycline·ciprofloxacin은 소아에서 사용하지 않고, 스테로이드 크림은 세균감염을 악화시킴. 접촉자 관리와 손위생 교육도 함께 함.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "손으로 아이의 두피를 벌려 벌겋고 각질이 일어난 피부 병변을 보여주는 모습",
   "목 뒷부분에 홍반과 인설이 있는 소아의 모습"

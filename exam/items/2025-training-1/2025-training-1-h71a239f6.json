@@ -9,10 +9,10 @@
   "아토피피부염",
   "알레르기접촉피부염"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "medical-qa",
+ "explanation": "등의 병변은 경계가 비교적 분명한 홍반성 판으로, 목욕 타월로 문지른 부위에서 병변이 확대된 것은 케브너 현상(isomorphic response)에 해당함. KOH 도말 음성으로 표재성 진균감염은 배제되고, 호산구 0.8%·ESR 10 mm/hr·hs-CRP 0.29로 약물 발진이나 전신 염증반응을 시사하는 소견이 없음. fenofibrate/ezetimibe는 2년 전부터 복용해 1개월 전 발병과 시간적 선후가 맞지 않아 약진 가능성은 낮음. 52세에 처음 발생한 아토피피부염도 임상 양상이 맞지 않음. 따라서 만성 판상 건선으로 진단하고 국소 스테로이드와 비타민D 유도체로 치료함.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "등에 넓게 퍼진 붉은 반점"
  ],

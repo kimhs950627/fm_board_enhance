@@ -9,10 +9,10 @@
   "흉관삽입(tube thoracostomy)",
   "흉부 전산화단층촬영(CT)"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "medical-qa",
+ "explanation": "외상 후 좌측 호흡음 감소와 심한 저산소증, 경정맥 팽창, 빈맥이 동반된 상황은 장력성 기흉에 합당하며 생명을 위협하는 응급이다. 진단을 위한 CT나 단순 관찰은 금기이고, 즉시 흉곽천자(needle decompression)로 압력을 낮춘 뒤 흉관삽입으로 이어가야 한다. 흉곽천자는 통상 제2늑간 쇄골중앙선 또는 제5늑간 전액와선에서 시행한다. 개흉술은 지속 출혈이나 기관지 파열 등 흉관 배액으로 해결되지 않는 경우에 고려한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [],
  "flags": [
   "split"

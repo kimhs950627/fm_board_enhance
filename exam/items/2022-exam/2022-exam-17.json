@@ -9,10 +9,10 @@
   "clomitazole",
   "clindamycin"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "medical-qa",
+ "explanation": "요양원 입소 노인에서 전신 소양감과 손가락 사이 병변이 있고 검체 현미경에서 옴진드기(Sarcoptes scabiei)가 확인되어 옴이다. 1차 치료는 permethrin 5% 크림을 목 아래 전신에 바르고 8~14시간 뒤 씻어내며 1~2주 뒤 반복 도포한다. mupirocin과 clindamycin은 세균, clotrimazole은 진균, tretinoin은 각화질환 치료제로 옴에는 효과가 없다. 요양원에서는 증상이 없어도 동거 입소자와 접촉 직원을 동시에 치료해야 집단 발생을 막을 수 있다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "손등의 발진과 가려움을 보이는 피부 병변 사진 및 현미경 검체 사진"
  ],

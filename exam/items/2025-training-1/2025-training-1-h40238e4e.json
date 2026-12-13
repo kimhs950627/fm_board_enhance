@@ -9,10 +9,10 @@
   "고주파 열치료",
   "경피적 배액"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "medical-qa",
+ "explanation": "당뇨병 환자에서 발열·오한·구역과 함께 ALP/GGT 상승, CT에서 우엽의 다발성 저음영·변연 조영증강 병변이 보여 화농성 간농양으로 진단된다. 화농성 간농양의 기본 치료는 항생제와 경피적 배액이며, 병변이 여러 구획으로 나뉘어 있어도 배액이 일차 선택이다. 총빌리루빈이 정상이고 담관 확장 소견이 없어 ERCP는 적응이 아니다. TACE·고주파 열치료·간 절제는 간세포암 등 종양 치료법으로 농양에는 적용하지 않는다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "복부 CT 이미지 2장"
  ],

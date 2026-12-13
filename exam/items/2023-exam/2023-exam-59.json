@@ -9,8 +9,8 @@
  ],
  "answer": "4",
  "answer_source": "답",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "무언가를 할 때 심해지는 양측성 손떨림과 불규칙한 나선 그리기, 가족력은 본태성 떨림에 합당하다. 1차 치료는 propranolol 같은 베타차단제와 primidone이며, 이 환자는 천식이 있어 베타차단제가 기관지수축을 유발할 수 있으므로 primidone을 선택한다. CCB는 본태성 떨림의 1차 치료제가 아니며, 효과가 부족하면 alprazolam이나 topiramate를 추가할 수 있다. 파킨슨병의 안정시 떨림, 갑상선기능항진 등 이차 원인과 감별한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "손으로 그린 듯한 불규칙한 동심원 형태의 선 그림"
  ],

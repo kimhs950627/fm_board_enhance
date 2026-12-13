@@ -8,8 +8,8 @@
  ],
  "answer": "2",
  "answer_source": "원문 답",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "제시된 보기가 2개뿐이어서 정답 번호를 확정하지 않는다. 임상적으로는 1일 만에 전신에 구진·수포·농포가 여러 단계로 동시에 발생한 다형성 발진으로 수두(Varicella)가 가장 합당하며, 성인 수두는 폐렴·간염·뇌염 위험이 높다. 공기·접촉 격리를 즉시 시행하고 valacyclovir(중증이면 정맥 acyclovir)를 시작하며 수포액 VZV PCR로 확인한다. 정신과 병동 집단 발생 가능성을 고려해 노출 환자·직원의 면역 상태를 확인하고 필요 시 노출 후 예방을 시행한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "아래와 비슷한 병변 사진 주어짐.",
   "등에 붉은 반점이 퍼진 환자의 상반신 사진"

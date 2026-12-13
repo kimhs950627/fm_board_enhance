@@ -8,10 +8,10 @@
   "칸디다 질염",
   "위축성 질염"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "medical-qa",
+ "explanation": "황녹색의 거품성 분비물과 자궁경부 사진에서 점상출혈이 산재한 딸기모양 자궁경부(strawberry cervix)는 편모충 질염의 전형적 소견이다. 편모충은 성매개로 전파되므로 메트로니다졸 경구 투여로 치료하고 성 파트너도 함께 치료해야 재발을 막을 수 있다. 세균성 질염은 회색 분비물과 clue cell·whiff test 양성, 칸디다는 흰 두부찌꺼기 모양 분비물과 가려움이 특징이다. 위축성 질염은 폐경 후 여성에서 발생한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "자궁경부검사 사진"
  ],

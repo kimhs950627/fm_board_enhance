@@ -9,10 +9,10 @@
   "pamidronate",
   "denosumab"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "medical-qa",
+ "explanation": "BMI 19.9, 모친 고관절 골절력, 골밀도 T-score -2.5 이하로 골다공증에 해당하고 골절 고위험군이다. 골절 고위험군의 일차 치료는 비스포스포네이트로, 경구제인 이반드로네이트가 적절하다. Raloxifene은 척추골절 감소에 국한되어 일차 선택이 아니고, vitamin D 단독은 골절 예방 효과가 입증되지 않았다. Pamidronate 정주는 악성종양 고칼슘혈증·파제트병 적응으로 이 환자에는 쓰지 않는다. Denosumab은 신기능 저하나 비스포스포네이트 불내성 등 제한된 상황에서 고려한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "AP Spine Bone Density 검사 결과지",
   "Left Femur Bone Density 검사 결과지"

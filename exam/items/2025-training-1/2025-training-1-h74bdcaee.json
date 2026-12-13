@@ -9,10 +9,10 @@
   "경피경간담즙배액",
   "내시경팽대조임근절개술"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "medical-qa",
+ "explanation": "총/직접 빌리루빈 24/15 mg/dL의 직접형 우세 고빌리루빈혈증에 CA19-9 200 U/mL 상승과 CT상 담관 확장이 동반되어 악성 담도폐쇄(담관암·췌두부암)를 먼저 배제해야 함. 폐쇄 원인의 확인과 병리 진단에는 내시경초음파(EUS)와 세침흡인검사가 가장 유용하고, CT에서 놓치기 쉬운 작은 병변의 진단에 우위가 있음. 경피경간담즙배액은 고빌리루빈혈증이나 담관염으로 긴급 배액이 필요할 때의 치료이고, 내시경팽대조임근절개술은 총담관 결석 등 양성 질환에 적응임. 항생제는 담관염이 확인된 경우에만 쓰며 경과관찰만 하는 것은 부적절함.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "복부 컴퓨터단층촬영 축상면. 간, 양측 신장, 척추, 대동맥, 췌장 부위가 보이며 하단에 [P] 표시가 있음"
  ],

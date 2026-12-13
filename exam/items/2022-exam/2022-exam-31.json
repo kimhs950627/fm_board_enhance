@@ -9,10 +9,10 @@
   "망막박리",
   "망막색소변성"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "medical-qa",
+ "explanation": "55세 여성의 시력저하와 황반부의 얼룩덜룩한 황백색 침착은 드루젠으로 연령관련 황반변성에 합당하다. 황반부종은 망막 두께 증가와 경성삼출로, 망막박리는 융기된 망막과 열공으로, 망막색소변성은 주변부 골세포양 색소침착과 혈관 가늘어짐으로 감별한다. 확진과 활성도 평가의 표준은 빛간섭단층촬영(OCT)이며, 삼출성으로 진행하면 anti-VEGF 치료가 필요하다. 55세에서는 패턴 황반이영양증 같은 드루젠 유사 병변도 감별한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "안저검사소견",
   "황반쪽이 좀얼룩덜룩했음. 비슷한구글사진(황반변성)올립니다."

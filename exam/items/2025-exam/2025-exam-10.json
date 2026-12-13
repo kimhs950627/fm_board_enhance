@@ -9,10 +9,10 @@
   "유리체내 VEGF주사",
   "유리체 절제술"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "medical-qa",
+ "explanation": "15년간 앓은 2형 당뇨에 HbA1c 9%대의 조절 불량, 안저 이상과 빛간섭단층촬영에서 황반 부종(낭포성 변화)이 확인되어 당뇨병황반부종이다. 중심황반을 침범한 황반부종의 1차 치료는 유리체내 anti-VEGF 주사이며, 시력이 좋아도 황반 중심을 침범하면 조기 치료한다. 국소 레이저는 중심 비침범 부종이나 anti-VEGF 접근이 어려울 때, 범망막광응고술은 고위험 증식당뇨망막병증에 시행한다. 유리체절제술은 지속된 황반견인이나 유리체출혈에 고려하고 혈당·혈압·지질 조절을 병행한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [],
  "flags": [
   "split"

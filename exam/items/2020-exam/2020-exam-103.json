@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "재발성 다형홍반은 대개 단순포진바이러스(HSV) 재활성과 연관되며, 손바닥의 표적모양 병변이 가려움 없이 2주 내 자연 소실되는 양상이 전형적이다. 재발 예방 1차는 지속적 경구 항바이러스 억제요법으로 valacyclovir 500mg 1일 2회(또는 acyclovir 400mg 1일 2회, famciclovir 250mg 1일 2회)를 최소 6개월, 반응 시 1~2년 유지한다. 위약대조 연구에서 acyclovir 예방이 재발을 유의하게 줄였고, valacyclovir로도 억제된다. moxifloxacin·erythromycin은 유발 약물이 될 수 있고 prednisone은 재발 예방 효과가 없으며 cyclophosphamide는 적응이 아니다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "다형홍반 사진(손바닥)"
  ],

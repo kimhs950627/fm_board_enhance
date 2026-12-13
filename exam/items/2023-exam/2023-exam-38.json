@@ -9,10 +9,10 @@
   "IPF",
   "만성폐쇄성폐질환"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "medical-qa",
+ "explanation": "3개월간 점진적으로 악화하는 호흡곤란과 제한성 폐기능(FVC 64%), CT에서 양측 하엽 흉막하 우위의 벌집모양(honeycombing) 병변은 특발성 폐섬유증(IPF, UIP 패턴)에 합당하다. 비특이성 간질성 폐렴(NSIP)은 벌집모양이 드물고 유리질양·그물음영 위주이며, 급성 간질성 폐렴은 수일에서 수주 내 급격히 진행한다. 기관지확장증은 기도 확장과 점액 저류가 특징이고 COPD는 폐기능상 폐쇄성 장애를 보인다. HRCT로 확진하고 필요 시 항섬유화제(pirfenidone·nintedanib)와 산소치료를 고려한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "chest x ray / ct 주어짐 both lower lobe에 honeycomb 소견"
  ],

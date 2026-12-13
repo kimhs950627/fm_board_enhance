@@ -9,10 +9,10 @@
   "3년 후 대장내시경",
   "5년 후 대장내시경"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "medical-qa",
+ "explanation": "18 mm 크기의 관상융모선종(tubulovillous adenoma)은 크기 10 mm 이상이면서 융모 성분을 가진 고위험 선종이다. 국내 폴립 절제 후 추적 권고에서 고위험 선종은 3년 후 추적 대장내시경을 시행한다. 완전 절제되었고 다른 고위험 소견이 없어도 5년 간격(저위험군)은 적용되지 않는다. 아스피린은 선종 재발 예방 목적으로 권고되지 않고, CEA나 복부 CT는 절제된 저도 이형성 선종의 감시 검사가 아니다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "대장내시경 사진"
  ],

@@ -8,10 +8,10 @@
   "고용량 비타민 C를 복용한다",
   "동물성 단백질 섭취를 늘린다"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "medical-qa",
+ "explanation": "칼슘옥살레이트 결석 환자에서 고칼슘뇨와 고나트륨뇨가 확인되었으므로 나트륨 섭취를 줄이는 것이 재발 예방에 가장 중요하다. 나트륨은 원위세뇨관에서 칼슘 재흡수를 줄여 칼슘 배설을 늘리므로 하루 2g 이하로 제한한다. 칼슘 섭취를 과도하게 줄이면 장내 옥살레이트 흡수가 증가해 오히려 결석 위험이 커지므로 권장량을 유지해야 한다. 수분을 충분히 섭취해 소변량 2.5L 이상을 유지하고, 고용량 비타민C와 동물성 단백질 증가는 결석 위험을 높이므로 피한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [],
  "flags": [
   "한줄복원"

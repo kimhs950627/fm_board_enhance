@@ -9,10 +9,10 @@
   "동맥색전증",
   "깊은정맥혈전증"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "medical-qa",
+ "explanation": "편측 하지의 부종과 따뜻한 피부, 오목부종, 압통은 심부정맥혈전증의 전형적 소견이며 CT 정맥조영술에서 혈전이 확인된다. 진단이 확정되면 항응고 치료를 즉시 시작하고, 활동성 암이나 심한 신부전이 없으면 DOAC 또는 저분자량 헤파린을 사용한다. 림프부종은 비함요성이고 발등이 두꺼워지며, 동맥색전증은 창백·냉감·맥박 소실(6P)을 보여 감별된다. 근막염은 발적과 통증이 빠르게 퍼지고 전신 독성이 동반된다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "다리와 발의 부종 및 피부 변화를 보여주는 사진",
   "골반 부위의 CT 영상"

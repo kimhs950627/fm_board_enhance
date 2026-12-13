@@ -9,10 +9,10 @@
   "람세이헌트병",
   "벨마비"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "medical-qa",
+ "explanation": "이마 주름이 소실되는 말초성 안면마비와 함께 청력저하·어지럼이 수시간 내 급격히 발생한 경우 뇌줄기 병변을 먼저 감별해야 한다. MRI 확산강조영상에서 좌측 교뇌 외측과 소뇌각 부위에 고신호 병변이 보여 전하소뇌동맥(AICA) 영역의 급성 뇌경색에 합당하다. 람세이헌트병은 귀 통증과 수포가 동반되고, 벨마비는 청력저하나 어지럼 없이 안면신경만 침범하며 확산강조영상 이상이 없다. 발병 4.5시간 이내면 혈전용해, 큰 혈관 폐색이면 혈전제거술을 고려한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "MRI 사진"
  ],

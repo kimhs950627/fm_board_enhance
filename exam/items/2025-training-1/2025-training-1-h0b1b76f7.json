@@ -9,10 +9,10 @@
   "endobronchial lavage",
   "percutaneous needle aspiration biopsy"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "medical-qa",
+ "explanation": "40갑년 흡연력이 있는 65세 남성의 객혈과 CT에서 좌측 폐문부를 침범한 종괴성 병변과 폐엽 허탈이 보여 중심형 폐암이 강력히 의심된다. 병변이 기관지에 인접한 중심형이므로 기관지내시경으로 직접 관찰하고 조직검사와 세척액 세포검사를 통해 확진하는 것이 가장 적절하다. 경피적세침흡인생검은 흉막에 접한 말초 병변에 적합하고, 흉막생검은 흉막 병변이 있을 때, 폐기능검사는 치료 전 평가용이다. 확진 후 병기 결정을 위해 PET-CT와 뇌 MRI를 시행한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "흉부 컴퓨터단층촬영 축상면 두 장"
  ],

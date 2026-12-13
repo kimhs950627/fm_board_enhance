@@ -9,8 +9,8 @@
   "이반드로네이트 정맥주사",
   "17-베타 에스트라디올 경구 투여"
  ],
- "answer": null,
- "answer_source": "원문 불명확",
+ "answer": "3",
+ "answer_source": "medical-qa",
  "explanation": "[내분비내과] 골다공증 Osteoporosis - 폐경 이후, 글루코코르티코이드 유발 - dx. : DXR (L1-4, 대퇴), FRAX ; -2.5미만 L1-4 평균, 아래로 갈수록 높아야, 위가 높거나 아래로 갈 때 너무 높아지면 제외 cf. 혈중 비타민D, PTH, TFT - tx. : bisphosphonate (alendronate, risedronate), RANKL (denosumab), 여성호르몬 / PTH (teriparatide) cf. Osteopenia : Ca+vit.D *글루코코르티코이드 유발 골다공증 (GIO) - bisphosphonate (risedronate) *BP 5년 -> 골밀도 유의미하게 증가, 골표지자 증가, 골절 발생시까지 2-3년간 또는 1년간 중단 cf. SERM 은 유방과 뼈에 작용함 => 랄록시펜 : 정맥혈전색전증*의 환자 또는 그 병력이 있는 환자, 혈전 생성 위험이 높은 환자에서는 정맥혈전색전증의 증상 악화 및 발생위험이 있으므로 투여하지 않는다. => 따라서 과거력 때문에 랄록시펜은 어렵고, 다음으로 답. 3) 데노수맙 피하주사? 4) 이반드로네이트?***",
  "explanation_source": "원문",
  "images_hint": [

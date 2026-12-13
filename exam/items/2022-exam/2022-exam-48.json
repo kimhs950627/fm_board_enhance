@@ -9,10 +9,10 @@
   "내시경역행췌관조영술",
   "헬리코박터균 검사"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "medical-qa",
+ "explanation": "건강검진 내시경에서 발견된 검붉은 함몰성 병변은 위궤양에 합당하며, 증상이 없어도 치유와 합병증 예방을 위해 양성자펌프억제제 치료가 필요하다. 국내 지침에서 위궤양은 헬리코박터 제균 적응이므로 조직검사와 헬리코박터 검사(신속요소분해효소검사·조직검사)를 함께 시행하고 양성이면 제균한다. 악성 감별을 위해 궤양 변연 조직검사와 치료 후 추적내시경이 원칙이다. 단순 경과관찰만 하거나 바로 위아전절제술을 시행하는 것은 적절하지 않다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "위 내시경 사진으로, 점막에 검붉은 병변이 보임"
  ],

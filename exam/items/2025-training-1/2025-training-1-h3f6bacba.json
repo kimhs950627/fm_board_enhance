@@ -9,10 +9,10 @@
   "국소스테로이드 도포",
   "철분제 경구 투여"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "medical-qa",
+ "explanation": "Hb 8.3 g/dL, MCV 78.1 fL의 소구성 저색소성 빈혈에 결막 창백이 동반되었고, 말초혈액도말에서 저색소성 적혈구와 타원적혈구·연필세포가 관찰된다. TSH·fT4, 간기능, 신기능, 빌리루빈이 모두 정상이라 갑상선질환이나 간·신질환에 의한 소양감은 배제된다. 철결핍성 빈혈은 전신 소양감의 드물지 않은 원인이며, 원인 교정이 근본 치료이므로 경구 철분제를 투여한다. 보습제·국소스테로이드는 증상 완화에 그치고 빈혈을 교정하지 못한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "말초혈액 도말 사진 (상)",
   "말초혈액 도말 사진 (하)"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기가 제시되지 않아 정답 번호를 확정하지 않는다. 폐기능검사에서 FEV1/FVC 77%로 기도폐쇄가 뚜렷하지 않고 새벽 3시경 기침과 호흡곤란, 유리공장 2교대 근무력은 직업성 천식을 시사한다. 기관지유발검사(메타콜린)로 기도 과민성을 확인하고, 근무일과 휴무일의 연속 최대호기유량(PEF) 측정으로 직업성 관련성을 입증한다. 필요하면 특정 물질에 대한 특이 IgE와 작업장 노출 평가를 시행하며, 확인되면 노출 회피와 흡입 스테로이드 치료가 원칙이다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "[그림: 세로축이 0~120인 선 그래프. 가로축에 Pre, 5, 15, 35, 75, 155, Post가 표시되어 있고, 초록색 점선이 100에서 시작해 80 근처까지 떨어진 후 다시 100 근처로 올라간다.]"
  ],

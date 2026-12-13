@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문(추정)",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "출산 후 아기를 반복적으로 들어 올린 병력과 손목 통증, 엄지를 손바닥 쪽으로 굽혀 손목을 척측으로 꺾을 때 통증이 심한 Finkelstein 검사 양성은 드퀘르벵 건초염에 합당하다. 1차 치료는 엄지 스프린트와 활동 조절, 필요 시 NSAID이며, 증상이 지속되면 제1신전구획에 국소 스테로이드 주사가 가장 효과적이어서 1~2회 시행한다. 4주 석고고정은 과도하고, 수술(건초 유리술)은 보존치료와 주사에도 반응하지 않는 경우에 고려한다. 주사 후에도 통증이 남으면 건초 내 히알루로니다제 병용이나 수술을 검토한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "사진 우측 손목, 화살표는 없는 다음과 비슷한 사진"
  ],

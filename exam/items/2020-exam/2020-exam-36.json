@@ -9,10 +9,10 @@
   "아토피 피부염",
   "동전모양습진"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "medical-qa",
+ "explanation": "사진은 경계가 뚜렷하고 주변부가 융기된 홍반성 테두리를 이루며 중심부가 맑아지는 환상 병변으로 체부백선에 합당하다. 가려움도 진균 감염과 잘 맞는다. 확진은 병변 활동성 경계를 긁어 10~20% KOH 도말에서 격막 있는 균사를 확인하는 것이다. 어루러기는 몸통의 반점성 병변으로 중심 치유가 없고, 동전모양습진은 진물·가피가 많으며 활동성 테두리가 없다. 국소 항진균제를 2~4주 사용하고, 스테로이드는 tinea incognito를 유발하므로 진균 배제 전 도포하지 않는다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "사진"
  ],

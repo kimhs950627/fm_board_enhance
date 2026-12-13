@@ -9,10 +9,10 @@
   "자궁동맥색전술",
   "복강경수술"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "medical-qa",
+ "explanation": "무월경과 질출혈, 우측 부속기 종괴, β-hCG 7,800 mIU/mL로 자궁외임신이 확진되고, 혈압 80/50 mmHg와 맥박 108회/분의 쇼크 소견과 Hb 7.1 g/dL은 파열에 의한 복강 내 출혈을 시사한다. 혈역학적으로 불안정한 파열성 자궁외임신은 메토트렉세이트의 적응이 아니며 즉시 수액 소생과 함께 복강경(또는 개복) 수술로 출혈을 멈추고 병소를 제거해야 한다. 항생제는 골반염 의심 시, 경피배액은 농양에, 자궁동맥색전술은 안정된 출혈에 제한적으로 쓰인다. 수술 중 반대편 난관 상태를 확인하고 Rh 음성이면 면역글로불린을 투여한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "골반초음파검사 사진"
  ],

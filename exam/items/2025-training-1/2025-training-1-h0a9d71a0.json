@@ -9,10 +9,10 @@
   "폐색전증",
   "기관지확장증"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "medical-qa",
+ "explanation": "반복되는 폐렴과 만성적인 기침·객담, 객혈, 청진상 지속적 수포음은 기관지확장증의 전형적 임상상이다. CT에서 기관지가 확장되어 기관지벽 비후와 함께 단면에서 도장반지(signet ring)나 철로(tram track) 모양을 보이고, 낭성 변화가 모여 있으면 확진된다. 객혈은 확장된 기관지벽의 비정상 혈관에서 발생하며, 악화 시 그람음성균이나 비정형균 감염을 고려해 객담 배양에 따라 항생제를 선택한다. 기도 청결요법과 필요 시 거담제를 병행하고, 국소적 병변은 절제를 고려한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "가슴 X선 사진",
   "가슴 컴퓨터단층촬영 사진"

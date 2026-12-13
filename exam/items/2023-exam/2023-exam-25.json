@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문",
- "explanation": "실제 시험 pelvic xray 는 normal 에 가까워서 저는 영상학적(-) hip joint OA 를 의심하였습니다.",
- "explanation_source": "원문",
+ "explanation": "3년간 지속된 우측 고관절 통증과 야간통, 30년간 서서 일한 직업력, 골반 X선의 관절간격 협소와 연골하 경화·골극은 고관절 골관절염에 합당하다. 골관절염 통증의 1차 약물은 아세트아미노펜 또는 NSAID이며, 야간통이 심한 염증성 통증에는 celecoxib(COX-2 억제제)가 효과적이고 위장관 부작용이 적다. 가바펜틴은 신경병증 통증, 코데인은 마약성 진통이 필요할 때 쓰는 약이다. 휴식만으로는 조절이 어려워 체중관리·근력운동과 필요 시 관절내 주사를 병행한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "골반 X-ray 이미지. 양측 고관절과 골반뼈가 보임"
  ],

@@ -9,10 +9,10 @@
   "esomeprazole",
   "UDCA"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "medical-qa",
+ "explanation": "30갑·년 흡연과 매일 소주 2병은 위식도역류질환의 대표 위험인자이며, 음식이 올라오는 느낌·조기 포만·식사량 1/3 감소는 역류성 식도염의 전형적 증상임. AST/ALT는 정상이고 GGT만 380 U/L로 상승한 것은 알코올성 효소 상승으로, 초음파의 지방간 소견과 부합함. 내시경에서 역류성 식도염이 확인되면 8주 proton pump inhibitor(esomeprazole)가 1차 치료임. bisacodyl은 변비, propranolol은 문맥압 저하, cyproheptadine은 통증·편두통 예방, UDCA는 담즙정체 질환에 쓰는 약으로 이 환자에는 적응이 없음. 금주·금연과 체중 조절을 병행함.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [
   "간과 담낭 부위를 촬영한 복부 초음파 영상",
   "내시경으로 본 위 점막의 궤양 또는 병변 부위"

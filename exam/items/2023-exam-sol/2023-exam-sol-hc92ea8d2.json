@@ -5,8 +5,8 @@
  "options": [],
  "answer": "MTX",
  "answer_source": "전공의 카페",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기가 제시되지 않아 정답 번호를 확정하지 않는다. 류마티스관절염이 의심되는 경우 치료의 핵심은 진단 즉시 methotrexate 같은 항류마티스제(DMARD)를 시작해 관절 손상을 예방하는 것이다. methotrexate는 1주 1회 요법으로 사용하고 엽산을 병용하며, 3개월 내 반응이 부족하면 생물학적제제나 표적합성 DMARD를 추가한다. 치료 전 결핵·B형간염 선별검사와 간기능·신기능, 임신 계획을 확인하고, 관절염 활성도는 DAS28 등으로 추적한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
+ "explanation_source": "medical-qa",
  "images_hint": [],
  "flags": [
   "options_incomplete"
