@@ -2,6 +2,7 @@
 id: 20261213-001053-uapv
 title: Stroke
 created: 2026-12-13T00:10:53
+merged: true
 division: 신경과
 topics: 뇌졸중
 ---
