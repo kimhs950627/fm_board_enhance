@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:09:34.424Z",
+ "updated": "2026-12-13T06:09:49.096Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -306,8 +306,8 @@
    "updated": "2026-12-13T05:54:09.135Z"
   },
   "2025-training-2-93": {
-   "text": "Cxr normal, v.s normal 만성 기침 감별진단 Asthma/COPD, GERD, UACS, 호산구성폐렴, 약물유발 인거지?",
-   "updated": "2026-12-13T06:09:32.367Z"
+   "text": "Cxr normal, v.s normal 만성 기침 감별진단 Asthma/COPD, GERD, UACS(상기도기침증후군, pnd나 감염후기침 등), 호산구성폐, 약물유발 인거지?",
+   "updated": "2026-12-13T06:09:49.065Z"
   }
  },
  "cases": {
