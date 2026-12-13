@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:18:53.078Z",
+ "updated": "2026-12-13T16:39:19.214Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -312,6 +312,10 @@
   "2020-exam-95": {
    "text": "\n\n\n1번 Piperacillin(piperacillin/tazobactam)이 정답입니다. 임상상은 급성 담낭염(Murphy 징후 양성, 우상복부 압통, 3시간 지속)에 해당하며, 그람음성균과 혐기성균을 포괄하는 정맥 항생제와 함께 담낭절제술이 치료입니다.[1]\n\n선택 근거\n\n- 담낭관 폐쇄와 담즙 정체로 최대 20%에서 2차 세균 감염이 생길 수 있습니다. 항생제는 그람음성균과 혐기성균을 포괄해야 하며, 대표 약제는 ampicillin/sulbactam 또는 piperacillin/tazobactam입니다.[1]\n\n- Tokyo Guidelines 2018의 정맥 항생제 표에도 penicillin 계열로 ampicillin/sulbactam과 piperacillin/tazobactam이 포함됩니다. 이 환자는 증상이 3시간으로 짧고 장기부전 소견이 없어 Grade I로 보이므로 협역 약제로 충분합니다. Piperacillin/tazobactam은 Grade III와 의료관련 감염에서 주로 권고됩니다. 보기 중에서는 이 약제만 담도계 감염의 표준 약제군에 속합니다.[2][3]\n\n오답 보기\n\n- Clindamycin, gentamicin, azithromycin, TMP/SMX는 Tokyo Guidelines의 담낭염 권고 약제에 없습니다. 단독으로는 장내세균과 혐기성균을 충분히 포괄하지 못합니다.[2]\n\n치료 원칙\n\n- 금식, 수액, 진통제를 투여하고 정맥 항생제를 시작합니다.[4]\n\n- Grade I·II는 수술 전과 수술 시에만 항생제를 쓰는 것이 권고되며, 수술 후 항생제는 감염 징후가 있을 때만 고려합니다.[1][3]\n\n- 조기 복강경 담낭절제술이 근치적 치료입니다. 수술 위험이 높으면 경피적 담낭배액술을 고려합니다.[4]\n\n- 2cm 담낭 용종은 악성 위험이 커서(1cm 초과) 그 자체로 담낭절제술 적응증입니다. 급성 염증을 치료하는 수술에서 함께 절제하며, 병리 확인이 필요합니다.\n\n\nWould you like to explore 2cm 담낭 용종의 악성 위험과 담낭절제술 시 수술 범위(단순 vs 확대 절제)?\n\nReferences\n\nAcute Cholecystitis: A Review. Gallaher JR, Charles A. JAMA. 2022;327(10):965-975. doi:10.1001/jama.2022.2350.\n\nAntibiotics for adults with acute cholecystitis or acute cholangitis or both. Filipa Markotic, Svjetlana Grgic, Goran Poropat, et al. Cochrane Database of Systematic Reviews. 2020. doi:10.1002/14651858.cd013646.\n\nReview of the Tokyo Guidelines 2018: Antimicrobial Therapy for Acute Cholangitis and Cholecystitis. Buckman SA, Mazuski JE. JAMA Surgery. 2019;154(9):873-874. doi:10.1001/jamasurg.2019.2169.\n\nApproaches to Cholecystitis: Surgical, Endoscopic, and Percutaneous Management. Cherng N, Achebe I, Winkie M, et al. Journal of Intensive Care Medicine. 2025;40(10):1033-1041. doi:10.1177/08850666241267262.\n\n",
    "updated": "2026-12-13T15:18:50.754Z"
+  },
+  "2021-training-107": {
+   "text": "세폭시틴은 2세대 세파다!!",
+   "updated": "2026-12-13T16:39:17.085Z"
   }
  },
  "cases": {
@@ -690,6 +694,10 @@
   "2025-training-2-93": {
    "st": "on",
    "t": "2026-12-13T06:02:29.894Z"
+  },
+  "2021-training-107": {
+   "st": "on",
+   "t": "2026-12-13T16:39:07.874Z"
   }
  }
 }
