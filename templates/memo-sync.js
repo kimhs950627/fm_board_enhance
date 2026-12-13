@@ -13,6 +13,7 @@
 
   var KEY = "fm_memos_v1";
   var CASE_KEY = "fm_cases_v1";
+  var PROGRESS_KEY = "fm_progress_v1";
   var TOKEN_KEY = "fm_gh_token";
   var OWNER = "kimhs950627";
   var REPO = "fm_board_enhance";
@@ -55,6 +56,12 @@
     var v = String(raw || "").trim().toLowerCase().replace(/[^a-z0-9_-]/g, "-").replace(/-+/g, "-");
     if (v.length < 3) return { ok: false, reason: "3자 이상이어야 합니다" };
     if (v.length > 40) v = v.slice(0, 40);
+    if (v !== uid()) {
+      // 진도는 사람별 기록이다. ID 를 바꾸면 이전 ID 의 진도를 새 ID 파일로 밀어 넣지 않는다.
+      progress = {};
+      saveLocal();
+      setStatus("ID 등록됨");
+    }
     try { localStorage.setItem(UID_KEY, v); } catch (e) { return { ok: false, reason: "저장 실패" }; }
     setPath();
     return { ok: true, uid: v, path: PATH };
@@ -69,6 +76,7 @@
 
   var memos = {};
   var cases = {};
+  var progress = {};
   var sha = null;
   var timer = null;
   var syncing = false;
@@ -91,6 +99,11 @@
       cases = raw2 ? JSON.parse(raw2) : {};
       if (!cases || typeof cases !== "object") cases = {};
     } catch (e) { cases = {}; }
+    try {
+      var raw3 = localStorage.getItem(PROGRESS_KEY);
+      progress = raw3 ? JSON.parse(raw3) : {};
+      if (!progress || typeof progress !== "object") progress = {};
+    } catch (e) { progress = {}; }
   }
 
   var localTimer = null;
@@ -112,6 +125,7 @@
     localDirty = false;
     try { localStorage.setItem(KEY, JSON.stringify(memos)); } catch (e) {}
     try { localStorage.setItem(CASE_KEY, JSON.stringify(cases)); } catch (e) {}
+    try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(progress)); } catch (e) {}
   }
 
   // 페이지를 떠나기 전에는 반드시 쓴다
@@ -190,12 +204,17 @@
   function parse(txt) {
     try {
       var d = JSON.parse(txt);
-      return { memos: (d && d.memos) || {}, cases: (d && d.cases) || {} };
+      return {
+        memos: (d && d.memos) || {},
+        cases: (d && d.cases) || {},
+        progress: (d && d.progress) || {},
+      };
     } catch (e) { return {}; }
   }
 
-  /* 케이스 병합 — t 가 더 늦은 쪽을 남긴다(off 도 유효한 상태) */
-  function mergeCases(a, b) {
+  /* 케이스·진도 병합 — t 가 더 늦은 쪽을 남긴다(off 도 유효한 상태).
+   * 항목을 지우지 않고 off 를 남기는 이유: 지우면 서버 판과 병합할 때 되살아난다. */
+  function mergeStamped(a, b) {
     var out = {};
     [a, b].forEach(function (src) {
       Object.keys(src || {}).forEach(function (id) {
@@ -207,6 +226,14 @@
       });
     });
     return out;
+  }
+
+  function mergeCases(a, b) {
+    return mergeStamped(a, b);
+  }
+
+  function mergeProgress(a, b) {
+    return mergeStamped(a, b);
   }
 
   /* id 별로 updated 가 더 늦은 쪽을 남긴다 */
@@ -234,7 +261,7 @@
   async function pull() {
     try {
       // 토큰이 있으면 Contents API 로 읽는다 — raw CDN 은 최대 몇 분 옛 판을 준다.
-      var remote = { memos: {}, cases: {} };
+      var remote = { memos: {}, cases: {}, progress: {} };
       var have = false;
       if (readToken()) {
         var api = await fetch(apiUrl() + "?ref=" + encodeURIComponent(BRANCH), { headers: headers() });
@@ -252,10 +279,11 @@
       }
       // 개수가 아니라 '내용이 바뀌었는지'로 판단한다.
       // 다른 기기에서 같은 문항 메모를 고치면 개수는 그대로라 예전엔 화면이 안 바뀌었다.
-      var beforeSig = JSON.stringify({ m: memos, c: cases });
+      var beforeSig = JSON.stringify({ m: memos, c: cases, p: progress });
       memos = merge(memos, remote.memos || {});
       cases = mergeCases(cases, remote.cases || {});
-      var afterSig = JSON.stringify({ m: memos, c: cases });
+      progress = mergeProgress(progress, remote.progress || {});
+      var afterSig = JSON.stringify({ m: memos, c: cases, p: progress });
       saveLocal();
       if (afterSig !== beforeSig) emit(null);
       return true;
@@ -272,7 +300,7 @@
     try {
       var h = headers();
       var putOnce = function (baseSha) {
-        var body = JSON.stringify({ updated: nowIso(), memos: memos, cases: cases }, null, 1);
+        var body = JSON.stringify({ updated: nowIso(), memos: memos, cases: cases, progress: progress }, null, 1);
         var payload = {
           message: "memo: 메모 " + Object.keys(memos).length + "건 · 리뷰 " + Object.keys(getCases()).length + "건",
           content: toBase64(body),
@@ -298,6 +326,7 @@
           var pd = parse(fromBase64(data.content));
           memos = merge(pd.memos || {}, memos);
           cases = mergeCases(pd.cases || {}, cases);
+          progress = mergeProgress(pd.progress || {}, progress);
           saveLocal();
         } else if (cur.status === 401 || cur.status === 403) {
           setStatus("토큰을 확인하세요");
@@ -486,8 +515,62 @@
     queue();
   }
 
+  /* ---------- 진도(기출 풀이) ----------
+   * 케이스와 같은 {st:"on"|"off", t:ISO} 형식으로 사용자 파일에 함께 저장한다.
+   * key 예: "year:2025|전문의시험", "div:소화기" */
+  function getProgress() {
+    var out = {};
+    Object.keys(progress).forEach(function (k) {
+      var st = progress[k];
+      if (typeof st === "string") st = { st: "on", t: st };
+      if (st && st.st === "on") out[k] = st.t;
+    });
+    return out;
+  }
+  function isProgress(k) {
+    var st = progress[k];
+    if (!st) return false;
+    if (typeof st === "string") return true;
+    return st.st === "on";
+  }
+  function toggleProgress(k, on) {
+    var next = typeof on === "boolean" ? on : !isProgress(k);
+    progress[k] = { st: next ? "on" : "off", t: nowIso() };
+    saveLocal();
+    queue();
+    return next;
+  }
+  function setProgress(obj) {
+    progress = mergeProgress(progress, obj || {});
+    saveLocal();
+    queue();
+  }
+
+  /* 남의 진도만 읽는다(내 저장소에는 쓰지 않는다) */
+  async function fetchUserProgress(uidStr) {
+    try {
+      var res = await fetch(userFileUrl(uidStr + ".json") + "?ref=" + encodeURIComponent(BRANCH) + "&t=" + Date.now(),
+        { headers: headers(), cache: "no-store" });
+      if (!res.ok) return { ok: false, reason: "읽지 못했습니다 (" + res.status + ")", progress: {} };
+      var data = await res.json();
+      var d = parse(fromBase64(data.content));
+      var pp = d.progress || {};
+      var out = {};
+      Object.keys(pp).forEach(function (k) {
+        var st = pp[k];
+        if (typeof st === "string") out[k] = st;
+        else if (st && st.st === "on") out[k] = st.t;
+      });
+      return { ok: true, user: uidStr, progress: out };
+    } catch (e) {
+      return { ok: false, reason: String(e), progress: {} };
+    }
+  }
+
   window.FMMemo = {
     getCases: getCases, isCase: isCase, toggleCase: toggleCase, setCases: setCases,
+    getProgress: getProgress, isProgress: isProgress, toggleProgress: toggleProgress,
+    setProgress: setProgress, fetchUserProgress: fetchUserProgress,
     uid: uid, setUid: setUid, checkUid: checkUid, path: function () { return PATH; },
     listUsers: listUsers, fetchUserCases: fetchUserCases,
     /* 예전 공용 파일(memos/exam.json)에서 내 것으로 가져온다 */

@@ -345,6 +345,48 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
 
 .empty-state { text-align: center; color: var(--color-text-3); padding: 60px 20px; font-size: 14px; }
 .card-grid { display: grid; gap: 10px; }
+
+/* ===== 홈 진도 체크리스트 ===== */
+.prog { margin: 0 0 22px; }
+.progid { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.progid input { flex: 1 1 130px; min-width: 0; min-height: 40px; padding: 8px 12px;
+  font: inherit; font-size: 15px; border: 1.5px solid var(--color-border); border-radius: 8px;
+  background: var(--color-paper); color: var(--color-text-1); }
+.progid input:focus { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.progh { font-size: 13px; margin: 20px 0 8px; display: flex; align-items: baseline; gap: 8px; }
+.proghint { font-size: 11px; font-weight: 400; color: var(--color-text-3); }
+.prognote { font-size: 11.5px; color: var(--color-text-3); margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 8px; }
+.psum { font-size: 12.5px; color: var(--color-text-3); margin-bottom: 8px;
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.ptables { display: grid; gap: 10px; align-items: start; }
+@media (min-width: 640px) { .ptables { grid-template-columns: 1fr 1fr; } }
+.tablewrap { overflow-x: auto; border: var(--hairline); border-radius: 10px; background: var(--color-paper); }
+.ptable { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.ptable th, .ptable td { padding: 6px 10px; border-bottom: 1px solid var(--color-border);
+  text-align: left; white-space: nowrap; }
+.ptable th { font-size: 11px; color: var(--color-text-3); font-weight: 600; background: var(--color-surface-1); }
+.ptable tbody tr:last-child td { border-bottom: 0; }
+.ptable .num { text-align: right; color: var(--color-text-3); font-variant-numeric: tabular-nums; }
+.ptable .chkcol { width: 58px; text-align: center; white-space: nowrap; }
+.ptable input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--color-accent); }
+.ptable tr.done td { background: var(--color-accent-quiet); }
+
+.clist { border: var(--hairline); border-radius: 10px; overflow: hidden; background: var(--color-paper); }
+.crow { border-bottom: 1px solid var(--color-border); }
+.crow:last-child { border-bottom: 0; }
+.crowhead { display: flex; align-items: center; gap: 10px; padding: 8px 12px; }
+.crowhead input.cdiv { width: 20px; height: 20px; accent-color: var(--color-accent); flex: none; }
+.cname { flex: 1; text-align: left; border: 0; background: none; font: inherit; font-size: 15px;
+  color: var(--color-text-1); padding: 2px 0; cursor: pointer; display: flex; align-items: center; gap: 6px; }
+.caret { color: var(--color-text-3); font-size: 11px; width: 10px; }
+.cnum { font-size: 11.5px; color: var(--color-text-3); font-variant-numeric: tabular-nums; }
+.crow.all .cnum { color: var(--color-positive); }
+.ctopics { padding: 2px 12px 10px 42px; display: grid; gap: 2px; }
+.ctopics[hidden] { display: none; }
+.trow { display: flex; align-items: flex-start; gap: 8px; font-size: 13.5px;
+  color: var(--color-text-2); padding: 4px 0; word-break: keep-all; }
+.trow input { width: 18px; height: 18px; accent-color: var(--color-accent); flex: none; margin-top: 2px; }
+.uidmsg.warn { color: var(--color-warning); }
 .divcard { border: var(--hairline); border-radius: 10px; background: var(--color-paper); padding: 14px 16px; }
 .divcard h3 { margin: 0 0 4px; font-size: 16px; }
 .divcard p { margin: 0; font-size: 12.5px; color: var(--color-text-3); }
@@ -427,6 +469,19 @@ function build() {
   const divCards = divisions.map((d) => `<button class="divcard" data-goto="${esc(d.division)}">
     <h3>${esc(d.division)}</h3><p>소단원 ${d.topics.length} · 문항 ${divCounts[d.division] || 0}</p></button>`).join("\n");
 
+  // 홈 진도 체크리스트가 쓰는 데이터 — 대단원→소단원, 연도·과목별 문항 수
+  const treeData = divisions.map((d) => ({ division: d.division, topics: d.topics }));
+  const yearGroups = {};
+  for (const it of itemsData) {
+    const k = `${it.year}|${it.kind}`;
+    if (!yearGroups[k]) yearGroups[k] = { key: k, year: it.year, kind: it.kind, count: 0 };
+    yearGroups[k].count += 1;
+  }
+  const examData = {
+    years: Object.values(yearGroups),
+    divs: divisions.map((d) => ({ division: d.division, count: divCounts[d.division] || 0 })),
+  };
+
   const css = mobileCss();
   const html = `<!doctype html>
 <html lang="ko">
@@ -445,6 +500,30 @@ function build() {
 </header>
 
 <div class="panel on" id="panel-concept">
+  <section class="prog" id="homeProgress">
+    <div class="progid">
+      <label class="uidlabel" for="hmUid">내 ID</label>
+      <input id="hmUid" class="uidinput" list="hmUidList" type="text" maxlength="40" placeholder="예: metformin95" autocomplete="off">
+      <datalist id="hmUidList"></datalist>
+      <button class="chip" id="hmUidSave">사용</button>
+      <button class="chip" id="hmUidUsers">다른 사용자</button>
+      <span class="uidmsg" id="hmUidMsg"></span>
+    </div>
+    <div id="hmUsers" class="rvusers"></div>
+
+    <h2 class="progh">기출 풀이 진도 <span class="proghint">사람별 · 내 ID 기준</span></h2>
+    <div class="psum" id="progSummary"></div>
+    <div class="ptables">
+      <div class="tablewrap"><table class="ptable" id="examYearTable"></table></div>
+      <div class="tablewrap"><table class="ptable" id="examDivTable"></table></div>
+    </div>
+
+    <h2 class="progh">내용 정리 보강 <span class="proghint">공용 · 누구나 열람</span></h2>
+    <p class="prognote">대단원 체크를 누르면 소속 소단원이 한꺼번에 켜지고 꺼진다. 소단원 목록은 ▸ 를 눌러 펼친다.
+      <span class="uidmsg" id="contentState"></span></p>
+    <div id="contentList" class="clist"></div>
+  </section>
+
   <div class="searchbox"><input id="divSearch" type="search" placeholder="대단원 검색"></div>
   <div class="card-grid" id="divList">${divCards}</div>
   <div id="conceptBody"></div>
@@ -520,6 +599,8 @@ ${conceptHtml}
 
 <script src="memo-sync.js"></script>
 <script>window.FM_DIV_ORDER=${JSON.stringify(DIVISION_ORDER)};</script>
+<script>window.FM_TREE=${JSON.stringify(treeData)};window.FM_EXAM=${JSON.stringify(examData)};</script>
+<script src="checklist.js"></script>
 <script src="mobile-client.js"></script>
 </body>
 </html>
@@ -530,6 +611,7 @@ ${conceptHtml}
   fs.writeFileSync(path.join(DIST, "items.json"), JSON.stringify(itemsData), "utf8");
   fs.copyFileSync(path.join(TEMPLATES, "mobile-client.js"), path.join(DIST, "mobile-client.js"));
   fs.copyFileSync(path.join(TEMPLATES, "memo-sync.js"), path.join(DIST, "memo-sync.js"));
+  fs.copyFileSync(path.join(TEMPLATES, "checklist.js"), path.join(DIST, "checklist.js"));
   fs.cpSync(path.join(EXAM, "images"), path.join(DIST, "assets", "images"), { recursive: true });
   if (fs.existsSync(path.join(BASE, "assets"))) {
     // 개념 그림은 모바일 해상도로 줄여서 복사한다(원본 52MB → 수 MB)

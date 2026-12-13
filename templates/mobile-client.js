@@ -58,6 +58,8 @@
     const sb = $("#divSearch").parentNode;
     sb.hidden = !showList;
     sb.style.display = showList ? "" : "none";
+    const hp = $("#homeProgress");
+    if (hp) { hp.hidden = !showList; hp.style.display = showList ? "" : "none"; }
     $("#topicBar").hidden = !currentTopic;
     $("#topicBar").style.display = currentTopic ? "flex" : "none";
     $("#topicQuiz").hidden = !(currentTopic && conceptTab === "quiz");
@@ -673,6 +675,10 @@
   function bind() {
     $$(".tab").forEach(t => t.onclick = () => showPanel(t.dataset.panel));
     $$("[data-goto]").forEach(b => b.onclick = () => showDivision(b.dataset.goto));
+    const ps = $("#progSummary");
+    if (ps) ps.addEventListener("click", e => {
+      if (e.target.closest("#progBackMine")) document.dispatchEvent(new CustomEvent("fm:prog-back-mine"));
+    });
     document.addEventListener("click", e => {
       const t = e.target.closest(".topiclink");
       if (t) { showTopic(t.dataset.div, t.dataset.topic, t.dataset.anchor); return; }
