@@ -8,10 +8,10 @@
   "소변전기영동",
   "요전해질검사"
  ],
- "answer": null,
+ "answer": "4",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 4번 요전해질검사이다. 탈수와 전해질 이상에서는 혈청 삼투압과 소변 삼투압·소변 Na를 포함한 요전해질검사로 용적 상태를 평가하는 진단 순서가 제시된다[1][2]. 24시간 소변 단백질, 소변배양, 소변전기영동은 이 문서의 급성 전해질 이상 진단 순서에서 우선 검사로 제시되지 않는다[1][2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2020,

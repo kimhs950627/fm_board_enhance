@@ -9,10 +9,10 @@
   "리세르핀",
   "메틸페니데이트"
  ],
- "answer": null,
+ "answer": "3",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3) 리스페리돈입니다. 수술 후 노인에서 급성 혼미와 비협조가 생기면 섬망을 먼저 고려하고 비약물적 접근과 원인 교정이 우선입니다[8]. 디아제팜과 미다졸람은 벤조디아제핀으로 낙상과 혼돈 위험 때문에 피합니다[8]. 항정신병약은 비약물 치료로 호전되지 않는 중등도~중증 증상이나 자·타해 위험이 있을 때 제한적으로 사용합니다[7].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2020,

@@ -9,10 +9,10 @@
   "Naltrexone 복용",
   "5% dextrose 수액 투여 후 경과 관찰"
  ],
- "answer": null,
+ "answer": "2",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "알코올 금단에는 벤조디아제핀 투여가 핵심이며, 문서는 장시간형 디아제팜이나 클로르디아제폭사이드를 선호한다고 제시합니다[7]. 고령자와 간기능 저하자는 장시간형을 피하지만[7], 보기 중 벤조디아제핀은 로라제팜이므로 초기 약물로 선택합니다[7]. 프로프라놀롤, 할로페리돌 단독, 날트렉손, 포도당 수액은 급성 알코올 금단의 초기 치료로 문서에 제시되지 않았습니다[7].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
  "images_hint": [],
  "flags": [],
  "year": 2025,

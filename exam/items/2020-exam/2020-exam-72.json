@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2번 Sertraline입니다. 불안장애의 1차 치료는 SSRI/SNRI 또는 CBT이며 벤조디아제핀은 1차가 아닙니다[1][2][3]. Sertraline은 SSRI로 불안장애 치료에 적합하고, Buspirone은 2차 또는 보조 약물입니다[1][2][6]. Propranolol, Amlodipine, Nitrate는 근거 문서에서 불안장애 1차 치료로 제시되지 않습니다[1][3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "split"

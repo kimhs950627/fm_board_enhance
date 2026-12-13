@@ -9,8 +9,8 @@
   "clomitrazole 도포",
   "hydrocortisone"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "2",
+ "answer_source": "pplx",
  "explanation": "r/o 수발백선, r/o 모창",
  "explanation_source": "원문",
  "images_hint": [],

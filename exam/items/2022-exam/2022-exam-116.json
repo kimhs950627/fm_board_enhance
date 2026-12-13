@@ -16,8 +16,8 @@
  ],
  "answer": "폐렴구균, 인플루엔자",
  "answer_source": "가답안",
- "explanation": "보기는 10개였고, 답은 폐렴구균, 인플루엔자로 하였습니다.",
- "explanation_source": "필기",
+ "explanation": "제시된 근거에는 소세포 폐암 환자에게 필요한 개별 예방접종 목록이 없어 폐렴구균과 인플루엔자를 정답으로 확정할 수 없습니다. 생백신은 면역저하 상태에서 문제가 된다는 원칙만 확인됩니다[3][1]. 불활화 백신의 선택과 시기는 문서 범위를 넘습니다. 따라서 이 문항은 근거 범위 안에서 정답을 확정하지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "options_unusual"

@@ -9,8 +9,8 @@
   "체외충격파 쇄석술",
   "MRCP로 추가 평가 후 치료 결정"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "2",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

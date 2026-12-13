@@ -9,10 +9,10 @@
   "경부 CT",
   "갑상선 좌엽절제"
  ],
- "answer": null,
+ "answer": "1",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1번 갑상선 스캔검사입니다. TSH 0.15로 억제된 갑상선중독증에서는 원인 감별이 필요하고, 항체가 음성이거나 원인이 불명확하면 방사성요오드 섭취 스캔으로 그레이브스병·독성 결절·갑상선염을 감별합니다[4]. 초음파나 세침흡인은 이 근거 문서에서 첫 단계로 제시되지 않았습니다[4].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2020,

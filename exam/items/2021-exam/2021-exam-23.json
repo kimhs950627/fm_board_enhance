@@ -9,10 +9,10 @@
   "Td+파상풍 면역 글로불린",
   "파상풍 면역 글로불린 투여"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2,3",
+ "answer_source": "pplx",
+ "explanation": "제시된 근거에는 파상풍 상처의 분류와 Td 및 파상풍 면역글로불린 적응증이 없어 처치를 확정할 수 없습니다. 금기와 주의를 구분해 문진하고 기록하는 일반 원칙만 확인됩니다[2]. 깊고 더러운 상처에서의 접종과 면역글로불린 기준은 문서 범위를 넘습니다. 따라서 기록된 정답만으로 근거 범위의 해설을 확정하지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "no_answer"

@@ -9,8 +9,8 @@
   "수액 투여",
   "클린다마이신 경구 투여"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "3",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

@@ -9,8 +9,8 @@
   "기립저혈압",
   "양성돌발체위현기증"
  ],
- "answer": null,
- "answer_source": "없음",
+ "answer": "5",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

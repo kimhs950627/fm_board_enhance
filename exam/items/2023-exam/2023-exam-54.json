@@ -9,8 +9,8 @@
  ],
  "answer": "탈장",
  "answer_source": "원문 의견",
- "explanation": "답은 탈장으로 보입니다",
- "explanation_source": "원문 의견",
+ "explanation": "정답을 확정할 수 없어 비워 둔다. 근거 문서는 치핵·치열·항문주위농양·치루 등 항문 질환만 다루고 서해부 탈장·꼬임·수종의 감별 내용은 없다. 따라서 서해부 혹이 옆으로 튀어나오고 정삭 구조물 안으로 끌려들어가는 느낌이라는 소견만으로 정답을 고르는 해설은 문서 범위를 벗어난다. 근거 문서에 인용 번호가 없어 번호 표기는 생략한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "incomplete_options"

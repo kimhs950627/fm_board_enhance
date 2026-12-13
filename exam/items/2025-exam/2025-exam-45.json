@@ -9,8 +9,8 @@
   "뇌 MRI",
   "24시간 요 메타네프린"
  ],
- "answer": null,
- "answer_source": "없음",
+ "answer": "5",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

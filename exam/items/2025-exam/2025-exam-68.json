@@ -9,10 +9,10 @@
   "림프절이식수술",
   "경구스테로이드"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "pplx",
+ "explanation": "근거 문서는 근치 자궁적출 후 방사선치료를 추가하면 합병증이 크게 늘어난다고만 언급합니다[6][7]. 수술과 방사선치료 후 발생한 한쪽 다리 부종의 치료로 이뇨제, 림프도수마사지, 고단백 식이, 림프절 이식, 스테로이드 중 무엇이 필요한지는 제시하지 않습니다[6][7]. 따라서 림프도수마사지를 정답으로 확정할 수 없습니다[6][7].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "한줄복원"

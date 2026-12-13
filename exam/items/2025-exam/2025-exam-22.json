@@ -9,8 +9,8 @@
   "Brain CT",
   "동공산대검사"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "1",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

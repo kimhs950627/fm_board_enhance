@@ -10,8 +10,8 @@
  ],
  "answer": "dapagliflozin",
  "answer_source": "메모",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 4) dapagliflozin이다. 심부전이 있으면 SGLT2i 또는 GLP-1RA를 HbA1c와 무관하게 추가하고, 심부전에서는 SGLT2i를 우선한다[1]. 피오글리타존은 심부전에서 금기이므로 답이 될 수 없다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "incomplete_options"

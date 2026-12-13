@@ -9,8 +9,8 @@
   "flumazenil + naloxone + NAC",
   "naloxone + flumazenil + physostigmine"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "2",
+ "answer_source": "pplx",
  "explanation": "thiamine-술\nflumazenil-BDZ\nnaloxone-opioid\nN-acetyl cystein-AAP\nphysostigmine-anticholinergics",
  "explanation_source": "원문",
  "images_hint": [],

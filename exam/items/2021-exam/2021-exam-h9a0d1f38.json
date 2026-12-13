@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답을 확정할 수 없다. 간부전과 신부전이 동반되면 메트포르민은 부적절하고[1], 저혈당 위험을 피하는 약제를 고려해야 한다[6]. 그러나 근거 문서만으로 vildagliptin, dapagliflozin, TZD 중 우선순위를 정할 수 없다[6].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "no_qnum"

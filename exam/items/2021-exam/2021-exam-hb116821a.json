@@ -9,10 +9,10 @@
   "Tiotropium(LAMA)",
   "LAMA+LABA"
  ],
- "answer": null,
+ "answer": "5",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 5) LAMA+LABA입니다. mMRC 1이더라도 악화가 1회 있으면 최신 2026~2027 기준에서는 E군으로 분류됩니다[1][2][4]. E군 초기 치료는 LABA+LAMA이므로 LAMA+LABA가 정답입니다[1][4]. 한국 지침도 LABA+LAMA를 기본으로 권고합니다[9]. 단독 기관지확장제는 이 악화 이력을 반영하지 못해 차선입니다[1][4].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "uncertain"

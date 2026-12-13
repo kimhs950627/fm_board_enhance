@@ -9,10 +9,10 @@
   "요독성 흉막염",
   "폐결핵에 의한 결핵성 흉막염"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 1번 농흉이다. 흉수 pH 7.08은 7.2 미만이고 호중구 우세(92%)여서 복잡성 부폐렴성 흉수/농흉을 시사한다[1]. 발열·기침·가래와 폐렴 소견이 동반되어 감염성 흉수 가능성이 높다[1]. 결핵성 흉막염은 림프구 우세 삼출액을 시사하므로 이 환자에서는 덜 가능하다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "split"

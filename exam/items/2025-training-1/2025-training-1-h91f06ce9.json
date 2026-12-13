@@ -9,10 +9,10 @@
   "비타민 C",
   "비타민 D"
  ],
- "answer": null,
+ "answer": "2",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2번 비타민 B9이다. MCV 108로 대적혈구성 빈혈이며, 거대적혈모구성 원인에는 엽산 결핍이 포함된다[1]. 염증성 장질환은 결핍 위험인자로 언급되므로[5] 엽산 결핍을 확인한다. 비타민 B12도 원인이나[1] 기록 정답은 B9이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

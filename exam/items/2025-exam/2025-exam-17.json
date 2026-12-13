@@ -9,8 +9,8 @@
   "수액투여후 응급수술",
   "진통제 투여 후 퇴원, 이후 외래에서 탈장수술"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "4",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

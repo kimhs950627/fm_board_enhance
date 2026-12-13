@@ -9,8 +9,8 @@
   "환자의 자율성 존중 원칙 위반",
   "해악금지 의무 위반"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "3",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

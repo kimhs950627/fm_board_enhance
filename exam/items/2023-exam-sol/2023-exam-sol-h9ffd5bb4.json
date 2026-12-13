@@ -7,10 +7,10 @@
   "다비가트란",
   "t-PA"
  ],
- "answer": null,
+ "answer": "1",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1번 아스피린+클로피도그렐입니다. 근거 문서에서 t-PA는 발병 4.5시간 이내 정맥 혈전용해로 제시되어 6시간 경과에는 해당하지 않습니다[1]. 다비가트란은 심방세동 등 심인성 색전 예방 맥락의 항응고제로 제시되며[3], 급성 6시간 경과의 일반 선택으로는 확인되지 않습니다. 경증 뇌졸중이나 고위험 일과성 허혈발작에서는 24시간 이내 아스피린+클로피도그렐 이중항혈소판요법을 시작할 수 있다고 제시됩니다[3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2023,

@@ -14,10 +14,10 @@
   "하지불안증후군",
   "혼동xx ?"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "pplx",
+ "explanation": "제공된 근거에는 몽유병 등 비렘수면 각성장애의 진단 기준이나 감별 내용이 없다[1][2]. 따라서 문항의 정답을 근거 문서만으로 확정할 수 없어 정답을 비워 둔다[1]. 근거는 불면장애의 평가와 OSA·RLS 확인을 중심으로 한다[2]. 수면 중 이상행동의 원인 감별은 근거 범위 밖이라 선지 선택은 하지 않는다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "options_unusual",

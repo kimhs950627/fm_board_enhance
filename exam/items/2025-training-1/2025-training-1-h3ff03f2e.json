@@ -9,10 +9,10 @@
   "tenofovir",
   "telbivudine"
  ],
- "answer": null,
+ "answer": "4",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 4번 테노포비르입니다. HBeAg 음성 만성 B형간염에서 HBV DNA 15,000 IU/mL와 ALT 상승은 치료 적응에 해당하며[2], 1차약은 엔테카비르·TDF·TAF입니다[3]. 라미부딘은 내성 장벽이 낮아 선호되지 않고[3], 아데포비르·텔비부딘·리바비린은 1차 치료 근거가 없습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

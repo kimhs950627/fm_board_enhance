@@ -9,10 +9,10 @@
   "근막통증증후군",
   "흉추압박골절"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "pplx",
+ "explanation": "정답은 5) 흉추압박골절이다. 68세 여성에서 기침 후 갑자기 시작된 등 통증, 자세 변화와 무관한 통증, T5-T6 극돌기 압통, 신경학적 결손 없음은 압박골절을 의심하게 한다[4]. 압박골절이 의심되면 단순방사선을 고려할 수 있고, 외상이 아닌 위험신호 상황에서는 MRI가 우선이며 MRI가 불가능하면 CT를 쓴다[4][3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "split"

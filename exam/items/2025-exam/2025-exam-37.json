@@ -8,8 +8,8 @@
   "Free PSA % 측정후 12개월 뒤 재평가",
   "경직장 초음파 유도하 전립선 생검"
  ],
- "answer": null,
- "answer_source": "없음",
+ "answer": "4",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

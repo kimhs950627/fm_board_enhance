@@ -8,8 +8,8 @@
   "스타틴 중단후 간수치 추적관찰",
   "ERCP 시행후 담도스텐트 삽입"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "1",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

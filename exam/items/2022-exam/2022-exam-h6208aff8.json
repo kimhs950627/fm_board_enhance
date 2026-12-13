@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문 표시",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 4번 calcium gluconate 정맥투여이다. K 7.1의 중증 고칼륨혈증에서는 막 안정화를 위해 calcium gluconate를 정맥투여한다[3]. CKD에서는 K >6.5 mmol/L에서 치명적 부정맥 위험이 크므로 즉각적인 응급 처치가 필요하다[4]. 인슐린·포도당과 loop diuretics는 이후의 세포 내 이동·배출 치료에 해당한다[3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "split"

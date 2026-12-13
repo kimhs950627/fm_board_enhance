@@ -9,8 +9,8 @@
   "심장초음파",
   "첩포검사"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "1",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

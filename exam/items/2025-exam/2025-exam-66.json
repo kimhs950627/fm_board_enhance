@@ -9,10 +9,10 @@
   "citalopram",
   "mirtazapine"
  ],
- "answer": null,
+ "answer": "3) bupropion",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3) 부프로피온입니다. 부프로피온 SR은 금연 치료의 대안 약제로 제시됩니다[7]. 우울감이 있어도 금연 시 우울 삽화나 자살 위험이 유의하게 증가하지 않으므로[2], 선택지 중 금연 적응증 약제로 부프로피온을 고릅니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

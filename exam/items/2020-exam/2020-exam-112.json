@@ -9,10 +9,10 @@
   "흡입 베타메타손 스프레이",
   "흡입 cromolyn sodium"
  ],
- "answer": null,
+ "answer": "4",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "임신 중 천식 조절에는 흡입 코르티코스테로이드가 안전하고 우선된다. 베타메타손 흡입 스프레이는 국소 코르티코스테로이드로 적절하다. 테트라사이클린은 임신 금기이고 흡입 베타차단제는 천식에 금기이며 cromolyn은 대체제일 수 있으나 우선 선택은 아니다.",
+ "explanation_source": "ai",
  "images_hint": [],
  "flags": [],
  "year": 2020,

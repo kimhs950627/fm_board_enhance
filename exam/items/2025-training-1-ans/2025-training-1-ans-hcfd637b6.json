@@ -9,10 +9,10 @@
   "handling",
   "empathy"
  ],
- "answer": null,
+ "answer": "4",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "BATHE에서 handling은 환자가 문제를 어떻게 관리하고 대처하는지 탐색하는 단계다[5]. “체중조절을 위해 스스로 어떻게 관리하고 있나요?”는 관리 방식을 묻는 질문이므로 handling에 해당한다[5]. 나머지 단계는 background, affect, trouble, empathy로 구분된다[5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

@@ -14,10 +14,10 @@
   "코골이",
   "혼돈각성"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "pplx",
+ "explanation": "제공된 근거에는 기면병의 진단 기준이나 치료 선택을 다룬 내용이 없다[1][2]. 따라서 문항의 정답을 근거 문서만으로 확정할 수 없어 정답을 비워 둔다[1]. 근거 범위에서는 불면장애의 CBT-I 우선과 OSA·RLS 감별 확인 정도만 확인된다[1][2]. 탈력발작 등 특정 증상에 따른 진단·치료는 제시하지 않는다[2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "options_unusual",

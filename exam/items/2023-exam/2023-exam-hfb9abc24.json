@@ -8,8 +8,8 @@
   "vats",
   "개흉수술?"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "2",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

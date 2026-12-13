@@ -8,10 +8,10 @@
   "증량",
   "liothyronine 교체"
  ],
- "answer": null,
+ "answer": "3",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3번 증량이다. 갑상선기능저하증의 1차 치료는 levothyroxine 단독요법이며 용량 변경 후 TSH를 추적한다[1][6]. 치료 중 TSH 상승은 과소교정을 시사하므로 증량을 고려하고, liothyronine 교체는 실험적 수준이다[7].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2022,

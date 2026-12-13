@@ -11,8 +11,8 @@
  ],
  "answer": "항결핵제",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답을 확정할 수 없다[1]. 문항은 밀리어리 결핵의 항결핵제를 묻는 것으로 보이나 선택지가 모두 소변 단백 검사여서 문항과 선택지가 불일치한다[1]. 근거 문서에는 밀리어리 결핵 치료에 대한 직접 내용이 없어 개념 설명만 한다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "options_incomplete"

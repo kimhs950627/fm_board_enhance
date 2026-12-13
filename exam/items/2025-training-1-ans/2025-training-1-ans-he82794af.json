@@ -9,10 +9,10 @@
   "일차운동두통",
   "군발두통"
  ],
- "answer": null,
+ "answer": "1",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1번 편두통이다. 한쪽 박동성 통증, 일정 시간 지속, 구역·구토, 빛 증상, 일상 활동 악화는 편두통을 시사한다[1]. 긴장형두통은 양측 압박성이고 활동 악화가 적으며, 군발두통은 안와·측두부 극심한 통증과 자율신경 증상이 동반된다[1]. 신경학적 진찰이 정상이어도 편두통 진단은 가능하다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

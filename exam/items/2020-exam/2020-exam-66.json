@@ -9,10 +9,10 @@
   "TCA로 변경",
   "levothyroxin 복용"
  ],
- "answer": null,
+ "answer": "3",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3번 치료 유지이다. 항우울제는 낮은 용량으로 시작해 1~2주 후 반응을 모니터링하고, 반응이 없으면 최대 허용 용량까지 증량한 뒤 전환·증강을 고려한다[1]. 10일째 무반응만으로 즉시 증량하거나 삼환계 항우울제로 바꾸는 것은 이르다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2020,

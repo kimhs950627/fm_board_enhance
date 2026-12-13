@@ -32,14 +32,34 @@ const NO_PDF = flags.has("--no-pdf");
 
 const CHROME_CANDIDATES = [
   process.env.CHROME_PATH,
+  "/usr/bin/google-chrome",
+  "/usr/bin/chromium",
+  "/usr/bin/chromium-browser",
   "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
   "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
   "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
   "C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe",
 ].filter(Boolean);
 
+/* Playwright 가 내려받은 Chromium — 버전 폴더 이름이 바뀌므로 찾아서 쓴다. */
+function playwrightChrome() {
+  const base = path.join(process.env.HOME || "", ".cache", "ms-playwright");
+  if (!fs.existsSync(base)) return null;
+  for (const name of fs.readdirSync(base).sort().reverse()) {
+    if (!/^(chromium|chromium_headless_shell)-/.test(name)) continue;
+    const dir = path.join(base, name);
+    for (const sub of fs.readdirSync(dir)) {
+      for (const exe of ["chrome", "chrome-headless-shell"]) {
+        const candidate = path.join(dir, sub, exe);
+        if (fs.existsSync(candidate)) return candidate;
+      }
+    }
+  }
+  return null;
+}
+
 function findChrome() {
-  return CHROME_CANDIDATES.find((p) => fs.existsSync(p)) ?? null;
+  return CHROME_CANDIDATES.find((p) => fs.existsSync(p)) ?? playwrightChrome();
 }
 
 function escapeHtml(value) {

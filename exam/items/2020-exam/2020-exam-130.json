@@ -9,10 +9,10 @@
   "ECT",
   "갑상선기능검사"
  ],
- "answer": null,
+ "answer": "5",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 5번 갑상선기능검사이다. 리튬 복용 중 힘 빠짐과 무기력은 갑상선 기능 이상을 감별해야 하며 리튬 사용 시 갑상선 기능을 모니터링한다[1]. 양극성장애에서 항우울제 단독 추가는 조증 유발 위험이 있어 피한다[4][5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2020,

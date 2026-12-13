@@ -8,10 +8,10 @@
   "스테로이드",
   "외이도 거즈로 막기"
  ],
- "answer": null,
+ "answer": "1",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1번 항생제 점이액이다. 수영강사에서 이통, 출혈, 발적이 있고 고막이 정상이며 림프절 압통이 없어 급성외이도염의 국소 치료가 우선이다[4]. 근거 문서는 급성외이도염 1차 치료로 국소 항균제를 제시하고, 전신 항생제는 외이도 밖 연조직염 등에만 쓴다[4].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "option_incomplete"

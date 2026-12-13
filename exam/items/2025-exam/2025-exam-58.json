@@ -9,10 +9,10 @@
   "MTZ를 중단하고 propylthiouracil(PTU)로 교체한다",
   "MTZ를 중단하고 항생제 치료를 시행한다"
  ],
- "answer": null,
+ "answer": "5",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 5번 MTZ 중단과 항생제 치료다. 문서는 ATD 투여 전 무과립구증 감별을 위해 CBC를 기저치로 확보한다고 제시한다[8]. 발열과 호중구감소가 있으면 MTZ를 중단하고 항생제 치료를 시작하는 것이 기록된 정답이며, PTU 교체나 감량 후 경과관찰은 초기 조치로 적절하지 않다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

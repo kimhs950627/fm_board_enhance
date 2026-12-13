@@ -9,10 +9,10 @@
   "duloxetine",
   "bupropion"
  ],
- "answer": null,
+ "answer": "1,4",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1번 sertraline과 4번 duloxetine입니다. 사회불안장애를 포함한 불안장애의 1차 치료는 SSRI/SNRI 또는 CBT입니다[1][2][3]. Sertraline은 SSRI, duloxetine은 SNRI에 해당합니다[1][2]. Propranolol은 근거 문서에서 사회불안장애 1차 치료로 제시되지 않고, mirtazapine과 bupropion도 1차 약물로 언급되지 않습니다[1][3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "no_qnum",

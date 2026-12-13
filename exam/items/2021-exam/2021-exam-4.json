@@ -12,10 +12,10 @@
   "자가면역성 용혈성 빈혈",
   "철 결핍 빈혈"
  ],
- "answer": null,
+ "answer": "4,6",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 4번 비타민 B12 결핍 빈혈과 6번 엽산 결핍 빈혈이다. MCV 증가와 과분엽 호중구는 거대적혈모구성 빈혈을 시사하고, 그 원인으로 B12 결핍과 엽산 결핍이 제시된다[1]. 만성질환 빈혈은 비거대적혈모구성 범주로 제시되어[1] 거대적혈모구성 소견과 맞지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "options_unusual"

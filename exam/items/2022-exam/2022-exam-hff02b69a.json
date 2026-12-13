@@ -9,10 +9,10 @@
   "나중에 기형아 검사?",
   "산모 풍진항체 있는지 혈액검사"
  ],
- "answer": null,
+ "answer": "1",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "풍진 예방접종 후 임신이 확인된 경우의 처치는 근거 문서에 없다[1]. 문서는 풍진·수두 면역도 확인과 비면역이면 분만 후 접종한다는 원칙만 제시한다[1][2]. 생백신을 임신 중 피한다는 일반 원칙은 있으나 접종 후 임신의 관리 기준은 없어 정답을 확정할 수 없다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "split",

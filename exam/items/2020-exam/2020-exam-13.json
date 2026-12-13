@@ -9,10 +9,10 @@
   "실행기",
   "유지기"
  ],
- "answer": null,
+ "answer": "3) 준비기",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3) 준비기입니다. 금연 의지가 있고 금연일을 잡으려는 상태는 금연일을 1주 내 설정하고 주변에 알리며 담배를 제거하는 준비 단계로 설명됩니다[3]. 금연 의지가 없어 5R 동기강화가 필요한 경우와 구분됩니다[3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2020,

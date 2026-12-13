@@ -9,10 +9,10 @@
   "명료화질문",
   "탐구형반응"
  ],
- "answer": null,
+ "answer": "1",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "의사가 환자의 “예민해진 것 같다”는 표현을 되돌려 확인하는 것은 반영적 경청, 즉 반영이다[6][8]. 동기강화면담의 기술적 요소에는 열린 질문, 반영적 경청, 변화 발언 유도 등이 포함된다[6]. 촉진이나 개방형 질문, 명료화 질문과 구별되는 반응이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

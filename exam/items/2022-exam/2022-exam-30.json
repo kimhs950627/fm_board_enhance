@@ -8,8 +8,8 @@
   "세균성",
   "바이러스성"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "1,4",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

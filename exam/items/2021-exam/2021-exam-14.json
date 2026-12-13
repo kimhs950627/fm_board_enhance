@@ -9,10 +9,10 @@
   "MMZ 중단",
   "PTU로 변경"
  ],
- "answer": null,
+ "answer": "4",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 4번 MMZ 중단입니다. methimazole 투여 전 CBC로 무과립구증을 감별하도록 근거가 제시하며, 구강 궤양·발열·림프절 비대와 WBC 500은 무과립구증을 시사하므로 항갑상선제를 중단해야 합니다[8]. 감량이나 PTU 변경은 이 문서 범위에서 근거가 없습니다[8].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2021,

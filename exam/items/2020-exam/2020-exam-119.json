@@ -8,10 +8,10 @@
   "좌측 시신경",
   "우측 시신경"
  ],
- "answer": null,
+ "answer": "3",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "좌측 시신경 손상이면 왼쪽 눈에 빛을 비출 때 직접반사가 없고, 오른쪽 눈에 비출 때 좌측 간접반사는 정상으로 나타난다. 즉 직접반사는 우측 양성·좌측 음성, 간접반사는 우측 음성·좌측 양성으로 설명된다. 동안신경 병변이면 해당 눈의 직접·간접 반사가 모두 소실되고 동공산대가 동반된다.",
+ "explanation_source": "ai",
  "images_hint": [],
  "flags": [
   "blank_option"

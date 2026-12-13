@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문(추정)",
- "explanation": "tilt는 보기에 없었음",
- "explanation_source": "원문",
+ "explanation": "정답은 5번 기립성저혈압검사이다. 실신 초기 평가에는 병력과 목격자 진술, 누운 자세·선 자세 혈압, 12유도 ECG가 포함된다[6][7]. 배뇨 후 발생한 실신은 상황성 실신 가능성이 있으나 기립저혈압을 먼저 확인하는 것이 초기 평가에 맞다[6]. 24시간 심전도나 EEG는 이 단계의 초기 검사로 바로 선택하지 않는다[6][7].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "duplicate_reconstruction",

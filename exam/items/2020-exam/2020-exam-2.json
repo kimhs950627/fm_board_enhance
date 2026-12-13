@@ -16,8 +16,8 @@
  ],
  "answer": "PPI, prokinetics",
  "answer_source": "원문 표시",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "제공된 근거는 A군 연쇄구균 인두염과 편도주위농양 중심이라 역류성 인후두 질환의 치료 약제를 다루지 않습니다. 따라서 PPI와 위장관 운동 촉진제를 정답으로 확정할 수 없습니다. 근거 범위 밖의 약물 선택은 제시하지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "R-type",

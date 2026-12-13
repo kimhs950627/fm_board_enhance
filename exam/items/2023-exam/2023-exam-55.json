@@ -9,8 +9,8 @@
   "?",
   "허혈성 대장염"
  ],
- "answer": null,
- "answer_source": "없음",
+ "answer": "3",
+ "answer_source": "pplx",
  "explanation": "(의견 - 내시경상 직장이 아니라 항문에서 였습니다)",
  "explanation_source": "원문 의견",
  "images_hint": [],

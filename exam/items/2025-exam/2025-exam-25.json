@@ -8,10 +8,10 @@
   "100% O2 흡입",
   "아미트립틸린 복용시작"
  ],
- "answer": null,
+ "answer": "1",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1번 NSAIDs 경구 투여이다. 양측성 띠 조임, 일상 활동으로 악화되지 않음, 오심·구토 없음, 목덜미 근육 압통은 긴장형두통을 시사한다[1]. 긴장형두통 급성기에는 NSAID나 아세트아미노펜을 사용한다[1]. 수마트립탄과 산소는 편두통·군발두통 급성기, 아미트립틸린은 예방치료이므로 급성 처치로 적절하지 않다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

@@ -9,10 +9,10 @@
   "random한 시간 대의 spot urine protein /creatinine ratio",
   "아침 첫 소변 spot urine protein / creatinine ratio"
  ],
- "answer": null,
+ "answer": "1",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1) 아침 소변 딥스틱 검사이다. 활력징후와 소변색이 정상인 무증상 고립성 단백뇨에서는 기립성 단백뇨를 배제하기 위해 첫 아침뇨 검체로 확인한다[1]. 시험지봉 양성은 정량 검사로 확인해야 하지만, 이 문항의 다음 검사는 아침 첫 소변 확인이다[1]. 24시간 소변은 기준 검사이나 수집 오류가 많아 실제로는 스팟뇨로 충분하다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2022,

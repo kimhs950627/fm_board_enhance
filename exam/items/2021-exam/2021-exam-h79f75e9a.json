@@ -9,8 +9,8 @@
   "oxofloxacin",
   "ciprofloxacin"
  ],
- "answer": null,
- "answer_source": "없음",
+ "answer": "2",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

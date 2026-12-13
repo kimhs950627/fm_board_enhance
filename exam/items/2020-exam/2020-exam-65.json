@@ -9,10 +9,10 @@
   "기분부전장애",
   "경계성인격장애"
  ],
- "answer": null,
+ "answer": "3",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3번 양극성장애이다. 수면 감소, 말 많아짐, 과대한 자신감, 충동적 지출과 다툼은 조증 삽화를 시사한다[1]. 조현병이나 망상장애보다 기분 삽화가 두드러지는 양극성장애가 더 맞다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2020,

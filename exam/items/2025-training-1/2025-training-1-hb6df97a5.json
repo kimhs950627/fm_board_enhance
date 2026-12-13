@@ -9,10 +9,10 @@
   "점액용해제 복용",
   "스테로이드제 경구 복용"
  ],
- "answer": null,
+ "answer": "3",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3번 스테로이드제 비강내 분무입니다. 수년째 지속되고 코와 눈 가려움을 동반한 알레르기비염은 비강내 스테로이드가 핵심 치료입니다[1]. 비강내 혈관수축제는 3일 이상 사용 시 약물성 비염 위험이 있고[1], 경구 스테로이드는 매우 심한 지속성 질환에서 단기 고려 대상입니다[3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

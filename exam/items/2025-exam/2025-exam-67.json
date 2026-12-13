@@ -9,8 +9,8 @@
   "식염수로 세척하며 옷을 벗긴다",
   "옷을 전부 벗긴후 hexachloride로 소독"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "4",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

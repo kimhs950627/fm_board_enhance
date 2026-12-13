@@ -9,10 +9,10 @@
   "clindamycin",
   "metronidazole"
  ],
- "answer": null,
+ "answer": "3",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "재발성 감염에서는 임신 기간 동안 저용량 억제요법을 고려할 수 있다[4]. 선택 약제에 β-lactam이 포함되므로 cephalexin이 지속 예방에 적합하다[4]. levofloxacin은 기형 유발 위험과 이상반응 때문에 피하고[6], clindamycin은 GBS 요로감염 산전 치료에 소변 농도가 낮아 쓰지 않는다[5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2023,

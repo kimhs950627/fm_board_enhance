@@ -9,10 +9,10 @@
   "tiotropium",
   "Indacaterol + tiotropium"
  ],
- "answer": null,
+ "answer": "5",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 5) indacaterol + tiotropium입니다. 호흡곤란이 있으면서 1년 전 같은 증상으로 입원한 병력이 있어 악화 이력이 있는 E군으로 분류됩니다[1][2][4]. E군의 초기 치료는 LABA+LAMA로 시작하므로 indacaterol과 tiotropium 병용이 적절합니다[1][4]. 한국 지침도 대부분 위험군에서 LABA+LAMA를 1차로 권고해 같은 방향입니다[9].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2021,

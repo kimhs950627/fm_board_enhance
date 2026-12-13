@@ -7,10 +7,10 @@
   "면역글로불린",
   "2주뒤재검"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "근거 문서는 풍진 보편 선별을 중단하고 선택적 선별을 고려한다는 정도만 제시한다[1][2]. 접촉 후 IgM/G 음성에서 안심시키기, 면역글로불린, 2주 뒤 재검 중 무엇을 선택할지는 문서에 없다. 따라서 문서 범위에서는 정답을 확정할 수 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "uncertain_answer"

@@ -8,8 +8,8 @@
   "비장 적출술",
   "말초혈액도말검사"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "1",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

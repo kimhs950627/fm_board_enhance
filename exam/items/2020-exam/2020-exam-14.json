@@ -9,10 +9,10 @@
   "부프로피온",
   "노르트립틸린"
  ],
- "answer": null,
+ "answer": "3) 바레니클린",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3) 바레니클린입니다. 바레니클린은 단일제 중 금연 효과가 가장 우수한 약제로 제시됩니다[6][7]. 부프로피온은 경련 질환에서 금기이므로 과거 발작 병력이 있는 이 환자에게는 피해야 합니다[2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2020,

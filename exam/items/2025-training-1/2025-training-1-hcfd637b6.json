@@ -9,10 +9,10 @@
   "handling",
   "empathy"
  ],
- "answer": null,
+ "answer": "4",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "BATHE의 handling은 환자가 문제를 어떻게 다루고 관리하고 있는지 묻는 단계다[5]. “스스로 어떻게 관리하고 있나요?”라고 물은 것은 관리 방식을 묻는 것이므로 handling에 해당한다[5]. background는 배경, affect는 감정, trouble은 문제, empathy는 공감을 뜻한다[5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

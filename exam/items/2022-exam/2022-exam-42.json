@@ -8,8 +8,8 @@
   "추적'복부'초음파(or 경과관찰)",
   "진단적복강경"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "3",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

@@ -9,8 +9,8 @@
   "독시사이클린(Doxycycline)",
   "레보플록사신(Levoaoxacin)"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "1",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

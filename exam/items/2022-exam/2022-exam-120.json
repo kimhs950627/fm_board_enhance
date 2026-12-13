@@ -10,8 +10,8 @@
  ],
  "answer": "폐결핵",
  "answer_source": "원문 정답",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1) 폐결핵이다[4]. 우상엽 공동성 병변과 객혈·기침은 폐결핵의 전형적 임상·영상 소견이다[4]. 객담 도말·배양과 핵산증폭검사로 확진하고 약제감수성검사를 병행한다[5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "incomplete_options"

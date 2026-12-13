@@ -9,8 +9,8 @@
   "단순 발 x-선 사진",
   "골스캔"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "1",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

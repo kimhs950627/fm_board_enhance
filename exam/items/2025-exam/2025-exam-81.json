@@ -9,10 +9,10 @@
   "비조영 두부 CT",
   "혈청/소변 약물 선별검사"
  ],
- "answer": null,
+ "answer": "2",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2번 뇌파검사이다. 뇌전증의 임상 진단은 상세 병력과 EEG상 간질형 활동에 근거한다[2][4]. 정상 EEG 한 번으로 뇌전증을 배제하지 못하므로 반복·수면박탈·장시간 EEG가 필요할 수 있다[2]. MRI나 CT는 첫 발작의 영상 평가이고, CSF는 열·목경직·면역저하가 있을 때 시행한다[5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

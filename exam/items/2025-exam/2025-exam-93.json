@@ -9,10 +9,10 @@
   "아급성 갑상선염",
   "약제유발 갑상선염"
  ],
- "answer": null,
+ "answer": "1",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1번 그레이브스병이다. TRAb 양성과 미만성 갑상선종, 방사성요오드 섭취 증가는 Graves병에 합당하다[4]. 무통 갑상선염과 분만 후 갑상선염은 섭취 저하를 보이므로 감별된다[4][10].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "split"

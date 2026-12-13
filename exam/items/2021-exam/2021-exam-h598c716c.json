@@ -9,8 +9,8 @@
  ],
  "answer": "2",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2) 3개월 rifampin이다[3]. 최근 TST 음성에서 양성으로 전환되고 흉부 X선 정상·무증상이면 잠복결핵감염으로 보아 치료를 고려한다[3]. 한국에서는 의료진 등 전파 위험이 큰 집단에 잠복결핵 검사와 치료를 권유한다[10].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "incomplete_options"

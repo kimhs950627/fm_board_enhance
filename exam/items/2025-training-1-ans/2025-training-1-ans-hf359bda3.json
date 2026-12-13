@@ -9,10 +9,10 @@
   "abdominal computed tomography",
   "24-hour ambulatory blood pressure monitoring"
  ],
- "answer": null,
+ "answer": "5",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 5번 24시간 활동혈압 감시이다. 진료실 혈압 154/100 mmHg와 가정혈압 130/80 mmHg가 불일치하므로 백의고혈압·가면고혈압을 구분하기 위해 진료실 외 혈압 확인이 필요하다[2][5]. 단회 측정으로 진단하지 않는다는 원칙에 따라 다른 이차성 원인 검사보다 활동혈압이 우선이다[5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

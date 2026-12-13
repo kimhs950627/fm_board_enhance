@@ -9,8 +9,8 @@
   "Vasopressin 정주",
   "Cefotaxime 정주"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "5",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

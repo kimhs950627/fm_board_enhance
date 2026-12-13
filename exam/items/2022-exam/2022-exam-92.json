@@ -9,10 +9,10 @@
   "3개월 후 CT",
   "PET SCAN"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "pplx",
+ "explanation": "근거 문서는 COPD의 진단과 치료만 정리하고 있어 고립성 폐결절의 다음 검사 선택 기준은 확인되지 않습니다. 폐결절은 크기와 영상 특징, 환자 위험도에 따라 추적 CT나 조직검사 등이 달라지지만 문서에는 해당 기준이 없습니다. 객담 세포검사, 항산균 검사, PET 등의 선택도 문서 범위 밖입니다. 따라서 이 문항의 정답은 확정하지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "uncertain"

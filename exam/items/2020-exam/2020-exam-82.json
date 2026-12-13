@@ -8,10 +8,10 @@
   "bone scan",
   "HLA b27"
  ],
- "answer": null,
+ "answer": "1",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "67세 여성에서 어깨·고관절대 통증과 피로, 미열이 3개월 지속되면 류마티스다발근통을 의심한다[3]. 류마티스다발근통은 50세 이상에서 어깨·골반대 통증과 조조강직, 급성기 반응물질 상승을 보이며 특이 검사가 없어 ESR/CRP 확인이 필요하다[3]. 어깨 X선, 골스캔, HLA-B27은 근거 문서의 류마티스다발근통 진단 흐름에 제시되지 않는다[3]. 따라서 다음 검사로 1) ESR이 가장 적절하다[3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2020,

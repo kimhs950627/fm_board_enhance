@@ -10,8 +10,8 @@
  ],
  "answer": "acmaprosate",
  "answer_source": "작성자 메모",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "근거 문서의 물질사용장애 치료 범위에는 아캄프로세이트가 제시되지 않아 정답을 확정할 수 없습니다[1][2]. 알코올 사용장애에서 디설피람은 근거가 약해 우선순위가 낮고[8][5], 토피라메이트는 FDA 승인 적응증이 아닙니다[5]. 날트렉손은 아편계 사용 중이면 금단을 유발하므로 중단 후 투여해야 합니다[5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
  "images_hint": [],
  "flags": [
   "answer_uncertain",

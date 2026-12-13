@@ -9,8 +9,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "린네/웨버 검사의 실제 판독 소견이 제시되지 않아 정답을 확정할 수 없다. 근거 문서는 돌발성 감각신경성 난청에서 순음청력검사를 필수로 하고 전음성 난청을 먼저 배제하라고만 한다[5]. 검사 소견 없이 우측 감각신경성·혼합성·전음성 난청을 구분할 수 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "보기일부"

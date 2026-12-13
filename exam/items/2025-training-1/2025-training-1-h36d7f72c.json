@@ -9,10 +9,10 @@
   "알츠하이머병",
   "전두측두엽치매"
  ],
- "answer": null,
+ "answer": "2",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2) 주요우울장애이다[1]. 주요우울장애는 2주 이상 우울 기분 또는 흥미 상실을 포함해 5개 이상 증상과 기능 저하가 있을 때 진단하며 집중력 저하도 증상에 포함된다[1]. 이 환자는 최근 기억·집중·계산 저하와 무기력이 지속되어 우울장애 평가가 우선이다[1]. 섬망·알츠하이머병·전두측두엽치매와의 감별은 문서에 세부 기준이 없어 임상 면담과 검사로 접근한다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

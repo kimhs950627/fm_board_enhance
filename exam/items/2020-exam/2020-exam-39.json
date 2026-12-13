@@ -9,10 +9,10 @@
   "항갑상선제치료",
   "?"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "oe",
+ "explanation": "제공된 근거는 갑상선기능저하증과 항진증의 진단·치료를 정리한 범위입니다[1]. 갑상선 결절의 세침흡인 atypia 후 재검사나 수술 기준은 이 문서에 없습니다[1]. 따라서 이 문항의 정답은 근거만으로 확정할 수 없습니다[1].",
+ "explanation_source": "ai+oe+kr",
  "images_hint": [],
  "flags": [
   "split"

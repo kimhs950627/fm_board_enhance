@@ -8,8 +8,8 @@
   "Legg-Calve-Perthes disease로 판단하여 대퇴골 근위부 교정절골술 (Varus osteotomy) 시행",
   "소아 특발성 관절염(JIA)으로 판단하여 관절강 내 스테로이드 주사 시행"
  ],
- "answer": null,
- "answer_source": "없음",
+ "answer": "2",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

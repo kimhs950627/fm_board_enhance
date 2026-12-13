@@ -9,8 +9,8 @@
   "복부 CT",
   "무작위 요중 유리 코티솔 측정"
  ],
- "answer": null,
- "answer_source": "없음",
+ "answer": "3",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

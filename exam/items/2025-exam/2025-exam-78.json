@@ -8,8 +8,8 @@
   "심장초음파",
   "전해질검사"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "2",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

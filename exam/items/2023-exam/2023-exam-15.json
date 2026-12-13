@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 5) L5-S1이다. 허리통증과 우측 다리 저림, 발꿈치 들기 어려움, 발 바깥쪽 감각 저하, 아킬레스 건반사 소실은 신경근 압박을 시사한다[1]. 근거 문서는 병력과 신경학적 진찰로 신경근 압박을 가려낸다고만 설명하고 분절별 진단 기준은 제시하지 않아, 분절 선택은 기록된 정답에 따른다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "no_answer"

@@ -9,10 +9,10 @@
   "1년 후 pap smear & HPV 검사",
   "3년 후 pap smear"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "pplx",
+ "explanation": "근거 문서는 ASC-US/LSIL과 HPV 양성 조합을 전암병변 위험 4~24%로 보아 질확대경 검사를 시행한다고만 제시합니다[1]. 질확대경 결과가 정상일 때의 추적 간격은 문서에 없습니다[1]. 따라서 1년 후 Pap과 HPV 검사라는 정답을 근거만으로 확정할 수 없습니다[1]. 생검·반복 질확대경·3년 후 Pap 등 다른 선택지의 우열도 제시되지 않습니다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "no_answer"

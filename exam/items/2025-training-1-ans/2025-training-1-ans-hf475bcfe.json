@@ -9,10 +9,10 @@
   "홍역볼거리풍진",
   "파상풍디프테리아백일해"
  ],
- "answer": null,
+ "answer": "5",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 5) 파상풍디프테리아백일해이다. 산전관리에서 Tdap 접종은 임신 중 시행하는 예방접종으로 제시된다[1]. 수두와 홍역볼거리풍진은 생백신이므로 임신 중에는 피하고 비면역이면 분만 후 접종한다[1]. 폐렴알균과 대상포진은 이 근거의 산전 필수 접종 목록에 없다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

@@ -8,10 +8,10 @@
   "실행기",
   "유지기"
  ],
- "answer": null,
+ "answer": "1) 고려기",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1) 고려기입니다. 금연 필요성은 인지하지만 수개월 이내 실천이 어렵다는 것은 즉시 금연 의지가 없는 상태로, 5R 동기강화 상담을 적용합니다[3]. 금연일을 1주 내 설정하는 준비기와 구분됩니다[3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

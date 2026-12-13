@@ -9,10 +9,10 @@
   "아이소니아지드, 리팜핀 3개월",
   "아이소니아지드, 리팜핀, 에탐부톨, 피라지나마이드 6개월"
  ],
- "answer": null,
+ "answer": "4",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "무증상, 정상 흉부 X선, IGRA 양성인 의료종사자는 활동성 결핵이 아니라 잠복결핵감염 치료 대상이다. 기록된 정답은 INH와 RIF 3개월 요법이다. 4제 6개월 요법은 활동성 폐결핵의 표준 치료이므로 이 환자에게 적용하지 않는다[4].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

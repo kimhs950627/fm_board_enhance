@@ -9,10 +9,10 @@
   "유도분만",
   "즉시 제왕절개"
  ],
- "answer": null,
+ "answer": "4",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "39주 양막 파수 후 24시간이 지나도 진통이 없고 산모·태아에 이상이 없으면 유도분만을 시행한다. 감염 위험을 줄이기 위해 더 기다리거나 즉시 제왕절개를 하는 것은 아니다. 덱사메타손은 조산 예정 시 태아 폐성숙 목적으로 쓰며 39주에는 해당하지 않는다.",
+ "explanation_source": "ai",
  "images_hint": [],
  "flags": [],
  "year": 2020,

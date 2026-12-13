@@ -9,10 +9,10 @@
   "근간대발작(myoclonic seizure)",
   "복합부분발작(complex partial seizure)"
  ],
- "answer": null,
+ "answer": "5",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 5번 복합부분발작이다. 고무 타는 냄새 전조, 멍하니 응시하는 양상, 발작 후 혼돈과 기억 결손은 의식장애를 동반한 국소발작에 부합한다[1][6]. 발작 진단은 상세 병력과 EEG에 근거하며[2][4], 결신·간대·무긴장·근간대발작과 감별한다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

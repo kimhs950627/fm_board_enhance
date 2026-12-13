@@ -9,8 +9,8 @@
   "Carbamazepine 용량 증량 시행",
   "미세혈관감압술(microvascular decompression)"
  ],
- "answer": null,
- "answer_source": "없음",
+ "answer": "5",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

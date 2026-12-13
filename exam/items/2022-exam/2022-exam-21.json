@@ -9,10 +9,10 @@
   "단순부분발작",
   "복합부분발작"
  ],
- "answer": null,
+ "answer": "5",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 5번 복합부분발작이다. 발작 중 반응이 없고 벽을 응시하며 옷소매를 만지는 자동증이 동반되어 의식장애가 있는 국소발작으로 해석한다[1]. 뇌전증 진단은 상세 병력과 EEG상 간질형 활동에 근거하므로 병력 청취가 핵심이다[2][4]. 단순부분발작이나 전신강직간대발작은 이 병력 양상과 맞지 않는다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "answer_uncertain"

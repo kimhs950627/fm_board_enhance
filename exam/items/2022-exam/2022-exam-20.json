@@ -9,8 +9,8 @@
   "술마시면 간암, 간경화 위험 경고",
   "끊으라 강권한다"
  ],
- "answer": null,
- "answer_source": "없음",
+ "answer": "2",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

@@ -9,8 +9,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "제시된 근거에는 가와사키병으로 정맥용 면역글로불린을 받은 소아의 예방접종 간격이 없어 정답을 확정할 수 없습니다. 생백신은 면역저하와 임신에서 문제가 된다는 일반 원칙만 제시됩니다[3][1]. 13개월 소아의 개별 접종 일정은 이 문서에 포함되지 않았습니다. 따라서 개념 설명만 가능합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "ambiguous"

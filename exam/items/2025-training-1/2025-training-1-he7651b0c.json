@@ -9,8 +9,8 @@
   "항생제 경구 투여",
   "면역글로불린 정맥 주사"
  ],
- "answer": null,
- "answer_source": "없음",
+ "answer": "3",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

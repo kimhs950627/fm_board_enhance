@@ -9,10 +9,10 @@
   "복부CT",
   "HBeAg, HBeAb 검사"
  ],
- "answer": null,
+ "answer": "3",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3번 간섬유화 평가입니다. HBeAg 양성에서 HBV DNA가 3,800 IU/mL이고 ALT가 2배 초과로 제시되지 않아, 비경변 환자는 F2 이상 섬유화/염증이 있을 때 치료를 시작합니다[2]. 따라서 치료 적응 판단을 위해 섬유화 평가가 필요합니다[2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2020,

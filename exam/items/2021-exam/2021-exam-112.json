@@ -7,10 +7,10 @@
   "acromioclavicular lidocaine",
   "acromioclavicular steroid"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "견갑부 통증은 경추 질환, 회전근개 병변, 흉곽·내장 기원과 감별해야 한다[1]. 견갑골 운동이상은 동적 임상 평가가 중심이고 영상은 보완적이다[1]. 1차 치료는 수술이 아닌 보존적 재활이다[5]. 제시된 관절내 스테로이드 또는 견봉쇄골 주사 선택은 근거 문서에 없어 정답을 확정할 수 없다[5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "incomplete"

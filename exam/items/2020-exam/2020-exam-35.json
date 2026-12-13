@@ -9,8 +9,8 @@
   "ELISA 시행하고 즉시 항바이러스제 투여",
   "ELISA 시행하고 결과 확인후 항바이러스제투여"
  ],
- "answer": null,
- "answer_source": "없음",
+ "answer": "4",
+ "answer_source": "oe",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

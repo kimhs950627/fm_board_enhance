@@ -9,10 +9,10 @@
   "대증 + anti + 스테로이드",
   "수술?"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "ai",
+ "explanation": "문항 줄기가 확실하지 않아 정답을 확정할 수 없습니다. 급성 비부비동염은 약 4주 미만으로 분류합니다[4]. 바이러스성과 세균성의 치료 구분은 근거 문서에 일반 원칙으로만 제시되어 인용 번호를 붙일 수 없습니다. 따라서 기록된 정답 2번을 확정하지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "uncertain"

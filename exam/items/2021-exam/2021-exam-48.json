@@ -10,8 +10,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "근거 문서는 물질사용장애의 진단과 치료만 다루며, 항정신병약 관련 지연성 운동이상은 다루지 않아 정답을 확정할 수 없습니다[1][2]. 문서 범위에서는 물질사용장애를 DSM-5의 11개 기준으로 평가하고 중증도를 나눈다는 내용만 확인됩니다[1][2][3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
  "images_hint": [],
  "flags": [
   "no_answer",

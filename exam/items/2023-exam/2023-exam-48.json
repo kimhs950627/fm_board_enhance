@@ -10,8 +10,8 @@
  ],
  "answer": "식도내압검사",
  "answer_source": "해설",
- "explanation": "식도이완불능증입니다 식도내압검사가 답",
- "explanation_source": "해설",
+ "explanation": "근거 문서에는 사회불안장애와 동반되는 인격장애에 대한 내용이 없어 정답을 확정할 수 없습니다. 문서는 사회불안장애를 과도한 사회적·수행 공포로 설명하고 1차 치료를 SSRI/SNRI 또는 CBT로 제시할 뿐입니다[1][2][3]. 따라서 제시된 인격장애 중 어느 것을 고를지는 이 근거만으로 판단할 수 없습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "split"

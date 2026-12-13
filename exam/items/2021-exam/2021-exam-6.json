@@ -15,8 +15,8 @@
  ],
  "answer": "7",
  "answer_source": "작성자",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "문항 줄기가 없어 정답을 확정할 수 없다. 주요우울장애는 2주 이상 5개 이상 증상과 우울 기분 또는 흥미 상실이 필요하고 기능 저하가 있어야 한다[1]. 양극성 병력과 물질·의학적 원인, 자살 위험을 확인해야 한다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "fragment",

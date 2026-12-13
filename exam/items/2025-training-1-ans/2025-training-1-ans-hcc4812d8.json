@@ -9,10 +9,10 @@
   "조증삽화",
   "헤리장애"
  ],
- "answer": null,
+ "answer": "1",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1) 섬망입니다. 입원 중 감염을 배경으로 밤에 악화되고 낮에는 비교적 정상으로 보이는 급성 변동성 의식·주의 변화는 섬망을 시사합니다[1]. 섬망은 NCD 범주 맨 앞에 놓이며[1], 섬망 중에만 나타나는 인지 변화는 NCD로 진단하지 않습니다[2]. 치매는 만성 진행성 인지 저하라는 점에서 다릅니다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

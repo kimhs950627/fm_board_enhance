@@ -9,10 +9,10 @@
   "Propranolol",
   "Prednisolone"
  ],
- "answer": null,
+ "answer": "4",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "출산 후 4개월에 갑상선중독 증상, TSH 억제, 낮은 RAIU는 산후 갑상선염의 중독기로 보인다. 이 시기에는 항갑상선제가 아니라 증상 조절을 위한 propranolol이 적절하다. PTU/methimazole은 그레이브스병 등 항진 치료, prednisolone은 통증성 갑상선염 등 다른 상황이다.",
+ "explanation_source": "ai",
  "images_hint": [],
  "flags": [],
  "year": 2020,

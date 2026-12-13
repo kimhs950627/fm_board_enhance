@@ -9,8 +9,8 @@
   "발진 부위 조직검사",
   "복부 컴퓨터단층촬영"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "2",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

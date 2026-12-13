@@ -8,10 +8,10 @@
   "살리실산 도포",
   "냉동 질소 치료"
  ],
- "answer": null,
+ "answer": "3",
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "굳은살을 깎았을 때 가운데 단단한 핵이 보이는 것은 티눈(corn)에 합당하다. 압력 제거와 함께 살리실산 도포가 적절하다. 포도필린은 사마귀, 스테로이드 연고는 염증성 피부질환에 쓰이며 냉동 치료는 사마귀에 주로 고려한다.",
+ "explanation_source": "ai",
  "images_hint": [],
  "flags": [],
  "year": 2020,

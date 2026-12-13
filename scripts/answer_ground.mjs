@@ -17,6 +17,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { complete } from "./llm.mjs";
+import { collect as collectKorean } from "./guideline_kr.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const ITEMS_DIR = path.join(ROOT, "exam", "items");
@@ -73,8 +74,9 @@ function classify(id) {
 function category(it) {
   const expl = t(it.explanation);
   const src = t(it.explanation_source);
-  // 모델 지식만으로 쓴 "ai" 해설은 근거 있는 해설로 다시 만든다
-  if (expl.length >= 80 && src !== "ai") return "";
+  // 근거 없는 "ai", 한국 지침이 빠진 "ai+oe" 해설은 다시 만든다
+  const stale = src === "ai" || src === "ai+oe";
+  if (expl.length >= 80 && !stale) return "";
   const stem = t(it.stem_clean || it.stem);
   const options = (it.options_clean || it.options || []).map(t).filter(Boolean);
   if (!stem || options.length < 3) return "";
@@ -90,11 +92,10 @@ function evidencePath(div, topic) {
 }
 
 function oeQuery(div, topic) {
+  // '전문의시험 대비 정리' 같은 시험용 요약 요청은 쓰지 않는다 — 임상 질문으로 묻는다.
   return (
-    `${topic}${div ? ` (${div})` : ""} — 가정의학과 전문의시험 대비 정리. ` +
-    "다음을 근거와 함께 정리해 달라: (1) 정의·분류와 진단 기준/검사, (2) 1차 치료와 대안, " +
-    "(3) 금기·주의·흔한 함정, (4) 한국 지침과 차이가 있으면 명시. " +
-    "일반 원칙 위주로 간결하게, 각 항목에 인용 번호를 붙여라."
+    `${topic}${div ? ` (${div})` : ""}: 진단 기준/검사, 1차 치료와 대안, 금기·주의, ` +
+    "한국 지침과의 차이를 근거와 함께 알려 달라. 각 항목에 인용 번호를 붙여라."
   );
 }
 
@@ -117,9 +118,20 @@ function ensureEvidence(div, topic) {
   return { file, text, cached: false };
 }
 
+/* OE 가 막히면 Perplexity 로 같은 임상 질문을 던져 브리프를 대신한다. */
+async function pplxBrief(div, topic) {
+  const question = oeQuery(div, topic);
+  const result = spawnSync("pplx", [question], { encoding: "utf8", timeout: 240000 });
+  if (result.status !== 0) throw new Error(`pplx 실패: ${(result.stderr || "").slice(-100)}`);
+  const data = JSON.parse(result.stdout);
+  const text = String(data.text || "").trim();
+  if (text.length < 300) throw new Error("pplx 브리프가 짧다");
+  return text;
+}
+
 /* ---------- 해설 생성 ---------- */
 
-function promptFor(brief, rows) {
+function promptFor(brief, krBrief, rows) {
   const body = rows
     .map((it, i) => {
       const options = (it.options_clean || it.options || []).map(t).filter(Boolean);
@@ -132,7 +144,8 @@ function promptFor(brief, rows) {
     })
     .join("\n\n");
 
-  const briefTrim = brief.length > 6000 ? brief.slice(0, 6000) + "\n…(이하 생략)" : brief;
+  const briefTrim = brief ? (brief.length > 6000 ? brief.slice(0, 6000) + "\n…(이하 생략)" : brief) : "";
+  const krTrim = krBrief ? (krBrief.length > 5000 ? krBrief.slice(0, 5000) + "\n…(이하 생략)" : krBrief) : "";
 
   return [
     "너는 가정의학과 전문의시험 해설을 쓰는 한국어 강사다.",
@@ -146,11 +159,15 @@ function promptFor(brief, rows) {
     "5) 한국어 3~5문장, 200~500자. 마크다운·영문 문장 금지(약물·검사명은 허용).",
     "6) 정답을 확정할 수 없으면 answer 는 null, 개념 설명만.",
     "",
+    "7) [국내 지침] 이 있으면 한국 기준을 우선한다. 미국 근거와 다르면 \"한국에서는 …\" 으로 차이를 밝힌다.",
+    "",
     "출력은 JSON 만.",
     '형식: {"answers":[{"id":"2020-exam-1","answer":"3","explanation":"..."}]}',
     "",
-    "[근거]",
+    briefTrim ? "[근거 — OpenEvidence]" : "",
     briefTrim,
+    krTrim ? "\n[국내·아시아 지침]" : "",
+    krTrim,
     "",
     "[문항]",
     body,
@@ -165,12 +182,12 @@ function parseAnswer(text) {
   return JSON.parse(clean.slice(start, end + 1));
 }
 
-async function answerRows(brief, rows) {
+async function answerRows(brief, krBrief, rows) {
   let lastError = "";
   for (let attempt = 1; attempt <= 2; attempt += 1) {
     let data;
     try {
-      data = parseAnswer(await complete(promptFor(brief, rows) + (attempt > 1 ? `\n\n이전 출력 오류: ${lastError}` : ""), { maxTokens: 4000 }));
+      data = parseAnswer(await complete(promptFor(brief, krBrief, rows) + (attempt > 1 ? `\n\n이전 출력 오류: ${lastError}` : ""), { maxTokens: 4000 }));
     } catch (error) {
       lastError = error.message;
       continue;
@@ -195,9 +212,11 @@ async function answerRows(brief, rows) {
   throw new Error(lastError || "배치 실패");
 }
 
-function save(row, source) {
+function save(row, source, evidenceLabel) {
   const data = JSON.parse(fs.readFileSync(row.file, "utf8"));
-  data.explanation = row.explanation;
+  // 어떤 모델·근거로 썼는지 말미에 남긴다
+  const footer = `\n\n※ 이 해설은 deepseek-v4.1-flash 가 ${evidenceLabel} 를 참고해 정리했습니다.`;
+  data.explanation = row.explanation.replace(/\s+$/, "") + footer;
   data.explanation_source = source;
   if (row.aiAnswer && !data.answer) data.answer = row.aiAnswer;
   fs.writeFileSync(row.file, JSON.stringify(data, null, 1) + "\n", "utf8");
@@ -227,26 +246,56 @@ async function main() {
 
   const total = targets.reduce((sum, g) => sum + g.rows.length, 0);
   log(`주제 ${targets.length} · 문항 ${total}`);
-  if (DRY) return;
+  if (DRY) {
+    fs.mkdirSync(EVIDENCE, { recursive: true });
+    fs.writeFileSync(
+      path.join(EVIDENCE, "topics.json"),
+      JSON.stringify(targets.map((g) => ({ div: g.div, topic: g.topic, count: g.rows.length })), null, 1) + "\n",
+      "utf8",
+    );
+    return;
+  }
 
   let done = 0;
   let failed = 0;
   for (const group of targets) {
-    let brief;
+    // 근거: OE → pplx → (아래) 국내 지침 발췌. 하나도 없으면 모델 지식으로 쓴다.
+    let brief = null;
     try {
       brief = ensureEvidence(group.div, group.topic);
       log(`근거 ${group.div || "-"} · ${group.topic} — ${brief.cached ? "캐시" : "새로 받음"} ${brief.text.length}자, 문항 ${group.rows.length}`);
     } catch (error) {
+      log(`  OE 근거 불가(${error.message.slice(0, 70)}) → pplx 시도`);
+      try {
+        const text = await pplxBrief(group.div, group.topic);
+        brief = { text, cached: false, via: "pplx" };
+        log(`  pplx 근거 ${text.length}자`);
+      } catch (second) {
+        log(`  pplx도 불가(${second.message.slice(0, 70)}) → 국내 지침 발췌만 사용`);
+      }
+    }
+    // 국내·아시아 지침 본문 (검색 → HTML, 안 되면 PDF) — 실패해도 oe 근거로 계속한다
+    let kr = null;
+    try {
+      kr = await collectKorean(group.div, group.topic);
+      log(`  국내 지침 ${kr.cached ? "캐시" : "새로 받음"} ${kr.text.length}자`);
+    } catch (error) {
+      log(`  국내 지침 없음: ${error.message}`);
+    }
+    if (!brief && !kr) {
+      log(`  근거 없음 — ${group.topic} 건너뜀(모델 지식으로만 쓰지 않는다)`);
       failed += group.rows.length;
-      log(`근거 실패 ${group.topic}: ${error.message}`);
       continue;
     }
     const rows = LIMIT ? group.rows.slice(0, LIMIT) : group.rows;
     for (let i = 0; i < rows.length; i += PER_TOPIC) {
       const batch = rows.slice(i, i + PER_TOPIC);
       try {
-        const written = await answerRows(brief.text, batch);
-        for (const row of written) save(row, "ai+oe");
+        const written = await answerRows(brief ? brief.text : "", kr ? kr.text : "", batch);
+        const evidenceLabel = [brief ? (brief.via === "pplx" ? "Perplexity" : "OpenEvidence") : "", kr ? "국내·아시아 진료지침" : ""]
+          .filter(Boolean)
+          .join("·") || "모델 지식";
+        for (const row of written) save(row, [brief ? "oe" : "", kr ? "kr" : ""].filter(Boolean).join("+") || "ai", evidenceLabel);
         done += written.length;
         log(`  해설 ${written.length}/${batch.length} (누적 ${done})`);
       } catch (error) {

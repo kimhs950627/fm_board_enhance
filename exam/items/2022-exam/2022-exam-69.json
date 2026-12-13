@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 4번 calcium gluconate 정맥투여이다. 고칼륨혈증의 응급 치료에는 막 안정화를 위한 calcium gluconate 투여가 포함되며, 이는 혈청 K를 낮추지 않는다[3]. 인슐린·포도당은 세포 내 이동, loop diuretics는 배출 치료이나 즉시 막 안정화가 우선이다[3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "2교시",

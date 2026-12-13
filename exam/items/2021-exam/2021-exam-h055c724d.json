@@ -11,8 +11,8 @@
  ],
  "answer": "Modafinil",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "제공된 근거는 불면장애의 일차 치료와 OSA·RLS 감별을 중심으로 하며, 이 문항의 약물 선택을 뒷받침하는 내용이 없다[1][2]. 따라서 근거 문서만으로 정답을 확정할 수 없어 정답을 비워 둔다[1]. 근거 범위에서는 약물을 CBT-I 불가·실패 시 단기·최저용량으로 고려한다는 원칙만 확인된다[1]. 약물별 적응은 제시되지 않아 선지 선택은 하지 않는다[2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "no_qnum"

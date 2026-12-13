@@ -9,8 +9,8 @@
  ],
  "answer": "Adhesive capsulitis",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "어깨 통증의 감별에는 경추 질환, 회전근개 병변, 흉곽·내장 기원이 포함된다[1]. 견갑골 운동이상은 임상 진단이 중심이고 영상은 보완적이다[1]. 1차 치료는 보존적 재활이다[5]. 능동·수동 운동 제한을 보이는 유착성 관절낭염의 진단 기준은 근거 문서에 없어 정답을 확정할 수 없다[5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "options_incomplete"

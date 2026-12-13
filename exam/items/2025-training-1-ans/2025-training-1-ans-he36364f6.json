@@ -9,10 +9,10 @@
   "약물과용두통",
   "거대세포동맥염"
  ],
- "answer": null,
+ "answer": "3",
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3번 긴장형두통이다. 머리띠를 두른 듯 조이는 양상, 구역·구토 없음, 안저와 신경학적 진찰 정상은 긴장형두통에 부합한다[1]. 편두통은 박동성·활동 악화·오심이 특징이고, 군발두통은 눈주위 심한 통증과 자율신경 증상이 동반된다[1]. 약물과용두통은 진통제 과다 사용력이 있어야 의심하므로 이 문항에서는 덜 적절하다[6].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [],
  "year": 2025,

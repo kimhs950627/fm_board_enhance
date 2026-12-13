@@ -9,8 +9,8 @@
   "대변 기생충 검사",
   "복부 CT"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "2",
+ "answer_source": "pplx",
  "explanation": null,
  "explanation_source": "없음",
  "images_hint": [],

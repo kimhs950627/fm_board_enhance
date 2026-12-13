@@ -14,10 +14,10 @@
   "NSAID?",
   "후두경 수술"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5,6",
+ "answer_source": "oe",
+ "explanation": "정답을 확정할 수 없습니다. 근거 문서는 질병 예방과 건강 증진의 일반 원칙, USPSTF 등급, 한국 국가암검진사업 차이만 다루며 성대결절 치료(가글, 스테로이드, PPI, 음성 치료, 수술 등)에 대한 내용은 없습니다[1][4]. 따라서 기록된 정답 5,6을 근거 문서만으로 해설할 수 없습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "R-type",
