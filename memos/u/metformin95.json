@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:09:29.620Z",
+ "updated": "2026-12-13T06:09:31.938Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -306,8 +306,8 @@
    "updated": "2026-12-13T05:54:09.135Z"
   },
   "2025-training-2-93": {
-   "text": "Cxr normal, v.s normal 만성 기침 감별진단\n그럼 top 질환들은 Asthma/COPD, GERD, UACS, 호산구성폐렴, 약물유발 인거지?",
-   "updated": "2026-12-13T06:09:29.339Z"
+   "text": "Cxr normal, v.s normal 만성 기침 감별진단\n그럼 Asthma/COPD, GERD, UACS, 호산구성폐렴, 약물유발 인거지?",
+   "updated": "2026-12-13T06:09:31.773Z"
   }
  },
  "cases": {
