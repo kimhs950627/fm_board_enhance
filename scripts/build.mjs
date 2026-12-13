@@ -299,9 +299,16 @@ ${css}
 ${nav}${body}
 </main>
 ${page && highlight ? highlightScript(page) : ""}
+${page && page.indexOf("base/") === 0 ? quicknavScript() : ""}
 </body>
 </html>
 `;
+}
+
+/* 기본 정리 페이지(길다)에만 붙는 플로팅 챕터 목차 — templates/quicknav.js 를 그대로 인라인한다. */
+function quicknavScript() {
+  const script = fs.readFileSync(path.join(TEMPLATES, "quicknav.js"), "utf8");
+  return `<script>\n${script}\n</script>`;
 }
 
 // 형광펜·밑줄 — 페이지마다 같은 스크립트를 넣고, 저장 위치(highlights/<page>.json)를 알려 준다.
