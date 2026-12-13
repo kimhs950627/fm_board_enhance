@@ -1,0 +1,264 @@
+#!/usr/bin/env node
+/**
+ * answer_ground.mjs — 기출 예시답안을 **근거 문서에 묶어서** 생성한다.
+ *
+ * answer_fill.mjs 는 모델 지식만으로 썼다. 이 스크립트는 소단원(div|topic)마다
+ * OpenEvidence(`oe`)로 근거 브리프를 먼저 받아 exam/evidence/<slug>.md 에 쌓고,
+ * 그 브리프 범위 안에서만 해설을 쓴다. 브리프에 없는 수치·용량은 쓰지 못하게 한다.
+ *
+ *   node scripts/answer_ground.mjs --dry
+ *   node scripts/answer_ground.mjs --topic "폐결핵" --limit 3   # 시험
+ *   node scripts/answer_ground.mjs                               # 전체
+ *
+ * 근거 브리프는 캐시한다(다시 받지 않음). 결과 explanation_source = "ai+oe".
+ */
+
+import fs from "node:fs";
+import path from "node:path";
+import { spawnSync } from "node:child_process";
+import { complete } from "./llm.mjs";
+
+const ROOT = path.resolve(import.meta.dirname, "..");
+const ITEMS_DIR = path.join(ROOT, "exam", "items");
+const CLASSIFIED = path.join(ROOT, "exam", "classified");
+const EVIDENCE = path.join(ROOT, "exam", "evidence");
+const LOG = path.join(ROOT, "logs", "answer-ground.log");
+
+const args = process.argv.slice(2);
+const flag = (name, fallback) => {
+  const i = args.indexOf(`--${name}`);
+  return i === -1 ? fallback : args[i + 1];
+};
+const DRY = args.includes("--dry");
+const ONLY_TOPIC = flag("topic", "");
+const LIMIT = Number(flag("limit", "0")) || 0;
+const PER_TOPIC = Number(flag("per", "6")) || 6;
+const WITH_B = args.includes("--with-b");
+
+const t = (v) => String(v == null ? "" : v).trim();
+const log = (line) => {
+  const text = `[${new Date().toISOString()}] ${line}`;
+  console.log(text);
+  try {
+    fs.mkdirSync(path.dirname(LOG), { recursive: true });
+    fs.appendFileSync(LOG, text + "\n");
+  } catch { /* 무시 */ }
+};
+
+function slugify(text) {
+  return text.replace(/[\\/:*?"<>|\s]+/g, "_").slice(0, 80);
+}
+
+function allItems() {
+  const out = [];
+  for (const slug of fs.readdirSync(ITEMS_DIR)) {
+    const dir = path.join(ITEMS_DIR, slug);
+    if (!fs.statSync(dir).isDirectory()) continue;
+    for (const name of fs.readdirSync(dir)) {
+      if (!name.endsWith(".json")) continue;
+      const file = path.join(dir, name);
+      out.push({ file, data: JSON.parse(fs.readFileSync(file, "utf8")) });
+    }
+  }
+  return out;
+}
+
+function classify(id) {
+  const file = path.join(CLASSIFIED, `${id}.json`);
+  if (!fs.existsSync(file)) return { div: "", topic: "" };
+  const data = JSON.parse(fs.readFileSync(file, "utf8"));
+  return { div: t(data.division || data.div), topic: t(data.topic) };
+}
+
+function category(it) {
+  const expl = t(it.explanation);
+  const src = t(it.explanation_source);
+  // 모델 지식만으로 쓴 "ai" 해설은 근거 있는 해설로 다시 만든다
+  if (expl.length >= 80 && src !== "ai") return "";
+  const stem = t(it.stem_clean || it.stem);
+  const options = (it.options_clean || it.options || []).map(t).filter(Boolean);
+  if (!stem || options.length < 3) return "";
+  if (/복원\s*(안|불가|되지|안됨)|미복원|복원되지|기억\s*안|알 수 없/i.test(stem)) return "";
+  if ((it.images_hint || []).length || it.images) return "";
+  return stem.length >= 40 ? "A" : "B";
+}
+
+/* ---------- 근거 브리프 (OpenEvidence) ---------- */
+
+function evidencePath(div, topic) {
+  return path.join(EVIDENCE, `${slugify(div ? div + "-" + topic : topic)}.md`);
+}
+
+function oeQuery(div, topic) {
+  return (
+    `${topic}${div ? ` (${div})` : ""} — 가정의학과 전문의시험 대비 정리. ` +
+    "다음을 근거와 함께 정리해 달라: (1) 정의·분류와 진단 기준/검사, (2) 1차 치료와 대안, " +
+    "(3) 금기·주의·흔한 함정, (4) 한국 지침과 차이가 있으면 명시. " +
+    "일반 원칙 위주로 간결하게, 각 항목에 인용 번호를 붙여라."
+  );
+}
+
+function ensureEvidence(div, topic) {
+  const file = evidencePath(div, topic);
+  if (fs.existsSync(file)) {
+    const cached = fs.readFileSync(file, "utf8").trim();
+    if (cached.length > 300) return { file, text: cached, cached: true };
+  }
+  const result = spawnSync("oe", [oeQuery(div, topic)], { encoding: "utf8", timeout: 240000 });
+  const out = `${result.stdout || ""}\n${result.stderr || ""}`;
+  const match = out.match(/^file:\s*(.+)$/m);
+  if (result.status !== 0 || !match) {
+    throw new Error(`oe 실패: ${out.trim().split("\n").slice(-2).join(" ").slice(0, 200)}`);
+  }
+  const text = fs.readFileSync(match[1].trim(), "utf8").trim();
+  if (text.length < 300) throw new Error("oe 근거가 너무 짧다");
+  fs.mkdirSync(EVIDENCE, { recursive: true });
+  fs.writeFileSync(file, text + "\n", "utf8");
+  return { file, text, cached: false };
+}
+
+/* ---------- 해설 생성 ---------- */
+
+function promptFor(brief, rows) {
+  const body = rows
+    .map((it, i) => {
+      const options = (it.options_clean || it.options || []).map(t).filter(Boolean);
+      return [
+        `[${i + 1}] id=${it.id} | ${it.year} ${it.kind} | ${it.div} · ${it.topic}`,
+        `문제: ${t(it.stem_clean || it.stem)}`,
+        ...options.map((o, n) => `  ${n + 1}) ${o}`),
+        it.answer ? `기록된 정답: ${t(it.answer)}` : "",
+      ].filter(Boolean).join("\n");
+    })
+    .join("\n\n");
+
+  const briefTrim = brief.length > 6000 ? brief.slice(0, 6000) + "\n…(이하 생략)" : brief;
+
+  return [
+    "너는 가정의학과 전문의시험 해설을 쓰는 한국어 강사다.",
+    "아래 [근거] 문서는 OpenEvidence 가 인용과 함께 정리한 것이다. **이 문서 범위 안에서만** 해설을 쓴다.",
+    "",
+    "규칙:",
+    "1) 정답 선지를 먼저 밝힌다(번호와 문구). 복수 정답이면 모두 밝힌다.",
+    "2) 왜 정답인지 2~3문장, 헷갈리는 오답 1~2개를 1문장으로 짚는다.",
+    "3) 근거 문서에 없는 수치·용량·역치는 쓰지 않는다. 문서에 없으면 일반 원칙만 서술한다.",
+    "4) 각 주장 문장 끝에 근거 번호를 [1] 처럼 붙인다(문서에 있는 번호만).",
+    "5) 한국어 3~5문장, 200~500자. 마크다운·영문 문장 금지(약물·검사명은 허용).",
+    "6) 정답을 확정할 수 없으면 answer 는 null, 개념 설명만.",
+    "",
+    "출력은 JSON 만.",
+    '형식: {"answers":[{"id":"2020-exam-1","answer":"3","explanation":"..."}]}',
+    "",
+    "[근거]",
+    briefTrim,
+    "",
+    "[문항]",
+    body,
+  ].join("\n");
+}
+
+function parseAnswer(text) {
+  const clean = text.replace(/^```(?:json)?\n?/, "").replace(/\n?```$/, "").trim();
+  const start = clean.indexOf("{");
+  const end = clean.lastIndexOf("}");
+  if (start === -1 || end === -1) throw new Error("JSON 없음");
+  return JSON.parse(clean.slice(start, end + 1));
+}
+
+async function answerRows(brief, rows) {
+  let lastError = "";
+  for (let attempt = 1; attempt <= 2; attempt += 1) {
+    let data;
+    try {
+      data = parseAnswer(await complete(promptFor(brief, rows) + (attempt > 1 ? `\n\n이전 출력 오류: ${lastError}` : ""), { maxTokens: 4000 }));
+    } catch (error) {
+      lastError = error.message;
+      continue;
+    }
+    const byId = new Map((data.answers || []).map((a) => [t(a.id), a]));
+    const written = [];
+    for (const row of rows) {
+      const answer = byId.get(row.id);
+      if (!answer) continue;
+      const explanation = t(answer.explanation);
+      if (explanation.length < 60) continue;
+      row.explanation = explanation;
+      row.aiAnswer = t(answer.answer);
+      written.push(row);
+    }
+    if (!written.length) {
+      lastError = "유효한 답변 0건";
+      continue;
+    }
+    return written;
+  }
+  throw new Error(lastError || "배치 실패");
+}
+
+function save(row, source) {
+  const data = JSON.parse(fs.readFileSync(row.file, "utf8"));
+  data.explanation = row.explanation;
+  data.explanation_source = source;
+  if (row.aiAnswer && !data.answer) data.answer = row.aiAnswer;
+  fs.writeFileSync(row.file, JSON.stringify(data, null, 1) + "\n", "utf8");
+}
+
+async function main() {
+  const groups = new Map();
+  for (const entry of allItems()) {
+    const it = entry.data;
+    const cat = category(it);
+    if (!cat) continue;
+    if (cat === "B" && !WITH_B) continue;
+    const { div, topic } = classify(it.id);
+    const key = `${div}|${topic || "기타"}`;
+    if (!groups.has(key)) groups.set(key, { div, topic: topic || "기타", rows: [] });
+    groups.get(key).rows.push({ ...it, file: entry.file, div, topic: topic || "기타" });
+  }
+
+  const keys = [...groups.keys()].filter((key) => {
+    const g = groups.get(key);
+    return !ONLY_TOPIC || g.topic.includes(ONLY_TOPIC) || g.div.includes(ONLY_TOPIC);
+  });
+  const targets = keys
+    .map((key) => groups.get(key))
+    .filter((g) => g.rows.length)
+    .sort((a, b) => b.rows.length - a.rows.length);
+
+  const total = targets.reduce((sum, g) => sum + g.rows.length, 0);
+  log(`주제 ${targets.length} · 문항 ${total}`);
+  if (DRY) return;
+
+  let done = 0;
+  let failed = 0;
+  for (const group of targets) {
+    let brief;
+    try {
+      brief = ensureEvidence(group.div, group.topic);
+      log(`근거 ${group.div || "-"} · ${group.topic} — ${brief.cached ? "캐시" : "새로 받음"} ${brief.text.length}자, 문항 ${group.rows.length}`);
+    } catch (error) {
+      failed += group.rows.length;
+      log(`근거 실패 ${group.topic}: ${error.message}`);
+      continue;
+    }
+    const rows = LIMIT ? group.rows.slice(0, LIMIT) : group.rows;
+    for (let i = 0; i < rows.length; i += PER_TOPIC) {
+      const batch = rows.slice(i, i + PER_TOPIC);
+      try {
+        const written = await answerRows(brief.text, batch);
+        for (const row of written) save(row, "ai+oe");
+        done += written.length;
+        log(`  해설 ${written.length}/${batch.length} (누적 ${done})`);
+      } catch (error) {
+        failed += batch.length;
+        log(`  해설 실패: ${error.message}`);
+      }
+    }
+  }
+  log(`끝 — 저장 ${done} · 실패 ${failed}`);
+}
+
+main().catch((error) => {
+  log(`치명적 오류: ${error.stack || error.message}`);
+  process.exit(1);
+});
