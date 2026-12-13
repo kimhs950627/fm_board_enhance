@@ -121,7 +121,7 @@ function ensureEvidence(div, topic) {
 /* OE 가 막히면 Perplexity 로 같은 임상 질문을 던져 브리프를 대신한다. */
 async function pplxBrief(div, topic) {
   const question = oeQuery(div, topic);
-  const result = spawnSync("pplx", [question], { encoding: "utf8", timeout: 240000 });
+  const result = spawnSync("pplx", [question, "gpt6_2_sol_thinking", "copilot"], { encoding: "utf8", timeout: 240000 });
   if (result.status !== 0) throw new Error(`pplx 실패: ${(result.stderr || "").slice(-100)}`);
   const data = JSON.parse(result.stdout);
   const text = String(data.text || "").trim();

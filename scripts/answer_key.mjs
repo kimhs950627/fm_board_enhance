@@ -105,7 +105,7 @@ function askOpenEvidence(it) {
 }
 
 function askPerplexity(prompt) {
-  const result = spawnSync("pplx", [prompt], { encoding: "utf8", timeout: 300000 });
+  const result = spawnSync("pplx", [prompt, "gpt6_2_sol_thinking", "copilot"], { encoding: "utf8", timeout: 300000 });
   if (result.status !== 0) {
     const error = new Error(`pplx 실패: ${(result.stderr || "").slice(-140)}`);
     error.cooldown = /challenge|cooling|blocked|403|429/i.test(result.stderr || "");
