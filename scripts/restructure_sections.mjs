@@ -29,6 +29,7 @@ const onlySection = arg("section", "");
 const onlyDivision = arg("division", "");
 const limit = Number(arg("limit", "0")) || 0;
 const parallel = Number(arg("parallel", "3")) || 3;
+const hierarchyMode = argv.includes("--hierarchy");
 
 function files() {
   return fs.readdirSync(BASE).filter((name) => name.endsWith(".md")).sort();
@@ -120,6 +121,54 @@ function orphanHeadings(text) {
   return bad;
 }
 
+function hierarchyIssues(body) {
+  const lines = body.split("\n");
+  const issues = [];
+  let prev = 0;
+  for (let i = 0; i < lines.length; i += 1) {
+    const line = lines[i].trim();
+    const m = /^(#{2,6})\s+(.+)$/.exec(line);
+    if (m) {
+      const level = m[1].length;
+      if (level >= 5) issues.push(`h${level} ${m[2]}`);
+      if (prev && level - prev > 1) issues.push(`레벨 건너뜀 h${prev}→h${level}`);
+      prev = level;
+      continue;
+    }
+    if (/^\*\*[^*]+:?\*\*\s*$/.test(line) && /^#{3,6}\s+/.test((lines[i + 1] || "").trim())) {
+      issues.push(`라벨 뒤 소제목: ${line.slice(0, 30)}`);
+    }
+    if (line.startsWith("-") && /^#{3,6}\s+/.test((lines[i + 1] || "").trim())) {
+      issues.push("불릿 뒤 소제목");
+    }
+  }
+  return issues;
+}
+
+function hierarchyPromptFor(title, body, level) {
+  return [
+    "너는 한국어 의학 교재의 편집자다. 아래 소단원의 계층만 바로잡는다.",
+    "내용·수치·약물명·검사명·약어는 그대로 둔다. 문장은 다듬어도 되지만 항목은 빼지 않는다.",
+    "",
+    "계층 규칙(최대 3단):",
+    `1) 첫 줄은 '${"#".repeat(level)} ${title}' 로 시작한다.`,
+    "2) 그 아래는 '**꼭지:**' → 불릿의 2단만 쓴다. 병태생리·원인·증상·진단·감별·치료·예후가 꼭지다.",
+    "3) 기존 '####'·'#####' 소제목은 계층을 깨면 굵은 항목('**이름:**')이나 불릿 머리로 바꿔도 된다.",
+    "   · 소제목 글자와 그 아래 내용은 하나도 빼지 않는다.",
+    "   · '**꼭지:**' 바로 다음 줄에 '#' 소제목을 두지 않는다.",
+    "4) 불릿 하나 = 하위 주제 하나, 3~4문장. 한 문장짜리 불릿을 남발하지 않는다.",
+    "5) 서로 다른 질환·대상은 한 문단에 뭉치지 말고 각각 불릿으로 쓴다.",
+    "6) 이미지(![](…))는 원래 위치 근처에 둔다. 표(| … |)는 표로 유지한다.",
+    "7) 같은 사실을 두 번 쓰지 않는다.",
+    "",
+    "출력은 고친 마크다운만. 설명·코드펜스 금지.",
+    "",
+    "```markdown",
+    body,
+    "```",
+  ].join("\n");
+}
+
 function promptFor(title, body, level = 3) {
   return [
     "너는 한국어 의학 교재의 편집자다. 아래 소단원 하나를 시험장에서 읽기 좋게 재배치한다.",
@@ -193,7 +242,12 @@ function validate(title, before, after) {
   if (lostImages.length) return `이미지 사라짐: ${lostImages[0]}`;
 
   const afterNums = nums(after);
-  const lostNums = [...nums(before)].filter((value) => !afterNums.has(value));
+  // 제목 번호("3) …")는 재배치하며 빠질 수 있으므로 수치 검사에서 제외한다.
+  const beforeForNums = before
+    .split("\n")
+    .filter((line) => !/^#{1,6}\s/.test(line.trim()))
+    .join("\n");
+  const lostNums = [...nums(beforeForNums)].filter((value) => !afterNums.has(value));
   if (lostNums.length) return `수치 사라짐: ${lostNums.slice(0, 4).join(",")}`;
 
   const afterSquashed = after.toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -203,11 +257,13 @@ function validate(title, before, after) {
   const afterTitles = new Map(heads(after).map((h) => [h.title.replace(/\s+/g, ""), h.level]));
   const flatAfter = norm(after);
   for (const h of heads(before)) {
-    const level = afterTitles.get(h.title.replace(/\s+/g, ""));
+    const key = h.title.replace(/\s+/g, "");
+    const level = afterTitles.get(key);
     if (level === undefined) {
-      // 제목을 굵은 라벨·불릿으로 내려도 내용은 남는다. 제목 글자가 결과에 있으면 통과.
-      if (!flatAfter.includes(norm(h.title))) return `소제목 사라짐: ${h.title}`;
-      continue;
+      // '1) 진단' 같은 번호 제목은 번호가 빠져도 글자가 남으면 통과.
+      const stripped = h.title.replace(/^\d+[).]\s*/, "").replace(/\s+/g, "");
+      if (flatAfter.includes(norm(h.title)) || (stripped && flatAfter.includes(norm(stripped)))) continue;
+      return `소제목 사라짐: ${h.title}`;
     }
     if (level !== h.level) return `레벨 변경: ${h.title}`;
   }
@@ -227,12 +283,14 @@ async function fixOne(file, title) {
   for (let attempt = 1; attempt <= 2; attempt += 1) {
     let answer;
     try {
-      answer = stripFence(await complete(promptFor(title, body, range.level), { maxTokens: 24000 }));
+      const prompt = hierarchyMode ? hierarchyPromptFor(title, body, range.level) : promptFor(title, body, range.level);
+      answer = stripFence(await complete(prompt, { maxTokens: 24000 }));
     } catch (error) {
       if (attempt === 2) return { ok: false, file, title, reason: error.message.slice(0, 80) };
       continue;
     }
-    const reason = validate(title, body, answer);
+    const hierarchy = hierarchyMode ? hierarchyIssues(answer) : [];
+    const reason = hierarchy.length ? `계층 남음: ${hierarchy[0]}` : validate(title, body, answer);
     if (reason) {
       if (attempt === 2) return { ok: false, file, title, reason };
       continue;
@@ -250,6 +308,18 @@ async function main() {
   let targets;
   if (onlyFile && onlySection) {
     targets = [{ file: onlyFile, section: onlySection }];
+  } else if (hierarchyMode) {
+    targets = [];
+    for (const file of files()) {
+      if (onlyFile && file !== onlyFile) continue;
+      if (onlyDivision && !file.startsWith(onlyDivision)) continue;
+      const text = fs.readFileSync(path.join(BASE, file), "utf8");
+      for (const part of text.split(/^### /m).slice(1)) {
+        const title = part.split("\n", 1)[0].trim();
+        const body = part.slice(title.length);
+        if (hierarchyIssues(body).length) targets.push({ file, section: title });
+      }
+    }
   } else {
     targets = auditRows().filter((row) => !onlyFile || row.file === onlyFile).filter((row) => !onlyDivision || row.file.startsWith(onlyDivision))
       // 소단원 안 `####` 소제목 단위로 점검된 행은 그 제목으로 찾는다.
