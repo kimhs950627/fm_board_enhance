@@ -624,7 +624,11 @@ ${conceptHtml}
   fs.mkdirSync(DIST, { recursive: true });
   // 배포 직후 옛 스크립트/목록이 캐시로 남지 않도록 빌드마다 버전을 붙인다
   const assetVersion = Date.now().toString(36);
-  fs.writeFileSync(path.join(DIST, "index.html"), html.replace(/__BUILD__/g, assetVersion), "utf8");
+  // 화면 어딘가에 빌드 시각을 남겨, 어떤 판을 보고 있는지 사용자가 바로 확인할 수 있게 한다
+  const stampedHtml = html
+    .replace(/__BUILD__/g, assetVersion)
+    .replace("</body>", `<script>document.addEventListener("DOMContentLoaded",function(){var d=document.createElement("p");d.style.cssText="margin:18px 0 28px;font-size:10.5px;color:#8a949a;text-align:center";d.textContent="build " + ${JSON.stringify(assetVersion)};var m=document.querySelector("main")||document.body;m.appendChild(d);});</script></body>`);
+  fs.writeFileSync(path.join(DIST, "index.html"), stampedHtml, "utf8");
   fs.writeFileSync(path.join(DIST, "items.json"), JSON.stringify(itemsData), "utf8");
   fs.copyFileSync(path.join(TEMPLATES, "mobile-client.js"), path.join(DIST, "mobile-client.js"));
   fs.copyFileSync(path.join(TEMPLATES, "memo-sync.js"), path.join(DIST, "memo-sync.js"));

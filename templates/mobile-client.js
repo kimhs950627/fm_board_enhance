@@ -852,7 +852,8 @@
     bind();
     try {
       // 배포 직후 옛 목록이 남지 않도록 항상 재검증한다(조건부 요청이라 전송량은 작다)
-      const res = await fetch("items.json", { cache: "no-cache" });
+      // 매번 새로 받는다 — 배포 직후 옛 문제·해설이 보이던 문제(캐시) 방지
+      const res = await fetch("items.json?v=" + Date.now(), { cache: "no-store" });
       ITEMS = await res.json();
     } catch (e) {
       $("#quizList").innerHTML = '<div class="empty-state">items.json 을 불러오지 못했습니다.</div>';
