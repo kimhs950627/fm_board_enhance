@@ -4,6 +4,8 @@
   {
    "date": "2026-12-13",
    "commits": [
+    "기본 정리 계층 재배치 — 20개 대단원에 중단원(h2) 도입",
+    "nightly: 계층 정리·기록 병합",
     "style(base): 부신질환 불릿의 중복 그룹 접두 제거",
     "fix(base): 전 단원 계층 전수 점검 — 라벨 뒤 소제목·h5 중첩 제거",
     "feat(base): 전 단원 꼭지·불릿 전수 점검 및 재배치",
@@ -12,103 +14,103 @@
    ],
    "divisions": [
     {
+     "name": "심혈관",
+     "added": 468,
+     "removed": 405
+    },
+    {
      "name": "피부과",
-     "added": 381,
-     "removed": 438
+     "added": 391,
+     "removed": 439
     },
     {
      "name": "소화기",
-     "added": 403,
-     "removed": 346
-    },
-    {
-     "name": "심혈관",
-     "added": 381,
-     "removed": 325
+     "added": 410,
+     "removed": 348
     },
     {
      "name": "내분비",
-     "added": 211,
-     "removed": 327
-    },
-    {
-     "name": "소아과",
-     "added": 260,
-     "removed": 245
+     "added": 252,
+     "removed": 361
     },
     {
      "name": "가정의학",
-     "added": 189,
-     "removed": 230
+     "added": 262,
+     "removed": 292
+    },
+    {
+     "name": "소아과",
+     "added": 279,
+     "removed": 251
+    },
+    {
+     "name": "호흡기",
+     "added": 231,
+     "removed": 215
     },
     {
      "name": "신경과",
-     "added": 211,
+     "added": 222,
      "removed": 192
     },
     {
      "name": "정형외과",
-     "added": 183,
-     "removed": 175
+     "added": 217,
+     "removed": 197
     },
     {
      "name": "정신과",
-     "added": 176,
-     "removed": 170
-    },
-    {
-     "name": "호흡기",
-     "added": 164,
-     "removed": 159
+     "added": 200,
+     "removed": 181
     },
     {
      "name": "감염",
-     "added": 168,
-     "removed": 143
+     "added": 208,
+     "removed": 172
     },
     {
      "name": "신장, 비뇨기",
-     "added": 159,
+     "added": 168,
      "removed": 123
     },
     {
      "name": "류마티스",
-     "added": 133,
-     "removed": 64
+     "added": 159,
+     "removed": 81
     },
     {
      "name": "혈액종양",
-     "added": 94,
+     "added": 101,
      "removed": 67
     },
     {
+     "name": "부인과",
+     "added": 78,
+     "removed": 52
+    },
+    {
      "name": "이비인후과",
-     "added": 68,
+     "added": 71,
      "removed": 57
     },
     {
      "name": "안과",
-     "added": 52,
+     "added": 63,
      "removed": 23
     },
     {
-     "name": "부인과",
-     "added": 37,
-     "removed": 24
+     "name": "응급의학",
+     "added": 44,
+     "removed": 29
     },
     {
      "name": "산과",
-     "added": 34,
+     "added": 39,
      "removed": 18
     },
     {
-     "name": "응급의학",
-     "added": 25,
-     "removed": 21
-    },
-    {
      "name": "외과 총론",
-     "added": 26,
+     "added": 31,
      "removed": 16
     }
    ],
