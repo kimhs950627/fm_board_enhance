@@ -5,8 +5,8 @@
  "options": [],
  "answer": "zenker diverticulum",
  "answer_source": "가답안",
- "explanation": "제시된 보기가 없어 answer는 null로 두고 Zenker diverticulum 개념만 설명합니다. 그림 설명이 '주머니모양 사진'뿐이라 위치와 조영 소견을 확인할 수 없어 영상만으로 확진하기는 불충분합니다. Zenker diverticulum은 하인두 후벽의 근육층 결손으로 점막이 돌출된 게실로, 고령에서 구취·역류·연하곤란 등이 나타날 수 있습니다. 물을 먹어도 사레라는 표현은 역류나 연하곤란을 시사하지만, 치료는 증상과 크기에 따라 내시경적 또는 수술적 게실절개를 고려합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
- "explanation_source": "hint-oe",
+ "explanation": "정답은 Zenker diverticulum(젠커 게실)이다. 이는 윤상인두근과 하인두 수축근 사이의 Killian 삼각에서 인두 점막이 돌출되어 생기는 인두식도 게실로, 윤상인두근의 이완 장애와 인두 내압 상승이 배경이 된다. 물을 삼켜도 목에 걸리는 느낌, 미소화 음식물 역류, 구취, 흡인성 폐렴이 나타날 수 있으며 바륨 조영술에서 주머니 모양 병변이 보이면 진단에 도움이 된다. 감별로는 식도 협착, 이완불능증, 식도암, 다른 식도 게실이 있고, 증상이 있으면 내시경적 절개술이나 게실절제술과 윤상인두근 절개술을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 문항 내용을 바탕으로 정리했습니다.",
+ "explanation_source": "clean-meta",
  "images_hint": [
   "주머니모양 사진"
  ],

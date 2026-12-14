@@ -9,10 +9,10 @@
   "dichlozid 처방",
   "mgso4 처방"
  ],
- "answer": "1",
+ "answer": "5",
  "answer_source": "pplx",
- "explanation": "정답은 1번 임신중단 권유이다. 15주에 140/110, 이후 160/110 및 단백뇨는 중증 고혈압 범주로, ACEi와 ARB는 임신 중 금기입니다[2][5]. 이뇨제는 2차 약제이고[1], MgSO4는 근거 문서에 언급이 없습니다. 다만 근거 문서에는 임신중단 권유의 구체 기준이 직접 제시되지 않아, 이 선택은 기록된 정답에 따른 것입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "explanation": "정답은 5번 MgSO4 처방이다. 혈압 160/110mmHg와 단백뇨(+)는 중증 전자간증의 중증 특징에 해당하며, MgSO4는 경련 예방을 위한 표준 치료다. ACEi와 ARB는 태아 신장 독성 등으로 임신 중 금기이므로 2·3번은 부적절하고, dichlozid는 급성 중증 고혈압의 일차 치료가 아니다. 임신중단은 중증도와 임신 주수에 따라 고려할 수 있으나, 현재의 급성 경련 예방 처방으로는 MgSO4가 가장 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 질의해 정리했습니다.",
+ "explanation_source": "rewrite-pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
