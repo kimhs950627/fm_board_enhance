@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "oe",
- "explanation": "정답은 1번 clomiphene이다[4][5][6]. 이 환자는 희발월경, 고안드로젠혈증 소견, 초음파상 다낭성 난소 소견으로 PCOS 진단 기준에 부합하며 다른 원인 배제가 전제된다[1][2][3]. 임신을 원하는 PCOS에서 배란 유도는 clomiphene, metformin 등이 사용되고, metformin 단독은 생존아 출생률이 유의하게 낮았다[4][5][6]. spironolactone 등은 근거 문서의 배란 유도 1차 치료로 확인되지 않는다[4][5][6].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "explanation": "정답은 clomiphene이다. 이 환자는 만성 무배란, 임상적 고안드로겐증(털), 초음파상 다낭성 난소 소견으로 PCOS에 합당하며, 임신을 원할 때 1차 배란유도제로 clomiphene을 사용한다. Clomiphene은 estrogen 수용체를 차단해 GnRH 분비를 증가시키고 배란을 유도한다. Spironolactone은 항안드로겐제로 임신 준비 중 배란유도제가 아니며, metformin은 인슐린 저항성 개선의 보조적 역할이고, medroxyprogesterone은 배란 유도가 아니라 월경 유발용이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 질의해 정리했습니다.",
+ "explanation_source": "rewrite-oe",
  "images_hint": [],
  "flags": [
   "option_uncertain"

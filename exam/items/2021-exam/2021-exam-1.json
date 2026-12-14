@@ -10,9 +10,9 @@
   "acetaminophen"
  ],
  "answer": "3",
- "answer_source": "pplx",
- "explanation": "정답은 3) naproxen이다. 설사 후 발생한 미열, 결막충혈, 비대칭성 다관절통과 허리 통증, RF/ANA 음성은 반응성 관절염에 합당하며, 초기 치료는 NSAIDs가 우선이다. Ceftriaxone은 활동성 장감염이 확인되지 않은 경우 routine으로 쓰지 않고, methotrexate나 sulfasalazine은 지속성·만성 경과에서 고려한다. Acetaminophen은 염증성 관절통 조절에 NSAIDs보다 덜 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
- "explanation_source": "fix-pplx",
+ "answer_source": "oe",
+ "explanation": "정답은 3번 naproxen입니다. 설사 후 발생한 비대칭성 소수관절염, 결막충혈, 미열·피로, RF/ANA 음성은 반응성 관절염에 합당하며, 급성기 첫 치료는 NSAID로 통증과 염증을 조절합니다. Ceftriaxone은 관절염이 이미 발생한 반응성 관절염에서 통상 효과가 제한적이고, methotrexate나 sulfasalazine은 만성·재발성 또는 NSAID 불응 시 고려합니다. Acetaminophen은 항염 효과가 약해 관절염 치료의 주된 선택이 아닙니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 질의해 정리했습니다.",
+ "explanation_source": "rewrite-oe",
  "images_hint": [],
  "flags": [
   "split"
