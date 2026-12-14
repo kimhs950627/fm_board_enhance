@@ -5,8 +5,8 @@
  "options": [],
  "answer": "우울증",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "노년층에서 기억력 저하가 있으나 우울·불안 등 정서 증상이 두드러지고 인지 저하가 우울증에 이차적으로 나타난 경우 가성치매를 감별해야 한다. 가성치매는 우울증 치료 후 인지 기능이 호전되는 양상으로, 퇴행성 치매와 달리 증상 호소가 뚜렷하고 수행 노력이 저하되는 경우가 많다. 따라서 우울 선별검사와 인지기능검사를 함께 시행하고, 갑상선·비타민 결핍 등 가역적 원인을 확인한다. 우울증을 치료한 뒤 인지 기능을 재평가하여 치매와 감별하는 것이 원칙이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

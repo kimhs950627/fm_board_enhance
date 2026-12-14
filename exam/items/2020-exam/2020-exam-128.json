@@ -5,8 +5,8 @@
  "options": [],
  "answer": "기계장폐쇄",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "step-ladder sign은 서로 높이가 다른 다수의 공기-액체 level이 계단처럼 보이는 소견으로, 기계적 소장폐색을 시사한다. 다만 X-ray 특이도가 제한적이어서 복부 CT로 폐색 위치와 원인을 확인한다. 마비성 장폐색은 비교적 같은 높이의 level과 소장·대장 gas가 동반되는 양상으로 감별에 도움을 준다. 치료는 수액 공급과 비위관 감압을 우선하고, 종양 등 원인에 따라 stent나 수술적 치료를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

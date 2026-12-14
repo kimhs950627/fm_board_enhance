@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "갑작스러운 흉부 압박감은 먼저 급성관상동맥증후군을 배제하는 것이 핵심이다. 전형적 심인성 흉통은 2분 이상 지속되고 운동 시 악화되며 NTG로 호전되는 양상을 보일 수 있다. 반면 호흡에 따라 통증이 달라지면 늑막질환을 시사하므로 악화 요인을 운동과 호흡으로 구분한다. 초기에는 ECG와 심근표지자 등으로 위험도를 평가하고, 흡연·음주 등 위험인자를 함께 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "ocr_corrupt_options"

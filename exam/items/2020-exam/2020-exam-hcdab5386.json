@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "노인에서 기억력 저하와 함께 흥미 상실, 눈물, 무기력이 나타나면 우울증에 동반된 인지 저하를 감별해야 한다. 주요우울장애는 2주 이상의 우울감과 흥미 저하, 기능장애를 기준으로 평가하며 치매와 달리 우울 증상 치료 후 인지기능이 호전될 수 있다. 자살 사고와 신체 증상, 약물 영향을 확인하고 SSRI 등 항우울제를 고려한다. 치료 반응은 수 주가 걸리므로 조기에 중단하지 말고 추적 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "항문 주위 불편감과 가려움은 치핵 외에도 항문 소양증·피부질환·감염 등을 감별해야 하며, 배뇨 관련 증상은 별도 비뇨기 평가가 필요하다. 치핵 치료는 정도에 따라 달라져 1도는 온수좌욕·식습관 개선 등 생활습관 교정을 하고, 2도는 고무밴드 결찰술과 생활습관 교정을 병행한다. 3도와 4도는 수술적 치핵절제술을 고려하며, 증상이 경미하거나 무증상이면 보존적 관리가 우선이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "ocr"

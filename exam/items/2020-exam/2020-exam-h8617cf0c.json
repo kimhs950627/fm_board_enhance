@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "좌측 편측무시는 우측 두정엽 병변에서 흔히 나타나는 시공간 주의 결함이다. MCA 경색에서는 상지>하지 약화, 좌실어증, 우측 시지각 결함과 좌측 무시가 동반될 수 있다. 무시는 단순 감각소실과 달리 자극을 인지하지 못하는 주의·표상 문제로 평가한다. 뇌졸중 의심 시 onset time과 위험인자를 확인하고 영상검사로 허혈과 출혈을 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

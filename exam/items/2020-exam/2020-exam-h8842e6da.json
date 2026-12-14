@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Topiramate",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "편두통 예방치료는 발작 빈도와 장애 정도를 고려해 propranolol, 항경련제, CCB, amitriptyline 등을 선택한다. 비만이나 체중 증가가 걱정되는 경우 topiramate가 고려될 수 있으며, 천식이 있는 경우에도 고려 대상으로 정리된다. 급성기에는 triptan, NSAIDs, AAP를 사용하지만 약물과용두통을 피하도록 교육한다. 예방약은 효과와 부작용, 동반질환을 함께 고려해 개별화한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

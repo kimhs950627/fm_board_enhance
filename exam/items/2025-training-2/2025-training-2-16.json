@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "수유기 유방의 통증·충만감·종괴는 급성유방염과 유방농양을 감별한다. 유방염은 발적·열감·압통과 전신 증상이 동반될 수 있고 원인균은 주로 S. aureus이며 고름 형성 전에는 항생제와 수유 지속이 원칙이다. 농양은 국소 압통과 변동성 종괴가 나타나며 초음파로 액체 저류를 확인하고 배농이 필요하다. 발열이나 염증 소견이 뚜렷하지 않아도 경과와 초음파를 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "ocr"

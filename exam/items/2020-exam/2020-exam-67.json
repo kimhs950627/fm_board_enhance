@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Mirtazapine",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "불면, 우울, 체중감소가 두드러지는 노인 우울증에서는 진정작용과 식욕·체중 증가 효과가 있는 항우울제가 도움이 될 수 있다. Mirtazapine은 NaSSA로 졸림과 체중증가가 흔해 이런 증상 조합에서 고려된다. SSRI나 SNRI는 소화기증상, 성기능장애, 불면 악화 가능성을 확인하고, 노인에서는 약물상호작용과 기립성저혈압 등 부작용을 함께 평가한다. 자살사고와 기분장애 감별도 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

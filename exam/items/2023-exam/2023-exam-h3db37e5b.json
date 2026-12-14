@@ -5,8 +5,8 @@
  "options": [],
  "answer": "페소테로딘",
  "answer_source": "복기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "절박성 요실금은 과민성 방광과 관련되어 갑자기 참을 수 없는 요의가 나타나고 배뇨를 참기 어려운 유형이다. 복압요실금은 기침, 재채기 등 복압 상승 시 소변이 새는 점에서 감별한다. 일반치료로 방광 훈련, 카페인과 알코올 제한, 신경 조절 치료를 고려한다. 약물치료로는 항콜린제인 oxybutynin, tolterodine, fesoterodine과 선택적 β-3 작용제인 mirabegron을 사용한다. 복압요실금은 Kegel 운동과 체중 감량, 금연, 슬링 수술 등이 중심이며 약물 효과는 제한적이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

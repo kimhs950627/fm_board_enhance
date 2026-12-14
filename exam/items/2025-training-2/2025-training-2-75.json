@@ -12,8 +12,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "강박장애는 반복적으로 떠오르는 강박 사고와 이를 줄이기 위한 강박 행동이 과도하고 비현실적인 상태이다. 환자는 증상을 억제하려 하지만 실패하고, 일상생활이나 사회적 기능에 지장을 받으며 자아동질성 여부가 강박성 인격장애와의 감별에 도움이 된다. 공황장애, 범불안장애, 사회불안장애, 건강염려증, 신체증상장애와 감별해야 한다. 치료는 SSRI나 clomipramine 같은 약물과 노출 및 반응 방지 치료를 병행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_unusual"

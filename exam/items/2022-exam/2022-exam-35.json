@@ -5,8 +5,8 @@
  "options": [],
  "answer": "3",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "대장 용종이 3개처럼 여러 개 발견되면 다발성 용종으로 분류해 추적 대장내시경 간격을 결정하는 중요한 인자로 본다. 용종의 조직형과 크기, 이형성 정도, 절제 완전성, 가족력 등을 함께 평가해야 한다. 고위험 소견이 있으면 일반 위험군보다 짧은 간격으로 추적 검사를 계획한다. 추적 시에는 이전 용종의 위치와 병리 결과를 확인해 재검 계획을 세운다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "PPI 추가",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 복원이 충분하지 않아 선택지는 특정하지 않고 개념만 정리한다. 소화성 궤양에서는 H. pylori 병존 여부를 평가해 제균 적응증을 판단하고, 궤양의 초기 치료와 증상 완화는 PPI 또는 PCAB로 접근한다. Aspirin이나 clopidogrel 같은 항혈소판제를 복용 중인 환자에서 위궤양이 확인되면 위산억제 치료와 위장관 보호를 함께 고려하며, 제균 후에는 치유 확인과 제균 확인 검사를 시행한다. H. pylori 제균은 궤양 재발 방지를 목표로 하며, 제균 확인은 PPI/항생제 종료 후 일정 기간이 지난 뒤 UBT나 CLO로 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

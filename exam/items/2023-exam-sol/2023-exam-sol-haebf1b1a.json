@@ -7,8 +7,8 @@
  ],
  "answer": "1",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "발열, 인후통, 편도 삼출물, 경부 림프절 비대에 비정형 림프구 증가가 동반되면 EBV에 의한 전염성 단핵구증을 감별한다. 항생제에 반응하지 않는 인두염 양상도 이 질환을 시사할 수 있다. 진단 보조로 이종항체 검사를 시행할 수 있고 필요하면 EBV 특이 항체검사를 고려한다. 급성기에는 대증 치료가 중심이며 세균성 인두염과의 감별이 중요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

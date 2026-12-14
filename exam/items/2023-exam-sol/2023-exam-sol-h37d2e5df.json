@@ -5,8 +5,8 @@
  "options": [],
  "answer": "MPS",
  "answer_source": "전공의 카페",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "근막통증증후군은 근육 과사용, 반복적 스트레스, 자세 불균형과 관련되며 통증이 특정 근육 부위에 국소적으로 나타나고 trigger point가 있다. 섬유근통증후군은 전신적이고 광범위한 통증과 압통점을 보이는 점에서 감별한다. 치료는 스트레칭, 물리치료, NSAIDs, 근이완제 등 보존적 접근을 시행한다. 통증 부위가 국소적인지 전신적인지가 감별의 핵심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

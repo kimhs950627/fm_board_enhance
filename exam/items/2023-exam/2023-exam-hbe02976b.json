@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "카톡방에서는 LAMA가 답이라고 하는데 저는 급성악화로 보고 SABA 골랐었습니다",
- "explanation_source": "원문",
+ "explanation": "COPD의 기본 치료는 금연과 기관지확장제이며 LAMA/LABA를 중심으로 증상과 악화를 관리한다. 급성 악화에서는 기관지확장제를 증량하고 스테로이드를 사용하며 필요 시 항생제를 추가한다. 급성 고탄산혈증 호흡부전에서는 비침습적 기계환기(NIV, BiPAP)를 우선 고려한다. PDE-4 억제제는 기관지확장 효과는 없지만 삶의 질 개선을 위한 보조치료로 사용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

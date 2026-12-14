@@ -8,8 +8,8 @@
  ],
  "answer": "anchoring",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "진단 추론에서 고착은 초기 정보나 첫 인상에 고정되어 이후 정보를 충분히 통합하지 못하는 편향이다. 포함진단 선호는 자신의 가설을 지지하는 증거만 찾고 반대 증거를 무시하는 태도다. 대표성 휴리스틱은 환자가 특정 질병의 전형적 표본처럼 보일 때 그 진단을 과대평가하게 한다. 가용성 편향은 최근·인상적 사례가 진단 확률 판단에 과도하게 영향을 주는 경우다. 감별 진단을 넓히고 배제 증거를 확인하는 것이 교정 원칙이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Tube thoracostomy",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "흉막액에서는 Light’s criteria로 삼출액과 여출액을 감별하고, 감별 결과에 따라 추가 검사와 치료를 정한다. 흉막액 pH ≤ 7.2, glucose < 60mg/dL, 육안상 pus, 그람염색 또는 배양 양성, loculated fluid는 흉관 삽입을 고려하는 적응증이다. 따라서 pH 6점대와 glucose 10처럼 염증성·감염성 소견이 강하면 흉강 내 배액이 필요할 수 있다. 흉막액 검사와 육안 소견을 함께 판단하는 것이 원칙이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

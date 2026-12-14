@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "길랭-바레 증후군은 위장관이나 상기도 감염 후 발생하며 상하지 위약감과 이상감각이 하지에서 상지로 진행하는 양상을 보인다. 치료는 immunoglobulin 또는 plasmapheresis를 사용하되 두 치료를 병용하지 않는다. 호흡곤란과 연하곤란 등 호흡기 및 자율신경 침범을 주의 깊게 관찰해야 한다. 안면마비와 귀 수포가 동반되면 Ramsay Hunt 증후군을 감별하고 항바이러스제와 스테로이드를 병용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

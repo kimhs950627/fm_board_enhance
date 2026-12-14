@@ -5,8 +5,8 @@
  "options": [],
  "answer": "관상동맥 조영술",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 복원이 충분하지 않아 선택지는 특정하지 않고 개념만 정리한다. 기존에 허혈성 심질환 사건과 약물 치료력이 있는 환자에서 흉통이 악화되거나 휴식 중 지속되면 안정형 협심증보다 불안정형 협심증·급성 관상동맥 증후군을 먼저 감별한다. 이 경우 ECG와 troponin 등 심근손상 표지를 확인하고, UA/NSTEMI/STEMI 평가에는 TTE와 관상동맥 조영술(CAG)을 함께 고려한다. 증상이 불안정할 때 운동부하검사는 적응이 아니며, 재관류 필요성과 혈전 부담을 평가하는 방향으로 접근한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

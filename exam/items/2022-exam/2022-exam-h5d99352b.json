@@ -5,8 +5,8 @@
  "options": [],
  "answer": "혈장 renin 활성도와 aldosterone 농도",
  "answer_source": "작성자 추정",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "고혈압 환자에서 저칼륨혈증이 동반되면 일차성 알도스테론증 같은 이차성 고혈압을 감별한다. 선별검사로 혈장 알도스테론 농도와 레닌 활성도를 측정해 알도스테론-레닌 비를 평가한다. 알도스테론 증가와 레닌 억제가 확인되면 생리식염수 부하 검사 등 확진검사로 이어가고, 원인에 따라 치료 방향을 정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "no_options",

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "제시된 참고자료에는 섬망의 정의·진단기준과 risperidone의 적응·용량·치료기간에 관한 임상 내용이 포함되어 있지 않다. 따라서 섬망에서 risperidone을 언제 사용하고 어떻게 중단하는지를 자료만으로 단정할 수 없다. 보기 복원이 없으므로 특정 선택지를 정답으로 지목하지 않고, 원인 교정과 비약물적 관리, 약물 사용 시 이득과 이상반응을 함께 평가하는 원칙만 언급한다. 정신과 약물 치료는 섬망의 원인과 환자 상태를 종합해 판단해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

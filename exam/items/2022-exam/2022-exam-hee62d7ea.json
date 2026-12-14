@@ -5,8 +5,8 @@
  "options": [],
  "answer": "carbamazepine",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "식사나 하품 같은 구강·안면 움직임에 의해 유발되는 짧고 찌릿한 얼굴 통증은 삼차신경통의 전형적 양상으로, 혈관에 의한 삼차신경 압박 등 원인을 감별한다. 진단은 임상 양상이 중심이며, 다발성 경화증이나 종양 등 이차 원인을 시사하는 신경학적 이상이 있으면 영상검사를 고려한다. 치료 원칙은 발작성 통증을 줄이는 약물 치료가 우선이고, 대표적으로 carbamazepine이나 oxcarbazepine 같은 항경련제를 사용한다. 약물 반응이 부족하거나 부작용이 있으면 신경차단술이나 수술적 치료를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

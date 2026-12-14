@@ -5,8 +5,8 @@
  "options": [],
  "answer": "2",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "풍진 IgM/IgG가 모두 음성이면 급성 감염보다는 면역이 없는 상태로 해석할 수 있으나, 임신 시기와 임상상에 따라 재검 및 추적이 필요하다. 산전관리에서 풍진 면역 여부는 임신 전 확인이 이상적이다. 임신 중에는 생백신 접종을 하지 않고 풍진 노출을 피하며, 감염이 의심되면 IgM/IgG를 추적한다. 출산 후 예방접종 가능 시기를 상담하고 다음 임신 전 면역 확인을 권한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

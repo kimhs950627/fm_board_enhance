@@ -8,8 +8,8 @@
  ],
  "answer": "hydrocortisone",
  "answer_source": "원문 추정",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "지루성 피부염은 Malassezia와 피지 분비가 관련되며 얼굴의 홍반·노란 인설을 보인다. 얼굴에는 저효능 국소 스테로이드인 하이드로코티손을 단기간 사용해 염증을 조절하고, ketoconazole 같은 국소 항진균제를 병합할 수 있다. nystatin은 칸디다증 대상으로 지루성 피부염의 주 치료는 아니다. 강한 스테로이드의 장기 도포는 피부 위축 등을 피하도록 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "incomplete_options",

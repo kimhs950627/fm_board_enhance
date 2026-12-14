@@ -5,8 +5,8 @@
  "options": [],
  "answer": "(일차성 알도스테론증 의심하고)레닌/알도 비",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "저칼륨혈증은 혈청 K < 3.5 mEq/L로 정의하며, 구토 등 소실 병력과 함께 원인을 평가한다. K가 2점대로 낮으면 일차성 알도스테론증을 감별하기 위해 renin/aldosterone 비를 확인할 수 있다. 이와 함께 혈청 전해질, 산-염기 상태, 소변 K, 마그네슘을 평가해 신장성·위장성 소실을 구분한다. 원인 교정과 함께 저칼륨혈증 치료 방향을 정하는 것이 원칙이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

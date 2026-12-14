@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "급성 허혈뇌경색에서 혈압은 과도하게 정상화하지 않고 220/120을 넘지 않게 조절하는 원칙이 제시된다. 발병 4.5시간 이후에는 tPA 대신 aspirin 등 항혈소판 치료를 고려하며, 12시간 경과한 큰 뇌경색도 급성기 혈압을 급격히 낮추지 않는다. 혈당은 너무 낮지 않게 140~180mg/dL 선을 유지하고 LDL은 70 미만을 목표로 statin을 시작한다. 심인성 원인이 확인되면 재발 방지를 위해 항응고를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

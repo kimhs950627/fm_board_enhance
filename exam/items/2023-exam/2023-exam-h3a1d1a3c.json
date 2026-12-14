@@ -7,8 +7,8 @@
  ],
  "answer": "1",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "인후통 후 항생제에 반응하지 않고 발열, 근육통, 오한, 편도 삼출물, 경부 림프절 비대와 비정형 림프구 증가가 동반되면 EBV에 의한 감염성 단핵구증을 고려한다. 말초혈액의 atypical lymphocyte와 이종항체 검사가 진단에 도움된다. 독감 등 호흡기 바이러스 감염은 oseltamivir 치료와 예방 원칙이 별도로 적용되므로 임상양상으로 감별한다. 세균성 인두염이 배제되면 항생제는 불필요하며, EBV에서 일부 항생제 사용 시 발진 위험에 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

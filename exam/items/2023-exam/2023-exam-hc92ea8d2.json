@@ -5,8 +5,8 @@
  "options": [],
  "answer": "MTX",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "류마티스 관절염 치료의 중심은 DMARDs이며 MTX와 LEF가 기본 약제로 사용된다. NSAIDs와 스테로이드는 통증 조절을 위한 단기 치료로 제한한다. MTX가 불충분하면 하이드록시클로로퀸, 설파살라진, 생물학적 제제 병합을 고려하며 하이드록시클로로퀸의 시력저하 부작용을 확인한다. MTX 치료 중 빈혈이 나타나면 엽산 결핍을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

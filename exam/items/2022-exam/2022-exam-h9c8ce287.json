@@ -8,8 +8,8 @@
  ],
  "answer": "risperidone",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "제공된 참고자료에는 신경인지장애의 약물 치료 기준이 없어 특정 약물을 선택하지 않고 개념만 정리한다. 치매 환자의 공격성은 우선 환경 조정, 자극 감소, 돌봄자 교육 같은 비약물적 접근으로 다룬다. 위험하거나 심한 경우에만 항정신병약을 단기간 신중히 사용하며, 비정형 항정신병약은 추체외로 부작용이 상대적으로 적지만 뇌혈관 사건과 사망 위험 증가를 고려한다. 전형 항정신병약은 추체외로 증상 위험이 커 고령자에서 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

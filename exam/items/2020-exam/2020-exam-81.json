@@ -5,8 +5,8 @@
  "options": [],
  "answer": "UBT",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "H. pylori 제균 후 치료효과 판정은 제균 치료 종료 후 일정 기간이 지난 뒤 시행한다. Rapid urease test는 침습적 내시경이 필요하고 위산억제제나 항생제에 영향받을 수 있어 제균 확인에는 부적합할 수 있다. 요소호기검사(UBT)는 비침습적이며 제균 확인에 유용해 추적검사로 선호된다. 검사 전 PPI 중단 등 위양성·위음성 요인을 확인하고, 궤양 치유 여부는 내시경으로 함께 평가할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

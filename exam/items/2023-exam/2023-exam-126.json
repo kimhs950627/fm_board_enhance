@@ -5,8 +5,8 @@
  "options": [],
  "answer": "전환장애",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "전환장애는 심리적 스트레스가 운동·감각 증상이나 실신 유사 증상으로 전환되며, 신경학적 또는 의학적 상태로 충분히 설명되지 않는 것이 특징이다. 증상은 주의나 환경에 따라 변할 수 있고, 환자는 증상을 실제로 경험한다. 신체증상장애나 신체이형장애와 달리 특정 신경학적 증상이 중심이다. 치료는 지지적 접근과 심리치료, 인지행동치료를 우선하고 필요 시 SSRI나 단기 BZD를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

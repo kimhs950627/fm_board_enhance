@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "항암 치료 중인 환자는 면역저하로 감염 위험이 커지므로 사백신 중심의 예방접종을 검토한다. 폐암 등 암 환자에서는 폐렴구균과 인플루엔자 예방접종이 필요할 수 있으며, 생백신은 면역저하 상태에서 금기 여부를 먼저 확인한다. 접종 시기는 항암 치료 일정과 면역 상태를 고려해 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

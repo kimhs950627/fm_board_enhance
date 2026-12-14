@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "Pooled analysis는 여러 개별연구의 실제 데이터를 모아 분석하는 연구방법으로, 분석 단위가 개별연구의 실제 데이터라는 점이 핵심이다. 출판된 요약 결과만 합치는 것이 아니라 원자료 수준에서 통합해 분석한다. 임상 질문은 PICO로 대상, 중재, 비교, 결과를 구조화하면 분명해진다. 치료 효과는 NNT, 위해는 NNH로 절대 발생률 차이를 이용해 해석할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

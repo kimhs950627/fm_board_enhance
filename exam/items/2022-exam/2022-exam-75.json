@@ -5,8 +5,8 @@
  "options": [],
  "answer": "CCB로 바꾸기",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "임신 중 ACEi는 태아 신장 발달 장애, 양수과소, 자궁 내 성장지연, 동맥관 개존 등과 관련되어 중단해야 한다. 임신성 고혈압에서는 methyldopa, nifedipine, hydralazine, labetalol 등 임신부 사용 가능한 약제로 전환을 고려한다. 약제 선택은 임신 주수, 혈압 정도, 단백뇨와 전자간증 위험을 함께 평가해 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

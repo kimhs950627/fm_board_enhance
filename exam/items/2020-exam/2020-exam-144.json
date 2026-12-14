@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "파킨슨병 치료에서 levodopa는 도파민 작용제와 함께 사용되는 대표적 약물이며 운동증상 조절을 목표로 한다. 참고자료는 levodopa를 5년 이상 사용하면 이상운동증이 합병될 수 있다고 하므로 장기 사용 시 효과와 부작용을 함께 관찰해야 한다. 약물 선택은 증상 조합과 동반질환을 고려하고, 도파민 작용제의 부작용인 하지부종·주간졸림·환각·충동장애도 확인한다. 보기 복원이 없어 특정 선택지를 정답으로 지목하지 않고 치료 원칙만 정리한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

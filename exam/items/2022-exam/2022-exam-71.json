@@ -5,8 +5,8 @@
  "options": [],
  "answer": "naloxone",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "오피오이드 중독은 호흡억제, 의식저하, 동공축소가 특징이며 모르핀 투여 중에도 과량이나 축적 시 나타날 수 있다. 길항제인 naloxone은 호흡억제 등 생명을 위협하는 증상에서 사용하지만 반감기가 짧아 재평가와 관찰이 필요하다. 금단 유발을 피하기 위해 용량은 임상 반응에 맞춰 조절하고 기도·호흡·순환을 우선 지원한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

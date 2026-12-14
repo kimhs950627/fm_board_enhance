@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "매독 치료는 병기와 잠복기간에 따라 Benzathine Penicillin G 용법이 달라진다. 조기매독은 1회 근주로 치료하지만, 후기잠복매독이나 지속기간을 모르는 잠복매독은 1주 간격으로 3회 근주하여 충분한 치료기간을 확보한다. 치료효과는 비트레포네마검사(RPR/VDRL) 역가의 4배 감소 여부로 판정하며 동일기관·동일방법으로 추적한다. 역가가 충분히 감소하지 않으면 치료 실패로 보고 CSF 검사를 시행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "ocr",

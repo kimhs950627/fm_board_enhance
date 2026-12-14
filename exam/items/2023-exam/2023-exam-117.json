@@ -5,8 +5,8 @@
  "options": [],
  "answer": "cef+ amp + vanco",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "지역사회획득 세균성 뇌수막염은 경험적 항생제를 신속히 시작하는 것이 핵심이다. 연령과 면역저하, 위험인자에 따라 S. pneumoniae, N. meningitidis, Listeria를 함께 고려한다. 흔히 3세대 cephalosporin에 ampicillin과 vancomycin을 조합하는 전략을 쓰며, 배양 결과에 따라 조정한다. 덱사메타손 사용 여부와 격리 필요성도 임상 상황에 맞춰 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

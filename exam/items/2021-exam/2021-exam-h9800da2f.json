@@ -5,8 +5,8 @@
  "options": [],
  "answer": "슬개대퇴증후군",
  "answer_source": "필기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "슬개대퇴증후군은 무릎 앞쪽 통증이 오래 앉아 있다가 일어날 때, 계단 오르내릴 때 악화되는 임상 양상을 보인다. 장시간 앉은 자세가 위험 요인이며, 대퇴사두근 강화운동이 치료의 핵심이다. 감별로 반월판 손상은 관절연 압통·잠김·McMurray 검사, 전방십자인대 손상은 Lachman·전방전위검사, 장경대 마찰 증후군은 무릎 외측 통증과 압통을 확인한다. 슬개골연화증은 슬관절 압박 시 통증으로 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "금연",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "COPD는 만성 기침·가래·호흡곤란을 보이는 질환으로 가장 중요한 위험인자는 흡연이다. 진단은 폐기능검사에서 FEV1/FVC < 70%를 확인한다. 치료의 기본은 금연과 기관지확장제(LAMA/LABA)이며, 기관지확장제는 증상과 급성 악화를 관리한다. 자연경과를 바꾸는 치료는 금연, 산소요법, 폐용적 감소술이므로 금연이 진행 속도를 늦추는 핵심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

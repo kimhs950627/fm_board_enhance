@@ -5,8 +5,8 @@
  "options": [],
  "answer": "폐결핵",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "객혈, 야간발한, 체중감소와 공동성 병변은 폐결핵을 시사하는 전형적 임상상이다. 폐결핵이 의심되면 흉부 X선 후 객담 항산균 도말·배양을 시행하고, 배양은 시간이 걸리므로 핵산증폭검사로 빠르게 확인한다. 임산부에서는 기존 치료를 유지하면서 피리독신을 병행하고 간기능을 모니터링한다. 감별에는 폐농양, 악성종양, 비결핵 항산균 감염 등을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "R-type",

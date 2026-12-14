@@ -8,8 +8,8 @@
  ],
  "answer": "1",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "일차의료의 포괄성은 환자가 가진 여러 질환과 문제를 전인적으로 함께 관리하는 속성이다. 조정성은 여러 의료 제공자와 기관 사이의 진료를 연결하고 조율하는 능력이다. 당뇨와 천식을 각각 전문과로 나누어 의뢰할 때는 질환별 진료가 분절되지 않도록 전체 건강문제를 함께 파악하는 접근이 필요하다. 자문은 조언을 구하는 것이고 의뢰는 진료 책임을 넘기는 것으로, 책임 이전 여부가 구분 기준이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

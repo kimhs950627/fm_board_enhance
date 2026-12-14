@@ -5,8 +5,8 @@
  "options": [],
  "answer": "휴식 + 가습",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "성대결절은 음성의 과용이나 오용으로 성대 전중간부에 양측성 결절이 생기는 질환이다. 교사처럼 음성을 많이 쓰는 직업에서 쉰목소리가 나타나면 의심한다. 치료는 음성휴식과 가습, 음성치료를 우선하고, 만성적으로 호전되지 않는 결절은 후두경 수술을 고려한다. 흡연과 역류 등 악화 요인도 함께 교정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

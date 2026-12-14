@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "천식은 기침·천명·호흡곤란이 가변적으로 반복되고 운동이나 야간에 악화되는 질환이다. 진단은 spirometry의 기도폐쇄와 가역성, PEF 변동성으로 확인한다. 치료는 증상 빈도와 악화 위험에 따라 stepwise로 ICS 기반 조절제를 사용하고 SABA는 급성 완화에 쓴다. 급성악화는 SABA 흡입과 전신 스테로이드로 치료하며 중증이면 산소·항콜린제·IV 스테로이드를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "ocr_corruption",

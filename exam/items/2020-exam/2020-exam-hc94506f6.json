@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "오피오이드로 조절되던 암성 통증에서 칼로 베이는 듯한 통증이 새로 생기면 신경병증성 통증을 함께 평가한다. 신경병증성 통증의 1차 치료는 gabapentin 또는 pregabalin이고, 다음으로 duloxetine이나 amitriptyline 등을 고려한다. 기존 오피오이드는 유지하면서 돌파통증과 부작용을 확인하고, 필요하면 NSAIDs를 추가할 수 있다. Meperidine과 pentazocine은 만성 암성 통증에서 피하는 것이 원칙이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "가성치매",
  "answer_source": "원문",
- "explanation": "화초키우기, 면담시 눈물, MMSE 24동일하였고 가성치매 답으로 하였습니다.",
- "explanation_source": "원문",
+ "explanation": "가성치매는 우울증 등 정신질환에 동반되어 인지기능 저하처럼 보이는 상태다. 실제 치매와 달리 우울 증상이 두드러지고 인지저하의 시작이 비교적 명확하며, 과장된 호소나 모르겠다는 태도를 보일 수 있다. 노인 우울증에서 흔하며, 기저 우울증 치료 후 인지기능이 호전되는지 경과 관찰로 감별한다. 필요하면 인지기능검사와 신경학적 평가를 병행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

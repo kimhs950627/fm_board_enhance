@@ -8,8 +8,8 @@
  ],
  "answer": "양압환기",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "섬망은 급성으로 발생해 주의력과 인지가 변동하는 증후군으로, 노인 입원 환자에서 밤에 악화되는 양상이 흔하다. 치료는 유발 원인(감염, 약물, 대사 이상, 통증, 배뇨·변비, 환경 변화)을 찾아 교정하는 것이 우선이다. 비약물적 중재로 지남력 제공, 수면·일주기 유지, 소음·자극 조절, 보호자 참여를 시행한다. 환자가 자신이나 타인을 해칠 위험이 크면 항정신병약을 단기간 최소 용량으로 고려하되, 노인에서는 BZD 계열을 일반적으로 피한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "incomplete_options",

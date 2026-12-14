@@ -8,8 +8,8 @@
  ],
  "answer": "CK",
  "answer_source": "메모",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "운동 후 혈뇨는 대부분 양성이지만 요잠혈 양성인데 현미경적 RBC가 없으면 횡문근융해증이나 용혈을 감별해야 한다. 횡문근융해증은 격렬한 운동, 근육손상, 경련, 약제, 저혈량·산증과 관련될 수 있다. 이때 CK와 신기능, 소변 현미경검사를 확인하고 원인 약물·탈수 교정을 고려한다. 지속 혈뇨나 고위험군에서는 방광암 등 다른 원인도 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "ambiguous_qnum",

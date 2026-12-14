@@ -5,8 +5,8 @@
  "options": [],
  "answer": "6",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "양성예측도는 검사에서 양성으로 나온 사람 중 실제 질병이 있는 사람의 비율이다. 2×2표에서 a를 진양성, b를 위양성이라 하면 양성예측도는 a/(a+b)로 계산한다. 이 값은 유병률의 영향을 받으므로 같은 민감도와 특이도라도 대상 집단에 따라 달라진다. 문제에서는 a와 b가 각각 진양성과 위양성인지 확인한 뒤 공식에 대입한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

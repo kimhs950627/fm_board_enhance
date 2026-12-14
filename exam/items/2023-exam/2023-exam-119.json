@@ -5,8 +5,8 @@
  "options": [],
  "answer": "오른쪽 감각신경성 난청",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "Rinne 검사에서 공기전도가 골전도보다 길면 정상 또는 감각신경성 난청으로 해석한다. Weber 검사는 전음성 난청에서는 병변쪽으로, 감각신경성 난청에서는 건측으로 편위된다. 따라서 Weber 편위 방향과 Rinne 결과를 조합해 난청의 유형과 병변쪽을 추정한다. 어지럼이나 이명 동반 여부도 함께 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

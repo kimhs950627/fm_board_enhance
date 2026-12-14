@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "8주 이상 지속되는 발작성 기침, 흡기성 whoop, 야간 악화는 백일해를 고려한다. 백일해는 paroxysmal cough 후 구토나 whoop이 특징이며 PCR·배양으로 확인하고 macrolide로 치료한다. 천식은 가변성·운동유발성, 기관지염은 급성 감염 양상, 세기관지염은 영아에서 주로 감별한다. 기침 지속 시 흉부 X선과 병력·노출력으로 기질적 원인을 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [
   "흉부 X선 사진"
  ],

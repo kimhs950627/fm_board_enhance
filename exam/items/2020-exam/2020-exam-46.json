@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "치핵은 정도에 따라 치료 원칙이 달라지며, 4도 치핵은 도수정복이 되지 않는 상태로 수술적 치핵절제술을 시행한다. 1도는 생활습관 교정과 온수좌욕을 우선하고, 2도는 고무밴드 결찰술과 생활습관 교정을 고려한다. 3도는 저절로 정복되지 않으나 밀어넣으면 들어가며 수술적 치료를 시행할 수 있다. 탈장과 배꼽탈장은 연령과 감돈 여부에 따라 수술 시점을 달리 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

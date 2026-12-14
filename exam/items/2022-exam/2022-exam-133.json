@@ -5,8 +5,8 @@
  "options": [],
  "answer": "repaglinide",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "설포닐우레아 계열은 식사 불규칙 시 저혈당 위험이 커서, 식사 시간에 맞춘 짧은 작용의 인슐린분비촉진제나 다른 기전 약제로 조정할 수 있다. 저혈당은 의식수준, 혈당, 신기능, 식사·활동량을 확인하고 원인 약제를 재평가한다. 신기능 저하 시 인슐린 배설 지연으로 저혈당이 악화될 수 있어 eGFR을 확인한다. 치료는 저혈당 즉시 포도당 보충과 재발 방지를 위한 약제·식사 계획 조정이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "궤양성대장염",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "ANCA 양성, 직장부터 연속적인 점막 출혈·궤양, 뒤무직은 궤양성 대장염을 시사하는 소견이다. 크론병은 소화관을 분절성으로 침범하고 항문 주위 병변인 치루나 농양이 특징적이다. 감별은 병변의 연속성, 침범 범위, 항문 주위 병변 유무를 함께 보아 판단한다. 치료는 경증에서 5-ASA를 우선하고 중증도에 따라 스테로이드·면역조절제·anti-TNF를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

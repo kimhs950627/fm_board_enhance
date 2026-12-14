@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "삼차신경통은 삼차신경 분포를 따라 짧고 전기충격 같은 통증이 발작적으로 반복되는 질환이다. 씹기, 세수, 바람 등 가벼운 자극이 유발점이 될 수 있고 통증 사이에는 대개 무증상이다. 진단은 임상 양상으로 하되 이차성 원인 배제를 위해 신경학적 검사와 필요 시 뇌 MRI를 고려한다. 치료는 carbamazepine이 대표적이며 반응이 없거나 부작용이 있으면 다른 약물이나 수술적 치료를 검토한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

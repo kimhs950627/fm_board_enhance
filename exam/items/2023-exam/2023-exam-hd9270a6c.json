@@ -5,8 +5,8 @@
  "options": [],
  "answer": "흉부 CT",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "반복 폐렴 병력과 객혈이 있으면 기관지확장증을 의심하고 흉부 CT로 기관지 확장과 signet ring sign을 확인한다. CT는 구조적 이상과 국소 병변을 평가하는 확진적 영상검사다. 치료는 객담 배출, 감염 예방, 급성 악화 시 항생제가 중심이며 녹농균 감염 가능성을 고려한다. 폐농양이 동반되면 혐기성균을 포함한 항생제와 필요 시 배액을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

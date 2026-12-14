@@ -5,8 +5,8 @@
  "options": [],
  "answer": "증량",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "갑상선호르몬 복용 중 TSH가 높게 유지되면 대치가 부족한 상태로 해석할 수 있다. 먼저 복약 순응도, 공복 복용 여부, 철분·칼슘 등 흡수 방해 약물, 임신 여부를 확인한다. 다른 원인이 없으면 levothyroxine 용량을 조정하고 4~6주 간격으로 TSH를 재평가한다. 심혈관질환이 있으면 소량부터 증량하며 협심증 악화를 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

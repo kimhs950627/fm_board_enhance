@@ -5,8 +5,8 @@
  "options": [],
  "answer": "3",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "대장내시경에서 발견된 용종은 개수, 크기, 조직학적 유형으로 추적 검사 주기를 결정한다. 3개 이상의 관상선종이나 10mm 이상의 용종은 고위험 소견으로 분류되어 일반 저위험군보다 단축된 추적 대장내시경이 필요하다. 저등급 관상선종이라도 다발성과 크기를 함께 평가하며, 추적 시점은 환자 상태와 가이드라인에 따라 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "아무도 정답을 모르는 문제",
- "explanation_source": "원문",
+ "explanation": "고혈압이 잘 조절되다 갑자기 불안정해지면 먼저 실제 복약 순응도와 복용 중인 약제·남은 약을 확인하는 것이 효율적이다. 진료실 혈압만으로 판단하지 말고 가정혈압이나 ABPM으로 백의고혈압·가면고혈압을 감별한다. NSAIDs, 스테로이드, 감기약 등 혈압을 올리는 약물과 상호작용도 확인한다. 조절이 계속 안 되면 원발성 알도스테론증, 쿠싱증후군, 크롬친화세포종 등 이차성 고혈압을 선별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

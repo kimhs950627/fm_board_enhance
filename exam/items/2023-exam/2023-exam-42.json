@@ -5,8 +5,8 @@
  "options": [],
  "answer": "weight reduction",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "비알코올 지방간질환은 대사 위험인자와 관련된 간 지방축적 질환으로, 치료의 중심은 체중감량과 생활습관 교정이다. 식이 조절과 규칙적 운동으로 체중을 줄이고 당뇨·고지혈증·고혈압 등 동반 대사질환을 관리한다. 음주력과 약물성 간손상, 바이러스간염 등 다른 원인을 감별해야 한다. 간효소와 섬유화 위험을 평가해 추적하며, 진행성 섬유화가 의심되면 전문 진료를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

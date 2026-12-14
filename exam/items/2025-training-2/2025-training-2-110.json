@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "임신 중 예방접종은 생백신과 사백신·불활성화 백신을 구분해 판단한다. 수두, 홍역-볼거리-풍진, 대상포진은 생백신이므로 임신 중 원칙적으로 금기이며 출산 후로 미룬다. 파상풍은 임신 중 사용 가능한 불활성화 백신으로, 임신 주수와 과거 접종력에 따라 Tdap 등으로 접종 시기를 결정한다. 인플루엔자 등 불활성화 백신은 임신 주수와 무관하게 권고될 수 있으나, 개인별 접종력과 금기 여부를 확인해 상담한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "ocr"

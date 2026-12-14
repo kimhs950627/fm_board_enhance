@@ -5,8 +5,8 @@
  "options": [],
  "answer": "체중감량",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "비알코올 지방간질환의 기본 치료는 체중 감량과 생활습관 교정이다. 식이 조절과 규칙적인 운동으로 체중을 줄이고, 당뇨·고지혈증·고혈압 등 대사 위험인자를 함께 관리한다. 음주를 피하고 간기능과 대사 지표를 추적하며, 필요하면 간섬유화 평가를 고려한다. 약물 치료는 생활습관 교정을 대체하지 않으며 적응증에 따라 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

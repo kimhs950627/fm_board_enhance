@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "폐암 환자에서 항암치료로 면역저하가 예상되면 폐렴구균과 인플루엔자 예방접종을 챙긴다. 면역저하 상태에서는 MMR, Varicella, Zoster, 일본뇌염, Rota 등 생백신 접종이 금기이므로 접종 전 생백신 여부를 확인한다. 폐렴구균은 PCV13과 PPV23의 접종 순서와 간격을 연령 및 접종력에 따라 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

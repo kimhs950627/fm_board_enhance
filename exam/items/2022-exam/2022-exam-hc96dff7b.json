@@ -5,8 +5,8 @@
  "options": [],
  "answer": "피로골절",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "반복 부하가 많은 무용수에서 경골 피질골 비후는 스트레스 반응에서 피로골절로 진행하는 과정을 감별해야 한다. 국소 통증과 압통, 활동 시 악화를 확인하고 단순 X선이 초기 음성일 수 있어 임상상과 추적 영상으로 평가한다. 치료는 통증 유발 활동을 줄이고 점진적으로 복귀하는 것이 중심이며, 완전 골절 위험이나 치유 지연이 있으면 정형외과 평가를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

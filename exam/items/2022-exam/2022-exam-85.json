@@ -5,8 +5,8 @@
  "options": [],
  "answer": "statin 증량",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "고혈압, 당뇨, 이상지질혈증 동반 환자는 목표 LDL에 따라 스타틴 강도와 용량을 조정한다. 스타틴 복용 후 근육 증상이 있으면 CK와 TSH를 확인하고 횡문근융해 여부를 먼저 배제한다. 경미한 근육 증상은 nocebo나 갑상선기능저하, 비타민 D 결핍 등 다른 원인을 평가한 뒤 재시도하거나 용량·약제 변경을 고려한다. 간독성은 ALT 상승 정도와 증상으로 별도 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

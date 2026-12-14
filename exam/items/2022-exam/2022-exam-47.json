@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "폐렴은 감염 경로와 원인균, 중증도를 먼저 평가한다. 정신병원 입원 환자에서 수두 후 폐렴은 흡인성·병원성·면역저하 관련 원인을 감별하고, CURB-65로 입원 치료 필요성을 판단한다. 흡인성 폐렴이 의심되면 혐기성 균을 고려해 metronidazole 또는 piperacillin/tazobactam, imipenem에 quinolone이나 ceftriaxone, cefotaxime을 병합하는 원칙을 참고한다. 항생제 선택은 녹농균 위험과 중증도, 배양 결과에 따라 조정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "자궁내막염",
  "answer_source": "원문",
- "explanation": "다른보기는 급성게실염, 급성충수염, 항문주위 농양, 급성 담낭염 죄다 관련없는 거였음",
- "explanation_source": "원문",
+ "explanation": "분만 후 악취 나는 질분비물은 자궁내막염 등 산후 감염을 시사하며 발열, 하복부 통증, 자궁 압통을 함께 확인한다. 원인은 다균성이며 분만 중 손상, 태반 잔류, 수술적 분만 등이 위험인자다. 평가는 임상소견 중심으로 하고 필요 시 혈액검사와 영상검사를 시행한다. 치료는 광범위 항생제와 자궁수축·배액 관리이며 태반 잔류가 있으면 제거를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

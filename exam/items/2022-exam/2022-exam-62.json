@@ -5,8 +5,8 @@
  "options": [],
  "answer": "폐기능검사",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 복원이 충분하지 않아 선택지는 특정하지 않고 개념만 정리한다. COPD는 만성 기침·가래·호흡곤란이 있고 흡연력이 있는 환자에서 의심하며, 진단은 폐기능검사에서 FEV1/FVC < 70%를 확인해 내린다. 흉부 X-ray의 barrel chest 소견은 진단을 대신하지 못하므로 폐기능검사가 핵심이다. 치료의 기본은 금연과 기관지 확장제(LAMA/LABA)이며, 급성 악화 시 기관지 확장제 증량·스테로이드·필요 시 항생제를 사용하고 고탄산혈증 호흡부전에서는 NIV/BiPAP를 우선 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

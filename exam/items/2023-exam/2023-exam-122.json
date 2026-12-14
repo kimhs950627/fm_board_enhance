@@ -5,8 +5,8 @@
  "options": [],
  "answer": "타석증",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "타석증은 침샘관을 돌이 막아 식후 침샘 부종과 통증이 생겼다가 시간이 지나며 호전되는 양상을 보인다. 악하선이 가장 흔하며, 식사 시 통증과 종창의 반복이 단서다. 진단은 초음파나 CT 등 영상으로 돌의 위치를 확인하고, 수분 섭취와 침 분비 촉진, 필요 시 돌 제거를 고려한다. 반복되는 침샘 종창에서는 감염이나 종양도 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

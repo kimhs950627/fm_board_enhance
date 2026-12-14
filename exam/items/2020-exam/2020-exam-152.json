@@ -5,8 +5,8 @@
  "options": [],
  "answer": "levothyroxine",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "갑상선 기능저하증은 TSH 증가와 Free T4 감소로 진단하며, 중추성에서는 TSH와 Free T4가 모두 감소할 수 있다. 치료는 Levothyroxine 대치요법으로 하되 협심증이나 부정맥 등 심혈관질환이 있으면 소량으로 시작해 4~6주 간격으로 증량한다. 복용을 잊은 경우 생각나는 즉시 1알 복용하고 2알을 한꺼번에 복용하지 않는다. 점액부종 혼수에서는 고용량 Levothyroxine 정맥투여와 Hydrocortisone을 병행한다. 임신 중에는 Levothyroxine 증량이 필요할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

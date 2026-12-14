@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문(족보?)",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "좌측 하부 늑골 골절 후 좌측 상복부 통증, 좌측 어깨 방사통(Kehr 징후), 저혈압과 빈맥 같은 쇼크 증상이 나타나면 비장파열을 고려해야 한다. 비장파열은 좌측 하부 늑골 골절 시 흔한 합병증으로 복강 내 출혈에 의한 저혈량 쇼크가 핵심이다. 진단과 치료는 활력징후 안정화와 복부 평가를 병행하며 신속히 진행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "answer_uncertain"

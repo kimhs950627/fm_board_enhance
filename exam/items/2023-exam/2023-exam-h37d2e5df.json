@@ -5,8 +5,8 @@
  "options": [],
  "answer": "MPS",
  "answer_source": "복기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "근막통증증후군은 근육 과사용, 반복적 스트레스, 자세 불균형과 관련되며 통증이 특정 부위에 국소적으로 나타나고 trigger point가 동반된다. 운동 후 어깨인지 가슴인지 구분되지 않는 통증에서는 국소 압통점과 연관통 양상을 확인하는 것이 중요하다. 섬유근통증후군은 더 광범위한 통증과 전신 증상을 보이는 점에서 감별한다. 치료 원칙은 스트레칭, 물리치료, NSAIDs, 근이완제 등을 고려하는 것이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

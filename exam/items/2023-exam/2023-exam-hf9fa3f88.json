@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "검사 양성일 때 실제 질병이 있을 확률은 양성예측도(PPV)이며, 민감도·특이성뿐 아니라 유병률에 크게 좌우된다. 같은 검사라도 고위험군에서는 PPV가 높고 저유병률 집단에서는 낮아진다. 따라서 검사 전 확률과 임상 맥락을 함께 해석해야 한다. 필요하면 베이즈 정리나 2x2 표로 PPV를 계산한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "no_options",

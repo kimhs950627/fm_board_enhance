@@ -5,8 +5,8 @@
  "options": [],
  "answer": "IPF",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "중년 흡연자의 제한성 환기장애는 간질성 폐질환, 특히 특발성 폐섬유증을 포함한 폐섬유화 질환을 감별해야 한다. 흉부 고해상도 CT와 폐확산능(DLCO)을 함께 평가하고 직업·환경 노출, 약물, 결합조직질환 관련성도 확인한다. 참고자료에는 해당 임상 지침 내용이 없어 구체적 진단기준은 제시하지 않는다. 치료는 원인과 진행 정도에 따라 항섬유화제, 산소, 재활 등을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

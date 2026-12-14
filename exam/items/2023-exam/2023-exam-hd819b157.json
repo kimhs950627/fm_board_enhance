@@ -5,8 +5,8 @@
  "options": [],
  "answer": "부프로피온",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "금연 치료는 상담과 약물치료를 병행하는 것이 원칙이며 니코틴 대체요법, varenicline, bupropion 등이 사용된다. 우울증이 있는 젊은 여성에서는 정신과적 병력과 약물 상호작용, 금기와 부작용을 먼저 평가한다. bupropion은 금연 보조에 사용되지만 경련 병력이나 섭식장애 등 주의사항을 확인해야 한다. 약물 선택 후에도 금단증상과 기분 변화를 추적하며 상담을 지속한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

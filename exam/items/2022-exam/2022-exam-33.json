@@ -5,8 +5,8 @@
  "options": [],
  "answer": "섬유근통",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "섬유근통은 중추 감작이 원인으로 전신적이고 광범위한 통증을 보이며, 우울증·불안장애·과민성장증후군·긴장성 두통이 동반될 수 있다. 검사실 소견은 대개 정상이고, 임상적으로 다른 질환을 배제하며 진단한다. 치료는 TCA(Amitriptyline)와 SSRI(Fluoxetine)를 보조적으로 사용하고, 운동·인지행동치료 등 비약물 요법을 병행한다. 관절 통증을 호소하더라도 광범위 통증과 동반 증상, 정상 검사 소견을 종합해 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

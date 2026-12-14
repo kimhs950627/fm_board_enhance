@@ -5,8 +5,8 @@
  "options": [],
  "answer": "대장내시경 해봐야됨",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "대장암 가족력이 있는 환자에서 용종이 발견되면 대장내시경으로 병변의 위치·크기·수를 확인하고 가능하면 절제해 병리 결과를 확인한다. 용종의 조직형과 개수, 크기, 가족력 정도에 따라 추적 대장내시경 간격을 정한다. 가족력은 대장암 위험을 높이므로 일반 위험군보다 더 이른 시점이나 짧은 간격의 검사를 고려한다. 출혈·빈혈·배변습관 변화 등 경고 증상이 있으면 추가 평가가 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

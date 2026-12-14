@@ -8,8 +8,8 @@
  ],
  "answer": "몸백선증",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "테두리가 붉고 가운데가 하얗으며 가려운 병변은 몸백선(Tinea corporis)의 가능성을 고려한다. 몸백선은 피부사상균 감염으로 경계 뚜렷한 원형 홍반성 인설반을 보이며 KOH 검사에서 branched hyphae를 확인해 진단한다. 다형홍반은 표적병변 등 다른 임상 양상을 보이므로 감별이 필요하다. 진균 감염이 확인되면 항진균 치료를 하고, 국소 스테로이드 단독 사용은 피한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

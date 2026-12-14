@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "뇌하수체 선종으로 bromocriptine을 복용하던 환자가 임신을 확인하면 bromocriptine은 중단하는 것이 원칙이다. 임신 중 갑상선 항진증이 있으면 항갑상선제를 최소용량으로 사용하고, PTU가 선호된다. 임신 중 확인된 갑상선 유두암은 분만 후 수술을 고려한다. 산후 1년 이내 두근거림 등 항진증 증상은 산후 갑상선염과 감별하며 증상 조절에 propranolol을 사용할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

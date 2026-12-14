@@ -5,8 +5,8 @@
  "options": [],
  "answer": "배고픈 상태로 잠들지 않기",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "수면위생은 규칙적인 수면-각성 시간을 유지하고 카페인, 알코올, 니코틴 등 각성을 유발하는 요인을 피하는 것이다. 잠자리는 수면과 성관계 외 용도로 사용하지 않고 편안한 환경을 조성하는 것이 좋다. 너무 배고픈 상태로 잠들지 않도록 하되 과식이나 늦은 시간의 과도한 식사는 피한다. 낮잠은 짧게 제한하고 규칙적인 운동을 권한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

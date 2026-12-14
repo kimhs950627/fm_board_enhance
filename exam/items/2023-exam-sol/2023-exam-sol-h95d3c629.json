@@ -5,8 +5,8 @@
  "options": [],
  "answer": "febuxostat",
  "answer_source": "전공의 카페",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "통풍은 요산 결정에 의한 관절염으로 급성 발작과 재발 예방 치료를 구분한다. 급성기에는 콜히친, NSAIDs, 스테로이드로 통증과 염증을 조절한다. 급성기가 아닌 재발 예방에서는 allopurinol이나 febuxostat 같은 요산저하제를 사용해 요산을 낮추고 합병증을 예방한다. 관상동맥질환 과거력은 치료 선택 시 함께 고려할 동반질환으로 본다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

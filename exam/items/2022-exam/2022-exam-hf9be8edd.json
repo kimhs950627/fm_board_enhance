@@ -5,8 +5,8 @@
  "options": [],
  "answer": "기면병",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "낮 동안의 과도한 졸림과 함께 웃을 때 힘이 빠지는 탈력발작이 나타나면 기면병을 우선 고려한다. 기면병은 청소년기에서 20대 초반에 발병하는 경우가 많고, 주간졸림과 탈력발작 외에 수면마비나 입면환각이 동반될 수 있다. 감별로는 수면부족, 우울증, 수면무호흡증, 클라인-레빈 증후군 등을 확인한다. 주간졸림에는 modafinil을, 탈력발작에는 fluoxetine이나 venlafaxine 같은 항우울제를 증상에 따라 적용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "fragment",

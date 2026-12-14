@@ -5,8 +5,8 @@
  "options": [],
  "answer": "gastrin 측정",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "재발성·다발성 소화성 궤양에서는 H. pylori 감염 여부와 NSAIDs 복용력을 먼저 확인한다. H. pylori 음성인데 재발성 궤양이나 십이지장 다발성 궤양이 있으면 Zollinger-Ellison 증후군을 감별해야 하며 serum gastrin 측정이 핵심이다. 가스트린종은 위산 과다로 궤양이 반복될 수 있으므로 임상 조합을 놓치지 않는다. 궤양 치료와 함께 원인 교정, 제균 적응증, PPI/PCAB 사용을 병행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

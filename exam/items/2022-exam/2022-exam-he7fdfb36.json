@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "응급 비장적출술 후에도 비장 기능 상실은 지속되므로 폐렴구균, 수막알균, b형 헤모필루스 인플루엔자 등 캡슐성 세균 예방접종이 필요하다. 인플루엔자 접종도 호흡기 감염 예방 차원에서 함께 고려한다. 접종은 수술 전 가능하면 시행하고, 응급으로 못 했으면 회복 후 조기에 시작하며 접종력과 면역상태를 확인한다. 폐렴구균은 PCV와 PPV의 순서와 간격을 참고자료 기준으로 지킨다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "독시사이클린",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "임균 요도염 치료 후 분비물이 지속되면 비임균성 요도염, 특히 클라미디아나 마이코플라즈마 동반 감염을 고려한다. 요도염은 분비물 성상과 Gram stain, NAAT로 임균성과 비임균성을 구분하며 파트너 치료가 필요하다. 비임균성 요도염 치료에는 azithromycin 또는 doxycycline을 사용하고, 증상 지속 시 재감염과 치료 실패를 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

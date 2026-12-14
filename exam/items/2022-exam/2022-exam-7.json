@@ -5,8 +5,8 @@
  "options": [],
  "answer": "흉곽탈출증후군",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "전완과 약지 저림에서 Tinel, Phalen 검사가 음성이면 말초신경 포착보다 흉곽출구증후군 등 다른 해부학적 압박을 감별한다. 흉곽출구증후군은 쇄골하 혈관과 신경총이 경부·흉곽 출구에서 압박되어 상지 통증, 저림, 색 변화를 일으킨다. Adson 검사, 상지 거상 유발 검사, 영상검사 등을 참고하되 혈관성과 신경성 감별을 함께 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

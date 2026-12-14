@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "Na 115 mEq/L, 혈청 삼투압 240 mOsm, 소변 Na 55 mEq/L는 저삼투압성 저나트륨혈증을 시사하며 의식혼탁과 전신쇠약은 중증 증상으로 평가한다. 치료는 체액량 상태와 만성도에 따라 결정하고, 혈청 Na를 너무 빠르게 교정하면 삼투성 탈수초증이 생길 수 있어 정해진 속도로 주의 깊게 교정한다. 원인 감별을 위해 소변 삼투압과 체액량을 함께 평가하고, 교정 중에는 Na와 신경학적 상태를 반복 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "만성 경막하출혈은 노인에서 경미한 두부외상 후 수주에 걸쳐 서서히 두통, 인지변화, 국소신경학적 결손으로 나타날 수 있다. 항응고제나 항혈소판제 사용, 알코올 남용, 뇌위축이 위험인자이며 증상이 경미해도 외상 병력을 놓치지 않아야 한다. 진단은 CT 또는 MRI로 경막하 혈종을 확인하고, 신경학적 상태와 혈종 크기에 따라 보존적 관찰 또는 신경외과적 배액을 고려한다. 항응고제 사용 중이면 중단 여부와 재개 시점을 신경외과와 상의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "NSAID",
  "answer_source": "카페 해설",
- "explanation": "NSAID가 답인 족보 탄 문제였습니다.",
- "explanation_source": "카페 해설",
+ "explanation": "아급성 갑상선염은 바이러스 감염 후 발생하는 통증성 갑상선염으로, 초기에는 갑상선중독증을 보이다가 회복기에는 일시적 갑상선기능저하증이 나타날 수 있다. 갑상선 압통과 ESR 상승, RAIU 감소가 감별에 도움이 된다. 경증 통증은 NSAID로 조절하고 두근거림에는 beta-blocker를 사용하며, 심한 통증에는 스테로이드를 고려한다. 항갑상선제는 갑상선중독증이 염증성 파괴에 의한 것이므로 일반적으로 사용하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "fragment",

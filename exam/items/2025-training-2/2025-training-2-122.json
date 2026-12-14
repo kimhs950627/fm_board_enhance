@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "갑작스러운 운동·감각 증상이나 발음장애·복시가 신경학적 검사로 설명되지 않고 심리적 스트레스와 관련되면 전환장애를 고려한다. 기질적 뇌병변, 과호흡, 기립성 저혈압 등은 먼저 배제한다. 인위성장애는 의도적 증상 생성이 핵심으로 감별한다. 치료는 지지적 접근과 심리치료, 인지행동치료가 중심이며 필요 시 SSRI나 단기 벤조디아제핀을 보조적으로 쓴다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "ocr"

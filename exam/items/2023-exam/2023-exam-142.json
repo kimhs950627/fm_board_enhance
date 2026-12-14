@@ -5,8 +5,8 @@
  "options": [],
  "answer": "ppi + amoxacillin + clarithromycin",
  "answer_source": "복기",
- "explanation": "(pca로 외우지 말고 풀텀으로 외우세요)",
- "explanation_source": "원문",
+ "explanation": "H. pylori와 위궤양이 동반된 경우 제균 치료는 PPI 또는 PCAB 기반 삼제요법이 중심이며 amoxicillin과 clarithromycin 조합이 대표적이다. 제균 후 궤양 치유를 위해 PPI/PCAB를 일정 기간 유지하고, 약제 종료 후 일정 간격을 두고 요소호기검사나 CLO 등으로 제균 확인과 궤양 치유 확인을 시행한다. 치료 기간과 추적 시점은 제시된 치료 흐름에 맞춰 계획한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

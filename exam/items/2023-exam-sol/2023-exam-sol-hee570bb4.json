@@ -11,8 +11,8 @@
  ],
  "answer": "수술",
  "answer_source": "원문",
- "explanation": "OS 전공의에게 물어봤습니다. [OSR3] [오후 7:45] 틀어지면 수술",
- "explanation_source": "원문",
+ "explanation": "노인이 넘어져 손목 통증과 변형이 있으면 Colles 골절 등 원위 요골 골절을 의심한다. 치료는 전위·불안정성·관절면 침범에 따라 폐쇄 정복 후 석고 고정 또는 수술적 정복을 선택한다. BMD가 낮으면 골다공증 평가와 낙상 예방이 필요하다. 신경혈관 상태와 동반 손목 손상을 확인하고 추적 영상으로 정렬을 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "ocr"

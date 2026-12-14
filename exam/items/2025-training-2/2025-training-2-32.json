@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "발열, 구역·구토, 우상복부 통증과 현저한 AST/ALT 상승, 빌리루빈 상승은 급성 바이러스간염을 시사한다. A형간염은 분변-구강 전파가 특징이고 급성기는 IgM anti-HAV로 진단하며, 치료는 수액 등 대증치료가 중심이다. 간독성 약제·한약·보충제·음주를 중단하고 개인위생과 음식 익혀 먹기를 교육한다. 예방접종력만으로 배제하지 말고 바이러스 표지자와 임상경과를 함께 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "ocr"

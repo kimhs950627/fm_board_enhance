@@ -5,8 +5,8 @@
  "options": [],
  "answer": "경과관찰",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "일과성 고관절 활액막염은 소아에서 급성 고관절 통증과 파행을 보이는 자한성 염증 질환으로, 대개 수일 내 호전된다. 현재 증상이 없고 발열·전신 증상이 없으며 추적에서 합병증 소견이 없다면 경과관찰이 원칙이다. 안정과 필요 시 진통소염제를 고려하고, 통증 지속·발열·운동 제한이 있으면 화농성 관절염 등 감별을 위해 재평가한다. 초음파에서 관절삼출이 있어도 임상 경과와 함께 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

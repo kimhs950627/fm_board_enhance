@@ -5,8 +5,8 @@
  "options": [],
  "answer": "관상동맥 조영술",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "운동부하시 ST분절 하강은 심근허혈을 시사하며, 하강 정도와 유발 부하, 증상, 혈압반응을 함께 해석한다. 안정형 협심증은 운동부하심전도, 관상동맥 CT, 조영술로 평가하나 고위험 소견이면 관상동맥 조영술로 해부학적 평가를 고려한다. 급성 흉통이 지속되거나 troponin 상승이 있으면 ACS로 접근한다. 치료는 항혈소판제, 베타차단제, CCB, 질산염, 스타틴 등과 재관류를 병행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

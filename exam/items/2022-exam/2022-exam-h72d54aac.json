@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "제공된 참고자료는 ADHD와 틱 장애만 다루어 자폐 스펙트럼 장애의 진단·치료 기준을 직접 제시하지 않는다. 자폐 스펙트럼 장애는 사회적 의사소통의 지속적 결함과 제한적·반복적 행동·흥미를 핵심 축으로 평가한다. 감별에서는 언어 지연, 지적장애, ADHD, 청력 문제, 사회적 의사소통장애를 함께 고려한다. 중재는 조기 개입과 부모 교육, 행동치료, 언어·사회성 치료를 중심으로 하고 동반질환을 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

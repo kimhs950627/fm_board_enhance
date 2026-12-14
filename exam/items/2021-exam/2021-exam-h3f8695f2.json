@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "입안 따가움과 미각이상은 구강 점막 질환, 칸디다증, 영양결핍, 약물 부작용 등을 감별해야 한다. 여러 약물을 복용 중이면 각 약물의 부작용과 상호작용을 검토하고 원인 약물의 중단·변경 가능성을 상담한다. 구강 칸디다증이 의심되면 흰 위막과 백색 plaque를 확인하고 nystatin, ketoconazole, clotrimazole 등을 고려한다. 검사 수치는 다른 이상 소견과 함께 해석하며 임의로 약물을 중단하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "incomplete",

@@ -8,8 +8,8 @@
  ],
  "answer": "primidone",
  "answer_source": "원문표시",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "본태 떨림은 의도적 움직임 시 떨림, 음주 시 완화, 가족력, 정상 소뇌기능이 특징이다. 치료에는 β-blocker인 propranolol과 항경련제 primidone을 사용하며 동반질환을 고려해 선택한다. 천식이 있는 경우 β-blocker는 주의가 필요하고, 참고자료에서는 primidone도 천식 치료 중인 사람에게 주의하도록 제시한다. 파킨슨병의 안정 시 떨림·경축·운동완만과 감별하는 것이 중요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

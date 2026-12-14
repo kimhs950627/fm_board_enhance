@@ -5,8 +5,8 @@
  "options": [],
  "answer": "2",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "젊은 고혈압에서 발작성 두통, 빈맥, 호흡곤란 같은 증상이 동반되면 이차성 고혈압을 의심한다. 크롬친화세포종은 두통, 발한, 빈맥, 기립성 저혈압을 보일 수 있으며 운동 시 호흡곤란도 나타날 수 있다. 선별검사는 24시간 소변 메타네프린과 노르메타네프린 측정이다. 생화학적 확인 후 CT나 MRI로 종양 위치를 평가하고, 알파차단제 선행 후 수술을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

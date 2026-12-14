@@ -5,8 +5,8 @@
  "options": [],
  "answer": "artesunate",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "말라리아 환자에서 의식변화나 발작 등 신경계 증상이 동반되면 중증 말라리아로 간주해 즉시 치료해야 한다. 열대열 말라리아는 뇌증을 일으킬 수 있으며 말초혈액도말로 확진을 확인한다. 중증에서는 정맥 artesunate를 우선 투여하고, 기도·순환·전해질과 저혈당을 관리한다. 국내 삼일열 말라리아와 치료 약제가 다르므로 원충 종과 내성 지역을 함께 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

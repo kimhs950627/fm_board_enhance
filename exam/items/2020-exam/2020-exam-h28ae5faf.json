@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "장기간 리튬을 복용한 양극성장애 환자에서 우울 증상이 나타나면 리튬 관련 갑상선기능저하나 갑상선종 가능성을 감별해야 한다. 리튬은 갑상선기능저하와 갑상선종을 유발할 수 있어 갑상선기능검사(TFT)를 확인하는 것이 핵심이다. 우울 증상이 기분장애 자체인지 리튬 부작용인지 구분하는 것이 치료 방향을 결정한다. Valproic acid는 간손상에 주의한다는 점도 함께 기억한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

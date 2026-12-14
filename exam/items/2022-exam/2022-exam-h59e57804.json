@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "비장 적출자는 비장 기능 상실로 폐렴구균, 수막알균, Hib 같은 피막형 세균 감염에 취약하므로 예방접종과 감염 예방 교육이 중요하다. 선택적 수술이면 가능한 수술 전 접종 일정을 검토하고, 응급 적출 후에는 회복 후 접종 계획을 세운다. 접종 종류와 간격은 연령과 접종력, 국가 지침에 따라 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "fragment",

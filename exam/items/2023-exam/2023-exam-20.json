@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "화상 초기 처치는 생리식염수로 세척한 뒤 마른 수건으로 덮고 12~25도의 생리식염수로 냉각하는 것이 원칙이며 얼음이나 너무 차가운 물은 사용하지 않는다. 붙은 옷을 세척하며 억지로 떼는 처치는 조직 손상을 악화시킬 수 있어 화상 처치의 일반 원칙과 맞지 않는다. 화상 깊이는 표재성, 부분층, 전층으로 구분하고 두경부 9, 체부 전면 18, 후면 18, 하지 각각 18, 상지 각각 9, 회음부 1의 체표면적 기준을 참고한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

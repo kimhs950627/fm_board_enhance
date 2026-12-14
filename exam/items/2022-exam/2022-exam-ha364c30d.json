@@ -5,8 +5,8 @@
  "options": [],
  "answer": "폐 자궁내막증",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "월경 주기와 동시에 반복되는 객혈은 폐 자궁내막증에 의한 월경성 객혈을 감별해야 한다. 자궁내막 조직이 폐에 이식되어 월경 시 출혈하는 드문 질환으로, 주기성 객혈이 핵심 단서이다. 감별로 폐결핵, 기관지확장증, 종양, 혈관성 병변, 응고장애를 확인하고 흉부 CT 등 영상과 병력으로 평가한다. 치료는 증상과 병변 범위에 따라 호르몬 요법이나 수술적 절제를 고려하며, 객혈량이 많으면 기도 확보와 출혈 조절이 우선이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

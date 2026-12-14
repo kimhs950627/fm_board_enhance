@@ -5,8 +5,8 @@
  "options": [],
  "answer": "시야검사",
  "answer_source": "복기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "개방각녹내장은 녹내장성 시신경유두함몰, 녹내장성 시야변화, 열린 앞방각을 특징으로 한다. 안압이 21mmHg보다 높아도 구조·기능 손상이 없으면 고안압증으로 추적관찰하고, 안압이 정상이어도 녹내장성 변화가 있으면 정상안압녹내장으로 시야검사가 필수다. 진단에는 앞방각경검사와 안압검사를 함께 시행하고 급성 발작이 의심되면 신속히 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

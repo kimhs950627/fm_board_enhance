@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "COPD의 기본 치료는 금연과 기관지확장제이며, 유지요법으로 LAMA 또는 LABA를 사용한다. Tiotropium은 LAMA에 해당하는 유지형 기관지확장제로 증상과 악화 관리에 쓰인다. Salbutamol은 SABA로 급성 증상 완화를 위한 구조요법이다. 따라서 문제에서 만성 유지치료를 묻는지 급성 완화를 묻는지에 따라 개념을 구분해야 한다. 급성 악화 시에는 기관지확장제 증량과 스테로이드, 필요 시 항생제를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

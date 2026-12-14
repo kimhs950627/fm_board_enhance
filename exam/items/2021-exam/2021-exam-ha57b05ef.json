@@ -8,8 +8,8 @@
  ],
  "answer": "눈물막 파괴시간",
  "answer_source": "원문표시",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "중년 환자에서 눈 이물감과 불편감, 결막의 필라멘트 같은 소견은 건성안과 관련된 각막 표면 이상을 시사한다. 건성안 평가에서는 눈물막 파괴시간(TBUT)으로 눈물막 안정성을 확인하고, Schirmer 검사와 fluorescein 염색으로 눈물 분비량과 각막 손상을 평가한다. 결막찰과검사는 감염성 결막염 등 염증성 원인을 감별할 때 고려하는 검사로, 건성안의 일차 기능 평가와는 구분된다. 치료는 인공눈물 등 윤활제와 환경 요인 교정을 기본으로 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 일반 원칙 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept-general",
  "images_hint": [],
  "flags": [
   "options_incomplete"

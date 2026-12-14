@@ -5,8 +5,8 @@
  "options": [],
  "answer": "3",
  "answer_source": "복기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "산전관리에서 체중 증가 목표는 임신 전 BMI로 결정하며 저체중, 정상, 과체중, 비만에 따라 범위가 달라진다. 엽산은 임신 한 달 전부터 제1삼분기까지 0.4mg/day 복용하고, 철분은 임신 16주 이후 매일 24mg을 고려한다. 문제에서 10% 미만 발생 조치는 특정 검사나 예방접종의 빈도를 묻는 형태이나 보기 복원이 없어 약제나 시행률을 단정하지 않고 산전관리 원칙으로 정리한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

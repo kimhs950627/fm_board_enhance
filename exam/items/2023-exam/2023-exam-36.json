@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "답",
- "explanation": "bronchiectasis 에 대한 diagnostic gold standard 로 4번",
- "explanation_source": "원문",
+ "explanation": "반복 폐렴과 만성 기침·가래, 객혈, 흉부 X선의 기관지벽 비후와 확장 소견은 기관지확장증을 시사한다. 확진과 범위 평가에는 흉부 CT가 핵심이며 signet ring sign 같은 기관지 확장 소견을 확인한다. 기관지경은 기도 내 병변·출혈원 확인이나 이물 등 특정 적응이 있을 때 고려하고, 단순 진단 목적으로 우선하지 않는다. 치료는 객담 배출, 감염 예방, 급성 악화 시 항생제와 필요 시 항녹농균 치료, 호흡재활을 포함한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "split"

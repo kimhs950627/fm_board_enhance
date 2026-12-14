@@ -5,8 +5,8 @@
  "options": [],
  "answer": "septic arthritis",
  "answer_source": "원문 표기",
- "explanation": "joint fluid에서 leukocyte가 매우 많아서 septic arthritis골랐습니다...",
- "explanation_source": "원문",
+ "explanation": "발열과 전신 열감, 짜증 등 전신 증상이 동반된 급성 단일 관절 부종·열감은 화농성 관절염을 우선 의심해야 한다. 관절 천자로 세포수와 그람염색, 배양, 결정 검사를 시행해 통풍·가성통풍과 감별하고 혈액배양도 확인한다. 화농성 관절염은 관절 파괴를 막기 위해 배액과 경험적 항생제를 조기에 시작하는 응급 질환이다. 병력 청취가 어려운 고령 환자에서는 전신 상태와 관절 소견을 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "incomplete",

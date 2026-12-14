@@ -5,8 +5,8 @@
  "options": [],
  "answer": "바로수술",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "미하강 고환은 생후 6개월까지 자연 하강을 기대하며 경과관찰하고, 6~12개월 사이에도 하강하지 않으면 수술을 고려한다. 10개월 남아에서 잠복고환이 지속되면 불임과 고환암 예방을 위해 수술 시기를 평가한다. 음낭수종은 1세까지 경과관찰하고 지속되거나 교통성이면 수술한다. 잠복고환과 음낭수종은 자연 경과와 수술 적응이 다르므로 감별이 중요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "말라리아는 주기성 발열, 빈혈, 비장비대, 황달 등을 보이며 확진은 말초혈액도말이다. 삼일열은 chloroquine과 primaquine을 사용하되 primaquine 전 G6PD 결핍을 확인하고, 열대열 등 중증 말라리아는 신경계 증상이 동반되면 IV artesunate를 즉시 투여한다. 예방약은 클로로퀸 내성 지역과 임신 여부에 따라 선택이 달라진다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

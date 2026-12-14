@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "영아에서 간헐적 자지러지는 울음, 다리를 배로 끌어당김, 구토, 복부 종괴는 장중첩증을 시사한다. 초음파로 진단하고, 혈역학적으로 안정적이며 천공·복막염 징후가 없으면 공기 또는 조영제 정복을 우선 시도한다. 정복 실패, 천공, 복막염, 불안정 징후가 있으면 수술적 정복을 고려한다. 지연 시 장허혈·천공 위험이 있어 신속한 평가와 처치가 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 일반 원칙 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept-general",
  "images_hint": [],
  "flags": [
   "options_incomplete"

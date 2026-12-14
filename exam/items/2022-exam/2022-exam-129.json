@@ -5,8 +5,8 @@
  "options": [],
  "answer": "항핵항체",
  "answer_source": "원문표기",
- "explanation": "129번 보충, nasolabial fold 침범 없었다는 설명 있었어요",
- "explanation_source": "댓글",
+ "explanation": "SLE는 다양한 장기를 침범하는 자가면역질환으로 나비모양 발진과 광과민성이 대표적이다. 진단은 임상소견과 함께 ANA를 선별검사로 확인하고 anti-dsDNA, anti-Sm, 보체(C3/C4)를 함께 평가한다. anti-Sm은 특이적이나 민감도가 높지 않아 단독으로 배제하지 않는다. 활성도는 anti-dsDNA 상승과 보체 감소, SLEDAI로 평가한다. 치료는 경증에 하이드록시클로로퀸, 중증에 스테로이드와 면역억제제를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "심초음파(감염심 내막염)",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "인공판막 수술 후 발열은 감염 심내막염을 먼저 의심하고 Duke criteria에 따라 혈액배양과 심초음파를 시행한다. TTE는 애매할 때, TEE는 확실한 경우나 인공판막 평가에 활용한다. 인공판막 감염은 CoNS가 흔하고 S.aureus도 고려하며 혈액배양 기반 IV 항생제를 4~6주 투여한다. 심부전 진행, 항생제 불응, 큰 vegetation, 반복 색전, 인공판막 감염은 수술 적응증이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

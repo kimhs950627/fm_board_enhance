@@ -5,8 +5,8 @@
  "options": [],
  "answer": "카테콜아민",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "갈색세포종은 발작성 고혈압, 두통, 심계항진, 발한이 특징이며 공황발작 유사 증상, 체중 감소, 고혈당이 동반될 수 있다. 진단은 24시간 소변 catecholamine(메타네프린) 증가를 확인하고 부신 MRI/CT 또는 MIBG scan으로 병변을 확인한다. 치료는 수술 전 알파차단제를 먼저 투여한 뒤 베타차단제를 추가하고 수술적 절제를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

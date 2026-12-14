@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "청소년기 특발성 척추측만증은 Cobb 각도와 성장 가능성에 따라 치료 방침을 정한다. Cobb 각도가 20도 미만이면 3-6개월 간격으로 X-ray를 시행하며 경과관찰하는 것이 원칙이다. 20-40도는 보조기 사용을 고려하고, 40도 이상은 수술적 치료를 고려한다. 각도뿐 아니라 성장 속도와 진행 여부를 함께 평가해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

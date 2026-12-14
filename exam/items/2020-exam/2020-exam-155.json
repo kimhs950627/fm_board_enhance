@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "가을철 열성질환은 렙토스피라증, 쯔쯔가무시병, 신증후군 출혈열을 감별한다. 쯔쯔가무시병은 Orientia tsutsugamushi에 의해 발생하고 발열, 피부발진, 가피(eschar), 림프절 종대가 특징이다. 치료는 Doxycycline을 사용하며 Azithromycin 등도 고려할 수 있다. 렙토스피라증은 결막출혈·황달·신부전, 신증후군 출혈열은 발열 후 저혈압·핍뇨·이뇨 경과를 보일 수 있어 임상 경과와 노출력을 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

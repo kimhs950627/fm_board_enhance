@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "통풍은 요산 결정에 의한 관절염으로, 제1중족지관절을 침범하는 심한 통증과 혈중 요산 상승이 전형적이다. 진단은 관절 천자에서 바늘모양 요산 결정을 확인하거나 이중에너지 CT를 이용할 수 있다. 급성 발작은 콜히친, NSAIDs, 스테로이드로 통증을 완화하고, 재발 예방은 allopurinol이나 febuxostat으로 요산을 낮춘다. 요산에 영향을 주는 병력 약물을 검토하고 동반질환과 신기능을 고려해 치료를 개별화한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "ocr",

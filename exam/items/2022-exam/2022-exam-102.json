@@ -5,8 +5,8 @@
  "options": [],
  "answer": "망상장애",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "망상장애는 비현실적이지만 체계적인 망상이 1개월 이상 지속되면서 환각이나 와해된 언어가 두드러지지 않는 경우로 정리한다. 조현병은 망상, 환각, 와해된 언어 및 행동, 감정 둔마가 6개월 이상 지속되는지로 감별한다. 망상의 지속 기간과 환각·와해된 언어 동반 여부를 확인하는 것이 진단의 핵심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

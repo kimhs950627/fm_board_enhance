@@ -8,8 +8,8 @@
  ],
  "answer": "NSAID 투여",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "동상은 가능한 빨리 40~42도 물에 담가 재가온하는 것이 핵심이다. 손상 부위는 문지르지 말고 부드러운 마른 옷으로 덮으며 직접 열을 가하거나 물집을 터뜨리지 않는다. 예방적 항생제는 권장하지 않고 감염 징후가 있을 때만 정맥 항생제를 사용한다. 통증과 염증 조절을 위해 NSAID를 고려할 수 있으나 출혈·신장기능 등 금기를 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

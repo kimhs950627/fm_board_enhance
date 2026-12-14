@@ -5,8 +5,8 @@
  "options": [],
  "answer": "흡인치료",
  "answer_source": "전공의 카페",
- "explanation": "기흉 문제 2개 나왔고, 하나는 진단 하나는 치료 문제였음.",
- "explanation_source": "전공의 카페",
+ "explanation": "기흉 치료는 크기, 증상, 원발성·이차성 여부, 재발성에 따라 결정한다. 작고 무증상인 경우 관찰 또는 흡인을 고려할 수 있고, 호흡곤란이나 큰 기흉에서는 흉관삽입을 고려한다. 재발성 기흉은 VATS 등 수술적 치료를 고려한다. 최대 호기 chest PA가 기흉 확인에 도움이 된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

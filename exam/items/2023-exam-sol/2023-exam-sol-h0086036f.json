@@ -5,8 +5,8 @@
  "options": [],
  "answer": "SSRI",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "사회불안장애는 발표나 무대 같은 사회적 수행 상황에서 뚜렷한 불안과 회피를 보이는 질환이다. 치료는 SSRI가 일차 약물로 사용되고 인지행동치료가 함께 권장된다. 일시적 증상 완화에는 BZD를 단기간 고려하고, 수행불안에는 beta-blocker를 사용할 수 있다. 회피성 인격장애 등 동반 가능성을 감별하며 약물은 증상과 기능 손상 정도에 따라 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

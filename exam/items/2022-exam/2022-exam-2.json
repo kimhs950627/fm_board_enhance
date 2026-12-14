@@ -5,8 +5,8 @@
  "options": [],
  "answer": "약 끊고 항생제(무과립구증)",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "항갑상선제(MMI, PTU) 복용 중 발열과 인후통, 편도 부종이 생기면 무과립구증을 먼저 의심해야 한다. 무과립구증은 치명적일 수 있으므로 약제를 중단하고 즉시 CBC로 ANC를 확인하며, 감염이 동반되면 항생제 치료를 고려한다. 발진이나 가려움은 항히스타민제로 관리할 수 있지만, 발열·인후통은 단순 부작용으로 넘기지 않는다. 항갑상선제 치료 중 감염 증상 발생 시 신속한 혈액검사와 중단 여부 결정이 원칙이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

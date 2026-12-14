@@ -5,8 +5,8 @@
  "options": [],
  "answer": "benzyl peroxide",
  "answer_source": "원문",
- "explanation": "보기에 기출인 erythromycin clindamycin 없었음",
- "explanation_source": "원문",
+ "explanation": "여드름은 면포, 구진, 결절 등이 생기는 모낭피지선 질환으로 염증과 피지 분비, 세균 집락이 관여한다. 임신을 준비 중인 경우 국소 benzoyl peroxide나 azelaic acid처럼 비교적 안전하게 고려되는 약제를 우선 생각한다. 경구 tetracycline계, isotretinoin, 국소 retinoid는 임신과 관련해 주의가 필요하다. 염증 정도와 병변 범위를 평가해 국소 치료와 안전한 전신 치료를 단계적으로 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "answer_uncertain",

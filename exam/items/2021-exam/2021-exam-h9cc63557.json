@@ -8,8 +8,8 @@
  ],
  "answer": "CCB",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "레이노 현상은 추위나 스트레스에 의해 손끝이 하얗게 변하는 혈관경련성 증상으로, 원발성과 결합조직병에 동반된 이차성을 감별해야 한다. 이차성을 시사하는 경우 손톱주름 모세혈관 검사, 자가항체 검사, 전신 경화증 등 동반 질환 평가가 필요하다. 치료는 보온과 자극 회피가 기본이며, 발작이 빈번하거나 심하면 칼슘통로차단제를 사용할 수 있다. 경증이고 드물면 경과관찰도 가능하므로 빈도와 중증도, 이차성 여부로 치료를 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

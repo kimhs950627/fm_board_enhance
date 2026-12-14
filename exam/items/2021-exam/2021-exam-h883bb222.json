@@ -8,8 +8,8 @@
  ],
  "answer": "pramipexole",
  "answer_source": "원문추정",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "하지불안증후군은 다리를 움직이고 싶은 충동이 쉬거나 저녁·밤에 악화되고 움직이면 완화되는 임상 진단이다. 철결핍 등 이차 원인을 확인하고, 도파민 작용제인 pramipexole이나 ropinirole, alpha-2-delta 리간드를 치료에 고려한다. clonazepam은 수면 유지에는 도움이 될 수 있으나 하지불안증후군의 일차 치료는 아니다. 약물 선택은 증상 빈도와 중증도, 동반 수면장애를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

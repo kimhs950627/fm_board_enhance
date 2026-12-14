@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "이차성 고혈압이 의심되면 임상 단서에 따라 선별검사를 선택한다. 원발성 알도스테론증은 저칼륨혈증과 고혈압이 동반될 수 있고, 선별검사로 aldosterone-renin ratio를 보며 확진검사에 생리식염수 부하 검사 등이 포함된다. 갈색세포종은 두통, 발한, 빈맥, 기립성 저혈압을 시사하며 24시간 소변 메타네프린 및 노르메타네프린 검사로 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

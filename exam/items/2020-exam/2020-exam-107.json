@@ -5,8 +5,8 @@
  "options": [],
  "answer": "metronidazole",
  "answer_source": "원문",
- "explanation": "보기 중에 minocycline은 없고 metronidazole이 있습니다 metronidazole이 답입니다",
- "explanation_source": "원문",
+ "explanation": "뜨거운 음식, 매운 음식, 온도 변화, 스트레스로 얼굴 홍조와 혈관확장이 악화되는 양상은 주사(rosacea)에서 흔하다. 구진과 농포가 동반되면 여드름과 감별하며, 악화 요인을 피하는 것이 기본이다. 국소 metronidazole, azelaic acid가 사용되고 심한 경우 경구 doxycycline, minocycline, erythromycin을 고려한다. 심한 혈관확장형은 레이저 치료를 고려할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "no_options",

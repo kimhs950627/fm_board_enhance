@@ -5,8 +5,8 @@
  "options": [],
  "answer": "3",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "가족 기능 평가는 구조(가계도), 기능(APGAR, FACE), 역동(관계·역할)을 함께 파악하는 과정이다. 스트레스에 대한 가족 반응은 밀착, 속죄양, 병자 역할 등으로 나타날 수 있어 면담에서 관계와 역할을 확인한다. 개입은 교육·정보 제공, 가족회의를 통한 문제 해결, 적절한 정서적 지원을 포함한다. 지원이 지나치면 오히려 방해될 수 있어 수준을 조절한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

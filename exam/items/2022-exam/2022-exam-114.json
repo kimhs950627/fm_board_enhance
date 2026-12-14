@@ -5,8 +5,8 @@
  "options": [],
  "answer": "재팽창성 폐부종",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "흉수 배액 후 수 시간 내 다시 차는 상황에서는 재팽창성 폐부종을 감별해야 한다. 이는 허탈되었던 폐가 빠르게 또는 과도하게 재팽창할 때 발생하는 비심인성 폐부종으로, 기침과 호흡곤란, 저산소증이 나타날 수 있다. 예방을 위해 배액 속도와 양을 제한하고 배액 중 증상을 관찰한다. 발생하면 산소 공급과 보조환기를 포함한 지지적 치료를 시행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

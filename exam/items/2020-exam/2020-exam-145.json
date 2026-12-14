@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "하지불안증후군은 주로 밤에 다리 불편감과 움직이고 싶은 충동이 나타나고 움직이면 완화되는 것이 특징이다. 참고자료에서 pramipexole과 ropinirole은 1차 약물로 제시되며, 말초신경병증 동반 시 gabapentin·pregabalin, 수면장애 시 clonazepam 등을 고려한다. 비약물치료로 카페인·알코올·니코틴 제한과 적당한 운동이 중요하고, ferritin ≤50이면 철분보충을 고려한다. 항히스타민제·SSRI·SNRI·항정신병제 등 악화 요인은 중단 또는 교체를 검토한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

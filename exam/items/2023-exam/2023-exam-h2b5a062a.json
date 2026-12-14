@@ -8,8 +8,8 @@
  ],
  "answer": "몸백선증",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "몸백선은 피부사상균 감염으로 경계가 뚜렷한 원형 홍반성 병변과 인설, 중심부의 상대적 회복이 나타날 수 있으며 KOH 검사에서 분지균사를 확인해 진단한다. 다형홍반은 표적병변과 점막 침범이 특징이고 감염이나 약물이 유발 요인이 될 수 있어 병력과 병변 형태로 감별한다. 몸백선은 국소 또는 전신 항진균제로 치료하고, 다형홍반은 원인 제거와 대증 치료가 중심이다. 입원 중 발생한 가려운 테두리 홍반과 중심 백색 병변은 진균 감염 가능성을 먼저 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

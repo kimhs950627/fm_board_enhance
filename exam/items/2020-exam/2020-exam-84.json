@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "PCOS에서 임신을 원하는 난임 환자는 배란유도가 중심이다. Letrozole 또는 clomiphene citrate를 사용할 수 있으며, clomiphene은 항에스트로겐 작용으로 배란을 유도한다. 치료 전 임신을 방해하는 다른 원인과 남성 요인을 평가하고, 배란 반응과 다태임신·난소과자극 위험을 관찰한다. 무월경 조절에는 복합 경구피임약이나 프로게스테론 주기요법을 쓰지만 임신 목표에서는 배란유도가 우선이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "위전절제술 후에는 내인자 분비가 줄어 비타민 B12 흡수가 저하되어 대적혈구성 빈혈이 생길 수 있다. 말초혈액에서 MCV 증가, 과분엽 호중구, LDH 및 간접 빌리루빈 상승이 동반될 수 있고 신경학적 증상은 B12 결핍을 시사한다. 혈청 B12가 경계값이거나 증상이 있으면 methylmalonate(MMA)가 결핍 확인에 민감도가 높다. 치료는 비타민 B12 근육주사로 교정하며 유지 요법을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

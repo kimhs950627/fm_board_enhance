@@ -5,8 +5,8 @@
  "options": [],
  "answer": "febuxostat",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "급성 발작이 아닌 통풍에서는 재발과 합병증 예방을 위해 요산저하 치료를 고려한다. 요산을 낮추는 약물로 allopurinol과 febuxostat이 사용되며, 신기능 저하와 관상동맥질환 과거력 같은 동반질환을 함께 평가해 약제를 선택한다. 급성 염증 조절에는 콜히친, NSAIDs, 스테로이드가 사용되지만 이 환자는 급성기가 아니므로 예방적 관점이 중심이다. 치료 중에는 요산 수치와 신기능, 약물 부작용을 추적한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

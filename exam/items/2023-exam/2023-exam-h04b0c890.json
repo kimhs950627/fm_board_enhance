@@ -5,8 +5,8 @@
  "options": [],
  "answer": "epo",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "만성신부전 투석 환자의 빈혈은 erythropoietin 감소와 만성질환빈혈, 철결핍이 복합되어 나타날 수 있다. 만성질환빈혈은 페리틴 정상 또는 증가, TIBC 정상, MCV 정상 또는 약간 감소를 보이고 철결핍빈혈은 페리틴과 혈청 철 감소, TIBC 증가를 보인다. 철 상태를 확인한 뒤 erythropoietin 자극제와 철 보충을 고려하며 원인 감별을 함께 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

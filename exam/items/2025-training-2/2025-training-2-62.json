@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "실신은 뇌혈류 감소로 인한 일시적 의식소실이며, 어지럽거나 아찔한 느낌만 있고 의식소실이 없으면 pre-syncope로 구분한다. 운동 중이나 직후의 실신, 서맥, 저혈압은 부정맥이나 구조적 심장질환 같은 심장성 원인을 먼저 의심해야 한다. 원인은 reflex, orthostatic, cardiogenic으로 나누어 감별하고 필요 시 tilt-table 검사를 고려한다. 발작과의 감별에서는 혀 깨물기와 postictal confusion의 지속 시간을 참고한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "ocr"

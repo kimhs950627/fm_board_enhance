@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "뇌졸중 의심 환자에서는 발병 후 경과가 항혈소판제 선택을 좌우한다. 참고자료에 따르면 4.5시간 이내에는 tPA를 우선하고, 4.5시간 이후에는 aspirin을 사용하며, aspirin은 300mg loading 후 다음날부터 100mg/day로 유지한다. NIHSS 3점 이하이면서 24시간 이내 내원한 경우 DAPT를 21일간 유지한 뒤 단일 항혈소판제로 전환하고, NIHSS 4점 이상이거나 24시간 이상 경과한 경우 aspirin loading 단독을 사용한다. 심인성 원인이 확인되면 항응고 치료를 고려하며, 급성기 혈압·혈당·statin 치료 목표도 함께 관리한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "ocr",

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "GERD 치료는 PPI와 위장관 운동촉진제 병용이 기본이며, LA-B 이상에서는 PCAB 또는 PPI를 사용하고 prokinetics를 추가할 수 있다. 장기간 산억제 시 철분, 비타민 B12, 마그네슘 결핍을 염두에 두어야 한다. 오래된 가슴쓰림이 완화되면서 연하곤란이 새로 생기면 협착과 식도암을 배제하기 위해 내시경과 조직검사를 시행한다. CCB, 항콜린제, 벤조디아제핀 등 식도괄약근을 방해하는 약물은 유발 요인으로 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

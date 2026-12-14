@@ -5,8 +5,8 @@
  "options": [],
  "answer": "BB",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "편두통 치료는 급성기 치료와 예방치료를 구분한다. 예방치료는 두통 빈도와 장애 정도가 큰 경우 고려하며, propranolol 같은 베타차단제, topiramate·valproate 같은 항경련제, CCB, amitriptyline 등이 사용된다. 최근에는 anti-CGRP 항체도 예방 옵션으로 언급된다. 급성기에는 triptan·NSAIDs 등을 쓰지만 관상동맥질환 등 금기와 약물과용두통을 함께 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

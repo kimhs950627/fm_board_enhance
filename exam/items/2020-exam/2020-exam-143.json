@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "제시된 참고자료에는 신경인지장애의 정의·진단기준·치료와 donepezil의 적응·용량·부작용에 관한 임상 내용이 포함되어 있지 않다. 따라서 치매에서 donepezil을 언제 시작하고 어떻게 조절하는지를 자료만으로 단정할 수 없다. 보기 복원이 없으므로 특정 선택지를 정답으로 지목하지 않고, 콜린에스테라제 억제제는 인지증상 완화 목적으로 고려되며 원인과 동반질환, 이상반응을 함께 평가한다는 원칙만 정리한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

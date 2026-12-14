@@ -5,8 +5,8 @@
  "options": [],
  "answer": "adhesive capsulitis",
  "answer_source": "복기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "유착성 관절낭염은 어깨 관절낭의 염증과 섬유화로 능동과 수동 운동범위가 모두 제한되는 질환이다. 특히 외회전 제한이 두드러지고 모든 방향의 운동범위 감소가 특징적이다. 흉곽출구증후군은 쇄골 주위에서 신경·혈관이 압박되어 팔과 손 저림, 혈관 증상이 나타나므로 감별한다. 어깨 통증과 전방향 운동 제한에서는 수동 운동 제한 여부와 외회전 감소를 확인하는 것이 핵심이다. 치료는 통증 조절과 단계적 운동범위 회복이 중심이나 구체적 용량은 제시된 자료에 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

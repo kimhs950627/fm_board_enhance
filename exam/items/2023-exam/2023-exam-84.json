@@ -5,8 +5,8 @@
  "options": [],
  "answer": "경구항생제 주기",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "임신 중 무증상 세균뇨는 증상이 없어도 치료 대상으로, 방치하면 신우신염과 조산 위험이 증가한다. 요배양에서 의미 있는 집락이 확인되면 감수성 결과에 맞춘 경구 항생제를 사용하고, 치료 후 재배양으로 균 소실을 확인한다. 임신에서는 안전성이 확인된 항생제를 선택하고 재발성 세균뇨는 억제요법을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

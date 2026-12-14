@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "금연을 결심한 환자에서는 금연 날짜 설정, 주변 담배와 흡연 유발 요인 정리, 가족·동료의 지지체계 활용, 금연 상담과 약물치료 옵션 논의를 바로 준비할 수 있다. 니코틴 대체요법이나 bupropion, varenicline은 금단증상 완화에 고려하되 금기와 환자 선호를 확인한다. 5A(Ask, Advise, Assess, Assist, Arrange) 틀에 따라 준비도를 평가하고 실행계획을 세우며 재방문 계획을 정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

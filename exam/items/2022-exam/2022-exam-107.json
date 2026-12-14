@@ -5,8 +5,8 @@
  "options": [],
  "answer": "자궁외 임신",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "가임기 여성의 하복부 통증과 질출혈은 자궁외임신을 먼저 배제해야 하는 응급 감별이다. 임신반응검사와 경질초음파, 혈청 베타-hCG 추적을 통해 자궁내 임신 여부와 혈복강을 평가한다. 혈역학 불안정, 복강내 출혈, 난관파열이 의심되면 즉시 수술적 치료를 고려한다. 안정적이고 조기 진단된 경우에는 약물 치료나 보존적 치료를 선택할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

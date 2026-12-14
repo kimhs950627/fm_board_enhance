@@ -8,8 +8,8 @@
  ],
  "answer": "repaglinide",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "당뇨병 약제 선택은 신기능, 저혈당 위험, 체중과 심부전 동반 여부를 함께 고려한다. eGFR 40대에서는 metformin 등 신기능 금기 기준을 확인하고, TZD는 부종·심부전·체중 증가 위험을, repaglinide는 식후 혈당 조절과 저혈당 위험을 고려한다. 약제별 신기능 허용 범위와 환자 동반질환을 확인해 개별화한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

@@ -8,8 +8,8 @@
  ],
  "answer": "cilostazole",
  "answer_source": "작성자 추정",
- "explanation": "이거 답맞는지요... 보기에 clopidogrel은 없었음",
- "explanation_source": "작성자 메모",
+ "explanation": "말초동맥질환에서는 항혈소판제를 통한 심혈관 사건 예방과 간헐적 파행 증상 완화를 구분해 접근한다. 아스피린 복용 중이더라도 파행 증상 개선 목적에는 혈관확장 작용을 가진 cilostazol을 고려할 수 있다. ABI 저하와 증상 유무를 함께 평가하고, 안정 시 통증이나 조직 손실 등 중증 허혈이면 혈관 재개통 평가로 의뢰한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

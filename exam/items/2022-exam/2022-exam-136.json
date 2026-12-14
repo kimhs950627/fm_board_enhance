@@ -5,8 +5,8 @@
  "options": [],
  "answer": "고섬유식이",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "대장 게실은 장벽이 약한 부위가 돌출된 상태로 대부분 무증상이며, 상행결장에도 생길 수 있다. 게실염이 의심되면 발열·복통·CRP 상승을 확인하고 CT로 평가하며 대장내시경은 급성 염증 시 피한다. 우하복부 통증에서는 충수염과 감별이 중요하고 초음파에서 게실과 주변 지방 염증을 확인한다. 치료는 경증 외래 항생제, 중증·천공 시 입원 항생제와 외과적 평가를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

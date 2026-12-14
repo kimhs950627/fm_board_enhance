@@ -5,8 +5,8 @@
  "options": [],
  "answer": "자궁수축억제제",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "34주 미만 조기진통에서 자궁수축억제제는 태아 폐성숙을 위한 스테로이드 투여나 적절한 분만 장소로의 전원 시간을 확보하기 위해 단기간 사용하는 것이 원칙이다. 유산력과 태반 뒤 혈종은 고위험 임신 요인으로, 감염이나 태반조기박리 등 자궁수축억제가 부적절한 원인을 먼저 감별해야 한다. 자궁경부 개대와 규칙적 진통이 있으면 조기진통 평가와 함께 태아 상태 및 모체 안정성을 지속적으로 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -8,8 +8,8 @@
  ],
  "answer": "doxycyclin",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "임균요도염 치료 후 다시 요도분비물이 생기면 비임균성 요도염, 특히 클라미디아나 마이코플라즈마 감염을 고려한다. 요도염은 분비물이 농성인지 점액성인지로 임균성과 비임균성을 감별하고, NAAT로 클라미디아와 마이코플라즈마를 확인한다. 비임균성 요도염의 치료는 doxycycline 또는 azithromycin을 사용하며, 임균성은 ceftriaxone과 azithromycin 병용이 원칙이다. 파트너 치료도 반드시 함께 시행해야 재감염을 줄일 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

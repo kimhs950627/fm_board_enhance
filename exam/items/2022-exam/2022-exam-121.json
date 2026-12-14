@@ -5,8 +5,8 @@
  "options": [],
  "answer": "수막알균",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "사우디아라비아의 하지·움라 순례 지역은 수막알균 감염 위험이 높아 입국 전 수막알균 백신 접종이 요구된다. 여행 전 예방접종력과 접종 시기를 확인하고, 필요 시 사가백신 또는 접합백신을 고려한다. 순례 기간에는 호흡기 감염 예방을 위해 마스크와 손위생을 권고한다. 발열이나 수막염 증상이 있으면 즉시 의료기관을 찾도록 안내한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

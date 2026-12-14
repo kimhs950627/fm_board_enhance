@@ -5,8 +5,8 @@
  "options": [],
  "answer": "유양돌기절제술",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "진주종성중이염은 중이의 비정상 상피세포 증식과 뼈 파괴를 특징으로 하며 만성 이루, 전음성 난청, 이통, 어지럼을 보일 수 있다. 병변이 안면신경을 침범하면 안면신경마비가 발생할 수 있어 조기 평가가 중요하다. 치료 원칙은 진주종을 수술적으로 제거하는 것이며, 유양돌기절제술과 안면신경 감압을 상황에 따라 고려한다. 재발과 합병증 방지를 위해 영상과 청력 평가를 함께 시행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

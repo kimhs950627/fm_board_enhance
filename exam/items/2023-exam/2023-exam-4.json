@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "기미는 자외선, 호르몬, 유전 요인이 관여하는 색소침착 질환으로 대칭성 갈색 반점이 뺨·이마·코 주변에 나타나고 여름에 악화될 수 있다. 치료의 기본은 자외선 차단이며 국소 미백제로 하이드로퀴논, 트레티노인을 사용할 수 있다. 자극적 치료나 부적절한 레이저는 염증 후 색소침착을 악화시킬 수 있어 병변과 피부 상태를 고려해 단계적으로 접근한다. 재발이 흔하므로 차단과 유지 관리가 중요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

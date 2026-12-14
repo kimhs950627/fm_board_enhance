@@ -5,8 +5,8 @@
  "options": [],
  "answer": "티아민",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "만성 음주 환자에서 의식 변화, 안구운동 이상, 실조 등이 나타나면 Wernicke 뇌병증을 고려해야 한다. 티아민 결핍은 포도당 투여 전후로 보충이 필요하며, 예방과 치료 모두에서 티아민 보충이 핵심이다. 알코올 금단과 섬망을 감별하면서 전해질, 혈당, 감염 등 유발 요인을 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

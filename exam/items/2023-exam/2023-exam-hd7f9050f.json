@@ -5,8 +5,8 @@
  "options": [],
  "answer": "수술",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "손목의 결절은 대개 관절이나 건초에서 발생하는 양성 낭종으로, 크기와 증상, 신경 압박 여부를 확인한다. 진단은 임상 진찰로 가능하지만 초음파로 내용과 주변 구조를 평가할 수 있다. 경미한 불편감만 있으면 관찰하거나 흡인을 고려하고, 증상이 지속되거나 재발하면 수술적 절제를 상담한다. 악성 종양과 감별이 필요한 경우 영상검사와 조직 평가를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

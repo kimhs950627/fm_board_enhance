@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "몬테지아 골절은 척골 근위부 골절과 요골두 탈구가 동반되는 손상이다. 요골 신경 또는 후골간 신경 손상이 동반될 수 있어 손목과 손가락 신전력, 감각을 확인해야 한다. 전형적으로 손목하수나 수지 신전 약화가 나타날 수 있다. 치료는 골절 정복과 요골두 탈구 교정이 중심이며 신경 손상 여부를 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "젊은 운동선수의 견관절 전방탈구는 외전·외회전 자세에서 발생하는 경우가 많고, 정복 후에도 재탈구 위험이 높다. 정복 전후로 액와신경 등 신경혈관 상태를 확인하고, 정복 후에는 연령과 활동 수준에 맞춘 고정과 재활을 시행한다. 재발성 탈구나 구조적 병변이 의심되면 영상검사와 정형외과 평가를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

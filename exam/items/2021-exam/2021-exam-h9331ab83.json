@@ -8,8 +8,8 @@
  ],
  "answer": "doxycyclin",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "요도분비물이 있으면 분비물이 농성인지 점액성인지로 임균성과 비임균성 요도염을 감별한다. 임균성은 그람염색에서 GNDC를 확인하고, NAAT로 클라미디아·마이코플라즈마를 확인한다. 치료는 임균성에서 ceftriaxone과 azithromycin을 병합하고, 비임균성에서는 azithromycin 또는 doxycycline을 사용하며 파트너 치료가 필요하다. 임균 치료 후 재발성 요도분비물에서는 비임균성 감염, 재감염, 치료 실패를 고려해 검사와 파트너 관리를 재평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "incomplete_options",

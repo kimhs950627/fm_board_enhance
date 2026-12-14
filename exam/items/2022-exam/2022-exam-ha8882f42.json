@@ -5,8 +5,8 @@
  "options": [],
  "answer": "PSGN",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "감기 후 혈뇨와 C3 감소는 사구체신염, 특히 감염 후 사구체신염을 시사하는 조합이다. 혈뇨 감별에서는 요잠혈 양성이나 현미경적 RBC가 없을 때 횡문근융해증과 용혈질환을 먼저 확인한다. 보체 저하가 있으면 요검사, 단백뇨, 신기능, 혈압과 부종을 함께 평가하고 필요 시 ASO 등 연쇄구균 감염 근거를 확인한다. 치료는 대부분 보존적이며 신기능과 합병증을 추적한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "fragment",

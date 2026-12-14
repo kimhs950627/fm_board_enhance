@@ -5,8 +5,8 @@
  "options": [],
  "answer": "견갑 전방탈구",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "견갑부 통증에서 내전·내회전 시 통증은 관절와상완 관절의 불안정이나 탈구, 유착성 관절낭염, 흉곽출구증후군을 감별한다. 유착성 관절낭염은 능동·수동 운동 모두 제한되고 특히 외회전 감소가 두드러진다. 흉곽출구증후군은 쇄골 주위 신경·혈관 압박으로 팔·손 저림과 혈관 증상을 보인다. 외상 후 탈구가 의심되면 신경혈관 상태를 확인하고 정복 후 재평가를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

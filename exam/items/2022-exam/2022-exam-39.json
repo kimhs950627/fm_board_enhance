@@ -5,8 +5,8 @@
  "options": [],
  "answer": "실로스타졸",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "ABI 저하는 말초동맥질환을 시사하며 간헐적 파행 등 증상 유무와 ABI 값을 함께 평가한다. 증상이 있으면 항혈소판제를 필수로 사용하고 파행 증상 완화와 보행거리 증가를 위해 cilostazol을 고려할 수 있다. 안정시 통증, 조직손실, 급성 사지허혈 등 중증 소견이면 혈관 재개통이나 우회술 의뢰가 필요하다. 젊은 흡연자의 다리 통증에서는 버거병을 감별하고 금연이 치료의 핵심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

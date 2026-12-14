@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "과민대장증후군에서 삼환계 항우울제는 설사 우세형에서 로페라마이드 등 1차 치료 후 고려하는 2차 선택지이며, 통증 우세형이나 혼합형의 복통 조절에도 사용할 수 있다. 이미프라민은 TCA 계열로 장관 운동과 통증 인지에 작용하나 변비·졸림·구갈 등 부작용을 고려해 주소증상에 맞춰 선택한다. 치료 전 설사·변비·복통·팽만 중 주소증을 파악하고 low FODMAP 식이와 차전자피 등 비약물 요법을 함께 고려한다. Red flag가 있으면 대장암·IBD 등 감별을 위해 추가검사를 시행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

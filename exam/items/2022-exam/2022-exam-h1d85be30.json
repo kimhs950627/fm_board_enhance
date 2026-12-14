@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "대량 흉수 천자 후 호흡곤란이 오히려 심해지면 재팽창성 폐부종을 감별해야 한다. 만성적으로 허탈된 폐를 빠르게 또는 많은 양 배액할 때 발생 위험이 커지고 기침, 흉부불편감, 저산소증이 동반될 수 있다. 늑막유착은 흉막액 배액이 제한되거나 국소화된 흉수와 관련되며 배액 후 폐 재팽창이 불완전한 양상으로 접근한다. 흉수는 Light’s criteria로 여출액과 삼출액을 감별하고 배액 속도와 양을 조절한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

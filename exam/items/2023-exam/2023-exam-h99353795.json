@@ -5,8 +5,8 @@
  "options": [],
  "answer": "독시사이클린",
  "answer_source": "복기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "임균성 요도염은 ceftriaxone과 azithromycin 병합으로 치료하고 파트너 치료가 필요하다. 치료 후에도 증상이 지속되면 클라미디아 등 비임균성 동시감염, 재감염, 약제 내성 등을 감별한다. 비임균성 요도염에는 azithromycin 또는 doxycycline을 사용할 수 있다. 증상 지속 시 재검과 파트너 평가를 함께 시행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

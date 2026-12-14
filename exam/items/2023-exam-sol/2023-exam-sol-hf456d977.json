@@ -5,8 +5,8 @@
  "options": [],
  "answer": "림프부종",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "자궁경부암 방사선 치료 후 한쪽 다리의 단단하고 비함요성 부종은 림프부종을 우선 고려한다. 감별로 DVT, 감염성 봉와직염, 종양 재발에 의한 정맥·림프 폐쇄를 확인해야 한다. 림프부종은 압박치료, 운동, 피부관리, 체중관리 등 복합적 보존 치료가 기본이다. 급성 통증·발적·열감이 있으면 감염이나 혈전 평가를 서두른다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

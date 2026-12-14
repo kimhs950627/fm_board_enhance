@@ -5,8 +5,8 @@
  "options": [],
  "answer": "복부전산화단층촬영",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "게실염이 의심되는 좌측 복통, 발열, 변비, 압통·반발통에서는 복부 CT가 진단에 유용하다. 급성 게실염에서 대장내시경은 천공 위험 때문에 금기이며, 염증이 가라앉은 뒤 적절한 시기에 고려한다. 합병증이 없으면 경구 항생제와 식이 조절을 고려하고, 천공·복막염·전신증상이 심하면 입원해 정맥 항생제와 외과적 평가를 한다. 충수염과의 감별도 영상 소견으로 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "no_options",

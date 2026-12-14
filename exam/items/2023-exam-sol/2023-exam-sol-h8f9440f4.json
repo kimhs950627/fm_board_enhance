@@ -5,8 +5,8 @@
  "options": [],
  "answer": "5",
  "answer_source": "전공의 카페",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "임신성당뇨는 대개 24~28주에 선별검사를 시행한다. 50g 경구포도당부하검사로 선별하고 기준을 넘으면 100g 경구포도당부하검사로 확진한다. 진단기준은 공복 95, 1시간 180, 2시간 155, 3시간 140 mg/dL로 기억한다. 가족력 같은 위험인자가 있어도 검사 시기와 해석 원칙은 동일하게 적용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

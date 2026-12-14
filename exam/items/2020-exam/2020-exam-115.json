@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "임신 중 비염이나 알레르기 비염 치료는 태아와 산모 안전을 고려해 약제를 선택한다. 참고자료에서는 chlorpheniramine, cetirizine, loratadine을 임신 중 사용할 수 있는 항히스타민제로 제시한다. 천식이 동반되면 흡입 스테로이드인 budesonide, beclomethasone이 1차 치료로 정리된다. 비약물 요법과 회피 요법을 병행하며 증상 조절이 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

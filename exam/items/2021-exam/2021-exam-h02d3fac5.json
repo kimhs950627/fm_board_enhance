@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Clonazepam",
  "answer_source": "원문표시",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "구강작열감증후군은 뚜렷한 점막 병변 없이 만성적인 구강 내 작열감을 호소하는 질환으로, 국소·전신 원인을 먼저 감별한다. 구강건조, 칸디다증, 철·비타민B12·아연 결핍, 당뇨, 약물, GERD 등을 평가하고 원인이 있으면 교정한다. 증상 조절에는 clonazepam을 국소 또는 전신으로 고려할 수 있고, 삼환계 항우울제나 gabapentinoid, 인지행동치료도 선택지가 된다. 치료는 원인 교정과 증상 완화를 함께 접근한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

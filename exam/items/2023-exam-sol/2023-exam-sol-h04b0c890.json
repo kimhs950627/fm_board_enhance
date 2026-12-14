@@ -5,8 +5,8 @@
  "options": [],
  "answer": "epo",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "만성신부전으로 투석 중인 환자의 빈혈은 주로 erythropoietin 생성 감소에 의한 정상적혈구성 정상색소성 빈혈이다. 치료 전 철결핍 여부를 확인하고 철분 상태를 교정한 뒤 erythropoiesis-stimulating agent(ESA)를 고려한다. ESA 사용 시 혈색소 목표와 혈전·고혈압 등 위험을 평가하며 과도한 상승을 피한다. 만성질환빈혈에서는 페리틴이 정상 또는 증가하고 TIBC는 정상인 점이 철결핍과 다르다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

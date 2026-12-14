@@ -5,8 +5,8 @@
  "options": [],
  "answer": "결핵균 핵산증폭검사 PCR",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "결핵 도말 양성은 항산균이 많음을 의미하지만 결핵균과 비결핵 항산균을 구별하지 못한다. 도말·배양은 시간이 걸리므로 핵산증폭검사로 결핵균 여부를 빠르게 확인하고 약제감수성 검사를 함께 고려한다. 폐결핵 의심 시 흉부 X선, 객담 도말·배양, 핵산증폭검사 순으로 접근한다. 임산부는 피리독신 병행과 간기능 모니터링을 기억한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

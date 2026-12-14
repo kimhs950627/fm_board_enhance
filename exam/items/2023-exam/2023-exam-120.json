@@ -5,8 +5,8 @@
  "options": [],
  "answer": "버거씨병",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "젊은 흡연자에서 사지 말단의 허혈 증상, 파행, 표재성 혈전정맥염, 레이노 현상이 나타나면 버거병을 감별한다. 버거병은 중소형 혈관을 침범하는 비동맥경화성 염증성 질환으로 흡연과 밀접하다. 치료의 핵심은 금연이며, 통증 조절과 혈관 재개통 필요성도 평가한다. 동맥경화성 말초동맥질환과 달리 고령·당뇨 등 위험인자 중심과 구분한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

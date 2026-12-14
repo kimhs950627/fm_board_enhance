@@ -5,8 +5,8 @@
  "options": [],
  "answer": "ANA",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "SLE가 의심될 때 선별검사로 항핵항체(ANA)를 먼저 확인한다. ANA는 민감도가 높아 음성이면 SLE 가능성이 낮지만 특이성이 낮아 양성만으로 진단하지 않는다. anti-dsDNA, anti-Sm, 보체(C3/C4) 등을 함께 평가해 진단과 활성도를 판단한다. 치료는 경증과 중증, 장기 침범에 따라 하이드록시클로로퀸이나 스테로이드·면역억제제를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

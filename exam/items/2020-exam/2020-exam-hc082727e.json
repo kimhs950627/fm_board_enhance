@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "갑작스러운 국소 신경학적 결손이 있으면 먼저 뇌졸중을 의심하고 발병 시각을 확인한다. 뇌경색과 출혈은 CT로 감별하되 초기 허혈성 병변은 CT에서 잘 보이지 않을 수 있어 확산강조 MRI가 도움이 된다. 치료는 발병 후 경과에 따라 정해지며 4.5시간 이내에는 tPA, 이후에는 항혈소판제를 고려한다. 혈압·혈당 관리와 심방세동 등 심인성 원인 확인도 치료 결정에 중요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

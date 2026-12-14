@@ -5,8 +5,8 @@
  "options": [],
  "answer": "2",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "중심성 비만, moon face, 자색선조, 쉽게 드는 멍, 월경 이상이 있으면 쿠싱증후군을 의심한다. 선별검사로 24시간 소변 유리 코르티솔 증가, 야간 1mg 덱사메타손 억제검사에서 억제되지 않음, midnight plasma 또는 salivary cortisol을 확인할 수 있다. 확진은 low-dose dexamethasone suppression test로 평가한다. 원인에 따라 수술이나 약물 치료를 선택하며, 쿠싱병은 수술 전 스테로이드를 점진적으로 감량한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

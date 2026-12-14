@@ -5,8 +5,8 @@
  "options": [],
  "answer": "콕사키",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "급성 바이러스성 심낭염은 Coxsackievirus B와 enterovirus 등이 흔한 원인이며, 흉통은 흡기와 기침에 악화되고 앉거나 앞으로 기울면 완화되는 양상을 보인다. 심전도에서는 초기 ST 상승과 PR 하강이 관찰될 수 있고, 심낭삼출이 많으면 심장압전을 감별해야 한다. 치료는 원인 평가와 함께 NSAIDs를 사용하고 colchicine을 병용할 수 있다. 심근경색 후 흉통이 재발하면 Dressler 증후군도 고려하며, 이때 심근효소는 정상일 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

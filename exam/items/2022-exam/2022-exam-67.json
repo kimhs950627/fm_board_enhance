@@ -5,8 +5,8 @@
  "options": [],
  "answer": "lorazepam",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "알코올 금단은 음주 중단 후 교감신경 항진, 불안, 진전, 발한, 경련, 섬망 등으로 나타난다. 금단 섬망은 생명을 위협할 수 있어 조기 평가와 벤조디아제핀 계열을 중심으로 한 치료가 원칙이다. 티아민 보충과 전해질 교정, 수분 상태 평가를 병행하고, 섬망에서는 로라제팜 등이 사용될 수 있으나 환자 상태에 따라 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

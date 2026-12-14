@@ -5,8 +5,8 @@
  "options": [],
  "answer": "흡인치료",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "기흉 크기가 작고 무증상이면 우선 관찰하거나 단순 흡인을 고려할 수 있다. 참고자료는 50% 미만에서 바늘 흉강천자를, 50% 이상에서 흉관삽입술을 제시한다. 증상이 있거나 호흡곤란이 심하면 흉관 배액 등 적극적 치료가 필요하다. 재발성 기흉은 VATS를 고려하고, 기흉 확인에는 최대 호기 chest PA가 도움이 된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

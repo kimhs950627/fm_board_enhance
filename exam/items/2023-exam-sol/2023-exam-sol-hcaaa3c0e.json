@@ -5,8 +5,8 @@
  "options": [],
  "answer": "NS",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "당뇨병성 케톤산증은 인슐린 부족과 탈수, 감염 등에 의해 발생하며 초기에는 수액 소생이 우선이다. 생리식염수 등 등장성 수액으로 순환과 탈수를 교정하고 전해질, 특히 칼륨을 확인한다. 인슐린은 수액과 칼륨 상태를 고려해 투여하고 산증과 케톤을 추적한다. 유발 요인인 감염, 스트레스, 스테로이드, 탈수를 함께 치료한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

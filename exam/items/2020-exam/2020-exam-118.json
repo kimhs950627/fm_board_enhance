@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "벤조디아제핀 중독에서는 기도, 호흡, 순환을 우선 평가하고 필요 시 보조적 처치를 한다. 원인 미상 약물 중독의 coma cocktail에는 thiamine, naloxone, flumazenil 등이 포함될 수 있으며 flumazenil은 벤조디아제핀 길항제이다. 다만 혼합 중독, 삼환계 항우울제 중독, 경련 병력 등에서는 flumazenil이 경련을 유발할 수 있어 주의한다. 벤조디아제핀 단독 중독이 의심될 때 제한적으로 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

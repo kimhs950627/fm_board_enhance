@@ -7,8 +7,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "구강 작열감 증후군은 구강 점막에 뚜렷한 병변이 없으면서 작열감이 지속되는 상태로, 국소·전신 원인과 구강 칸디다증 등을 먼저 배제한다. 치료는 원인 교정과 함께 clonazepam 같은 약물, 항우울제, 인지행동치료 등이 고려된다. clonazepam은 국소 또는 전신 적용이 논의되며 졸림·의존성 등 부작용을 고려한다. 당뇨 환자에서는 칸디다증 감별과 구강 위생 평가를 함께 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "incomplete_options",

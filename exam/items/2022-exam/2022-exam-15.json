@@ -5,8 +5,8 @@
  "options": [],
  "answer": "2",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "NNT는 한 명의 환자에서 치료 효과를 보기 위해 치료해야 하는 환자 수로, 시험군과 대조군의 부정적 사건 발생률 차이의 역수이다. 절대위험감소가 5%라면 NNT는 1/0.05로 계산한다. NNH는 한 예의 위해가 나타날 때까지 치료받은 환자 수로, 위해 발생률 차이의 역수로 구한다. 임상에서는 NNT와 NNH를 함께 비교해 치료 이득과 위해를 직관적으로 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

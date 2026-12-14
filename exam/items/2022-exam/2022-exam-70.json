@@ -5,8 +5,8 @@
  "options": [],
  "answer": "아침 첫 담배 언제 피냐",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "흡연 의존도는 하루 흡연량뿐 아니라 첫 담배까지의 시간, 금연 시도와 금단 증상, 강한 갈망 등을 함께 평가한다. 아침 첫 담배를 피우는 시점이 빠를수록 니코틴 의존도가 높은 것으로 해석한다. Fagerström 테스트 같은 도구를 활용해 의존도를 정량화하고 금연 상담과 약물 치료 필요성을 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "1",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "만성 알코올 섭취, 영양결핍, 체중감소 환자에서 수평안구운동 제한과 운동실조가 나타나면 베르니케 뇌병증을 의심한다. 원인 결핍은 thiamine(B1)이며 알코올성 베르니케 뇌병증의 전형적인 영양소이다. 조기 thiamine 보충이 중요하고, 알코올 환자에서는 포도당 투여 전후로 thiamine을 고려한다. Cobalamin(B12) 결핍은 악성빈혈, 위절제, metformin 등과 진동감각소실·기억저하로 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

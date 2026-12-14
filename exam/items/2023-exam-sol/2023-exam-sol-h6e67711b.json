@@ -5,8 +5,8 @@
  "options": [],
  "answer": "2",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "젊은 고혈압에서 발작성 두통, 빈맥, 발한, 운동 시 호흡곤란이 있으면 이차성 고혈압을 먼저 의심한다. 크롬친화세포종은 카테콜아민 과다로 두통, 발한, 빈맥, 기립성 저혈압을 보일 수 있다. 선별검사는 24시간 소변 메타네프린 및 노르메타네프린 또는 혈장 유리 메타네프린 측정이다. 확진과 위치 확인을 위해 영상검사를 시행하고, 진단 전에는 약물 유발 위험을 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

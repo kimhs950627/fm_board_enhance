@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "비장 절제 후에는 비장의 여과 기능과 피막형 세균에 대한 방어가 떨어져 폐렴구균, 수막알균, Hib 등에 의한 중증 감염 위험이 커진다. 따라서 수술 전후로 예방접종력을 확인하고 필요한 접종을 완료하며, 접종 시기와 추가 접종은 국가 지침과 개별 백신 일정을 따른다. 발열이나 감염 증상 발생 시 신속한 평가가 필요하고, 환자 교육도 함께 시행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

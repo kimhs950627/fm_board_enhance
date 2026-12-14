@@ -5,8 +5,8 @@
  "options": [],
  "answer": "praziquantel",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "민물고기 생식 후 발생하는 간흡충증은 담관염, 담석증, 담도암 위험과 관련된다. 민물고기 생식력이 핵심 위험인자이며 대변 충란 검출로 진단을 확인한다. 치료는 praziquantel을 사용하고, 담관 합병증 동반 여부를 평가한다. 폐흡충은 민물 게 생식과 관련되므로 섭취력을 구분해 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

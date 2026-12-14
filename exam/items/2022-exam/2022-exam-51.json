@@ -8,8 +8,8 @@
  ],
  "answer": "뇌동맥류 파열?",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "갑자기 발생한 심한 두통은 thunderclap headache로 보고 이차성 두통을 먼저 배제한다. 무거운 물건을 들다가 발생한 두통과 일시적 의식소실, 경부강직은 지주막하출혈을 시사할 수 있어 뇌동맥류 파열을 감별한다. SNOOPP red flag가 있으면 B-CT 등 영상검사를 적극 시행하고, 초기 CT가 음성이어도 임상 의심이 높으면 추가 검사를 고려한다. 고혈압성 뇌증은 심한 고혈압에 따른 뇌부종으로 두통과 의식저하가 서서히 진행하는 양상으로 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

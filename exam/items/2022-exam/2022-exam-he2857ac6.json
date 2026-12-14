@@ -5,8 +5,8 @@
  "options": [],
  "answer": "PSGN",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "혈뇨와 C3 감소, ASO 양성은 연쇄구균 감염 후 사구체신염을 시사하는 조합으로, 감염 후 잠복기와 보체 변화를 함께 해석한다. 혈뇨는 사구체성과 비사구체성으로 나누고, 현미경적 RBC가 없어도 요잠혈 양성이면 횡문근융해증이나 용혈질환을 감별한다. 고령, 흡연, 산업 노출 등 위험인자가 있는 육안적 혈뇨에서는 방광암을 의심해 방광경을 고려한다. C3 저하가 지속되면 다른 보체매개 사구체질환과의 감별이 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

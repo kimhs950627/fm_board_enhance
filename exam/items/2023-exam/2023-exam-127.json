@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Mirtazapine",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "Mirtazapine은 NaSSA 계열 항우울제로, 불면이나 체중감소가 두드러지는 우울증, 특히 노인 우울증에서 고려할 수 있다. 작용 기전상 진정과 식욕 증가를 기대할 수 있어 살이 빠진 우울증 환자의 약물 선택 시 고려된다. 주요 부작용은 졸림과 체중증가이며, 다른 항우울제와 마찬가지로 효과 판정까지 충분한 기간을 두고 추적한다. 우울증 치료에서는 증상 심각도와 자살 위험, 동반 불면·식욕 저하를 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "비장 적출자에서는 캡슐형 세균에 대한 방어가 약해져 폐렴구균, 수막구균, b형 헤모필루스 인플루엔자(Hib) 예방접종이 핵심이다. 인플루엔자 접종도 매년 검토하며, 접종력과 연령, 백신 종류에 따라 일정을 조정한다. 무비증은 중증 감염 위험이 높으므로 예방접종과 함께 발열 시 신속한 평가와 교육을 함께 제공한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

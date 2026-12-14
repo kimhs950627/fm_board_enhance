@@ -5,8 +5,8 @@
  "options": [],
  "answer": "장미색비강진",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "장미색비강진은 원발반(herald patch) 뒤 몸통에 타원형 비늘반이 크리스마스 트리 모양으로 퍼지는 임상상이 특징이다. HHV 연관이 알려져 있고 가려움은 경미하며 6~8주 내 자연 회복되는 경우가 많다. 이차 매독은 매독혈청검사, 백선은 KOH 검사, 건선은 점상출혈(Auspitz)로 감별한다. 치료는 보습제와 항히스타민제 등 대증요법이 중심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

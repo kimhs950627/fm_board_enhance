@@ -5,8 +5,8 @@
  "options": [],
  "answer": "prednisone",
  "answer_source": "필기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "이마 주름이 잡히지 않는 안면마비는 안면신경의 말초성 병변을 시사하며, 특발성이면 Bell’s palsy로 본다. 귀 주변 수포와 통증이 동반되면 Ramsay Hunt syndrome을 감별하고 항바이러스제와 스테로이드를 병용한다. Bell’s palsy의 치료 원칙은 조기 스테로이드(Prednisone)이며, HSV 의심 시 acyclovir 또는 valacyclovir를 추가할 수 있다. 눈꺼풀 감김 장애가 있으면 인공눈물과 안연고로 각막 보호를 병행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

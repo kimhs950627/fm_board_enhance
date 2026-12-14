@@ -5,8 +5,8 @@
  "options": [],
  "answer": "5",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "임신성당뇨 선별검사는 임신 24~28주에 시행한다. 50g 경구당부하검사로 선별하고, 기준을 넘으면 100g 경구당부하검사로 확진한다. 진단기준은 공복, 1시간, 2시간, 3시간 혈당을 함께 평가한다. 가족력이 있는 산모도 같은 시기에 선별검사를 고려하며, 조기 검사가 필요한 고위험군인지도 함께 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

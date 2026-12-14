@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "발목 염좌는 농구나 점프 후 발생할 수 있고 통증, 발적, 부종을 보이며 anterior drawer test 양성이면 전거비인대 손상을 의심한다. 급성 연부조직 손상 초기에는 RICE(Rest, Ice, Compression, Elevation)를 적용하고 압박붕대로 부종과 염증을 줄인다. 압박붕대는 초기 관리 원칙의 일부로 사용하며 신경혈관 상태를 관찰한다. 통증과 부종이 지속되면 골절이나 인대 손상 여부를 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

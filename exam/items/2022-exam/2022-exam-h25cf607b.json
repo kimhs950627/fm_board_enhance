@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "Methotrexate는 항엽산제로 folate 결핍을 유발해 대적혈구성 빈혈을 일으킬 수 있다. 말초혈액에서 MCV 증가, 과분엽 호중구, 망상적혈구 감소가 보이고 LDH와 간접 빌리루빈 상승이 동반될 수 있다. B12 결핍과 감별이 필요하며 신경학적 증상 유무와 혈청 B12, folate를 확인한다. folate 결핍이 확인되면 경구 folate 보충을 고려하고 MTX 사용 상황과 용량을 함께 검토한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

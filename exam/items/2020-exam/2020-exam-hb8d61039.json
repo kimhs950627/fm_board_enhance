@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "여러 연구를 결합할 때 각 연구의 요약된 결과만 이용하는 것이 아니라 개별 연구의 실제 데이터를 모아 분석하는 방법은 pooled analysis이다. 이는 연구 단위가 아니라 개별 대상자 수준 자료를 통합해 분석한다는 점이 메타분석과 구별되는 핵심이다. 근거중심의학에서는 연구 설계와 편향, 이질성을 함께 평가해야 한다. NNT와 NNH는 치료 이득과 위해를 직관적으로 비교하는 지표로 사용된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

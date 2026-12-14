@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "만성적으로 진행하는 운동성 호흡곤란, 마른 기침, 흡연력, 양측 폐 악설거품소리, 운동 시 저산소증은 간질성 폐질환을 시사한다. 환경성·직업성 폐질환은 직업력, 노출 물질, 기간, 보호구 사용, 증상과 노출의 시간적 관련성을 확인하는 것이 진단의 핵심이다. 흉부 고해상도 CT와 폐기능검사, 필요 시 기관지폐포세척이나 조직검사로 감별한다. 원인 노출 중단과 예방이 중요하며, 감염·심부전·COPD 등 감별도 병행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [
   "흉부 X선 사진"
  ],

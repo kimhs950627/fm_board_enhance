@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "(논의 내용은 본 게시물 참고)",
- "explanation_source": "전공의 카페",
+ "explanation": "COPD 치료의 기본은 금연과 기관지확장제이며 LAMA와 LABA를 사용한다. salbutamol은 속효성 베타2작용제, tiotropium은 지속성 무스카린 길항제로 증상과 악화 관리에 활용된다. 급성 악화에서는 기관지확장제 증량과 스테로이드, 필요 시 항생제를 사용한다. 고탄산혈증 호흡부전에서는 비침습적 기계환기를 우선 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

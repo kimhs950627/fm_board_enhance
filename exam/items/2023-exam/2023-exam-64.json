@@ -5,8 +5,8 @@
  "options": [],
  "answer": "수혈 중지",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "수혈 시작 후 10분 내 저혈압 등 부작용이 의심되면 즉시 수혈을 중단하고 정맥로를 유지하며 활력징후를 재평가한다. 원인 감별을 위해 수혈 전후 검체와 혈액백을 확인하고, 필요하면 수액·산소·승압제 등 보조요법을 시행한다. 발열성·알레르기·용혈성 반응 등 유형에 따라 처치가 달라지므로 초기에는 중단과 안정화가 우선이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

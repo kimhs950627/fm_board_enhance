@@ -5,8 +5,8 @@
  "options": [],
  "answer": "기관지 확장증",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "객혈과 흉부 CT에서 기관지가 동글게 넓어진 소견은 기관지확장증의 대표 영상 개념인 signet ring sign과 연결된다. 만성 기침·가래, 반복 폐렴, 백일해 병력은 위험인자로 평가한다. 치료는 객담 배출과 감염 예방, 급성 악화 시 항생제가 중심이며 녹농균 감염 여부를 고려한다. 폐농양은 혐기성균을 포함한 항생제와 필요 시 배액을 고려하는 별개 질환으로 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

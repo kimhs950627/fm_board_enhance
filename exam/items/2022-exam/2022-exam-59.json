@@ -5,8 +5,8 @@
  "options": [],
  "answer": "IgA nephropathy",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 복원이 충분하지 않아 선택지는 특정하지 않고 개념만 정리한다. 상기도 감염 뒤 혈뇨가 나타날 때 IgA nephropathy는 감기 후 짧은 잠복기(수일)와 육안적 혈뇨, 반복되는 유사 증상, 정상 C3/C4가 특징이다. 반면 사슬알균 감염 후 급성 사구체신염은 1~2주 전 감염력과 C3 감소, C4 정상~감소를 함께 본다. 따라서 감염 시점과 보체, 재발 여부를 감별의 핵심으로 두고 신기능과 소변검사를 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "R-type",

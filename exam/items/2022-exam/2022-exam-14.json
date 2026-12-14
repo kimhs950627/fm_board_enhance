@@ -5,8 +5,8 @@
  "options": [],
  "answer": "임신유지 & 산전검사",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "임신 초기 풍진은 미열, 홍반구진, 림프절비대를 보일 수 있고 접촉력이 중요하다. 풍진 IgG와 IgM을 확인해 면역 상태와 급성 감염을 평가하며, 1분기 감염은 선천성 풍진 증후군 위험이 높다. 임신 유지 여부와 산전검사는 임상상과 검사 결과를 종합해 상담한다. 선천성 풍진 증후군은 심장기형, 난청, 백내장, 소두증 등을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

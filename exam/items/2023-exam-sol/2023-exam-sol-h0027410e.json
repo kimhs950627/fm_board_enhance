@@ -7,8 +7,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "저는 온정적 간섭주의로 했어요~",
- "explanation_source": "원문 의견",
+ "explanation": "온정적 간섭주의는 환자의 자율성을 침해하면서도 환자에게 이롭다고 판단되는 방향으로 의사가 개입하는 윤리적 개념이다. 환자의 결정을 무시할 수 있는 예외는 결핵·에이즈 등 공중보건 위험이나 중대한 해를 막아야 하는 상황으로 제한된다. 자율성 존중 원칙과 이익·해악·정의의 원칙을 함께 형량해 판단한다. 개입 전에는 환자에게 설명하고 가능한 범위에서 동의를 구하는 절차가 중요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "answer_missing",

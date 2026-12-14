@@ -5,8 +5,8 @@
  "options": [],
  "answer": "anti RO/ssa",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "쇼그렌 증후군은 침샘과 눈물샘을 침범하는 자가면역 질환으로 구강건조증과 안구건조증이 핵심 증상이다. 안구건조는 Schirmer 검사로, 구강건조는 침샘 기능과 생검 등으로 평가하며 anti-Ro/SSA, anti-La/SSB 항체가 진단에 활용된다. 치료는 인공눈물과 구강 보습제 같은 대증요법이 중심이고 심한 경우 면역억제제를 고려한다. 림프종 위험 증가와 다발성 근육통 동반 가능성을 염두에 두고 추적 관찰한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

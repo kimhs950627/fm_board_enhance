@@ -5,8 +5,8 @@
  "options": [],
  "answer": "만성 허혈성 장질환",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "심혈관 기저질환이 많은 고령에서 갑작스러운 복통이 생기면 급성 장간막 허혈을 먼저 의심하고 CT angiography로 평가한다. 만성 장허혈은 식후 복통과 체중감소가 반복되고 혈관질환 기저질환이 있는 양상으로 감별한다. 급성 허혈은 통증에 비해 복부 진찰 소견이 경미할 수 있어 조기 영상검사가 중요하다. 치료는 급성·만성 여부와 혈전·색전에 따라 재개통이나 혈관우회를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

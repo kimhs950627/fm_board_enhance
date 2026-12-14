@@ -5,8 +5,8 @@
  "options": [],
  "answer": "급성췌장염",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "급성 췌장염은 명치 통증이 등으로 방사되고 음주력 등 위험인자를 확인하는 질환이다. 진단은 amylase/lipase 3배 이상 상승과 CT·초음파·MRI 소견을 함께 고려한다. 치료 원칙은 NPO, 수액, 진통제이며 원인(담석·알코올) 교정을 병행한다. 감염 의심 합병증이 있으면 carbapenem을 고려하고, BISAP 3점 이상은 중증으로 적극 모니터링한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "no_options",

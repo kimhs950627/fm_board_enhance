@@ -8,8 +8,8 @@
  ],
  "answer": "quetiapine",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "섬망은 급성으로 발생한 의식과 주의력 장애로, 우선 원인 감별과 비약물적 환경 중재가 치료의 중심이다. 초조나 정신병적 증상이 심해 환자나 주변을 위협할 때는 비정형 항정신병약을 단기간 사용할 수 있으며 quetiapine이 고려될 수 있다. 리튬은 섬망의 급성 치료제가 아니며 원인 교정과 안전 확보가 우선이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

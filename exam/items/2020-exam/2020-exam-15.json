@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "부종은 약물(CCB, NSAIDs, TZD, 스테로이드 등), 특발성 부종, 정맥부전, 림프부종 등 원인을 감별한다. 약물 유발 부종이 의심되면 복용력을 확인하고 의심 약물 중단 후 호전되는지 살핀다. 특발성 부종은 여성에서 아침 얼굴·저녁 다리로 체액 이동이 주기적으로 나타날 수 있다. 정맥부전은 장시간 서 있을 때 심해지고 정맥류가 동반될 수 있으며 도플러 초음파로 평가하고 이뇨제 반응은 없다. 림프부종은 암 치료 후 발생할 수 있어 Stemmer sign과 림프스캔을 고려하고 압박스타킹을 사용하며, 전신부종은 고리이뇨제를 먼저 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "ocr",

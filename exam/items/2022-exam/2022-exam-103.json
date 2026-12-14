@@ -5,8 +5,8 @@
  "options": [],
  "answer": "포괄성",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "가정의학에서 포괄성은 고혈압과 당뇨처럼 여러 문제를 분절하지 않고 함께 지속적으로 관리하는 원칙과 관련된다. 자문은 다른 의사에게 조언을 구하되 진료 책임은 유지하고, 의뢰는 문제 해결을 위해 진료 책임을 넘기는 것이다. 교차의뢰는 의뢰의와 상의 없이 다른 자문의에게 넘기는 것으로 진료의 연속성과 관계를 해칠 수 있어 자제한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

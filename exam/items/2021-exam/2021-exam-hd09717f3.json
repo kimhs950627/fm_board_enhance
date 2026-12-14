@@ -5,8 +5,8 @@
  "options": [],
  "answer": "aspirin",
  "answer_source": "필기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "ABI 0.6은 말초동맥질환을 시사하는 낮은 값이며, 간헐적 파행 등 증상이 있으면 PAD로 평가한다. PAD의 기본 치료는 항혈소판제로, aspirin 또는 clopidogrel 같은 단일 항혈소판제를 사용해 혈전 위험을 줄인다. 파행 증상 완화를 위해서는 cilostazol을 고려할 수 있으나, 항혈소판제와 역할이 다르다. 급성 사지허혈, 안정 시 통증, 약물치료에도 남는 심한 증상이 있으면 혈관재개통이나 우회술 의뢰를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

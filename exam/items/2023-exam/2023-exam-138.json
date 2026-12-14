@@ -5,8 +5,8 @@
  "options": [],
  "answer": "prokinetics",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "당뇨병성 위마비는 당뇨병 과거력이 있는 환자에서 소화불량, 오심, 조기포만감이 식사와 관련되어 나타나면 의심한다. 치료는 혈당 조절을 안정화하고 식사량과 식사 횟수를 조정하는 것이 기본이며, 증상이 지속되면 prokinetics를 고려한다. Prokinetics는 위 배출을 촉진하지만 부작용과 장기 사용 효과를 고려해 제한적으로 사용한다. 구역·구토가 심하면 탈수와 영양 상태를 평가하고 다른 소화기 질환을 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

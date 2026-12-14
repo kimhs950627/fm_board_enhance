@@ -5,8 +5,8 @@
  "options": [],
  "answer": "가와사키",
  "answer_source": "복기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "5일 이상 지속되는 발열에 양측 결막충혈, 구강점막 변화와 딸기혀, 손발의 부종이나 인설, 발진, 경부림프절 비대가 동반되면 소아의 혈관염성 질환을 의심한다. 이 질환은 관상동맥 합병증이 예후를 좌우하므로 임상 기준 충족 여부를 신속히 평가하고 조기 전문가 치료를 고려한다. 홍열, 홍역, 약물발진, 소아 특발성 관절염 등과 감별하며 진단은 임상 소견 중심으로 하고 심초음파로 관상동맥을 확인한다. 참고자료에 구체 진단기준과 용량은 없어 임의 수치를 제시하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

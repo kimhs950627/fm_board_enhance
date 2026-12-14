@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "본태떨림은 움직임이나 자세 유지 시 떨림이 나타나고 가족력, 음주 후 완화가 특징이다. 치료에는 베타차단제인 프로프라놀롤과 항경련제인 프리미돈이 사용된다. 천식이 있는 경우 프로프라놀롤은 기관지수축을 유발할 수 있어 주의하거나 피한다. 프리미돈은 진정과 어지럼이 있을 수 있어 증상과 동반질환을 고려해 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

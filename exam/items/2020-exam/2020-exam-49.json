@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "다형홍반은 감염이나 약물에 대한 반응성 홍반으로, 둥근 홍반성 구진이 표적모양으로 나타나고 소양증과 구강 소수포가 동반될 수 있다. 원인으로 단순포진바이러스와 약물, HLA 항원을 확인하며 HSV 관련이면 acyclovir 또는 valacyclovir로 치료한다. 결절홍반은 하지 전면의 압통성 결절이 대칭적으로 생기고 연쇄상구균, 결핵, 사르코이드증, IBD, 경구 피임약 등과 연관된다. 콜린성 두드러기는 심부체온 상승이 유발 요인이며 항히스타민제로 조절한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

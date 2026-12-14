@@ -5,8 +5,8 @@
  "options": [],
  "answer": "1",
  "answer_source": "원문추정",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "가족력은 질병 위험 평가와 선별검사 상담의 중요한 단서이나, 선별검사는 2차 예방으로 조기 발견과 조기 관리를 목표로 한다. 선별검사 효과를 해석할 때는 자원자 비뚤림, 시간단축 비뚤림, 기간 비뚤림을 고려해야 한다. 폐암 가족력이 있는 경우 개인 위험도와 연령·흡연력 등을 종합해 적절한 선별검사 여부를 상담한다. 불필요한 검사는 4차 예방 관점에서 피하고 필요한 의료에 집중한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

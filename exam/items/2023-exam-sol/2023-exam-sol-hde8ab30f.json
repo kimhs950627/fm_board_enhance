@@ -5,8 +5,8 @@
  "options": [],
  "answer": "IPF",
  "answer_source": "전공의 카페",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "흡연 중년 남성의 restrictive pattern은 폐용적 검사로 확인하고, 간질성 폐질환·흉벽·신경근 질환 등을 감별한다. 흡연 관련 간질성 폐질환에는 IPF 등이 포함되며 HRCT가 구조적 평가에 중요하다. 폐기능만으로 진단하지 않고 병력, 신체검진, 영상, 필요 시 폐생검을 종합한다. 급성 악화와 감염, 심부전 등 가역적 원인도 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

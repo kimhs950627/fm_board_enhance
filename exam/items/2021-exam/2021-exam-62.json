@@ -5,8 +5,8 @@
  "options": [],
  "answer": "3",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "대장 폴립의 추적 검사 간격은 폴립 수, 크기, 조직형에 따라 결정한다. 저등급 관상선종이라도 1cm 이상 폴립이 여러 개면 고위험 선종에 준해 평가할 수 있다. 아스피린·클로피도그렐 복용자는 출혈 위험과 혈전 위험을 함께 고려해 중단 여부를 결정한다. 급성 염증이나 합병증이 없으면 폴립절제 후 적절한 추적 대장내시경 계획을 세운다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "fragment",

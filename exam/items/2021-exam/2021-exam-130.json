@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Brain MRI (brain aneurysm check)",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "PCKD는 상염색체우성 다낭성 신장질환으로 신장 외 뇌동맥류 동반을 고려해야 한다. 뇌동맥류 선별은 Brain MRI로 확인할 수 있으며, 가족력 등 위험도에 따라 평가한다. 고혈압은 말기신장질환 진행을 촉진하므로 적극적으로 조절한다. 복통·혈뇨·신장 크기 증가 등 합병증 평가도 함께 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

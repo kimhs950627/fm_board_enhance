@@ -5,8 +5,8 @@
  "options": [],
  "answer": "목욕하기",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "ADL은 목욕하기, 옷 입기, 화장실 사용, 이동, 세수, 대소변 조절, 식사하기를 포함한다. 노화나 인지저하에서 가장 먼저 소실되는 기능은 목욕하기로 정리되며, 식사하기와 대소변 가리기는 비교적 나중까지 유지된다. IADL은 몸단장, 집안일, 식사 준비, 빨래, 외출, 교통수단, 물건 사기, 금전관리, 전화, 약 챙기기 등 복합 기능이다. 기능 소실 순서를 파악하면 노인의 기능 상태를 단계적으로 평가할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

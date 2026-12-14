@@ -8,8 +8,8 @@
  ],
  "answer": "로페라마이드",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "급성 물 같은 설사는 탈수 정도와 혈변·발열·중증도, 유행 여부를 먼저 평가한다. 수분·전해질 보충이 기본이며, 비침습성 수양성 설사에서는 로페라마이드 같은 지사제를 증상 완화 목적으로 고려할 수 있다. 혈변, 고열, 독성 징후, 면역저하, 지속되는 설사에서는 침습성 감염을 배제하기 위해 대변 배양을 고려하고 지사제는 피한다. 항생제는 중증 또는 고위험군에서 원인균에 따라 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

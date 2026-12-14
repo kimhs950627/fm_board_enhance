@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "Neer impingement는 견봉하 공간에서 회전근개가 압박되어 어깨 통증과 운동 제한이 생기는 질환이다. Neer test와 Hawkins test로 충돌을 평가하고, 통증 호, 야간통, 팔 거상 시 통증을 확인한다. 초기에는 휴식, NSAIDs, 물리치료, 견봉하 주사 등 보존적 치료를 시행한다. 보존적 치료에 반응하지 않으면 수술적 감압을 고려할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

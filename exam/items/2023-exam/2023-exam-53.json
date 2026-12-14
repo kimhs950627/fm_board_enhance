@@ -5,8 +5,8 @@
  "options": [],
  "answer": "외측대퇴표피신경포착",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "외측대퇴표피신경 포착은 이 신경이 서혜인대 부근에서 압박되어 허벅지 외측의 통증·저림·감각이상을 일으키는 질환이다. 운동신경이 아니므로 근력 약화는 뚜렷하지 않고 감각 증상이 중심이며, 요추 신경근병증이나 고관절 병변과 감별한다. 진단은 임상 양상이 중심이고 신경전도검사가 도움이 될 수 있다. 치료는 꽉 조이는 옷·벨트·비만 등 압박 요인 교정, 체중감량, 약물 치료 등 보존적 접근을 우선한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

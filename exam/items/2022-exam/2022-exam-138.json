@@ -5,8 +5,8 @@
  "options": [],
  "answer": "기관지 확장제 반응검사(천식 의심)",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "FEV1/FVC 감소는 폐쇄성 환기장애를 시사하며 COPD와 천식 감별이 필요하다. 기관지확장제 반응검사에서 FEV1이 유의하게 증가하면 가역적 기도폐쇄, 즉 천식 가능성을 시사한다. COPD는 흡연력, 만성 기침·가래·호흡곤란과 FEV1/FVC 70% 미만으로 진단하고 금연과 기관지확장제가 기본이다. 급성 악화 시 기관지확장제 증량, 스테로이드, 필요 시 항생제와 NIV를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "심잡음이 동반된 실신은 대동맥판 협착 등 구조적 심장질환에 의한 심인성 실신을 시사하므로 심장초음파로 구조와 기능을 먼저 평가한다. 두근거림이나 부정맥이 의심되는 경우에는 심전도 모니터링을 추가한다. 실신의 원인은 반사성, 기립성, 심인성으로 나누어 병력과 검사 소견을 함께 해석한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "fragment",

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "6",
  "answer_source": "원문 답",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "양성예측도는 검사에서 양성인 사람 중 실제 질환이 있는 비율로, a를 진양성, b를 위양성이라 할 때 a/(a+b)로 계산한다. 제시된 a=90, b=60을 적용하면 90/(90+60)=0.6, 즉 60%가 된다. 양성예측도는 유병률에 영향을 받으므로 같은 민감도와 특이도라도 대상 집단의 유병률이 달라지면 값이 변한다. 따라서 검사 성능과 함께 사전확률을 해석해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

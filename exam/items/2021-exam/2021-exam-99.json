@@ -7,8 +7,8 @@
  ],
  "answer": "N acetylysteine",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "아세트아미노펜 과량 복용은 간세포에서 독성 대사물이 축적되어 간손상을 일으킬 수 있다. 활성탄은 적절한 시간 내이고 기도보호·장폐색 등 금기가 없을 때 흡수를 줄이기 위해 고려한다. 이후 해독제인 N-acetylcysteine을 투여하며, 복용 시간과 혈중 농도, 간기능 및 임상 경과에 따라 적응을 판단한다. NAC는 글루타티온 보충을 통해 독성 대사물을 해독하는 역할을 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "incomplete_options",

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "페소테로딘",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "절박성 요실금은 과민성 방광과 관련되어 갑작스럽고 참기 어려운 요의가 나타나며 소변이 새는 유형이다. 복압성 요실금은 기침이나 재채기처럼 복압이 상승할 때 새는 점에서 구별한다. 치료는 방광 훈련, 카페인·알코올 제한, 전기자극 요법 같은 일반치료와 항콜린제 또는 선택적 β-3 작용제 같은 약물치료를 고려한다. 복압성 요실금은 Kegel 운동과 체중감량, 금연 등이 중심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

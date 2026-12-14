@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "위궤양과 H. pylori가 동반된 경우 제균 치료 후 궤양 치유를 위한 산억제 치료를 이어가는 흐름이 중요하다. 제균은 PAMC를 10일까지 시행하고 이후 PPI 또는 PCAB으로 2개월을 채운다. 약제를 종료한 뒤 2주 후 추적 내시경으로 궤양 치유를 확인하고 CLO 또는 UBT로 제균 여부를 평가한다. 치료 기간과 추적 시점을 지키는 것이 재발과 내성 평가에 중요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

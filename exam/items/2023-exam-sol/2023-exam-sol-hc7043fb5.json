@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "Croup은 파라인플루엔자 바이러스에 의한 급성 후두염으로 개 짖는 기침, 쉰 목소리, 흡기성 천명이 특징이다. 경증은 dexamethasone 경구나 budesonide 흡입 스테로이드로 치료한다. 중등도 이상은 흡입 에피네프린과 스테로이드를 사용하며 산소공급과 기도확보를 준비한다. 에피네프린은 흡입 경로가 원칙이고 근육주사로 투여하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

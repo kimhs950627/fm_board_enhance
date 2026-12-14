@@ -5,8 +5,8 @@
  "options": [],
  "answer": "포괄성",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "일차의료는 환자가 의료체계에 처음 접촉하는 통로로서 접근성과 최초접촉의 속성을 갖는다. 포괄성은 환자의 건강 문제를 모두 파악하고 예방, 급성, 만성, 재활, 임종 돌봄까지 다양한 서비스를 제공하는 것이다. 지속성은 단골 의료기관을 통해 시간에 걸쳐 관계를 유지하며 예방서비스와 만성질환 관리를 이어가는 속성이고, 조정기능은 필요한 전문진료로 적절히 의뢰하는 역할이다. 가족과 지역사회 맥락, 전인적 돌봄도 일차의료의 보완적 속성으로 함께 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

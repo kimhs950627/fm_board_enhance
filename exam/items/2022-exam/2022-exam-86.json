@@ -5,8 +5,8 @@
  "options": [],
  "answer": "immunoglobulin",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "길랑-바레 증후군은 위장관이나 상기도 감염 후 발생하며 상하지 위약감과 이상감각이 하지에서 상지로 진행하는 말초신경 질환이다. 심부건반사 소실이 동반될 수 있고 호흡곤란 등 중증 진행을 확인해야 한다. 치료 원칙은 Immunoglobulin 또는 Plasmapheresis이며 두 치료는 병용하지 않는다. 진행 정도와 호흡기능을 모니터링하면서 합병증을 관리하고 중증근무력증, LEMS 등 신경이음부 질환과 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

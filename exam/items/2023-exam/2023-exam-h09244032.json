@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "요로결석은 옆구리 통증과 CVAT 양성으로 의심하며 비조영 CT로 크기와 위치를 확인해 치료를 정한다. 작은 결석(≤5mm)은 수분 섭취, 진통제, Tamsulosin으로 자연 배출을 유도하고 알파차단제나 칼슘차단제를 이용한 약물 배출 촉진을 고려한다. 중간 크기(5~10mm)는 경과 관찰 후 필요 시 ESWL, 큰 결석(≥10mm)은 ESWL, 요관내시경, 경피적 신절석술을 고려하며 합병증 시 스텐트나 PCN으로 감압한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

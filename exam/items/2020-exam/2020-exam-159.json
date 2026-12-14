@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "망상장애는 비현실적이지만 일관된 망상이 1개월 이상 지속되면서 환각이나 와해된 언어가 없는 경우를 말한다. 조현병은 증상이 6개월 이상 지속될 때 진단하고, 1~6개월은 조현병형 장애, 1개월 미만은 단기 정신병적 장애로 구분한다. 망상장애 치료에는 Risperidone, Aripiprazole, Haloperidol을 저용량으로 시작해 점진적으로 증량한다. 항정신병 약물 장기 복용 시 지연성 운동장애와 정좌불능증 같은 부작용을 관찰한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

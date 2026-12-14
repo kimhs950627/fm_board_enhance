@@ -5,8 +5,8 @@
  "options": [],
  "answer": "5",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "발꿈치 들기 어려움은 발목 저굴근(비복근·가자미근) 약화를 시사하고, 아킬레스건 반사 소실은 S1 신경근 또는 말초신경 병변을 시사한다. L5 병변은 발등굽힘과 엄지발가락 폄근 약화가 특징적이어서 감별에 도움이 된다. 근전도·신경전도검사로 신경근병증과 말초신경병증을 구분하고, 필요 시 요추 MRI로 압박 부위를 확인한다. 치료는 원인에 따라 보존적 재활, 통증 조절, 압박이 심하면 수술적 감압을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

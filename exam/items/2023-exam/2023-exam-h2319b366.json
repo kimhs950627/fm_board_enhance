@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "COPD는 흡연력이 있는 환자에서 만성 기침, 가래, 호흡곤란이 나타나면 의심하고 폐기능검사에서 FEV1/FVC가 70% 미만인지 확인한다. 치료의 기본은 금연과 기관지확장제이며, salbutamol은 속효성 β2작용제로 증상 완화에, tiotropium은 지속성 항콜린제로 유지요법에 사용한다. 급성 악화에서는 기관지확장제 증량과 스테로이드, 필요 시 항생제를 고려하고 고탄산혈증 호흡부전에서는 비침습적 기계환기를 우선 평가한다. PDE-4 억제제는 기관지확장 효과 없이 삶의 질을 개선하는 보조치료이며 정신과 병력이 있으면 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

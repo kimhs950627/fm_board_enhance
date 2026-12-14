@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "급성 허혈뇌졸중에서는 뇌관류 유지를 위해 혈압을 과도하게 정상화하지 않는 것이 원칙이다. 급성기에 혈압을 급격히 낮추면 허혈 부위 관류가 악화될 수 있어, 220/120을 넘지 않도록 조절하는 수준에서 접근한다. tPA나 thrombectomy 등 재관류 치료 여부와 발병 시간을 먼저 확인하고, 4.5시간 이후에는 항혈소판제를 고려한다. Statin은 LDL <70 목표로 시작하고 혈당은 140~180mg/dL 선을 유지하며 60mg/dL 이하로 떨어지지 않게 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

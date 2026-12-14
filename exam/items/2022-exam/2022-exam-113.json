@@ -5,8 +5,8 @@
  "options": [],
  "answer": "모르핀 투여",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "늑골골절은 호흡 시 통증 때문에 얕은 호흡과 객담 배출 저하가 생겨 폐렴 위험이 커진다. 통증 조절은 호흡과 기침을 유지시키는 치료의 핵심이며 아세트아미노펜, NSAIDs, 필요 시 오피오이드 등을 단계적으로 고려한다. COPD 환자에서는 오피오이드 사용 시 호흡억제를 주의하며 산소포화도와 호흡수를 관찰한다. 좌측 하부 늑골골절에서는 비장파열에 의한 좌상복부 통증, 어깨 방사통, 쇼크 징후를 함께 살핀다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

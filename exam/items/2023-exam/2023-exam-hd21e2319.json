@@ -5,8 +5,8 @@
  "options": [],
  "answer": "말초동맥질환",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "운동 시 종아리 통증이 쉬면 호전되는 간헐적 파행은 말초동맥질환을 시사한다. 진단에는 증상 유무와 ABI를 확인하며 ABI 저하는 PAD 평가에 중요하다. 치료는 항혈소판제가 핵심이고 파행 증상 완화에는 cilostazol을 사용할 수 있다. 급성 사지허혈이나 안정 시 통증, 약물치료에도 남는 증상은 혈관 재개통이나 우회술 의뢰를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

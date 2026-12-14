@@ -5,8 +5,8 @@
  "options": [],
  "answer": "부프로피온",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "금연 보조는 니코틴 대체요법, 부프로피온, 바레니클린 등 환자 특성에 따라 선택한다. 부프로피온은 항우울 작용을 겸해 우울감이 동반된 금연 환자에서 고려할 수 있다. 발작 병력, 섭식장애, MAO 억제제 병용 등 금기를 확인하고 불면·구강건조 등 부작용을 모니터링한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

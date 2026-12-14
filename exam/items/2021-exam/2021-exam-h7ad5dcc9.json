@@ -5,8 +5,8 @@
  "options": [],
  "answer": "관내유두종, 갈락토실",
  "answer_source": "원문표시",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "유두혈성 분비물과 유두 바로 아래 종괴가 있으면 관내유두종을 고려하며, 가장 흔한 유두혈성 분비물 원인이다. 관내유두종은 국소 절제술로 병변을 제거해 확인한다. 수유 중이나 직후의 부드러운 무통성 종괴와 녹색 크림 같은 분비물은 유루낭종이며, 감염 증상이 없으면 경과관찰하고 필요 시 흡인한다. 양성 종괴는 부드럽고 움직이며 경계가 명확하고, 악성은 딱딱하고 고정되어 경계가 불분명한 점으로 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

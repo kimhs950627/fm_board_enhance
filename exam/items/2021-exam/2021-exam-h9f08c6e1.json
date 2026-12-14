@@ -7,8 +7,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "갑자기 머리 위치가 변한 뒤 수초에서 1분 이내의 회전성 어지럼이 반복되면 말초성 현훈 중 양성돌발성두위현훈(BPPV)을 먼저 고려한다. BPPV는 특정 두위 변화에서 유발되고 반복 검사 시 증상과 안진이 감소하는 fatigability를 보이며, 후반고리관이 가장 흔하다. 진단은 Dix-Hallpike 검사로 유발 여부와 안진 방향을 확인하고, 확진되면 modified Epley maneuver 같은 정복술을 시행한다. 복시, 구음장애, 운동실조, 수직안진 등 중추성 red flag가 있으면 중추성 어지럼을 배제해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "incomplete_options",

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "자원자 비뚤림",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "자원자 비뚤림은 연구 참여를 자원한 사람들이 일반 인구와 건강관심도, 생활습관, 질병 위험 등에서 체계적으로 다를 수 있어 발생한다. 건강에 관심이 많은 사람들이 자원하면 연구 결과가 실제 대상 집단을 대표하지 못할 수 있다. 이는 선택 비뚤림의 한 형태로, 결과의 일반화 가능성에 영향을 준다. 연구 설계와 해석 시 참여자의 대표성을 확인하는 것이 중요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

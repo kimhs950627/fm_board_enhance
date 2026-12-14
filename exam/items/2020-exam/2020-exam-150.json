@@ -5,8 +5,8 @@
  "options": [],
  "answer": "nasids",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "Isosorbide dinitrate는 질산염 제제로 혈관확장을 통해 협심증의 급성 흉통 완화와 예방에 사용한다. 두통은 혈관확장과 관련되어 나타날 수 있는 부작용이므로 약물 유발 두통으로 감별한다. 안정형 협심증의 기본 약물은 ABCN과 스타틴이며, 급성 흉통에는 NTG를 사용한다. 질산염 사용 시 저혈압, 최근 PDE5 억제제 복용 등 금기와 상호작용을 확인해야 한다. 두통이 지속되면 임의 중단보다 원인 평가와 약물 조정을 의료진이 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

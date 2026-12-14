@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "운동 시 발생하고 휴식하면 5분 이내 호전되는 흉통은 안정형 협심증의 전형적 양상이다. 안정형 협심증은 관상동맥 협착으로 운동 시 심근 허혈이 생기며, 휴식이나 nitroglycerin에 호전되는 특징이 있다. 증상이 안정적이고 EKG가 해석 가능하면 운동부하심전도로 평가하고, 운동이 어렵거나 기저 EKG 이상이 있으면 부하영상검사나 관상동맥 CT, 조영술을 고려한다. 치료는 aspirin, beta-blocker, calcium channel blocker, nitrate와 statin을 기본으로 하며, 흉통이 30분 이상 지속되거나 휴식 중 발생하면 급성 관상동맥 증후군을 배제해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "incomplete",

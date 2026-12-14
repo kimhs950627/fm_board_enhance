@@ -5,8 +5,8 @@
  "options": [],
  "answer": "수술",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "치핵은 분도에 따라 치료 원칙이 달라진다. 손으로 눌러도 들어가지 않는 병변은 도수정복이 되지 않는 단계로, 보존적 치료보다 수술적 치핵절제술을 고려한다. 3도는 저절로 정복되지 않으나 밀어넣으면 들어가며 수술적 치료를 시행하고, 1~2도는 생활습관 교정·고무밴드 결찰술 등이 우선이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

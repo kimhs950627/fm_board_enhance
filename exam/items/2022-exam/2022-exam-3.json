@@ -5,8 +5,8 @@
  "options": [],
  "answer": "리스페리돈",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "치매 환자의 폭력적 행동은 배회·초조 같은 행동심리증상으로 평가하며, 통증·감염·변비·환경 변화 등 유발 요인을 먼저 찾는다. 약물보다 비약물적 접근과 환경 조정, 보호자 교육을 우선한다. 심한 공격성이나 위험한 행동이 지속되면 비정형 항정신병약을 단기간, 최소 용량으로 신중히 고려하고 부작용을 모니터링한다. 제공된 참고자료에는 해당 임상 내용이 없어 일반 원칙으로 정리하였다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "회피성 성격장애",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "회피성 성격장애는 비판과 거절에 대한 두려움과 낮은 자존감이 핵심이다. 친밀한 관계를 원하지만 거절이 두려워 대인관계를 피하고, 사회적 상황에서 위축된다. 경계성 성격장애의 버림받음에 대한 두려움, 의존성 성격장애의 과도한 의존과 감별한다. 치료는 인지행동치료와 사회기술훈련 등 심리치료가 중심이며, 동반 불안·우울에 대한 약물 치료를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "크룹은 파라인플루엔자 등에 의해 후두와 기관지가 부종을 일으켜 개짖는 기침, 쉰 목소리, 흡기성 천명이 나타나는 질환이다. 기도 폐쇄가 심하지 않으면 전신 스테로이드인 덱사메타손을 사용해 부종과 증상을 줄인다. 중등도 이상이나 안정 시 천명이 있으면 흡입 에피네프린을 고려하지만 근육주사 에피네프린은 일반적 치료가 아니다. 호흡곤란과 저산소증이 있으면 기도 확보를 우선한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

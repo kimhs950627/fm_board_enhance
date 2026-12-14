@@ -5,8 +5,8 @@
  "options": [],
  "answer": "anchoring",
  "answer_source": "작성자 메모",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "고착은 초기에 떠올린 진단이나 최근 접한 사례에 지나치게 매달려 이후 정보를 충분히 반영하지 않는 진단 추론 편향이다. 환자 병력에 다른 원인이 보여도 첫 인상과 일치하는 증거만 선택하면 오진 위험이 커진다. 대표성 휴리스틱은 환자가 특정 질환의 전형적 표본처럼 보일 때 그 진단을 과대평가하는 방식이다. 가용성은 최근 보도나 기억에 잘 남는 사례로 진단 확률을 왜곡하는 편향이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

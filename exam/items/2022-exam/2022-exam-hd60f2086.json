@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "선별검사나 정기 건강검진에 참여하는 사람은 건강에 관심이 많고 전반적 건강 상태가 양호한 집단일 수 있다. 이 때문에 질병 위험이 다소 높더라도 전체 사망이나 특정 질환 사망률이 낮게 관찰되어 선별검사의 효과가 큰 것처럼 과대평가될 수 있다. 이러한 선택 편향을 자원자 삐뚤림이라 하며, 기간 삐뚤림은 질병의 생존기간이나 유병기간 차이로 발생하는 별개의 편향이다. 평가에서는 참여 집단의 대표성과 비교군 구성을 함께 확인해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

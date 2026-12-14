@@ -5,8 +5,8 @@
  "options": [],
  "answer": "저녁 인슐린 감량",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "새벽 저혈당은 야간 인슐린 작용이 과도하거나 저녁 식사·간식 부족, 활동량 증가, 신기능 저하 등으로 발생할 수 있다. 인슐린 치료 중 잦은 저혈당에서는 당뇨병성 신증 등 신기능 저하로 인슐린 배설이 지연되는지 확인한다. 원인에 따라 야간 또는 저녁 인슐린 용량을 조정하고, 자기혈당측정과 야간 증상 기록을 함께 평가한다. 저혈당이 반복되면 운전 등 위험 상황을 교육하고 약제·식사·활동을 재조정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "anti RO/ssa",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "안구건조증과 입 마름이 동반되면 쇼그렌증후군을 고려해 anti-Ro/SSA, anti-La/SSB 등 자가항체 검사를 시행할 수 있다. 쇼그렌증후군은 눈물샘과 침샘을 침범해 건성안과 구강건조를 일으킬 수 있다. 건성안은 눈물막 불안정과 염증으로 발생하며, 구강건조는 침샘 기능 저하와 관련된다. 자가면역 질환 감별을 위해 병력과 함께 안과·류마티스 평가가 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 일반 원칙 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept-general",
  "images_hint": [],
  "flags": [
   "options_incomplete"

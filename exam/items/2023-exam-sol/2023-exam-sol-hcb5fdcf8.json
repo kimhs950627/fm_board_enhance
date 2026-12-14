@@ -5,8 +5,8 @@
  "options": [],
  "answer": "둘록세틴",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "우울증상과 손발 저림이 함께 있으면 우울장애와 말초신경병증성 통증을 함께 평가한다. SNRI인 duloxetine과 venlafaxine은 우울증과 신경병증성 통증에 사용할 수 있다. SNRI는 소화기증상, 성기능장애, 금단증상과 용량의존적 혈압상승, 발한, 구갈을 주의한다. 치료 반응은 수주에 걸쳐 평가하며 다른 항우울제의 부작용 프로필과 동반질환을 고려해 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

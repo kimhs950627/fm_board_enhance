@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "사우디아라비아 성지순례 등 해외 여행 전에는 수막알균과 장티푸스 예방접종 필요성을 확인한다. 여행 지역의 유행 상황과 체류 기간, 숙소 형태, 개인 건강 상태를 함께 평가한다. 생백신은 임신이나 면역저하에서 금기이므로 접종 전 면역 상태와 접종력을 확인한다. 폐암 환자 등에서는 폐렴구균과 인플루엔자 접종도 별도로 고려하며 출발 시점에 맞춰 일정을 계획한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

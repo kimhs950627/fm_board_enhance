@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "갑상샘절제술 후 3일째 입주위 저림과 손끝 감각이상, 마비는 수술 중 부갑상샘 손상에 의한 저칼슘혈증을 먼저 의심한다. 따라서 serum calcium을 확인하고, 필요하면 PTH와 인을 함께 평가한다. 저칼슘혈증은 신경근 흥분성 증가로 감각이상, 테타니, 경련을 일으킬 수 있다. 칼륨 이상은 이 맥락의 전형적 원인이 아니므로 칼슘 상태를 우선 해석하고 증상 범위와 발생 시점을 확인해 교정 여부를 결정한다. 수술 후 저칼슘이 일시적일 수 있으나 지속되면 부갑상선기능저하를 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "sitagliptin",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "Sitagliptin은 DPP-4 억제제로 인크레틴 분해를 줄여 식후 인슐린 분비를 촉진하고 글루카곤 분비를 억제한다. 혈당 의존적으로 작용해 저혈당 위험이 비교적 낮고 체중 변화가 적은 편이다. 제2형 당뇨병에서 단독 또는 병용요법으로 사용하며, 신기능에 따른 용량 조절과 췌장염 등 이상반응을 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

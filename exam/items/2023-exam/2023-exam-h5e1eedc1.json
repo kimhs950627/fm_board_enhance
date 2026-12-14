@@ -5,8 +5,8 @@
  "options": [],
  "answer": "배고픈 상태로 잠들지 않기",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "수면위생은 규칙적인 기상과 취침, 낮잠 제한, 침실을 어둡고 조용하게 유지하는 등의 습관을 말한다. 잠들기 전 카페인, 알코올, 니코틴과 과도한 음식은 피하는 것이 좋다. 다만 배고픈 상태로 잠들면 수면이 방해될 수 있어 가벼운 간식은 허용할 수 있다. 화면 노출과 불안을 줄이고, 잠자리에서는 수면 외 행동을 피하도록 교육한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

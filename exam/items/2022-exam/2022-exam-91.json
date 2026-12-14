@@ -5,8 +5,8 @@
  "options": [],
  "answer": "항생제 점안",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "콘택트렌즈 착용 중 수면 후 농성 분비물과 통증, 충혈이 있으면 세균성 각막염을 의심해야 한다. 특히 렌즈 착용은 Pseudomonas 등 각막 감염 위험을 높이므로 즉시 렌즈를 제거하고 안과적 평가가 필요하다. 치료 원칙은 원인균을 고려한 항생제 점안이며 심한 경우 입원 치료를 고려한다. 각막궤양 여부를 확인하고 스테로이드 점안은 임의로 사용하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

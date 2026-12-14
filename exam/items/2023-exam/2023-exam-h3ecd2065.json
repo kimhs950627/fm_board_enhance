@@ -5,8 +5,8 @@
  "options": [],
  "answer": "5",
  "answer_source": "복기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "가족력 등 위험인자가 있는 산모에서는 임신성당뇨를 적절한 시기에 평가해야 한다. 임신성당뇨 검사 시기는 일반적으로 24~28주가 기준이다. 선별검사는 50g OGTT, 확진검사는 100g OGTT로 시행하며 진단기준은 공복 95, 1시간 180, 2시간 155, 3시간 140 mg/dL이다. 임신성당뇨는 모체와 태아의 합병증과 관련되므로 선별과 확진을 정확히 하는 것이 핵심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

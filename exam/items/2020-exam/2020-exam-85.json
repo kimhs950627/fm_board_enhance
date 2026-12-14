@@ -5,8 +5,8 @@
  "options": [],
  "answer": "기계적 장폐쇄",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "step-ladder pattern은 높이가 다른 다수의 공기-액체 level로 기계적 장폐색을 시사할 수 있다. 다만 X-ray 특이도가 제한적이어서 복부 CT로 폐색 위치와 원인, 허혈·천공 여부를 확인한다. 기계적 장폐색은 수액공급, 비위관 감압, 원인 교정이 기본이며 종양 등 원인에 따라 stent나 수술을 고려한다. 마비성 장폐색은 level 높이가 비슷하고 소장·대장 gas가 동반되는 양상으로 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

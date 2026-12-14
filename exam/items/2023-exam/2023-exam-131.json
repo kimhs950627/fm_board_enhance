@@ -5,8 +5,8 @@
  "options": [],
  "answer": "1",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "ASC-US는 HPV 검사 결과에 따라 관리가 달라진다. HPV 양성이면 질확대경검사를 시행하고, HPV 음성인 ASC-US는 즉시 질확대경 대상이 아니므로 세포검사와 HPV 검사를 이용한 추적 관찰로 관리한다. ASC-H나 HSIL은 즉시 질확대경검사를 시행하는 점과 구별한다. 추적 간격은 국가·지침에 따라 정하되 검사 결과와 연령, 과거 이상 병력을 함께 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

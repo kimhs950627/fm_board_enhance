@@ -5,8 +5,8 @@
  "options": [],
  "answer": "ANA",
  "answer_source": "전공의 카페",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "SLE가 의심될 때 선별검사로 ANA를 우선 확인하며, ANA는 민감도가 높지만 특이도는 낮다. 진단 보조로 anti-dsDNA, anti-Sm, 보체(C3/C4)를 함께 평가하고 anti-Sm은 특이적이다. 질병 활성도는 SLEDAI와 보체 감소, anti-dsDNA 상승으로 평가한다. 경증과 중증에 따라 hydroxychloroquine, 스테로이드, 면역억제제 선택이 달라진다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

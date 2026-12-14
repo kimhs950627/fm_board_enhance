@@ -5,8 +5,8 @@
  "options": [],
  "answer": "다낭신",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "고혈압과 가족력, CT에서 다발성 낭종이 확인되면 상염색체우성 다낭신을 고려한다. 다낭신은 고혈압 치료로 말기신장질환 진행을 늦추는 것이 중요하며, 혈압과 신기능을 정기적으로 평가한다. 뇌동맥류 동반 가능성이 있어 가족력이나 증상에 따라 뇌 MRI 등 선별검사를 고려한다. 낭종 감염·출혈, 요로폐색 등 합병증도 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

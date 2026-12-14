@@ -5,8 +5,8 @@
  "options": [],
  "answer": "스피로놀락톤",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "세 가지 항고혈압제를 최대 용량으로 사용해도 혈압이 조절되지 않으면 치료저항성 고혈압으로 평가한다. 먼저 복약 순응도와 측정 오류, 백의고혈압을 확인하고 이차성 고혈압 원인을 감별한다. 삼제 요법에 추가할 때는 알도스테론 길항제인 spironolactone을 고려하며, 고칼륨혈증과 신기능을 모니터링한다. ACEi/ARB 병용 시 고칼륨혈증 위험이 커질 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

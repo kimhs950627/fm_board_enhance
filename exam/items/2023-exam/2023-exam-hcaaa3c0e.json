@@ -5,8 +5,8 @@
  "options": [],
  "answer": "NS",
  "answer_source": "복기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "DKA 초기 치료는 탈수 교정을 위한 수액 투여가 우선이며 이후 인슐린과 전해질 관리가 필요하다. 혈당뿐 아니라 케톤 증가, pH 저하, HCO3- 감소 같은 산증 지표를 함께 확인한다. 감염, 스트레스, 스테로이드, 탈수 등 유발 요인을 찾아 교정해야 한다. 치료 중에는 혈당과 전해질, 의식 상태를 추적한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

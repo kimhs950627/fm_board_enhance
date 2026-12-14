@@ -5,8 +5,8 @@
  "options": [],
  "answer": "gdm x 안심시킴",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "임신성당뇨 선별검사는 임신 24~28주에 50g 경구당부하검사로 시행하고, 확진은 100g 경구당부하검사로 한다. 100g 검사는 공복, 1시간, 2시간, 3시간 혈당을 95-180-155-140 기준으로 해석한다. 기준을 충족하지 않으면 임신성당뇨로 진단하지 않고 추적 관찰한다. 진단되면 식이·운동 등 생활요법과 혈당 조절을 통해 모체와 태아 합병증을 예방한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

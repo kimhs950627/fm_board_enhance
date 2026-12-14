@@ -5,8 +5,8 @@
  "options": [],
  "answer": "인슐린",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "HbA1c가 11%대처럼 매우 높으면 경구혈당강하제 단독보다 인슐린 치료를 고려한다. 당뇨병 치료는 HbA1c, 증상, 케톤산증·고삼투압 상태, 신장기능, 저혈당 위험을 함께 평가해 선택한다. 인슐린은 베타세포 기능 저하나 심한 고혈당, 급성 합병증에서 필요하다. Metformin은 eGFR 저하와 중증 간·신장애에서 주의하고 B12 결핍과 젖산산증을 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

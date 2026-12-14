@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "신생아기 태변 배출 지연, 복부팽만, 직장수지검사 후 가스와 변이 폭발적으로 나오는 양상은 히르슈스프룽병을 시사한다. 이는 장벽 신경절세포가 없어 발생하는 선천성 거대결장으로, 진단의 표준은 직장 흡인 생검에서 신경절세포 결여를 확인하는 것이다. 대장조영술의 이행대 소견은 보조적이며, 확진을 위해 조직검사를 시행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 일반 원칙 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept-general",
  "images_hint": [],
  "flags": [
   "options_incomplete"

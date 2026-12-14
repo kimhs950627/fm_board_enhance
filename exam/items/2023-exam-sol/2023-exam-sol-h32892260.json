@@ -5,8 +5,8 @@
  "options": [],
  "answer": "포괄성",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "일차의료는 최초접촉·접근성, 포괄성, 지속성의 핵심 속성을 갖는다. 포괄성은 환자의 건강 문제를 모두 파악하고 다양한 보건의료 서비스를 제공하는 속성으로, 금연 상담부터 폐암 환자 관리와 임종 후 가족 관리까지 포함한다. 지속성은 단골 의료기관을 통해 예방 서비스와 연속적 돌봄을 제공하는 것이며, 조정기능과 전인적 돌봄, 가족·지역사회 맥락이 함께 중요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

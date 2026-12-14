@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "설사 후 발생한 비대칭성 하지 관절염과 결막충혈, 미열은 반응성 관절염을 시사한다. 반응성 관절염은 요도염·결막염·관절염의 삼징후와 HLA-B27 연관성이 특징이며, 선행 감염을 확인한다. 치료는 NSAIDs로 관절 증상을 조절하고 활동성 감염이 있으면 치료하며, 심한 경우 DMARD나 TNF 억제제를 고려할 수 있다. 급성기에는 관절 부담을 줄이고 경과를 관찰한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "no_answer",

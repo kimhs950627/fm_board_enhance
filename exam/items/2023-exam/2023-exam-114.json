@@ -5,8 +5,8 @@
  "options": [],
  "answer": "모다니필",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "기면병은 청소년~20대 초반에 주간졸림과 탈력발작이 나타나는 수면장애다. 주간졸림에는 Modafinil을 사용하고, 탈력발작에는 Fluoxetine, Venlafaxine 같은 항우울제를 적용한다. 증상 축에 따라 약물을 구분하는 것이 치료 원칙이다. 수면위생과 규칙적 수면도 함께 상담한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

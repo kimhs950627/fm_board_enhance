@@ -5,8 +5,8 @@
  "options": [],
  "answer": "신체 증상장애",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "신체증상장애는 두통·복통·설사 등 신체 증상을 과도하게 걱정하고, 반복 검사에서 이상이 없어도 병이 있다고 믿으며 일상생활 장애를 겪는 상태이다. 전환장애는 심리적 스트레스가 신경학적으로 설명되지 않는 운동·감각 증상으로 나타나고, 신체이형장애는 외모 결함에 대한 집착이 핵심이다. 치료는 한 명의 의사가 일관되게 안심시키는 지지적 접근, 인지행동치료, SSRI, 단기 BZD를 고려한다. 신체 증상 자체에 집중하는지와 기능 손상을 함께 평가하는 것이 중요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "decubitus x-ray",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "흉수가 의심될 때 단순 흉부촬영은 액체의 양과 위치를 평가하는 기본 검사이다. 측와위(decubitus) 촬영은 자세 변화에 따라 액체가 이동하는지 보아 소량 흉수와 국소화된 흉수를 감별하는 데 도움을 준다. 흉수 확인 후에는 진단적 흉강천자로 Light’s criteria를 적용해 여출액과 삼출액을 감별하고, 필요 시 흉관 삽입 적응증을 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

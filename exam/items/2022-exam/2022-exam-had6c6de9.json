@@ -5,8 +5,8 @@
  "options": [],
  "answer": "몽유병",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "소아가 자다가 일어나 돌아다니고 이후 기억하지 못하는 양상은 몽유병 같은 비렘수면 각성장애를 시사한다. 야경증은 소리지르고 공포를 보이지만 삽화 후 기억이 없는 점으로 감별한다. 우선 수면 중 손상 방지를 위한 환경 안전 조치가 중요하고, 깨우기보다 안정시키는 접근을 한다. 증상이 심하거나 반복되면 전문가 평가와 약물 치료를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "fragment",

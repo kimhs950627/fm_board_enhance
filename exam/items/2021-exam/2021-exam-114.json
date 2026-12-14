@@ -5,8 +5,8 @@
  "options": [],
  "answer": "prednisolone",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "류마티스성 다발근통은 50세 이상에서 어깨와 골반 근위부 통증, 45분 이상의 아침 강직을 보이며 ESR·CRP가 상승한다. 근력과 CK는 정상이어서 근염과 감별하는 것이 중요하다. 1차 치료는 저용량 스테로이드이며 빠르게 반응하는 것이 특징이다. 두통이나 시야장애가 있으면 거대세포동맥염 동반을 주의해 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "no_options",

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "강박장애",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "반복적으로 청소를 해야 하는 행동이 과도하고 비현실적이며 본인이 억제하려 해도 어려우면 강박장애를 고려한다. 강박사고와 강박행동이 일상 기능을 저해하는지 확인하고, 자신의 완벽주의를 당연하게 여기는 강박성 인격장애와 감별한다. 치료는 SSRI 계열 약물과 노출 및 반응 방지 치료가 중심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "fragment",

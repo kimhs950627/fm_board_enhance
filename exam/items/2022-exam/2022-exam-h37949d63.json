@@ -5,8 +5,8 @@
  "options": [],
  "answer": "뇌동맥류 파열",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "갑작스러운 심한 두통에 의식 소실과 경부강직이 동반되면 지주막하출혈, 특히 뇌동맥류 파열을 먼저 의심한다. 무거운 물건을 드는 등 발살바 동작이 유발 요인이 될 수 있고, 발열이 없어도 감염성 뇌막염과 감별이 필요하다. 이런 red flag 두통에서는 즉시 비조영 뇌CT를 시행하고, 필요하면 요추천자나 혈관영상으로 추가 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

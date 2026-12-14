@@ -5,8 +5,8 @@
  "options": [],
  "answer": "슈도에페드린",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "BPH는 IPSS로 증상 중증도를 평가하고 환자의 불편감을 기준으로 치료 방향을 정한다. α-차단제는 평활근 이완으로 배뇨 증상을 개선하고, 전립선 크기가 큰 경우 5α-환원효소억제제를 병합한다. 기침약의 Pseudoephedrine, Phenylephrine 같은 교감신경흥분제는 방광출구 수축을 증가시켜 소변 저류를 악화시킬 수 있다. 항콜린제, NSAIDs, CCB, 진정제, 마약성 진통제도 배뇨장애를 유발할 수 있어 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

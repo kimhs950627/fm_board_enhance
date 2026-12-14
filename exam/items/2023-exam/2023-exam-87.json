@@ -5,8 +5,8 @@
  "options": [],
  "answer": "스테로이드",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "ITP는 면역성 혈소판 파괴로 혈소판 감소와 자반, 멍, 점막출혈이 나타나는 질환이다. 치료는 혈소판 수치와 출혈 양상에 따라 결정하며, PLT <30000이면 스테로이드를 사용하고 재발 시 비장절제술을 고려한다. PLT 3만 이상이면 추적관찰을 우선한다. 치료 결정 시 출혈 위험과 임상 경과를 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

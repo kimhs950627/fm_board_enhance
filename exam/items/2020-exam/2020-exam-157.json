@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "급성 폐쇄각녹내장은 안통, 두통, 시력저하와 함께 빛 주위 달무리 같은 증상이 나타날 수 있는 응급 질환이다. 가족력, 원시안, 얕은 앞방 등 해부학적 위험인자를 확인한다. 진단은 앞방각경검사로 앞방각 폐쇄를 확인하고 안압검사를 함께 시행한다. 치료에는 Pilocarpine 등 약물이 포함되며 안압 조절과 신속한 안과 평가가 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

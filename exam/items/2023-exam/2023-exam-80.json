@@ -5,8 +5,8 @@
  "options": [],
  "answer": "furosemide",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "STEMI에서 폐부종과 저산소증이 동반되면 산소 공급과 함께 울혈을 줄이는 치료를 고려한다. 혈압이 안정적이면 니트로글리세린을 사용할 수 있고, 폐울혈에는 이뇨제를 고려하되 저혈압·우심실경색에서는 주의한다. 통증 조절과 항혈소판제 투여 후에는 가능한 한 빠른 재관류 치료가 예후를 좌우한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "no_options",

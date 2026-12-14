@@ -5,8 +5,8 @@
  "options": [],
  "answer": "수술",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "유리 공기는 복강 내 공기(pneumoperitoneum)로, 소화성 궤양 천공 등 중공장기 천공을 시사하는 응급 소견이다. 위궤양 환자에서 갑작스러운 심한 복통과 복부 강직이 동반되면 천공을 의심하고 즉시 외과적 평가를 해야 한다. 단순 궤양 치료와 달리 천공은 보존적 제균·PPI 치료만으로 해결되지 않으며 수액·비위관 감압과 수술적 치료 가능성을 판단한다. 영상에서 유리 공기가 확인되면 임상 상태와 복막염 여부를 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -8,8 +8,8 @@
  ],
  "answer": "Pap smear",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "임신 초기 첫 산전검진에서는 임신 주수 확인과 함께 CBC, 혈액형/Rh, 소변검사, 감염병 선별, 자궁경부 세포검사 필요 여부를 평가한다. 엽산은 임신 한 달 전부터 제1삼분기까지 0.4mg/day 복용하고, 철분은 임신 16주 이후 매일 24mg을 고려한다. 체중 증가 목표는 임신 전 BMI로 결정한다. 임신당뇨검사와 QUAD 검사는 각각 적절한 시기와 적응이 있어 첫 검진에서 일괄 시행하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

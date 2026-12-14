@@ -5,8 +5,8 @@
  "options": [],
  "answer": "심방조동",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "갑작스러운 두근거림에서 좁은 QRS 빈맥은 PSVT, 심방조동, 심방세동 등을 감별한다. 심방조동은 규칙적 또는 불규칙적일 수 있고 톱니 모양 flutter wave가 특징이며, 미주신경 자극으로 방실전도를 늦추면 드러나기도 한다. PSVT는 규칙적 좁은 QRS 빈맥으로 발살바·경동맥마사지 후 adenosine을 고려한다. 혈역학적 불안정이나 허혈 증상이 있으면 즉시 동기화 심율동전환을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "no_options",

@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "복통·설사 후 고관절 압통과 균혈증이 있는 고위험 환자에서는 파종성 결핵 등 폐외 결핵을 감별해야 한다. 결핵이 의심되면 초기 집중치료는 isoniazid, rifampin, pyrazinamide, ethambutol의 표준 4제 요법을 원칙으로 하며 streptomycin은 1차 선택이 아니다. 음주력과 간질환 위험을 고려해 간독성과 약물상호작용을 모니터링한다. 균 동정과 감수성 결과에 따라 치료를 조정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "ocr"

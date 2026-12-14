@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "치매 평가는 병력과 인지기능 검사뿐 아니라 기본 및 도구적 일상생활 수행능력을 함께 확인하는 것이 중요하다. ADL에서는 목욕하기가 가장 먼저 소실되는 기능으로 언급되고, IADL에는 금전 관리와 약 챙겨 먹기 등 복합 기능이 포함된다. 실행력과 시공간 능력은 시계 그리기로 평가할 수 있고, 이동과 균형은 Timed get up and go test로 확인한다. 구조적 영상검사는 혈관성 병변과 위축 등 원인 감별에 활용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

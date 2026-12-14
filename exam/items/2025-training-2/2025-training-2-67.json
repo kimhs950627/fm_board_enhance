@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문 체크",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "갑상선기능저하증은 피로, 체중 증가, 서맥, 저체온, 부종 등이 나타나며 원발성에서는 TSH 증가와 free T4 감소를 확인한다. 중추성 갑상선기능저하증에서는 TSH와 free T4가 모두 감소할 수 있어 패턴을 구분해야 한다. 점액부종 혼수는 저체온, 저혈압, 의식저하를 동반하는 응급 상황으로 즉시 평가와 치료가 필요하다. 치료는 levothyroxine이며 심혈관질환이 있으면 소량부터 시작해 서서히 증량한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "split"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "1",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "요양원 등 집단 생활에서 손가락 사이부터 시작된 심한 소양감은 옴(scabies)을 고려해야 하며, 밤에 악화되는 가려움과 손가락 사이·손목의 굴을 확인한다. 옴은 Sarcoptes scabiei 감염으로 접촉 전파되므로 환자와 접촉자, 환경을 함께 치료하는 것이 원칙이다. 진단은 피부 긁기 검사나 현미경 검사로 확인하며, 국소 항옴제나 경구 ivermectin을 사용할 수 있다. 손발백선은 KOH 검사로 균사를 확인해 감별하며, 확진 전 스테로이드 단독 사용은 피한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

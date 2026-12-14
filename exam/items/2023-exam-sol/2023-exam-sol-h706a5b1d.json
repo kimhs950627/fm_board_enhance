@@ -7,8 +7,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "발열, 인후통, 편도 삼출물, 경부 림프절 비대와 비정형 림프구 증가는 전염성 단핵구증을 시사한다. 원인은 EBV가 흔하며 이종항체반응이나 EBV 항체검사로 확인할 수 있다. 페니실린계 항생제를 사용하면 발진이 유발될 수 있어 주의한다. 치료는 대증요법과 수분 보충, 안정이 중심이고 비장 비대 시 접촉 운동을 제한한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

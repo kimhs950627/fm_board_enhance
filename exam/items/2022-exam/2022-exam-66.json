@@ -5,8 +5,8 @@
  "options": [],
  "answer": "folate 경구",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "거대적혈모구 빈혈은 MCV 증가와 과분엽 호중구, LDH 및 간접 빌리루빈 상승을 보이는 대적혈구 빈혈로 접근한다. MTX 같은 항대사제는 folate 결핍을 유발할 수 있으므로 약물력과 혈청 folate, B12를 함께 평가한다. B12 결핍은 신경학적 증상이 동반될 수 있어 감별이 필요하고, 결핍이 확인되면 원인 약물 조정과 해당 비타민 보충 원칙을 적용한다. 대적혈구 빈혈에서는 망상적혈구와 용혈 표지자도 함께 해석한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

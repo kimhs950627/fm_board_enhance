@@ -5,8 +5,8 @@
  "options": [],
  "answer": "항진균제",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "겨드랑이 등 피부가 접히는 부위의 병변은 습기와 마찰이 원인이 되는 간찰진과 칸디다증, 세균성 감염, 건선·습진 등을 감별한다. 비만과 당뇨는 피부 접힘 부위의 진균 감염 위험을 높이므로 KOH 검사로 진균 요소를 확인하는 것이 도움이 된다. 진균성 간찰진이 확인되면 항진균제를 사용하고, 병변을 건조하게 유지하며 마찰과 자극을 줄인다. 당뇨 조절과 피부 위생도 재발 방지를 위해 함께 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

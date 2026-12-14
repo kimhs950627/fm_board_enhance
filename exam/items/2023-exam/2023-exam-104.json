@@ -5,8 +5,8 @@
  "options": [],
  "answer": "pramipaxole",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "하지불안증후군은 다리에 불편감과 함께 움직이고 싶은 충동이 쉬거나 저녁·밤에 악화되고 움직이면 완화되는 임상 진단 질환이다. 철결핍, 신부전, 임신, 약물 등 이차 원인을 확인하고 철분 상태를 평가한다. 치료는 비약물 요법과 함께 도파민 작용제인 pramipexole이나 alpha-2-delta 리간드 등을 증상 중증도에 따라 고려한다. 악화 요인이 되는 약물과 수면 위생을 함께 점검한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "인공관절 주변 감염에서 S. aureus가 동정되고 oxacillin 내성이면 methicillin-resistant S. aureus를 고려해야 한다. Penicillin, oxacillin, ampicillin에 모두 내성인 경우 베타락탐 계열은 적절하지 않으므로 감수성 결과에 맞는 항균제를 선택한다. 인공관절 감염은 항생제만으로 부족할 수 있어 배양 결과와 함께 수술적 처치 및 감염내과 협진을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

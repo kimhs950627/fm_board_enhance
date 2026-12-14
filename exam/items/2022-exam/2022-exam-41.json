@@ -5,8 +5,8 @@
  "options": [],
  "answer": "엽산, 코발라민",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "위 수술 후 빈혈은 철결핍과 비타민 B12 결핍을 함께 고려해야 한다. 위 절제로 내인자 분비가 줄면 코발라민 흡수가 저하될 수 있고 엽산 결핍도 대구성 빈혈을 일으킨다. 말초혈액 도말의 MCV와 혈청 페리틴, 비타민 B12, 엽산을 확인해 원인을 감별한다. 철결핍은 소적혈구성 빈혈, B12·엽산 결핍은 대적혈구성 빈혈로 나타날 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

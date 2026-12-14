@@ -5,8 +5,8 @@
  "options": [],
  "answer": "둘록세틴",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "우울증 치료는 SSRI, SNRI, NDRI, NaSSA, SARI, TCA 등 환자 특성에 맞춰 선택한다. 동반된 손발 저림이 신경병성 통증과 관련될 수 있어 약제의 적응증과 부작용을 함께 고려한다. SNRI는 우울증에 사용되며 소화기증상, 성기능장애, 금단증상과 용량의존적 혈압상승을 주의한다. 항우울제는 투여 후 효과까지 시간이 걸리므로 초기 반응만으로 조기 중단하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

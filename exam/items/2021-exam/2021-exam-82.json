@@ -8,8 +8,8 @@
  ],
  "answer": "안심시키기",
  "answer_source": "원문 표시(답 같습니다)",
- "explanation": "기능성 장애임을 설명하고 안심시키기",
- "explanation_source": "원문",
+ "explanation": "과민대장증후군은 검사상 이상이 없어도 실제로 존재하는 기능성 질환으로 설명해야 하며 정신심리적 원인이라는 표현은 피한다. 진단은 반복적 복통과 배변 후 호전, 배변 빈도·변 성상 변화를 바탕으로 하고 anemia, bleeding, 체중감소, 50세 이후 새 bowel habit, 대장암·IBD 가족력 같은 red flag가 없음을 확인한다. Red flag가 없고 검사가 정상이면 먼저 질병에 대한 교육과 안심, 주소증상에 맞춘 식이·생활 조절이 초기 관리의 핵심이다. 설사 우세에는 loperamide, 변비 우세에는 차전자피·PEG, 통증 우세에는 진경제 등을 증상에 따라 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

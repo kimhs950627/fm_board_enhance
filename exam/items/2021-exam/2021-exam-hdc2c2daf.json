@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "주 1회 딱딱한 변을 겨우 배출하고 식사량이 적으며 기질적 이상 소견이 없으면 기능성 변비를 먼저 고려한다. 변비 치료는 수분과 식이섬유 섭취, 규칙적 배변 습관 같은 생활요법이 기본이나, 이미 시도에도 호전이 없으면 약물 치료를 단계적으로 고려한다. 부피형성 완하제(psyllium 등)는 대변 부피를 늘려 배출을 돕고, 삼투성 완하제는 장내 삼투압을 높여 변을 부드럽게 한다. 부피형성·삼투성 하제에 반응하지 않는 만성 변비에서는 자극성 하제를 고려하되, 경고 증상이 있으면 기질적 원인을 배제해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

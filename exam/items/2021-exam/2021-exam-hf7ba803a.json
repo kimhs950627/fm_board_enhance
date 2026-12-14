@@ -8,8 +8,8 @@
  ],
  "answer": "필로카핀",
  "answer_source": "원문표시",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "폐쇄각 녹내장은 가족력, 원시안, 얕은 앞방 등 해부학적 취약성과 관련되며 급성 발작 시 심한 안통과 두통을 동반한 시력저하가 나타난다. 진단은 앞방각경검사로 앞방각 폐쇄 여부를 확인하고 안압검사를 함께 시행하는 것이 핵심이다. 치료 약물에는 Pilocarpine이 포함되며, 급성 발작이 의심되면 신속히 안압과 앞방각 상태를 평가해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

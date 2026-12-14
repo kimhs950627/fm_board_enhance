@@ -5,8 +5,8 @@
  "options": [],
  "answer": "만성질환빈혈",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "폐결핵 치료 예정 환자에서 빈혈이 의심되면 먼저 혈색소, MCV, 망상적혈구, 철대사 지표를 확인해 철결핍성, 대적혈구성, 만성질환빈혈을 감별한다. 만성 감염과 염증에서는 철 이용 저하로 만성질환빈혈이 나타날 수 있으므로 결핵의 염증 상태와 영양 상태를 함께 평가한다. 철결핍이 동반되었는지 ferritin, TIBC, transferrin saturation 등으로 확인하고 원인에 맞게 접근한다. 치료는 결핵 치료와 함께 빈혈 원인을 교정하는 방향으로 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "갑상선 항진증, 당뇨",
  "answer_source": "메모",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "체중 감소를 호소하는 여성에서는 갑상선 기능항진증과 당뇨병을 우선 감별해야 한다. 갑상선 기능항진증은 체중 감소와 함께 더위 민감성, 빈맥, 손 떨림, 불안, 설사 등이 나타나며 TSH와 free T4로 평가한다. 당뇨병은 다뇨, 다음, 다식과 함께 체중 감소가 생길 수 있어 혈당과 HbA1c를 확인한다. 이외에도 악성종양, 소화기 질환, 만성 감염, 정신사회적 원인 등도 체중 감소의 감별에 포함한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "no_options",

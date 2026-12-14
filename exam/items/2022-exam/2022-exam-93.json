@@ -5,8 +5,8 @@
  "options": [],
  "answer": "복용 지속 권유",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "SSRI 등 항우울제는 투여 후 2~3주가 지나야 효과가 나타나므로 10일 복용에 증상 호전이 없어도 조기 중단하지 않고 유지 여부를 평가한다. 효과와 부작용, 자살사고, 순응도를 확인하며 필요하면 용량 조정이나 다른 약제를 고려한다. 주요우울장애와 지속적 우울장애는 경과의 만성성과 기능장애 정도로 감별한다. 양극성장애가 의심되면 항우울제 단독 사용에 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

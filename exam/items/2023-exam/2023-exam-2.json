@@ -5,8 +5,8 @@
  "options": [],
  "answer": "긁어내기",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "전염성 물렁종은 poxvirus에 의한 표재성 피부감염으로 접촉을 통해 전파되며 소아에서 흔하다. 진단은 특징적인 중심 함몰이 있는 구진을 임상적으로 확인하는 것이 중심이다. 치료는 자연소실을 기다릴 수 있으나 병변 수와 미용 문제를 고려해 긁어내기나 소파술 같은 물리적 제거를 시행할 수 있고, 수영장 등 접촉 환경에서는 전파 예방을 함께 상담한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete",

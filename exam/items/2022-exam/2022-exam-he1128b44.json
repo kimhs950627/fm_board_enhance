@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "실신은 뇌혈류 감소로 인한 일시적 진짜 의식소실이며, 어지럽거나 아찔한 pre-syncope와 구분한다. 발작과는 혀 깨물기, postictal confusion 지속시간으로 감별하고, 원인은 reflex, orthostatic, cardiogenic으로 나눈다. 기립성 저혈압과 reflex는 tilt-table로 감별하며, 실신 전후 두근거림이 있으면 부정맥을 먼저 의심해 24시간 심전도 등 rhythm monitoring을 고려한다. 병력에서 유발 상황과 전구증상, 두근거림 시점을 확인하는 것이 검사 선택의 핵심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "fragment",

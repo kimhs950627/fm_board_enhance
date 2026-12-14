@@ -5,8 +5,8 @@
  "options": [],
  "answer": "valacyclovir",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "남성 생식기 궤양에 수포와 재발이 동반되면 단순헤르페스 감염을 우선 고려한다. 재발성 헤르페스는 항바이러스제를 조기에 사용하거나 재발이 잦으면 억제 요법을 고려한다. 성접촉 상대 평가와 다른 성전파성 질환 동반 여부를 함께 확인하고, 병변과 전신 상태에 따라 치료 기간을 정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

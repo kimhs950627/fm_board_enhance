@@ -5,8 +5,8 @@
  "options": [],
  "answer": "고위결찰술",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "소아 음낭수종은 복막초상돌기의 폐쇄 여부에 따라 교통성과 비교통성으로 나뉘며, 교통성은 서혜부 탈장과 연관될 수 있다. 영아에서는 자연 폐쇄를 기대해 일정 기간 경과관찰하고, 지속되거나 교통성인 경우 수술을 고려한다. 수술은 복막초상돌기를 결찰하는 고위결찰술이 기본이며, 비교통성 단순 수종은 크기와 증상에 따라 접근한다. 음낭수종과 탈장 감별을 위해 음낭 크기 변화와 초음파 소견을 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

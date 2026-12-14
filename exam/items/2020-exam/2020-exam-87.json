@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "심혈관 기저질환과 심방세동이 있는 환자에서 갑작스러운 복통, 구역·구토, 혈변 등이 나타나면 급성 장간막 허혈을 먼저 의심한다. 진단은 조영증강 복부 CT 또는 CT 혈관조영술로 장간막 혈관 폐색과 장허혈을 확인하는 것이 핵심이다. 급성 복통에서 내시경이나 단순 조영술만으로는 혈관성 원인을 놓칠 수 있어 혈관 평가가 우선이다. 만성 장허혈은 식후 복통과 체중감소, 고혈압·당뇨·고지혈증·관상동맥질환 같은 기저질환이 단서가 된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "지하철, 시장, 교회처럼 넓거나 붐비고 급히 빠져나가기 어려운 장소를 두려워하고 회피하는 양상은 광장공포증에 해당한다. 사회공포증은 발표·식사·대화 등 타인의 관찰이 예상되는 사회적 상황에서의 수행불안이 중심이다. 공황발작 병력, 예기불안, 회피 범위를 확인해 감별하고, 인지행동치료와 SSRI 등이 치료에 고려된다. 동반된 우울이나 물질 사용도 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

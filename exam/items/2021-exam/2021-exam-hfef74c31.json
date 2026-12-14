@@ -5,8 +5,8 @@
  "options": [],
  "answer": "갑상선 항진증, 당뇨",
  "answer_source": "원문표시",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "의도하지 않은 체중 감소는 갑상선 기능항진증과 당뇨병을 함께 감별해야 한다. 갑상선 기능항진증은 체중 감소, 더위 민감성, 빈맥, 손 떨림, 불안 등으로 의심하고 TSH와 Free T4로 평가한다. 당뇨병은 다음, 다뇨, 다식 등과 함께 혈당 검사로 확인하며, 두 질환 모두 체중 감소의 흔한 내분비 원인이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

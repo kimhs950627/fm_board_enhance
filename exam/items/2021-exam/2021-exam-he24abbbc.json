@@ -8,8 +8,8 @@
  ],
  "answer": "예방적 항바이러스제 oseltamivir투여",
  "answer_source": "원문 표시",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "70세 천식 환자는 인플루엔자 감염 시 중증화 위험이 높은 고위험군이므로 유행 중 노출이 있으면 예방적 항바이러스제 투여를 고려한다. 인플루엔자 예방의 기본은 예방접종이지만, 유행 중 고위험군 노출 후에는 oseltamivir 같은 항바이러스제 예방요법이 필요할 수 있다. 단순 경과관찰은 고위험군에서 합병증 위험을 줄이는 데 충분하지 않다. 예방요법은 노출 후 가능한 빨리 시작하고, 증상이 발생하면 치료 용량으로 전환해 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

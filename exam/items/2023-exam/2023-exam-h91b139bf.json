@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "엽산 결핍은 대적혈구성 빈혈과 거대적혈모구성 변화를 일으킬 수 있다. 골수 내 비효율적 조혈로 범혈구감소증이 동반될 수 있으며, 비타민 B12가 정상이면 엽산 결핍을 우선 고려한다. 치료는 경구 엽산 보충이며, 원인인 알코올, 영양 결핍, 약물, 흡수장애를 확인한다. 엽산만 먼저 보충하면 B12 결핍의 신경학적 손상을 가릴 수 있어 B12 상태를 함께 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "incomplete",

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "발프로산",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "조증 삽화는 기분 고양, 과대사고, 사고비약, 수면 감소가 1주 이상 지속되는 양상으로 평가한다. 과거력 없는 첫 조증에서는 이차 원인과 양극성장애를 감별하고, 기분조절제를 중심으로 치료한다. 리튬, valproic acid, 비정형 항정신병약 등이 사용되며 간기능과 신기능, 임신 가능성 등에 따라 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"

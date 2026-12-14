@@ -5,8 +5,8 @@
  "options": [],
  "answer": "복부대동막 박리",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "복부 박동성 종괴와 CT상 대동맥박리가 확인되면 혈압과 심박수를 조절해 혈관 벽의 전단응력을 줄이는 것이 우선이다. 대동맥박리 치료는 베타차단제를 중심으로 하며 필요 시 nitroprusside나 labetalol을 고려한다. Hydralazine과 DHP계 칼슘차단제는 직접 혈관확장으로 박리를 악화시킬 수 있어 피한다. 상행대동맥을 침범한 경우에는 수술적 치료를 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
+ "explanation_source": "concept",
  "images_hint": [],
  "flags": [
   "options_incomplete"
