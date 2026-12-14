@@ -38,6 +38,8 @@ jobs:
     # nightly 가 실패했거나 바뀐 것이 없으면 굳이 다시 빌드하지 않는다
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
+    # 매달린 런이 '배포 중'으로 무한 대기하며 옛 판을 계속 서빙하는 일을 막는다
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
@@ -48,10 +50,13 @@ jobs:
         with:
           node-version: 20
 
+      # fonts-noto-cjk-extra 는 수백 MB 라 미러가 느리면 10분 넘게 매달린다.
+      # 실제로 필요한 건 pandoc + 한글 글꼴 regular/bold 이므로 기본 패키지만 받는다.
       - name: Install pandoc and Korean fonts
+        timeout-minutes: 6
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq pandoc fonts-noto-cjk fonts-noto-cjk-extra fonts-nanum
+          sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30 update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30 install -y -qq --no-install-recommends pandoc fonts-noto-cjk fonts-nanum
           fc-cache -f
           echo "한글 글꼴 $(fc-list :lang=ko | wc -l)개"
           fc-match "Noto Sans CJK KR"
