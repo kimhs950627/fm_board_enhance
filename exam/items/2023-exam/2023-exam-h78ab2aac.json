@@ -6,10 +6,10 @@
   "propranolol",
   "primodine"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "본태떨림은 움직임이나 자세 유지 시 떨림이 나타나고 가족력, 음주 후 완화가 특징이다. 치료에는 베타차단제인 프로프라놀롤과 항경련제인 프리미돈이 사용된다. 천식이 있는 경우 프로프라놀롤은 기관지수축을 유발할 수 있어 주의하거나 피한다. 프리미돈은 진정과 어지럼이 있을 수 있어 증상과 동반질환을 고려해 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "2",
+ "answer_source": "pplx",
+ "explanation": "정답은 2번 primodine(primidone)입니다. 본태성 진전에서 베타차단제가 부적합할 때 primidone을 사용할 수 있으며, 천식이 있는 환자에서는 비선택적 베타차단제인 propranolol을 피해야 합니다. 헷갈리는 1번 propranolol은 본태성 진전의 대표 치료제이지만 천식이 있으면 금기라는 점이 핵심입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete",

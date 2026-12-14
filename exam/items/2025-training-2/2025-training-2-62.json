@@ -9,10 +9,10 @@
   "폐 색전증",
   "심장 압전"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "실신은 뇌혈류 감소로 인한 일시적 의식소실이며, 어지럽거나 아찔한 느낌만 있고 의식소실이 없으면 pre-syncope로 구분한다. 운동 중이나 직후의 실신, 서맥, 저혈압은 부정맥이나 구조적 심장질환 같은 심장성 원인을 먼저 의심해야 한다. 원인은 reflex, orthostatic, cardiogenic으로 나누어 감별하고 필요 시 tilt-table 검사를 고려한다. 발작과의 감별에서는 혀 깨물기와 postictal confusion의 지속 시간을 참고한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "5",
+ "answer_source": "pplx",
+ "explanation": "정답은 5번 심장 압전이다. 저혈압과 서맥, 경정맥 확장 및 기이맥은 심장 압전에서 나타나는 폐쇄성 쇼크의 전형적 조합이다. 심낭압 상승으로 심실 충만이 제한되면 심박출량이 감소해 순환 부전이 발생한다. 폐 색전증도 저혈압을 동반할 수 있으나 일반적으로 빈맥을 보여 이 증례의 서맥과는 덜 맞는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [],
  "flags": [
   "ocr"

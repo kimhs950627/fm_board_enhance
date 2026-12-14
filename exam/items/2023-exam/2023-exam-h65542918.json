@@ -6,10 +6,10 @@
   "에피네프린 im",
   "dexa 경구"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "Croup은 파라인플루엔자 바이러스에 의한 급성 후두염으로 개 짖는 기침과 흡기성 천명이 특징이다. 경증에서는 경구 덱사메타손이나 흡입 부데소니드 같은 스테로이드를 사용한다. 중등도 이상에서는 흡입 에피네프린과 스테로이드를 병용하고 산소와 기도 확보를 고려한다. 에피네프린은 흡입 경로가 원칙이며 근육주사는 일반적 치료가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "2",
+ "answer_source": "pplx",
+ "explanation": "정답은 2번 dexa 경구입니다. 파라인플루엔자에 의한 croup은 기도 부종을 줄이는 전신 코르티코스테로이드가 치료의 중심이며, 경구 덱사메타손은 잘 견디면 선호되는 투여 경로입니다. 1번 에피네프린 im은 croup의 표준 치료가 아니고, 필요 시 네뷸라이저 에피네프린을 고려하는 것이므로 헷갈리는 오답입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete",

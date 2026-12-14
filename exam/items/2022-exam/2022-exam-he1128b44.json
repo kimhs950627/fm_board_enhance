@@ -6,10 +6,10 @@
   "기립경",
   "24시간 심전도"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "실신은 뇌혈류 감소로 인한 일시적 진짜 의식소실이며, 어지럽거나 아찔한 pre-syncope와 구분한다. 발작과는 혀 깨물기, postictal confusion 지속시간으로 감별하고, 원인은 reflex, orthostatic, cardiogenic으로 나눈다. 기립성 저혈압과 reflex는 tilt-table로 감별하며, 실신 전후 두근거림이 있으면 부정맥을 먼저 의심해 24시간 심전도 등 rhythm monitoring을 고려한다. 병력에서 유발 상황과 전구증상, 두근거림 시점을 확인하는 것이 검사 선택의 핵심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 1) 기립경 검사이다. 영화를 보다가도 실신하는 상황은 앉거나 누운 상태에서의 정서적·상황적 유발로 반사성/혈관미주신경성 실신을 시사하므로 기립경 검사가 관련 검사로 고려된다. 24시간 심전도 검사는 부정맥 평가에 쓰일 수 있으나 이 상황에서는 상대적으로 덜 특이적이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [],
  "flags": [
   "fragment",

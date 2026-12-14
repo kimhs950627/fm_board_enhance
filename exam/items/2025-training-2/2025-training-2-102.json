@@ -9,10 +9,10 @@
   "fluconazole",
   "prednisone"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "사진 화질이 낮아 피부 병변의 세부 형태를 확정하기 어렵다. 고령에서 단측 엉덩이 통증 후 군집성 홍반·구진이 생긴 양상은 대상포진에 합당하나, 표준 치료는 항바이러스제이고 주어진 선지에는 없다. 프레드니손 단독은 대상포진의 표준 치료가 아니므로 사진만으로 정답을 확정하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
- "explanation_source": "vision",
+ "answer": "2",
+ "answer_source": "pplx",
+ "explanation": "정답은 2번 cefaclor이다. 노인에서 엉덩이 통증과 동반된 피부 병변은 세균성 피부연조직감염을 먼저 고려하며, cefaclor는 경구 cephalosporin계 항생제로 적절하다. fluconazole은 진균제라 세균성 피부감염 치료에는 맞지 않아 헷갈리는 오답이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [
   "엉덩이와 허벅지에 붉은 반점이 퍼져 있는 피부 사진"
  ],

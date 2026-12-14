@@ -9,10 +9,10 @@
   "primary biliary cholangitis",
   "primary sclerosing cholangitis"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "ALP·GGT 상승 위주의 담즙정체성 간기능 이상에서 중년 여성, AMA 양성은 원발성 담즙성 담관염을 시사한다. PBC는 만성 담즙정체로 진행하며 황달·간비대가 없을 수도 있고, 초음파에서 담관 폐쇄가 배제되면 혈청학적 검사가 중요하다. PSC는 중년 남성·염증성 장질환과 관련되고, 자가면역간염은 ANA/SMA와 IgG 상승을 확인한다. PBC의 1차 치료는 UDCA이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "4",
+ "answer_source": "pplx",
+ "explanation": "정답은 4번 primary biliary cholangitis이다. 중년 여성에서 ALP와 GGT 상승의 담즙정체성 간기능 이상과 anti-mitochondrial Ab 양성은 원발성 담즙성 담관염에 부합한다. 황달이나 간비대, 간내 결절이 없고 바이러스 간염 표지자도 음성이라 다른 만성간질환보다 이 진단이 가장 적절하다. 헷갈리는 autoimmune cholangitis는 AMA 양성으로 설명되지 않으며, PSC는 염증성 장질환과 담관 영상 소견이 특징이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [],
  "flags": [
   "ocr"

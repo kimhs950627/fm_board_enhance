@@ -6,10 +6,10 @@
   "HS",
   "autoimmune Hemolytic Anemia"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "Direct Coombs test 양성과 spherocyte, 비장비대가 있으면 면역성 용혈성 빈혈을 우선 고려한다. AIHA는 DAT 양성으로 적혈구에 항체가 붙은 면역성 용혈을 시사하며 말초도말에서 구상적혈구가 관찰될 수 있다. HS는 유전성 막결함으로 구상적혈구와 비장비대를 보이지만 DAT는 일반적으로 음성이고 가족력이나 삼투취약성 검사가 감별에 도움된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "2",
+ "answer_source": "pplx",
+ "explanation": "정답은 2번 autoimmune Hemolytic Anemia이다. 직접 Coombs 검사 양성은 적혈구 표면에 자가항체가 붙어 있음을 시사하므로 자가면역성 용혈성 빈혈을 우선 고려한다. 구상적혈구와 비장비대는 HS에서도 볼 수 있지만 HS는 통상 직접 Coombs 검사 음성이라 이 문항에서는 오답이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete",

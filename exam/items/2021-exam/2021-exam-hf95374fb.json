@@ -6,10 +6,10 @@
   "원발성 알도스테론증 Hx. (3가지) 혈장 레닌, 혈장 알도스테론, saline loading test",
   "갈색세포종 Hx. (2가지) 메타네프린 검사"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "이차성 고혈압이 의심되면 임상 단서에 따라 선별검사를 선택한다. 원발성 알도스테론증은 저칼륨혈증과 고혈압이 동반될 수 있고, 선별검사로 aldosterone-renin ratio를 보며 확진검사에 생리식염수 부하 검사 등이 포함된다. 갈색세포종은 두통, 발한, 빈맥, 기립성 저혈압을 시사하며 24시간 소변 메타네프린 및 노르메타네프린 검사로 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "1",
+ "answer_source": "oe",
+ "explanation": "정답은 1번, 원발성 알도스테론증 의심 시 혈장 레닌, 혈장 알도스테론, saline loading test이다. 원발성 알도스테론증은 레닌과 알도스테론을 이용해 선별하고 saline loading test로 확진하는 흐름이므로 2차성 고혈압 검사로 적절하다. 2번의 메타네프린 검사는 갈색세포종 선별에 쓰이지만 보기에서 2가지라고 하면서 한 가지만 제시해 구성이 불완전하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-oe",
  "images_hint": [],
  "flags": [
   "options_incomplete"

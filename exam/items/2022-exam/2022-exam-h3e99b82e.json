@@ -6,10 +6,10 @@
   "관절 가동범위 감소?(관절 구축?)",
   "volkmann's contracutre"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "정답은 2번 Volkmann's contracture이다. 소아 supracondylar humerus fracture는 상완동맥 손상과 구획증후군으로 허혈성 구축을 일으킬 수 있어 가장 심각한 합병증이다. 1번 관절 구축은 비특이적이고 심각성 설명이 약하다. 그림 설명이 유사 사진이라 세부 소견은 불충분하나 선택지는 Volkmann's contracture가 가장 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
- "explanation_source": "hint-oe",
+ "answer": "2",
+ "answer_source": "pplx",
+ "explanation": "정답은 2) Volkmann's contracture이다. 소아에서 흔한 골절, 특히 상완골 과상부 골절 후 혈관 손상과 구획압 상승으로 발생할 수 있는 가장 심각한 합병증은 허혈성 구축인 Volkmann 구축이다. 1) 관절 가동범위 감소나 구축은 기능 제한을 남길 수 있지만, Volkmann 구축은 신경·근육 허혈로 인한 심각한 변형과 기능 소실을 초래하므로 더 중대한 합병증으로 본다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [
   "사진 주어졌는데 비슷한거 찾아왔습니다. supracondylar Fx - humerus fracture"
  ],

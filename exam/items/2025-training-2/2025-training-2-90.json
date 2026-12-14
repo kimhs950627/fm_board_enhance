@@ -9,10 +9,10 @@
   "부신기능저하증",
   "섬유근육통"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "피로, 수면장애, 추위 민감성은 갑상선기능저하증에서 흔히 나타나는 증상이다. 진단은 TSH와 free T4를 확인하며, 중추성 갑상선기능저하증에서는 TSH와 free T4가 모두 감소할 수 있다. 갑상선기능저하증의 치료는 levothyroxine으로 하며, 협심증이나 부정맥 등 심혈관질환이 있으면 소량으로 시작해 증량한다. 증상만으로 단정하지 말고 갑상선 기능검사로 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "5",
+ "answer_source": "pplx",
+ "explanation": "정답은 5) 섬유근육통입니다. 6개월간 지속된 허리와 양쪽 무릎 통증에 피로, 잠들기 어려움, 자주 깨는 수면장애가 동반되고 관절 부종이나 근력 저하가 없으며 ESR·CRP 등 염증수치가 정상인 점이 섬유근육통에 부합합니다. 갑상샘기능저하증은 피로와 추위를 타는 증상으로 헷갈릴 수 있으나 맥박이 82회/분으로 느리지 않고 제시된 검사에서 염증성 질환도 배제됩니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [],
  "flags": [
   "ocr"

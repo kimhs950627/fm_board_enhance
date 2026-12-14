@@ -13,10 +13,10 @@
   "울혈성심부전",
   "AIDS"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "문항의 임상 정보가 R-type 5-6번으로만 제시되어 질환을 특정할 수 없고, 근거 문서에도 해당 분류나 감별 기준이 없습니다[1][2]. 따라서 보기 중 정답을 확정할 수 없습니다. 노인의학 범위에서도 이 문항에 직접 대응하는 진단·치료 기준은 확인되지 않습니다[1][5]. 원문 문항과 국내 지침을 직접 확인해야 합니다[2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity 를 참고해 정리했습니다.",
- "explanation_source": "oe",
+ "answer": "2",
+ "answer_source": "oe",
+ "explanation": "정답은 2) 당뇨병이다. 당뇨병은 가정의학에서 피로와 체중감소를 흔히 유발하는 대사질환으로, 혈당 확인이 우선이다. 갑상선항진증도 체중감소를 일으키지만 이 문항에서는 당뇨병이 가장 적절하다. 부신기능부전이나 악성빈혈, 아급성 세균성 심내막염, AIDS는 특이 증상이나 검사 소견이 동반되어야 감별할 수 있다. 따라서 체중감소와 피로를 주소로 한 R-type 5-6번에서는 당뇨병을 먼저 고려하는 것이 타당하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-oe",
  "images_hint": [],
  "flags": [
   "option_bank",

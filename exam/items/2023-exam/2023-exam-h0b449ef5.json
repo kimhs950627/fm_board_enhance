@@ -6,10 +6,10 @@
   "폐렴",
   "폐결핵"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "정답은 1번 폐렴입니다. 고령·집에서만 지내는 환자에서 발열, 기침, 식욕부진, 기력저하와 우측 폐의 haziness는 폐렴에 합당합니다. 폐결핵은 만성 기침·체중감소·상엽 공동 등이 특징이라 급성 발열성 경과와는 덜 맞습니다. 그림 설명이 '우측 폐 RUL/RLL haziness'뿐이라 세부 소견은 불충분합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
- "explanation_source": "hint-oe",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 1) 폐렴이다. 며칠 전부터 발열, 기침, 식욕부진, 기력저하가 급성으로 나타났고 흉부엑스레이에서 우측 폐의 국소적 혼탁(haziness)이 보여 폐렴에 합당하다. 폐결핵도 고령·실내생활자에서 감별해야 하지만, 수일 내 급성 발열과 국소 폐침윤은 폐렴을 더 시사한다. 다만 확진을 위해 미생물 검사와 추적 영상이 필요할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [
   "엑스레이사진(우측 폐에 rul, rll? hazziness)"
  ],

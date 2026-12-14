@@ -9,10 +9,10 @@
   "E형간염바이러스",
   "헤르페스바이러스"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": "발열, 구역·구토, 우상복부 통증과 현저한 AST/ALT 상승, 빌리루빈 상승은 급성 바이러스간염을 시사한다. A형간염은 분변-구강 전파가 특징이고 급성기는 IgM anti-HAV로 진단하며, 치료는 수액 등 대증치료가 중심이다. 간독성 약제·한약·보충제·음주를 중단하고 개인위생과 음식 익혀 먹기를 교육한다. 예방접종력만으로 배제하지 말고 바이러스 표지자와 임상경과를 함께 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "4",
+ "answer_source": "pplx",
+ "explanation": "정답은 4) E형간염바이러스이다. 발열, 구역·구토, 우상복부 통증, 황달과 AST/ALT 상승은 급성 바이러스간염에 합당하고, 유행지역 노출력이 있으면 A형 또는 E형 간염을 고려한다. 제시된 예방접종 경력과 노출력을 함께 보면 A형간염보다 E형간염이 더 적합하다. 헷갈리는 3) A형간염바이러스는 임상상은 유사하나 예방접종력과 역학적 맥락에서 덜 맞는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [],
  "flags": [
   "ocr"

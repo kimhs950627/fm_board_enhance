@@ -9,10 +9,10 @@
   "ethambutol",
   "streptomycin"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": "복통·설사 후 고관절 압통과 균혈증이 있는 고위험 환자에서는 파종성 결핵 등 폐외 결핵을 감별해야 한다. 결핵이 의심되면 초기 집중치료는 isoniazid, rifampin, pyrazinamide, ethambutol의 표준 4제 요법을 원칙으로 하며 streptomycin은 1차 선택이 아니다. 음주력과 간질환 위험을 고려해 간독성과 약물상호작용을 모니터링한다. 균 동정과 감수성 결과에 따라 치료를 조정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "3",
+ "answer_source": "pplx",
+ "explanation": "정답은 3) isoniazid이다. 좌측 고관절 압통과 균혈증이 의심되는 상황에서 결핵성 관절염 및 파종성 결핵을 고려해야 하며, isoniazid는 초기 결핵 치료의 핵심 1차 살균제이다. rifampin도 1차 약제이나 단독 우선 투여 약물로 보기 어렵고, streptomycin은 표준 초기 요법의 우선 약제가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [],
  "flags": [
   "ocr"

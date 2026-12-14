@@ -10,9 +10,9 @@
   "다방향성 견관절 불안정성"
  ],
  "answer": "2",
- "answer_source": "vision",
- "explanation": "정답은 2번 견관절 전방탈구입니다. 던지기 동작 중 발생한 급성 어깨 통증과 외전·외회전 자세로 팔을 고정하는 모습은 전방탈구에 합당합니다. 다만 제시된 그림은 흉부 측면 사진으로 전종격동 종괴가 보일 뿐 견관절 소견이 아니어서 영상으로는 확정할 수 없습니다. 따라서 임상 소견을 중심으로 판단하되 그림과 문항의 불일치를 함께 고려해야 합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
- "explanation_source": "vision",
+ "answer_source": "pplx",
+ "explanation": "정답은 2) 견관절 전방탈구이다. 팔이 외전·외회전된 자세로 몸통에 붙어 있고, 외전과 신전, 외회전 시 통증을 호소하는 것은 전방 불안정성/전방탈구의 전형적 소견이다. 헷갈리는 3) 후방탈구는 일반적으로 팔이 내전·내회전된 자세를 보이므로 이번 양상과 다르다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [],
  "flags": [],
  "year": 2025,

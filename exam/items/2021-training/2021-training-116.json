@@ -6,10 +6,10 @@
   "0.9% saline 투여",
   "half saline 투여"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "Na 115 mEq/L, 혈청 삼투압 240 mOsm, 소변 Na 55 mEq/L는 저삼투압성 저나트륨혈증을 시사하며 의식혼탁과 전신쇠약은 중증 증상으로 평가한다. 치료는 체액량 상태와 만성도에 따라 결정하고, 혈청 Na를 너무 빠르게 교정하면 삼투성 탈수초증이 생길 수 있어 정해진 속도로 주의 깊게 교정한다. 원인 감별을 위해 소변 삼투압과 체액량을 함께 평가하고, 교정 중에는 Na와 신경학적 상태를 반복 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "1",
+ "answer_source": "oe",
+ "explanation": "정답은 0.9% saline 투여이다. 이 환자는 Na+ 115 mEq/L, serum osmolarity 240 mOsm으로 저삼투성 저나트륨혈증이면서 urine Na+ 55 mEq/L로 높아 신성 염류소실 등 혈량저하성 저나트륨혈증을 우선 고려할 수 있어 등장성 식염수 보충이 적절하다. half saline은 더 낮은 삼투압 용액이므로 저나트륨혈증을 악화시킬 수 있어 헷갈리는 오답이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-oe",
  "images_hint": [],
  "flags": [
   "options_incomplete",

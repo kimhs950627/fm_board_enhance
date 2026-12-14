@@ -6,10 +6,10 @@
   "수분섭취",
   "ESWL"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "요로결석에서 비조영 CT로 결석 크기와 위치를 확인해 치료 방향을 정한다. 작은 결석(≤5mm)은 수분 섭취와 진통제, tamsulosin 등 보존적 치료로 자연 배출을 유도한다. 5~10mm는 경과 관찰 후 필요 시 ESWL을 고려하고, 10mm 이상이나 합병증이 있으면 ESWL, 요관내시경, 경피적 신절석술 또는 감압을 상황에 맞게 선택한다. 하부 요로의 작은 결석에서는 알파차단제 등 약물 배출 촉진 요법을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 1번 수분섭취입니다. 젊은 여성에서 요관에 아주 작은 결석이 보이고 통증이 있더라도, 작은 결석은 자연 배출 가능성이 있어 우선 수분섭취와 통증 조절 같은 보존적 치료를 고려합니다. ESWL은 아주 작은 요관 결석의 첫 치료로 일반적으로 선택하지 않으므로 헷갈릴 수 있습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"

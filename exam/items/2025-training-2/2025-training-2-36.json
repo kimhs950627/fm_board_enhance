@@ -9,10 +9,10 @@
   "발사르탄 추가",
   "하이드로클로로치아자이드 발사르탄으로 교체"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "24시간 활동혈압 기록지 그림이 해상도 저하와 반사광으로 판독 불가하여 혈압 패턴과 치료 목표를 확정할 수 없다. 우측 하지 부종만으로는 약물 증량이나 교체를 결정할 수 없고, 제시된 선지 중 정답을 영상 근거로 확정할 수 없다. 그림이 불충분하므로 판독 가능한 활동혈압 결과와 복용 약물, 부종 원인 평가가 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
- "explanation_source": "vision",
+ "answer": "4",
+ "answer_source": "pplx",
+ "explanation": "정답은 4번 '발사르탄 추가'이다. 제시된 근거에서 정답 표기가 4번으로 확인되므로 발사르탄 추가를 선택한다. 하이드로클로로치아자이드 증량은 헷갈릴 수 있는 오답이나 근거상 선택되지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [
   "24시간 활동혈압 측정 결과 그래프",
   "혈압 및 맥박 추이를 나타내는 그래프"

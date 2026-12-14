@@ -6,10 +6,10 @@
   "대장내시경",
   "복부ct"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": "철결핍빈혈은 Hb와 MCV 감소, 저색소성 소적혈구, 혈청 페리틴 감소, TIBC 증가로 정리한다. 만성질환빈혈은 페리틴이 정상 또는 증가하고 TIBC가 정상인 점으로 감별한다. 고령에서 철결핍빈혈이 확인되면 위장관 출혈 등 만성 혈액소실 원인을 찾아야 하며, 상부위장관 검사에서 특이소견이 없더라도 대장 평가를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "1",
+ "answer_source": "oe",
+ "explanation": "정답은 1) 대장내시경이다. 위내시경에서 특이소견이 없고 MCV 감소를 동반한 빈혈이 있어, 60대 여성에서는 철결핍성 빈혈의 원인이 될 수 있는 대장 병변과 대장암을 먼저 배제해야 한다. 망상적혈구가 증가한 소견은 출혈 등 활동성 원인을 시사할 수 있어 대장내시경이 우선이다. 복부 CT는 점막 병변을 놓칠 수 있어 위장관 출혈 원인 확인의 첫 검사로는 적절하지 않다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-oe",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -10,9 +10,9 @@
   "prednisone"
  ],
  "answer": "3",
- "answer_source": "vision",
- "explanation": "정답은 3번 valacyclovir입니다. 사진에서 편측성 피부분절을 따라 홍반성 기저 위에 군집된 구진과 소수포가 보여 대상포진에 합당하다. 80세 고령이고 통증 시작 2일째로 항바이러스제 조기 투여 적응이 된다. valacyclovir를 투여하며 신기능에 따라 용량을 조절하고 필요 시 통증 조절을 병행한다. 화질이 낮아 수포 내용물과 염색 소견은 확정할 수 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
- "explanation_source": "vision",
+ "answer_source": "pplx",
+ "explanation": "정답은 3) valacyclovir이다. 고령 환자에서 2일 전 시작된 단측 옆구리 통증과 해당 부위 피부 병변은 대상포진을 가장 시사하므로 항바이러스제인 valacyclovir가 적절하다. cefaclor는 세균 감염을 겨냥한 항생제로 이 임상상의 일차 치료가 아니다. fluconazole은 진균 감염, prednisone은 염증 억제제로 대상포진의 일차 항바이러스 치료를 대신하지 못한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [
   "옆구리 피부에 홍반과 물집이 무리 지어 발생한 모습"
  ],

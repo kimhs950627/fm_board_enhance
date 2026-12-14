@@ -6,10 +6,10 @@
   "수분섭취",
   "ESWL"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "요로결석은 옆구리 통증과 CVAT 양성으로 의심하며 비조영 CT로 크기와 위치를 확인해 치료를 정한다. 작은 결석(≤5mm)은 수분 섭취, 진통제, Tamsulosin으로 자연 배출을 유도하고 알파차단제나 칼슘차단제를 이용한 약물 배출 촉진을 고려한다. 중간 크기(5~10mm)는 경과 관찰 후 필요 시 ESWL, 큰 결석(≥10mm)은 ESWL, 요관내시경, 경피적 신절석술을 고려하며 합병증 시 스텐트나 PCN으로 감압한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 1번 수분섭취이다. CT상 아주 작은 요관결석은 수분섭취와 진통 등 보존적 치료로 자연 배출을 기대할 수 있다. ESWL은 보통 배출이 어려운 결석에 고려하므로 이 상황의 우선 치료로 보기 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete",

@@ -10,9 +10,9 @@
   "endoscopic cauterization"
  ],
  "answer": "1",
- "answer_source": "vision",
- "explanation": "정답은 1번 내시경 결찰술이다. 제시된 사진 설명은 경부 CT로 식도위내시경 사진과 불일치하고 화질도 낮아 정맥류 등급은 확정할 수 없다. 그러나 알코올간경화증에서 출혈이 없고 내시경상 고위험 식도정맥류가 확인된 경우 일차예방으로 내시경 결찰술을 고려한다. 테를리프레신 정맥투여는 급성 정맥류 출혈 치료이고, 경화요법과 레빈관 세척, 내시경 소작술은 이 상황의 일차 처치가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
- "explanation_source": "vision",
+ "answer_source": "pplx",
+ "explanation": "정답은 1번 endoscopic ligation이다. 알코올간경화증 환자에서 내시경 사진상 식도정맥류가 확인되고 현재 토혈이나 흑색변이 없더라도 고위험 정맥류라면 일차 예방을 위해 내시경 결찰술을 시행할 수 있다. 테를리프레신 정맥투여는 급성 정맥류 출혈 치료에 쓰는 약이라 이 상황의 일차 처치로 적절하지 않다. 경화요법은 합병증 때문에 우선 선택하지 않고, 레빈관 세척이나 내시경 소작술도 이 병변의 표준 처치가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [
   "식도 내시경 사진"
  ],

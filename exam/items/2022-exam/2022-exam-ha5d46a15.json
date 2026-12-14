@@ -6,10 +6,10 @@
   "헤르페스 구내염",
   "아프타성 구내염"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "고열, 구취, 구토, 입안 수포는 소아의 바이러스성 구내염, 특히 단순헤르페스 구내염을 시사하는 소견이다. 아프타성 구내염은 전신 고열보다는 통증성 궤양이 반복되는 양상이 많아 감별점이 된다. 치료는 수분 유지와 진통·해열 등 지지요법이 중심이고, 심한 경우나 조기에는 항바이러스제를 고려한다. 탈수와 구강 섭취 저하를 확인하고 임상 양상으로 헤르페스성인지 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 일반 원칙 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept-general",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 1) 헤르페스 구내염이다. 근거에서 제시된 진단도 헤르페스 구내염이며, 고열과 입안 수포, 구토 같은 전신 증상 동반이 이에 부합한다. 아프타성 구내염은 고열과 수포성 병변을 주된 특징으로 하지 않아 헷갈릴 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -6,10 +6,10 @@
   "우울증",
   "PTSD"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "유산이라는 외상 사건 후 10개월까지 꿈 등 침투 증상이 지속되면 외상후스트레스장애를 고려한다. PTSD는 외상 후 재경험, 회피, 과각성, 부정적 인지·기분이 1개월 이상 지속되는 경우이며, 1개월 내면 급성스트레스장애로 본다. 주요우울장애, 적응장애, 애도반응은 증상 양상과 기능저하, 지속기간으로 감별한다. 치료는 SSRI인 fluoxetine 등이 우선 고려되고 단기 BZD는 제한적으로 사용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "2",
+ "answer_source": "oe",
+ "explanation": "정답은 2) PTSD이다. 유산 후 10개월이 지났는데도 그때의 꿈을 꾸고 복통을 호소하는 것은 외상 사건의 재경험과 신체 증상이 함께 나타나는 양상으로, 유산 후 PTSD를 우선 고려할 수 있다. 근거에서도 유산 후 PTSD의 진단 기준과 일차의료 선별 도구, 외상 중심 인지행동치료를 다루고 있다. 우울증은 복합 애도와 감별해야 하는 오답이지만, 이 문항의 핵심인 외상 관련 꿈과 지속되는 신체 증상은 PTSD 쪽을 더 뒷받침한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-oe",
  "images_hint": [],
  "flags": [
   "incomplete_options",

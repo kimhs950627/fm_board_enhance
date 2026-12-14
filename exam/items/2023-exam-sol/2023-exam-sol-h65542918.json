@@ -6,10 +6,10 @@
   "에피네프린 im",
   "dexa 경구"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "크룹은 파라인플루엔자 등에 의해 후두와 기관지가 부종을 일으켜 개짖는 기침, 쉰 목소리, 흡기성 천명이 나타나는 질환이다. 기도 폐쇄가 심하지 않으면 전신 스테로이드인 덱사메타손을 사용해 부종과 증상을 줄인다. 중등도 이상이나 안정 시 천명이 있으면 흡입 에피네프린을 고려하지만 근육주사 에피네프린은 일반적 치료가 아니다. 호흡곤란과 저산소증이 있으면 기도 확보를 우선한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "2",
+ "answer_source": "pplx",
+ "explanation": "정답은 2번 dexa 경구입니다. 파라인플루엔자에 의한 croup은 경구 덱사메타손이 기도 점막 부종과 염증을 줄이는 표준 치료로, 경증에서도 사용할 수 있습니다. 헷갈리는 1번 에피네프린 im은 croup 치료에서 일반적인 경로가 아니며, 중증에서 흡입 에피네프린이 고려됩니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete",

@@ -6,10 +6,10 @@
   "LAMA",
   "SABA"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "COPD의 기본 치료는 금연과 기관지확장제이며 LAMA/LABA를 중심으로 증상과 악화를 관리한다. 급성 악화에서는 기관지확장제를 증량하고 스테로이드를 사용하며 필요 시 항생제를 추가한다. 급성 고탄산혈증 호흡부전에서는 비침습적 기계환기(NIV, BiPAP)를 우선 고려한다. PDE-4 억제제는 기관지확장 효과는 없지만 삶의 질 개선을 위한 보조치료로 사용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 LAMA입니다. COPD의 유지요법에서는 지속성 기관지확장제인 LAMA가 증상 조절과 악화 감소에 사용됩니다. SABA는 단기간 증상 완화를 위한 구조요법으로, 유지치료의 대표 선택으로 보기는 어렵습니다. 따라서 COPD 치료의 기본 약제로는 LAMA를 고르는 것이 적절합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete",

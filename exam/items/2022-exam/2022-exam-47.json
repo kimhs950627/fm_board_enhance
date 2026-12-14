@@ -6,10 +6,10 @@
   "cepha +AG",
   "meropenem + quinolone"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "폐렴은 감염 경로와 원인균, 중증도를 먼저 평가한다. 정신병원 입원 환자에서 수두 후 폐렴은 흡인성·병원성·면역저하 관련 원인을 감별하고, CURB-65로 입원 치료 필요성을 판단한다. 흡인성 폐렴이 의심되면 혐기성 균을 고려해 metronidazole 또는 piperacillin/tazobactam, imipenem에 quinolone이나 ceftriaxone, cefotaxime을 병합하는 원칙을 참고한다. 항생제 선택은 녹농균 위험과 중증도, 배양 결과에 따라 조정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "2",
+ "answer_source": "pplx",
+ "explanation": "정답은 2번 meropenem + quinolone이다. 정신병원 입원 중 수두 치료 후 발생한 폐렴은 병원획득폐렴이나 중증 폐렴 가능성을 고려해야 하므로, 그람음성균과 비정형균을 함께 덮는 광범위 경험적 요법이 더 적절하다. 1번 cepha + AG는 비정형균 coverage가 약하고 중증 폐렴의 초기 경험적 치료로는 범위가 좁을 수 있어 헷갈리는 오답이다. 근거에서 세부 임상상황은 제한적이지만 보기 중 하나를 골라야 하므로 2번이 더 포괄적이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"

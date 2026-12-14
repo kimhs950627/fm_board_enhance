@@ -9,10 +9,10 @@
   "ciprofloxacin 경구 투여",
   "prednisolone 크림 도포"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "정답 선지는 없음이다. 두피의 다발성 탈모반, 짧게 부러진 모발, 인설과 홍반, 친구들에서의 동일 병변은 두부백선에 합당하다. 치료는 경구 항진균제인 griseofulvin 또는 terbinafine이 필요하며, 제시된 acyclovir·cephalexin·tetracycline·ciprofloxacin·prednisolone은 적절하지 않다. 사진 화질상 KOH 도말이나 모발 현미경 소견은 확인할 수 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
- "explanation_source": "vision",
+ "answer": "2",
+ "answer_source": "pplx",
+ "explanation": "정답은 2번 cephalexin 경구 투여이다. 긁은 자리에 병터가 생기고 같이 놀던 친구들에게도 동일한 병변이 발생한 점은 전염성 세균성 피부감염, 특히 농가진을 시사하므로 전신 항생제가 적절하다. 체온이 정상이고 아파 보이지 않아도 전파성이 있는 세균 감염에는 cephalexin을 고려할 수 있다. acyclovir 연고는 바이러스성 병변에 쓰는 약으로 이 상황의 세균성 피부감염 치료와는 맞지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-pplx",
  "images_hint": [
   "손으로 아이의 두피를 벌려 벌겋고 각질이 일어난 피부 병변을 보여주는 사진",
   "뒤통수와 목덜미에 황색 인설과 홍반이 있는 소아의 모습"
