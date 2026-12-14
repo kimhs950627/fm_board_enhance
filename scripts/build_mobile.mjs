@@ -612,17 +612,19 @@ ${conceptHtml}
   <button class="tab" role="tab" aria-selected="false" data-panel="search"><span class="ico">🔎</span>검색</button>
 </nav>
 
-<script src="memo-sync.js"></script>
+<script src="memo-sync.js?v=__BUILD__"></script>
 <script>window.FM_DIV_ORDER=${JSON.stringify(DIVISION_ORDER)};</script>
 <script>window.FM_TREE=${JSON.stringify(treeData)};window.FM_EXAM=${JSON.stringify(examData)};</script>
 <script src="checklist.js"></script>
-<script src="mobile-client.js"></script>
+<script src="mobile-client.js?v=__BUILD__"></script>
 </body>
 </html>
 `;
 
   fs.mkdirSync(DIST, { recursive: true });
-  fs.writeFileSync(path.join(DIST, "index.html"), html, "utf8");
+  // 배포 직후 옛 스크립트/목록이 캐시로 남지 않도록 빌드마다 버전을 붙인다
+  const assetVersion = Date.now().toString(36);
+  fs.writeFileSync(path.join(DIST, "index.html"), html.replace(/__BUILD__/g, assetVersion), "utf8");
   fs.writeFileSync(path.join(DIST, "items.json"), JSON.stringify(itemsData), "utf8");
   fs.copyFileSync(path.join(TEMPLATES, "mobile-client.js"), path.join(DIST, "mobile-client.js"));
   fs.copyFileSync(path.join(TEMPLATES, "memo-sync.js"), path.join(DIST, "memo-sync.js"));
