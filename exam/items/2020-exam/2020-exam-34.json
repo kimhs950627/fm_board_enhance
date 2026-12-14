@@ -10,9 +10,9 @@
   "12개월뒤 복부초음파 및 혈액검사"
  ],
  "answer": "2",
- "answer_source": "medical-qa",
- "explanation": "HBeAg 양성, HBV DNA 4,000 IU/mL, ALT 30으로 정상이지만 AST 70의 AST 우세, 총빌리루빈 2.8 mg/dL, 혈소판 80,000/µL는 간경변과 문맥압항진을 시사한다. 초음파의 거칠고 불균일한 간 실질도 간경변에 합당하다. 간경변이 확인되면 HBV DNA가 검출되는 한 HBeAg·ALT와 무관하게 항바이러스 치료 적응이므로 entecavir 또는 tenofovir(TAF/TDF)를 시작한다. 스테로이드와 간기능개선제는 근거가 없고, 12개월 후 단순 관찰만으로는 부족하다. 동시에 간세포암 감시검사와 정맥류 평가를 병행한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
- "explanation_source": "medical-qa",
+ "answer_source": "oe",
+ "explanation": "정답은 2번 항바이러스제 투여이다. HBeAg 양성이고 HBV DNA 4,000 IU/ml이며 황달과 혈소판감소가 있어 활동성 B형간염에 대한 항바이러스 치료 적응으로 판단된다. 스테로이드 투여는 이 상황의 일차 치료가 아니며, 간기능개선제만으로는 원인 치료를 대체할 수 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-oe",
  "images_hint": [
   "초음파사진"
  ],

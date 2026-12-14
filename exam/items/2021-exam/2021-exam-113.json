@@ -6,10 +6,10 @@
   "SLE",
   "RA"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "나비 모양 발진, 광과민성, 관절통이 있고 ANA 양성, anti-dsDNA 양성, anti-Sm 양성이면 전신 홍반 루푸스를 고려한다. ANA는 선별검사로 유용하고 anti-Sm은 특이적이며 anti-dsDNA와 보체 감소는 질병 활성도 평가에 쓰인다. 경증에는 하이드록시클로로퀸을 사용하고 중증에는 스테로이드와 면역억제제를 병합한다. 장기 침범 여부에 따라 치료 강도를 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "answer": "1",
+ "answer_source": "oe",
+ "explanation": "정답은 1) SLE이다. 피곤, 관절통, 뺨 발진은 SLE의 임상양상과 맞고 ANA(+), anti-dsDNA(+), anti-Sm(+)는 SLE를 강하게 뒷받침한다. 특히 anti-dsDNA와 anti-Sm은 SLE에 특이적인 자가항체로 알려져 있다. RA는 대칭성 다발성 관절염이 중심이며 이런 자가항체 조합과 뺨 발진을 설명하기 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-oe",
  "images_hint": [],
  "flags": [
   "options_incomplete",

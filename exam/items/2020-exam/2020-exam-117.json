@@ -6,10 +6,10 @@
   "직장생검",
   "대장이완?검사?"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": "신생아기 태변 배출 지연, 복부팽만, 직장수지검사 후 가스와 변이 폭발적으로 나오는 양상은 히르슈스프룽병을 시사한다. 이는 장벽 신경절세포가 없어 발생하는 선천성 거대결장으로, 진단의 표준은 직장 흡인 생검에서 신경절세포 결여를 확인하는 것이다. 대장조영술의 이행대 소견은 보조적이며, 확진을 위해 조직검사를 시행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 일반 원칙 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept-general",
+ "answer": "1",
+ "answer_source": "oe",
+ "explanation": "정답은 1) 직장생검이다. 근거에서 영아 Hirschsprung병 진단 항목으로 직장생검을 제시하므로, 발문 상황에서도 확진을 위해 직장생검이 가장 적절하다. 직장생검은 병리 소견으로 무신경절을 확인하는 진단법이라는 점이 근거의 흐름과 맞다. 헷갈리는 2) 대장이완?검사?는 보조적 평가로 고려될 수 있으나 이 문항의 진단법 선택에서는 직장생검을 앞세우기 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-oe",
  "images_hint": [],
  "flags": [
   "options_incomplete"

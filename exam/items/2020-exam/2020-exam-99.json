@@ -10,9 +10,9 @@
   "betamethasone"
  ],
  "answer": "4",
- "answer_source": "pplx",
- "explanation": "정답을 근거 문서만으로 확정할 수 없어 answer는 null로 둔다[1]. 구진비늘질환은 단일 질환이 아니라 건선, 편평태선, 장미색비강진 등을 포함하는 피부 양상이므로 특정 질환을 먼저 진단해야 한다[1]. 따라서 국소 도포제 선택도 어떤 질환인지에 따라 달라지며, 제시된 근거에는 이 증례의 치료를 확정할 임상 내용이 없다[1]. ketoconazole이나 betamethasone 같은 개별 약제의 적응을 이 문서 범위에서 판단할 수 없다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "oe",
+ "explanation": "정답은 4번 ketoconazole이다. 이 환자는 이마·코·눈썹 주위의 구진성 발진, 기름진 인설과 두피 비듬 및 가려움으로 지루성 피부염이 의심되며, ketoconazole은 Malassezia 진균을 억제하는 국소 항진균제로 적절하다. 헷갈리는 오답으로 betamethasone은 염증과 가려움을 줄일 수 있으나 지루성 피부염의 국소 항진균 치료를 대신하는 첫 선택은 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-oe",
  "images_hint": [],
  "flags": [],
  "year": 2020,

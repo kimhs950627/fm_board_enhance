@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "oe",
- "explanation": "제공된 근거는 갑상선기능저하증과 항진증의 진단·치료를 정리한 범위입니다[1]. 갑상선 결절의 세침흡인 atypia 후 재검사나 수술 기준은 이 문서에 없습니다[1]. 따라서 이 문항의 정답은 근거만으로 확정할 수 없습니다[1].",
- "explanation_source": "ai+oe+kr",
+ "explanation": "정답은 3) 세침흡인검사 재시행이다. atypia는 악성으로 확정되지 않아 초음파 악성 의심 소견이 없다면 반복 세침흡인검사로 진단 정확도를 높이는 것이 우선이다. TSH와 free T4가 정상이므로 갑상선 스캔이나 항갑상선제치료는 우선 고려하지 않는다. 갑상선부분절제술은 초음파에서 악성 의심 소견이 있거나 임상적 고위험이 있을 때 고려하며, 이 문항에서는 먼저 재검사가 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 다시 질의해 확정했습니다.",
+ "explanation_source": "resolve-oe",
  "images_hint": [],
  "flags": [
   "split"
