@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:39:19.214Z",
+ "updated": "2026-12-14T04:52:12.282Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -316,6 +316,10 @@
   "2021-training-107": {
    "text": "세폭시틴은 2세대 세파다!!",
    "updated": "2026-12-13T16:39:17.085Z"
+  },
+  "2021-exam-112": {
+   "text": "\n\n\n1번, glenohumeral(관절와상완관절) steroid 주사가 가장 적절해 보입니다. 단, 이는 ROM을 굴곡 150°, 외전 150°, 외회전 30°, 내회전 80으로 해석했을 때의 판단입니다. 내회전 80은 각도인지 척추 레벨인지 불분명해서 해석에 포함하지 않았습니다.\n\n근거\n\n- 외회전이 가장 크게 제한되어 있고(30°) 거상도 약간 감소해 있습니다. 이는 유착성 관절낭염(adhesive capsulitis)이나 glenohumeral 관절염에서 흔한 관절낭 패턴입니다.\n\n- Neer test 음성이라 subacromial 통증이나 충돌 증후군 가능성은 낮습니다.\n\n- 유착성 관절낭염에서는 영상 유도 glenohumeral steroid 주사가 통증과 ROM을 유의하게 개선합니다. 주사 후 반응이 좋으면 이 진단을 시사하기도 합니다. 조기 steroid 주사는 증상 기간 단축과 기능 점수 개선과 연관되었습니다.[1][2]\n\n- 근거가 제한적이지만, glenohumeral 관절염에서도 관절 내 steroid 주사가 2~6주간 단기 통증 완화를 줄 수 있습니다.[3]\n\nAC joint 주사(2번, 3번)가 덜 적합한 이유\n\n- AC 관절 질환은 상부 어깨 통증, 관절 압통, 교차 내전(cross-body adduction) 시 통증이 특징입니다. 수동 ROM 제한 없이 이 소견이 있을 때 고려합니다.[4]\n\n- 해당 소견이 없다면 AC 관절 주사는 우선순위가 낮습니다. AC 주사는 진단 목적(lidocaine)이나 치료 목적(steroid) 모두 이 시점에서는 선택지가 아닙니다.\n\n- 참고로 AC 관절 주사에서 국소마취제 효과(수 시간)와 steroid 효과(수 주)는 따로 평가할 수 있습니다.[5]\n\n시행 시 참고\n\n- 먼저 수동 외회전을 확인하세요. 수동 외회전도 제한되어 있으면 유착성 관절낭염이 더 강하게 시사됩니다. 능동만 제한되고 수동은 정상이라면 회전근개 병변을 의심해야 합니다.\n\n- 당뇨나 갑상선 질환 같은 위험인자를 확인하고, 단순 방사선 촬영으로 glenohumeral 관절염과 석회침착을 배제하세요.\n\n- Landmark 방식은 glenohumeral 관절 내 정확도에 한계가 있습니다. 가능하면 초음파나 투시 유도를 사용하세요.[4]\n\n- Steroid 용량은 10 mg과 40 mg을 비교했을 때 낮은 용량에서 오히려 통증 완화와 기능 개선이 더 좋을 수 있다는 보고가 있습니다.[2]\n\n- Steroid 주사와 함께 스트레칭이나 물리치료를 병행하세요.[3]\n\n- 당뇨 환자는 주사 후 혈당 상승에 유의하세요.\n\n\n유착성 관절낭염에서 glenohumeral steroid 주사의 적정 용량과 접근 방식(rotator interval 대 posterior)을 살펴보시겠습니까?\n\nReferences\n\nACR Appropriateness Criteria® Chronic Shoulder Pain: 2022 Update. Expert Panel on Musculoskeletal Imaging, Nicholas Nacey, Fox MG, et al. Journal of the American College of Radiology : JACR. 2023;20(5S):S49-S69. doi:10.1016/j.jacr.2023.02.017.\n\nAdhesive Capsulitis of the Shoulder. Mullen JP, Hauer TM, Lau EN, Lin A. Arthroscopy : The Journal of Arthroscopic & Related Surgery : Official Publication of the Arthroscopy Association of North America and the International Arthroscopy Association. 2025;41(7):2176-2178. doi:10.1016/j.arthro.2025.03.027.\n\nManagement of Shoulder Pain in Primary Care: A Review. Haas R, Ibounig T, Buchbinder R. JAMA Internal Medicine. 2026;186(10):1256-1268. doi:10.1001/jamainternmed.2026.3135.\n\nUse and Safety of Corticosteroid Injections in Joints and Musculoskeletal Soft Tissue: Guidelines From the American Society of Regional Anesthesia and Pain Medicine, the American Academy of Pain Medicine, the American Society of Interventional Pain Physicians, and the International Pain and Spine Intervention Society. Benzon HT, Provenzano DA, Nagpal A, et al. Regional Anesthesia and Pain Medicine. 2025;:rapm-2024-105656. doi:10.1136/rapm-2024-105656.\n\nDegenerative Joint Disease of the Acromioclavicular Joint. Mall NA, Foley E, Chalmers PN, et al. The American Journal of Sports Medicine. 2013;41(11):2684-92. doi:10.1177/0363546513485359.\n\n",
+   "updated": "2026-12-14T04:52:12.036Z"
   }
  },
  "cases": {
@@ -698,6 +702,11 @@
   "2021-training-107": {
    "st": "on",
    "t": "2026-12-13T16:39:07.874Z"
+  },
+  "2021-exam-112": {
+   "st": "on",
+   "t": "2026-12-14T04:52:09.685Z"
   }
- }
+ },
+ "progress": {}
 }
