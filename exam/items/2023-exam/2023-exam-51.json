@@ -9,10 +9,10 @@
   "위장관조영술",
   "조영증강CT"
  ],
- "answer": "2",
- "answer_source": "원문 의견",
- "explanation": "위궤양으로 헬리코박터 제균요법과 PPI 치료를 마친 뒤 추적내시경에서 궤양이 치유된 상태이므로, 다음 단계는 제균 성공 여부를 확인하는 것이다. 요소호기검사 또는 대변항원검사를 항생제 종료 4주 이상, PPI 중단 2주 이상 후에 시행해야 위음성을 피할 수 있다. CLO 검사는 내시경 조직검사 시점의 감염만 반영하므로 치료 후 확인에는 적합하지 않고, 치유된 반흔에서 조직검사는 필요하지 않다. 제균이 확인되지 않으면 구제요법을 시행한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
- "explanation_source": "medical-qa",
+ "answer": "3",
+ "answer_source": "oe",
+ "explanation": "정답은 3번 요소호기검사이다. CLO 양성 위궤양에서 제균치료와 PPI 투여 후 내시경상 궤양이 사라진 것은 점막 치유를 의미할 뿐 H. pylori 제균 성공을 보장하지 않으므로 요소호기검사로 제균 여부를 확인해야 한다. 요소호기검사는 비침습적이며 제균 후 재발·궤양 재발 위험을 줄이기 위해 시행하되, PPI는 위음성을 유발할 수 있어 중단 후 검사한다. 치유된 양성 궤양에서 routine 조직검사는 불필요하고, 위장관조영술이나 조영증강CT는 제균 확인 목적의 검사가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 질의해 정리했습니다.",
+ "explanation_source": "rewrite-oe",
  "images_hint": [],
  "flags": [
   "split"

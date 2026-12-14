@@ -10,9 +10,9 @@
   "Widal test"
  ],
  "answer": "2",
- "answer_source": "vision",
- "explanation": "정답은 2번 influenza A/B antigen이다. 39.2도 발열, 근육통, 기침·콧물·인후통이 있고 7세 아들이 5일 전 유사 증상 후 호전된 가족 내 유행 양상은 인플루엔자에 합당하다. 혈액검사에서 백혈구와 CRP가 정상 범위이고 흉부 X선도 국소 침윤이 없어 세균성 폐렴 가능성은 낮다. 따라서 인플루엔자 A/B 항원 검사를 추가한다. 사진은 화질이 낮지만 뚜렷한 침윤은 확인되지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
- "explanation_source": "vision",
+ "answer_source": "pplx",
+ "explanation": "정답은 2번 influenza A/B antigen이다. 급성 발열과 전신 근육통, 기침·콧물·인후통이 있고 가족 내 유사 증상 접촉력이 있으며, 백혈구는 정상이면서 림프구 우세이고 CRP도 정상 범위여서 인플루엔자 같은 바이러스성 호흡기 감염이 가장 의심된다. 따라서 초기 추가 검사로 influenza A/B antigen을 시행한다. pneumococcal antigen은 세균성 폐렴에서 국소 침윤과 호중구 증가가 동반될 때 고려하고, mycoplasma antibody는 서서히 진행하는 마른기침과 비정형 폐렴 양상에서 주로 생각한다. Widal test는 장티푸스 검사로 호흡기 증상과 근육통 중심의 이번 임상상에는 맞지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 질의해 정리했습니다.",
+ "explanation_source": "rewrite-pplx",
  "images_hint": [
   "흉부 X선 사진"
  ],

@@ -10,9 +10,9 @@
   "folate"
  ],
  "answer": "1",
- "answer_source": "pplx",
- "explanation": "정답은 1번 EPO iv이다. CKD on HD 환자에서 normo-normo anemia이고 페리틴·TSAT 등 철 관련 검사와 B12·엽산이 정상이라면 신성 빈혈, 즉 EPO 결핍이 가장 합당하므로 EPO 투여가 적절하다. 헷갈리는 3번 ferrous iv는 철결핍이 확인되지 않아 근거가 약하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
- "explanation_source": "fix-pplx",
+ "answer_source": "oe",
+ "explanation": "정답은 1번 EPO iv입니다. CKD on HD 환자의 빈혈은 신장에서 EPO 생성이 감소한 상대적 EPO 결핍이 주된 기전이므로, Hb 외 빈혈 관련 검사가 정상이고 철분결핍이나 B12/엽산 결핍이 배제되면 ESA 투여가 적절합니다. 혈액투석 환자에서는 EPO를 정맥으로 투여할 수 있습니다. ferrous po/iv는 철분결핍이 확인될 때 고려하고, vitB12나 folate는 결핍이 있을 때만 보충하므로 이 환자에서는 우선 치료가 아닙니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 질의해 정리했습니다.",
+ "explanation_source": "rewrite-oe",
  "images_hint": [],
  "flags": [],
  "year": 2021,

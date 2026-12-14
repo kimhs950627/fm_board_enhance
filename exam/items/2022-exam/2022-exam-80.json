@@ -9,9 +9,9 @@
   "glimepiride"
  ],
  "answer": "1",
- "answer_source": "원문",
- "explanation": "정답은 1번 식이요법 후 재검사입니다. 한국에서는 임신 24~28주 100g 경구 당부하 검사에서 2가지 이상 기준을 충족하면 임신성 당뇨병으로 진단합니다[1][2]. 진단 후에는 영양요법과 운동 등 생활요법이 우선이며[4], 생활요법으로 혈당이 조절되지 않을 때 인슐린을 1차 선택으로 고려합니다[4]. 메트포르민·글리벤클라미드 등 대안 약제 근거는 이 문서에서 확인되지 않아[4], 초기 선택으로 약물을 바로 고르는 오답은 적절하지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity 를 참고해 정리했습니다.",
- "explanation_source": "oe",
+ "answer_source": "oe",
+ "explanation": "정답은 1번 식이요법 후 재검사입니다. 100g 경구 당부하 검사에서 공복 102, 1시간 190, 2시간 160은 Carpenter-Coustan 기준(공복 ≥95, 1시간 ≥180, 2시간 ≥155, 3시간 ≥140) 중 2개 이상을 만족해 임신성 당뇨로 진단됩니다. 진단 직후에는 약물부터 시작하지 않고 의학적 영양요법과 자가혈당측정을 먼저 시행하며, 목표 혈당에 도달하지 못할 때 insulin을 우선 고려합니다. metformin은 insulin에 비해 일차 선택이 아니고, glimepiride는 임신성 당뇨 치료에 권고되지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 질의해 정리했습니다.",
+ "explanation_source": "rewrite-oe",
  "images_hint": [],
  "flags": [
   "split",

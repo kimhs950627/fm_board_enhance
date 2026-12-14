@@ -10,9 +10,9 @@
   "ACEi"
  ],
  "answer": "1",
- "answer_source": "pplx",
- "explanation": "정답은 1) 경과관찰이다. 진료실 혈압이 160/100이었으나 30분 안정 후 135/80으로 떨어졌고 표적장기 손상 소견이 제시되지 않아 일시적 상승 또는 백의고혈압 가능성이 높다. 따라서 즉시 항고혈압제를 시작하기보다 가정혈압과 활동혈압을 확인하며 경과관찰하는 것이 적절하다. CCB나 ACEi는 지속성 고혈압이 확인되지 않은 상태에서 선택할 근거가 부족하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
- "explanation_source": "fix-pplx",
+ "answer_source": "oe",
+ "explanation": "정답은 1번 경과관찰입니다. 진료실에서 처음에는 160/100으로 높았으나 30분 안정 후 135/80으로 정상화되어 백의고혈압 가능성이 높고, 이 경우 즉시 항고혈압제를 시작하기보다 가정혈압 또는 24시간 활동혈압측정으로 진료실 밖 혈압을 확인하며 생활습관 교정과 추적관찰을 합니다. 베타차단제나 CCB, ACEi는 지속적 고혈압이 확인될 때 고려하며, 벤조디아제핀은 혈압 조절 목적으로 사용하지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 질의해 정리했습니다.",
+ "explanation_source": "rewrite-oe",
  "images_hint": [],
  "flags": [
   "split"

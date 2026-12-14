@@ -9,9 +9,9 @@
   "항생제"
  ],
  "answer": "2",
- "answer_source": "원문",
- "explanation": "정답은 2번 NSAIDs이다[1][4]. 동상 재가온 후 통증에는 이부프로펜 등 NSAIDs 투여가 제안된다[1][4]. 수포는 맑은 수포는 선택적으로 배액하고 출혈성 수포는 그대로 두며 일률적으로 터뜨리지 않는다[4]. 비비거나 주무르는 것은 조직 손상을 늘릴 수 있어 금지된다[4][2]. 항생제는 제시된 근거에서 일상적 처치로 확인되지 않는다[4].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "oe",
+ "explanation": "정답은 2번 NSAIDs를 준다입니다. 동상은 따뜻한 곳에서 재가온한 뒤 통증과 염증 반응이 나타나며, NSAIDs는 진통과 함께 프로스타글란딘 억제를 통해 혈전 진행과 조직손상을 줄이는 데 도움이 됩니다. 수포는 감염 예방을 위해 터뜨리지 않고 무균적으로 보존해야 하며, 두 손을 비비거나 주무르면 조직손상을 악화시킬 수 있습니다. 항생제는 명확한 감염 징후가 있을 때 사용하는 것이 원칙입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 질의해 정리했습니다.",
+ "explanation_source": "rewrite-oe",
  "images_hint": [],
  "flags": [],
  "year": 2022,

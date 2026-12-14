@@ -9,10 +9,10 @@
   "dapagliflozine",
   "TZD"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "정답을 확정할 수 없다. 간부전과 신부전이 동반되면 메트포르민은 부적절하고[1], 저혈당 위험을 피하는 약제를 고려해야 한다[6]. 그러나 근거 문서만으로 vildagliptin, dapagliflozin, TZD 중 우선순위를 정할 수 없다[6].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer": "4",
+ "answer_source": "oe",
+ "explanation": "정답은 4번 dapagliflozin이다. 이 환자는 간효소 상승과 Cr 1.6으로 간·신기능 저하가 동반되어 metformin은 lactic acidosis 위험으로 금기이고, glimepiride는 저혈당 위험이 커지며, TZD는 활동성 간질환에서 금기이다. Vildagliptin도 AST/ALT가 정상상한의 3배를 넘는 중증 간장애에서는 권장되지 않고 신기능에 따라 용량 조절이 필요하다. Dapagliflozin은 저혈당 위험이 낮고 신기능 저하에서도 eGFR 기준 내 사용할 수 있어 비교적 선택 가능하나, 탈수와 정상혈당성 케톤산증을 모니터링해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 질의해 정리했습니다.",
+ "explanation_source": "rewrite-oe",
  "images_hint": [],
  "flags": [
   "no_qnum"

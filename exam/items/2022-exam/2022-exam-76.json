@@ -9,10 +9,10 @@
   "omega",
   "fibrates"
  ],
- "answer": "fibrates",
- "answer_source": "작성자",
- "explanation": "정답은 5번 fibrates이다. 중성지방이 400 mg/dL 이상이면 LDL-C를 직접 측정하도록 권고하며[2], 스타틴이 1차 선택약제라는 기본 원칙은 있으나[1] 이 문항의 높은 중성지방혈증에서는 fibrate가 필요한 처치로 기록되어 있다. ezetimibe 등 대안 약제의 구체적 근거는 이 문서에서 확인되지 않는다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity 를 참고해 정리했습니다.",
- "explanation_source": "oe",
+ "answer": "5",
+ "answer_source": "oe",
+ "explanation": "정답은 5번 fibrates이다. 중성지방이 650 mg/dL로 500 이상인 고중성지방혈증에서는 급성췌장염 위험을 줄이기 위해 fibrate를 우선 고려한다. 이 환자는 음주와 낮은 HDL, 높은 TG를 보이므로 금주와 생활습관 교정을 병행해야 한다. statin은 LDL 중심의 동맥경화 예방이 주목적이라 이 상황의 일차 선택은 아니고, omega-3는 보조적이며 ezetimibe도 TG 강하 일차약이 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 질의해 정리했습니다.",
+ "explanation_source": "rewrite-oe",
  "images_hint": [],
  "flags": [
   "1교시"

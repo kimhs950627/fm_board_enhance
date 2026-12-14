@@ -10,9 +10,9 @@
   "24-hour ambulatory blood pressure monitoring"
  ],
  "answer": "5",
- "answer_source": "없음",
- "explanation": "정답은 5번 24시간 활동혈압 감시이다. 진료실 혈압 154/100 mmHg는 한국 기준 고혈압 범위이나 가정혈압 130/80 mmHg와 불일치하므로, 단회 진료실 측정으로 진단하지 않고 진료실 외 혈압으로 확인해야 한다[1][2][5]. 다른 검사들은 이 환자에서 문서상 적응이 확인되지 않은 이차성 원인·표적장기 평가이므로 우선 조치로 볼 수 없다[5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "pplx",
+ "explanation": "정답은 5번 24-hour ambulatory blood pressure monitoring이다. 진료실 혈압은 154/100 mmHg로 높지만 가정 혈압이 130/80 mmHg이고 표적장기 손상이나 이차성 고혈압을 시사하는 소견이 없어 백의고혈압 가능성을 감별해야 하므로 24시간 활동혈압 측정이 가장 적절하다. 심초음파는 좌심실비대 등 표적장기 평가가 필요한 경우에 고려하고, 신동맥 도플러는 젊은 발병·저칼륨혈증·복부 잡음 등 이차성 고혈압 단서가 있을 때 시행한다. ABI나 복부 CT도 말초동맥질환 또는 이차성 원인을 시사하는 임상 소견이 있을 때 우선한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 질의해 정리했습니다.",
+ "explanation_source": "rewrite-pplx",
  "images_hint": [],
  "flags": [],
  "year": 2025,

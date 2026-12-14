@@ -9,9 +9,9 @@
   "암"
  ],
  "answer": "2",
- "answer_source": "pplx",
- "explanation": "근거에서 정확한 문항은 확인되지 않았지만, 신장요로 문제라는 단서와 보기 중 신장 염증을 직접 가리키는 것은 nephritis이다. vasculitis는 전신 혈관염, -ritis는 비특이적 표현, 암은 염증성 신장요로 범주와 거리가 있어 오답으로 정리된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
- "explanation_source": "fix-pplx",
+ "answer_source": "oe",
+ "explanation": "정답은 2번, nephritis(신염)이다. 신장요로 증상에서 혈뇨·단백뇨와 부종, 고혈압 또는 신기능 저하가 함께 나타나면 사구체신염을 우선 고려하며, 요침사에서 변형 적혈구나 적혈구 원주가 보이면 사구체성 출혈을 시사한다. vasculitis는 전신 혈관염이 신장을 침범할 때 신염 양상을 보일 수 있으나 원발성 신염보다 먼저 단정하지 않고, 암은 혈뇨의 감별 원인으로 포함되지만 급성 신염의 전형적 소견만으로는 우선순위가 낮다. 따라서 보기 중에서는 nephritis가 가장 적합하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 질의해 정리했습니다.",
+ "explanation_source": "rewrite-oe",
  "images_hint": [],
  "flags": [
   "vague_stem",

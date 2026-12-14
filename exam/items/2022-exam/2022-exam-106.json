@@ -9,10 +9,10 @@
   "Echocardiography",
   "treadmill test 등"
  ],
- "answer": "tilt test, Echo",
- "answer_source": "원문",
- "explanation": "기록된 정답은 tilt test와 심초음파(Echo)이다. 실신은 갑작스럽고 짧은 완전 의식소실 후 자발적으로 회복되는 상태로 정의되며[1], 초기 평가는 병력·과거력·신체검사·심전도에 기반한다[3]. 심장 원인이 의심되면 상세 검사와 입원 평가를 고려한다[4]. 다만 근거 문서에는 tilt test와 심초음파의 구체적 적응이 없고, 국내 지침 발췌에도 실신 임상 내용이 없어 한국 기준과의 차이는 제시할 수 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer": "2,4",
+ "answer_source": "oe",
+ "explanation": "정답은 2) Tilt test와 4) Echocardiography입니다. 무서운 영화를 보다가 발생한 실신은 정서적 자극에 의한 미주신경성(반사성) 실신을 시사하며, 심전도가 정상이어도 반사성 실신이 의심되면 tilt test로 진단을 확인할 수 있습니다. Echocardiography는 심구조질환을 배제해 심장성 실신과 감별하는 데 필요합니다. Holter monitoring은 부정맥이 의심될 때, EEG는 경련이 의심될 때, Treadmill test는 운동 중 실신에서 고려하므로 이 환자에서는 우선순위가 낮습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 에 문항을 질의해 정리했습니다.",
+ "explanation_source": "rewrite-oe",
  "images_hint": [],
  "flags": [
   "uncertain"

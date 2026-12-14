@@ -10,9 +10,9 @@
   "enhanced external counterpulsation"
  ],
  "answer": "3",
- "answer_source": "vision",
- "explanation": "정답은 3번 항혈소판제 치료입니다. 흉통은 운동 시 발생하고 안정 시 완화되는 안정형 협심증 양상이며, CT에서 관상동맥 확장과 구불구불한 주행이 보여 관상동맥 확장증을 시사합니다. 폐색성 병변이 확인되지 않으면 PCI나 CABG는 우선하지 않고 항혈소판제와 위험인자 조절을 시행합니다. 생활습관 개선도 중요하지만 단일 조치로는 항혈소판제가 더 적절합니다. 화질이 낮아 혈전 여부는 확정하지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
- "explanation_source": "vision",
+ "answer_source": "pplx",
+ "explanation": "정답은 3번 antiplatelet therapy입니다. 계단이나 뛸 때 생기는 전형적 운동성 흉통과 왼쪽 어깨 방사통, 숨참은 안정형 협심증에 합당하므로 항혈소판제를 포함한 약물치료가 우선입니다. 관상동맥 CT에서 유의한 협착이 있더라도 좌주간부나 삼지혈관 등 고위험 해부학이 아니고 증상이 약물로 조절 가능하면 PCI나 CABG를 먼저 선택하지 않습니다. therapeutic lifestyle change는 중요하지만 단독 조치가 아니며, PCI는 불응성 증상이나 고위험 병변에서 고려합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 에 문항을 질의해 정리했습니다.",
+ "explanation_source": "rewrite-pplx",
  "images_hint": [
   "심장과 관상동맥의 3D 재구성 이미지",
   "관상동맥 컴퓨터단층촬영 이미지",
