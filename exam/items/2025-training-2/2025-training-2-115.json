@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "혈액검사는 Hb 7.4 g/dL의 심한 소구성 저색소성 철결핍성 빈혈을 보이고, 자궁초음파는 자궁강 내 다수의 낭성 공간과 고에코성 조직이 혼재된 병변을 시사한다. 그러나 제시된 선지는 간경변, 간혈관종, 간세포암, 전이성간암 등 간 병변이어서 문항 및 자궁 영상과 불일치한다. 또한 화질 저하와 반사광으로 내부 미세 구조가 불명확하므로 선지 번호를 확정할 수 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "자궁 초음파 사진 (UT Long)",
   "간 초음파 사진. 간 우엽에 경계가 불분명한 저에코성 병변이 있고, 두 개의 점선 측정 표시가 있다."

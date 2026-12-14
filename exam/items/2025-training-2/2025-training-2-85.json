@@ -9,10 +9,10 @@
   "sodium bicarbonate IV",
   "Calcium carbonate IV"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "vision",
+ "explanation": "정답은 3) DC cardioversion입니다. 심전도는 화질이 낮지만 불규칙한 좁은 QRS 빈맥과 뚜렷한 P파 소실, 기저선 요동이 보여 심방세동으로 판단됩니다. 혈압 98/62 mmHg와 가슴 불편감이 있어 혈역학적으로 불안정한 빈맥으로 볼 수 있습니다. 이 경우 약물보다 동기화 심율동전환이 우선입니다. 베라파밀은 저혈압에서 주의해야 합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "12유도 심전도. I, II, III, aVR, aVL, aVF, V1~V6 파형이 그려져 있고, 하단에 Speed: 25 mm/s, Limb: 10.0 mm/mV, Chest: 10.0 mm/mV, 40~1: 10Hz, 50Hz, E9, 12L1, PH080A, F1 이 표시되어 있다."
  ],

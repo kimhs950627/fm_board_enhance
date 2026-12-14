@@ -9,10 +9,10 @@
   "Imipramine",
   "Valproic acid"
  ],
- "answer": "Modafinil",
- "answer_source": "원문",
- "explanation": "제공된 근거는 불면장애의 일차 치료와 OSA·RLS 감별을 중심으로 하며, 이 문항의 약물 선택을 뒷받침하는 내용이 없다[1][2]. 따라서 근거 문서만으로 정답을 확정할 수 없어 정답을 비워 둔다[1]. 근거 범위에서는 약물을 CBT-I 불가·실패 시 단기·최저용량으로 고려한다는 원칙만 확인된다[1]. 약물별 적응은 제시되지 않아 선지 선택은 하지 않는다[2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer": "2",
+ "answer_source": "pplx",
+ "explanation": "정답은 2번 Modafinil이다. 낮 졸림과 수면마비, 힘 빠짐(탈력발작)은 기면증을 시사하며, 근거에서 Modafinil이 국내에서 낮 졸림의 일차 치료제라고 제시하였다. Pemoline은 간독성으로 철수된 과거 자극제이므로 적절하지 않다. Gabapentin, Imipramine, Valproic acid는 이 근거에서 해당 증상의 일차 치료로 제시되지 않았다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "no_qnum"

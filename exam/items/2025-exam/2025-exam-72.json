@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "pplx",
- "explanation": "정답은 2) 응급 ERCP입니다. 발열, 황달, 우상복부 통증과 저혈압 및 담즙정체성 간기능 이상은 급성 담관염을 시사하며, 급성 담관염이 있으면 ERCP 적응이 됩니다[4]. 단순 금식 및 수액치료만으로는 담관 폐쇄와 감염을 해결하지 못하므로 가장 적절한 처치는 응급 ERCP입니다[4]. 제시된 국내 지침 발췌에는 구체 기준이 없어 한국 고유 차이는 확인할 수 없습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "explanation": "담석성 췌장염에 상행성 담관염이 동반된 양상으로, 발열·황달·저혈압과 총빌리루빈 및 ALP/GGT 상승이 있어 응급 ERCP를 통한 담관 배액이 가장 적절하다. 금식 및 수액치료는 필요하지만 담관 폐쇄와 감염원 조절을 해결하지 못한다. MRCP는 진단 평가에는 도움이 되나 응급 배액을 지연시킬 수 있어 이 상황에서는 우선 처치가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "split"

@@ -9,10 +9,10 @@
   "intrauterine device",
   "conjugate Estrogen"
  ],
- "answer": "4",
+ "answer": "2",
  "answer_source": "pplx",
- "explanation": "기록된 정답은 4번 자궁내장치(IUD)이다[7]. 다만 근거 문서에는 IUD나 무월경 치료에 대한 직접 언급이 없어 기전과 적응은 문서 범위에서 확정할 수 없다[7]. 문서에서는 PCOS를 당뇨병과 심혈관 질환 위험이 높은 대사증후군의 한 형태로 보아 대사 평가가 중요하다고만 제시한다[7].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "explanation": "정답은 2번 metformin이다. PCOS에서 비만과 인슐린저항성 같은 대사 이상이 동반되면 metformin을 우선 고려할 수 있고, 이는 testosterone 증가와 무월경의 대사적 측면을 겨냥하는 선택이다. 헷갈리는 5번 conjugate estrogen은 월경 유도에는 가까울 수 있으나 PCOS의 표준 단독 치료로 보기 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "split"

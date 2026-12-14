@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3번 ibandronate이다. 그림은 좌측 대퇴골 골밀도 검사 영상으로 보이나 화질이 낮아 세부 수치는 판독할 수 없다. 문제에서 제시된 T값 -2.0과 어머니의 고관절 골절 병력은 폐경 후 여성에서 골절 위험을 높이는 소견이다. 골감소증 범위라도 고위험군이면 약물 치료를 고려하며, 경구 비스포스포네이트인 ibandronate가 적절하다. vitamin D 단독은 골량 유지 치료로 부족하고 다른 약제들은 이 상황의 일차 선택으로 제시하기 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "척추 골밀도 검사 이미지와 T-점수 그래프 및 표",
   "고관절 골밀도 검사 이미지와 T-점수 그래프 및 표",

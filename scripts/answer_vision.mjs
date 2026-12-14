@@ -16,6 +16,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { complete } from "./llm.mjs";
+import { fillMissingAnswer } from "./answer_lookup.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const ITEMS_DIR = path.join(ROOT, "exam", "items");
@@ -223,8 +224,10 @@ async function main() {
       const byId = new Map(items.map((x) => [t(x.id), x]));
       for (const row of batch) {
         const hit = byId.get(row.data.id);
-        if (!hit) continue;
-        save(row, hit, Boolean(brief));
+        // 정답이 비어 있으면 OE(실패 시 pplx)로 가장 적절한 보기 하나를 새로 찾는다
+        const answered = await fillMissingAnswer(row.file, JSON.parse(fs.readFileSync(row.file, "utf8")));
+        if (!hit && !answered) continue;
+        save(row, hit || { explanation: "" }, Boolean(brief));
       }
       done += batch.filter((row) => byId.has(row.data.id)).length;
       log(`배치 ${Math.floor(i / BATCH) + 1} — ${batch.filter((row) => byId.has(row.data.id)).length}/${batch.length} 저장 (누적 ${done}/${target.length})`);

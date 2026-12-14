@@ -7,10 +7,10 @@
   "우측 혼합성..",
   "우측 전음성.."
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "린네/웨버 검사의 실제 판독 소견이 제시되지 않아 정답을 확정할 수 없다. 근거 문서는 돌발성 감각신경성 난청에서 순음청력검사를 필수로 하고 전음성 난청을 먼저 배제하라고만 한다[5]. 검사 소견 없이 우측 감각신경성·혼합성·전음성 난청을 구분할 수 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer": "3",
+ "answer_source": "pplx",
+ "explanation": "정답은 3) 우측 전음성 난청이다. 제시된 린네/웨버 검사에서 우측으로 웨버 편측화되고 우측 린네가 음성(골도>기도)으로 판독되면 전음성 난청에 가장 합당하다. 혼합성 난청은 골도도 함께 감소해 린네/웨버만으로 구분이 어렵고, 감각신경성 난청은 웨버가 건측으로 편측화되는 양상이라 덜 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "보기일부"

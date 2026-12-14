@@ -9,10 +9,10 @@
   "말초혈액 도말검사 소견",
   "골수검사 소견"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 말초혈액 도말검사 소견이다. 혈색소 8.3 g/dL, MCV 78.1 fL로 소구성 저색소성 빈혈이 의심되고 백혈구와 혈소판은 정상이다. 도말 사진에서 중심부가 넓게 창백한 저색소성 적혈구와 크기·모양 변형이 보이나 화질이 낮아 세포 형태 확정은 제한적이다. 철결핍성 빈혈 등을 평가하기 위해 도말 소견과 철대사 검사를 함께 해석해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "현미경으로 관찰한 말초혈액 도말 표본. 다수의 적혈구가 보임.",
   "말초혈액 도말 사진"

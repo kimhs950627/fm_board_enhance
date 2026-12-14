@@ -18,6 +18,7 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { complete } from "./llm.mjs";
 import { collect as collectKorean } from "./guideline_kr.mjs";
+import { fillMissingAnswer } from "./answer_lookup.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const ITEMS_DIR = path.join(ROOT, "exam", "items");
@@ -297,6 +298,20 @@ async function main() {
       continue;
     }
     notifyProgress(`fm_board_enhance 해설 ${index}/${targets.length} 주제 — 누적 ${done}문항 저장`);
+    // 해설을 쓰기 전에 정답이 비어 있으면 OE→pplx 로 가장 적절한 보기 하나를 찾는다
+    for (const row of group.rows) {
+      if (t(row.answer)) continue;
+      try {
+        const hit = await fillMissingAnswer(row.file, row);
+        if (hit) {
+          row.answer = hit.answer;
+          log(`  정답 보강 ${row.id} → ${hit.answer} (${hit.source})`);
+        }
+      } catch (error) {
+        log(`  정답 보강 실패 ${row.id}: ${error.message.slice(0, 70)}`);
+      }
+    }
+
     const rows = LIMIT ? group.rows.slice(0, LIMIT) : group.rows;
     for (let i = 0; i < rows.length; i += PER_TOPIC) {
       const batch = rows.slice(i, i + PER_TOPIC);

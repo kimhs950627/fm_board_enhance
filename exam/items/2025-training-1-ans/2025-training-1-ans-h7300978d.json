@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답 선지는 없음이다. 두피의 다발성 탈모반, 짧게 부러진 모발, 인설과 홍반, 친구들에서의 동일 병변은 두부백선에 합당하다. 치료는 경구 항진균제인 griseofulvin 또는 terbinafine이 필요하며, 제시된 acyclovir·cephalexin·tetracycline·ciprofloxacin·prednisolone은 적절하지 않다. 사진 화질상 KOH 도말이나 모발 현미경 소견은 확인할 수 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "손으로 아이의 두피를 벌려 벌겋고 각질이 일어난 피부 병변을 보여주는 사진",
   "뒤통수와 목덜미에 황색 인설과 홍반이 있는 소아의 모습"

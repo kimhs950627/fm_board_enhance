@@ -9,10 +9,10 @@
   "경막외출혈",
   "뇌하수체선종"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 뇌하수체선종이다. 안장 및 안장위 부위 종괴와 프로락틴 상승, T3 감소는 종괴의 뇌하수체 줄기 압박에 의한 stalk effect와 중추성 갑상선기능저하로 설명된다. 프로락틴 80 µg/L는 거대선종 자체 분비보다 줄기 압박에 합당하다. 영상 화질이 낮아 미세 소견 확정은 어렵지만 종괴 위치와 호르몬 조합상 뇌하수체선종이 가장 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "뇌 CT 및 MRI 영상 4장",
   "뇌 CT 및 MRI 영상 4개",

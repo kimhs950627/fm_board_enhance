@@ -9,10 +9,10 @@
   "기관지천식",
   "유육종증"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 기관지천식이다. 23세 남자가 4개월간 기침이 지속되고 감기 후 악화되며 주 1-2회, 운동 후 발생하고 쌕쌕거림을 보인다. 발열과 가래가 없고 호흡음이 정상이며 흉부 X선에서 국소 병변이 없어도 천식은 가능하다. 급성 기관지염은 4개월 지속과 맞지 않고, 부비동염·사이질폐질환·유육종증은 임상상과 흉부 X선 소견이 덜 부합한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진"
  ],

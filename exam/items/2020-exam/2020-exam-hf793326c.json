@@ -8,10 +8,10 @@
   "furocemide",
   "normal saline"
  ],
- "answer": "4",
- "answer_source": "원문",
- "explanation": "문서 범위에서는 ST 상승이 있으면 즉각적인 재관류 결정이 필요하고, 급성 관상동맥 폐색이 의심되면 심초음파로 벽운동 이상을 확인할 수 있다고만 제시한다[3][4]. 제시된 선택지 중 수액·이뇨제·혈관확장제·베타차단제의 선택을 뒷받침하는 근거는 문서에 없다[3][4]. 따라서 정답을 확정할 수 없고, ST 상승과 심부전 소견이 동반된 상황에서는 재관류 결정과 전문과 협진이 핵심이라는 일반 원칙만 설명할 수 있다[3][4].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer": "3",
+ "answer_source": "pplx",
+ "explanation": "정답은 3) furocemide이다. 폐하부 수포음, S3, 경정맥 확장, 양하지 부종과 산소투여 중 산소포화도 91%는 급성 폐울혈을 동반한 심부전을 시사하므로 이뇨제가 가장 적절하다. Metoprolol은 급성 폐울혈 상황에서 악화 위험이 있어 피하고, normal saline은 폐울혈을 악화시킨다. Nitroprusside는 혈압 조절용 혈관확장제로 이 환자의 우선 치료로 보기 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "split"

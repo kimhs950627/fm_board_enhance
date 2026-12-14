@@ -7,10 +7,10 @@
   "면역글로불린",
   "2주뒤재검"
  ],
- "answer": "1",
+ "answer": "3",
  "answer_source": "pplx",
- "explanation": "근거 문서는 풍진 보편 선별을 중단하고 선택적 선별을 고려한다는 정도만 제시한다[1][2]. 접촉 후 IgM/G 음성에서 안심시키기, 면역글로불린, 2주 뒤 재검 중 무엇을 선택할지는 문서에 없다. 따라서 문서 범위에서는 정답을 확정할 수 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "explanation": "정답은 3) 2주 뒤 재검이다. IgG와 IgM이 모두 음성이면 풍진 면역이 없는 상태이며 접촉 후 감염 여부를 즉시 판단할 수 없으므로, 2주 뒤 재검하여 혈청학적 변화를 확인하는 것이 가장 적절하다. 1) 안심시키기만 하기는 면역이 없는 임산부에서 부적절하다. 면역글로불린은 근거에서 적응이 확인되지 않아 이 상황의 정답으로 선택하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "uncertain_answer"

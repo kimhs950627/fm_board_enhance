@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 허혈성 뇌경색이다. 69세 남성에서 좌측 측두엽 피질과 피질하 백질을 침범하는 T2 고신호 병변과 주변 부종은 급성 허혈성 병변에 합당하다. 당뇨, 아스피린 및 지질저하제 복용력과 시야 증상 등 혈관위험인자도 이를 뒷받침한다. 다만 제시된 MRI 화질이 낮아 미세 구조 평가는 제한적이므로 영상만으로 다른 원인을 완전히 배제할 수는 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "뇌 MRI 축상면 사진"
  ],

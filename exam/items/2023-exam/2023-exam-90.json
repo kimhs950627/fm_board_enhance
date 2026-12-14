@@ -9,10 +9,10 @@
   "무작위? 암때나? 여든 random한 시간 대의 spot urine protein /creatinine ratiO",
   "아침 첫 소변 spot urine protein / creatinine ratiO"
  ],
- "answer": "항결핵제",
- "answer_source": "회상",
- "explanation": "정답을 확정할 수 없다[1]. 문항은 밀리어리 결핵의 항결핵제를 묻는 것으로 보이나 선택지가 모두 소변 단백 검사여서 문항과 선택지가 불일치한다[1]. 근거 문서에는 밀리어리 결핵 치료에 대한 직접 내용이 없어 개념 설명만 한다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer": "5",
+ "answer_source": "pplx",
+ "explanation": "보기 중 가장 적절한 것은 아침 첫 소변 spot urine protein/creatinine ratio입니다. KDOQI와 KDIGO 근거는 단백뇨 평가에서 첫 아침 소변 spot 검체를 선호하며, 이는 시간대에 따른 변동을 줄이고 24시간 단백 정량과의 상관성을 높이기 때문입니다. 무작위 시간대 spot urine protein/creatinine ratio는 변동성이 커서 덜 선호됩니다. 문항 제목과 보기의 불일치는 있으나, 제시된 보기만으로는 5번이 가장 근거에 부합합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"

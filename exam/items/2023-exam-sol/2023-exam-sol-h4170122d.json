@@ -7,10 +7,10 @@
   "타석증",
   "볼거리"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": "제공된 근거에는 침샘염, 타석증, 볼거리의 감별 진단 내용이 없습니다. 식후 턱 통증과 재발성이라는 임상상만으로 정답을 확정할 수 없습니다. 따라서 개념 설명만 제시합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer": "2",
+ "answer_source": "pplx",
+ "explanation": "정답은 2) 타석증이다. 식사 후 턱 통증이 재발하고 압통이 없다는 점은 침샘관 폐쇄에 의한 타석증에 가장 부합한다. 급성 침샘염은 압통과 부종이 동반되는 경우가 많아 감별에서 덜 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "ocr",

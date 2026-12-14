@@ -9,10 +9,10 @@
   "medullary thyroid carcinoma",
   "anaplastic thyroid carcinoma"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5) anaplastic thyroid carcinoma입니다. 고령에서 목 종괴가 갑자기 커지고 호흡곤란이 생긴 점, 단단한 결절과 주변 림프절 촉진은 미분화갑상선암에 합당합니다. 초음파는 화질이 낮아 세부 소견을 확정하기 어렵지만 불규칙 저에코와 주변 침범 양상은 악성을 시사합니다. 급격한 성장과 압박 증상이 핵심 단서입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "갑상선 초음파 사진"
  ],

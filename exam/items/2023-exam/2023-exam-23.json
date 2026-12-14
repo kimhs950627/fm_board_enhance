@@ -10,9 +10,9 @@
   "2주후 혈액검사재검"
  ],
  "answer": "1",
- "answer_source": "원문",
- "explanation": "정답은 1번 티록신 복용이다. TSH 상승과 FT4 저하, TPO 항체 양성은 원발성 현성 갑상선기능저하증에 합당하며 levothyroxine 단독요법이 1차 치료다[1][6]. 중추성은 TSH가 정상 또는 낮아 FT4로 판단하므로 이 경우와 다르고[1], 브로모크립틴·안장 MRI는 문서 범위의 우선 조치가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "pplx",
+ "explanation": "정답은 1) 티록신 복용이다. anti-TPO 양성과 TSH 상승, free T4 감소는 원발성 갑상선기능저하증을 시사하며, 프로락틴 상승도 갑상선기능저하에 동반된 이차성 변화로 설명할 수 있다. 따라서 먼저 티록신을 복용하는 것이 적절하다. 브로모크립틴은 이차성 고프로락틴혈증에 일차 치료가 아니며, 갑상선 스캔이나 안장 MRI는 지금 단계에서 우선 조치가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,

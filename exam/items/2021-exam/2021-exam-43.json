@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "pplx",
- "explanation": "근거 문서는 ASC-US/LSIL과 HPV 양성 조합을 전암병변 위험 4~24%로 보아 질확대경 검사를 시행한다고만 제시합니다[1]. 질확대경 결과가 정상일 때의 추적 간격은 문서에 없습니다[1]. 따라서 1년 후 Pap과 HPV 검사라는 정답을 근거만으로 확정할 수 없습니다[1]. 생검·반복 질확대경·3년 후 Pap 등 다른 선택지의 우열도 제시되지 않습니다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "explanation": "정답은 4) 1년 후 Pap smear & HPV 검사이다. ASC-US이면서 HPV 양성인 경우 colposcopy가 정상이면 즉시 생검을 추가하지 않고, ASCCP 방식으로 약 1년 뒤 Pap과 HPV 검사를 반복한다. 헷갈리는 3) 3개월 후 Pap smear는 이 상황에서 근거가 제시하는 추적 일정이 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "no_answer"

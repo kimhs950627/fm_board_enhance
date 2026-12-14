@@ -9,10 +9,10 @@
   "초음파 검사 상 이상 소견",
   "자기공명영상 상 이상 소견"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 초음파 검사 상 이상 소견이다. 증상은 정중신경 압박을 시사하나 신경전도검사가 정상이므로 초음파에서 정중신경 단면적 증가나 신경종을 확인하는 것이 진단에 도움이 된다. 제시된 사진은 손목 굴곡 자세의 전완 융기만 보여 특이 소견으로 확정하기 어렵다. 자기공명영상은 구조적 원인 감별에 쓰이나 일차 진단 검사로는 초음파가 적합하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "양손을 모으고 손목을 구부린 자세의 사진"
  ],

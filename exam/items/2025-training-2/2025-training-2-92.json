@@ -9,10 +9,10 @@
   "complete bundle branch block",
   "ventricular premature contractions"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 심방조기수축이다. 심전도는 화질이 낮고 반사광이 있어 미세한 조기박동 확인이 제한적이다. 제시된 소견에서는 규칙적인 심박동과 각 QRS 앞 P파가 보이나 일부 유도가 흐릿하다. 맥박 64회/분으로 동성빈맥이나 상심실성빈맥은 아니고, 완전차단이나 심실조기수축 소견도 뚜렷하지 않아 선지 중 심방조기수축이 가장 부합하나 확정 판독은 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "4개의 리드가 나란히 표시된 심전도 스트립. 각 리드에 P파, QRS파, T파가 보임."
  ],

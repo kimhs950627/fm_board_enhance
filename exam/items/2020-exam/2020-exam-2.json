@@ -14,10 +14,10 @@
   "NSAID?",
   "후두경 수술"
  ],
- "answer": "PPI, prokinetics",
- "answer_source": "원문 표시",
- "explanation": "제공된 근거는 A군 연쇄구균 인두염과 편도주위농양 중심이라 역류성 인후두 질환의 치료 약제를 다루지 않습니다. 따라서 PPI와 위장관 운동 촉진제를 정답으로 확정할 수 없습니다. 근거 범위 밖의 약물 선택은 제시하지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer": "5,7",
+ "answer_source": "oe",
+ "explanation": "정답은 5) PPI와 7) 위장관 운동 촉진제이다. 후두인두역류에 의한 목 이물감, 식후 역류감, 후두 부종과 발적에는 위산 억제와 역류 감소가 중심 치료이므로 PPI와 운동 촉진제를 함께 선택한다. 스테로이드 분무나 경구 복용은 후두 염증 완화에 보조적으로 쓰일 수 있으나 이 문항의 두 가지 기본 치료로 고르기엔 덜 적절하다. NSAID는 역류성 후두염에서 피해야 할 약물로 고려된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-oe",
  "images_hint": [],
  "flags": [
   "R-type",

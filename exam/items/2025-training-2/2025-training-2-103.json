@@ -9,10 +9,10 @@
   "천진 여자",
   "천진 여자"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1) 남자이다. 가계도에서 화살표는 여성 환자를 가리키고, 주황색으로 강조된 남성은 환자와 가장 가까운 가족력 대상으로 보인다. 두통은 편두통 등 원발두통에서 가족력이 흔하며, 이중선은 근친 결혼을 시사한다. 화질이 낮아 세부 관계 확정은 어렵지만 강조된 남성이 가장 가까운 관계로 판단된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "가계도"
  ],

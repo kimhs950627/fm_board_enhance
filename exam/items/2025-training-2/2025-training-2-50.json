@@ -9,10 +9,10 @@
   "폐렴",
   "기관지천식"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 기관지천식이다. 2개월 이상 지속되는 마른기침이 밤에 심해지고 흉부 X선과 호흡음이 정상인 점은 기침형 천식을 시사한다. 사진은 화질이 낮아 좌측 중하폐야 음영을 확정하기 어렵고, 문항에서도 흉부 X선 이상이 없다고 하였으므로 영상만으로 다른 진단을 고정하지 않는다. 결핵·폐암·기관지확장증·폐렴을 뒷받침하는 발열, 객혈, 화농성 가래, 국소 호흡음 이상은 뚜렷하지 않다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진"
  ],

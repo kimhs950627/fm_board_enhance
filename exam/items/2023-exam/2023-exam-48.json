@@ -8,10 +8,10 @@
   "분열성",
   "의존성"
  ],
- "answer": "식도내압검사",
- "answer_source": "해설",
- "explanation": "근거 문서에는 사회불안장애와 동반되는 인격장애에 대한 내용이 없어 정답을 확정할 수 없습니다. 문서는 사회불안장애를 과도한 사회적·수행 공포로 설명하고 1차 치료를 SSRI/SNRI 또는 CBT로 제시할 뿐입니다[1][2][3]. 따라서 제시된 인격장애 중 어느 것을 고를지는 이 근거만으로 판단할 수 없습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer": "2",
+ "answer_source": "pplx",
+ "explanation": "정답은 2) 회피성 인격장애이다. 근거에서 사회공포증은 회피성 인격장애와 흔히 동반된다고 제시되어 이 환자의 임상상과 가장 잘 맞는다. 발표 상황을 피하고 사람 앞에 나서기를 회피하는 양상은 회피성 인격장애의 특징과 연결된다. 경계성 인격장애는 정서 불안정과 대인관계 갈등이 중심이어서 이 문항의 핵심 단서와 덜 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "split"

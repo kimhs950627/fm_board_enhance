@@ -10,9 +10,9 @@
   "증상이 나타날 때까지 경과관찰"
  ],
  "answer": "4",
- "answer_source": "원문",
- "explanation": "임신 중에는 수두를 포함한 생백신이 금기이므로 수두 예방접종은 선택할 수 없습니다[3][1]. 그러나 수두 면역글로불린 투여의 적응증과 시기는 제시된 근거에 없어 정답을 확정할 수 없습니다. 수두 항체와 접종력이 모르는 임신부의 노출 후 조치도 문서에 없습니다. 따라서 개념 설명만 가능합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "pplx",
+ "explanation": "정답은 4) 수두 면역글로불린 투여이다. 임신 중 수두 항체 및 접종력을 모르는 상태에서 수두에 노출된 경우 VZIG가 권장되며, 노출 후 약 10일 이내(가능하면 96시간 이내) 투여한다. 생백신인 수두 예방접종은 임신 중 금기이고, 무증상·면역 미확인 상태에서 경구 acyclovir 예방은 권장되지 않는다. 따라서 1번 수두 예방접종은 헷갈리는 오답이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,

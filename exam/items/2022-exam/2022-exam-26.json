@@ -10,9 +10,9 @@
   "수술?"
  ],
  "answer": "2",
- "answer_source": "ai",
- "explanation": "문항 줄기가 확실하지 않아 정답을 확정할 수 없습니다. 급성 비부비동염은 약 4주 미만으로 분류합니다[4]. 바이러스성과 세균성의 치료 구분은 근거 문서에 일반 원칙으로만 제시되어 인용 번호를 붙일 수 없습니다. 따라서 기록된 정답 2번을 확정하지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "pplx",
+ "explanation": "정답은 2) 대증 + anti, 즉 대증요법과 항생제 병용이다. 급성 부비동염에서 세균성 감염이 의심될 때 대증요법에 항생제를 추가하는 것이 가장 적절하다. 스테로이드는 일상적 추가 치료로 권고되지 않아 3)과 4)는 덜 적절하고, 수술은 합병증이나 만성 등 제한된 경우에 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "uncertain"

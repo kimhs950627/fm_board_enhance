@@ -7,10 +7,10 @@
   "가스트린 검사",
   "H.pylori 항체검사"
  ],
- "answer": "가스트린 검사",
- "answer_source": "원문",
- "explanation": "근거 문서에는 가스트린 검사나 24시간 산도검사에 관한 내용이 없어 정답을 확정할 수 없습니다. 문서 범위에서는 소화성궤양 등에서 H. pylori 검사가 권고되고[3], 항체검사는 제균 확인에 쓰지 않는다고만 제시됩니다[2]. 따라서 이 근거만으로는 제시된 선지 중 적절한 검사를 판단할 수 없습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer": "3",
+ "answer_source": "pplx",
+ "explanation": "정답은 3) H. pylori 항체검사이다. Clo 검사가 음성이어도 민감도 한계로 H. pylori 감염을 완전히 배제할 수 없으므로, 빠른 요소분해효소검사 외 방법으로 확인하는 것이 다음 단계다. 항체검사는 감염 여부를 간접적으로 확인할 수 있으나 활동성과 과거 감염을 구분하지 못한다는 점이 단점이다. 24시간 산도검사나 가스트린 검사는 이 상황에서 H. pylori 확인을 위한 우선 검사가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "fragment"

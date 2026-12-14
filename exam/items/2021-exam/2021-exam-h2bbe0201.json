@@ -7,10 +7,10 @@
   "CA 19-9",
   "복부초음파?"
  ],
- "answer": "자궁경부암 검진",
- "answer_source": "원문추정",
- "explanation": "정답을 확정할 수 없습니다. 근거 문서는 자궁경부암이 한국 국가암검진사업 대상이라는 점과 비용 관련 내용만 언급할 뿐, 검진 주기나 2년 이내 미시행 시 권고 기준을 제시하지 않습니다[9][10]. 무증상자에서는 선별검사가 진단검사와 구분된다는 일반 원칙만 적용할 수 있습니다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 자궁경부암 검진이다. 다른 건강검진은 시행했으나 자궁경부암 검사만 2년 이내에 받지 않았으므로 평생 건강관리 차원에서 우선 권유할 검사는 자궁경부암 검진이다. CA 19-9는 무증상 일반인에서 암 선별검사로 권고되지 않아 헷갈릴 수 있으나 적절하지 않다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "추정"

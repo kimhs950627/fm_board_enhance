@@ -8,10 +8,10 @@
   "acute dystonic reaction",
   "drug induced parkinsonism"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "근거 문서는 물질사용장애의 진단과 치료만 다루며, 항정신병약 관련 지연성 운동이상은 다루지 않아 정답을 확정할 수 없습니다[1][2]. 문서 범위에서는 물질사용장애를 DSM-5의 11개 기준으로 평가하고 중증도를 나눈다는 내용만 확인됩니다[1][2][3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
- "explanation_source": "oe",
+ "answer": "2",
+ "answer_source": "pplx",
+ "explanation": "정답은 tardive dyskinesia이다. 조현병 약물을 수년간 복용한 뒤 혀의 꿈틀거림 같은 불수의적 입·얼굴 움직임이 나타나는 것은 지연성 운동이상의 전형적 양상이다. acute dystonic reaction은 보통 약물 시작 초기에 나타나며, drug induced parkinsonism은 떨림·경직·서동을 보이는 경우로 이 증상과는 다르다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "no_answer",

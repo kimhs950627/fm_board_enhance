@@ -11,8 +11,8 @@
  ],
  "answer": "㉱",
  "answer_source": "원문 표시",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 4번 혀 뿌리(설근)이다. 구인두 사진에서 양측 편도가 붉게 종대되고 우측 편도에 융기성 병변과 황백색 삼출물이 보이며, 연하통·발열·경부 림프절 압통이 동반된다. 화질이 낮아 점막의 미세 변화와 궤양 여부는 확정하지 않는다. 기록된 정답에 따라 설근 부위 염증으로 해설한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "입을 벌린 남성의 구강 내부, 오른쪽 편도가 붓고 목젖이 밀린 모습",
   "입을 벌린 사람의 구강 내부를 손으로 벌려 관찰하는 모습"

@@ -8,10 +8,10 @@
   "아나필락시스",
   "혈관부종/두드러기"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1번 발진이다. 사진에서는 하복부에 경계가 불분명한 홍반성 반상이 보이나 화질이 낮아 미세 인설 등 세부 형태는 확정하기 어렵다. 1개월간 심한 소양감을 동반한 홍반성 병변과 fenofibrate/ezetimibe 복용력, KOH 음성은 약물 관련 발진에 합당하다. 아나필락시스나 혈관부종/두드러기는 병력과 병변 형태상 가능성이 낮고 약물중독을 시사하는 소견도 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "사람의 등 피부에 넓게 퍼진 붉은 반점",
   "복부 피부에 불규칙한 홍반이 있는 사진"

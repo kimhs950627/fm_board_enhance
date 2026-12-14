@@ -9,10 +9,10 @@
   "ciprofloxacin",
   "bactrim"
  ],
- "answer": "3,4",
+ "answer": "3",
  "answer_source": "pplx",
- "explanation": "근거 문서에는 요로감염의 정의, 진단기준, 치료 약물, 용량에 관한 임상 내용이 없습니다. 따라서 제시된 소변검사와 CRP만으로 항생제 선택을 확정할 수 없습니다. 문항에 기록된 정답은 3,4로 표시되어 있으나 근거 문서로 선택 이유를 뒷받침할 수는 없습니다. 국내 기준도 제시되지 않아 문서 범위에서는 정답 확정을 보류합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "kr",
+ "explanation": "소변에서 blood 3+, WBC many/hpf로 요로감염이 의심되고 CRP 상승이 동반되어 경험적 항생제 선택이 필요한 상황이다. 근거에서 ceftriaxone은 신우신염 양상의 요로감염에서 경험적 치료로 사용할 수 있는 3세대 cephalosporin으로 제시되어 가장 적절하다. ciprofloxacin은 fluoroquinolone 내성 문제로 경험적 선택이 제한될 수 있어 헷갈리는 오답이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "no_qnum"

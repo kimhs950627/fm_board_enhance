@@ -10,9 +10,9 @@
   "Propylthiouracil"
  ],
  "answer": "1",
- "answer_source": "원문 답(불확실)",
- "explanation": "정답을 확정할 수 없습니다. 제시된 근거에는 통증성 갑상선염의 치료로 naproxen을 사용한다는 내용이 없고, 무통성·분만 후 갑상선염에서 베타차단제로 증상 조절을 언급할 뿐입니다[10]. TSH 억제와 FT4 상승에서는 갑상선중독증 평가 원칙을 적용하되, 원인 감별을 위해 스캔을 고려한다는 정도만 확인됩니다[4].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "pplx",
+ "explanation": "정답은 1번 naproxen이다. TSH 억제, 목통증, ESR 상승, TPO antibody 양성, TSH receptor antibody 음성은 아급성 갑상선염의 갑상선중독기와 부합하며, 이때 통증 조절의 주된 치료는 NSAID이다. propranolol은 갑상선중독 증상 조절용으로 고려할 수 있으나 목통증 치료의 첫 선택은 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [],
  "year": 2021,

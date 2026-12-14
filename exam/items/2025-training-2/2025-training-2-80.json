@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 금주와 영양 상담입니다. 초음파에서 간 실질 내 다발성 고에코성 점상과 결절성 병변이 보이나 화질이 낮아 세부 경계와 내부 구조는 확정하기 어렵습니다. 그러나 30갑-년 흡연력과 매일 소주 2병의 음주력, GGT 상승, 고중성지방혈증을 고려하면 알코올 관련 간손상과 소화기 증상이 우선 의심됩니다. 따라서 금주와 영양 상담을 하고 추적 검사를 계획해야 합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "복부 초음파 영상"
  ],

@@ -12,8 +12,8 @@
  ],
  "answer": "㉥",
  "answer_source": "원문 표시",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 6번 기관지확장증이다. 만성적 객담 배출과 객혈, 지속적 수포음은 기관지확장증을 시사한다. 흉부 X선과 CT에서 좌측 폐 상부의 두꺼운 벽을 가진 다발성 낭성 병변과 주변 경화가 보여 기관지확장증에 합당하다. 영상 화질이 낮아 세부 판별은 제한되나 제시된 소견만으로는 폐렴이나 폐농양보다 기관지확장증이 가장 잘 맞는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "가슴 X선 사진",
   "가슴 컴퓨터단층촬영 사진"

@@ -9,10 +9,10 @@
   "망막중심정맥",
   "신생유리체증에 -> 망막신생"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1번 비증식당뇨망막병증이다. 그림은 화질이 낮아 세밀한 판독은 제한적이나 양안 후극부와 하측에 황백색 반점과 반상 병변이 다발성으로 보이고 유리체출혈이나 신생혈관은 뚜렷하지 않다. 8년간 당뇨병 병력과 이러한 안저 소견은 비증식당뇨망막병증에 합당하다. 유리체부유물, 망막중심정맥폐쇄, 증식당뇨망막병증을 우선 시사하는 소견은 확인되지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "안저 사진 2장. 왼쪽은 황백색 병변이 다수 보이고, 오른쪽은 시신경유두 주변의 변화가 보임"
  ],

@@ -8,10 +8,10 @@
   "자궁벽 두께가 얇다",
   "내막선이 불명확하거나 얇다"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1번 경계 명확입니다. 제시된 골반 초음파에서 자궁 또는 부속기 부위에 경계가 명확한 원형의 무에코성 낭성 구조물이 관찰되고 내부는 균질한 저음영으로 보입니다. 모니터 촬영이라 화질이 낮고 반사가 있으나 병변 윤곽은 식별 가능하여 경계 명확 소견으로 판단합니다. 혈액검사와 CA125 경도 상승만으로는 악성 여부를 확정할 수 없어 영상 소견 중심으로 답합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "골반 초음파 사진",
   "자궁내막 두께를 측정한 초음파 영상"

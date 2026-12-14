@@ -11,8 +11,8 @@
  ],
  "answer": "㉰",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3) 후종인대골화증이다. 제시된 경추 X-선은 화질이 매우 낮아 후종인대골화증의 특징적인 척추관 후방 고음영을 확정하기 어렵고 전만 소실 정도만 참고할 수 있다. 그러나 양손 저림과 시림, 수면을 방해할 정도의 불편은 경추 척수병증이나 신경근 압박을 시사할 수 있어 후종인대골화증을 감별해야 한다. 영상만으로 단정하지 말고 경추 MRI 등 추가 평가가 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "목 X-선 사진",
   "경추 측면 X선 사진 두 장을 나란히 배치한 화면"

@@ -14,10 +14,10 @@
   "NSAID?",
   "후두경 수술"
  ],
- "answer": "5,6",
+ "answer": "6,10",
  "answer_source": "oe",
- "explanation": "정답을 확정할 수 없습니다. 근거 문서는 질병 예방과 건강 증진의 일반 원칙, USPSTF 등급, 한국 국가암검진사업 차이만 다루며 성대결절 치료(가글, 스테로이드, PPI, 음성 치료, 수술 등)에 대한 내용은 없습니다[1][4]. 따라서 기록된 정답 5,6을 근거 문서만으로 해설할 수 없습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "explanation": "정답은 6번 음성 치료와 10번 후두경 수술이다. 성대결절의 일차 치료는 음성 치료이며, 보존적 치료에 반응하지 않거나 병변이 지속될 때 후두경 수술을 고려한다. 스테로이드 분무는 효과 근거가 부족해 헷갈릴 수 있는 오답이다. 경구·병변 내 스테로이드, PPI, 항생제, NSAID도 이 근거에서 치료로 제시되지 않았다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-oe",
  "images_hint": [],
  "flags": [
   "R-type",

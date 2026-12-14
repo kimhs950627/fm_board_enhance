@@ -9,10 +9,10 @@
   "furosemide",
   "prednisolone"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1번 cefazolin이다. 양측 발등의 홍반, 열감, 압통과 발열, ESR 및 hs-CRP 상승은 세균성 봉와직염을 시사한다. 사진 화질이 낮고 KOH나 Gram 염색 소견이 없어 미세 병변은 확정하기 어렵다. 당뇨병 환자에서 세균 감염이 의심되므로 cefazolin이 가장 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "양쪽 발등이 붓고 발가락 사이가 갈라진 발 사진"
  ],

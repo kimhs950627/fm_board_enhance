@@ -9,10 +9,10 @@
   "급성 상기도감염",
   "폐렴(건강검진질환검사)"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 기관지천식입니다. 흉부 X선은 화질이 낮지만 국소 음영이나 종괴, 심장 음영 이상은 뚜렷하지 않습니다. 만성 기침과 가래, 운동 시 호흡곤란, 양측 수포음과 악설거림은 기도 폐쇄성 질환을 시사하므로 폐기능검사와 기관지확장제 반응 검사로 천식 여부를 확인해야 합니다. 다만 43갑년 흡연력은 만성폐쇄성폐질환 가능성도 있어 폐기능검사 결과와 함께 감별해야 합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진"
  ],

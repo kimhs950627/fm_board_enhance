@@ -9,10 +9,10 @@
   "건선",
   "백반증"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1) 아토피피부염. 소아기 아토피피부염과 알레르기비염 병력이 있고 2년간 가려운 홍반과 인설, 긁은 흔적이 반복되는 점이 아토피피부염에 부합한다. 사진은 화질이 낮아 모낭 분포와 수포·농포를 확정하기 어렵지만 다발성 홍색 구진과 가피는 아토피피부염의 급성·만성 병변으로 볼 수 있다. 건선은 경계가 명확한 은백색 인설성 판으로 더 특징적이고, 접촉피부염은 노출 부위에 국한되는 경향이 있다. 따라서 병력과 전신 분포를 종합해 아토피피부염으로 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "양쪽 다리에 붉은 반점과 인설이 덮인 병변이 있고, 오른쪽 다리에는 자(ruler)와 화살표가 표시되어 있다."
  ],

@@ -9,10 +9,10 @@
   "endobronchial lavage",
   "percutaneous needle aspiration biopsy"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 percutaneous needle aspiration biopsy이다. 흉부 CT에서 좌측 폐야에 두꺼운 벽을 가진 큰 공동성 종괴가 관찰되며, 40갑·년 흡연력과 기침을 고려하면 조직 진단이 필요하다. 병변이 폐실질 내 비교적 경계가 명확한 종괴로 보여 경피적 침생검이 적절하다. 기관지내시경은 중심성 병변에서, 흉막생검은 흉막 병변에서 고려한다. 폐기능검사와 기관지 세척은 확진 검사로 적절하지 않다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 CT 축상면(axial) 영상. 우측 폐에 얇은 벽의 낭성 병변과 좌측 폐에 경계가 분명한 종괴가 보임",
   "흉부 CT 축면 영상"

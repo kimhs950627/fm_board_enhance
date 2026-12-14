@@ -9,10 +9,10 @@
   "간주두와 담낭염",
   "담낭염과간농양"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "vision",
+ "explanation": "정답은 3번 간농양이다. 발열, 오한, 구역, 구토와 WBC 및 GGT 상승, 열대 지방 여행력은 간농양에 합당하다. 20년 전 담낭 절제력이 있어 담낭염은 선택지에서 배제하는 것이 타당하다. CT 화질이 낮아 병변 세부 위치 판단은 제한적이나 임상상과 과거력으로 간농양이 가장 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "복부 CT 이미지 2장. 상단 이미지는 간 우엽에 저음영 병소, 하단 이미지는 신장에 병소가 표시됨"
  ],

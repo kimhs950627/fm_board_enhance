@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 심장내과 협진 및 관상동맥조영술 고려이다. 3차원 심장 CT에서 대동맥 근부에서 심장 표면으로 이어지는 확장되고 구불구불한 혈관이 보여 관상동맥 누공이 의심된다. 운동 시 앞가슴 통증과 왼쪽 어깨 통증은 심장 기원 통증과 감별이 필요하다. 화질이 낮아 미세 혈관 연결은 제한적으로 평가되므로 확진과 치료 계획을 위해 심장내과 협진과 관상동맥조영술을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "심장의 3D 모델, 상단에 H, 좌측에 L, 우측에 R, 하단에 F 표시, 우측 하단에 L/P 큐브와 TeraRecon 로고",
   "목과 가슴 부위의 CT 영상. 오른쪽 아래에 'TraumaCase'라는 워터마크가 있고, 오른쪽 위에 'L P'가 적힌 주사위 모양 아이콘이 있다."

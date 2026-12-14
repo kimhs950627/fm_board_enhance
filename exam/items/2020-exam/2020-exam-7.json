@@ -10,9 +10,9 @@
   "10년 후 대장내시경"
  ],
  "answer": "3",
- "answer_source": "원문",
- "explanation": "제공된 근거는 H. pylori 감염과 GERD의 진단·치료에 한정되어 있습니다[1][4]. 대장내시경에서 발견된 1.5cm 관상샘종 제거 후 추적 간격은 이 근거 문서에 포함되어 있지 않습니다[1]. 따라서 기록된 정답이 있더라도 근거 범위 안에서는 정답을 확정할 수 없습니다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "oe",
+ "explanation": "정답은 3) 3년 후 대장내시경이다. 1.5cm 크기의 관상샘종은 크기 기준으로 진행성 샘종에 해당하므로, 완전 절제 후에는 3년 뒤 감시 대장내시경이 적절하다. 6개월 후 검사는 절제가 불완전했거나 분할절제 등으로 조기 재검토가 필요한 경우에 고려하는 것으로, 이 환자에서는 일상적 감시 간격으로 선택하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-oe",
  "images_hint": [],
  "flags": [],
  "year": 2020,

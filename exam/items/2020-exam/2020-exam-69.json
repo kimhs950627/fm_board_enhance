@@ -10,9 +10,9 @@
   "섬유증?"
  ],
  "answer": "4",
- "answer_source": null,
- "explanation": "정답은 4) COPD입니다. 폐기능검사에서 FEV1/FVC 60%로 기류제한이 있어 COPD 진단 기준인 기관지확장제 투여 후 FEV1/FVC <0.7에 부합합니다[2][3]. 다만 확진은 투여 후 폐활량측정으로 해야 하며 투여 전 값만으로 판단하면 과잉진단될 수 있습니다[3]. 문서 범위에서는 이 수치만으로 진폐증·사코이드증·간질성폐질환·섬유증을 COPD보다 우선 진단하는 근거가 없습니다[2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "oe",
+ "explanation": "정답은 4) COPD이다. FEV1/FVC가 60%로 기류폐쇄를 보이고 FEV1이 61%로 감소해 COPD에 합당하며, 근거에서도 폐기능검사 판독을 COPD로 제시한다. 간질성폐질환은 제한성 양상이 일반적이어서 FEV1/FVC 60%의 폐쇄성 결과와는 덜 맞다. 사코이드증이나 섬유증도 제한성 환기장애를 보이는 경우가 많아 이 결과만으로 우선 진단하기 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-oe",
  "images_hint": [],
  "flags": [],
  "year": 2020,

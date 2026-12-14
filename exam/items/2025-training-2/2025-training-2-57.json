@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답 선지 번호는 제시되지 않아 확정할 수 없다. 비조영 뇌 CT에서 우측 전두엽 피질·피질하 저음영과 국소 뇌구 소실이 보여 종양, 뇌경색, 뇌염 등을 감별해야 한다. 따라서 조영 뇌 MRI와 필요 시 혈관영상으로 원인을 확인하는 조치가 적절하다. 사진 화질이 낮아 미세 병변은 확정하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "뇌 CT 이미지"
  ],

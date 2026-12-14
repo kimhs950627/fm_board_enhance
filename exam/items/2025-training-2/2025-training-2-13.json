@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 질산은 소작이다. 생후 70일 남아의 배꼽에 젖어 있는 분홍빛 단일 결절은 배꼽육아종에 합당하다. 치료는 질산은 막대를 이용한 국소 소작이 우선이며, 반복 소작에도 반응이 없으면 결찰이나 절제를 고려한다. 사진 화질이 낮아 세밀한 감별은 제한적이나 병변의 위치와 형태는 배꼽육아종에 부합한다. 감염이나 누공은 분비물과 주변 발적 등 추가 소견으로 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "영아의 배꼽 부위를 손으로 벌려 촬영한 사진. 배꼽 안쪽으로 붉은 돌기 같은 조직이 보임"
  ],

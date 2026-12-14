@@ -10,9 +10,9 @@
   "Naratriptan"
  ],
  "answer": "1",
- "answer_source": "원문",
- "explanation": "임신 중 박동성 편두통에 사용할 수 있는 약물 선택은 근거 문서에 없다[1]. 문서는 임신 중 금기 약물과 생백신을 피한다는 일반 원칙만 언급할 뿐 편두통 치료제의 안전성은 다루지 않는다[1]. 따라서 근거 범위에서는 정답을 확정할 수 없다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "pplx",
+ "explanation": "정답은 1) Acetaminophen이다. 근거에서 임신 중 두통의 급성 치료에 acetaminophen이 안전한 1차 선택으로 권고된다. NSAID와 naratriptan은 1차 선택이 아니며 TCA와 nadolol은 근거에서 직접 다루지 않으므로 가장 적절한 보기는 acetaminophen이다. 특히 NSAID는 임신 중 사용 문제로 헷갈릴 수 있으나 근거상 1차 선택은 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,

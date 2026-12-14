@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "pplx",
- "explanation": "정답은 2번 azithromycin이다. 20세 남성이고 활력징후가 안정적이며 양폐하엽 침윤이 있는 외래 폐렴 임상상이므로 중증도 평가 후 외래 치료를 고려한다[1][2]. 근거 문서에는 외래 항생제 선택의 세부 기준이 없어 azithromycin이 macrolide 계열이라는 점 이상은 단정하지 않는다[1][2]. amoxicillin과 ceftriaxone은 문서 범위에서 이 임상상의 선택 근거가 제시되지 않았다[1][2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "explanation": "정답은 2번 azithromycin이다. 건강한 젊은 성인의 지역사회획득폐렴이면서 마른기침, 근육통, 두통 등 비정형 폐렴 양상을 보여 macrolide인 azithromycin이 가장 적절하다. 근거에서도 한국 CAP 지침의 macrolide로 azithromycin을 제시하며 이 환자에 가장 잘 맞는다. ceftriaxone은 세균성 폐렴의 경험적 치료에 쓰이나 비정형 폐렴을 시사하는 이 임상상에서는 macrolide가 우선이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "no_answer"

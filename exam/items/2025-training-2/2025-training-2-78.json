@@ -9,10 +9,10 @@
   "허혈성 뇌졸중",
   "뇌졸중(중심성 뇌병변)"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 허혈성 뇌졸중입니다. 무외상 두통과 고혈압·당뇨병·이상지질혈증·흡연력은 뇌혈관 질환 위험을 높입니다. MRI에서 좌측 전두-두정엽의 피질과 피질하 백질을 함께 침범하는 경계 불분명한 고신호 병변이 보여 허혈성 뇌졸중에 부합합니다. 화질 저하로 세부 평가는 제한적이나 출혈성 병변을 시사하는 뚜렷한 소견은 제시되지 않았습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "뇌 CT 이미지",
   "뇌 CT 축상면 사진"

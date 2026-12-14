@@ -7,10 +7,10 @@
   "3개월 간격두고 인플루엔자",
   "3개월 간격두고 h.influ"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "제시된 근거에는 가와사키병으로 정맥용 면역글로불린을 받은 소아의 예방접종 간격이 없어 정답을 확정할 수 없습니다. 생백신은 면역저하와 임신에서 문제가 된다는 일반 원칙만 제시됩니다[3][1]. 13개월 소아의 개별 접종 일정은 이 문서에 포함되지 않았습니다. 따라서 개념 설명만 가능합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 1번 '바로 ○○○ 접종'이다. 가와사키병으로 고용량 정맥용 면역글로불린을 투여한 경우 생백신(MMR, 수두)은 약 11개월 지연하지만, 불활성화 백신은 접종 시기를 늦출 필요가 없다. 따라서 ○○○가 불활성화 백신이라면 바로 접종하는 것이 적절하다. 인플루엔자와 Hib는 불활성화 백신이므로 3개월 간격을 둔다는 2·3번은 근거와 맞지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "ambiguous"

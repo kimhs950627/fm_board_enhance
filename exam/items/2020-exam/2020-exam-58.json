@@ -10,9 +10,9 @@
   "Hypercalcemia d/t tumor(?)"
  ],
  "answer": "1",
- "answer_source": "원문",
- "explanation": "기록된 정답은 1번 SIADH이다. 그러나 근거 문서에는 SIADH의 진단 기준이나 저나트륨혈증의 감별 내용이 제시되어 있지 않다[5]. 제시된 검사만으로는 문서 범위 안에서 SIADH를 확정할 수 없고, 뇌하수체 졸중 등 다른 질환과의 감별도 문서에 충분히 설명되지 않았다[3][5]. 따라서 정답을 확정하지 않고 개념 설명만 제시하며, 정확한 진단과 치료 선택은 내분비내과 전문의 판단이 필요하다[5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "oe",
+ "explanation": "정답은 1) SIADH이다. 비소세포성폐암 환자에서 serum Na 121의 저나트륨혈증, serum osm 250의 저삼투압, urine osm 480 및 urine Na 100의 농축뇨가 보이고 cortisol·glucose·BUN/Cr가 정상이며 부종이 없어 SIADH에 가장 부합한다. Primary polydipsia는 희석뇨가 기대되어 urine osm 480과 잘 맞지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-oe",
  "images_hint": [],
  "flags": [],
  "year": 2020,

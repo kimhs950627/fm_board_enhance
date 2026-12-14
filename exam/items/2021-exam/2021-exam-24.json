@@ -7,10 +7,10 @@
   "페니실린 3회",
   "Aqueous penicillin"
  ],
- "answer": "2",
+ "answer": "1",
  "answer_source": "pplx",
- "explanation": "제공된 근거 문서는 알PDF 제품 소개와 기능 안내만 포함하고 매독의 병기·치료 기준을 담고 있지 않다. 따라서 8개월 전 증상 후 무치료 경과라는 정보만으로 페니실린 투여 횟수를 근거 문서 안에서 확정할 수 없다. 문항에 기록된 정답은 참고할 수 있으나 근거 문서 범위 밖이므로 해설의 근거로 삼지 않는다. 정답은 확정하지 않고, 매독 치료는 병기와 임상 상황에 따라 결정된다는 일반 원칙만 서술한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "kr",
+ "explanation": "정답은 1) 페니실린 1회입니다. 근거에 따르면 8개월 전 매독 증상이 있었고 치료되지 않은 경우 early latent syphilis로 볼 수 있어 benzathine penicillin 1회 근육주사가 적절합니다. 페니실린 3회는 late latent syphilis의 치료로 제시된 보기라 혼동되지만, 이 환자는 1년 이내라 1회가 더 맞습니다. Aqueous penicillin은 이 단계의 표준 요법으로 제시되지 않았습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "recalled",

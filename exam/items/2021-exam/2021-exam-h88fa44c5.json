@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "pplx",
- "explanation": "근거 문서에는 요로감염 관련 임상 내용이 없어 80세 여성의 옆구리 통증과 소변검사 소견만으로 항생제를 확정할 수 없습니다. 문항에 기록된 정답은 3으로 표시되어 있으나 근거 문서에는 ceftriaxone 선택을 뒷받침하는 진단기준이나 치료 지침이 없습니다. 따라서 문서 범위에서는 개념 설명만 가능하고 정답 확정은 보류합니다. 국내 지침도 요로감염 내용을 제공하지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "kr",
+ "explanation": "정답은 3) ceftriaxone이다. 발열, 우측 옆구리 통증, 우측 CVA 압통과 농뇨·혈뇨는 급성 신우신염을 시사하고, 흉부 X선에 특이소견이 없어 폐렴 가능성은 낮다. 고령이며 명확한 내성 병력이 없는 환자에서 ceftriaxone은 적절한 경험적 항생제 선택이다. ciprofloxacin은 대안이 될 수 있으나 이 상황에서 우선 선택으로 보기는 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "split"

@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "pplx",
- "explanation": "제시된 근거 문서에는 고도병 예방약제에 대한 내용이 없어 정답을 확정할 수 없습니다. 문서는 여행 의학에서 지역·기간·잠복기·예방접종·노출력을 함께 고려한 감별진단을 강조할 뿐입니다[1][2][3]. 따라서 아세타졸라마이드가 기록된 정답이라는 점은 근거 범위 안에서 검증할 수 없습니다. 고도 적응 경험과 일정을 고려한 예방약제 선택은 문서에 없는 영역이므로 일반 원칙만 서술합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "explanation": "정답은 4) 아세타졸라마이드이다. 고도 적응 경험이 없는 사람이 2일 이내 5,000 m에 도달하는 급속 상승 일정이므로 아세타졸라마이드가 고산병 예방의 일차 선택약이다. 니페디핀은 특정 상황의 대체약으로 언급될 뿐 일반적인 고산병 예방 일차약으로 선택하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "option_block_precedes_stem"

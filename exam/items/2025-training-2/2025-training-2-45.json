@@ -7,10 +7,10 @@
   "Free T3",
   "TSH 정상"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 Free T3이다. fT4가 4.70 ng/dL로 높고 TSH가 0.008 uIU/mL 미만으로 억제되어 갑상선중독증이 확인된다. 항갑상선글로불린항체와 항TPO항체, 갑상선자극호르몬수용체항체가 모두 음성이므로 추가 평가가 필요하다. 이때 Free T3를 확인하면 T3 중독증 여부와 중증도 평가에 도움을 받을 수 있다. 후두내시경은 화질이 낮아 세부 구조 확인에 제한이 있으나 갑상선 기능 판단은 혈액검사가 중심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "갑상선 초음파 또는 내시경으로 보이는 목 내부 구조",
   "내시경으로 촬영한 후두 사진",

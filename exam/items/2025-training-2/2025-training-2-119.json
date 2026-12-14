@@ -9,10 +9,10 @@
   "통풍관절염",
   "골무지관절염"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 류마티스관절염이다. 손 사용 시 악화·휴식 시 호전과 원위부 손가락사이관절 침범은 골관절염을 시사하지만, 영상에서 양측 완관절의 대칭적 관절간격 감소와 골미란, 관절주변 골밀도 감소가 보여 류마티스관절염이 더 합당하다. 류마티스인자도 경도 양성이고 염증수치는 정상일 수 있다. 다만 사진 화질이 낮아 미란을 확정하기 어렵고, 원위부 침범과 정상 염증수치는 비전형적이므로 임상 및 추가 검사로 확인해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "양손 X선 사진"
  ],

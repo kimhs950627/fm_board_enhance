@@ -7,10 +7,10 @@
   "꼬임",
   "수종"
  ],
- "answer": "탈장",
- "answer_source": "원문 의견",
- "explanation": "정답을 확정할 수 없어 비워 둔다. 근거 문서는 치핵·치열·항문주위농양·치루 등 항문 질환만 다루고 서해부 탈장·꼬임·수종의 감별 내용은 없다. 따라서 서해부 혹이 옆으로 튀어나오고 정삭 구조물 안으로 끌려들어가는 느낌이라는 소견만으로 정답을 고르는 해설은 문서 범위를 벗어난다. 근거 문서에 인용 번호가 없어 번호 표기는 생략한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 탈장이다. 서혜부 탈장은 복강 장기가 복벽 약한 부위로 빠져나와 혹이 생기고 힘을 주면 더 두드러질 수 있으며, 정삭 구조물과 관련된 덩어리가 밀어 넣을 때 끌려들어가는 느낌은 탈장에 부합한다. 수종은 액체 저류로 인한 덩어리라 이런 환원성 느낌을 설명하기 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "incomplete_options"

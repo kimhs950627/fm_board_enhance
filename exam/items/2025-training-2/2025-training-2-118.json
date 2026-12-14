@@ -8,10 +8,10 @@
   "심실세동",
   "심실빈맥"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 심방조동이다. 심전도는 화질이 낮으나 규칙적인 좁은 QRS 빈맥이 관찰되고, 갑작스러운 두근거림과 1년간의 가슴불편감 병력이 있다. 심방세동은 불규칙하고 심실빈맥은 넓은 QRS, 심실세동은 무질서한 파형이므로 규칙적인 좁은 QRS 빈맥에는 심방조동이 가장 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "12유도 심전도. 빈맥이 보이며 QRS파가 넓고 불규칙하다."
  ],

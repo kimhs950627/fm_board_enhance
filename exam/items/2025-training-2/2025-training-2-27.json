@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "원문 표시",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1번 ivermectin이다. 사진에서 발등과 발목의 만성 림프부종과 태선화·각화·사마귀양 결절이 보이고, 인도네시아 농장 노동력과 수년간 진행한 병력은 림프사상충증에 의한 상피증과 부합한다. 만성 림프사상충증에서는 ivermectin이 포함된 집단치료가 사용되며, 이 문항의 선택지 중 치료약은 ivermectin이다. 다만 급성피부감염이나 이차세균감염이 있으면 먼저 관리해야 하고, 사진만으로 다른 원인을 완전히 배제할 수는 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "사마귀 모양으로 두꺼워진 발과 다리 피부 병변",
   "수술대 위에 올려진 심하게 변형된 발"

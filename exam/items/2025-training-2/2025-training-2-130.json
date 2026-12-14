@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 허혈성 뇌경색이다. 화질이 낮은 비조영 뇌 CT에서 우측 대뇌반구에 광범위한 저음영과 회백질·백질 경계 소실, 주변 압박 및 우측 측뇌실 협소가 보여 급성 뇌경색에 합당하다. 운동 중 갑작스러운 어지럼과 메스꺼움, 흡연력과 뇌졸중·심근경색 가족력도 위험요인이다. 혈액검사의 fT4·T3 저하와 프로락틴 상승은 동반 소견으로 보이나 영상 소견이 진단의 핵심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "뇌 CT와 MRI 사진",
   "뇌 CT 및 MRI 영상 4장"

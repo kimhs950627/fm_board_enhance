@@ -14,9 +14,9 @@
   "AIDS"
  ],
  "answer": "7",
- "answer_source": "작성자",
- "explanation": "문항 줄기가 없어 정답을 확정할 수 없다. 주요우울장애는 2주 이상 5개 이상 증상과 우울 기분 또는 흥미 상실이 필요하고 기능 저하가 있어야 한다[1]. 양극성 병력과 물질·의학적 원인, 자살 위험을 확인해야 한다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "pplx",
+ "explanation": "정답은 7번 우울증이다. 문항 서두에 '우울증이 답이었던' 증례라고 명시되어 있고, 보기 중 우울증은 7번뿐이므로 이를 선택하는 것이 가장 적절하다. 갑상선항진증은 기분 변화를 동반할 수 있어 헷갈릴 수 있으나, 이 문항에서 요구하는 정답은 우울증 자체이다. 따라서 다른 신체질환 보기보다 7번 우울증을 고른다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "fragment",

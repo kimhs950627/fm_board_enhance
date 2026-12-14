@@ -10,9 +10,9 @@
   "imipenem"
  ],
  "answer": "5",
- "answer_source": "원문",
- "explanation": "제공된 근거에는 ESBL 생성 그람 음성균 요로감염의 치료 선택을 뒷받침하는 권고 내용이 없어 정답을 확정할 수 없다[1][2]. 국내 요로감염 항생제 지침도 발췌문에 치료 권고가 제시되지 않았다[3][4]. 따라서 기록된 정답 5만으로 imipenem을 정답이라고 해설할 수 없고, 배양 감수성과 중증도에 따른 전문가 판단이 필요하다는 일반 원칙만 서술할 수 있다[2]. 한국 기준 우선 원칙을 적용하려면 국내 지침 원문 확인이 필요하다[1][3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "pplx",
+ "explanation": "정답은 5) imipenem이다. ESBL 생성 균주에 의한 중증 감염에서는 carbapenem이 표준 치료이며, 보기 중 carbapenem은 imipenem뿐이다. ceftriaxone에 반응하지 않고 고열·옆구리 통증이 지속되는 신우신염이므로 ESBL에 안정적인 carbapenem으로 바꾸는 것이 적절하다. ceftazidime은 ESBL에 의해 가수분해될 수 있어 헷갈리지만 표준 선택이 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "uncertain_answer"

@@ -8,10 +8,10 @@
   "토피라메이트",
   "acmaprosate"
  ],
- "answer": "acmaprosate",
- "answer_source": "작성자 메모",
- "explanation": "근거 문서의 물질사용장애 치료 범위에는 아캄프로세이트가 제시되지 않아 정답을 확정할 수 없습니다[1][2]. 알코올 사용장애에서 디설피람은 근거가 약해 우선순위가 낮고[8][5], 토피라메이트는 FDA 승인 적응증이 아닙니다[5]. 날트렉손은 아편계 사용 중이면 금단을 유발하므로 중단 후 투여해야 합니다[5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
- "explanation_source": "oe",
+ "answer": "4",
+ "answer_source": "pplx",
+ "explanation": "정답은 4) acmaprosate(acamprosate)이다. 근거에서 acamprosate는 금주 시 나타나는 불쾌한 정서 증상, 특히 불안감을 줄이고 재발을 예방하는 약제로 설명되어 이 환자의 핵심 단서와 가장 잘 맞는다. 날트렉손은 갈망에 초점이 있어 불안으로 금주 시작을 두려워하는 상황의 최적 답으로 보기 어렵고, 로라제팜은 급성 금단 치료용이지 유지 목적의 금주 약제가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "answer_uncertain",

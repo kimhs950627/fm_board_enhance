@@ -11,8 +11,8 @@
  ],
  "answer": "b",
  "answer_source": "원문 표시",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2번 전치태반이다. 임신 34주에 통증 없는 하혈은 전치태반을 우선 의심하며, 태반조기박리는 보통 통증과 자궁긴장을 동반한다. 제시된 초음파는 화질이 매우 낮아 해부학적 위치를 확정하기 어렵지만, 기록된 정답과 임상 양상을 함께 보면 전치태반이 가장 적절하다. 자궁경부나 임신성영양세포병은 이 임상상과 맞지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "초음파 사진"
  ],

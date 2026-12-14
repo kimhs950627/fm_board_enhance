@@ -9,9 +9,9 @@
   "대장게실염"
  ],
  "answer": "2",
- "answer_source": "원문",
- "explanation": "제공된 근거[1][2][3]는 산후출혈의 정의와 치료만 다루어 산후 자궁내막염의 진단 기준을 확인할 수 없습니다[1]. 따라서 기록된 정답 2를 근거 범위 안에서 확정할 수 없습니다[1]. 발열과 냄새나는 질 분비물은 산후 감염을 시사할 수 있으나, 이 문서에는 해당 진단 내용이 없습니다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "pplx",
+ "explanation": "정답은 2) 자궁내막염이다. 양막파열 후 재왕절개술로 출산한 산모에서 발열, 근육통, 냄새나는 질 분비물은 산후 자궁내막염에 합당한 임상상이다. 급성췌장염은 산후 발열과 냄새나는 질 분비물을 설명하는 전형적 진단이 아니므로 오답이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,

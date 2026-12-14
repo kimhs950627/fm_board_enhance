@@ -9,10 +9,10 @@
   "vancomycin",
   "azithromycin"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5) azithromycin. 6세 소아에서 발열과 기침이 수일간 지속되고 가슴 X선에서 반점상 침윤이 보이면 마이코플라스마 폐렴 등 비정형 폐렴을 고려한다. 소아 비정형 폐렴의 치료는 마크로라이드 계열이 우선이며 azithromycin을 선택할 수 있다. 사진은 화질이 낮아 세부 평가는 어렵지만 흉수나 기흉은 뚜렷하지 않다. ampicillin은 폐렴구균 등 일반 세균성 폐렴의 선택지이나 이 임상상에서는 비정형 폐렴 치료가 더 적합하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진"
  ],

@@ -11,8 +11,8 @@
  ],
  "answer": "폐색전",
  "answer_source": "원문 체크 표시",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2번 폐색전이다. 30세 남성이 견과류 섭취 후 호흡곤란을 보였고 빈맥과 혈압 상승, D-dimer 10.09 µg/mL의 현저한 상승, NT-proBNP 6,760 pg/mL 상승이 있어 폐색전에 의한 우심실 부담과 쇼크 가능성을 시사한다. 흉부 CT는 화질 저하로 폐동맥 충만결손을 확정하기 어렵지만 임상검사 소견상 폐색전이 가장 합당하다. 트로포닌-T는 경계치이나 급성심근경색을 주진단으로 보기 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 CT 영상",
   "흉부 CT 축상면 영상",

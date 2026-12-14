@@ -10,9 +10,9 @@
   "Tb pcr"
  ],
  "answer": "1",
- "answer_source": "없음",
- "explanation": "정답은 1) 관찰이다[5]. 무증상이고 흉부 X선에 활동성 결핵 병변이 없으며 과거 잠복결핵 치료를 마쳤으므로 활동성 결핵 검사를 바로 시행할 근거가 없다[5]. 결핵 진단은 객담 도말·배양과 영상이 기본이고, 활동성 결핵이 의심될 때 격리·신고와 검사를 진행한다[5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "oe",
+ "explanation": "정답은 1) 관찰이다. 5년 전 잠복결핵을 INH 9개월로 완료했고 현재 발열·기침·객담이 없으며 X-ray상 활동성 결핵 소견 없이 경도 심비대만 있어 추가 결핵검사 없이 관찰한다. TST나 IGRA는 과거 잠복결핵 치료 후에도 양성이 지속될 수 있어 재감염과 구분에 유용하지 않고, 배양·PCR은 활동성 결핵이 의심될 때 시행한다. 따라서 무증상 검진에서는 관찰이 가장 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-oe",
  "images_hint": [],
  "flags": [],
  "year": 2020,

@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답 선지 번호와 문구를 확정할 수 없음. 제시된 그림은 영아 우측 전완부 손목 주변의 군집성 구진과 소수포로 보이나 화질이 낮아 세부 형태가 불명확하고, 문항 제목 '손가락에 난 손톱' 및 선지 1~4의 정형외과적 질환과 직접 연결되지 않는다. 사진에 KOH나 Gram 염색 등 특정 검사 소견도 없어 피부 병변의 진단을 확정할 수 없다. 따라서 선지 1 경골 관절, 2 슬관절 탈구, 3 고관절 탈구, 4 선천성 대퇴 중 어느 것이 정답인지 근거가 부족하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "손으로 아기의 발을 잡고 있는 사진"
  ],

@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "pplx",
- "explanation": "제시된 근거 문서는 부신기능부전과 부신 우연종 중심이며 갈색세포종의 진단 검사를 다루지 않습니다[1][4]. 국내 지침 발췌도 부신 수질의 카테콜아민 분비만 설명할 뿐 검사 선택은 제시하지 않습니다. 따라서 24시간 요 메타네프린 검사를 근거 범위 안에서 확정할 수 없습니다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "explanation": "정답은 5) 24시간 요 메타네프린이다. 발작성 두통, 발한, 빈맥과 중증 고혈압의 고전적 삼징후는 갈색세포종을 시사하므로 24시간 요 메타네프린으로 확인해야 한다. 공황발작 병력은 감별을 어렵게 하지만, 기립성 저혈압과 운동 시 호흡곤란을 동반한 고혈압은 갈색세포종 평가가 우선이다. 기립경 검사는 이 임상상의 핵심 검사가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "option_block_precedes_stem",

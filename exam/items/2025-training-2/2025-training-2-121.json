@@ -9,10 +9,10 @@
   "ESR",
   "rheumatoid factor"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4. 류마티스관절염 활성도는 ESR과 CRP를 포함한 DAS28 등으로 평가하며, 제시된 검사 중 ESR이 질환 활성도 평가기준에 해당한다. RF와 anti-CCP는 진단에 유용하지만 활성도 지표로 쓰지 않고, C4, ANA, 요산은 이 질환 활성도 평가와 직접 관련이 없다. 영상은 PIP 결절성 종창을 보이나 화질이 낮아 세부 확인은 제한적이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "손가락 관절이 부어 있고 손등이 보이는 오른손 사진",
   "손바닥과 손가락을 펼친 오른손 사진"

@@ -10,9 +10,9 @@
   "acetaminophen"
  ],
  "answer": "3",
- "answer_source": "원문(답: 3?)",
- "explanation": "제시된 근거 문서는 류마티스관절염과 류마티스다발근통 중심이며[1][3], 반응성 관절염의 치료에 관한 내용은 없어 정답을 확정할 수 없습니다. 기록된 정답은 3) naproxen이나, 근거 범위 내에서는 항생제·DMARD·NSAID 선택을 판단할 수 없습니다. 설사 후 관절염과 결막충혈이라는 임상 단서만으로 치료를 확정하지 않습니다. 이 문항은 문서에 없는 질환 범주이므로 개념 설명만 남깁니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "pplx",
+ "explanation": "정답은 3) naproxen이다. 설사 후 발생한 미열, 결막충혈, 비대칭성 다관절통과 허리 통증, RF/ANA 음성은 반응성 관절염에 합당하며, 초기 치료는 NSAIDs가 우선이다. Ceftriaxone은 활동성 장감염이 확인되지 않은 경우 routine으로 쓰지 않고, methotrexate나 sulfasalazine은 지속성·만성 경과에서 고려한다. Acetaminophen은 염증성 관절통 조절에 NSAIDs보다 덜 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "split"

@@ -7,10 +7,10 @@
   "rotator cuff tear",
   "biceps tendinitis"
  ],
- "answer": "Adhesive capsulitis",
- "answer_source": "회상",
- "explanation": "어깨 통증의 감별에는 경추 질환, 회전근개 병변, 흉곽·내장 기원이 포함된다[1]. 견갑골 운동이상은 임상 진단이 중심이고 영상은 보완적이다[1]. 1차 치료는 보존적 재활이다[5]. 능동·수동 운동 제한을 보이는 유착성 관절낭염의 진단 기준은 근거 문서에 없어 정답을 확정할 수 없다[5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 Adhesive capsulitis입니다. 최근 심근경색으로 입원하며 운동이 줄어든 상태에서 어깨의 능동·수동 운동범위가 모두 제한되는 것은 유착성 관절낭염의 전형적 소견입니다. Rotator cuff tear는 능동 운동은 제한되어도 수동 운동범위는 비교적 보존되는 경우가 많아 이 환자처럼 수동까지 모두 안 되는 양상과는 덜 맞습니다. Biceps tendinitis는 국소 통증이 중심이며 전반적 관절 운동 제한을 설명하기 어렵습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"

@@ -16,8 +16,8 @@
  ],
  "answer": "4",
  "answer_source": "pplx",
- "explanation": "제공된 근거에는 몽유병 등 비렘수면 각성장애의 진단 기준이나 감별 내용이 없다[1][2]. 따라서 문항의 정답을 근거 문서만으로 확정할 수 없어 정답을 비워 둔다[1]. 근거는 불면장애의 평가와 OSA·RLS 확인을 중심으로 한다[2]. 수면 중 이상행동의 원인 감별은 근거 범위 밖이라 선지 선택은 하지 않는다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "explanation": "정답은 몽유병이다. 수면 중 일어나 집 안을 돌아다니고 불러도 반응하지 않으며 문 밖으로 나가 다치는 등 비렘수면 각성장애에 합당한 행동이 나타났기 때문이다. 렘수면행동장애는 꿈을 행동으로 옮기는 양상이어서 이 환자의 배회와 무반응을 설명하기에는 덜 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [
   "options_unusual",

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 permethrin이다. 두피와 목의 심한 소양감, 긁은 자리의 발진, 언니 등 가족 내 유사 병변은 옴 또는 머릿니 감염을 시사한다. 사진은 화질이 낮아 미세한 굴이나 서캐를 확정하기 어렵지만, 가족 내 전파와 소양감이 핵심이다. 5세 소아의 옴에는 permethrin 국소제가 우선 사용되며, 머릿니라면 같은 약제의 두피용 제형을 고려한다. 가족 동시 치료와 침구 세탁 등 환경 관리도 함께 해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "손으로 머리카락을 헤치며 두피의 발진을 보여주는 사진",
   "두피의 탈모 부위를 손으로 벌려 촬영한 사진"

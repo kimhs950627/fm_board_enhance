@@ -9,10 +9,10 @@
   "cefaclor, roxithromycin",
   "doxycycline, roxithromycin"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 amoxicillin, roxithromycin이다. 2주간 지속되는 가래 기침과 야간 악화, 정상 청진 및 흉부 X선에서 뚜렷한 경화가 없는 점을 함께 본다. 기저 고혈압·협심증·이상지질혈증이 있어 외래 경험적 치료에서 베타락탐과 마크롤라이드 병합이 적절하다. 흉부 X선은 화질이 낮아 미세 병변은 확정할 수 없으나 대엽성 경화는 보이지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진",
   "흉부 측면 X선 사진",

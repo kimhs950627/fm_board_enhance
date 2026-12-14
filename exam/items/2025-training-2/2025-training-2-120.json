@@ -8,10 +8,10 @@
   "소세포암 및 편평세포암",
   "선암종조직학적형 및 소세포"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4. 제시된 영상은 전신 뼈 스캔으로 골반 부위 섭취 증가가 보이나 이는 골전이를 시사할 뿐 조직형을 직접 보여주지는 않는다. 문항에서 이미 폐결절 조직검사가 선암종이라고 했으므로 선암 성분을 포함한 선지가 가장 부합한다. 다만 영상 화질이 낮고 소세포 성분은 제시된 정보로 확인되지 않아 조직형을 확정하기는 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진 4장"
  ],

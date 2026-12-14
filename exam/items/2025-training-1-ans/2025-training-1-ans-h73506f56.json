@@ -9,10 +9,10 @@
   "esomeprazole",
   "UDCA"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "복부초음파는 지방간을 시사하지만, 식후 역류감과 소화불량, 식사량 감소는 위식도역류질환에 합당하다. 내시경 소견과 함께 치료 선택을 고려하면 양성자펌프억제제인 에소메프라졸이 적절하다. 알코올·흡연과 GGT 상승은 지방간 평가에 참고하되 이 문항의 치료 선택을 바꾸지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "간과 담낭이 포함된 복부 초음파 영상",
   "내시경으로 촬영한 위 점막의 궤양 또는 미란 부위"

@@ -10,9 +10,9 @@
   "회피성 성격장애"
  ],
  "answer": "2",
- "answer_source": "원문",
- "explanation": "정답은 2) 망상장애이다. 검사상 이상이 없고 가족이 냄새를 부인해도 소변 냄새에 대한 확신이 지속되는 점을 망상으로 본 기록된 정답이다[1][2]. 근거 문서는 신체증상 관련 장애에서 신체질환을 배제한 뒤 정신과 평가로 진단한다고 제시하나, 이 문항의 세부 감별 기준은 문서 범위에 없다[1][3][6].\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "oe",
+ "explanation": "근거의 'Delusional Body Odor Diagnosis'는 자신의 몸에서 냄새가 난다는 고정된 믿음이 핵심인 망상장애(신체형 망상)에 해당한다. 실제 검사상 이상이 없고 가족이 여러 차례 부정해도 설득되지 않는 점이 망상성 믿음을 시사한다. 조현병은 다른 정신증적 증상이 있어야 하므로 이 단서만으로는 덜 적절하고, 신체이형장애는 외모 결함에 대한 집착이 중심이라 구분된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-oe",
  "images_hint": [],
  "flags": [],
  "year": 2020,

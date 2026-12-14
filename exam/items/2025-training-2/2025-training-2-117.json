@@ -9,10 +9,10 @@
   "형 관상동맥조영술",
   "형 심장MRI검사"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 관상동맥조영술이다. 심전도는 화질이 낮아 세부 파형을 확정하기 어렵지만, 걷던 중 갑자기 발생한 흉부 답답함과 두통, 혈압 상승, 심전도 변화가 동반되어 급성 관상동맥증후군이나 관상동맥 연축을 배제해야 한다. 이 상황에서는 운동부하심전도검사나 24시간 심전도검사, 도파민부하 심초음파검사, 심장MRI검사보다 관상동맥조영술이 우선이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "12유도 심전도. I, II, III, aVR, aVL, aVF, V1-V6의 파형이 보임"
  ],

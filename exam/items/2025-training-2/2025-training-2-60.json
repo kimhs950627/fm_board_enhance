@@ -8,10 +8,10 @@
   "fosfomycin",
   "piperacillin tazobactam"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 piperacillin tazobactam이다. 복부 컴퓨터단층촬영은 화질이 낮지만 우측 복부에 주변부 조영증강과 중심부 저음영을 보이는 큰 종괴가 있어 농양을 시사한다. 발열, 백혈구증가, CRP 상승, 소변 nitrate 양성과 농뇨, 젖산 상승을 동반한 중증 감염이므로 그람음성균과 혐기균을 포괄하는 광범위 항생제가 필요하다. amoxicillin clavulanate나 fosfomycin은 중증 복강내·요로 감염 경험적 치료로 부족하고 ceftazidime은 혐기균 포괄이 약해 piperacillin tazobactam이 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "복부 CT 영상"
  ],

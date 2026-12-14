@@ -9,10 +9,10 @@
   "esomeprazole",
   "?block"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 esomeprazole이다. 제시문 일부가 판독불가이고 초음파 화질도 낮아 확정은 어렵다. 그러나 GGT 380 U/L 상승과 중성지방 232 mg/dL, 정상 빌리루빈 및 알부민 소견은 담즙정체성 약물유발 간손상에 합당하다. 선택지 중 esomeprazole은 약물유발 간손상과 GGT 상승을 일으킬 수 있어 가장 의심된다. 다만 복용력 확인이 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "복부 초음파 영상",
   "내시경으로 촬영한 위 점막의 궤양 및 출혈 소견",

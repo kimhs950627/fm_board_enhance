@@ -9,10 +9,10 @@
   "cellulitis",
   "necrotizing fasciitis"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 cellulitis이다. 사진에서 좌측 상지가 현저히 부종되고 홍반과 긴장이 보이나 화질이 낮아 경계와 심부 침범 정도는 확정하기 어렵다. 림프절절제술 후 림프부종이 있는 환자에서 갑자기 팔 부종·통증·국소 열감·압통과 발열, ESR/CRP 상승이 나타나 연조직염에 합당하다. 경계가 뚜렷한 표재성 홍반인 erysipelas, 림프관을 따라가는 lymphangitis, 괴사성 근막염을 시사하는 중증 소견은 제시되지 않았다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "상반신 사진. 오른쪽 가슴과 팔에 붉은 발진이 있고, 왼쪽 가슴 부위는 파란 사각형으로 가려져 있다.",
   "상반신 사진. 오른쪽 가슴에 파란 사각형이 있고 오른팔이 붉게 부어 있다."

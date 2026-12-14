@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "영상 화질은 낮지만 좌측 중하폐야 혼탁과 좌측 심장경계 소실, 기관과 종격동의 좌측 편위가 있어 좌상엽 허탈을 동반한 기도 폐쇄를 우선 의심한다. 급성 호흡곤란과 객담, 염증 수치 상승, 흡연력, 결핵성 흉막염 병력을 고려하면 중추성 폐병변에 의한 폐쇄성 폐렴과 무기폐 가능성이 있다. 따라서 기도 내 병변 확인과 조직 확보를 위해 기관지내시경을 시행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진",
   "흉부 X선 사진과 흉부 CT 사진"

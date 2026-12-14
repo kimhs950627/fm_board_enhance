@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "선지가 제시되지 않아 검사명으로 답하면 부갑상선호르몬(PTH) 측정이다. 혈청 칼슘 11.5 mg/dL와 이온화 칼슘 6.5 mg/dL로 고칼슘혈증이 확인되고 인은 정상 범위이며 갑상선 초음파에서 0.64 cm 저에코성 결절이 보인다. 이 결절이 부갑상선 병변일 수 있어 원발성 부갑상선기능항진증을 확인하기 위해 PTH를 먼저 측정한다. 필요하면 24시간 소변 칼슘과 부갑상선 영상검사를 추가하며, 초음파 화질이 낮아 결절의 세부 성상은 제한적으로 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "갑상선 초음파 사진. 오른쪽 아래에 3.5cm, 왼쪽 아래에 Dist 0.639 cm 표시가 있음",
   "갑상선 초음파 사진. 우측 상단에 3.5cm 눈금자가 있고, 좌측 하단에 Dist 0.639 cm 가 표시되어 있으며, 갑상선 부위에 하얀 점선 십자 표시가 있다."
