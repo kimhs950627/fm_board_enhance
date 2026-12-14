@@ -256,7 +256,11 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
   border: var(--hairline); border-radius: 10px;
   padding: 16px; margin: 0 0 14px;
   scroll-margin-top: 72px; /* sticky 헤더에 제목이 가리지 않게 */
+  /* 1,900문항을 한 번에 그린다 — 화면 밖 카드는 레이아웃·페인트를 건너뛴다 */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 300px;
 }
+/* 측정된 높이를 스크롤바에 반영한다(전부 재면 스크롤이 튄다) */
 .q-hit { animation: qhit 1.8s ease-out; }
 @keyframes qhit {
   0% { box-shadow: 0 0 0 0 rgba(13, 108, 135, 0.55); }
@@ -297,7 +301,18 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
 .exsrc { font-weight: 400; color: var(--color-text-3); background: var(--color-surface-2);
   padding: 1px 6px; border-radius: 4px; margin-left: 6px; }
 .expl p { font-size: 14.5px; line-height: 1.65; margin: 0; word-break: keep-all; }
+.expl .explbody { font-size: 14.5px; line-height: 1.65; word-break: keep-all; }
 .noexpl { font-size: 13px; color: var(--color-text-3); }
+
+/* 문제·해설에 붙은 마크다운 표 */
+.mdtable { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 8px 0 12px; }
+.mdtable table { border-collapse: collapse; font-size: 13.5px; }
+.mdtable th, .mdtable td { border: 1px solid var(--color-border); padding: 6px 10px; text-align: left;
+  white-space: nowrap; font-variant-numeric: tabular-nums; }
+.mdtable th { background: var(--color-surface-1); font-weight: 700; }
+
+/* 편집기 아래 메모 — 16px 미만이면 iOS 가 입력할 때 화면을 확대한다 */
+.memoinput { font-size: 16px; }
 
 /* 필터 */
 .modes { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 10px; }

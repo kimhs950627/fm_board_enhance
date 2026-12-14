@@ -871,7 +871,15 @@ html.fmhl-on .sheet { padding-bottom: 132px; }
   padding: 1px 6px; border-radius: 4px; margin-left: 6px;
 }
 .exam-expl p { font-size: 14.5px; line-height: 1.7; margin: 0; word-break: keep-all; }
+.exam-explbody { font-size: 14.5px; line-height: 1.7; word-break: keep-all; }
 .exam-noexpl { font-size: 13px; color: var(--color-text-3); }
+
+/* 문제·해설에 붙은 마크다운 표 */
+.mdtable { overflow-x: auto; margin: 8px 0 10px; }
+.mdtable table { border-collapse: collapse; font-size: 13.5px; }
+.mdtable th, .mdtable td { border: 1px solid var(--color-border); padding: 5px 9px; text-align: left;
+  white-space: nowrap; font-variant-numeric: tabular-nums; }
+.mdtable th { background: var(--color-surface-2); font-weight: 700; }
 
 @media print {
   .exam-toolbar, .exam-reveal summary { display: none; }

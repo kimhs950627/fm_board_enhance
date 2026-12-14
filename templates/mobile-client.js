@@ -24,6 +24,44 @@
       .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
 
+  /* ---------- 본문 표 ----------
+   * 문제·해설에 붙은 마크다운 표를 진짜 표로 그린다.
+   *   | | A | B |        →  첫 줄이 머리행
+   *   | --- | --- | ---  →  구분선은 버린다
+   * `|` 가 두 개 이상인 줄이 둘 이상 이어지면 표로 본다(한 줄짜리는 글자 그대로).
+   */
+  function isTableRow(line) {
+    return (String(line).match(/\|/g) || []).length >= 2;
+  }
+  function tableCells(line) {
+    return String(line).trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map(c => c.trim());
+  }
+  function tableHtml(rows) {
+    const shaped = rows.filter(cells => !cells.every(c => /^:?-{2,}:?$/.test(c)));
+    if (!shaped.length) return "";
+    const head = shaped[0];
+    const body = shaped.slice(1);
+    const cell = (tag, text) => "<" + tag + ">" + text + "</" + tag + ">";
+    return '<div class="mdtable"><table>' +
+      "<thead><tr>" + head.map(t => cell("th", t)).join("") + "</tr></thead>" +
+      (body.length ? "<tbody>" + body.map(r => "<tr>" + r.map(t => cell("td", t)).join("") + "</tr>").join("") + "</tbody>" : "") +
+      "</table></div>";
+  }
+  /* 글자 → HTML. 표는 <table>, 나머지 줄바꿈은 <br>. */
+  function mdHtml(text) {
+    const lines = esc(text).replace(/\r/g, "").split("\n");
+    const out = [];
+    for (let i = 0; i < lines.length; i += 1) {
+      if (!isTableRow(lines[i])) { out.push(lines[i]); continue; }
+      const rows = [];
+      while (i < lines.length && isTableRow(lines[i])) { rows.push(tableCells(lines[i])); i += 1; }
+      i -= 1;
+      if (rows.length >= 2) out.push(tableHtml(rows));
+      else out.push(rows[0] ? rows[0].join(" | ") : "");
+    }
+    return out.join("\n").replace(/\n/g, "<br>");
+  }
+
   /* ---------- 탭 ---------- */
   const TITLES = { concept: "개념", quiz: "문제", review: "리뷰 케이스", wrong: "오답", search: "검색" };
   let currentPanel = "concept";
@@ -110,6 +148,7 @@
 
   /* 소단원 문제 목록 — 같은 대단원·소단원으로 분류된 문항만 */
   function renderTopicQuiz(div, topic) {
+    flushDirtyMemos();
     const box = $("#topicQuiz");
     const hit = ITEMS.filter(it => it.div === div && it.topic === topic);
     if (!hit.length) {
@@ -156,7 +195,7 @@
       ' data-year="' + esc(it.year) + '">' +
       '<div class="qhead"><span class="qbadge">' + badge + '</span>' +
       '<span class="qno">' + esc(it.qnum || "") + '</span></div>' +
-      '<p class="stem">' + esc(it.stem) + '</p>' +
+      '<div class="stem">' + mdHtml(it.stem) + '</div>' +
       (imgs ? '<div class="qimgs">' + imgs + '</div>' : "") +
       (it.imageNote ? '<p class="imgnote">' + esc(it.imageNote) + '</p>' : "") +
       '<div class="opts">' + optionHtml(it) + '</div>' +
@@ -166,7 +205,7 @@
       '<details class="reveal"><summary>정답' + (expl ? " · 해설" : "") + '</summary>' +
       '<div class="ansbox"><p class="ans">정답 <b>' + (hasAns || Number.isInteger(it.answerIndex) ? esc(answerLabel(it)) : "원문에 없음") + '</b></p>' +
       (expl
-        ? '<div class="expl"><div class="explhead">해설 <span class="exsrc">' + esc(it.exsrc || "원문") + '</span></div><p>' + esc(expl).replace(/\n/g, "<br>") + '</p></div>'
+        ? '<div class="expl"><div class="explhead">해설 <span class="exsrc">' + esc(it.exsrc || "원문") + '</span></div><div class="explbody">' + mdHtml(expl) + '</div></div>'
         : '<p class="noexpl">해설 없음</p>') +
       '</div></details>' +
       '<p class="memo-preview" data-preview="' + esc(it.id) + '" hidden></p>' +
@@ -174,7 +213,7 @@
       '<button class="casebtn" data-case="' + esc(it.id) + '">☆ 리뷰 케이스</button>' +
       '<button class="memobtn" data-memo="' + esc(it.id) + '">✎ 메모</button>' +
       '<div class="memobody" hidden>' +
-      '<textarea class="memoinput" placeholder="이 문제에 대한 메모 (자동 저장)" rows="3"></textarea>' +
+      '<textarea class="memoinput" placeholder="이 문제에 대한 메모 (자동 저장)" rows="3" spellcheck="false" autocapitalize="off" autocorrect="off"></textarea>' +
       '<div class="memostatus"></div>' +
       '</div></div>' +
       '</article>';
@@ -352,22 +391,27 @@
   function onMemoInput(e) {
     const ta = e.target.closest(".memoinput");
     if (!ta) return;
-    const id = ta.closest(".q").dataset.id;
-    const val = ta.value;
     ta.dataset.dirty = "1";
-    // 타이핑 중에는 저장·미리보기를 미룬다. 손이 멈추면 한 번만 반영한다.
-    if (window.FMMemo) FMMemo.set(id, val, { silent: true });
+    // 글자마다 저장·미리보기·상태표시를 건드리면 태블릿에서 입력이 밀린다.
+    // 손이 멈춘 뒤 한 번만 반영하고, 초점이 빠지면 즉시 반영한다(commitMemo).
     clearTimeout(ta._pv);
-    ta._pv = setTimeout(() => { syncMemoPreview(id); }, 500);
+    ta._pv = setTimeout(() => commitMemo(ta), 400);
+  }
+
+  function commitMemo(ta) {
+    if (!ta || !ta.isConnected) return;
+    const card = ta.closest(".q");
+    if (!card) return;
+    const id = card.dataset.id;
+    const val = ta.value;
+    if (window.FMMemo) FMMemo.set(id, val, { silent: true });
+    syncMemoPreview(id);
     const st = ta.parentNode.querySelector(".memostatus");
     if (st) {
       clearTimeout(st._t);
-      st.textContent = "";
-      st._t = setTimeout(() => {
-        st.textContent = val.trim() ? "저장됨" : "지움";
-        clearTimeout(st._t2);
-        st._t2 = setTimeout(() => { st.textContent = ""; }, 1200);
-      }, 500);
+      clearTimeout(st._t2);
+      st.textContent = val.trim() ? "저장됨" : "지움";
+      st._t2 = setTimeout(() => { st.textContent = ""; }, 1200);
     }
   }
 
@@ -382,6 +426,16 @@
     document.querySelectorAll('.memobtn[data-memo="' + id + '"]').forEach(b => {
       b.classList.toggle("has-memo", !!text);
     });
+  }
+
+  /* 미뤄 둔 메모를 지금 반영한다 — 화면을 닫거나 목록을 다시 그리기 전에 부른다. */
+  function flushDirtyMemos() {
+    $$(".memoinput").forEach(ta => {
+      if (!ta._pv) return;
+      clearTimeout(ta._pv);
+      commitMemo(ta);
+    });
+    if (window.FMMemo && FMMemo.flush) FMMemo.flush();
   }
 
   function restoreMemo() {
@@ -506,6 +560,7 @@
   }
 
   function renderReview() {
+    flushDirtyMemos();
     const host = $("#reviewBody");
     if (!host) return;
     const all = reviewItems();
@@ -648,6 +703,8 @@
     requestAnimationFrame(() => {
       // smooth 는 3만 px 를 넘는 거리에서 수 초씩 끌다 멈춘다 — 즉시 이동하고 깜빡임으로 표시한다
       q.scrollIntoView({ block: "start", behavior: "auto" });
+      // 화면 밖 카드는 content-visibility 로 높이를 추정한다 — 한 프레임 뒤 실제 높이로 다시 맞춘다
+      requestAnimationFrame(() => q.scrollIntoView({ block: "start", behavior: "auto" }));
       q.classList.add("q-hit");
       setTimeout(() => q.classList.remove("q-hit"), 1800);
     });
@@ -693,6 +750,17 @@
       if (c) toggleCase(c.dataset.case);
     });
     $("#topicQuiz").addEventListener("input", onMemoInput);
+    // 초점이 빠지거나 화면을 닫으면 미뤄 둔 메모를 지금 반영한다(입력 중 유실 방지).
+    document.addEventListener("focusout", e => {
+      const ta = e.target && e.target.closest && e.target.closest(".memoinput");
+      if (!ta) return;
+      clearTimeout(ta._pv);
+      commitMemo(ta);
+    });
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "hidden") flushDirtyMemos();
+    });
+    window.addEventListener("pagehide", flushDirtyMemos);
     $("#divSearch").oninput = e => {
       const q = e.target.value.trim();
       $$("#divList .divcard").forEach(c => {

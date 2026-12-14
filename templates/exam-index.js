@@ -26,6 +26,42 @@
       .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
 
+  /* 문제·해설의 마크다운 표를 진짜 표로 그린다(mobile-client.js 와 같은 규칙).
+   * `|` 가 둘 이상인 줄이 둘 이상 이어지면 표, 첫 줄은 머리행, `---` 줄은 버린다. */
+  function isTableRow(line) {
+    return (String(line).match(/\|/g) || []).length >= 2;
+  }
+  function tableCells(line) {
+    return String(line).trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map(function (c) { return c.trim(); });
+  }
+  function tableHtml(rows) {
+    var shaped = rows.filter(function (cells) {
+      return !cells.every(function (c) { return /^:?-{2,}:?$/.test(c); });
+    });
+    if (!shaped.length) return "";
+    var head = shaped[0], body = shaped.slice(1);
+    var cell = function (tag, text) { return "<" + tag + ">" + text + "</" + tag + ">"; };
+    return '<div class="mdtable"><table>' +
+      "<thead><tr>" + head.map(function (t) { return cell("th", t); }).join("") + "</tr></thead>" +
+      (body.length ? "<tbody>" + body.map(function (r) {
+        return "<tr>" + r.map(function (t) { return cell("td", t); }).join("") + "</tr>";
+      }).join("") + "</tbody>" : "") +
+      "</table></div>";
+  }
+  function mdHtml(text) {
+    var lines = esc(text).replace(/\r/g, "").split("\n");
+    var out = [];
+    for (var i = 0; i < lines.length; i += 1) {
+      if (!isTableRow(lines[i])) { out.push(lines[i]); continue; }
+      var rows = [];
+      while (i < lines.length && isTableRow(lines[i])) { rows.push(tableCells(lines[i])); i += 1; }
+      i -= 1;
+      if (rows.length >= 2) out.push(tableHtml(rows));
+      else out.push(rows[0] ? rows[0].join(" | ") : "");
+    }
+    return out.join("\n").replace(/\n/g, "<br>");
+  }
+
   function optHtml(it) {
     var opts = it.options || [];
     var ai = Number.isInteger(it.answerIndex) ? it.answerIndex
@@ -59,7 +95,7 @@
       ' data-topic="' + esc(it.topic || "") + '">' +
       '<div class="exam-qhead"><span class="exam-badge">' + badge + '</span>' +
       '<span class="exam-qno">' + esc(it.qnum || "") + "</span></div>" +
-      '<p class="exam-stem">' + esc(it.stem) + "</p>" +
+      '<div class="exam-stem">' + mdHtml(it.stem) + "</div>" +
       (imgs ? '<div class="exam-imgs">' + imgs + "</div>" : "") +
       (it.imageNote ? '<p class="exam-imgnote">' + esc(it.imageNote) + "</p>" : "") +
       '<div class="exam-opts">' + optHtml(it) + "</div>" +
@@ -69,8 +105,8 @@
       '<details class="exam-reveal"><summary>정답' + (expl ? " · 해설" : "") + "</summary>" +
       '<div class="exam-ans"><p>정답 <b>' + (hasAns || Number.isInteger(it.answerIndex) ? esc(answerLabel(it)) : "원문에 없음") + "</b></p>" +
       (expl
-        ? '<div class="exam-expl"><div class="exam-explhead">해설 <span class="exam-src">' + esc(it.exsrc || "원문") + "</span></div><p>" +
-          esc(expl).replace(/\n/g, "<br>") + "</p></div>"
+        ? '<div class="exam-expl"><div class="exam-explhead">해설 <span class="exam-src">' + esc(it.exsrc || "원문") + "</span></div><div class=\"exam-explbody\">" +
+          mdHtml(expl) + "</div></div>"
         : '<p class="exam-noexpl">해설 없음</p>') +
       "</div></details>" +
       '<p class="memo-preview" data-preview="' + esc(it.id) + '" hidden></p>' +

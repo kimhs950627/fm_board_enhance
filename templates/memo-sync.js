@@ -577,6 +577,7 @@
     importLegacy: importLegacy,
     get: get, set: set, all: all, onChange: onChange,
     bind: bind, syncNow: syncNow, pull: pull, push: push,
+    flush: flushLocal,
     hasToken: function () { return !!readToken(); },
   };
 })();

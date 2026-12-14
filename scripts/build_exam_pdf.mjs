@@ -67,6 +67,41 @@ function esc(value) {
     .replace(/"/g, "&quot;");
 }
 
+/* 문제·해설의 마크다운 표를 진짜 표로 그린다(mobile-client.js·exam-index.js 와 같은 규칙).
+ * `|` 가 둘 이상인 줄이 둘 이상 이어지면 표, 첫 줄은 머리행, `---` 줄은 버린다. */
+function isTableRow(line) {
+  return (String(line).match(/\|/g) || []).length >= 2;
+}
+function tableCells(line) {
+  return String(line).trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());
+}
+function tableHtml(rows) {
+  const shaped = rows.filter((cells) => !cells.every((c) => /^:?-{2,}:?$/.test(c)));
+  if (!shaped.length) return "";
+  const head = shaped[0];
+  const body = shaped.slice(1);
+  const cell = (tag, text) => `<${tag}>${text}</${tag}>`;
+  return (
+    '<div class="mdtable"><table>' +
+    `<thead><tr>${head.map((t) => cell("th", t)).join("")}</tr></thead>` +
+    (body.length ? `<tbody>${body.map((r) => `<tr>${r.map((t) => cell("td", t)).join("")}</tr>`).join("")}</tbody>` : "") +
+    "</table></div>"
+  );
+}
+function mdHtml(text) {
+  const lines = esc(text).replace(/\r/g, "").split("\n");
+  const out = [];
+  for (let i = 0; i < lines.length; i += 1) {
+    if (!isTableRow(lines[i])) { out.push(lines[i]); continue; }
+    const rows = [];
+    while (i < lines.length && isTableRow(lines[i])) { rows.push(tableCells(lines[i])); i += 1; }
+    i -= 1;
+    if (rows.length >= 2) out.push(tableHtml(rows));
+    else out.push(rows[0] ? rows[0].join(" | ") : "");
+  }
+  return out.join("\n").replace(/\n/g, "<br>");
+}
+
 function readJson(file) {
   return JSON.parse(fs.readFileSync(file, "utf8"));
 }
@@ -147,12 +182,12 @@ function questionHtml(item, memos, imgMap = {}) {
   return `<article class="q">
   <div class="qhead"><span class="qbadge">${esc(item.div)}${item.topic && item.topic !== "기타" ? " · " + esc(item.topic) : ""}</span>
   <span class="qsrc">${esc(item.year)} / ${esc(item.kind)} · ${esc(item.qnum || "")}</span></div>
-  <p class="stem">${esc(item.stem)}</p>
+  <div class="stem">${mdHtml(item.stem)}</div>
   ${images}
   ${item.imageNote ? `<p class="imgnote">${esc(item.imageNote)}</p>` : ""}
   <ol class="opts">${options}</ol>
   <p class="answer">정답 <b>${esc(answerText)}</b>${ai >= 0 && item.options && item.options[ai] ? ` · ${esc(item.options[ai])}` : ""}</p>
-  ${explanation ? `<div class="expl"><p>${esc(explanation).replace(/\n/g, "<br>")}</p></div>` : ""}
+  ${explanation ? `<div class="expl"><div class="explbody">${mdHtml(explanation)}</div></div>` : ""}
   ${memo ? `<div class="memo"><span class="memo-head">내 메모</span><div class="memo-body">${esc(memo)}</div></div>` : ""}
 </article>`;
 }
@@ -212,6 +247,9 @@ const PRINT_CSS = `
   .answer b { color: var(--accent); }
   .expl { margin-top: 1.8mm; padding: 2.2mm 3mm; background: #f1f5f6; border-radius: 1.5mm; font-size: 8.8pt; color: #2b3337; }
   .expl p { margin: 0; }
+  .mdtable { margin: 1.4mm 0; }
+  .mdtable table { border-collapse: collapse; font-size: 8.4pt; }
+  .mdtable th, .mdtable td { border: 0.25mm solid rgba(15,23,28,.22); padding: 0.8mm 1.6mm; text-align: left; }
   .memo {
     margin-top: 2.4mm; padding: 2.4mm 3mm;
     border-left: 2.5pt solid var(--accent); background: #f2fafc;
