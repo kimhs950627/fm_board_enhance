@@ -10,9 +10,9 @@
   "renovascular disease"
  ],
  "answer": "4",
- "answer_source": null,
- "explanation": "정답은 4번 원발성 알도스테론증이다. 고혈압 환자에서 저칼륨혈증이 동반되면 이차성 고혈압 원인을 선별해야 하며, 근거 문서의 국내 지침은 원발성 알도스테론증을 이차성 원인으로 제시한다[5]. 다른 선지들은 제시된 검사와 임상상만으로 문서 범위 내에서 특정 근거가 확인되지 않는다[5].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
- "explanation_source": "oe+kr",
+ "answer_source": "pplx",
+ "explanation": "정답은 4) primary aldosteronism이다. 고혈압이 있으면서 K⁺ 3.2 mEq/L의 저칼륨혈증이 동반되고 신기능이 정상인 점이 일차성 알도스테론증에 가장 부합한다. Cushing syndrome이나 pheochromocytoma를 시사하는 전형적 임상소견은 제시되지 않았다. Renovascular disease는 신기능 정상만으로 배제할 수 없으나, 저칼륨혈증을 동반한 고혈압의 설명으로는 primary aldosteronism이 더 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 Perplexity(gpt 6.2 sol) 근거로 다시 확정해 정리했습니다.",
+ "explanation_source": "fix-pplx",
  "images_hint": [],
  "flags": [],
  "year": 2025,

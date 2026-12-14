@@ -9,8 +9,8 @@
  ],
  "answer": "3",
  "answer_source": "원문표시",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3번 급성 세기관지염입니다. 2세 미만 영아의 바이러스성 하기도 감염으로, 선행 상기도감염 후 빈호흡과 흉곽 함몰, 수포음·천명이 나타날 수 있습니다[1]. 진단은 임상 진단이며 불필요한 검사는 피합니다[1].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence·국내·아시아 진료지침 를 참고해 정리했습니다.",
+ "explanation_source": "oe+kr",
  "images_hint": [],
  "flags": [
   "split"
