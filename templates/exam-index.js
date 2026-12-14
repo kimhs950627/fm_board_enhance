@@ -526,7 +526,10 @@
     if (btn) { btn.disabled = true; btn.textContent = "불러오는 중…"; }
     var count = document.getElementById("examCount");
     if (count) count.textContent = "문항 내려받는 중…";
-    fetch("mobile/items.json", { cache: "force-cache" })
+    // 예전에는 cache:"force-cache" 였다 — 브라우저가 오래된 items.json 을 계속 쓰면
+    // 정답을 복원하기 전 판이 남아 "정답 원문에 없음"이 그대로 보였다(폰은 ?v= 로 항상 새로 받는다).
+    // 매번 재검증하고, 그래도 남는 캐시를 피하려고 판 번호를 붙인다.
+    fetch("mobile/items.json?v=" + Date.now(), { cache: "no-cache" })
       .then(function (r) { return r.json(); })
       .then(function (data) {
         items = data;

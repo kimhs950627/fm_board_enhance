@@ -94,16 +94,18 @@ export function evidenceFor(it) {
   if (!t(it.stem_clean || it.stem) || options.length < 2) return null;
   const question = questionText(it);
 
-  const oe = spawnSync("oe", ["--plain", question], { encoding: "utf8", timeout: 240000 });
-  if (oe.status === 0) {
-    const match = `${oe.stdout || ""}\n${oe.stderr || ""}`.match(/^file:\s*(.+)$/m);
+  /* oe 는 짧은 답을 stdout 에 바로 쓰고, 긴 답만 `file: <경로>` 로 넘긴다. 둘 다 받는다. */
+  const oeText = (() => {
+    const oe = spawnSync("oe", ["--plain", question], { encoding: "utf8", timeout: 240000 });
+    if (oe.status !== 0) return "";
+    const out = `${oe.stdout || ""}\n${oe.stderr || ""}`;
+    const match = out.match(/^file:\s*(.+)$/m);
     if (match) {
-      try {
-        const text = fs.readFileSync(match[1].trim(), "utf8");
-        if (text.trim()) return { text, source: "oe" };
-      } catch { /* 다음 */ }
+      try { return fs.readFileSync(match[1].trim(), "utf8"); } catch { return ""; }
     }
-  }
+    return out.trim().length > 200 ? out : "";
+  })();
+  if (oeText) return { text: oeText, source: "oe" };
 
   const pplx = spawnSync("pplx", [question, "gpt6_2_sol_thinking", "copilot"], { encoding: "utf8", timeout: 240000 });
   if (pplx.status === 0) {
