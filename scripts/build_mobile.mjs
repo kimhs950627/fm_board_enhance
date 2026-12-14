@@ -612,10 +612,13 @@ ${conceptHtml}
   <button class="tab" role="tab" aria-selected="false" data-panel="search"><span class="ico">🔎</span>검색</button>
 </nav>
 
+<meta name="fm-build" content="__BUILD__">
+<meta name="fm-sha" content="__SHA__">
+<script>window.FM_BUILD="__BUILD__";</script>
 <script src="memo-sync.js?v=__BUILD__"></script>
 <script>window.FM_DIV_ORDER=${JSON.stringify(DIVISION_ORDER)};</script>
 <script>window.FM_TREE=${JSON.stringify(treeData)};window.FM_EXAM=${JSON.stringify(examData)};</script>
-<script src="checklist.js"></script>
+<script src="checklist.js?v=__BUILD__"></script>
 <script src="mobile-client.js?v=__BUILD__"></script>
 </body>
 </html>
@@ -624,12 +627,20 @@ ${conceptHtml}
   fs.mkdirSync(DIST, { recursive: true });
   // 배포 직후 옛 스크립트/목록이 캐시로 남지 않도록 빌드마다 버전을 붙인다
   const assetVersion = Date.now().toString(36);
+  const buildSha = process.env.GITHUB_SHA || "";
   // 화면 어딘가에 빌드 시각을 남겨, 어떤 판을 보고 있는지 사용자가 바로 확인할 수 있게 한다
   const stampedHtml = html
     .replace(/__BUILD__/g, assetVersion)
+    .replace(/__SHA__/g, buildSha)
     .replace("</body>", `<script>document.addEventListener("DOMContentLoaded",function(){var d=document.createElement("p");d.style.cssText="margin:18px 0 28px;font-size:10.5px;color:#8a949a;text-align:center";d.textContent="build " + ${JSON.stringify(assetVersion)};var m=document.querySelector("main")||document.body;m.appendChild(d);});</script></body>`);
   fs.writeFileSync(path.join(DIST, "index.html"), stampedHtml, "utf8");
   fs.writeFileSync(path.join(DIST, "items.json"), JSON.stringify(itemsData), "utf8");
+  // 브라우저가 옛 index.html 을 캐시에 들고 있어도 스스로 새 판을 받아오게 하는 표식
+  fs.writeFileSync(
+    path.join(DIST, "version.json"),
+    JSON.stringify({ build: assetVersion, sha: buildSha, builtAt: new Date().toISOString() }),
+    "utf8",
+  );
   fs.copyFileSync(path.join(TEMPLATES, "mobile-client.js"), path.join(DIST, "mobile-client.js"));
   fs.copyFileSync(path.join(TEMPLATES, "memo-sync.js"), path.join(DIST, "memo-sync.js"));
   fs.copyFileSync(path.join(TEMPLATES, "checklist.js"), path.join(DIST, "checklist.js"));

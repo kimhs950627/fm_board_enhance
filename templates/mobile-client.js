@@ -848,7 +848,32 @@
     }
   }
 
+  /* ---------- 배포 판 자동 갱신 ----------
+   * GitHub Pages 는 HTML·JS 를 10분 캐시한다. 그래서 배포 직후에도 브라우저가
+   * 옛 index.html 을 들고 있으면 옛 화면이 그대로 보인다. version.json 을
+   * no-store 로 확인해 판이 다르면 새 판으로 한 번 갈아끼운다(빌드당 1회).
+   */
+  async function reloadIfStale() {
+    try {
+      const res = await fetch("version.json?v=" + Date.now(), { cache: "no-store" });
+      const v = await res.json();
+      if (!v || !v.build || !window.FM_BUILD || v.build === window.FM_BUILD) return false;
+      const key = "fm_reload_" + v.build;
+      try {
+        if (sessionStorage.getItem(key)) return false;
+        sessionStorage.setItem(key, "1");
+      } catch (e) { /* 저장 막혀도 한 번은 시도 */ }
+      const url = new URL(location.href);
+      url.searchParams.set("v", v.build);
+      location.replace(url.toString());
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
   async function boot() {
+    if (await reloadIfStale()) return;
     bind();
     try {
       // 배포 직후 옛 목록이 남지 않도록 항상 재검증한다(조건부 요청이라 전송량은 작다)

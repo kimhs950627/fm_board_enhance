@@ -104,3 +104,24 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # GitHub Pages 는 HTML·JS 에 Cache-Control: max-age=600 을 걸고 헤더를 바꿀 수 없다.
+  # 그래서 배포 성공 = 라이브 반영이 아니다. 실제로 이 커밋 판이 서빙되는지 확인하고,
+  # 아니면 워크플로를 실패시켜 '배포완료' 착각을 막는다.
+  verify:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify live build matches this commit
+        env:
+          WANT: ${{ github.sha }}
+        run: |
+          for i in $(seq 1 24); do
+            LIVE=$(curl -fsS "https://kimhs950627.github.io/fm_board_enhance/mobile/version.json?x=$(date +%s)" \
+              | python3 -c 'import json,sys;print(json.load(sys.stdin).get("sha",""))' 2>/dev/null || true)
+            echo "$i live=${LIVE:0:7} want=${WANT:0:7}"
+            if [ "$LIVE" = "$WANT" ]; then echo "라이브 반영 확인"; exit 0; fi
+            sleep 20
+          done
+          echo "::error::라이브 version.json 이 이 커밋($WANT)이 아님 — 배포 지연 또는 실패"
+          exit 1
