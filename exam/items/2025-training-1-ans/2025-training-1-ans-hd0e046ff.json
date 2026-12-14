@@ -9,10 +9,10 @@
   "기침이형천식",
   "위식도역류"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 기침이형천식입니다. 4개월간 지속되는 기침이 운동 후 악화되고, 가슴 X선은 정상이며 메타콜린 기관지 유발 검사가 양성입니다. 아토피 병력과 정상 호흡음도 기침이형천식에 부합합니다. 부비동염, 기관지확장증, 사이질폐질환, 위식도역류는 제시된 소견만으로 우선 진단하기 어렵습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진"
  ],

@@ -9,10 +9,10 @@
   "fluconazole",
   "prednisone"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "vision",
+ "explanation": "정답은 3번 valacyclovir이다. 사진은 화질이 낮지만 편측성 띠 모양으로 군집한 홍반성 구진과 반점이 보여 대상포진에 합당하다. 추가 KOH 도말이나 그람 염색 소견은 사진만으로 확인할 수 없어 확정은 어렵다. 그러나 80세 고령과 치매 약물 치료력, 2일 전 시작된 옆구리 통증을 고려하면 대상포진 치료로 valacyclovir가 가장 적절하다. aspirin, cefaclor, fluconazole, prednisone은 이 상황의 일차 치료로 적절하지 않다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "왼쪽 옆구리 피부에 붉은 물집과 발진이 무리 지어 발생한 모습"
  ],

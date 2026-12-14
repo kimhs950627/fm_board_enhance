@@ -9,10 +9,10 @@
   "접촉입술염",
   "탈락입술염"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 단순포진이다. 사진에서 상순 우측 홍반성 기저 위에 군집한 소수포가 보이나 화질이 낮아 수포 내용물과 세부 형태는 확정하기 어렵다. 하루 전 열감, 소양감, 작열감 후 수포가 생긴 임상 경과는 단순포진 재활성화에 합당하다. 농가진은 꿀색 딱지, 대상포진은 신경절 분포, 접촉입술염과 탈락입술염은 수포성 군집 병변과 다르다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "윗입술에 수포와 딱지가 있는 입술 사진"
  ],

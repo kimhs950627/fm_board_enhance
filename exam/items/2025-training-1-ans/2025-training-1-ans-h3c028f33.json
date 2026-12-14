@@ -9,10 +9,10 @@
   "pamidronate",
   "denosumab"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "vision",
+ "explanation": "정답은 3번 ibandronate입니다. 요추 T-score -3.3으로 골다공증 범위이고 폐경 후 여성이며 어머니 고관절 골절력이 있어 치료 적응증입니다. 특별한 금기가 없다면 폐경 후 골다공증의 일차 치료로 비스포스포네이트를 사용하므로 ibandronate가 적절합니다. vitamin D 단독은 골다공증 치료로 충분하지 않고, raloxifene과 denosumab은 환자 특성에 따라 선택할 수 있으나 이 문항에서는 일차 선택으로 보기 어렵습니다. pamidronate는 정맥용 비스포스포네이트이나 일반적 일차 선택은 아닙니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "AP Spine Bone Density 검사 이미지와 그래프 및 수치 표",
   "Left Femur Bone Density 검사 이미지와 그래프 및 수치 표"

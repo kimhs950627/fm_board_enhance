@@ -5,8 +5,8 @@
  "options": [
   "경과관찰"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "1",
+ "answer_source": "vision",
  "explanation": "보기가 1개뿐이어서 정답 번호를 확정하지 않는다. 사진과 병력(10일 전부터 가려운 몸통 발진)은 장미색비강진에 합당하며, HHV-6/7 재활성과 연관되어 2~12주에 자연 소실되는 질환이다. 치료는 대부분 보존적으로 보습제와 중간 강도 국소 스테로이드, 소양감에는 항히스타민제를 쓰고 심하면 단기 경구 스테로이드를 고려한다. 비전형 양상이면 매독 혈청검사와 KOH 도말로 이차매독·백선·약물발진을 감별한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
  "explanation_source": "medical-qa",
  "images_hint": [

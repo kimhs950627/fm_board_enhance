@@ -9,10 +9,10 @@
   "angiodysplasia",
   "ectopic pancreas"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 이소성 췌장이다. 위점막의 단일 돌출성 결절에 중앙 함몰이나 미란이 의심되는 소견은 이소성 췌장의 전형적인 내시경 양상과 부합한다. 다만 사진 화질이 낮고 빛 반사가 심해 표면 미세 구조를 명확히 볼 수 없어 단독 확정은 제한적이다. 감별으로 지방종, 용종, 혈관이형성 등이 가능하나 중앙 함몰이 상대적으로 이소성 췌장을 시사한다. 따라서 임상적으로는 이소성 췌장을 가장 먼저 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "식도 내시경 사진, 점막에 붉은 돌기 모양 병변이 보임"
  ],

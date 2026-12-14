@@ -9,10 +9,10 @@
   "심방조동",
   "심실빈맥"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2) 방실결절회귀빈맥이다. 23세 남자가 갑상샘항진증 약을 2주간 중단한 뒤 발생한 규칙적인 좁은 큐알에스파 빈맥으로, 심박수는 분당 약 195회이다. 심전도에서 뚜렷한 피파가 없고 하벽 유도 직후 가성 에스파와 브이원 유도 가성 알프라임파가 의심되어 방실결절회귀빈맥에 합당하다. 동성빈맥은 피파가 보이고, 심방세동은 불규칙하며, 심방조동은 톱니파, 심실빈맥은 넓은 큐알에스파라는 점에서 덜하다. 인쇄 사진이지만 판독 가능한 수준이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "12유도 심전도. 각 유도(I, II, III, aVR, aVL, aVF, V1-V6)의 파형이 인쇄된 격자 위에 나타나 있으며, 하단에 Device: 031-EKG, Speed: 25 mm/sec, Limb: 10 mm/mV, Chest: 10 mm/mV, F 60~ 0.5-150 Hz W, PH09A, L P? 가 표시되어 있다. HR 195, QRSD 78, QT 260, QTc 468, Not confirmed."
  ],

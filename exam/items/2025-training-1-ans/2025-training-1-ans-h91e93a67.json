@@ -9,10 +9,10 @@
   "태반조기박리",
   "임신영양모세포병"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 전치태반이다. 임신 34주에 통증 없는 질출혈이 나타난 점은 전치태반의 전형적 임상상이다. 초음파 화질이 낮아 태반 위치와 자궁경부와의 관계를 명확히 확인하기 어렵고, 제시된 병변 설명만으로는 확정적이지 않다. 그러나 태반조기박리는 보통 통증과 자궁 압통을 동반하고, 자궁근종이나 임신영양모세포병은 이 시기의 무통성 출혈과 잘 맞지 않아 선택지 중 전치태반이 가장 부합한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "초음파 사진"
  ],

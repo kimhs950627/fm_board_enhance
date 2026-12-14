@@ -9,10 +9,10 @@
   "궤양결장염",
   "결장 결주머니염"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2) 크론병이다. 20세 남자의 1년간 반복 복통·설사와 항문 주위 고름주머니는 크론병의 항문주위 병변을 시사한다. 다만 제시된 그림 소견은 대장내시경이 아니라 흉부 X선으로 기술되어 영상 불일치와 불충분이 있어 내시경 소견만으로 확정하지 않는다. 임상적으로 크론병이 가장 가능하나 장결핵·궤양결장염 등 감별을 위해 대장내시경과 조직검사가 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "대장내시경 사진 1",
   "대장내시경 사진 2"

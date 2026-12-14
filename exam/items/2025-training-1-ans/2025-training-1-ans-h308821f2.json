@@ -9,10 +9,10 @@
   "수술 및 항암화학요법",
   "선행보조화학요법 및 수술"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 항암화학요법이다. 골주사에서 척추와 늑골, 골반 등에 다발성 비대칭 열소가 보여 골전이를 시사한다. 폐샘암종과 골전이가 있으면 전신 치료가 필요한 진행성 병기로 보아야 한다. 수술이나 수술을 포함한 국소 치료는 근치 목적으로 적절하지 않다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "전신 뼈 스캔 사진 4장"
  ],

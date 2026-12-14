@@ -9,10 +9,10 @@
   "legionella antibody",
   "Widal test"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "가족 내에서 비슷한 증상이 먼저 발생했고 발열, 근육통, 기침, 콧물, 인후통이 있으며 백혈구와 CRP가 정상 범위이고 흉부 X선에서 폐침윤이 없다. 이는 인플루엔자 임상상과 잘 부합하므로 인플루엔자 A/B 항원 검사가 가장 적절하다. 제시된 CT의 횡격막 하 병변은 화질과 검사 범위가 제한적이어서 이번 호흡기 증상과의 연관성을 확정하기 어렵다. 따라서 선지 중에서는 2번을 고른다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진"
  ],

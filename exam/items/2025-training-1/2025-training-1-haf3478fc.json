@@ -9,10 +9,10 @@
   "기관지확장증",
   "사이질폐질환"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 사이질폐질환이다. 흉부 X선에서 양측 하폐야의 미만성 망상결절상 음영과 들숨 말기 미세수포음, 50 m 보행 후 산소포화도 84%로의 저하가 사이질폐질환에 합당하다. 목정맥확장이 없고 심장 크기가 정상 범위로 보여 심부전 가능성은 낮다. 화질이 다소 낮아 세부 음영 평가는 제한적이나 제시된 소견은 사이질폐질환과 일치한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진"
  ],

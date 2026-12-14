@@ -9,10 +9,10 @@
   "수술 및 항암화학요법",
   "선행보조화학요법 및 수술"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 항암화학요법이다. 뼈 스캔에서 양측 늑골과 척추, 골반 등 축부 골격에 다발성 불규칙 섭취 증가가 보여 폐샘암종의 골전이를 시사한다. 이는 원격 전이가 있는 진행성 병변으로 수술이나 수술을 포함한 국소 치료보다 전신 항암화학요법이 적절하다. 영상 화질이 낮아 미세 병변은 제한적으로 판독되나 다발성 분포는 골전이에 합당하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "[그림: 전신 뼈 스캔 사진 4장. 여러 뼈에 방사성 추적자 섭취가 증가된 모습]"
  ],

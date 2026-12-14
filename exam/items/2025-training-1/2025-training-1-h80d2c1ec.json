@@ -9,10 +9,10 @@
   "건조피부염",
   "아토피피부염"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 아토피피부염이다. 어린 시절부터 반복된 피부 가려움, 팔꿈치 접힘과 무릎 뒤 굴측부 병변, 건조증과 태선화, 알레르기비염 병력은 아토피피부염에 합당하다. 사진에서는 대칭적 갈색 색소침착과 긁은 흔적이 보이나 화질이 낮아 미세한 인설은 확정하기 어렵다. 건선, 편평태선, 체부백선, 건조피부염의 전형적 분포와 병력에는 덜 맞는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "양쪽 팔꿈치 안쪽과 무릎 뒤쪽의 피부 발진을 촬영한 사진"
  ],

@@ -9,10 +9,10 @@
   "rivastigmine",
   "chlorpromazine"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 rivastigmine이다. 기억력 저하, 인지변동, 환시, 파킨슨증상과 DAT 스캔의 기저핵 섭취 감소는 레비소체치매에 합당하다. 레비소체치매의 인지증상에는 콜린에스테라제억제제인 rivastigmine을 사용할 수 있다. haloperidol·chlorpromazine 같은 항정신병약은 민감반응 위험으로 주의한다. 영상 화질은 낮으나 기저핵 섭취 감소는 식별 가능하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "뇌의 관상면과 횡단면 DAT 스캔 영상 4장"
  ],

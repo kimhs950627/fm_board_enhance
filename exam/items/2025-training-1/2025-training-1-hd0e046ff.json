@@ -9,10 +9,10 @@
   "기침이형천식",
   "위식도역류"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 기침이형천식이다. 4개월간 지속되는 기침이 감기 후 시작되었고 운동 후 악화되며, 습진 병력의 아토피 소인과 메타콜린 기관지 유발 검사 양성이 진단을 뒷받침한다. 흉부 X선은 화질이 다소 낮지만 뚜렷한 국소 음영이나 종괴가 없어 다른 폐질환 가능성은 낮다. 발열·객혈·가래가 없고 호흡음이 정상인 점도 기침이형천식에 부합한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진"
  ],

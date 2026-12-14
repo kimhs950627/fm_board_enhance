@@ -9,10 +9,10 @@
   "궤양결장염",
   "결장 결주머니염"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 크론병이다. 젊은 남자에서 만성 복통과 설사, 항문 주위 고름주머니는 크론병의 전형적 임상상이다. 제공된 그림은 대장내시경이 아니라 흉부 X선으로 보여 대장내시경 소견은 확정할 수 없다. 그러나 임상 소견만으로도 크론병이 가장 적합하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "대장내시경 사진 1",
   "대장내시경 사진 2"

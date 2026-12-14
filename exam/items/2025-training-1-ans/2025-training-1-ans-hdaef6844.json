@@ -9,10 +9,10 @@
   "legionella antibody",
   "Widal test"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 influenza A/B antigen이다. 39.2도 발열, 근육통, 기침·콧물·인후통이 있고 7세 아들이 5일 전 유사 증상 후 호전된 가족 내 유행 양상은 인플루엔자에 합당하다. 혈액검사에서 백혈구와 CRP가 정상 범위이고 흉부 X선도 국소 침윤이 없어 세균성 폐렴 가능성은 낮다. 따라서 인플루엔자 A/B 항원 검사를 추가한다. 사진은 화질이 낮지만 뚜렷한 침윤은 확인되지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진"
  ],

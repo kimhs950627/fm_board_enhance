@@ -9,10 +9,10 @@
   "폐결핵",
   "폐색전증"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 폐렴이다. 발열, 기침·가래, 근육통과 호흡수 증가가 있고 우측 하폐야 호흡음 감소가 있어 하기도 감염을 우선 의심한다. 흉부 X선에서 우측 하폐야 경계 불분명한 경화 음영과 횡격막 일부 소실이 보이나 사진 화질이 낮아 세부 평가는 제한적이다. 임상상과 영상이 폐렴에 부합하여 다른 원인보다 우선 진단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 전후면 X선 사진",
   "흉부 측면 X선 사진, 노란 원으로 표시된 부위"

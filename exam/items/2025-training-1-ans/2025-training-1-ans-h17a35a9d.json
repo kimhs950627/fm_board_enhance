@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 편도주위농양이다. 구강 사진에서 연구개 부위에 붉고 융기된 국소 병변이 보이나 화질이 낮아 미세 표면은 확정하기 어렵다. 그러나 한쪽 인후통, 침삼킴 통증, 입벌림 시 통증, 앉아서 자는 자세, 오른쪽 턱밑 림프절 압통, 발열과 WBC 및 CRP 상승을 종합하면 편도주위농양이 가장 합당하다. 편도주위염과 농양 감별을 위해 구강 내 진찰과 영상이 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "입을 크게 벌린 남성의 구강 내부를 진찰하는 모습"
  ],

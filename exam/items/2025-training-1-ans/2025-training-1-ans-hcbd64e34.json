@@ -9,10 +9,10 @@
   "근막통증후군",
   "흉곽출구증후군"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "vision",
+ "explanation": "정답은 3번 후종인대골화증입니다. 경추 단순 방사선 사진에서 경추 주변의 석회화·골화 병변이 보이고, 양손의 저림과 찌르는 통증은 경추 신경근 또는 척수 압박과 연관될 수 있습니다. 다만 제시된 사진은 화질이 낮고 병변이 전방 연부조직에 기술되어 있어 후종인대골화증으로 단정하기는 제한적입니다. 감별로 퇴행관절증과 추간판탈출증을 고려하지만, 골화 병변이 있는 경우 후종인대골화증을 우선 선택합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "경추 전후면 및 측면 X-선 사진 3쌍"
  ],

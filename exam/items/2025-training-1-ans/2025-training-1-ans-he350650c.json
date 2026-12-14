@@ -9,10 +9,10 @@
   "craniopharyngioma",
   "glioblastoma"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "vision",
+ "explanation": "정답은 3번 거미막낭종이다. 자기공명영상 T2 강조영상에서 우측 중두개와에 경계가 명확한 고신호 낭성 병변이 보이고 측두엽을 압박하나 주변 부종은 뚜렷하지 않다. 이는 뇌척수액과 유사한 신호를 보이는 거미막낭종의 전형적 소견이다. 전립샘암 방사선 치료력은 두통 원인 감별에 참고하나 영상 소견은 거미막낭종에 합당하다. 화질이 낮아 세부 구조 확인은 제한적이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "뇌 MRI 축상면 사진",
   "뇌 MRI 축상면 및 시상면 사진"

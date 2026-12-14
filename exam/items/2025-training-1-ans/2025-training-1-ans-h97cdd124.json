@@ -9,10 +9,10 @@
   "시야검사",
   "대비검도검사"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 시야검사이다. 안저사진에서 양안 시신경유두 창백과 망막혈관 가늘어짐, 전반적으로 창백한 황색 망막이 보여 시신경 또는 망막 기능 저하를 평가해야 한다. 화질이 낮고 시신경유두 반사광 인공물이 있어 세부 소견 확정은 제한적이나, 기능적 결손 확인을 위해 시야검사가 우선이다. 색각검사와 대비검도검사는 보조적 검사로 보는 것이 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "양안 안저 사진. 시신경유두 주변의 망막과 혈관이 보임"
  ],

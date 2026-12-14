@@ -9,10 +9,10 @@
   "뇌혈관 컴퓨터단층촬영",
   "뇌혈관 조영술"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 뇌 자기공명영상이다. 비조영 뇌 CT에서 우측 대뇌반구 볼록면을 따라 경계가 불분명한 저음영이 보이지만 화질이 낮아 만성 경막하혈종인지 인공물인지 확정하기 어렵다. 두통이 최근 악화되고 진통제 사용이 늘었으므로 병변을 더 정확히 평가해야 한다. CT 소견만으로 경과 관찰하거나 혈관검사를 먼저 하기보다 MRI로 감별하는 것이 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "뇌 컴퓨터단층촬영(CT) 영상",
   "뇌 CT 영상 3장"

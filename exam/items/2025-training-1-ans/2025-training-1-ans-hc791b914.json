@@ -9,10 +9,10 @@
   "편도주위 농양",
   "측두-하악관절 장애"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4) 편도주위 농양이다. 발열, 오른쪽 목 통증, 침삼킴 곤란, 한쪽으로 누워야 편한 자세, 우측 편도 종대와 목젖 좌측 편위, 압통 있는 턱밑 림프절, WBC·ESR·CRP 상승은 편도주위 농양에 합당하다. 사진 화질이 낮고 표시가 겹쳐 세부 점막 관찰은 제한적이나 임상 소견과 염증 수치가 진단을 뒷받침한다. 구개인두염·아프타궤양·헤르페스 구내염은 편위 소견을 설명하기 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "입을 크게 벌린 남성의 구강 내부를 진찰하는 모습"
  ],

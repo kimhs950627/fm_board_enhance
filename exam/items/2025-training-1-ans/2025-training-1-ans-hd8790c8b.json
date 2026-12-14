@@ -9,10 +9,10 @@
   "mebendazole",
   "amphotericin B"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1번 ivermectin이다. 인도네시아 농장 노동력, 수년간 발과 다리 부종, 사마귀 모양 과각화와 깊은 주름은 림프사상충증에 의한 만성 림프부종과 부합한다. 사진은 화질이 낮아 미세 병변 구분은 제한적이나 두꺼워진 판과 과각화 소견은 관찰된다. 선택지 중 항사상충 작용을 기대할 수 있는 약은 ivermectin이며, 표준 치료인 DEC는 선택지에 없다. 용량은 원문에 없어 제시하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "오른쪽 발과 발목의 피부가 두꺼워지고 사마귀 모양으로 변한 모습을 촬영한 사진."
  ],

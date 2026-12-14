@@ -9,10 +9,10 @@
   "폐색전증",
   "기관지확장증"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 기관지확장증이다. 젊은 여성에서 반복 폐렴, 만성 기침과 객담, 객혈, 수포음은 기관지확장증을 시사한다. 흉부 X선의 좌측 중하야 다발성 낭성 음영과 액체-공기 수평면, CT의 벽이 두꺼운 낭성 기관지 확장과 주변 경화 및 무기폐가 이를 뒷받침한다. 기흉, 폐암, 폐결핵, 폐색전증의 전형적 영상 소견은 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "가슴 X선 사진",
   "가슴 컴퓨터단층촬영 사진"

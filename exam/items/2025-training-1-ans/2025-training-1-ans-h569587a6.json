@@ -9,10 +9,10 @@
   "에리트로포이에틴",
   "코르티코스테로이드"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 철분제제입니다. 월경과다와 혈덩어리, 심한 월경통이 있고 혈액검사에서 낮은 페리틴과 철, 높은 TIBC, 소구성 저색소성 빈혈이 확인되어 철결핍성 빈혈에 합당합니다. 자궁 초음파는 화질이 낮아 내부 병변의 세부 구조를 확정하기 어렵습니다. 원문에 없는 용량은 제시하지 않으며, 철결핍 교정을 위한 철분제제가 치료로 적절합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "자궁 초음파 사진. 상단에 SAMSUNG HS70A, UT Long 표시. 점선으로 D1, D2 측정. 하단 사진에 D1 16.42 cm, D2 12.07 cm 표시"
  ],

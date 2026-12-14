@@ -9,10 +9,10 @@
   "thyroid sonography follow up",
   "left hemithyroidectomy"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2) 세침흡인검사이다. 갑상샘기능은 정상이고 증상은 없으나 초음파에서 저에코성 고형 결절이 관찰되어 악성 감별이 필요하다. 그림은 화질이 낮아 미세석회화나 경계 등 세부 악성 소견을 확정하기 어렵고 결절 내부가 균질해 보이나, 저에코성 결절은 세침흡인검사 적응을 고려한다. 갑상샘결절은 크기와 초음파 악성 위험도를 함께 보아 검사 여부를 정하므로 단순 초음파 추적만으로는 부족하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "갑상샘 초음파 사진"
  ],

@@ -9,10 +9,10 @@
   "친정 어머니",
   "친정 아버지"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1번 남편이다. 가계도에서 환자로 표시된 여성과 이중선으로 연결된 남성은 환자의 배우자이며, 노란색으로 강조된 여성 자녀의 아버지이다. 따라서 환자의 딸과 가장 가까운 관계는 남편, 즉 딸의 아버지이다. 다만 제공된 가계도 화질이 낮아 세부 연결선은 완전히 확정하기 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "3대에 걸친 가계도. 1대의 남녀, 2대의 남녀 및 이들의 자녀, 3대의 자녀가 표시됨. 2대의 여성과 3대의 여성이 굵은 타원으로 강조됨"
  ],

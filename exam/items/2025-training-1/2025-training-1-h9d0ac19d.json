@@ -9,10 +9,10 @@
   "도파민부하 심초음파검사",
   "양성자방출단층촬영"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1번 심장동맥조영술이다. 제시된 그림 설명은 58세 남자 문항과 맞지 않고 23세 갑상선항진증 환자의 소견이 섞여 있어 확정은 어렵다. 다만 58세 남자의 흉통과 심전도 ST분절 하강을 급성 관상동맥증후군으로 해석하면 심장동맥조영술이 가장 적절하다. 규칙적인 좁은 QRS 빈맥은 상심실성빈맥일 수 있으나 즉각적 치료 선택지는 제시되지 않았다. 운동부하심전도는 급성 흉통에서 금기이고, 가슴 컴퓨터단층촬영은 대동맥박리나 폐색전증이 의심될 때 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "12유도 심전도. UNCONFIRMED 표시가 있으며 V1-V3에서 ST 분절 상승이 관찰됨"
  ],

@@ -9,10 +9,10 @@
   "항생제 투여",
   "절제"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1번 경과 관찰입니다. 사진에서 배꼽 중심의 분홍빛 육질성 결절은 제대 육아종에 합당하며 주변 발적이나 삼출은 뚜렷하지 않다. 작고 감염 징후가 없는 제대 육아종은 자연 소실을 기대할 수 있어 경과 관찰이 우선이다. 도수 정복은 제대 탈장, 항생제는 제대염, 절제는 지속되는 제대 폴립 등에 고려한다. 화질상 표면 세부는 제한적이나 육아종 소견은 관찰된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "생후 70일 남아의 배꼽 부위 사진 2장"
  ],

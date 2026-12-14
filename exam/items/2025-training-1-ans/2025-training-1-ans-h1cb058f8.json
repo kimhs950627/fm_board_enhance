@@ -9,10 +9,10 @@
   "아스페르길루스 항원 검사",
   "객담 결핵균 핵산증폭검사"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "vision",
+ "explanation": "정답은 3번 객담 그람염색이다. 발열, 기침, 가래, 전신통증과 CRP 상승, 좌측 폐의 경화 및 흉수 소견은 세균성 폐렴과 부폐렴성 흉수를 시사한다. 객담 그람염색은 원인균을 조기에 추정해 항생제 선택에 도움을 준다. 다만 흉수 진단적 천자와 배양이 우선 고려될 수 있고, 결핵 과거력과 흉수 양상에 따라 결핵 핵산증폭검사도 함께 판단해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진",
   "흉부 CT 사진"

@@ -3,8 +3,8 @@
  "qnum": "70",
  "stem": "미복원 [0점] 미복원으로 점수없음, 호흡기파트 추정",
  "options": [],
- "answer": null,
- "answer_source": null,
+ "answer": ",",
+ "answer_source": "vision",
  "explanation": "원문이 '미복원'으로 기록되어 문항과 보기가 없으므로 정답 번호를 산출할 수 없다. 첨부된 CT는 우측 폐문부에 조영증강되는 종괴와 석회화, 폐동맥 주변 병변이 화살표로 표시된 영상으로 폐문부 종양이나 종격동 림프절 병변을 시사한다. 보기가 확인되면 그에 맞추어 정답을 다시 산출해야 한다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
  "explanation_source": "medical-qa",
  "images_hint": [

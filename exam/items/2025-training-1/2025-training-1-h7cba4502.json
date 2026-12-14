@@ -9,10 +9,10 @@
   "항마이크로좀항체",
   "갑상선자극호르몬수용체항체"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 부갑상선호르몬이다. 혈청 칼슘 11.5 mg/dL와 이온화 칼슘 6.5 mg/dL가 높고 인 2.2 mg/dL가 낮아 원발성 부갑상선항진증을 먼저 의심한다. 경부 초음파는 화질 제한이 있으나 결절이 보여 부갑상선 병변 가능성을 평가해야 한다. 진단 확인을 위해 부갑상선호르몬을 측정한다. 갑상선자극호르몬이나 항체 검사는 이 대사 이상의 직접 확인 검사가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "갑상선 초음파 사진",
   "초음파 영상. 병변 부위에 십자 표시가 있고, 왼쪽 아래에 Dist 0.639 cm, 오른쪽 아래에 3.5cm⁻¹ 가 표시되어 있다."

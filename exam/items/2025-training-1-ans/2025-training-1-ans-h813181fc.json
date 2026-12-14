@@ -9,10 +9,10 @@
   "sodium bicarbonate IV",
   "10% calcium carbonate IV"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1) adenosine IV입니다. 심전도는 좁은 QRS 규칙성 빈맥에 하벽 유도 가성 S파와 V1 가성 R'파를 보여 방실결절회귀빈맥에 합당합니다. 혈압 98/62 mmHg로 저혈압 경향이나 의식 변화 등 불안정 소견이 명시되지 않아 안정형 상심실성빈맥으로 보고 adenosine을 우선 사용합니다. verapamil도 선택지이나 고령·저혈압에서 adenosine이 우선이며, DC cardioversion은 불안정 시 고려합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "12유도 심전도. I, II, III, aVR, aVL, aVF, V1-V6 파형이 보임"
  ],

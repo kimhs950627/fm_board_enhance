@@ -9,10 +9,10 @@
   "폐색전증",
   "기관지확장증"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5) 기관지확장증입니다. 어릴 때 반복된 폐렴과 만성 기침·객담, 객혈은 기관지확장증의 전형적 임상상입니다. 가슴 X선에서 좌측 중하폐야 다발성 고리 모양 음영과 트램 트랙 소견, CT에서 낭성 기관지 확장과 벽 비후가 보입니다. CT 화질은 다소 낮으나 X선과 임상 소견이 일치하여 기관지확장증으로 판단합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "가슴 X선 사진",
   "가슴 컴퓨터단층촬영 사진"

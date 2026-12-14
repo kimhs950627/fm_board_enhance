@@ -9,10 +9,10 @@
   "에리트로포이에틴",
   "코르티코스테로이드"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 철분제제이다. 월경과다로 인한 만성 실혈과 Hb 7.4 g/dL, MCV 57.2 fL, ferritin 2.2 ng/mL 소견은 철결핍성 빈혈에 합당하다. 자궁 초음파의 불균질 병변은 월경과다 원인 감별이 필요하나, 현재 빈혈의 우선 치료는 철분 보충이다. 수혈 여부는 증상과 혈역학에 따라 결정하며, 원인 병변은 후속 평가가 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "자궁 초음파 사진 2장. 상단은 UT Long 라벨, 하단은 D1 16.42 cm, D2 12.07 cm 측정값 포함"
  ],

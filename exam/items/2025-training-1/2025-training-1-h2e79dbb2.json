@@ -9,10 +9,10 @@
   "사이질폐질환",
   "기관지확장증"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "vision",
+ "explanation": "정답은 3) 심인성기침이다. 8주 지속 기침이지만 수면 중에는 전혀 없고, 거위 우는 소리 같은 기침과 목을 받쳐주는 동작, 발열·객담·체중감소 없음이 기능성 또는 심인성 기침에 부합한다. 흉부 X선 그림은 화질이 다소 낮으나 뚜렷한 폐침윤이나 간질성 병변, 기관지확장 소견이 없어 다른 기질적 원인 가능성은 낮다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진"
  ],

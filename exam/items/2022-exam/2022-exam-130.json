@@ -6,8 +6,8 @@
   "HSP",
   "수막구균 뇌수막염"
  ],
- "answer": null,
- "answer_source": null,
+ "answer": "2",
+ "answer_source": "vision",
  "explanation": "보기가 2개뿐이어서 정답 번호를 확정하지 않는다. 고열·두통·전신 점상출혈성 발진은 수막구균혈증/수막염을 먼저 배제해야 하는 응급 상황이며, HSP(IgA 혈관염)는 23세 성인에서 드물고 고열과 심한 두통을 특징으로 하지 않는다. 혈액배양 후 1시간 내 ceftriaxone 2g 정맥투여를 시작하고 액적 격리와 접촉자 화학예방을 시행한다. 뇌척수액 검사는 안전하게 가능할 때 시행하되 항생제 투여를 지연시키지 않는다.\n\n※ 이 해설은 medical-qa 스레드(deepseek-v4.1-flash)가 OpenEvidence·국내 지침을 참고해 정리했습니다.",
  "explanation_source": "medical-qa",
  "images_hint": [

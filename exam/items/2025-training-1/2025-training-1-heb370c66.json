@@ -9,10 +9,10 @@
   "ESR",
   "rheumatoid factor"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 ESR이다. 양손 근위지골간관절의 대칭성 통증·부종과 1시간 이상 조조강직, 류마티스 인자 및 항CCP 항체 양성은 류마티스관절염에 부합한다. 질병 활성도는 ESR, CRP 등 염증지표와 DAS28로 평가하며 ESR 상승은 활성도를 반영한다. 류마티스 인자와 항CCP는 진단 보조, ANA·요산·C4는 활성도 평가지표로 보기 어렵다. 사진은 화질이 낮아 피부 소견만으로 확정하지 않았다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "손가락 관절이 붓고 붉은 오른손",
   "손등과 손가락에 붉은 발진이 있는 오른손 사진"

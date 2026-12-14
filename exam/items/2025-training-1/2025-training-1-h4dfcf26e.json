@@ -9,10 +9,10 @@
   "furosemide",
   "prednisolone"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1) cefazolin입니다. 양발의 부종·열감·압통과 발등 통증, 발열, 백혈구 및 ESR·hs-CRP 상승은 세균성 피부연조직염을 시사합니다. 당뇨병 병력과 발톱 변화는 있으나 발가락 사이 무좀이 없어 진균 치료를 우선할 근거는 약합니다. 사진 화질이 낮아 미세 병변 확인은 제한적이나 대칭성 부종과 홍반성 피부 변화가 보여 cefazolin으로 항생제 치료를 시작합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "양쪽 발등이 붓고 붉은 모습"
  ],

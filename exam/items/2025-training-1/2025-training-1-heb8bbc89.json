@@ -9,10 +9,10 @@
   "ciprofloxacin 경구 투여",
   "roxithromycin 경구 투여"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 roxithromycin 경구 투여이다. 예방접종 부위의 홍반·열감·압통과 발열·오한, 주변 부종은 연조직염에 합당하다. 페니실린계 항생제 아나필락시스 병력이 있어 베타락탐계인 cefazolin·cephalexin은 피하고, 연쇄구균을 포함하는 대체 항생제로 roxithromycin을 고려할 수 있다. metronidazole은 혐기성 감염, ciprofloxacin은 연조직염의 일차 선택이 아니다. 사진은 화질이 낮아 경계는 불분명하나 임상 소견과 염증수치 상승을 함께 판단하였다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "왼쪽 어깨에 붉게 부어오른 피부를 손으로 만지고 있는 사진"
  ],

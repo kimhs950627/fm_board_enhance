@@ -9,10 +9,10 @@
   "thyroid sonography follow up",
   "left hemithyroidectomy"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번이다. 갑상샘결절 크기가 약 0.41cm로 1cm 미만이고, 혈액검사에서 TSH와 유리 T4가 정상이며 증상도 없다. 제시된 초음파 소견은 경계가 비교적 명확한 균질 저에코 결절로 악성 의심 소견이 뚜렷하지 않다. 다만 영상 화질이 낮아 심부 침범과 세밀한 경계는 확정하기 어려우므로, 즉시 세침흡인보다 초음파 추적관찰이 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "갑상샘 초음파 사진"
  ],

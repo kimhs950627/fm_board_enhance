@@ -9,10 +9,10 @@
   "복부컴퓨터단층촬영",
   "영전자방출단층촬영-컴퓨터단층촬영"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1) 경과관찰이다. 대장내시경에서 갈색 점막과 주름을 따른 과립상·결절성 변화는 변비약 사용과 관련된 멜라닌증(가성흑색증)에 합당하다. 이는 양성 변화로 특별한 치료 없이 완하제 중단 후 경과관찰하면 된다. 국소 발적이나 혈관상 소실이 있어도 악성 종양을 시사하는 궤양·종괴가 없으므로 추가 CT나 PET-CT를 바로 시행하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "대장내시경 사진 2장"
  ],

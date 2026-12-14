@@ -9,10 +9,10 @@
   "angiodysplasia",
   "ectopic pancreas"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "vision",
+ "explanation": "정답은 3번 polyp이다. 그림에서 위점막의 굵은 주름 위에 붉은색이고 표면이 약간 불규칙한 넓은 기저의 융기 병변이 국한되어 보인다. 화질이 낮아 미세 표면 구조는 확정하기 어렵지만 내시경 소견상 용종이 가장 부합한다. 지방종·과오종·혈관이형성·이소성 췌장의 전형적 소견은 뚜렷하지 않다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "위 내시경 사진. 점막에 붉고 둥근 융기된 병변이 보임"
  ],

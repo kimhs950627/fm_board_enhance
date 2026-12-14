@@ -9,10 +9,10 @@
   "thyroid sonography follow up",
   "left hemithyroidectomy"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 미세침흡인세포검사이다. 갑상선기능검사는 정상이고 증상은 없으나, 초음파에서 경계가 불분명한 저에코성 병변과 내부 혼재 에코가 보여 악성 감별이 필요하다. 영상 화질이 낮아 세부 구조 평가는 제한되지만, 이러한 소견에서는 미세침흡인세포검사로 세포학적 진단을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "갑상선 초음파 사진"
  ],

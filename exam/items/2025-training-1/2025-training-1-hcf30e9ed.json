@@ -9,10 +9,10 @@
   "폐결핵",
   "폐색전증"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 폐렴입니다. 발열과 오한, 기침과 가래, 근육통이 있고 오른쪽 아래 호흡음이 감소되어 있습니다. 흉부 X선에서 하엽과 후방 늑골횡격막각의 경화 음영, 엽간열 비후, 늑골횡격막각 둔탁이 보여 폐렴과 동반 흉수에 합당합니다. 독감 예방접종력은 폐렴을 배제하지 못하며 화질 제한은 있으나 급성 감염 증상과 영상 소견이 일치합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 전후면 X선 사진",
   "흉부 측면 X선 사진"

@@ -9,10 +9,10 @@
   "cefuroxime, roxithromycin",
   "doxycycline, roxithromycin"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 cefuroxime, roxithromycin이다. 2주 지속되는 기침과 야간 악화, 국소 호흡음 감소 및 목소리진동감 증가, 흉부 X선의 국소 음영 증가는 폐렴을 시사한다. 고혈압·협심증·이상지질혈증의 기저질환이 있어 외래 지역사회획득폐렴에서는 베타락탐계와 마크로라이드 병합이 권장된다. 따라서 cefuroxime과 roxithromycin 조합이 적절하다. 사진 화질이 낮아 미세 병변 평가에는 제한이 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 전후면 X선 사진",
   "흉부 측면 X선 사진"

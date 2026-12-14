@@ -9,10 +9,10 @@
   "편도주위 농양",
   "측두-하악관절 장애"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 편도주위 농양이다. 한쪽 목 통증과 침삼킴 통증, 입 벌리기 어려움, 편측 림프절 압통, 발열 및 CRP·ESR 상승은 편도주위 농양에 합당하다. 사진에서 우측 편도·인두 주변의 발적과 부종을 동반한 융기된 종괴가 보이나 구개수 편위는 화질이 낮아 확정하기 어렵다. 그러나 임상상과 염증 지표를 함께 보면 편도주위 농양이 가장 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "입을 크게 벌린 남성의 구강 내부를 진찰하는 모습",
   "입을 벌리고 혀와 목구멍을 진찰하는 모습"

@@ -9,10 +9,10 @@
   "사이질폐질환",
   "기관지확장증"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "vision",
+ "explanation": "정답은 3) 심인성기침이다. 8주 전 폐렴 후 시작된 거위 우는 소리 같은 기침, 목을 받쳐주는 자세, 수면 중 기침이 없는 점은 기질적 원인보다 심인성기침을 시사한다. 가슴 X선은 화질이 다소 낮으나 종괴, 침윤, 흉수 등 뚜렷한 이상 소견이 없어 폐렴 후 잔여 병변도 배제된다. 발열, 콧물, 체중감소, 목 이물감이 없고 활력징후가 정상인 점도 부합한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진"
  ],

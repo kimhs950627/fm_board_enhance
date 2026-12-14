@@ -9,10 +9,10 @@
   "기관지확장증",
   "사이질폐질환"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 사이질폐질환이다. 3개월간 진행하는 운동 시 호흡곤란과 마른 기침, 흡연력, 들숨 말기 미세 거품소리, 보행 후 산소포화도 저하가 만성 간질성 폐질환을 시사한다. 가슴 X선에서 양측 중하폐야의 미만성 망상결절상 음영이 관찰되나 화질이 낮아 세부 형태는 확정하기 어렵다. 심부전은 목정맥확장이 없고, 폐암·석면증·기관지확장증의 전형적 소견과는 맞지 않아 5번이 가장 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진 두 장"
  ],

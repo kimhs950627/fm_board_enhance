@@ -9,10 +9,10 @@
   "급성심근경색",
   "상대정맥증후군"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 폐색전이다. 갑작스러운 호흡곤란과 빈맥, 식은땀, 저산소혈증이 있고 D-dimer가 10.09로 크게 상승했으며 NT-proBNP도 높아 폐색전에 합당하다. 제시된 경부 CT 영상은 폐동맥 충만결손을 직접 보여주기엔 불충분하므로 영상만으로 확정하지는 않았지만, 임상상과 검사 소견을 종합하면 폐색전이 가장 가능하다. 기흉은 호흡음 저하와 흉막선이 있어야 하고, 급성심근경색은 트로포닌 상승이 뚜렷하지 않아 덜하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "목 부위 CT 영상"
  ],

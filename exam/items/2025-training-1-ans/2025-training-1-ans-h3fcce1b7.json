@@ -9,10 +9,10 @@
   "3년 후 대장내시경",
   "5년 후 대장내시경"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4) 3년 후 대장내시경이다. 18 mm tubulovillous adenoma는 크기와 조직형을 고려할 때 진행성 선종에 해당하므로 용종 절제 후 3년 뒤 감시 대장내시경이 적절하다. 사진은 화질이 낮아 표면 구조 평가는 제한적이나 크기와 병리 결과로 판단할 수 있다. CT, CEA, 아스피린은 이 상황의 감시 검사로 적절하지 않다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "대장내시경 사진",
   "내시경으로 촬영한 위 점막의 궤양 또는 병변 부위"

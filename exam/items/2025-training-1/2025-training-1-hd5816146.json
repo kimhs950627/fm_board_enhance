@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 편도주위농양이다. 편측 인두통과 연하통, 침삼킬 때 악화, 누우면 불편해 앉아서 자는 양상, 발열과 우측 턱밑 림프절 압통이 편도주위농양을 시사한다. 사진에서 우측 편도 및 인두의 심한 발적과 내측으로 돌출된 종창이 보이나 화질과 표시로 세밀한 평가는 제한적이다. WBC 13,600/mm³, ESR 35 mm/hr, CRP 15.9 mg/L 상승도 화농성 염증을 뒷받침한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "입을 크게 벌린 남성의 구강 내부를 진찰하는 모습"
  ],

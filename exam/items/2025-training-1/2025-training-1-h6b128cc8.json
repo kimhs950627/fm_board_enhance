@@ -9,10 +9,10 @@
   "심방조동",
   "심실빈맥"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 방실결절회귀빈맥이다. 심전도는 195회/분의 규칙적인 좁은 QRS 빈맥이고 P파가 뚜렷하지 않다. 화질이 낮아 미세 P파 확인은 제한적이나, 규칙성과 좁은 QRS, P파 소실은 방실결절회귀빈맥에 합당하다. 갑상선항진증 병력은 빈맥의 유발 요인이 될 수 있다. 심방세동은 불규칙하고 심실빈맥은 넓은 QRS라 덜 합당하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "12유도 심전도. 각 유도(I, II, III, aVR, aVL, aVF, V1-V6)의 파형과 하단에 Device: 031-EKG, Speed: 25 mm/sec, Limb: 10 mm/mV, Chest: 10 mm/mV, F 60~ 0.5-150 Hz W, PH090A, L P? 가 표시되어 있다."
  ],

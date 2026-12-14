@@ -9,10 +9,10 @@
   "craniopharyngioma",
   "glioblastoma"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 해면상 혈관종이다. 제시된 T2 자기공명영상에서 교뇌 중심부에 경계가 비교적 명확한 원형 고신호 병변이 보이고 주변 부종이나 뇌실 압박이 뚜렷하지 않아 해면상 혈관종에 합당하다. 수막종은 축외성 병변, 거미막낭은 뇌척수액 신호, 두개인두종은 상부안장 부위, 교모세포종은 부종과 조영증강이 특징이라 덜 맞다. 화질은 병변 위치와 신호를 판단하기에 충분하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "뇌 MRI 축상면 사진",
   "뇌 MRI 축면상(위) 및 시상면상(아래)"

@@ -9,10 +9,10 @@
   "경막밑출혈",
   "뇌수하체선종"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1) 뇌수막종이다. 비조영 CT에서 안장위에 경계가 명확한 고음영 종괴와 가장자리 석회화가 보이며, prolactin 경도 상승과 fT4·T3 저하·TSH 정상은 종괴의 뇌하수체 줄기 압박에 의한 stalk effect와 중추성 갑상선기능저하로 해석된다. 뇌하수체선종은 보통 안장 내 병변이고 석회화가 드물어 덜 적합하다. 영상 화질이 낮아 미세 구조 평가는 제한적이나 위 소견을 종합하면 뇌수막종이 가장 합당하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "뇌 컴퓨터단층촬영 사진",
   "뇌 자기공명영상 사진",

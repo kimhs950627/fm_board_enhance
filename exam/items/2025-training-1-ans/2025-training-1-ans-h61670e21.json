@@ -9,10 +9,10 @@
   "terlipressin IV",
   "endoscopic cauterization"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1번 내시경 결찰이다. 알코올간경화증 환자에서 정기 내시경 검사상 식도정맥류가 확인되고 출혈 위험이 높은 경우 일차예방으로 내시경 결찰을 시행할 수 있다. 제시된 그림 소견은 식도위내시경이 아니라 경부 CT로 보여 문항과 불일치하고 화질도 낮아 정맥류 등급을 확정하기는 어렵다. 그러나 토혈·흑색변이 없어 급성 출혈 치료인 terlipressin 정맥투여나 경화요법은 적절하지 않고, Levin tube 세척과 내시경 소작도 정맥류 치료로 적절하지 않다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "식도 내시경 사진"
  ],

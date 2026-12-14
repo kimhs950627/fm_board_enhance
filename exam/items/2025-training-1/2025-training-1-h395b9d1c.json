@@ -9,10 +9,10 @@
   "vancomycin",
   "azithromycin"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 azithromycin이다. 6세 소아에서 5일간의 상기도 증상 후 발열과 기침 악화, 양측 중하부 미만성 혼탁은 비정형 폐렴을 시사한다. 영상 화질이 낮아 세부 구조 확인은 제한적이나 임상상과 연령을 고려하면 macrolide가 우선이다. ampicillin과 cefaclor는 일반 세균성 폐렴에 고려하나 이번 소견에는 덜 맞고, gentamicin과 vancomycin은 경증 외래 상황의 일차 선택이 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진"
  ],

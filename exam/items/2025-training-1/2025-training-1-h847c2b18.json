@@ -9,10 +9,10 @@
   "만성기관지염",
   "상기도기침증후군"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 상기도기침증후군이다. 2개월 지속 기침은 만성기침에 해당하고 흉부 X선은 판독 가능한 수준이며 폐침윤·종괴·흉수 등 특이 소견이 없다. 폐결핵·비정형폐렴·기관지확장증은 영상과 임상상이 맞지 않고, 만성기관지염은 3개월 이상 객담 기침이 2년 연속 있어야 해 해당하지 않는다. 후비루가 뚜렷하지 않아도 상기도기침증후군은 배제적 진단으로 고려할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진 (정면, 상단)",
   "흉부 X선 사진 (정면, 하단)"

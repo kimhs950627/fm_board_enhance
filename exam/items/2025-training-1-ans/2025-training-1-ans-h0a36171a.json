@@ -9,10 +9,10 @@
   "동전습진",
   "어루러기"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 동전습진입니다. 사진은 화질이 낮아 병변 경계를 확정하기 어렵지만, 양측 대퇴부에 산재한 홍갈색 반점과 구진, 중심부 가피가 동반된 소양성 병변은 습진성 병변에 해당합니다. 소아기 아토피피부염과 알레르기비염, 가족력의 아토피 소인은 동전습진을 뒷받침합니다. 물방울모양건선은 급성 인설성 구진이 특징이고, 어루러기는 주로 체간의 비소양성 반점으로 감별됩니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "자로 피부 병변의 크기를 재는 모습"
  ],

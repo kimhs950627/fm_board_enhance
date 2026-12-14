@@ -9,10 +9,10 @@
   "폐결핵",
   "폐부종"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 늑막염이다. 발열과 오한, 기침·가래·근육통이 있고 오른쪽 아래 호흡음이 감소되어 있다. 흉부 X선에서 우측 하부 폐야의 균질한 음영 증가와 늑골횡격막각 둔화, 횡격막 윤곽 소실이 보여 늑막삼출을 동반한 늑막염이 가장 합당하다. 폐암이나 폐결핵, 기관지염, 폐부종의 전형적 소견과는 다르다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진",
   "흉부 측면 X선 사진"

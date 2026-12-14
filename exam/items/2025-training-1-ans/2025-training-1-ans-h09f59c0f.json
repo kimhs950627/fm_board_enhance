@@ -9,10 +9,10 @@
   "염증성홍탁",
   "섬광유리체융해"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1번 별모양유리체증입니다. 사진은 화질이 낮아 미세 병변 구분이 제한적이나, 당뇨병 병력이 있는 환자에서 시신경 유두 주변으로 황백색의 불규칙한 유리체 혼탁이 보이는 소견은 별모양유리체증에 합당합니다. 시력과 안압이 정상인 점도 양성 경과와 부합합니다. 유리체출혈은 붉은 혼탁으로, 염증성홍탁은 염증 소견과 함께 나타나는 경우가 많아 감별합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "안저 사진 두 장. 왼쪽은 황반 부종과 삼출물이 보이고, 오른쪽은 시신경 유두 주변의 변화가 보임"
  ],

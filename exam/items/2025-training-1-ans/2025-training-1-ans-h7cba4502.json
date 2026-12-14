@@ -9,10 +9,10 @@
   "항마이크로좀항체",
   "감상선자극호르몬수용체항체"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 부갑상선호르몬이다. 혈청 칼슘 11.5 mg/dL와 이온화 칼슘 6.5 mg/dL로 고칼슘혈증이 확인되어 원발성 부갑상선기능항진증을 감별해야 한다. 경부 초음파에서 갑상선 주변 저에코성 병변이 보이나 화질이 낮아 부갑상선 병변으로 확정하기는 어렵다. 따라서 부갑상선호르몬을 측정해 고칼슘혈증의 원인을 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "갑상선 초음파 사진",
   "초음파 영상. 왼쪽 위에 \"P\", \"3%\", \"n R 66\", \"Med\", \"es\"가 보이고, 왼쪽 아래에 발 모양 그림과 \"Dist 0.639 cm\"가 적혀 있다. 오른쪽 아래에 \"3.5cm⁻\"가 있다."

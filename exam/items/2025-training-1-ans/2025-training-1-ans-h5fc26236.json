@@ -9,10 +9,10 @@
   "piperacillin-tazobactam",
   "vancomycin"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 piperacillin-tazobactam이다. 발열과 저혈압, 백혈구 39,930/mm³, CRP 270.3 mg/L, lactate 상승은 중증 감염을 시사한다. CT에서 우측 신장의 두꺼운 벽과 격막을 가진 큰 낭성 병변이 보여 신장 농양 또는 복잡성 낭종 감염을 고려해야 하고, 요검사에서도 염증 소견이 뚜렷하다. 당뇨 조절이 매우 불량하고 침상 생활을 하는 환자에서는 그람음성균과 혐기균 등을 포함한 광범위 경험적 항생제가 필요하므로 piperacillin-tazobactam이 가장 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "복부 컴퓨터단층촬영 사진 2장"
  ],

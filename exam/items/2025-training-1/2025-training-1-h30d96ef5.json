@@ -9,10 +9,10 @@
   "아세트아미노펜 복용",
   "야간 부목 고정"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 야간 부목 고정이다. 오른쪽 2~4번째 손가락 저림과 야간 악화, 손목 타진 시 전기 자극 증상, 사진의 굴곡 자세에서 증상 재현은 수근관증후군에 합당하다. 당뇨와 반복적 손목 사용은 위험 요인이며, 초기 보존 치료로 야간 부목 고정이 우선 고려된다. 비타민 B12·B6나 아세트아미노펜은 신경 압박 자체를 교정하는 치료가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "양 손목을 안쪽으로 굽혀 손등을 맞대고 팔을 가슴 앞으로 든 모습"
  ],

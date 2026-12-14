@@ -9,10 +9,10 @@
   "therapeutic lifestyle change",
   "enhanced external counterpulsation"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "vision",
+ "explanation": "정답은 3번 항혈소판제 치료이다. 관상동맥 CT에서 좌전하행지 근위부 협착이 보이지만 협착 정도가 정량화되지 않아 즉시 PCI나 CABG를 확정하기 어렵다. 전형적인 운동유발성 협심증이므로 항혈소판제와 생활요법이 기본 치료이며, 증상이 지속되거나 고위험 소견이 있으면 재관류를 고려한다. 화질은 비교적 양호하나 2D 단면이 다소 거칠어 세부 평가에는 제한이 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "관상동맥 3D 재구성 영상, 상단에 H, 좌측에 L, 우측에 R, 하단에 F 표시, 우측 하단에 TERARECON 로고",
   "심장 CT 단면 영상, 노란색 원으로 혈관 부위를 표시, 우측 하단에 TERARECON 로고",

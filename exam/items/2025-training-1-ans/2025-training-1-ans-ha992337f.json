@@ -9,10 +9,10 @@
   "methylprednisolone",
   "amoxicillin-clavulanate"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 amoxicillin-clavulanate이다. 10일 이상 지속되는 코막힘과 기침, 발열, 양쪽 뺨 압통, 림프절 압통, Water's view에서 우측 상악동 혼탁을 보여 급성 세균성 부비동염에 합당하다. 항생제 치료가 필요한 상황으로 첫 선택은 amoxicillin-clavulanate이다. 다른 선지는 이 상황의 일차 치료로 적절하지 않다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "코에 빨간 빛을 비추어 투광 검사하는 모습",
   "흉부 X선 사진",

@@ -9,10 +9,10 @@
   "TSH",
   "urine microalbumin"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 BNP이다. 고령 여성에서 호흡곤란, 체중 증가, 경정맥 확장, 다리 오목부종과 불규칙 맥박은 심부전을 시사한다. 흉부 X선에서 과팽창과 미만성 음영은 보이나 확정적 폐부종은 뚜렷하지 않아 BNP로 심부전 가능성을 평가하는 것이 우선이다. TSH도 갑상샘저하증 조절 평가에 필요하나 급성 심부전 감별의 첫 검사로는 BNP가 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진",
   "흉부 X선 3장 (측면, 정면, 측면)",

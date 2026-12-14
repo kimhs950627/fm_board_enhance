@@ -9,10 +9,10 @@
   "가슴 컴퓨터단층촬영",
   "메타콜린기관지유발검사"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1) 폐기능검사입니다. 43갑년 흡연력과 만성 기침·가래, 활동 시 호흡곤란, 날숨 끝 쌕쌕거림은 COPD를 시사합니다. COPD 진단은 FEV1/FVC<70%를 확인하는 폐기능검사가 필수이며 대체검사가 없습니다. 가슴 X선은 다른 폐질환 감별에 쓰지만 확진 검사는 아니고, 제시된 사진은 화질이 낮아 세부 병변 판단에 제한이 있습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진"
  ],

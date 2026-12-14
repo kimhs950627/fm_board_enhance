@@ -9,10 +9,10 @@
   "methylprednisolone",
   "amoxicillin-clavulanate"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 amoxicillin-clavulanate이다. 10일 이상 지속되는 코막힘과 기침, 양측 뺨 압통, 발열 및 Waters' view에서 양측 상악동 혼탁·점막비후가 있어 급성 세균성 부비동염을 고려한다. 급성 세균성 부비동염의 일차 항생제는 amoxicillin-clavulanate이며, azithromycin과 clindamycin은 일차 선택이 아니다. acetylcysteine은 점액용해제로 원인 치료가 아니고 methylprednisolone도 상기도 감염의 routine 치료가 아니다. 흉부 X선에 폐침윤이 없어 폐렴은 배제한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "여성의 코에 빨간 빛을 비추어 투광을 확인하는 모습",
   "흉부 전후면 X선",

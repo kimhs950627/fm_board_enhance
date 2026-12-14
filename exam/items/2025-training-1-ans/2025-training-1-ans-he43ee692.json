@@ -9,10 +9,10 @@
   "apolipoprotein C-II",
   "apolipoprotein steatolytic enzyme"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1) LDLR mutation이다. 눈꺼풀 황색종과 아킬레스건 비후, 조기 관상동맥질환 가족력, 높은 LDL-C는 가족성 고콜레스테롤혈증을 시사한다. 상염색체 우성 가족성 고콜레스테롤혈증의 가장 흔한 원인은 LDLR 돌연변이이다. 사진에서 양측 아킬레스건 비후와 발뒤꿈치 황색종이 보이나 화질 제한이 있다. ANGPTL3, apoE2, apoC-II 등은 이 임상상의 우선 검사가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "양쪽 발목의 아킬레스건 부위가 붉게 부어 있고 화살표로 표시되어 있다"
  ],

@@ -9,10 +9,10 @@
   "에녹사파린 피하 주사",
   "조직플라스미노겐활성제 정맥주사"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "vision",
+ "explanation": "정답은 3번 두개내 열종제거술이다. 뇌 컴퓨터단층촬영에서 좌측 전두두정엽에 불균일한 고음영 병변과 주변 부종, 뇌실 압박 및 정중선 편위가 보여 큰 뇌내 혈종과 종괴 효과로 판단된다. 고혈압 병력과 두통 악화를 고려할 때 종괴 효과가 큰 혈종은 수술적 제거 대상이다. 화질이 낮아 세부 평가는 제한되나 감마나이프수술·뇌동맥류결절술·항응고 또는 혈전용해 치료는 이 소견에 맞지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "뇌 컴퓨터단층촬영 사진",
   "뇌 CT 이미지"

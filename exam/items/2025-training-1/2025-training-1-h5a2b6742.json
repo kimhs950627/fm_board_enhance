@@ -9,10 +9,10 @@
   "cellulitis",
   "necrotizing fasciitis"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 cellulitis, 즉 봉와직염이다. 그림에서 좌측 유방절제술 흔적과 좌상지의 미만성 부종·홍반·팽팽함이 보이고 국소 열감과 압통이 있어 림프부종이 있는 팔의 피부연조직염에 합당하다. 유방암 수술과 림프절절제술 후 림프부종은 봉와직염의 위험을 높인다. 발열·오한과 WBC, ESR, hs-CRP 상승도 급성 세균성 피부감염을 뒷받침한다. erysipelas는 경계가 뚜렷한 표재성 병변, lymphangitis는 림프관선, thrombophlebitis는 혈관주상 경결, necrotizing fasciitis는 전신중증도와 통증 불비례가 특징이라 덜 맞다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "양팔과 상체 전면 사진. 오른쪽 가슴에 파란 사각형으로 가림 처리됨. 왼쪽 팔이 붓고 붉음",
   "위와 동일한 사진"

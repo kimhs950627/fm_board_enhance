@@ -5,7 +5,7 @@
  * 근거 사다리
  *   1) oe  (문항 단위, 쿨다운이면 이 단계 전체를 건너뛴다)
  *   2) pplx (배치 N문항을 한 번에 질문)
- *   3) gemini HTTP API (pplx 가 막혔을 때, 배치)
+ *   3) deepseek (Command Code provider) 텍스트 판정
  *   4) 보관된 국내·아시아 지침 발췌(exam/evidence) → 모델 판정
  *
  *   node scripts/answer_key.mjs --dry
@@ -19,7 +19,6 @@ import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { complete } from "./llm.mjs";
-import { completeGemini } from "./gemini.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const ITEMS_DIR = path.join(ROOT, "exam", "items");
@@ -118,10 +117,6 @@ function askPerplexity(prompt) {
   } catch (error) {
     throw new Error(`pplx 파싱 실패: ${error.message}`);
   }
-}
-
-async function askGemini(prompt) {
-  return completeGemini(prompt, { maxTokens: 3000 });
 }
 
 function localBrief(it) {
@@ -281,30 +276,30 @@ async function main() {
         for (const [id, answer] of answersFromBatch(text, remaining)) resolved.set(id, { answer, source: "pplx" });
       } catch (error) {
         pplxDown = /challenge|cooling|blocked|403|429/i.test(error.message);
-        log(`  pplx 불가: ${error.message.slice(0, 90)} → gemini 시도`);
+        log(`  pplx 불가: ${error.message.slice(0, 90)} → deepseek 판정`);
       }
       remaining = remaining.filter((row) => !resolved.has(row.data.id));
     }
 
-    // 3) gemini — 배치 하나로
+    // 3) deepseek — 배치 하나로
     const afterPplx = remaining.length;
     void afterPplx;
     if (remaining.length) {
       try {
-        const text = await askGemini(batchPrompt(remaining));
-        for (const [id, answer] of answersFromBatch(text, remaining)) resolved.set(id, { answer, source: "gemini" });
+        const text = await complete(batchPrompt(remaining), { maxTokens: 3000 });
+        for (const [id, answer] of answersFromBatch(text, remaining)) resolved.set(id, { answer, source: "deepseek" });
       } catch (error) {
-        log(`  gemini 불가: ${error.message.slice(0, 90)}`);
+        log(`  deepseek 불가: ${error.message.slice(0, 90)}`);
       }
       remaining = remaining.filter((row) => !resolved.has(row.data.id));
     }
 
-    // 3.5) gemini 단문 재시도 — 배치가 안 먹힌 남은 문항만
+    // 3.5) deepseek 단문 재시도 — 배치가 안 먹힌 남은 문항만
     for (const row of remaining.slice()) {
       try {
         const stem = t(row.data.stem_clean || row.data.stem);
         const options = optionsOf(row.data);
-        const text = await askGemini(
+        const text = await complete(
           [
             "다음 문항의 정답 보기 번호만 고른다. JSON 만.",
             '{"answer":"2"} 또는 {"answer":null}',
@@ -314,7 +309,7 @@ async function main() {
         );
         const data = parseJsonBlock(text);
         const answer = data ? parseInts(data.answer, options.length) : "";
-        if (answer) resolved.set(row.data.id, { answer, source: "gemini" });
+        if (answer) resolved.set(row.data.id, { answer, source: "deepseek" });
       } catch { /* 다음 */ }
     }
     remaining = remaining.filter((row) => !resolved.has(row.data.id));

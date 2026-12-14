@@ -9,10 +9,10 @@
   "태반조기박리",
   "임신영양모세포병"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 전치태반이다. 임신 34주에 통증 없는 하혈이 있었고 초음파에서 자궁 하부와 자궁경부 쪽에 태반으로 보이는 혼합 에코성 병변이 관찰되어 전치태반이 가장 합당하다. 다만 영상 화질이 낮아 병변 범위와 자궁경부와의 관계를 확정하기 어려우므로 질식초음파나 전문의 평가로 확인해야 한다. 자궁근종이나 태반조기박리 등과 감별이 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "초음파 사진"
  ],

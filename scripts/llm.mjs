@@ -39,7 +39,9 @@ export async function complete(prompt, { model = DEFAULT_MODEL, effort = DEFAULT
     headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json" },
     body: JSON.stringify({
       model,
-      messages: [{ role: "user", content: prompt }],
+      messages: Array.isArray(prompt) && prompt[0] && prompt[0].role
+        ? prompt
+        : [{ role: "user", content: prompt }],
       max_tokens: maxTokens,
       temperature,
       reasoning_effort: effort,
@@ -57,7 +59,9 @@ export async function complete(prompt, { model = DEFAULT_MODEL, effort = DEFAULT
       headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json" },
       body: JSON.stringify({
         model,
-        messages: [{ role: "user", content: prompt }],
+        messages: Array.isArray(prompt) && prompt[0] && prompt[0].role
+        ? prompt
+        : [{ role: "user", content: prompt }],
         max_tokens: maxTokens * 2,
         temperature,
         reasoning_effort: effort,

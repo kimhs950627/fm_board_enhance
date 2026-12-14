@@ -9,10 +9,10 @@
   "통풍관절염",
   "류마티스관절염"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1) 골관절염입니다. X선에서 양측 원위부 및 근위부 손가락뼈사이관절의 관절강 협소와 골극 형성이 보이고, 원위부 손가락배사이관절의 딱딱한 결절과 압통은 골관절염에 부합합니다. 류마티스인자는 약간 양성이지만 적혈구침강속도와 C반응단백질이 정상이고 항핵항체 음성이라 류마티스관절염 가능성은 낮습니다. 감염·건선·통풍을 시사하는 소견도 없습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "양손 전후방 X선 사진. 왼쪽 사진 아래에 R, 오른쪽 사진 아래에 L 표시가 있음"
  ],

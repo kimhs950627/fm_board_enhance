@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 변비약 중단 후 경과 관찰이다. 대장점막이 전반적으로 갈색을 띠고 흰 반점이 산재한 소견은 멜라노시스 콜리에서 흔하며, 안트라퀴논 계 변비약 복용과 관련될 수 있다. 증상이 없고 악성 병변을 시사하는 소견이 뚜렷하지 않다면 원인 약제를 중단하고 경과를 보는 것이 적절하다. 다만 사진 화질이 낮고 색 번짐이 있어 세부 병변은 확정하지 않으며, 관강 협착이 지속되면 추가 평가가 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "대장내시경 사진",
   "내시경으로 촬영한 대장 점막의 모습"

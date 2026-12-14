@@ -9,10 +9,10 @@
   "ciprofloxacin 경구 투여",
   "roxithromycin 경구 투여"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5) roxithromycin 경구 투여입니다. 예방접종 부위를 중심으로 발열·홍반·부종·압통과 호중구성 백혈구증가, CRP 상승이 있어 연조직염으로 치료해야 한다. 페니실린계 아나필락시스 병력이 있어 cefazolin과 cephalexin 같은 베타락탐계는 피하고, ciprofloxacin은 연쇄구균 피복이 불충분하며 metronidazole은 혐기균용이라 부적절하다. 따라서 대체 항생제인 macrolide 계열 roxithromycin 경구 투여가 적절하다. 사진은 좌상지 부종·홍반을 보이나 화질이 낮아 세부 피부병변 확인에는 제한이 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "왼쪽 어깨 부위가 붉게 붓고 열감이 있는 사진"
  ],

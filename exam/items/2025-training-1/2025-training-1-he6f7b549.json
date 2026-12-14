@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "제시된 심전도 소견은 II, III, aVF의 ST 분절 상승과 I, aVL, V1~V3의 상응성 하강으로 하벽 급성 심근경색을 시사한다. 그러나 선지에는 심근경색이 없고 모두 부정맥이라 제시된 그림과 문항이 불일치한다. 따라서 선지 번호를 확정할 수 없어 판단불가로 둔다. 첫 심전도는 화질이 낮아 세밀한 판독이 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "12유도 심전도 기록지"
  ],

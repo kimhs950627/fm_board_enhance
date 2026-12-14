@@ -9,10 +9,10 @@
   "시야검사",
   "대비검도검사"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 시야검사이다. 안저사진에서 시신경 유두 주변의 황백색 망막 혼탁과 부종, 시신경 유두 창백이 보이나 시력과 안압은 정상 범위이다. 이런 경우 자각증상이 없어도 시야검사로 기능적 결손을 평가하고 경과를 관찰해야 한다. 색각검사나 대비검도검사는 보조적이며, 사진 반사광과 화질 제한으로 미세 병변은 확정하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "양안 안저 사진. 시신경유두 주변의 변화가 보임"
  ],

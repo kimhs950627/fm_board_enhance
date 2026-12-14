@@ -9,10 +9,10 @@
   "endobronchial lavage",
   "percutaneous needle aspiration biopsy"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 percutaneous needle aspiration biopsy이다. 흉부 CT에서 좌측 폐 주변부에 종괴가 있고 흡연력과 객혈이 있어 폐암을 먼저 확인해야 한다. 주변부 병변은 기관지내시경으로 조직을 얻기 어려워 경피적 침흡인생검이 확진에 적합하다. 기흉이 동반되어 있으나 흉막생검은 흉막 병변 확인이 우선일 때 고려하고, 폐기능검사와 기관지 세척은 확진 검사가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 CT 이미지 2장. 상단은 폐창, 하단은 종격동창 설정으로 보임"
  ],

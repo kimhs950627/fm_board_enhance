@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 확인 불가이다. 사진에서는 손등과 손가락 배측의 불규칙한 갈색 색소침착만 보이고, 선택지가 사진 1~4의 조합을 지시하는 형태라 실제 비교 사진과 질환 정보가 충분하지 않다. 화질 저하와 모아레 현상으로 미세 표면 변화나 KOH 등 검사 소견도 확인되지 않는다. 손바닥과 손등 분포만으로는 원인 질환을 단정하기 어려워 이 질환에서 나타날 수 있는 증상을 특정 선지로 확정할 수 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "손등과 손가락에 갈색 반점이 퍼져 있는 손 사진"
  ],

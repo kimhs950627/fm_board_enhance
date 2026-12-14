@@ -9,10 +9,10 @@
   "복부컴퓨터단층촬영",
   "영전자방출단층촬영-컴퓨터단층촬영"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1번 경과 관찰이다. 대장내시경 사진에서 점막 주름을 따라 갈색 내지 흑갈색 색소가 그물 모양 또는 불규칙 반점으로 침착된 소견은 대장 흑색증에 합당하다. 변비약 복용력이 있고 궤양·종괴·출혈이 없어 악성 병변을 시사하는 소견은 뚜렷하지 않다. 원인 약물을 중단하고 특별한 치료 없이 경과 관찰하는 것이 초치료이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "대장내시경 사진 2장"
  ],

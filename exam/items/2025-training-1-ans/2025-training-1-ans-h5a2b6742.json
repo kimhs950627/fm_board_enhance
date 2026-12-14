@@ -9,10 +9,10 @@
   "cellulitis",
   "necrotizing fasciitis"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 세포염이다. 사진에서 좌측 상지 전체와 흉벽에 미만성 부종, 홍반, 경결이 보이고 우측보다 부피가 증가해 있다. 유방절제술과 림프절절제술 후 림프부종이 있는 팔에서 발열, 국소 열감, 압통, 염증수치 상승이 동반되어 세포염에 합당하다. 함몰이나 선상 홍반, 괴사 소견은 제시되지 않아 다른 진단 가능성은 낮다. 림프관염은 선상 병변, 혈전정맥염은 만져지는 혈관주, 괴사성근막염은 심한 전신독성과 괴사가 특징이라 덜 맞다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "양팔을 든 채 서 있는 여성의 상반신 사진 두 장. 왼쪽 팔이 오른쪽 팔보다 붓고 붉게 보인다."
  ],

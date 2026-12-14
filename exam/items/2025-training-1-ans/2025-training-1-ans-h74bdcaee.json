@@ -9,10 +9,10 @@
   "경피경간담즙배액",
   "내시경배액도입술"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 내시경배액도입술이다. 복부 CT에서 췌장 두부의 저음영 병변과 담관 확장이 보이고, 총빌리루빈과 직접빌리루빈 상승, 황달과 소양감으로 악성 원위부 담도 폐쇄가 의심된다. 악성 담도 폐쇄에서 황달과 심한 소양감이 있으면 내시경적 담즙 배액이 우선이며, 경피경간담즙배액은 내시경 배액이 어려울 때 고려한다. 내시경초음파는 조직 진단에 도움이 되지만 즉각적인 담즙 배액을 대신하지는 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "복부 컴퓨터단층촬영 사진"
  ],

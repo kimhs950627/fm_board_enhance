@@ -9,10 +9,10 @@
   "감상선 초음파 재검사",
   "감상선스캔"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 갑상선스캔이다. TSH 억제와 fT4 상승, TRAb 음성, ESR 상승은 아급성 갑상선염 등 비그레이브스성 갑상선중독증을 시사한다. 갑상선스캔에서 섭취 저하를 확인하면 원인 감별에 도움이 된다. 초음파의 0.4cm 결절은 즉시 재검사할 대상은 아니며, Free T3는 fT4가 이미 상승해 우선순위가 낮다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "후두 내시경 사진 - 성대와 후두 구조가 보이는 두 개의 원형 이미지",
   "갑상선 초음파 사진 - 낭성 병변과 측정 부위가 표시된 초음파 영상"

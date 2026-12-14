@@ -9,10 +9,10 @@
   "레보노르게스트렐 자궁내장치 삽입",
   "수술"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 수술이다. 45세 여성에서 5.6cm 크기의 부속기 낭성 병변이 격막과 고에코성 성분, 도플러 혈류를 보이고 CA125가 45로 상승해 단순 기능성 낭종으로 보기 어렵다. 폐경 전이라도 복합성 낭종이고 크기가 5cm 이상이며 종양 표지자 상승이 있어 악성 가능성을 배제하기 위한 수술적 평가가 필요하다. 경과관찰이나 8주 후 초음파만으로는 부족하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "골반 초음파 사진 1",
   "골반 초음파 사진 2"

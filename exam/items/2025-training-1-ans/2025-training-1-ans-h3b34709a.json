@@ -9,10 +9,10 @@
   "건조피부염",
   "아토피피부염"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 아토피피부염입니다. 소아기부터 피부 증상이 반복되고 팔꿈치 굽은 부위와 무릎 뒤 등 굴측부 가려움, 알레르기비염 병력은 아토피피부염에 합당합니다. 사진에서 대칭적 건조·태선화·색소침착이 보이나 화질이 낮아 세부 형태는 제한적으로 해석해야 합니다. 새로 착용한 돗이나 장신구가 없어 접촉피부염 가능성은 낮습니다. 건선은 경계가 뚜렷한 홍반성 인설판으로, 체부백선은 중심부 회복과 가장자리 활동성 경계로 감별하나 이번 소견과는 다릅니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "양쪽 팔꿈치 안쪽과 무릎 뒤쪽의 피부 발진을 촬영한 사진 두 장"
  ],

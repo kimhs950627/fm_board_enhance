@@ -9,10 +9,10 @@
   "angiodysplasia",
   "ectopic pancreas"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "vision",
+ "explanation": "내시경 사진에서 위점막 주름 사이로 돌출된 단일 융기성 병변이 관찰되고 주변 점막보다 붉은 색조를 띠며 표면이 거칠고 결절상이다. 이러한 형태는 점막에서 기원한 위용종에 합당하다. 지방종은 황색의 점막하 종괴, 혈관이형성은 편평한 혈관성 병변, 이소성 췌장은 중심 함몰이 특징이어서 덜 적합하다. 화질이 낮아 미세 표면 구조는 제한적이나 융기성 병변의 전체 형태로 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "식도위내시경 사진. 점막에 붉은빛의 돌출된 병변이 보임"
  ],

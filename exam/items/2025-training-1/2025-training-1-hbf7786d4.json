@@ -9,10 +9,10 @@
   "apolipoprotein C-II",
   "apolipoprotein steatolytic enzyme"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1번 LDLR mutation이다. 젊은 나이의 관상동맥질환 가족력, 눈꺼풀 황색종, 높은 LDL콜레스테롤은 가족성 고콜레스테롤혈증을 시사한다. 가족성 고콜레스테롤혈증의 가장 흔한 원인은 LDL수용체 유전자 돌연변이이다. 제시된 심전도는 화질이 낮지만 전벽 유도 이상이 보여 허혈성 심질환 동반 가능성을 고려해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 그림 소견 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "양쪽 발목 아킬레스건 부위에 황색종이 관찰됨"
  ],

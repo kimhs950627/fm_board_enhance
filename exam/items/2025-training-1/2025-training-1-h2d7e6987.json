@@ -9,10 +9,10 @@
   "medullary thyroid carcinoma",
   "anaplastic thyroid carcinoma"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5) anaplastic thyroid carcinoma이다. 갑상샘 초음파 그림은 화질이 낮고 기술된 소견이 갑상샘과 맞지 않아 세부 확정은 어렵다. 그러나 72세 남자에서 1개월 내 급속히 커진 단단한 목 종괴, 호흡곤란, 주위 림프절 촉진은 미분화갑상샘암을 강하게 시사한다. 유두암 등은 일반적으로 이처럼 급속한 성장과 압박 증상을 보이기 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "갑상샘 초음파 사진"
  ],

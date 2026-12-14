@@ -9,10 +9,10 @@
   "경막밀출혈",
   "뇌하수체선종"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5) 뇌하수체선종입니다. prolactin 상승과 fT4·T3 저하, TSH 정상 소견은 뇌하수체 병변에 의한 중추성 갑상선기능저하와 stalk effect를 시사합니다. 시야장애로 인한 잦은 접촉사고와 어지럼도 뇌하수체 종괴 및 그 합병증과 부합합니다. 제시된 영상은 화질이 낮아 미세 구조 확정은 제한적이나, 임상·검사 소견상 뇌하수체선종이 가장 적절합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "뇌 컴퓨터단층촬영 사진",
   "뇌 자기공명영상 사진",

@@ -9,10 +9,10 @@
   "만성기관지염",
   "상기도기침증후군"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 상기도기침증후군이다. 2개월 전 상기도 감염 후 콧물은 호전되었으나 기침이 지속되고, 천명이나 호흡음 이상, 발열이 없으며 가슴 방사선에서 국소 폐경화나 흉수가 보이지 않는다. 다만 목 안에서 콧물이 뒤로 넘어가는 소견이 없고 영상 화질이 낮아 미세 기관지 변화는 판독이 제한되므로 전형적 소견만으로 확정하기는 어렵다. 그래도 선택지 중에서는 감염 후 지속되는 기침과 정상에 가까운 흉부 영상에 가장 부합한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진 두 장. 상단과 하단 모두 동일한 흉부 정면 X선 사진이며, 우측 상단에 'L' 표시가 있다."
  ],

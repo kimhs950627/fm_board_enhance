@@ -9,10 +9,10 @@
   "발사르탄 추가",
   "하이드로클로로사이아자이드를 발사르탄으로 교체"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1번 현재 약제 유지이다. 진료실 혈압은 158/86 mmHg로 높지만 가정혈압이 정상이고 24시간 활동혈압에서 각성기 평균 135/79 mmHg, 수면기 평균 108/67 mmHg로 전체 평균은 진단 기준인 135/95 mmHg 미만이다. 따라서 진료실에서만 혈압이 높아지는 백의효과로 판단하며, 현재 약제를 유지하고 가정혈압을 계속 확인한다. 그래프의 오전 급상승은 변동성으로 보이나 즉시 약제 증량이나 추가할 근거는 제시된 기준만으로 부족하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "혈당과 인슐린 농도 변화를 나타내는 두 개의 선 그래프"
  ],

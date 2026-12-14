@@ -9,10 +9,10 @@
   "fluconazole",
   "prednisone"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "vision",
+ "explanation": "정답은 3번 valacyclovir입니다. 사진에서 편측성 피부분절을 따라 홍반성 기저 위에 군집된 구진과 소수포가 보여 대상포진에 합당하다. 80세 고령이고 통증 시작 2일째로 항바이러스제 조기 투여 적응이 된다. valacyclovir를 투여하며 신기능에 따라 용량을 조절하고 필요 시 통증 조절을 병행한다. 화질이 낮아 수포 내용물과 염색 소견은 확정할 수 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "옆구리 피부에 홍반과 물집이 무리 지어 발생한 모습"
  ],

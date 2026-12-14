@@ -9,10 +9,10 @@
   "갑상선 초음파 재검사",
   "갑상선스캔"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 갑상선스캔이다. fT4가 높고 TSH가 억제되어 갑상선중독증이며, TRAb와 anti-TPO 항체는 음성이고 ESR이 증가되어 원인 감별이 필요하다. 경부초음파에서 작은 저에코성 결절과 낭성 병변이 보이나 화질 제한이 있어 단독 확진은 어렵다. 갑상선스캔으로 섭취율과 열결절 여부를 확인해 그레이브스병, 아급성 갑상선염, 중독성 결절 등을 감별하는 것이 다음 단계이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "후두 내시경 사진 2장",
   "갑상선 초음파 사진"

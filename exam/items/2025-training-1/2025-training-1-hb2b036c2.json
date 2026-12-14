@@ -9,10 +9,10 @@
   "가슴 컴퓨터단층촬영",
   "메타콜린기관지유발검사"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1번 폐기능검사이다. 43갑년 흡연력과 3년간 기침·가래, 날숨 끝 쌕쌕거림은 만성폐쇄성폐질환을 시사한다. 흉부 X선은 폐렴 등 급성 악화 원인을 배제하기 위해 시행하며, 기류폐쇄 확인은 기관지확장제 후 폐기능검사로 한다. 급성 악화 중에는 검사 시점을 조정할 수 있으나 진단 확정에는 폐기능검사가 필요하다. 화질이 양호하다고 하나 세부 구조는 흐릿해 X선만으로 확정하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진"
  ],

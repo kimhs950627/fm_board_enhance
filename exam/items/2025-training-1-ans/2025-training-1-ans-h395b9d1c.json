@@ -9,10 +9,10 @@
   "vancomycin",
   "azithromycin"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "vision",
+ "explanation": "정답은 5번 azithromycin입니다. 6세 소아에서 5일간의 상기도 증상 후 발열과 기침, 우측 하폐 수포음 및 폐문 주변 흐린 침윤은 비정형 폐렴, 특히 Mycoplasma pneumoniae를 시사합니다. 소아 비정형 폐렴에는 macrolide가 우선 고려되므로 azithromycin이 적절합니다. 흉부 X선은 화질 저하로 세부 판독 제한이 있으나 임상 소견과 함께 판단했습니다. ampicillin은 전형적 세균성 폐렴의 1차 선택지이나 이 임상상에는 덜 맞습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진"
  ],

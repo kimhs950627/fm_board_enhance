@@ -9,10 +9,10 @@
   "TSH",
   "urine microalbumin"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2) BNP이다. 호흡곤란, 체중 증가, 경정맥 확장, 오목부종과 불규칙 맥박은 심부전 및 유발성 부정맥을 시사한다. 흉부 X선의 미만성 망상음영도 폐울혈과 부합하므로 BNP로 심부전 가능성을 평가한다. TSH도 갑상샘저하증 추적에 필요하지만 급성 증상의 우선 검사는 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "흉부 X선 사진",
   "흉부 X선 3장 (측면, 정면, 측면)",

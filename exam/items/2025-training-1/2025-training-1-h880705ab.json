@@ -9,10 +9,10 @@
   "급성심근경색",
   "상대정맥증후군"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "vision",
+ "explanation": "정답은 2번 폐색전이다. 갑작스러운 호흡곤란과 흉부 답답함, 식은땀, 빈맥, 빈호흡, 경도 저산소혈증이 나타났고 D-dimer가 10.09 µg/mL로 크게 상승했다. 트로포닌-T와 CK는 정상 범위이나 NT-proBNP 상승은 급성 우심실 부담과 부합한다. 제시된 CT 설명은 경부 병변으로 기술되어 폐동맥 평가에는 제한이 있으나, 임상검사 소견상 폐색전이 가장 타당하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "목 부위 CT 영상"
  ],

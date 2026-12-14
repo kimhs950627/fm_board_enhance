@@ -9,10 +9,10 @@
   "piperacillin-tazobactam",
   "vancomycin"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "vision",
+ "explanation": "정답은 4번 piperacillin-tazobactam이다. 발열과 오한, 저혈압, 백혈구증가, CRP 및 프로칼시토닌 상승, 소변 nitrite 양성과 농뇨가 있어 중증 요로감염으로 판단된다. 복부 CT에서 우측 신장 종대와 중심부 저음영 및 주변부 조영증강이 보여 신장 농양을 동반한 복잡성 신우신염 가능성이 높다. 고령, 당뇨, 침상 생활을 고려하면 광범위 항균요법이 필요하므로 piperacillin-tazobactam이 적절하다. 영상 화질은 낮지만 기술된 소견과 임상상으로 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "복부 컴퓨터단층촬영 축면상, 신장 주변의 큰 낭성 병변과 척추가 보임",
   "복부 컴퓨터단층촬영 축면상, 이전 이미지와 동일한 단면에 50mm 스케일 바가 추가됨"

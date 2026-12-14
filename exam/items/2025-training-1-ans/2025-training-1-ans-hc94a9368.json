@@ -9,10 +9,10 @@
   "근막통증후군",
   "흉곽출구증후군"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "vision",
+ "explanation": "정답은 1번 퇴행관절증이다. 경추 X-선에서 전만 소실과 C5-C6, C6-C7 추간판 간격 감소, 골극 및 추간공 협착이 보여 퇴행성 경추증에 합당하다. 양손 저림과 찌르는 통증은 경추 신경근 압박으로 설명할 수 있으나 화질이 낮아 세밀한 구조 확인에는 제한이 있다. 추간판탈출증은 MRI가 필요하고 후종인대골화증 소견은 제시되지 않았다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 그림 소견과 OpenEvidence·국내 지침 를 참고해 정리했습니다.",
+ "explanation_source": "vision",
  "images_hint": [
   "경추 전후면 및 측면 X-선 사진 3쌍"
  ],
