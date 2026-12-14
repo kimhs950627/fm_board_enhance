@@ -303,6 +303,8 @@ function markdownToHtml(note) {
     });
 }
 
+const ASSET_STAMP = Date.now().toString(36);
+
 function buildPage({ title, body, css, nav = "", page = "", highlight = true }) {
   return `<!doctype html>
 <html lang="ko">
@@ -846,7 +848,7 @@ function buildIndex(tree, base, css, changelog) {
   </a>
   <nav class="masthead-nav" aria-label="바로가기">
     <a href="new.html">새 기록</a>
-    <a href="pdf/fm_board_all.pdf">단원정리 PDF</a>
+    <a href="pdf/fm_board_all.pdf?v=${ASSET_STAMP}">단원정리 PDF</a>
     <a href="pdf/exam_by_division.pdf">기출 PDF</a>
     <a href="mobile/index.html">폰 뷰어</a>
   </nav>
@@ -859,9 +861,9 @@ function buildIndex(tree, base, css, changelog) {
     <p class="hero-lede">기출에서 뽑은 개념을 단원별 기본 교재에 붙이고, 아직 합치지 않은 기록은 따로 모읍니다. 새 기록은 다음 새벽에 교재로 들어갑니다.</p>
     <div class="hero-actions" id="pdf">
       <a class="btn btn-primary" href="new.html">새 기록 쓰기</a>
-      <a class="btn" href="pdf/fm_board_all.pdf">단원정리 PDF</a>
-      <a class="btn" href="pdf/exam_by_division.pdf">단원별 기출 PDF</a>
-      <a class="btn" href="pdf/exam_by_year.pdf">연도별 기출 PDF</a>
+      <a class="btn" href="pdf/fm_board_all.pdf?v=${ASSET_STAMP}">단원정리 PDF</a>
+      <a class="btn" href="pdf/exam_by_division.pdf?v=${ASSET_STAMP}">단원별 기출 PDF</a>
+      <a class="btn" href="pdf/exam_by_year.pdf?v=${ASSET_STAMP}">연도별 기출 PDF</a>
     </div>
   </div>
   <aside class="hero-card" aria-label="교재 현황">
