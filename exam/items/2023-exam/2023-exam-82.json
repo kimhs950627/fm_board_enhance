@@ -5,8 +5,8 @@
  "options": [],
  "answer": "방광경",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 방광경입니다. CT에서 방광 내 병변이 의심되면 방광경으로 직접 관찰하고 필요 시 조직검사를 시행합니다. 요세포검사는 보조적 검사로 병변 확인과 조직 진단을 대신하지 못하므로 헷갈리기 쉽습니다. 그림 설명은 방광 CT만 제시되어 상세 소견은 부족하나, 방광 병변 평가의 다음 단계로 방광경이 가장 적절합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "방광 CT"
  ],

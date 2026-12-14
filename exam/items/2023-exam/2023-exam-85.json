@@ -5,8 +5,8 @@
  "options": [],
  "answer": "고정약진",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 고정약진입니다. 같은 약을 복용할 때마다 동일 부위에 발진이 재발하는 양상은 고정약진의 전형적 특징입니다. 발진 사진만으로는 감별이 제한되지만, 반복 노출력과 재발 부위가 같다는 병력이 핵심입니다. 다형홍반 등 다른 약진과 혼동할 수 있으나 기록된 정답과 임상 양상에 비추어 고정약진이 가장 적절합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "발진 사진"
  ],

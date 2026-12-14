@@ -9,8 +9,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "Mohs Surgery",
- "explanation_source": "원문",
+ "explanation": "정답은 3번 mohs surgery이다. 코와 눈 사이는 재발과 미용 위험이 큰 고위험 부위 기저세포암이므로 병변 경계를 정밀 확인하는 Mohs 수술이 가장 적절하다. 그림 설명은 위치 외에 크기·경계·재발 여부가 없어 불충분하지만, 이 위치만으로도 Mohs가 우선 고려된다. cryosurgery나 electrosurgery는 경계 불명확과 재발 위험 때문에 이 부위에서는 덜 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "피부과 코옆눈 사이 기저세포암 족보 그림"
  ],

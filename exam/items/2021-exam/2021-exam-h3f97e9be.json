@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "정답",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2) 급성폐색전증입니다. 청진상 특이소견이 없어도 갑작스러운 호흡곤란에서 CT 혈관조영 소견이 폐동맥 충만결손을 보이면 급성폐색전증을 우선합니다. 폐렴·무기폐·기흉·대동맥박리는 CT 분포와 임상 맥락이 다르므로 감별에서 덜 적절합니다. 그림 설명이 'CT 사진 있음'뿐이라 세부 소견은 불충분하나, 기록된 정답과 감별 구조상 2번이 가장 적절합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "CT 사진 있음"
  ],

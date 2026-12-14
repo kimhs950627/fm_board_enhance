@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1) 골관절염이다. 60세 여성의 양손 관절통, 30분 이내로 호전되는 아침 강직, 사용 후 통증 악화, 근위지·원위지 결절은 손 골관절염의 전형적 임상상이다. X선 설명도 전형적 OA 사진이어서 진단을 뒷받침한다. 헷갈리는 류마티스 관절염은 대칭성 MCP/PIP 활막염과 1시간 이상 지속되는 아침 강직이 특징이라 이 사례와 다르다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "손 X선 사진 (양쪽 손 AP view, 전형적인 OA 사진)"
  ],

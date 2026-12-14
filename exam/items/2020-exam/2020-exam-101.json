@@ -8,10 +8,10 @@
   "동전모양습진",
   "만성단순태선"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "oe",
+ "explanation": "정답은 4번 만성단순태선이다. 65세 여성이 3년간 팔꿈치를 자주 긁어 생긴 태선화된 둥글고 넓은 병변은 만성단순태선(lichen simplex chronicus)의 전형적 소견이다. 건선은 은백색 인설과 경계성 판이 특징이고, 동전모양습진은 동전 크기 습진성 병변이라 이력과 그림 설명에 덜 맞는다. 그림 설명이 태선화만 기록되어 제한적이지만 가장 적절한 보기는 4번이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "팔꿈치에 태선화된 둥글고 넓은 병변."
  ],

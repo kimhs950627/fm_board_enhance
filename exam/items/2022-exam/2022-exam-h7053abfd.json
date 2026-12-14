@@ -7,10 +7,10 @@
   "레이져?",
   "병변네스테로이드 주사 등"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "oe",
+ "explanation": "정답은 3번 병변 내 스테로이드 주사 등입니다. 귀의 붉은 낭성 병변을 흡인 후 다시 차오르는 양상은 귀 가성낭종 같은 재발성 장액성 병변에 부합하며, 흡인만으로는 재발이 흔해 병변 내 스테로이드 주입을 고려합니다. 그림 설명이 '귀 아래쪽 빨간 cyst'와 흡인 사진뿐이라 병변 위치와 염증 정도는 충분히 알 수 없습니다. 절제는 재발성·난치성에서 고려할 수 있으나 이 상황의 우선 치료로 보기는 어렵습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "귀 아래쪽에 빨간 cyst 생긴 환자 사진과, cyst에서 aspiraion 한 사진"
  ],

@@ -7,10 +7,10 @@
   "레이져?",
   "병변네스테로이드 주사 등"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "oe",
+ "explanation": "정답은 1번 절제입니다. 귀 주변에 생긴 낭종이 흡인 후에도 다시 차올랐다면 단순 천자만으로는 낭종 벽이 남아 재발하기 쉬우므로 벽을 포함한 절제가 가장 확실한 치료입니다. 레이저나 병변 내 스테로이드 주사는 재발성 낭종의 근치적 치료로 우선 고려하기 어렵습니다. 그림 설명은 병변 위치와 흡인 후 재발만 제시되어 조직학적 진단은 불충분합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "귀 아래쪽에 빨간 cyst 생긴 환자 사진",
   "cyst에서 aspiration 한 사진"

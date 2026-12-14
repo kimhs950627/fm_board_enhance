@@ -9,10 +9,10 @@
   "항생제(메트로니다졸?)",
   "내시경적 제거술"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "oe",
+ "explanation": "정답은 5번 내시경적 제거술입니다. 회식 후 상복부 증상과 위내시경에서 하얀 실 같은 기생충은 고래회충(아니사키스) 위감염을 시사하며, 위 점막에 박힌 충체는 내시경으로 제거하는 것이 치료입니다. 프라지콴텔은 흡충·조충 등 다른 기생충 치료이고, 메트로니다졸은 원충·혐기성 세균 치료로 아니사키스에 적절하지 않습니다. 그림 설명은 '하얀 실 같은 기생충'으로 제한적이나 내시경적 제거술이 가장 적절합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "위내시경: 하얀실 같은 기생충"
  ],

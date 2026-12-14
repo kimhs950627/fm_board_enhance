@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문(추정)",
- "explanation": "Nsaid by 재호 이전 논의처럼 nsaid를 먼저 써보고 그 후 인젝해야겠죠?",
- "explanation_source": "전공의 카페",
+ "explanation": "정답은 3번 국소 스테로이드 인젝션입니다. 출산 후 아기를 반복적으로 안아 생긴 엄지쪽 손목 통증은 드퀘르뱅 건초염이 흔하며, 검사 시 통증이 심했다는 설명도 이에 부합합니다. 그림 설명은 화살표 없는 유사 사진이라 불충분하지만, 보존적 치료 중 국소 스테로이드 주사가 효과적입니다. 휴식이나 NSAID는 보조적이며, 수술은 반복 치료에 실패한 경우에 고려합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "(사진 우측 손목, 화살표는 없는 다음과 비슷한 사진)"
  ],

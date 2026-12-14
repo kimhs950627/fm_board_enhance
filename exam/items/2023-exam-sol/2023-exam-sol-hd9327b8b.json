@@ -5,8 +5,8 @@
  "options": [],
  "answer": "ectopic pregnancy",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 자궁외임신(ectopic pregnancy)입니다. 초음파에서 자궁 내 임신낭이 없고 부속기 종괴나 자궁외 임신낭이 보이면 진단을 뒷받침합니다. 다만 제공된 그림 설명은 'uterus 초음파 사진'뿐이라 구체 소견은 불충분합니다. 그래도 기록된 정답과 임상 맥락상 가장 적절한 개념은 ectopic pregnancy입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "uterus 초음파 사진"
  ],

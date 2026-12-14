@@ -5,8 +5,8 @@
  "options": [],
  "answer": "충수돌기염",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 충수돌기염입니다. 메스꺼움과 우하복부 통증이 있고 CT에서 충수돌기염 소견이 제시되어 임상적으로 충수돌기염이 가장 적절합니다. 우하복부 통증의 감별에는 장염·요로결석·골반염 등이 있으나, 그림 설명이 충수돌기염 CT 사진이라고 되어 있어 진단을 뒷받침합니다. 다만 CT 세부 소견이 메모로만 제시되어 영상 판독의 충분한 근거는 제한적입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "충수돌기염 CT 사진"
  ],

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "hydroquinone 크림",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 번호가 없어 answer는 null로 두며, 기미에서 여름 악화·겨울 호전 양상에 맞는 치료 개념은 hydroquinone 크림입니다. 기미는 자외선에 의해 악화되므로 자외선 차단과 함께 색소 억제제를 사용합니다. 그림 설명이 '기미 사진'뿐이라 병변의 분포·색조 등 세부 소견은 불충분합니다. 그래도 계절성 악화 병력과 기록된 정답을 고려하면 hydroquinone이 가장 적절합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "기미 사진"
  ],

@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1번 Clarithromycin 경구입니다. 서해부 가려움증 병변에서 우드등 검사상 산호색 형광은 erythrasma를 시사하며, 이는 Corynebacterium minutissimum에 의한 세균 감염입니다. Erythrasma의 치료로 clarithromycin 같은 경구 항생제를 사용할 수 있습니다. Ketoconazole 도포는 진균성 백선을 염두에 둔 오답이며, 산호색 형광과는 맞지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "홍색음선 사진이 두장 같이 나왔고 왼쪽은 실제사진 , 오른쪽은 우드등사진상 산호색 보이는 병변. 17년도 사진과 매우유사함. 아마 동일 사진으로 추정됨"
  ],

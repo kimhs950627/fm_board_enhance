@@ -9,10 +9,10 @@
   "목동맥굴마사지",
   "체내삽입자동세동제거기"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "pplx",
+ "explanation": "정답은 4) 목동맥굴마사지입니다. 젊은 환자가 갑작스러운 규칙성 빈맥과 어지럼을 보이지만 혈압과 의식이 안정적이어서 우선 미주신경 자극을 시도합니다. 심전도·흉부 X선 설명이 구체적이지 않아 부정맥 종류는 확정할 수 없으나, 불안정 징후가 없으므로 목동맥굴마사지가 가장 적절합니다. 심장울동전환은 혈역학적 불안정 시 고려하는 오답입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "흉부 X선 사진",
   "12유도 심전도"

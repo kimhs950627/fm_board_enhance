@@ -8,10 +8,10 @@
   "냉찜질",
   "절개 및 배농"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 1번 ofloxacin 점안액입니다. 속다래끼는 마이봄샘의 급성 세균성 염증으로, 초기에는 온찜질과 국소 항생제 점안이 기본입니다. 그림 설명은 속다래끼 사진뿐이라 크기나 농양 형성 여부는 불충분하지만, 제시된 보기 중에서는 국소 항생제가 가장 적절합니다. 냉찜질은 초기 치료로 부적절하며, 절개 및 배농은 농양이 형성되어 배농이 필요하거나 치료에 불응할 때 고려합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "속다래끼 사진"
  ],

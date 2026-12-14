@@ -9,8 +9,8 @@
  ],
  "answer": "도수 정복 및 관헐적 내고정",
  "answer_source": "원문 답",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3번 도수 정복 및 관혈적 내고정입니다. 무릎뼈 골절에서 신전 시 통증이 있고 골절이 확인되면 전위 정도에 따라 정복과 내고정이 필요할 수 있습니다. 그림 설명이 무릎 X-ray 사진뿐이라 골절 전위·분쇄 정도는 불충분합니다. 경과관찰이나 보조기는 단순·비전위 골절에서 고려할 수 있는 대안입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "무릎뼈 골절 X-ray사진"
  ],

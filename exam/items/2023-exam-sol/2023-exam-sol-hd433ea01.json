@@ -7,8 +7,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1번 소변 단백질전기영동이다. 전신 통증·기력 저하에 두개골과 골반 X선 이상, A/G 비 역전은 형질세포질환 특히 다발골수종을 의심하게 한다. 다음으로 소변 단백질전기영동으로 Bence Jones 단백을 확인하는 것이 적절하다. 그림 설명이 'x-ray skull 사진 / 골반 사진'뿐이라 골병변을 직접 판독할 수 없어 영상 소견만으로 확진할 수는 없다. 헷갈리는 오답으로 단순 혈청 단백 전기영동만 고를 수 있으나 소변 경쇄 평가가 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "x-ray skull 사진",
   "골반 사진"

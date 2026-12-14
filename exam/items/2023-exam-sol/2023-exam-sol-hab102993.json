@@ -5,8 +5,8 @@
  "options": [],
  "answer": "아지스로마이신",
  "answer_source": "전공의 카페",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 번호는 제시되지 않았고 정답 문구는 아지스로마이신이다. 임신 중 쯔쯔가무시병에서 가피는 특징적 소견이나, 그림 설명이 '가피 사진'뿐이라 임상 맥락 없이 사진만으로 확진할 수는 없다. 임신을 고려하면 독시사이클린보다 아지스로마이신이 선호된다. 헷갈리는 오답으로 독시사이클린을 들 수 있으나 임신부에서는 일반적으로 피한다. 치료는 임신 주수와 중증도에 따라 전문가 상의가 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "가피 사진"
  ],

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "hydroquinone 크림",
  "answer_source": "전공의 카페",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 번호는 제시되지 않았고 정답 문구는 hydroquinone 크림이다. 여름에 악화되고 겨울에 완화되는 기미는 자외선 악화 양상과 부합하며, 색소침착 치료의 대표적 국소제가 hydroquinone이다. 그림 설명이 '기미 사진'뿐이라 병변 분포와 색조 변화를 직접 확인할 수 없어 사진만으로 단정하기는 어렵다. 헷갈리는 오답으로 tretinoin을 들 수 있으나 단독보다 병용·보조 요법으로 쓰이는 경우가 많다. 자외선 차단을 병행해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "기미 사진"
  ],

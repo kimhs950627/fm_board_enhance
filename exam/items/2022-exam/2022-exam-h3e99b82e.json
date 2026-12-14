@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2번 Volkmann's contracture이다. 소아 supracondylar humerus fracture는 상완동맥 손상과 구획증후군으로 허혈성 구축을 일으킬 수 있어 가장 심각한 합병증이다. 1번 관절 구축은 비특이적이고 심각성 설명이 약하다. 그림 설명이 유사 사진이라 세부 소견은 불충분하나 선택지는 Volkmann's contracture가 가장 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "사진 주어졌는데 비슷한거 찾아왔습니다. supracondylar Fx - humerus fracture"
  ],

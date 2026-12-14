@@ -5,8 +5,8 @@
  "options": [],
  "answer": "골이식, 내고정",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 정보가 없어 정답 번호는 null로 두고 개념만 설명한다. 그림 설명은 X-ray에서 주상골 골절이 보인다는 정도로 세부 소견은 불충분하다. 그러나 2주 부목 고정 후에도 통증이 지속되는 주상골 골절은 지연유합이나 불유합을 고려해야 하며, 이 경우 골이식과 내고정이 적절한 치료가 될 수 있다. 단순 골절 초기라면 석고 고정 등 보존적 치료를 우선 고려하지만, 지속 통증과 골절 양상에 따라 수술적 치료를 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "x ray에서 주상골골절 보임"
  ],

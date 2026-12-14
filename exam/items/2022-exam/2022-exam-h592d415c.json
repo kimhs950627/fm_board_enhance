@@ -5,8 +5,8 @@
  "options": [],
  "answer": "achalasia",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "기록된 정답은 achalasia입니다. 바륨 식도조영술에서 새부리 모양 협착이 보이고 유동식과 고형식 모두 삼키기 어려운 경우는 식도 하부 괄약근 이완 장애를 시사합니다. 다만 제공된 근거는 GERD와 EoE 중심이라 아칼라시아의 진단기준과 치료는 확인되지 않습니다. 그림 설명이 부리 모양만 제시되어 다른 식도 협착과의 감별에는 한계가 있습니다. 따라서 임상적으로는 아칼라시아가 가장 적절합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "부리모양 사진"
  ],

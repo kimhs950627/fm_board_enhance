@@ -7,8 +7,8 @@
  ],
  "answer": "하이드로퀴논 도포",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기가 하나뿐이어서 정답 번호는 null로 두고 개념만 설명한다. 그림 설명은 슬라이드 사진과 동일하다는 메모뿐이라 병변의 세부 양상은 불충분하다. 여름에 악화되고 겨울에 호전되는 뺨의 색소침착은 기미에 합당하며, 치료의 기본은 자외선 차단과 하이드로퀴논 같은 국소 탈색제이다. 따라서 제시된 하이드로퀴논 도포가 가장 적절한 개념이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "슬라이드 사진이랑 동일"
  ],

@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "응시자 메모",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 4번 흉부 CT 검사입니다. CXR에서 특이소견이 뚜렷하지 않아도 흉통과 호흡곤란, 수포음이 있으면 폐실질·혈관성 병변을 더 평가하기 위해 흉부 CT를 고려할 수 있습니다. 그림 설명이 CXR 사진뿐이라 구체 소견은 불충분합니다. 객담 AFB 도말검사는 결핵 평가에 가깝고 급성 흉통의 우선 검사로 보기 어렵습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "CXR 사진"
  ],

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "응급개복술",
  "answer_source": "복기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 응급개복술입니다. 그림 설명이 'Free air 보이는 x-ray'뿐이라 공기 위치·양·복막 자극 징후 등 세부 소견은 불충분합니다. 그러나 복강 내 유리공기는 천공성 복증을 시사하므로, 복막염이나 혈역학 불안정이 동반된 경우 응급개복술로 원인 병소를 확인·교정하는 것이 가장 적절합니다. 제공 근거에는 구체 지침이 없어 일반 원칙으로 판단합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "Free air 보이는 x-ray"
  ],

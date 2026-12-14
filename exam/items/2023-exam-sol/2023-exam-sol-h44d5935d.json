@@ -7,10 +7,10 @@
   "관절염",
   "RA"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "pplx",
+ "explanation": "정답은 2번 관절염, 즉 골관절염입니다. 그림 설명은 손 X-ray 사진이라는 정도로 세부 소견은 불충분하다. 고령 여성에서 PIP와 DIP 결절, 손을 많이 쓸 때 악화되는 통증은 Heberden·Bouchard 결절을 동반한 손 골관절염에 합당하다. CPPD는 연골석회화가 특징이고, RA는 아침 강직과 MCP 침범, 미란성 변화가 더 전형적이어서 감별된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "손 x ray 사진"
  ],

@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2번 치핵입니다. 배변 시 선홍색 출혈이 있으면서 통증이 없고 대장내시경 사진이 주어진 경우 내치핵이 가장 적절합니다. 그림 설명이 대장내시경 사진뿐이라 병변 위치와 형태 묘사는 불충분합니다. 치열은 배변 시 통증을 동반하고, 치루나 항문주위농양은 분비물·종괴 등이 흔해 감별됩니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "대장내시경사진"
  ],

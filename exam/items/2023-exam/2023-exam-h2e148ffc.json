@@ -10,8 +10,8 @@
  ],
  "answer": "2",
  "answer_source": "원문 표기(답. 골관절염)",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2번 '관절염'이다. 여성 노인에서 손 관절 통증과 PIP·DIP 결절, 손 사용 시 악화는 골관절염(OA)의 전형적 임상 양상이다. 그림 설명은 '손 x ray 사진'뿐이라 영상의 세부 소견은 불충분하지만, Heberden/Bouchard 결절과 DIP 침범은 OA에 부합한다. RA는 MCP·손목의 대칭성 활막염과 긴 아침 강직이 특징이라 상대적으로 덜 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "손 x ray 사진"
  ],

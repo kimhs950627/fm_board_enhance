@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기가 제시되지 않아 answer는 null로 두고 개념만 설명한다. fT4 1.14 ng/dL는 참고치 0.8-1.7 내 정상 범위이다. 말초혈액 도말에서 거대혈소판과 백혈구가 보인다는 설명만으로는 특정 질환을 확정할 수 없고, 혈소판 수·출혈 증상·가족력 등과 함께 해석해야 한다. 그림 설명이 불충분하므로 수치와 도말 소견만으로 진단을 단정하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "말초혈액 도말 사진, 다수의 적혈구와 소수의 거대혈소판 및 백혈구가 관찰됨"
  ],

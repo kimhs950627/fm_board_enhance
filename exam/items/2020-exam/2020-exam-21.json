@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Miliary TB",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 없이 기록된 정답은 Miliary TB이다. 45세 여성의 3개월 미열, 기침, 체중감소는 만성 결핵을 시사하고, X-RAY와 CT에서 좁쌀 모양의 미만성 결절상 음영이 보였다는 전제로 miliary TB가 가장 적절하다. 다만 그림 설명 메모가 'X-RAY와 CT소견'뿐이라 실제 영상 소견은 불충분하다. 따라서 보기 번호는 없으므로 answer는 null로 두고 개념만 정리한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "X-RAY와 CT소견"
  ],

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "다리뇌",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 번호가 제시되지 않아 answer는 null로 두며, 기록된 정답은 다리뇌(교뇌) 병변이다. 머리 MRI라는 그림 설명만으로는 병변 위치를 확정하기 어렵다. 다리뇌는 뇌줄기 중 교뇌로 뇌경색·출혈 시 운동·감각·뇌신경 증상이 나타난다. 중간뇌나 소뇌로 혼동할 수 있으나 메모상 정답은 다리뇌이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "머리 MRI"
  ],

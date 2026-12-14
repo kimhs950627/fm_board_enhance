@@ -9,10 +9,10 @@
   "STEMI",
   "비후성 심근증"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "pplx",
+ "explanation": "정답은 3번 NSTEMI입니다. 일주일 전 30분간 흉통과 식은땀이 있었고, Troponin I 상승과 ST elevation 없이 V3-5의 ST depression 및 T wave inversion이 있어 비ST상승 심근경색에 합당합니다. 안정협심증은 휴식 시 증상이 없고 트로포닌 상승이 없어야 하며, 불안정 협심증은 허혈 소견은 있어도 트로포닌이 정상인 경우입니다. STEMI는 ST elevation이 있어야 하므로 이 심전도 설명과 맞지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "심전도: ST elevation 없는 심전도, v3,4,5에서 ST depression, T wave inversion"
  ],

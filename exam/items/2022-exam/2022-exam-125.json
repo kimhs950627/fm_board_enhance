@@ -7,8 +7,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "1번 보기가 백반증이었어요! 2번이 어루러기",
- "explanation_source": "댓글",
+ "explanation": "정답 개념은 전풍입니다. 운동 후 땀을 흘린 뒤 겨드랑이 쪽에 회색 반점이 생긴 모습은 Malassezia에 의한 전풍(어루러기)에 합당합니다. 보기가 1개뿐이라 answer는 null로 두며, 그림 설명만으로는 감별에 제한이 있습니다. 전풍은 습한 환경과 땀에서 악화될 수 있습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "회색 반점 몇개 보이는 겨드랑이 쪽 사진"
  ],

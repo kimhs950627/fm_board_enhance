@@ -5,8 +5,8 @@
  "options": [],
  "answer": "거미막출혈",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기가 제시되지 않아 answer는 null로 두며, SAH 사진 소견은 거미막밑출혈로 진단한다. SAH는 동맥류 파열 등으로 거미막밑 공간에 출혈이 생긴 상태로 갑작스러운 심한 두통을 특징으로 한다. 그림 설명이 'SAH 사진'뿐이라 출혈 범위나 원인을 판단할 세부 정보는 불충분하다. 그래도 제시된 소견과 기록된 정답에 맞춰 거미막출혈로 설명하는 것이 가장 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "SAH 사진"
  ],

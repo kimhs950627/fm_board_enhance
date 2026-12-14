@@ -9,8 +9,8 @@
  ],
  "answer": "1",
  "answer_source": "응시자 메모",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3번 말로리 바이스입니다. 음주 후 구토와 토혈이 있었고 내시경에서 식도하부에 세로로 열상 같은 병변이 보인 점은 Mallory-Weiss tear에 합당합니다. 식도암은 종괴나 협착, 식도염은 점막 염증·미란으로 설명되는 경우가 많아 덜 적절합니다. 그림 설명은 병변 위치와 형태를 비교적 구체적으로 제시해 판단에 충분합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "식도하부 세로로 열상 같은 병변 (족보의 사진과 거의 비슷)"
  ],

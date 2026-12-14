@@ -9,10 +9,10 @@
   "tinea vesiclor",
   "exfoliative dermatitis"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "oe",
+ "explanation": "정답은 2번 candida이다. 기저귀를 착용하는 요양원 여성에서 엉덩이 중심의 광범위 발진은 칸디다성 간찰진/기저귀 피부염과 잘 맞고, KOH 메모에서 hyphae 없이 동글동글한 효모양 구조만 많다고 한 점도 candida를 뒷받침한다. impetigo는 세균성으로 KOH 진균 요소가 없고, dermatophytosis는 보통 hyphae가 관찰되어 덜 적절하다. 그림 설명이 KOH 위주로 불충분하지만 가장 적절한 보기는 candida이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "사진 1엉덩이 중심에서 양측 절반 이상 발진",
   "사진 2 KOH 사진. hyphae 없없음, 길쭉하고 동그란 게 같이 없고 동글동글한 것들만 많이 있었습니다"

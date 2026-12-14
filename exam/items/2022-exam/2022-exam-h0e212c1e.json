@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 번호가 없어 answer는 null로 두며, 진단은 어루러기(tinea versicolor)이다. 어루러기는 Malassezia 효모에 의한 표재성 진균감염으로 경계가 불분명한 색소변화와 미세한 인설이 특징이다. 그림 설명이 어루러기 사진뿐이라 구체 소견은 불충분하지만, 제시된 진단명 자체가 어루러기이므로 이를 기준으로 설명한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "어루러기 사진"
  ],

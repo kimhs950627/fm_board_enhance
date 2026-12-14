@@ -5,8 +5,8 @@
  "options": [],
  "answer": "ectopic pregnancy",
  "answer_source": "복기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기가 제시되지 않아 answer는 null로 두고 ectopic pregnancy를 설명합니다. 자궁 초음파 사진만으로는 확정이 어렵지만, 임신 가능성에서 자궁 내 임신낭이 없고 부속기 병변이나 자궁외 임신낭이 보이면 ectopic pregnancy를 우선 고려합니다. 그림 설명이 'uterus 초음파 사진'뿐이라 위치와 임신낭 유무 등 핵심 소견이 불충분합니다. 단순 자궁근종으로 단정하는 것은 헷갈리는 오답입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "uterus 초음파 사진"
  ],

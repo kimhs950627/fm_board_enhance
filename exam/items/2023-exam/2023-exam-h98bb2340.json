@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 정보가 없어 정답 번호는 null로 두고 개념만 설명한다. 그림 설명이 체부백선 사진이라고만 제시되어 있어 와상 환자의 피부 병변을 체부백선으로 판단하는 맥락이다. 체부백선은 경계가 뚜렷한 인설성 환상 병변으로, 감별에는 접촉피부염·건선·원형홍반 등이 있다. 다만 사진 메모 외 임상 정보가 불충분해 병변 분포와 진균 검사 여부는 확인할 수 없다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "체부백선 사진"
  ],

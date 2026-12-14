@@ -9,10 +9,10 @@
   "legionella antibody",
   "Widal test"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "pplx",
+ "explanation": "정답은 2) influenza A/B antigen입니다. 여행 후 고열과 오한, 기침·콧물·인후통이 급성으로 생겼고 7세 아들이 5일 전 유사 증상을 보여 가족 내 호흡기 바이러스 전파가 의심됩니다. WBC와 CRP가 정상 범위여서 세균성 폐렴 가능성은 상대적으로 낮고, 인플루엔자 항원 검사가 우선입니다. 흉부 X선 메모만으로 폐렴 소견을 판단하기는 불충분하지만, mycoplasma antibody나 legionella antibody는 비정형 폐렴이 의심될 때 고려하는 검사입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "흉부 X선 사진"
  ],

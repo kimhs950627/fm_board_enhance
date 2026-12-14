@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1번 폐렴입니다. 고령자가 대동맥 수술 후 거의 집에서 지내다가 수일간 기침·식욕부진·기력저하·발열을 보이고 X선에서 우측 폐의 haziness가 있어 폐렴이 가장 적절합니다. 폐결핵은 만성적 경과와 상엽 공동 등이 특징이라 급성 발열과 국소 침윤만으로는 덜 맞습니다. 다만 그림 설명이 'rul, rll? hazziness'뿐이라 침윤의 세부 양상은 불충분합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "엑스레이사진(우측 폐에 rul, rll? hazziness)"
  ],

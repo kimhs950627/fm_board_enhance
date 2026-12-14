@@ -8,8 +8,8 @@
  ],
  "answer": "SDH",
  "answer_source": "원문",
- "explanation": "저도 95번이었는데 1교시 히스토리는 60세 남자 치매 약물 복용중이었고 1년에 3번 넘어진 적 있었다",
- "explanation_source": "원문",
+ "explanation": "정답은 2번 경막하출혈(SDH)입니다. 기록된 정답이 SDH이므로 brain CT에서 경막하출혈로 판단하는 것이 가장 적절합니다. 그림 설명이 brain CT 사진뿐이라 출혈 위치와 모양의 구체 묘사는 불충분합니다. 경막바깥출혈(EDH)과 혼동될 수 있으나 기록 정답은 SDH입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "brain ct 사진"
  ],

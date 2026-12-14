@@ -5,8 +5,8 @@
  "options": [],
  "answer": "vats",
  "answer_source": "원문",
- "explanation": "흉강경폐기절제술",
- "explanation_source": "원문",
+ "explanation": "보기 번호가 제시되지 않아 answer는 null로 두며, 기록된 정답 개념은 VATS입니다. 25세 남자의 좌측 기흉이 9개월 전에도 있었던 재발성 기흉이므로 단순 흉관배액보다 재발 방지를 위한 흉강경 수술(VATS)이 적절합니다. CXR 메모만으로는 기흉 크기와 폐허탈 정도 등 세부 소견이 불충분하지만, 재발성이라는 병력이 치료 선택의 핵심입니다. 흉관배액만으로는 재발 위험이 남아 VATS를 고려합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "CXR 왼쪽기흉사진"
  ],

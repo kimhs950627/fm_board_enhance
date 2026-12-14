@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문",
- "explanation": "몬테지아 골절인거 같고 답은 radial n 로 추정..",
- "explanation_source": "원문",
+ "explanation": "정답은 3번 니켈입니다. 귀걸이 착용 후 귓불 발적 등 접촉성 피부염은 니켈 알레르기가 가장 흔한 원인입니다. 금은 비교적 저자극이지만 도금·합금 제품에는 니켈이 포함될 수 있어 오답으로 헷갈릴 수 있습니다. 그림 설명이 '금색 링 귀걸이 착용 후 귓불 발적' 정도라 세부 소견은 불충분합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "금색링귀걸이 착용증, 귓불에 발적 등 있는 귀 사진"
  ],

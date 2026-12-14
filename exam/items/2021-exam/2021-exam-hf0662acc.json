@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2번 torsemide입니다. 심장이 커진 CXR과 Kerley line 등 폐울혈 소견, 낮은 심박출량은 심부전의 울혈을 시사하므로 loop diuretic으로 용적을 줄이는 것이 우선입니다. Digoxin은 급성 울혈 완화의 일차 선택이 아니어서 덜 적절합니다. 그림 설명이 CXR 한 장뿐이라 원인과 혈역학은 불충분하지만 주어진 보기 중 가장 적절합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "심장커져있는 cxr 사진"
  ],

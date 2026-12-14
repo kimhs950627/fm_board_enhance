@@ -9,10 +9,10 @@
   "레티노이드",
   "아이소레티노이드"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": "보기로 메트로니다졸, 미노사이클린 등.. 기타 보기 세파졸린, 레티노이드 또는 아이소레티노이드",
- "explanation_source": "전공의 카페",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 1번 메트로니다졸입니다. 그림 설명은 주사 사진이라는 정도로 염증성 병변의 중증도는 충분히 제시되지 않았다. 그래도 주사 치료에서 국소 메트로니다졸은 흔히 사용되는 1차 치료제이다. 미노사이클린은 구진농포성 주사에서 고려할 수 있으나 모든 주사에 우선하는 것은 아니고, 세파졸린은 일반적 치료가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "주사(rosacea) 사진"
  ],

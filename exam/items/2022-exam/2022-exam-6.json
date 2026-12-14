@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Volkman 씨 병",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 번호 없이 기록된 정답은 Volkmann 씨 병입니다. 그림 설명은 x-ray 사진이라는 메모뿐이라 골절 위치와 연부조직 상태는 불충분합니다. 팔 골절 후 가장 심각한 합병증으로는 혈관 손상과 구획압력 상승에 따른 Volkmann 허혈성 구축을 고려해야 합니다. 제공된 근거에는 팔꿈치 관련 임상 내용이 없어 설명은 제한적입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "x-ray 사진"
  ],

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "achalasia",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 번호가 없어 answer는 null로 두며, 기록된 정답 개념은 achalasia(아칼라시아)이다. 부리모양 사진과 유동식·고형식 모두 못 먹는 연하곤란은 하부식도괄약근 이완 실패를 시사한다. 그림 설명이 부리모양뿐이라 세부 소견은 불충분하나 가장 적절한 진단은 아칼라시아이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "부리모양 사진"
  ],

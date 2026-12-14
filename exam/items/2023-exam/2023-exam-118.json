@@ -9,10 +9,10 @@
   "Bazedoxifene",
   "Romosozumab"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "oe",
+ "explanation": "정답은 2번 Alendronate입니다. 스테로이드 복용 중인 폐경 전 여성의 심한 골다공증에서는 골흡수억제제인 비스포스포네이트가 우선 고려되며, alendronate는 그중 적절한 선택입니다. Raloxifene과 bazedoxifene은 폐경 후 여성 대상 SERM이라 이 환자에게 첫 선택으로 적절하지 않고, romosozumab은 폐경 전 여성에서의 적응이 확립되어 있지 않습니다. 골밀도 사진 설명만으로는 골절 위험 평가가 충분치 않아 임상 판단이 필요합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "골밀도검사 사진"
  ],

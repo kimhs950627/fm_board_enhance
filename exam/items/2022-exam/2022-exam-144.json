@@ -5,8 +5,8 @@
  "options": [],
  "answer": "주부습진",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 번호 없이 기록된 정답은 주부습진입니다. 그림 설명은 전형적인 주부습진 사진이라는 메모뿐이라 세부 병변은 불충분합니다. 그래도 최근 설거지를 심하게 한 병력과 전형적 주부습진 소견을 함께 고려하면 주부습진(자극성 접촉피부염)이 가장 적절합니다. 감별로는 손습진이나 알레르기 접촉피부염을 생각할 수 있습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "전형적인 주부습진 사진"
  ],

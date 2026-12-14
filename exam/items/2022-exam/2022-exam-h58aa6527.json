@@ -5,8 +5,8 @@
  "options": [],
  "answer": "zenker diverticulum",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "기록된 정답은 Zenker diverticulum입니다. 후인두에 주머니 모양 게실이 생겨 음식이 저류되면 물을 마셔도 증상이 지속될 수 있습니다. 다만 제공된 근거에는 식도 게실의 정의·진단·치료 내용이 없어 그림 소견만으로 확진 근거는 불충분합니다. 치료는 증상과 크기에 따라 내시경적 또는 수술적 게실 절개/절제를 고려하나, 근거에 없는 구체적 방법은 단정하지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "주머니모양 사진"
  ],

@@ -7,10 +7,10 @@
   "수직으로 절제",
   "수평으로 절제"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 1) 경과관찰입니다. 처음 생긴 완두콩 크기의 공다래끼가 증상이나 불편감 없이 있으면 염증·감염 징후가 없는 한 경과관찰이 우선입니다. 수직 또는 수평 절제는 증상이 있거나 지속되는 다래끼·콩다래끼에서 절개배농/절제를 고려할 때의 술기 방향 문제로, 무증상 초기 병변에는 바로 적용하지 않습니다. 그림 설명은 위치만 제시되어 세부 소견은 불충분합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "사진: 눈 아래 가운데쯤 다래끼"
  ],

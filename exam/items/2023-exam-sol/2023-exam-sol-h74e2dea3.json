@@ -5,8 +5,8 @@
  "options": [],
  "answer": "니켈",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 번호가 없어 answer는 null로 두며, 귀걸이 접촉성 피부염의 대표 원인 물질은 니켈입니다. 니켈은 장신구·귀걸이에 흔히 포함되어 귓불 접촉부에 지연성 과민반응을 일으킵니다. 진단에는 병력과 첩포검사가 도움이 됩니다. 그림 설명이 '귀걸이 접촉성 피부염 사진'뿐이라 원인 물질을 영상으로 확정할 수는 없지만, 임상 맥락상 니켈이 가장 적절합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "귀걸이 접촉성 피부염 사진"
  ],

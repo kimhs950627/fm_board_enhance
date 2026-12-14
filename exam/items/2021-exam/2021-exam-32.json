@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3번 Clotrimazole 연고입니다. 우드등 검사에서 황갈색 형광은 어루러기(말라세지아 감염)에서 볼 수 있어 국소 항진균제인 clotrimazole 연고가 적절합니다. Burrow 용액은 습포·수렴제이고, terbinafine 복용은 범위가 넓거나 치료 실패 시 고려하며, fucidic acid는 세균 감염, hydrocortisone은 진균을 악화시킬 수 있습니다. 그림 설명이 '등 사진, 우드등 황갈색'으로 제한적이나 가장 적절한 보기는 3번입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "등 사진",
   "우드등 검사 황갈색"

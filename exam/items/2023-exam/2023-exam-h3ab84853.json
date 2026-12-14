@@ -10,8 +10,8 @@
  ],
  "answer": "골관절염",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2번 관절염(기록상 골관절염)입니다. 노인 여성에서 PIP·DIP 결절(Heberden/Bouchard)과 손 사용 시 악화되는 통증은 손 골관절염의 전형적 임상 소견입니다. 그림 설명은 '손 x ray 사진'뿐이라 방사선 소견이 충분히 제시되지 않았으나, 임상 양상만으로도 가장 적절한 선택은 골관절염입니다. RA는 MCP·손목 대칭성 활막염과 긴 아침 강직이 특징이라 감별점이 됩니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "손 x ray 사진"
  ],

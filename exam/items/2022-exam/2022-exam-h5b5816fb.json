@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 슬개골 골절입니다. 넘어져 무릎을 찧은 뒤 측면 X-ray에서 슬개골이 반토막 난 소견은 슬개골 골절에 합당합니다. 전위가 크거나 관절면 불일치가 있으면 수술적 정복·고정을 고려하지만, 제공된 근거에는 구체적 수술 적응증이 없습니다. 그림 설명이 측면 단편 소견만 있어 전위 정도와 관절면 침범은 불충분합니다. 진단명을 묻는 문제라면 슬개골 골절이 가장 적절합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "knee x-ray 정면이랑 lat 두개",
   "lat에서 palate가 반토막 나있습니다"

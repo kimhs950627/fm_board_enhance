@@ -7,10 +7,10 @@
   "접촉입술염",
   "구석입술염"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "2",
+ "answer_source": "oe",
+ "explanation": "정답은 2번 접촉입술염입니다. 은행 달인 물 등 외부 물질에 노출된 뒤 입술이 벗겨지고 노란 딱지가 생긴 모습은 자극성·접촉성 입술염에 합당합니다. 벗음입술염은 만성적 각질 탈락이 중심이고, 구석입술염은 입꼬리 균열이 특징이라 사진 소견과는 덜 맞습니다. 다만 그림 설명만으로 원인 물질과 병변 범위를 확정하기는 불충분합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "입술 벗겨지고 노란 딱지 보이는 사진"
  ],

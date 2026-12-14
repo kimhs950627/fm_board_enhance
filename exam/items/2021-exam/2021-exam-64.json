@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3번 거미막밑출혈입니다. 갑자기 심해지는 두통과 구역·구토, 뇌동맥류 병력은 동맥류 파열에 의한 거미막밑출혈을 시사합니다. 고혈압은 뇌내출혈 위험도 높이지만, 이 임상상에서는 동맥류 관련 출혈이 더 적절합니다. 그림 설명이 뇌 CT 이미지뿐이라 구체 소견은 불충분하나 가장 적절한 보기는 거미막밑출혈입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "뇌 CT 이미지"
  ],

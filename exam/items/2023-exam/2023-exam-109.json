@@ -5,8 +5,8 @@
  "options": [],
  "answer": "대퇴근육 강화운동",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 번호 없이 정답 개념은 대퇴사두근 강화운동입니다. 젊은 여성에서 외상 없이 쪼그려 앉았다 일어날 때와 계단 오를 때 무릎 앞쪽 통증이 있고 관절운동범위가 정상인 양상은 슬개대퇴통증증후군에 합당합니다. Q각을 본 X-ray 메모만으로는 구조적 이상을 확정하기 어렵지만, 일차 치료는 대퇴사두근과 둔근 강화 등 보존적 운동입니다. 수술이나 관절내 주사는 보존치료에 반응하지 않는 경우 고려하므로 첫 치료로는 덜 적절합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "<< 무릎 Q각 보이는 x-ray >>"
  ],

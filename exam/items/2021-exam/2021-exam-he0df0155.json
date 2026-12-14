@@ -10,8 +10,8 @@
  ],
  "answer": "아프타성 구내염",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 3번 '아프타구내염'이다. 그림 설명이 '다발성 궤양 사진'으로 제시되어 아프타구내염의 다발성 통증성 궤양 소견과 가장 부합한다. 칸디다구내염은 백색 가성막, 구강편평태선은 망상 백색선 등으로 감별되므로 1·2번은 헷갈리는 오답이다. 사진 메모만으로 궤양의 배열과 치유 양상은 불충분하나 가장 적절한 보기는 3번이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "다발성 궤양 사진"
  ],

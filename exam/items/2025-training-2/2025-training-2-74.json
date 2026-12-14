@@ -9,10 +9,10 @@
   "경피적관상동맥",
   "[그림: 무엇인지 한 줄]"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 1번 신체검사이다. 제시된 단백/알부민 이상과 LDL 상승, 빈맥은 부종·체액저류 등 전신 상태를 먼저 확인해야 함을 시사하지만, 그림 설명이 '무엇인지 한 줄'뿐이라 영상검사 선택 근거는 불충분하다. 따라서 문진과 함께 부종·탈수·심잡음 등을 확인하는 신체검사가 가장 적절하다. 경동맥초음파는 경동맥 잡음이나 뇌혈관 평가 맥락 없이 바로 선택하기 어렵다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "무엇인지 한 줄"
  ],

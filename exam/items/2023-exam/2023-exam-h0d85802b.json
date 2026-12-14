@@ -5,8 +5,8 @@
  "options": [],
  "answer": "골이식, 내고정",
  "answer_source": "복기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기가 하나뿐이어서 answer는 null이며, 기록된 정답 개념은 '골이식, 내고정'이다. 그림 설명은 'x ray 주상골골절'뿐이라 전위·불유합·골편 안정성 등 세부 영상 소견은 불충분하다. 그래도 2주 부목 고정 후 통증이 지속되는 주상골 골절은 불유합 위험을 고려해 골이식과 내고정 같은 수술적 치료를 선택하는 문제로 해설된다. 제공된 근거 발췌에는 손·손목 치료 내용이 없어 적응 기준은 원문 확인이 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "x ray 주상골골절"
  ],

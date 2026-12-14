@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Thymoma",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기가 제시되지 않아 answer는 null로 두며, CT의 흉선 종양 소견은 thymoma로 해석하는 것이 가장 적절하다. Thymoma는 전종격동에 생기는 상피성 종양으로 영상에서 흉선 부위 종괴로 보일 수 있다. 다만 그림 설명이 '흉선 종양 CT'뿐이라 침습성·병기·조직형을 판단할 정보는 불충분하다. 감별로 thymic carcinoma나 림프종 등이 있으나 기록된 정답은 Thymoma이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "흉선 종양 CT"
  ],

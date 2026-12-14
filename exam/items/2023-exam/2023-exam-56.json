@@ -5,8 +5,8 @@
  "options": [],
  "answer": "IPF",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 IPF(특발성 폐섬유증)입니다. 그림 설명에 honeycomb CT와 제한성 폐기능검사 소견이 제시되어 있어 UIP 패턴에 합당한 특발성 폐섬유증을 가장 먼저 고려합니다. IPF는 임상·영상·폐기능을 종합해 진단하며, honeycombing은 UIP 패턴의 핵심 소견입니다. 다만 그림 설명이 메모 수준이라 세부 영상 소견과 감별 진단 정보는 불충분합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "honeycomb CT",
   "제한성 폐기능검사지"

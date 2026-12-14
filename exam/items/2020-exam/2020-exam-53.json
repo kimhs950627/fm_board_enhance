@@ -9,10 +9,10 @@
   "Propranolol",
   "DC cardioversion"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "4",
+ "answer_source": "pplx",
+ "explanation": "정답은 4번 Propranolol입니다. 심전도상 A. fib이고 혈역학적 불안정이 언급되지 않았으므로, 증상 조절을 위한 rate control이 우선이며 beta blocker가 첫 선택 중 하나입니다. Adenosin은 PSVT 등 특정 상심실성 빈맥에 쓰고 AF의 rate control 약은 아닙니다. Warfarin은 뇌졸중 예방을 위한 항응고 결정으로 CHA2DS2-VASc 등을 따로 평가해야 하며, DC cardioversion은 불안정하거나 선택된 환자에서 고려합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "EKG상 A. fib"
  ],

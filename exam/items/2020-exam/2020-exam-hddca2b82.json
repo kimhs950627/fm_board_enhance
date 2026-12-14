@@ -7,8 +7,8 @@
  ],
  "answer": null,
  "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기가 1개뿐이므로 answer는 null이며, 다형홍반 재발 예방의 개념은 HSV 연관 재발성 다형홍반에서 valacyclovir 억제요법을 고려하는 것이다. 그림 설명은 '다형홍반 사진'뿐이라 재발성인지 HSV 유발인지 확인할 임상 정보가 부족하다. 따라서 사진만으로 valacyclovir 적응을 확정할 수 없고, 재발 빈도와 HSV 연관성 등 임상 맥락이 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "다형홍반 사진"
  ],

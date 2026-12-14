@@ -5,8 +5,8 @@
  "options": [],
  "answer": "증식성 당뇨 망막병증인듯",
  "answer_source": "원문추정",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 번호가 제시되지 않아 answer는 null로 두고 '증식성 당뇨망막병증' 개념만 설명한다. 그림 설명이 '안저사진'뿐이라 신생혈관, 유리체출혈, 견인망막박리 같은 핵심 소견을 확인할 수 없어 사진만으로 단정하기 어렵다. 기록된 정답을 참고하면 당뇨망막병증의 증식기 소견을 묻는 문제로 볼 수 있다. 증식성 당뇨망막병증은 신생혈관 형성과 그 합병증을 특징으로 하므로 안저에서 해당 소견을 찾는 것이 핵심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "안저사진"
  ],

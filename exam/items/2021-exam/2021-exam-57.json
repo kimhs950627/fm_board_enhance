@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2번 급성폐색전증입니다. 3개월간 하지마비로 침상 생활을 한 환자에서 양측 가슴통증, 호흡곤란, 빈호흡과 저혈압은 폐색전증을 강하게 시사합니다. 청진상 특이소견이 없어 폐렴 가능성은 상대적으로 낮습니다. 그림 설명이 CT 사진뿐이라 구체 소견은 불충분하나, 임상상 가장 적절한 보기는 급성폐색전증입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "CT 사진"
  ],

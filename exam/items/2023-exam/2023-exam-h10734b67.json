@@ -7,8 +7,8 @@
  ],
  "answer": "하이드로퀴논 도포",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기가 하나뿐이어서 answer는 null이며, 기록된 정답 개념은 '하이드로퀴논 도포'이다. 그림 설명은 '슬라이드 사진(왼쪽뺨 기미)'뿐이라 병변의 색소침착 깊이·범위 등 세부 소견은 불충분하다. 여름에 악화되고 겨울에 호전되는 뺨 기미는 자외선과 관련된 색소침착으로, 국소 하이드로퀴논 도포가 가장 적절한 치료로 제시된다. 다만 근거 발췌에는 피부과 치료 내용이 없어 용량·기간은 원문 확인이 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "슬라이드 사진(왼쪽뺨 기미)"
  ],

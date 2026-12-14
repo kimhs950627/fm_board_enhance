@@ -7,8 +7,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기가 하나뿐이라 answer는 null로 두고 소변 단백질전기영동을 설명합니다. 두개골·골반 X선 소견과 A/G 비 역전은 형질세포질환, 특히 다발골수종을 시사하므로 소변 단백질전기영동으로 Bence Jones 단백을 확인하는 검사가 적절합니다. 그림 설명이 'x-ray skull 사진, 골반 사진'뿐이라 골병변 세부 소견은 불충분합니다. 단순 골다공증으로 보고 칼슘만 보충하는 것은 헷갈리는 오답입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "x-ray skull 사진, 골반 사진"
  ],

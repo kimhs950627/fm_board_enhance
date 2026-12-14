@@ -11,8 +11,8 @@
  ],
  "answer": "serum MMA",
  "answer_source": "작성자 메모",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 4번 serum MMA입니다. 위아전절제술 후 비타민 B12 흡수 장애로 거대적혈구성 빈혈과 범혈구감소가 생길 수 있고, B12 결핍에서 methylmalonic acid가 상승하므로 serum MMA가 적절합니다. serum folate는 엽산 결핍 감별에 쓰지만 MMA 상승의 특이성이 낮고, intrinsic factor IgG는 악성빈혈 쪽 검사입니다. 그림 설명이 'PBS 사진'뿐이라 말초혈액 도말 소견은 충분히 확인할 수 없으나, 임상 맥락상 가장 적절한 검사는 serum MMA입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "PBS 사진"
  ],

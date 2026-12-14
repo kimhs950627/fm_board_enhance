@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "원문",
- "explanation": "분류 : 피부과 - 피부부속기질환/땀샘질환\n유사사진 : 2022년 Edition Vol. 6 피부과 119p",
- "explanation_source": "원문",
+ "explanation": "정답은 1번 땀관종이다. 그림 설명에 '땀관종 사진'이라고 기록되어 있어 그 소견을 기준으로 고르면 땀관종이 가장 적절하다. 땀샘종은 땀샘의 다른 종양으로, 사진만으로는 감별에 필요한 병변 분포·색·표면 정보가 충분히 제시되지 않았다. 피지샘종 등 다른 선택지는 그림 메모와 직접 부합하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "땀관종 사진"
  ],

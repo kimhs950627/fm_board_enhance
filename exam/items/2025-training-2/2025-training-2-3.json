@@ -8,10 +8,10 @@
   "급성스트레스장애",
   "외상후스트레스장애"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 1) 우울장애입니다. 2개월간 무기력, 불면, 기억력·집중력 저하, 의욕 저하가 있고 BDI 29로 중등도 이상 우울 증상이 뚜렷합니다. 직장 스트레스 후 시작되었고 기능 저하가 동반되어 우울장애가 가장 적절합니다. 급성스트레스장애와 외상후스트레스장애는 외상 사건과 재경험·회피 등이 핵심이라 이 임상상과 맞지 않습니다. 그림 메모의 우울증 표기도 참고됩니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "손글씨로 '우울증'이라고 적힌 부분"
  ],

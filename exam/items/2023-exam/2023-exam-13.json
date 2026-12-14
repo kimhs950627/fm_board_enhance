@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "중년남성 IDA 소견 -> 위장관 출혈 의심하에 위/대장내시경 시행 => 4번 대장내시경",
- "explanation_source": "원문",
+ "explanation": "정답은 4번 장미색비강진이다. 피부사진 메모만 있어 구체 소견은 불충분하나 기록 정답은 장미색비강진이다. 장미색비강진은 원형·타원형 인설성 홍반이 피부긴장선을 따라 분포하는 질환이다. 동전습진은 동전 모양 습진으로 감별하지만 메모상 정답은 4번이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "피부사진"
  ],

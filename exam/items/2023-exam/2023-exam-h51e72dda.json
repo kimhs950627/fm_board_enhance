@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기가 제시되지 않아 정답 번호는 null로 두고 개념만 설명합니다. 체부백선은 피부사상균에 의한 표재성 진균 감염으로, 경계가 비교적 명확한 인설성 홍반이 몸통에 생기는 질환입니다. 오래 누워 지내는 환자는 피부 습기와 폐쇄로 감염 위험이 커질 수 있습니다. 다만 제시된 그림 설명은 '체부백선 사진'뿐이고 근거 원문에도 임상 내용이 없어, 사진만으로 원인·범위를 확정하기는 불충분합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "체부백선 사진"
  ],

@@ -9,10 +9,10 @@
   "과립성 식도염",
   "식도 점액표피암"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "pplx",
+ "explanation": "정답은 3번 미만성 식도연축이다. 반복되는 갑작스러운 심한 흉통과 수축성 동통은 식도 운동질환, 특히 미만성 식도연축에 부합한다. 그림 설명이 인체 흉부 모식도뿐이라 실제 식도조영 소견은 확인할 수 없으나 임상상으로 가장 적절하다. 식도 이완성 이완증은 진행성 연하곤란과 역류가 중심이라 이번 급성 반복 흉통과는 덜 맞다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "사람의 흉부를 표시한 인체 모식도"
  ],

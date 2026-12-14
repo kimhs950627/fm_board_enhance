@@ -10,8 +10,8 @@
  ],
  "answer": "경피세침흡인조직검사",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1번 경피세침흡인조직검사입니다. CT에서 우측 후방 말초부에 결절이 있으므로 기관지내시경으로 도달하기 어려운 말초 병변은 경피적 접근이 가장 적절합니다. EBUS나 기관지내시경적 생검은 기도 주변·종격동·폐문 병변에 주로 쓰입니다. 그림 설명은 결절 위치만 제공하지만, 말초 결절이라는 정보로 이 보기를 고릅니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "CT에서 nodule이 오른쪽 뒤쪽 pheripheral 부위에 결절이 있는 영상"
  ],

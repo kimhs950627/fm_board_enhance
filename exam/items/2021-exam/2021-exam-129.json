@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2) 장중첩증이다. 영아에서 먹이면 계속 구토하고 복부 종괴가 촉지되는 양상은 장중첩증을 시사한다. 다만 그림 설명이 'CXR 사진'뿐이라 영상 소견을 직접 확인할 수 없어 불충분하다. 헷갈리는 낭문비대협착증(비대성 유문협착증)은 비사출성 구토와 올리브 모양 종괴가 전형적이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "CXR 사진"
  ],

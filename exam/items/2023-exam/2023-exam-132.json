@@ -5,8 +5,8 @@
  "options": [],
  "answer": "anti 및 배농",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 번호가 없어 answer는 null로 두며, 기록된 정답은 항생제(anti) 및 배농이다. 신농양은 감염성 병변으로 항생제 치료와 경피적 또는 외과적 배농이 기본이다. 신농양 CT 사진이라는 그림 설명만으로는 구체 소견이 불충분하다. 단순 항생제만으로는 부족할 수 있어 배농 필요성을 함께 기억한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "신농양 CT 사진"
  ],

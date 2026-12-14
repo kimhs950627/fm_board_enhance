@@ -5,8 +5,8 @@
  "options": [],
  "answer": "aspirin 단독",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 번호 없이 기록된 정답은 aspirin 단독입니다. 그림 설명은 뇌경색 사진이라는 메모뿐이라 급성기 치료 선택을 뒷받침할 세부 소견은 불충분합니다. 그래도 허혈성 뇌경색에서 항혈소판제 aspirin 단독 요법이 가장 적절한 개념으로 제시된 정답입니다. 제공된 근거 발췌에는 항혈소판 치료 내용이 없어 약물 선택 근거는 제한적입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "뇌경색 사진"
  ],

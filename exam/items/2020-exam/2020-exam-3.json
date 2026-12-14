@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 4번 basal cell carcinoma이다. 70세 남성의 코 옆 얼굴 병변이 건드리면 쉽게 출혈된다는 점은 햇빛 노출 부위에 흔한 BCC의 취약성 출혈, 진주양 구진/궤양 소견과 부합한다. senile hemangioma는 혈관성 병변으로 출혈은 가능하나 얼굴의 점처럼 보이는 악성 종양 감별이 필요하고, malignant melanoma는 색소 변화와 비대칭이 더 특징적이다. 그림 설명이 '사진'만 있어 불충분하지만 가장 적절한 보기는 4번이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "사진"
  ],

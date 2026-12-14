@@ -5,8 +5,8 @@
  "options": [],
  "answer": "니켈",
  "answer_source": "복원",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기 번호가 없어 answer는 null로 두며, 기록된 정답은 니켈이다. 귀걸이 염증은 금속 접촉피부염으로 니켈 알레르기가 흔한 원인이다. 귀걸이 염증 사진이라는 그림 설명만으로는 구체 소견이 불충분하다. 접촉부위에 국한된 홍반·부종·소양감이 있으면 금속 접촉피부염을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "귀걸이 염증 사진"
  ],

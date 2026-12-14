@@ -9,10 +9,10 @@
   "terlipressin IV → 오른쪽 팔",
   "endoscopic cauterization → 왼쪽 팔"
  ],
- "answer": null,
- "answer_source": "없음",
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "5",
+ "answer_source": "pplx",
+ "explanation": "정답은 5) endoscopic cauterization → 왼쪽 팔입니다. 비정맥류성 소화성 궤양 출혈에서 활동성 출혈이나 노출 혈관이 있으면 내시경적 열응고술이 적절한 지혈법입니다. 그림 설명은 위 전정부 궤양만 언급해 출혈 병변의 위험도는 충분히 알 수 없지만, 보기 중 궤양 지혈에 맞는 처치는 열응고술입니다. endoscopic ligation과 sclerosing therapy는 주로 정맥류 출혈에 쓰이고, terlipressin도 정맥류 출혈 중심이라 오답입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "내시경으로 촬영한 위 전정부의 소화성 궤양 사진"
  ],

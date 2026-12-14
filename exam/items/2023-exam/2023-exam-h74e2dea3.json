@@ -5,8 +5,8 @@
  "options": [],
  "answer": "니켈",
  "answer_source": "복기",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기가 제시되지 않아 정답 번호는 null로 두고 개념만 설명합니다. 귀걸이 접촉성 피부염에서 흔한 원인 금속은 니켈이며, 지연형(IV형) 알레르기 반응으로 접촉 부위에 습진성 병변이 생깁니다. 기록된 정답도 니켈입니다. 다만 그림 설명은 '귀걸이 접촉성 피부염 사진'뿐이고 근거 원문에 임상 내용이 없어, 사진만으로 원인 물질을 확정하기는 불충분합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "귀걸이 접촉성 피부염 사진"
  ],

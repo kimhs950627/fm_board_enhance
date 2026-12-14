@@ -8,8 +8,8 @@
  ],
  "answer": "1",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1번 'moxifloxacin'이다. 폐렴성 경화가 의심되는 지역사회획득폐렴의 경험적 치료에서 비정형 병원체를 포함하는 호흡기 퀴놀론인 moxifloxacin이 적절하다. 2번 'ciprofloxacin'은 폐렴구균 등에 대한 활성이 상대적으로 약해 단독 경험적 치료로는 덜 적절한 헷갈리는 오답이다. 흉부 X-ray 메모만으로 세부 소견은 불충분하나 기록된 정답과 임상 맥락상 1번이 가장 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "흉부 x-ray"
  ],

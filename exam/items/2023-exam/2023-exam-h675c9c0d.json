@@ -8,8 +8,8 @@
  ],
  "answer": "버거씨",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 1번 버거씨병입니다. 젊은 남성, 흡연력, 종아리와 발가락의 허혈성 통증은 말초혈관을 침범하는 버거씨병(폐쇄성 혈전혈관염)에 부합합니다. 그림 설명이 '다리혈관 조영사진'뿐이라 혈관 폐색 분포가 충분히 제시되지 않았으나, 임상 맥락상 가장 적절합니다. 다카야스병은 주로 젊은 여성의 대동맥·상지 대혈관을 침범해 맥박 소실 등으로 감별합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "다리혈관 조영사진"
  ],

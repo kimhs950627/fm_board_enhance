@@ -8,8 +8,8 @@
  ],
  "answer": "fluconazole",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2) fluconazole입니다. 76세 남자의 위내시경 사진 메모가 식도칸디다증을 시사하고, 알코올력과 고혈압약 복용력은 면역저하·점막 손상 맥락에서 고려할 수 있습니다. 식도칸디다증의 1차 치료는 fluconazole 같은 항진균제이며, acyclovir는 HSV 식도염에 쓰는 항바이러스제라 덜 적절합니다. 다만 그림 설명이 '위내시경 사진'뿐이라 병변의 백색판 등 세부 소견은 불충분합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "위내시경 사진"
  ],

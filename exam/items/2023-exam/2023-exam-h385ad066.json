@@ -9,10 +9,10 @@
   "레티노이드",
   "아이소레티노이드"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "1",
+ "answer_source": "pplx",
+ "explanation": "정답은 1번 '메트로니다졸'이다. 주사(rosacea)의 표준 1차 국소 치료는 메트로니다졸이며, 미노사이클린은 중증·구진농포형에서 고려하는 경구 옵션이다. 그림 설명은 '주사(rosacea) 사진'뿐이라 아형과 중증도는 불충분하지만, 보기 중 첫 선택은 메트로니다졸이다. 세파졸린은 세균 감염, 레티노이드·아이소레티노이드는 여드름 등 다른 적응이 중심이라 덜 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "주사(rosacea) 사진"
  ],

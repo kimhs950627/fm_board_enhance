@@ -5,8 +5,8 @@
  "options": [],
  "answer": "결절홍반",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "보기가 제시되지 않아 answer는 null로 두고 결절홍반 개념만 설명합니다. 그림 설명이 결절홍반 사진이고 병변 압통이 있다는 정도라 원인 감별에 필요한 크기·분포·전신 증상은 불충분합니다. 결절홍반은 주로 정강이 앞쪽에 생기는 압통성 홍색 피하 결절로, 감염, 약물, 사르코이드증, 염증성 장질환 등과 연관될 수 있습니다. 기록된 정답도 결절홍반이므로 그림 소견과 압통은 이 진단에 부합합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "결절 홍반 사진"
  ],

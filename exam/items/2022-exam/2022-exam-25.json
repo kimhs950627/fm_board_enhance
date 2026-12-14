@@ -9,10 +9,10 @@
   "?",
   "?"
  ],
- "answer": null,
- "answer_source": null,
- "explanation": null,
- "explanation_source": "없음",
+ "answer": "3",
+ "answer_source": "oe",
+ "explanation": "정답은 3번 metronidazole입니다. 황녹색 분비물과 현미경상 편모가 달린 타원형 물체는 질편모충 감염을 시사하며, 치료는 metronidazole입니다. 그림 설명은 붉게 발적된 자궁경부 사진뿐이라 미생물 소견을 대신하기에는 불충분합니다. doxycycline은 클라미디아, ciprofloxacin은 임균 치료를 떠올리는 오답입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "붉게 발적된 자궁경부 사진"
  ],

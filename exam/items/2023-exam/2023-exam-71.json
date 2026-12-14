@@ -5,8 +5,8 @@
  "options": [],
  "answer": "6",
  "answer_source": "회상",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 6번, 양성예측도 60%를 구하는 보기입니다. 양성예측도는 검사 양성자 중 실제 환자 비율로 a/(a+b)로 계산하며, 표의 a,b,c,d를 이 공식에 대입해 60%가 나오는 보기를 고릅니다. 민감도 a/(a+c)나 특이도 d/(b+d)와 혼동한 오답에 주의해야 합니다. 그림 설명에는 a,b,c,d 수치와 표만 있어 실제 숫자는 확인할 수 없지만, 기록된 정답과 개념상 6번이 가장 적절합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 OpenEvidence 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-oe",
  "images_hint": [
   "a,b,c,d 수치와 표"
  ],

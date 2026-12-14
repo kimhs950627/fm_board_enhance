@@ -5,8 +5,8 @@
  "options": [],
  "answer": "대상포진",
  "answer_source": "원문",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답 개념은 대상포진입니다. 통증이 선행한 뒤 몸통에 병변이 생긴 임상상은 대상포진에 합당합니다. 다만 그림 설명이 '몸통에 생긴 병변'뿐이라 편측성 분포와 수포 형성 여부는 불충분합니다. 그래도 주어진 정보에서는 대상포진이 가장 적절하며, 조기 항바이러스 치료가 중요합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "몸통에 생긴 병변 사진"
  ],

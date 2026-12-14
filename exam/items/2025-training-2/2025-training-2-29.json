@@ -11,8 +11,8 @@
  ],
  "answer": "b",
  "answer_source": "원문 표시",
- "explanation": null,
- "explanation_source": "없음",
+ "explanation": "정답은 2) 크론병입니다. 젊은 남성에서 1년간 반복되는 복통과 설사에 항문 주위 고름주머니가 동반되면 크론병을 강하게 시사합니다. 대장내시경 사진 메모는 사진 1,2만 있어 병변 분포를 직접 확인할 수 없으나, 항문 주위 병변은 궤양결장염보다 크론병에 특징적입니다. 궤양결장염은 보통 직장에서 연속적으로 염증이 시작되고 항문 주위 고름주머니를 주 소견으로 하지 않아 헷갈리는 오답입니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 원문 그림 설명과 Perplexity(gpt 6.2 sol) 근거를 참고해 정리했습니다.",
+ "explanation_source": "hint-pplx",
  "images_hint": [
   "대장내시경 사진 1",
   "대장내시경 사진 2"
