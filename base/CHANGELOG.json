@@ -2,8 +2,39 @@
  "note": "기본 교재 업데이트 기록 — git 이력에서 자동 생성. 야간 병합 뒤 갱신된다.",
  "days": [
   {
+   "date": "2026-12-16",
+   "commits": [
+    "fix(nightly): 폐렴 노트 병합 거부된 번호 오탐 수정 + 04:00 KST 즉시 트리거"
+   ],
+   "divisions": [
+    {
+     "name": "정신과",
+     "added": 1,
+     "removed": 13
+    },
+    {
+     "name": "피부과",
+     "added": 1,
+     "removed": 3
+    },
+    {
+     "name": "호흡기",
+     "added": 2,
+     "removed": 1
+    }
+   ],
+   "notes": [
+    {
+     "title": "폐렴 치료 디테일",
+     "division": "호흡기",
+     "topics": "폐렴"
+    }
+   ]
+  },
+  {
    "date": "2026-12-15",
    "commits": [
+    "nightly: 계층 정리·기록 병합",
     "신경과: 어지럼증 말초성 감별을 BPPV·메니에르·VN 계층으로 재구성"
    ],
    "divisions": [
