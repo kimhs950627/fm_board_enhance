@@ -13,6 +13,7 @@ const ENDPOINT = process.env.CM_API_URL || "https://api.commandcode.ai/provider/
 const KEY = process.env.COMMANDCODE_API_KEY || "";
 const DEFAULT_MODEL = process.env.FM_MODEL || "deepseek/deepseek-v4.1-flash";
 const DEFAULT_EFFORT = process.env.FM_EFFORT || "low";
+const TIMEOUT_MS = Number(process.env.CM_API_TIMEOUT_MS) || 180000;
 
 function arg(name, fallback) {
   const index = process.argv.indexOf(`--${name}`);
@@ -46,6 +47,7 @@ export async function complete(prompt, { model = DEFAULT_MODEL, effort = DEFAULT
       temperature,
       reasoning_effort: effort,
     }),
+    signal: AbortSignal.timeout(TIMEOUT_MS),
   });
   const text = await response.text();
   if (!response.ok) throw new Error(`API ${response.status}: ${text.slice(0, 300)}`);
@@ -66,6 +68,7 @@ export async function complete(prompt, { model = DEFAULT_MODEL, effort = DEFAULT
         temperature,
         reasoning_effort: effort,
       }),
+      signal: AbortSignal.timeout(TIMEOUT_MS),
     });
     const again = JSON.parse(await retry.text());
     const second = again?.choices?.[0]?.message?.content;

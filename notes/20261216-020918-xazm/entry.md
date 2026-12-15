@@ -2,6 +2,7 @@
 id: 20261216-020918-xazm
 title: 어지럼증 보강
 created: 2026-12-16T02:09:18
+merged: true
 division: 신경과
 topics: 어지럼증
 ---

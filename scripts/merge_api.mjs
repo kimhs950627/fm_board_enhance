@@ -274,9 +274,6 @@ async function mergeOne(id) {
   ].join("\n");
 
   const stripFence = (value) => value.replace(/^```(?:markdown)?\n/, "").replace(/\n```$/, "").trim();
-  const answer = stripFence(await complete(prompt, { maxTokens: 24000 }));
-  if (!answer.trim()) return { ok: false, reason: "빈 응답" };
-  if (!new RegExp(`^#{${range.level}}\\s+`).test(answer)) return { ok: false, reason: "형식 위반" };
 
   // --- 안전장치: 문장은 다듬어질 수 있으므로 어절 단위로 남았는지 본다(70% 이상).
   const SUFFIX = /(에서|에게|으로|부터|까지|이라|이며|하고|한다|된다|되며|하는|되는|에는|에도|은|는|이|가|을|를|의|에|로|와|과|도|만|며|함|음|됨|임|다)$/;
@@ -291,26 +288,12 @@ async function mergeOne(id) {
       .split(/[^0-9A-Za-z가-힣]+/)
       .map(stem)
       .filter((word) => word.length >= 2);
-  const afterText = answer.replace(/[^0-9A-Za-z가-힣]/g, "").toLowerCase();
-  const survived = (raw) => {
-    const parts = [...new Set(words(raw))];
-    if (!parts.length) return true;
-    const hits = parts.filter((word) => afterText.includes(word)).length;
-    return hits / parts.length >= 0.7;
-  };
   const contentLines = (value) =>
     value
       .split("\n")
       .map((line) => line.trim())
       .filter((line) => line.length >= 8 && !line.startsWith("![") && !line.startsWith("#"));
-
-  const lost = [...contentLines(sectionText), ...contentLines(adopted)].filter((line) => !survived(line));
-  if (lost.length) return { ok: false, reason: `내용 사라짐: ${lost[0].slice(0, 60)}` };
-
   const images = (value) => new Set([...value.matchAll(/!\[[^\]]*\]\(([^)\s]+)/g)].map((match) => match[1]));
-  const lostImages = [...images(`${sectionText}\n${adopted}`)].filter((src) => !images(answer).has(src));
-  if (lostImages.length) return { ok: false, reason: `이미지 사라짐: ${lostImages[0]}` };
-
   // '4) 입원 치료 기준'·'- **5) 폐렴 치료:**' 같은 목록 번호는 내용이 아니라 서식이다.
   // 번호 자체가 바뀌거나 빠져도 수치 유실로 보지 않는다.
   const ordinalsIn = (value) => {
@@ -323,10 +306,51 @@ async function mergeOne(id) {
   };
   const sourceOrdinals = ordinalsIn(`${sectionText}\n${adopted}`);
   const nums = (value) => new Set(value.match(/\d+(?:[.,]\d+)?/g) || []);
-  const afterNums = nums(answer);
-  const lostNums = [...nums(`${sectionText}\n${adopted}`)]
-    .filter((value) => !afterNums.has(value) && !sourceOrdinals.has(value));
-  if (lostNums.length) return { ok: false, reason: `수치 사라짐: ${lostNums.slice(0, 4).join(",")}` };
+
+  const check = (candidate) => {
+    if (!candidate.trim()) return { ok: false, reason: "빈 응답" };
+    if (!new RegExp(`^#{${range.level}}\\s+`).test(candidate)) return { ok: false, reason: "형식 위반" };
+
+    const afterText = candidate.replace(/[^0-9A-Za-z가-힣]/g, "").toLowerCase();
+    const survived = (raw) => {
+      const parts = [...new Set(words(raw))];
+      if (!parts.length) return true;
+      const hits = parts.filter((word) => afterText.includes(word)).length;
+      return hits / parts.length >= 0.7;
+    };
+    const lost = [...contentLines(sectionText), ...contentLines(adopted)].filter((line) => !survived(line));
+    if (lost.length) return { ok: false, reason: `내용 사라짐: ${lost[0].slice(0, 60)}` };
+
+    const lostImages = [...images(`${sectionText}\n${adopted}`)].filter((src) => !images(candidate).has(src));
+    if (lostImages.length) return { ok: false, reason: `이미지 사라짐: ${lostImages[0]}` };
+
+    const afterNums = nums(candidate);
+    const lostNums = [...nums(`${sectionText}\n${adopted}`)]
+      .filter((value) => !afterNums.has(value) && !sourceOrdinals.has(value));
+    if (lostNums.length) return { ok: false, reason: `수치 사라짐: ${lostNums.slice(0, 4).join(",")}` };
+    return { ok: true };
+  };
+
+  // 모델이 한 번에 라벨·문장을 빠뜨리면 같은 요청을 최대 3번까지 다시 받는다.
+  let answer = "";
+  let checked = { ok: false, reason: "병합 실패" };
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    const feedback =
+      attempt === 0
+        ? ""
+        : `\n\n직전 시도는 거부됐다: ${checked.reason}. A 의 모든 라벨과 문장을 그대로 유지하고(라벨 이름도 바꾸지 마라), 거부된 줄·수치·이미지를 살려 다시 쓴다.`;
+    try {
+      const candidate = stripFence(await complete(prompt + feedback, { maxTokens: 24000 }));
+      checked = check(candidate);
+      if (checked.ok) {
+        answer = candidate;
+        break;
+      }
+    } catch (error) {
+      checked = { ok: false, reason: `API 오류: ${String(error.message).slice(0, 120)}` };
+    }
+  }
+  if (!checked.ok) return checked;
 
   const head = range.lines.slice(0, range.start).join("\n").replace(/\s+$/, "");
   const tail = range.lines.slice(range.end).join("\n").replace(/^\s+/, "");
