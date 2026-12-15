@@ -108,11 +108,11 @@ const STOP_LATIN = new Set([
   "for", "by", "on", "as", "per", "via", "if", "then", "not", "no", "all", "was", "it", "this", "that",
   "can", "may", "use", "used", "etc", "ie", "eg",
 ]);
-/** 줄 맨 앞의 '1.' '2)' 같은 목록 번호는 내용이 아니라 서식이다. */
+/** 줄 맨 앞의 '1.' '2)'·'- **4)**' 같은 목록 번호는 내용이 아니라 서식이다. */
 function listOrdinals(text) {
   const found = new Set();
   for (const line of text.split("\n")) {
-    const match = /^\s*(\d+)[.)]\s/.exec(line);
+    const match = /^\s*(?:[-*+]\s+)?(?:\*\*)?\s*(\d+)[.)]\s/.exec(line);
     if (match) found.add(match[1]);
   }
   return found;

@@ -122,9 +122,21 @@ async function main() {
 
   const hierarchyCount = (hierarchy.out.match(/✓/g) || []).length;
   const mergeCount = (merge.out.match(/✓/g) || []).length;
+  const leftover = fs.existsSync(path.join(ROOT, "notes"))
+    ? fs.readdirSync(path.join(ROOT, "notes")).filter((id) => {
+        const entry = path.join(ROOT, "notes", id, "entry.md");
+        const polished = path.join(ROOT, "notes", id, "polished.md");
+        if (!fs.existsSync(entry) || !fs.existsSync(polished)) return false;
+        const text = fs.readFileSync(entry, "utf8");
+        return !/^merged:\s*true$/m.test(text) && !/^locked:\s*true$/m.test(text);
+      })
+    : [];
+  if (leftover.length) log(`아직 병합되지 않은 기록 ${leftover.length}건: ${leftover.join(", ")}`);
   await notify(
     push.ok
-      ? `fm_board_enhance 04:00 완료 — 위계 ${hierarchyCount}건 · 병합 ${mergeCount}건 · 사이트·PDF 갱신`
+      ? `fm_board_enhance 04:00 완료 — 위계 ${hierarchyCount}건 · 병합 ${mergeCount}건` +
+          (leftover.length ? ` · 미병합 ${leftover.length}건(${leftover.join(", ")})` : "") +
+          " · 사이트·PDF 갱신"
       : "fm_board_enhance 04:00 — push 실패",
   );
   log("=== nightly 끝 ===");

@@ -4,6 +4,7 @@ title: 폐렴 치료 디테일
 created: 2026-12-13T14:00:13
 division: 호흡기
 topics: 폐렴
+merged: true
 ---
 
 \

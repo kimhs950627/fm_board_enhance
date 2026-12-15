@@ -311,9 +311,21 @@ async function mergeOne(id) {
   const lostImages = [...images(`${sectionText}\n${adopted}`)].filter((src) => !images(answer).has(src));
   if (lostImages.length) return { ok: false, reason: `이미지 사라짐: ${lostImages[0]}` };
 
+  // '4) 입원 치료 기준'·'- **5) 폐렴 치료:**' 같은 목록 번호는 내용이 아니라 서식이다.
+  // 번호 자체가 바뀌거나 빠져도 수치 유실로 보지 않는다.
+  const ordinalsIn = (value) => {
+    const found = new Set();
+    for (const line of value.split("\n")) {
+      const match = /^\s*(?:[-*+]\s+)?(?:\*\*)?\s*(\d+)[.)]\s/.exec(line);
+      if (match) found.add(match[1]);
+    }
+    return found;
+  };
+  const sourceOrdinals = ordinalsIn(`${sectionText}\n${adopted}`);
   const nums = (value) => new Set(value.match(/\d+(?:[.,]\d+)?/g) || []);
   const afterNums = nums(answer);
-  const lostNums = [...nums(`${sectionText}\n${adopted}`)].filter((value) => !afterNums.has(value));
+  const lostNums = [...nums(`${sectionText}\n${adopted}`)]
+    .filter((value) => !afterNums.has(value) && !sourceOrdinals.has(value));
   if (lostNums.length) return { ok: false, reason: `수치 사라짐: ${lostNums.slice(0, 4).join(",")}` };
 
   const head = range.lines.slice(0, range.start).join("\n").replace(/\s+$/, "");

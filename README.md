@@ -45,29 +45,31 @@ npm run watch # notes/ 변경 감시 → 자동 빌드
   브라우저 localStorage에 저장되고, 이후엔 묻지 않는다.
 - 저장 → Action이 자동 빌드 → 1~2분 뒤 Pages의 PDF가 갱신된다.
 
-### 매일 새벽 자동 정리
+### 매일 새벽 자동 정리 (04:00 KST)
 
-Windows 작업 스케줄러가 04:00에 `scripts/daily.mjs` 를 실행한다.
+GitHub Actions `nightly.yml` 이 다듬기(`polish_api.mjs`) → 기본 교재 병합(`merge_api.mjs`) →
+빌드 → 커밋·푸시를 한다. cron(`0 19 * * *` UTC)은 GitHub 부하에 따라 수 시간~하루 가까이
+지연될 수 있으므로, **로컬 Windows 작업 스케줄러가 매일 04:00 KST에
+`scripts/dispatch-nightly.sh` 로 `workflow_dispatch` 를 걸어** 제시간에 깨운다
+(cron 은 PC가 꺼져 있을 때의 백업).
 
-1. `git pull`
-2. `polished.md` 가 없는 노트만 추출
-3. `cmdc -p` (모델 `deepseek/deepseek-v4.1-flash`, effort `low`) 가 `TRIAGE.md` 규칙대로
-   `notes/<id>/polished.md` 작성 + `categories` 확정
-4. `polished.md` 누락/빌드 실패 시 커밋하지 않고 중단
-5. `git commit && push` → Action이 Pages 갱신
+```powershell
+# 작업 스케줄러 등록 (WSL Ubuntu 기준, 04:00 KST)
+$action = New-ScheduledTaskAction -Execute "wsl.exe" `
+  -Argument '-d Ubuntu -e /bin/bash -lc "/mnt/d/fm_board_enhance/scripts/dispatch-nightly.sh"'
+$trigger = New-ScheduledTaskTrigger -Daily -At 4:00AM
+$settings = New-ScheduledTaskSettingsSet -WakeToRun -StartWhenAvailable `
+  -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
+Register-ScheduledTask -TaskName "fm_board_enhance daily" -Action $action `
+  -Trigger $trigger -Settings $settings -Force
+```
+
+- 로그: `logs/dispatch-nightly.log` (로컬), Actions artifact `nightly-log`
+- 병합 실패 노트는 다음 날 재시도되고, Discord 알림에 `미병합 N건` 으로 표시된다.
 
 - **원본 `entry.md` 는 절대 수정하지 않는다.** 다듬은 결과만 `polished.md` 로 남으므로 diff로 검수 가능.
 - `entry.md` front matter에 `locked: true` 를 넣으면 자동 정리에서 제외된다.
-- 로그: `logs/daily-YYYY-MM-DD.log`
-
-```powershell
-# 스케줄 등록 (관리자 PowerShell 불필요)
-schtasks /Create /TN "fm_board_enhance daily" /SC DAILY /ST 04:00 ^
-  /TR "node D:\board_test_recon\fm_board_enhance\scripts\daily.mjs" /F
-
-schtasks /Run /TN "fm_board_enhance daily"   # 즉시 1회 실행
-schtasks /Query /TN "fm_board_enhance daily" /V /FO LIST
-```
+- 수동 즉시 실행: `gh workflow run nightly.yml --repo kimhs950627/fm_board_enhance --ref main`
 
 
 ### 토큰 (pat.txt)
