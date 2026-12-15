@@ -48,24 +48,13 @@ npm run watch # notes/ 변경 감시 → 자동 빌드
 ### 매일 새벽 자동 정리 (04:00 KST)
 
 GitHub Actions `nightly.yml` 이 다듬기(`polish_api.mjs`) → 기본 교재 병합(`merge_api.mjs`) →
-빌드 → 커밋·푸시를 한다. cron(`0 19 * * *` UTC)은 GitHub 부하에 따라 수 시간~하루 가까이
-지연될 수 있으므로, **로컬 Windows 작업 스케줄러가 매일 04:00 KST에
-`scripts/dispatch-nightly.sh` 로 `workflow_dispatch` 를 걸어** 제시간에 깨운다
-(cron 은 PC가 꺼져 있을 때의 백업).
+빌드 → 커밋·푸시를 한다. `0 19 * * *` UTC = 04:00 KST 에 예약되며, GitHub 부하에 따라
+실행이 수 시간 늦어질 수는 있지만 하루 안에 처리된다.
 
-```powershell
-# 작업 스케줄러 등록 (WSL Ubuntu 기준, 04:00 KST)
-$action = New-ScheduledTaskAction -Execute "wsl.exe" `
-  -Argument '-d Ubuntu -e /bin/bash -lc "/mnt/d/fm_board_enhance/scripts/dispatch-nightly.sh"'
-$trigger = New-ScheduledTaskTrigger -Daily -At 4:00AM
-$settings = New-ScheduledTaskSettingsSet -WakeToRun -StartWhenAvailable `
-  -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
-Register-ScheduledTask -TaskName "fm_board_enhance daily" -Action $action `
-  -Trigger $trigger -Settings $settings -Force
-```
-
-- 로그: `logs/dispatch-nightly.log` (로컬), Actions artifact `nightly-log`
-- 병합 실패 노트는 다음 날 재시도되고, Discord 알림에 `미병합 N건` 으로 표시된다.
+- 로그: Actions artifact `nightly-log`
+- 병합 실패 노트는 자동 재시도(최대 3회) 후에도 실패하면 다음 날 다시 시도되고,
+  Discord 알림에 `미병합 N건` 으로 표시된다.
+- 수동 즉시 실행: `gh workflow run nightly.yml --repo kimhs950627/fm_board_enhance --ref main`
 
 - **원본 `entry.md` 는 절대 수정하지 않는다.** 다듬은 결과만 `polished.md` 로 남으므로 diff로 검수 가능.
 - `entry.md` front matter에 `locked: true` 를 넣으면 자동 정리에서 제외된다.
