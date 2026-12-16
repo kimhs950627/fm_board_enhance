@@ -2,6 +2,7 @@
 id: 20261216-024626-crfm
 title: 두통 보강
 created: 2026-12-16T02:46:26
+merged: true
 division: 신경과
 topics: 두통
 ---
