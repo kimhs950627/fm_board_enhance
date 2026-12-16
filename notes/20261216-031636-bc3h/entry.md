@@ -2,6 +2,7 @@
 id: 20261216-031636-bc3h
 title: 편두통 보강
 created: 2026-12-16T03:16:36
+merged: true
 division: 신경과
 topics: 두통
 ---

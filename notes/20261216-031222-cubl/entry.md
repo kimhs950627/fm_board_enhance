@@ -2,6 +2,7 @@
 id: 20261216-031222-cubl
 title: Stroke
 created: 2026-12-16T03:12:22
+merged: true
 division: 신경과
 topics: 뇌졸중
 ---

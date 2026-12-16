@@ -4,18 +4,19 @@
   {
    "date": "2026-12-16",
    "commits": [
+    "fix(nightly): 병합 실패 시 모델 재시도 + API 타임아웃 추가",
     "fix(nightly): 폐렴 노트 병합 거부된 번호 오탐 수정 + 04:00 KST 즉시 트리거"
    ],
    "divisions": [
     {
-     "name": "정신과",
-     "added": 1,
-     "removed": 13
+     "name": "신경과",
+     "added": 50,
+     "removed": 42
     },
     {
-     "name": "피부과",
-     "added": 1,
-     "removed": 3
+     "name": "정형외과",
+     "added": 28,
+     "removed": 2
     },
     {
      "name": "호흡기",
@@ -24,6 +25,41 @@
     }
    ],
    "notes": [
+    {
+     "title": "어지럼증 보강",
+     "division": "신경과",
+     "topics": "어지럼증"
+    },
+    {
+     "title": "Stroke",
+     "division": "신경과",
+     "topics": "뇌졸중"
+    },
+    {
+     "title": "편두통 보강",
+     "division": "신경과",
+     "topics": "두통"
+    },
+    {
+     "title": "이상운동질환, 파킨슨 보강",
+     "division": "신경과",
+     "topics": "이상운동질환"
+    },
+    {
+     "title": "Bacterial meningitis 보강",
+     "division": "신경과",
+     "topics": "감염질환"
+    },
+    {
+     "title": "Bell's palsy",
+     "division": "신경과",
+     "topics": "말초신경 / 신경이음부 / 근육 질환"
+    },
+    {
+     "title": "MSK sono intro",
+     "division": "정형외과",
+     "topics": "근골격계 초음파"
+    },
     {
      "title": "폐렴 치료 디테일",
      "division": "호흡기",
@@ -42,6 +78,16 @@
      "name": "신경과",
      "added": 26,
      "removed": 4
+    },
+    {
+     "name": "정신과",
+     "added": 1,
+     "removed": 13
+    },
+    {
+     "name": "피부과",
+     "added": 1,
+     "removed": 3
     }
    ],
    "notes": [

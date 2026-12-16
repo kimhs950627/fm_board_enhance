@@ -2,6 +2,7 @@
 id: 20261216-035146-dtuj
 title: Bell's palsy
 created: 2026-12-16T03:51:46
+merged: true
 division: 신경과
 topics: 말초신경 / 신경이음부 / 근육 질환
 ---
