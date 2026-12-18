@@ -2,18 +2,24 @@
  "note": "기본 교재 업데이트 기록 — git 이력에서 자동 생성. 야간 병합 뒤 갱신된다.",
  "days": [
   {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "commits": [
     "새벽 병합"
    ],
    "divisions": [
     {
-     "name": "소아과",
-     "added": 1,
-     "removed": 1
+     "name": "정형외과",
+     "added": 35,
+     "removed": 8
     }
    ],
-   "notes": []
+   "notes": [
+    {
+     "title": "MSK sono intro, 총론 (2)",
+     "division": "정형외과",
+     "topics": "근골격계 초음파"
+    }
+   ]
   },
   {
    "date": "2026-12-17",
@@ -25,6 +31,11 @@
      "name": "정형외과",
      "added": 8,
      "removed": 7
+    },
+    {
+     "name": "소아과",
+     "added": 1,
+     "removed": 1
     }
    ],
    "notes": []
