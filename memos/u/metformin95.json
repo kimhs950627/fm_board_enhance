@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:11:09.380Z",
+ "updated": "2026-12-19T15:11:55.768Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -336,6 +336,10 @@
   "2020-training-31": {
    "text": "\n\n\n정답: ① 하지 거상입니다.\n\n석고붕대 제거 후 나타나는 발·발목 부종과 저림은 장기간 고정으로 인한 정맥·림프 순환 저하와 근육펌프 약화가 원인인 경우가 많습니다. 이때 일차 치료는 하지 거상, 압박, 점진적 관절운동입니다. 4주 이상 고정했으므로 2주 이상 지속되는 지속성 부종이 생길 수 있고, 이 경우에도 치료는 거상, 압박, 능동·수동 운동입니다.[1][2]\n\n각 보기를 검토하면 다음과 같습니다.\n\n- ② 유산소운동: 부종 조절에 적합한 조치가 아닙니다. 능동적 발목 운동과 점진적 근력운동은 도움이 되지만, 이는 거상과 함께 시행하는 재활 운동입니다.\n\n- ③ 근전도검사, ④ 신경전도검사: 신경 손상을 시사하는 소견이 없습니다. 운동 약화, 지속적인 감각 소실, 심한 통증이 있을 때 고려합니다.\n\n- ⑤ NSAID: 통증이 있을 때 보조로 쓸 수 있습니다. 부종과 저림의 원인에 대한 치료는 아닙니다.\n\n다음 경우에는 다른 질환을 감별해야 합니다.\n\n- 한쪽 종아리 통증, 열감, 부종이 있는 경우: 심부정맥혈전증 초음파를 시행합니다.\n\n- 극심한 통증, 피부색 변화, 냉감, 수동 신전 시 통증이 있는 경우: 구획증후군과 복합부위통증증후군(CRPS)을 감별합니다.\n\n\n석고붕대 제거 후 부종이 지속될 때 복합부위통증증후군과 심부정맥혈전증을 어떻게 감별할지 알아보시겠습니까?\n\nReferences\n\nEfficacy and Safety of the Phytochemical Product Linfadren in the Management of Patients With Persistent Ankle Edema Following Trauma or Surgery: A Randomized Controlled Trial. Cacchio A, Calvisi V, Di Carlo G, Petralia G, Angelozzi M. Foot & Ankle International. 2023;44(10):972-982. doi:10.1177/10711007231189679.\n\nThe effects of gravity and compression on interstitial fluid transport in the lower limb. Baish JW, Padera TP, Munn LL. Scientific Reports. 2022;12(1):4890. doi:10.1038/s41598-022-09028-9.\n\n",
    "updated": "2026-12-19T14:58:36.769Z"
+  },
+  "2023-training-109": {
+   "text": "Zbular fx가 아니라 fibular fx.",
+   "updated": "2026-12-19T15:11:51.415Z"
   }
  },
  "cases": {
@@ -849,7 +853,7 @@
   },
   "2023-training-109": {
    "st": "on",
-   "t": "2026-12-19T15:11:06.691Z"
+   "t": "2026-12-19T15:11:53.529Z"
   }
  },
  "progress": {}
