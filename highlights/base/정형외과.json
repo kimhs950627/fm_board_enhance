@@ -1,6 +1,6 @@
 {
  "page": "base/정형외과",
- "updated": "2026-12-19T14:41:28.759Z",
+ "updated": "2026-12-19T14:41:39.725Z",
  "items": [
   {
    "id": "hmxmsroej-ytw9",
@@ -60,6 +60,16 @@
    "c": "#f7e07a",
    "q": "Colles 골절(Colles Fracture)의 비수술적 치료는 폐쇄 정복(Closed Reduction) 후 석고 고정(Cast)",
    "ts": 1797691287070,
+   "d": 0
+  },
+  {
+   "id": "hmxuizf2e-0uiz",
+   "s": 6738,
+   "e": 6761,
+   "t": "hl",
+   "c": "#f7e07a",
+   "q": "수술적 치료는 골절 전위가 심하거나 불안정",
+   "ts": 1797691298054,
    "d": 0
   }
  ]
