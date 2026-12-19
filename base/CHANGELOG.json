@@ -4,7 +4,23 @@
   {
    "date": "2026-12-19",
    "commits": [
-    "새벽 병합"
+    "fix(base): 표 뒤 빈 줄 추가 — pandoc 파이프 표 파싱 보정",
+    "fix(base): 문서 끝 중복 초음파 내용을 앞 총론으로 이동·삭제",
+    "fix(base): 척추측만증 Cobb 각도 표를 최상위 표로 분리"
+   ],
+   "divisions": [
+    {
+     "name": "정형외과",
+     "added": 38,
+     "removed": 34
+    }
+   ],
+   "notes": []
+  },
+  {
+   "date": "2026-12-18",
+   "commits": [
+    "nightly: 계층 정리·기록 병합"
    ],
    "divisions": [
     {
