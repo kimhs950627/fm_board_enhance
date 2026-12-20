@@ -2,6 +2,7 @@
 id: 20261221-020856-e6q9
 title: 호흡기 총론 보강
 created: 2026-12-21T02:08:56
+merged: true
 division: 호흡기
 topics: 총론
 ---
