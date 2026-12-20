@@ -18,7 +18,7 @@ Asthma/COPD, 상기도기침증후군(PND, postinfectious cough, Sinusitis...), 
 
 ![](img-1.png)
 
-특히 유도객담검사상 호산구분율이 증가 (>5%) 시 eosinophilic pneumonia 강력 시사
+특히 유도객담검사상 호산구분율이 증가 (>5%) 시 eosinophilic pneumonia 강력 시사 -> steroid inhaler!
 
 - 급격한 온도 변화에 심해지는 비폐색 -> vasomotor rhinitis
 
