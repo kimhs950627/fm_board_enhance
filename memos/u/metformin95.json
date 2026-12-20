@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:45:45.415Z",
+ "updated": "2026-12-20T12:45:48.061Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -364,6 +364,10 @@
   "2020-exam-26": {
    "text": "클라미디아 트라코마티스는 비임균성 요도염! doxy, azi!!\n트리코모나스는 str cervix!! metronidazole!",
    "updated": "2026-12-20T02:56:12.773Z"
+  },
+  "2022-training-74": {
+   "text": "\n\n\n정답은 5번, nitrofurantoin 경구 투여입니다. 무증상 임산부에서 소변 세균이 10^5 CFU/mL 이상(여기서는 5×10^5)이면 무증상 세균뇨(ASB)입니다. 이 경우 치료를 권고합니다.[1][2]\n\n근거\n\n- ACOG는 임신 초기 산전진찰 때 소변 배양검사를 1회 시행하라고 권고합니다. 집락수가 100,000 CFU/mL 이상이면 감수성에 맞춘 항생제를 5–7일간 투여하도록 권고합니다.[1]\n\n- IDSA도 임산부의 ASB는 선별하고 치료하라고 강하게 권고합니다(strong recommendation). 치료 기간은 4–7일을 제안합니다.[2]\n\n- 치료하면 신우신염 위험이 줄어듭니다. 조산과 저체중 출생 위험도 줄어들 수 있습니다.[2]\n\n- 임신 중 안전성 때문에 nitrofurantoin과 β-lactam(ampicillin, cephalexin)이 선호됩니다. 배양 결과가 나오기 전에 경험적으로 시작한다면 E. coli의 내성률이 높으므로 amoxicillin과 ampicillin은 피합니다.[2][3][1]\n\n- nitrofurantoin 사용 시 감수성 결과에 따라 약제를 조정합니다. 임신 초기(1삼분기)에는 대체 약제를 우선 고려하는 의견도 있으므로, 가능하면 감수성에 맞춰 선택합니다. G6PD 결핍이 있으면 용혈 위험 때문에 피합니다.[1]\n\n다른 보기가 맞지 않는 이유\n\n- 경과관찰(1번): 임산부의 ASB는 치료하지 않고 지켜보지 않습니다.\n\n- 골반 초음파(2번): 증상이 없으므로 적응증이 없습니다.\n\n- 소변 배양검사 재검(3번): 5×10^5 CFU/mL는 오염으로 보기 어려운 수치입니다. 재검으로 치료가 늦어질 이유가 없습니다.\n\n- Ceftriaxone 정맥 주사(4번): 급성 신우신염에서 입원 후 쓰는 비경구 치료입니다. 무증상 세균뇨에는 경구 치료로 충분합니다.[1]\n\n치료 후에는 배양검사로 치료 효과를 확인하는 경우가 많습니다. 다만 치료 후 재검을 권고할 근거는 부족합니다.[1]\n\n\nWould you like to explore how to manage recurrent bacteriuria after ASB treatment in pregnancy, including suppressive therapy?\n\nReferences\n\nUrinary Tract Infections in Pregnant Individuals. Committee on Clinical Consensus—Obstetrics. Obstetrics and Gynecology. 2023;142(2):435-445. doi:10.1097/AOG.0000000000005269.\n\nClinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by the Infectious Diseases Society of America. Nicolle LE, Gupta K, Bradley SF, et al. Clinical Infectious Diseases : An Official Publication of the Infectious Diseases Society of America. 2019;68(10):e83-e110. doi:10.1093/cid/ciy1121.\n\nConsiderations for Treating Nonobstetric Diseases in Pregnant Patients in the Emergency Department Setting. Eiland LS, Harris JB, Holmes AP. The Annals of Pharmacotherapy. 2023;57(12):1415-1424. doi:10.1177/10600280231167775.\n\n",
+   "updated": "2026-12-20T12:45:45.987Z"
   }
  },
  "cases": {
