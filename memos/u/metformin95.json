@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:06:37.321Z",
+ "updated": "2026-12-21T05:06:45.935Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -422,8 +422,8 @@
    "updated": "2026-12-21T05:00:02.535Z"
   },
   "2025-training-1-hbf7786d4": {
-   "text": "**결론: 1차 검사는 LDLR·APOB·PCSK9 3유전자를 포함하는 표적 NGS 패널(+LDLR 복제수 변이 분석)임.**\n\n- 핵심 3유전자: **LDLR, APOB(리간드 결합 부위 엑손), PCSK9**. LDLR 변이가 확인된 FH의 대부분(>90%)을 차지함.\n- LDLR 대결손/중복은 서열분석으로 놓치므로 **CNV 분석 필수** — NGS 파이프라인 내 CNV calling 또는 별도 MLPA로 보완(MLPA 단독 검사는 안 됨).\n- 확장 패널: **LDLRAP1**(상염색체 열성 FH) + 표현형 유사질환 유전자(**LIPA**, ABCG5/ABCG8, APOE). 비전형 표현형이거나 핵심 패널 음성일 때 추가.\n- **WES/WGS는 1차 아님.** 강한 표현형에 패널 음성이면 임상 판단으로 고려 가능. 24변종 정도의 제한 변이 선별은 부적절(27% vs 8.4% 검출).\n- **가이드라인 근거**\n  - ACC/AHA 2026: 가능/추정/확정 FH 성인에서 병인성 변이 패널 검사 Class 1(B-NR); LDL-C ≥190 mg/dL(이차원인 배제) Class 2a.\n  - JACC 2018 expert panel: LDLR·APOB·PCSK9 최소, 검사 전후 상담.\n  - IAS 2023: 강한 임상 의심 Class 1(B); 음성 결과가 FH를 배제하지 않음.\n  - NICE CG71: Simon Broome possible/definite 또는 DLCN >5에서 DNA 검사, 변이 확인 시 가족 캐스케이드 검사.\n- **한국**: 건강보험 급여기준에 유전자검사(**LDLR, LDLRAP1, APOB, PCSK9 등**)로 확진된 FH 및 PCSK9 억제제 급여 인정 기준이 명시돼 있음(HIRA 고시, 2024-03-01).\n- **음성 결과**: 다유전자성·높은 Lp(a)·미발견 유전자·불확실 변이 가능 — 표현형으로 치료. 변이 발견 시 친척은 해당 변이만 표적 검사.\n- 변이 분류는 ACMG/AMP 또는 ClinGen FH VCEP 기준.",
-   "updated": "2026-12-21T05:06:35.085Z"
+   "text": " 1차 검사는 LDLR·APOB·PCSK9 3유전자를 포함하는 표적 NGS 패널(+LDLR 복제수 변이 분석)임.**\n\n- 핵심 3유전자: **LDLR, APOB(리간드 결합 부위 엑손), PCSK9**. LDLR 변이가 확인된 FH의 대부분(>90%)을 차지함.\n- LDLR 대결손/중복은 서열분석으로 놓치므로 **CNV 분석 필수** — NGS 파이프라인 내 CNV calling 또는 별도 MLPA로 보완(MLPA 단독 검사는 안 됨).\n- 확장 패널: **LDLRAP1**(상염색체 열성 FH) + 표현형 유사질환 유전자(**LIPA**, ABCG5/ABCG8, APOE). 비전형 표현형이거나 핵심 패널 음성일 때 추가.\n- **WES/WGS는 1차 아님.** 강한 표현형에 패널 음성이면 임상 판단으로 고려 가능. 24변종 정도의 제한 변이 선별은 부적절(27% vs 8.4% 검출).\n- **가이드라인 근거**\n  - ACC/AHA 2026: 가능/추정/확정 FH 성인에서 병인성 변이 패널 검사 Class 1(B-NR); LDL-C ≥190 mg/dL(이차원인 배제) Class 2a.\n  - JACC 2018 expert panel: LDLR·APOB·PCSK9 최소, 검사 전후 상담.\n  - IAS 2023: 강한 임상 의심 Class 1(B); 음성 결과가 FH를 배제하지 않음.\n  - NICE CG71: Simon Broome possible/definite 또는 DLCN >5에서 DNA 검사, 변이 확인 시 가족 캐스케이드 검사.\n- **한국**: 건강보험 급여기준에 유전자검사(**LDLR, LDLRAP1, APOB, PCSK9 등**)로 확진된 FH 및 PCSK9 억제제 급여 인정 기준이 명시돼 있음(HIRA 고시, 2024-03-01).\n- **음성 결과**: 다유전자성·높은 Lp(a)·미발견 유전자·불확실 변이 가능 — 표현형으로 치료. 변이 발견 시 친척은 해당 변이만 표적 검사.\n- 변이 분류는 ACMG/AMP 또는 ClinGen FH VCEP 기준.",
+   "updated": "2026-12-21T05:06:43.743Z"
   }
  },
  "cases": {
