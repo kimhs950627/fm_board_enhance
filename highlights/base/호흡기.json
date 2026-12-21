@@ -1,6 +1,6 @@
 {
  "page": "base/호흡기",
- "updated": "2026-12-21T12:03:39.093Z",
+ "updated": "2026-12-21T12:03:55.209Z",
  "items": [
   {
    "id": "hmxndqvuc-bcsg",
@@ -140,6 +140,16 @@
    "c": "#f7e07a",
    "q": "천식 치료 효과 판정은 FEV₁ ≥ 80% ",
    "ts": 1797854617156,
+   "d": 0
+  },
+  {
+   "id": "hmxx889g6-lsud",
+   "s": 4686,
+   "e": 4796,
+   "t": "hl",
+   "c": "#f7e07a",
+   "q": "Asthma/COPD, 상기도기침증후군(PND, postinfectious cough, Sinusitis…), Eosinophilic pneum",
+   "ts": 1797854633430,
    "d": 0
   }
  ]
