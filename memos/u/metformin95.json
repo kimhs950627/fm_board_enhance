@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:06:27.859Z",
+ "updated": "2026-12-21T03:09:04.630Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -392,6 +392,10 @@
   "2025-exam-96": {
    "text": "SERM 복용 중인 경우 (골다공증 등) Tibolone 쓰지 못함 - SNRI(Venlafaxine), SSRI 등",
    "updated": "2026-12-20T15:33:58.619Z"
+  },
+  "2020-exam-47": {
+   "text": "\n\nPractice Guideline\n\n\nThe American College of Physicians (KDIGO 2020 synopsis) recommends 생활습관 교정과 함께 metformin + SGLT2 억제제를 1차 치료로 쓰도록 합니다. 대상은 eGFR 30 mL/min/1.73 m² 이상인 당뇨병성 CKD 환자입니다.[1]\n\n- SGLT2 억제제는 혈당 강하 효과가 eGFR이 낮을수록 감소합니다. 그래도 심혈관·신장 이득은 eGFR 30–44에서도 확인되었고, HbA1c 감소 폭에 비해 이득이 컸습니다.[1]\n\n- Metformin은 eGFR 45 미만이면 감량하고, 30 미만이면 중단합니다.[1]\n\n- 추가 약제가 필요하면 GLP-1 RA를 우선합니다. 그 외 DPP-4 억제제, 인슐린, sulfonylurea, TZD, alpha-glucosidase 억제제는 환자 선호, 동반질환, eGFR, 비용을 보고 선택합니다.[1]\n\n\n정답은 2) dapagliflozin입니다. 이 환자는 Cr 2.1, 60세 남성이라 CKD-EPI 2021 기준 eGFR이 약 35 mL/min/1.73 m²로 추정됩니다(계산값).\n\n보기별 판단\n\n- 2) Dapagliflozin: ADA는 eGFR 20 이상인 제2형 당뇨병 환자에게 SGLT2i를 권고합니다. 혈당과 무관하게 CKD 진행과 심부전 위험을 줄이기 때문입니다. eGFR 45 미만에서는 혈당 강하 효과가 약해집니다. 공복혈당 180 수준이면 단독으로 충분할 수 있습니다.[2][3]\n\n- 5) Metformin: eGFR 45 미만에서는 새로 시작하지 않습니다. 이 환자는 eGFR이 약 35라 신규 처방은 적절하지 않습니다.[3][2]\n\n- 4) Linagliptin: 신기능에 따른 용량 조절이 필요 없고 저혈당 위험이 낮아 안전한 대안입니다. 다만 신장 보호 효과는 없습니다. 혈당 조절이 부족하면 추가하거나, SGLT2i를 쓸 수 없을 때 선택합니다.\n\n- 3) Glimepiride: CKD에서 저혈당 위험이 높아 우선 선택하지 않습니다.[3]\n\n- 1) Acarbose: 신기능 저하 시 사용이 제한되고 혈당 강하 효과도 약합니다.\n\n참고\n\n- 시험에서 신기능 보호 대신 안전한 혈당 강하 약제를 묻는다면 linagliptin이 답이 될 수 있습니다. 보기 구성상 가이드라인에 맞는 선택은 dapagliflozin입니다.\n\n- AST/ALT 35/48은 경미한 상승이라 약제 선택을 바꾸지 않습니다.\n\n- BMI는 약 27.9 kg/m²입니다. SGLT2i는 체중 감소에도 도움이 됩니다.\n\n- 시작 전 요중 알부민(UACR)을 확인하고, 탈수와 생식기 감염을 주의합니다.\n\n- 혈당 목표에 도달하지 못하면 GLP-1 RA를 추가합니다.[4]\n\n\neGFR 35에서 dapagliflozin만으로 혈당 조절이 부족할 때 linagliptin과 GLP-1 RA 중 무엇을 추가할지 살펴볼까요?\n\nReferences\n\nDiabetes Management in Chronic Kidney Disease: Synopsis of the 2020 KDIGO Clinical Practice Guideline. Navaneethan SD, Zoungas S, Caramori ML, et al. Annals of Internal Medicine. 2021;174(3):385-394. doi:10.7326/M20-5938.\n\n11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes—2027. American Diabetes Association Professional Practice Committee for Diabetes*. Diabetes Care. 2027;50(Supplement_1):S279-S295. doi:10.2337/dc27-S011.\n\n9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2027. American Diabetes Association Professional Practice Committee for Diabetes*. Diabetes Care. 2027;50(Supplement_1):S209-S246. doi:10.2337/dc27-S009.\n\nKDIGO 2022 Clinical Practice Guideline for Diabetes Management in Chronic Kidney Disease. Kidney Disease: Improving Global Outcomes (KDIGO) Diabetes Work Group. Kidney International. 2022;102(5S):S1-S127. doi:10.1016/j.kint.2022.06.008.\n\n",
+   "updated": "2026-12-21T03:09:01.632Z"
   }
  },
  "cases": {
@@ -1040,8 +1044,8 @@
    "t": "2026-12-20T15:32:46.041Z"
   },
   "2020-exam-47": {
-   "st": "on",
-   "t": "2026-12-21T03:06:25.552Z"
+   "st": "off",
+   "t": "2026-12-21T03:09:04.485Z"
   }
  },
  "progress": {
