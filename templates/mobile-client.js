@@ -571,7 +571,14 @@
     // 단원별 묶음
     const byDiv = {};
     all.forEach(it => { (byDiv[it.div] = byDiv[it.div] || []).push(it); });
-    const divs = Object.keys(byDiv).sort((a, b) => a.localeCompare(b, "ko"));
+    const order = window.FM_DIV_ORDER || [];
+    const rank = {};
+    order.forEach((d, i) => { rank[d] = i; });
+    const divs = Object.keys(byDiv).sort((a, b) => {
+      const ra = a in rank ? rank[a] : order.length;
+      const rb = b in rank ? rank[b] : order.length;
+      return ra !== rb ? ra - rb : a.localeCompare(b, "ko");
+    });
 
     let list;
     if (reviewMode === "all") list = all;
@@ -609,7 +616,7 @@
     } else {
       // 단원별: 대단원마다 접기
       host.innerHTML = head + divs.map(d =>
-        '<details class="rvdiv" open><summary>' + esc(d) + ' <span class="tl-count">' + byDiv[d].length + '문항</span></summary>' +
+        '<details class="rvdiv"><summary>' + esc(d) + ' <span class="tl-count">' + byDiv[d].length + '문항</span></summary>' +
         byDiv[d].map(itemHtml).join("") + '</details>').join("");
     }
     restore();
