@@ -4,18 +4,20 @@
   {
    "date": "2026-12-22",
    "commits": [
+    "nightly: 미병합 보강 노트 3건 병합 (천식·환경성 폐질환·폐렴)",
+    "nightly: 계층 정리·기록 병합",
     "fix(base): docx 야마(￥) 표시 누락 복원"
    ],
    "divisions": [
     {
+     "name": "호흡기",
+     "added": 42,
+     "removed": 23
+    },
+    {
      "name": "정신과",
      "added": 22,
      "removed": 7
-    },
-    {
-     "name": "호흡기",
-     "added": 10,
-     "removed": 2
     },
     {
      "name": "정형외과",
@@ -30,9 +32,19 @@
    ],
    "notes": [
     {
+     "title": "천식 보강",
+     "division": "호흡기",
+     "topics": "천식"
+    },
+    {
      "title": "환경성 폐질환 보강",
      "division": "호흡기",
      "topics": "환경성(직업성) 폐질환"
+    },
+    {
+     "title": "폐렴 보강",
+     "division": "호흡기",
+     "topics": "폐렴"
     }
    ]
   },

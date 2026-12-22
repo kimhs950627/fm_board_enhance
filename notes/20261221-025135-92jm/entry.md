@@ -2,6 +2,7 @@
 id: 20261221-025135-92jm
 title: 천식 보강
 created: 2026-12-21T02:51:35
+merged: true
 division: 호흡기
 topics: 천식
 ---

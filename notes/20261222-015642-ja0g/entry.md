@@ -2,6 +2,7 @@
 id: 20261222-015642-ja0g
 title: 폐렴 보강
 created: 2026-12-22T01:56:42
+merged: true
 division: 호흡기
 topics: 폐렴
 ---
