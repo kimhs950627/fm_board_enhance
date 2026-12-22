@@ -2,6 +2,7 @@
 id: 20261222-010733-eilx
 title: 환경성 폐질환 보강
 created: 2026-12-22T01:07:33
+merged: true
 division: 호흡기
 topics: 환경성(직업성) 폐질환
 ---
