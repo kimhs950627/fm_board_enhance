@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:21:52.426Z",
+ "updated": "2026-12-22T15:24:01.935Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -26,8 +26,8 @@
    "updated": "2026-12-08T02:11:33.531Z"
   },
   "2023-exam-17": {
-   "text": "쿰스 양성이면서 구상적혈구가 보일 때:\n일차적으로 AIHA를 우선 생각합니다. HS의 가족력, 비장종대, MCHC 상승 등이 뚜렷하더라도 공존 AIHA 가능성은 따져봐야 합니다.",
-   "updated": "2026-12-08T02:16:07.415Z"
+   "text": "쿰스 양성이면서 구상적혈구가 보일 때:\n일차적으로 AIHA를 우선 생각합니다. HS의 가족력, 비장종대, MCHC 상승 등이 뚜렷하더라도 공존 AIHA 가능성은 따져봐야 합니다.\n\n**답: 3) autoimmune hemolytic anemia (AIHA)**\n\nOE(OpenEvidence) 근거 기준 판단.\n\n**핵심 감별점**\n- **direct Coombs(DAT) 양성** — HS는 DAT 음성이 진단 조건이고, DAT 양성이면 AIHA가 우선. AIHA에서도 spherocyte와 osmotic fragility 증가는 나타나므로 OFT 양성만으로 HS를 가르지 못함.\n- **가족력 없음** — HS는 약 75%에서 가족력(상염색체 우성)이 있고 거의 항상 비종이 동반. 여기엔 둘 다 없음.\n- **검사 소견** — Hb 7점대 빈혈 + 비포합형 빌리루빈 상승(T.bil 7.0 / D.bil 0.8 → 간접 6.2) + spherocyte = 용혈. AST/ALT 200대는 용혈만으로 설명 어려워 이차 원인(자가면역간염, SLE, 약물, 바이러스간염) 평가 필요.\n- **LDH 100** — 정상 범위(보통 140–280 U/L)면 활성 용혈과 안 맞음. 단위·검사 재확인 필요하나 다른 지표가 맞으면 용혈 배제 못 함.\n\n**오답 정리**\n- 1 G6PD: bite/blister cell, DAT 음성, 산화 스트레스 유발.\n- 2 HS: DAT 음성·가족력·비종이 전형.\n- 4 PNH: DAT 음성, 혈관내 용혈(LDH 매우 높음), 혈색소뇨·혈전.\n- 5 Sickle: sickle cell, spherocyte/OFT 양성 안 맞음.\n\n**추가 확인**: reticulocyte, haptoglobin, DAT monospecific(IgG/C3d)로 warm/cold 분류, 이차 원인 검색(림프증식성 질환, SLE, 감염, 약물), 비종 확인. 유증상 빈혈이면 글루코코르티코이드 1차.\n\n출처: Berentsen & Barcellini, NEJM 2021; Bolton-Maggs et al., Br J Haematol 2012 (HS guideline); Bain, Blood Cells 2021.\n\n※ 결정지원 목적이며 면허 임상의의 최종 판단을 대체하지 않음.",
+   "updated": "2026-12-22T15:24:01.203Z"
   },
   "2023-exam-19": {
    "text": "Ceftriaxone(임균)과 doxycycline(클라미디아 등) 병용",
