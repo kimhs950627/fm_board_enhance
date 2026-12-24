@@ -4,6 +4,7 @@
   {
    "date": "2026-12-23",
    "commits": [
+    "nightly: 계층 정리·기록 병합",
     "feat(base): 피부과 개념설명 보강"
    ],
    "divisions": [
