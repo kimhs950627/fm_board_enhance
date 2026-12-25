@@ -19,7 +19,7 @@ const ROOT = path.resolve(import.meta.dirname, "..");
 const BASE = path.join(ROOT, "base");
 const STATE = path.join(ROOT, "reports", "hierarchy-done.json");
 const MODEL = process.env.FM_MODEL || "deepseek/deepseek-v4.1-flash";
-const EFFORT = process.env.FM_EFFORT || "low";
+const EFFORT = process.env.FM_EFFORT || "high";
 const TIMEOUT = 20 * 60 * 1000;
 
 const argv = process.argv.slice(2);

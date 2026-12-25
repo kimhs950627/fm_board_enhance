@@ -3,7 +3,7 @@
  * llm.mjs — Command Code Provider API 로 텍스트를 받아 온다. (cmdc CLI 불필요)
  *
  *   echo "질문" | node scripts/llm.mjs
- *   node scripts/llm.mjs --prompt "질문" [--model deepseek/deepseek-v4.1-flash] [--effort low]
+ *   node scripts/llm.mjs --prompt "질문" [--model deepseek/deepseek-v4.1-flash] [--effort high]
  *
  * 키: COMMANDCODE_API_KEY (Studio > API keys). 없으면 조용히 실패한다.
  * 엔드포인트: https://api.commandcode.ai/provider/v1/chat/completions (OpenAI 호환)
@@ -12,7 +12,7 @@
 const ENDPOINT = process.env.CM_API_URL || "https://api.commandcode.ai/provider/v1/chat/completions";
 const KEY = process.env.COMMANDCODE_API_KEY || "";
 const DEFAULT_MODEL = process.env.FM_MODEL || "deepseek/deepseek-v4.1-flash";
-const DEFAULT_EFFORT = process.env.FM_EFFORT || "low";
+const DEFAULT_EFFORT = process.env.FM_EFFORT || "high";
 const TIMEOUT_MS = Number(process.env.CM_API_TIMEOUT_MS) || 180000;
 
 function arg(name, fallback) {

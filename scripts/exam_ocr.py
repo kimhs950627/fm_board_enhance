@@ -7,7 +7,7 @@
 
 - 재개 가능: 이미 있는 ocr/<slug>/p####.md 는 건너뛴다.
 - 실패 3회 → ocr/<slug>/FAILED.json 에 남기고 계속.
-- 모델: deepseek/deepseek-v4.1-flash · reasoning_effort=low (AGENTS.md §모델 단일 핀)
+- 모델: deepseek/deepseek-v4.1-flash · reasoning_effort=high (AGENTS.md §모델 단일 핀)
 - Cloudflare 1010 차단 때문에 User-Agent 헤더가 필수다.
 """
 import argparse

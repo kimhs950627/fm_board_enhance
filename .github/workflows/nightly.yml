@@ -40,7 +40,7 @@ jobs:
           COMMANDCODE_API_KEY: ${{ secrets.COMMANDCODE_API_KEY }}
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
           FM_MODEL: deepseek/deepseek-v4.1-flash
-          FM_EFFORT: low
+          FM_EFFORT: high
           # 위계 정리 재개(2026-12-05). hierarchy_api.mjs 에 구조 검증 방어막이 있어
           # 소제목 소실·레벨 변경·빈 제목이 생기면 그 섹션은 자동으로 되돌린다.
           # 하루 4개씩, 순위가 높은 소단원부터.

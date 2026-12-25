@@ -10,7 +10,7 @@ const LOGS = path.join(ROOT, "logs");
 const QUEUE = path.join(ROOT, ".triage-queue.txt");
 const BASE_QUEUE = path.join(ROOT, ".base-queue.txt");
 const MODEL = process.env.FM_MODEL || "deepseek/deepseek-v4.1-flash";
-const EFFORT = process.env.FM_EFFORT || "low";
+const EFFORT = process.env.FM_EFFORT || "high";
 const AGENT_TIMEOUT_MS = 30 * 60 * 1000;
 
 const stamp = new Date().toISOString().slice(0, 10);
