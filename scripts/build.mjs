@@ -257,7 +257,7 @@ function shiftHeadings(html) {
   });
 }
 
-function markdownToHtml(note) {
+function markdownToHtml(note, { embed = true } = {}) {
   const raw = expandTableText(fs.readFileSync(path.join(note.dir, note.file), "utf8"))
     // 제목 앞에 빈 줄이 없으면 pandoc 이 앞 목록 항목에 삼켜 계층이 사라진다
     .replace(/([^\n])\n(#{2,3} )/g, "$1\n\n$2")
@@ -278,7 +278,7 @@ function markdownToHtml(note) {
       "markdown",
       "--to",
       "html5",
-      "--embed-resources",
+      ...(embed ? ["--embed-resources"] : []),
       "--resource-path",
       ".",
       "--wrap=none",
@@ -304,6 +304,51 @@ function markdownToHtml(note) {
 }
 
 const ASSET_STAMP = Date.now().toString(36);
+
+// 웹 HTML 은 그림을 data: URI 로 굽지 않고 파일로 내보낸다.
+// 15MB HTML(base64 그림)은 Safari 콘텐츠 차단기가 URL 규칙을 거대한 data: URI 마다
+// 검사하느라 로딩이 멈추고, 페이지 끝의 형광펜·목차 스크립트가 실행되지 못한다.
+// PDF 용은 지금처럼 --embed-resources 로 만든 HTML 을 따로 쓴다.
+function localizeSrc(html, prefix) {
+  return html.replace(/<img\b([^>]*?)\bsrc="([^"]+)"/g, (whole, before, src) => {
+    const attrs = (/loading=/.test(before) ? before : `${before} loading="lazy" decoding="async"`).replace(/\s*$/, " ");
+    if (/^(?:[a-z][a-z0-9+.-]*:|\/\/|\/|#)/i.test(src)) return `<img${attrs}src="${src}"`;
+    const clean = src.replace(/^\.\//, "");
+    return `<img${attrs}src="${prefix}${clean}"`;
+  });
+}
+
+function copyWebAssets(srcRoot, dstRoot, maxPx, { skipExt = [] } = {}) {
+  if (!fs.existsSync(srcRoot)) return;
+  const skip = new Set(skipExt.map((ext) => ext.toLowerCase()));
+  const raster = /\.(png|jpe?g|webp)$/i;
+  const walk = (dir) => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const src = path.join(dir, entry.name);
+      const dst = path.join(dstRoot, path.relative(srcRoot, src));
+      if (entry.isDirectory()) { fs.mkdirSync(dst, { recursive: true }); walk(src); continue; }
+      const ext = path.extname(entry.name).toLowerCase();
+      if (skip.has(ext)) continue;
+      fs.mkdirSync(path.dirname(dst), { recursive: true });
+      if (raster.test(entry.name)) {
+        const r = spawnSync("python3", ["-c",
+          "from PIL import Image, ImageOps;import sys\n" +
+          "src,dst,size=sys.argv[1],sys.argv[2],int(sys.argv[3])\n" +
+          "im=ImageOps.exif_transpose(Image.open(src))\n" +
+          "im.thumbnail((size,size),Image.LANCZOS)\n" +
+          "fmt='JPEG' if dst.lower().endswith(('.jpg','.jpeg')) else 'PNG'\n" +
+          "if fmt=='JPEG': im.convert('RGB').save(dst,'JPEG',quality=82,optimize=True)\n" +
+          "elif im.mode in ('RGBA','LA','P'): im.save(dst,'PNG',optimize=True)\n" +
+          "else: im.convert('P',palette=Image.ADAPTIVE,colors=256).save(dst,'PNG',optimize=True)",
+          src, dst, String(maxPx)], { encoding: "utf8" });
+        if (r.status !== 0) fs.copyFileSync(src, dst);
+      } else {
+        fs.copyFileSync(src, dst);
+      }
+    }
+  };
+  walk(srcRoot);
+}
 
 function buildPage({ title, body, css, nav = "", page = "", highlight = true }) {
   return `<!doctype html>
@@ -1072,8 +1117,11 @@ function build() {
     console.warn("! Chrome/Edge를 찾지 못했습니다. HTML만 생성합니다 (CHROME_PATH 지정 가능).");
   }
 
+  copyWebAssets(path.join(BASE, "assets"), path.join(BASE_HTML_DIR, "assets"), 1200);
+
   for (const entry of base) {
-    entry.html = markdownToHtml({ file: entry.file, dir: BASE });
+    const webHtml = markdownToHtml({ file: entry.file, dir: BASE }, { embed: false });
+    entry.html = chrome ? markdownToHtml({ file: entry.file, dir: BASE }) : webHtml;
     fs.writeFileSync(
       path.join(BASE_HTML_DIR, `${entry.slug}.html`),
       buildPage({
@@ -1084,7 +1132,7 @@ function build() {
         body: `<article class="note">
 <div class="meta"><span>기본 정리 · ${escapeHtml(entry.sources)}</span></div>
 <h1>${escapeHtml(entry.division)}</h1>
-${shiftHeadings(entry.html)}
+${shiftHeadings(localizeSrc(webHtml, ""))}
 </article>`,
       }),
       "utf8",
@@ -1092,7 +1140,11 @@ ${shiftHeadings(entry.html)}
   }
 
   for (const note of notes) {
-    note.html = markdownToHtml(note);
+    const webHtml = markdownToHtml(note, { embed: false });
+    note.html = chrome ? markdownToHtml(note) : webHtml;
+    if (note.dir !== BASE) {
+      copyWebAssets(note.dir, path.join(HTML_DIR, "assets", note.id), 1400, { skipExt: [".md"] });
+    }
 
     const meta = [note.created.replace("T", " ").slice(0, 16), [note.division, note.part].filter(Boolean).join(" · "), note.topics.join(" · ")]
       .filter(Boolean)
@@ -1108,7 +1160,7 @@ ${shiftHeadings(entry.html)}
         body: `<article class="note">
 <div class="meta"><span>${escapeHtml(meta)}</span></div>
 <h1>${escapeHtml(note.title)}</h1>
-${note.html}
+${localizeSrc(webHtml, `assets/${encodeURIComponent(note.id)}/`)}
 </article>`,
       }),
       "utf8",
