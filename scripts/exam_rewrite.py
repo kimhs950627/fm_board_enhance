@@ -24,7 +24,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 ITEMS = ROOT / "exam" / "items"
 END = os.environ.get("CM_API_URL", "https://api.commandcode.ai/provider/v1/chat/completions")
 MODEL = os.environ.get("FM_MODEL", "deepseek/deepseek-v4.1-flash")
-EFFORT = os.environ.get("FM_EFFORT", "off")
+EFFORT = os.environ.get("FM_EFFORT", "high")
 KEY = os.environ.get("COMMANDCODE_API_KEY", "")
 
 SYSTEM = """너는 한국 의학 시험문제 원고 교정자다. 발문과 보기의 **표현만** 다듬는다.

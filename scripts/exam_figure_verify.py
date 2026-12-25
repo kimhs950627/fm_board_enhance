@@ -26,7 +26,7 @@ ITEMS = ROOT / "exam" / "items"
 REPORTS = ROOT / "exam" / "reports"
 END = os.environ.get("CM_API_URL", "https://api.commandcode.ai/provider/v1/chat/completions")
 MODEL = os.environ.get("FM_MODEL", "deepseek/deepseek-v4.1-flash")
-EFFORT = os.environ.get("FM_EFFORT", "off")
+EFFORT = os.environ.get("FM_EFFORT", "high")
 KEY = os.environ.get("COMMANDCODE_API_KEY", "")
 
 PROMPT = """[문항]

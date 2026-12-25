@@ -29,7 +29,7 @@ SOURCES = ROOT / "exam" / "sources.json"
 OCR_DIR = pathlib.Path(os.environ.get("FM_OCR_DIR") or (ROOT / "ocr"))
 ENDPOINT = os.environ.get("CM_API_URL", "https://api.commandcode.ai/provider/v1/chat/completions")
 MODEL = os.environ.get("FM_MODEL", "deepseek/deepseek-v4.1-flash")
-EFFORT = os.environ.get("FM_EFFORT", "off")
+EFFORT = os.environ.get("FM_EFFORT", "high")
 DPI = int(os.environ.get("FM_OCR_DPI", "130"))
 KEY = os.environ.get("COMMANDCODE_API_KEY", "")
 
