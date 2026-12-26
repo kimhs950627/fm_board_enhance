@@ -1,6 +1,6 @@
 {
  "page": "base/피부과",
- "updated": "2026-12-26T17:02:32.985Z",
+ "updated": "2026-12-26T17:02:40.539Z",
  "items": [
   {
    "id": "hmy1no2d6-diem",
@@ -1840,6 +1840,16 @@
    "c": "#f7e07a",
    "q": "Wood’s lamp 검사에서 산호빛(붉은 산호빛",
    "ts": 1798304549514,
+   "d": 0
+  },
+  {
+   "id": "hmy4o3ngr-azo4",
+   "s": 17161,
+   "e": 17236,
+   "t": "hl",
+   "c": "#f7e07a",
+   "q": "Erythromycin, Clarithromycin 경구 항생제나 Clindamycin을 사용한다. 항진균제(케토코나졸)는 효과가 없다",
+   "ts": 1798304555403,
    "d": 0
   }
  ]
