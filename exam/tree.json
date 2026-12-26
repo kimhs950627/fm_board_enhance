@@ -1303,7 +1303,8 @@
      "topic": "광피부학",
      "subtopics": [
       "일광화상",
-      "열성 홍반 (Erythema Ab Igne)"
+      "열성 홍반 (Erythema Ab Igne)",
+      "화상"
      ]
     },
     {
@@ -1311,26 +1312,44 @@
      "subtopics": [
       "주부습진",
       "기저귀 피부염",
+      "칸디다에 의한 이차 감염 의심",
       "건성습진 (Xerotic eczema)",
+      "한포진 (물집습진, Pompholyx)",
+      "동전모양습진 (화폐상 습진, Nummular eczema)",
       "아토피 피부염",
       "접촉성 피부염",
       "지루피부염",
-      "한포진 (물집습진, Pompholyx)",
-      "동전모양습진 (화폐상 습진, Nummular eczema)",
       "습진 외용제 선택"
      ]
     },
     {
      "topic": "약물발진",
-     "subtopics": []
+     "subtopics": [
+      "발진약물발진",
+      "고정약물발진",
+      "두드러기약물발진",
+      "스티븐 존슨 증후군 (SJS/TEN)"
+     ]
     },
     {
      "topic": "홍반 및 두드러기",
-     "subtopics": []
+     "subtopics": [
+      "다형홍반 (Erythema multiforme)",
+      "결절홍반 (Erythema Nodosum)",
+      "콜린성 두드러기",
+      "맥관부종(=혈관부종)"
+     ]
     },
     {
      "topic": "구진비늘질환",
-     "subtopics": []
+     "subtopics": [
+      "만성단순태선 (Lichen simplex)",
+      "편평태선 (Lichen planus)",
+      "건선 (Psoriasis)",
+      "장미색 비강진 (장미색잔비늘증, Pityriasis rosea)",
+      "모공홍색잔비늘증 (Pityriasis rubra pilaris)",
+      "유사건선 (Parapsoriasis)"
+     ]
     },
     {
      "topic": "세균 피부질환",
@@ -1340,12 +1359,22 @@
       "오목각질융해증 (Pitted Keratolysis)",
       "홍색음선 (Erythrasma)",
       "간찰진 (Intertrigo)",
+      "접촉전염농가진 (고름딱지증, Impetigo contagiosa)",
+      "포도알균화상피부증후군 (Staphylococcal Scalded Skin Syndrome, SSSS)",
       "종기 (Furuncle)"
      ]
     },
     {
      "topic": "진균 피부질환",
      "subtopics": [
+      "머리백선 (Tinea Capitis)",
+      "몸백선 (Tinea Corporis)",
+      "샅백선 (Tinea Cruris)",
+      "손발백선 (Tinea Manus / Tinea Pedis) - 무좀",
+      "손발톱진균증 (Tinea Unguium, Onychomycosis)",
+      "수염백선 (Tinea barbae)",
+      "어루러기 (전풍, Tinea versicolor, Pityriasis versicolor)",
+      "칸디다증 (Candidiasis)",
       "칸디다 구내염"
      ]
     },
@@ -1384,12 +1413,21 @@
     },
     {
      "topic": "탈모",
-     "subtopics": []
+     "subtopics": [
+      "원형탈모증 (Alopecia areata)",
+      "안드로겐탈모증 (Androgenetic alopecia)",
+      "휴지기탈모증 (Telogen effluvium)",
+      "외상성 탈모 (Traumatic alopecia)"
+     ]
     },
     {
      "topic": "점막 질환",
      "subtopics": [
-      "벗음입술염 (Exfoliative cheilitis) 및 입술염 감별",
+      "벗음입술염 (Exfoliative cheilitis)",
+      "접촉입술염",
+      "구석입술염",
+      "광입술염",
+      "샘입술염 (cheilitis glandularis)",
       "아프타구내염과 재발아프타구내염"
      ]
     },
@@ -3918,6 +3956,11 @@
   },
   {
    "division": "피부과",
+   "topic": "광피부학",
+   "subtopic": "화상"
+  },
+  {
+   "division": "피부과",
    "topic": "습진성 질환",
    "subtopic": null
   },
@@ -3934,7 +3977,22 @@
   {
    "division": "피부과",
    "topic": "습진성 질환",
+   "subtopic": "칸디다에 의한 이차 감염 의심"
+  },
+  {
+   "division": "피부과",
+   "topic": "습진성 질환",
    "subtopic": "건성습진 (Xerotic eczema)"
+  },
+  {
+   "division": "피부과",
+   "topic": "습진성 질환",
+   "subtopic": "한포진 (물집습진, Pompholyx)"
+  },
+  {
+   "division": "피부과",
+   "topic": "습진성 질환",
+   "subtopic": "동전모양습진 (화폐상 습진, Nummular eczema)"
   },
   {
    "division": "피부과",
@@ -3954,16 +4012,6 @@
   {
    "division": "피부과",
    "topic": "습진성 질환",
-   "subtopic": "한포진 (물집습진, Pompholyx)"
-  },
-  {
-   "division": "피부과",
-   "topic": "습진성 질환",
-   "subtopic": "동전모양습진 (화폐상 습진, Nummular eczema)"
-  },
-  {
-   "division": "피부과",
-   "topic": "습진성 질환",
    "subtopic": "습진 외용제 선택"
   },
   {
@@ -3973,13 +4021,83 @@
   },
   {
    "division": "피부과",
+   "topic": "약물발진",
+   "subtopic": "발진약물발진"
+  },
+  {
+   "division": "피부과",
+   "topic": "약물발진",
+   "subtopic": "고정약물발진"
+  },
+  {
+   "division": "피부과",
+   "topic": "약물발진",
+   "subtopic": "두드러기약물발진"
+  },
+  {
+   "division": "피부과",
+   "topic": "약물발진",
+   "subtopic": "스티븐 존슨 증후군 (SJS/TEN)"
+  },
+  {
+   "division": "피부과",
    "topic": "홍반 및 두드러기",
    "subtopic": null
   },
   {
    "division": "피부과",
+   "topic": "홍반 및 두드러기",
+   "subtopic": "다형홍반 (Erythema multiforme)"
+  },
+  {
+   "division": "피부과",
+   "topic": "홍반 및 두드러기",
+   "subtopic": "결절홍반 (Erythema Nodosum)"
+  },
+  {
+   "division": "피부과",
+   "topic": "홍반 및 두드러기",
+   "subtopic": "콜린성 두드러기"
+  },
+  {
+   "division": "피부과",
+   "topic": "홍반 및 두드러기",
+   "subtopic": "맥관부종(=혈관부종)"
+  },
+  {
+   "division": "피부과",
    "topic": "구진비늘질환",
    "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "구진비늘질환",
+   "subtopic": "만성단순태선 (Lichen simplex)"
+  },
+  {
+   "division": "피부과",
+   "topic": "구진비늘질환",
+   "subtopic": "편평태선 (Lichen planus)"
+  },
+  {
+   "division": "피부과",
+   "topic": "구진비늘질환",
+   "subtopic": "건선 (Psoriasis)"
+  },
+  {
+   "division": "피부과",
+   "topic": "구진비늘질환",
+   "subtopic": "장미색 비강진 (장미색잔비늘증, Pityriasis rosea)"
+  },
+  {
+   "division": "피부과",
+   "topic": "구진비늘질환",
+   "subtopic": "모공홍색잔비늘증 (Pityriasis rubra pilaris)"
+  },
+  {
+   "division": "피부과",
+   "topic": "구진비늘질환",
+   "subtopic": "유사건선 (Parapsoriasis)"
   },
   {
    "division": "피부과",
@@ -4014,12 +4132,62 @@
   {
    "division": "피부과",
    "topic": "세균 피부질환",
+   "subtopic": "접촉전염농가진 (고름딱지증, Impetigo contagiosa)"
+  },
+  {
+   "division": "피부과",
+   "topic": "세균 피부질환",
+   "subtopic": "포도알균화상피부증후군 (Staphylococcal Scalded Skin Syndrome, SSSS)"
+  },
+  {
+   "division": "피부과",
+   "topic": "세균 피부질환",
    "subtopic": "종기 (Furuncle)"
   },
   {
    "division": "피부과",
    "topic": "진균 피부질환",
    "subtopic": null
+  },
+  {
+   "division": "피부과",
+   "topic": "진균 피부질환",
+   "subtopic": "머리백선 (Tinea Capitis)"
+  },
+  {
+   "division": "피부과",
+   "topic": "진균 피부질환",
+   "subtopic": "몸백선 (Tinea Corporis)"
+  },
+  {
+   "division": "피부과",
+   "topic": "진균 피부질환",
+   "subtopic": "샅백선 (Tinea Cruris)"
+  },
+  {
+   "division": "피부과",
+   "topic": "진균 피부질환",
+   "subtopic": "손발백선 (Tinea Manus / Tinea Pedis) - 무좀"
+  },
+  {
+   "division": "피부과",
+   "topic": "진균 피부질환",
+   "subtopic": "손발톱진균증 (Tinea Unguium, Onychomycosis)"
+  },
+  {
+   "division": "피부과",
+   "topic": "진균 피부질환",
+   "subtopic": "수염백선 (Tinea barbae)"
+  },
+  {
+   "division": "피부과",
+   "topic": "진균 피부질환",
+   "subtopic": "어루러기 (전풍, Tinea versicolor, Pityriasis versicolor)"
+  },
+  {
+   "division": "피부과",
+   "topic": "진균 피부질환",
+   "subtopic": "칸디다증 (Candidiasis)"
   },
   {
    "division": "피부과",
@@ -4118,13 +4286,53 @@
   },
   {
    "division": "피부과",
+   "topic": "탈모",
+   "subtopic": "원형탈모증 (Alopecia areata)"
+  },
+  {
+   "division": "피부과",
+   "topic": "탈모",
+   "subtopic": "안드로겐탈모증 (Androgenetic alopecia)"
+  },
+  {
+   "division": "피부과",
+   "topic": "탈모",
+   "subtopic": "휴지기탈모증 (Telogen effluvium)"
+  },
+  {
+   "division": "피부과",
+   "topic": "탈모",
+   "subtopic": "외상성 탈모 (Traumatic alopecia)"
+  },
+  {
+   "division": "피부과",
    "topic": "점막 질환",
    "subtopic": null
   },
   {
    "division": "피부과",
    "topic": "점막 질환",
-   "subtopic": "벗음입술염 (Exfoliative cheilitis) 및 입술염 감별"
+   "subtopic": "벗음입술염 (Exfoliative cheilitis)"
+  },
+  {
+   "division": "피부과",
+   "topic": "점막 질환",
+   "subtopic": "접촉입술염"
+  },
+  {
+   "division": "피부과",
+   "topic": "점막 질환",
+   "subtopic": "구석입술염"
+  },
+  {
+   "division": "피부과",
+   "topic": "점막 질환",
+   "subtopic": "광입술염"
+  },
+  {
+   "division": "피부과",
+   "topic": "점막 질환",
+   "subtopic": "샘입술염 (cheilitis glandularis)"
   },
   {
    "division": "피부과",
