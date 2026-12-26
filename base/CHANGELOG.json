@@ -2,6 +2,48 @@
  "note": "기본 교재 업데이트 기록 — git 이력에서 자동 생성. 야간 병합 뒤 갱신된다.",
  "days": [
   {
+   "date": "2026-12-27",
+   "commits": [
+    "새벽 병합"
+   ],
+   "divisions": [
+    {
+     "name": "신장, 비뇨기",
+     "added": 9,
+     "removed": 5
+    },
+    {
+     "name": "피부과",
+     "added": 4,
+     "removed": 4
+    }
+   ],
+   "notes": [
+    {
+     "title": "총론 - 신질환 평가 및 주요검사 yama points",
+     "division": "신장, 비뇨기",
+     "topics": "Introduction"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "commits": [
+    "feat(base): 화상 1차의료 처치 상세 보강 및 피부과 질환 번호 정비",
+    "docs(base): 피부과 PDF·DOCX 내용을 질환별로 A* 병합",
+    "refactor(base): 피부과 질환별 위계로 재구성",
+    "fix(base): 피부과 단원 분류·표 렌더링 정리 및 기출 분류 통일"
+   ],
+   "divisions": [
+    {
+     "name": "피부과",
+     "added": 585,
+     "removed": 268
+    }
+   ],
+   "notes": []
+  },
+  {
    "date": "2026-12-23",
    "commits": [
     "nightly: 계층 정리·기록 병합",

@@ -2,6 +2,7 @@
 id: 20261227-013627-ijca
 title: 총론 - 신질환 평가 및 주요검사 yama points
 created: 2026-12-27T01:36:27
+merged: true
 division: 신장, 비뇨기
 topics: Introduction
 ---
