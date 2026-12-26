@@ -39,16 +39,17 @@ function esc(v = "") {
  * 중복 삽입하지 않으려고 iframe 으로 띄우고, 소단원 제목의 앵커로 바로 이동시킨다.
  */
 function loadAnchors(division) {
-  // dist/base/<대단원>.html 의 h2 id 를 제목→id 로 모은다
+  // dist/base/<대단원>.html 의 h2·h3 id 를 제목→id 로 모은다.
+  // 트리의 소단원(topic)은 base md 의 `###` 이므로 h3 가 정본이고, h2 는 중분류다.
   const map = {};
   const f = path.join(ROOT, "dist", "base", `${division}.html`);
   if (!fs.existsSync(f)) return map;
   const html = fs.readFileSync(f, "utf8");
-  const re = /<h2[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/g;
+  const re = /<h([23])[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/h\1>/g;
   let m;
   while ((m = re.exec(html))) {
-    const title = m[2].replace(/<[^>]+>/g, "").trim();
-    map[title] = m[1];
+    const title = m[3].replace(/<[^>]+>/g, "").trim();
+    if (title && !(title in map)) map[title] = m[2];
   }
   return map;
 }
