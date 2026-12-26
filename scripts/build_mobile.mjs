@@ -232,6 +232,13 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
 }
 .mob-title { font-weight: 700; font-size: 15px; flex: 1; }
 .mob-progress { font-size: 12px; color: var(--color-text-3); font-variant-numeric: tabular-nums; }
+.mob-pc {
+  flex: none; font-size: 11.5px; font-weight: 700; line-height: 1.2;
+  color: var(--color-accent-strong); text-decoration: none;
+  background: var(--color-paper); border: 1px solid var(--color-border);
+  border-radius: 999px; padding: 5px 9px; white-space: nowrap;
+}
+.mob-pc:active { background: var(--color-surface-2); }
 
 .tabs {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
@@ -513,6 +520,7 @@ function build() {
 <header class="mob-head">
   <span class="mob-title" id="mobTitle">개념</span>
   <span class="mob-progress" id="mobProgress"></span>
+  <a class="mob-pc" href="../index.html">PC 버전으로 보기</a>
 </header>
 
 <div class="panel on" id="panel-concept">

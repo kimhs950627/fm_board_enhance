@@ -728,6 +728,11 @@ function buildIndex(tree, base, css, changelog) {
   // 문항 본체(items.json)는 Load 를 눌러야 받는다 — 첫 화면에는 이 작은 메타만 싣는다.
   let examCount = 0;
   let examMeta = { count: 0, divs: [], years: [], topics: {} };
+  // 폰 교재 홈의 진도표(checklist.js)가 읽는 데이터 — FM_TREE · FM_EXAM
+  let progressTree = [];
+  let progressExam = { years: [], divs: [] };
+  // 소단원은 가나다순이 아니라 개념/내용설명(base md `###`) 순서로 보여준다.
+  const topicOrderByDiv = new Map(base.map((entry) => [entry.division, entry.headings || []]));
   try {
     const p = path.join(ROOT, "exam", "items.json");
     if (fs.existsSync(p)) {
@@ -736,6 +741,8 @@ function buildIndex(tree, base, css, changelog) {
       // items.json 에는 분류가 없다 — 대단원·소단원은 exam/classified 에서 읽는다.
       const classifiedDir = path.join(ROOT, "exam", "classified");
       const topics = {};
+      const divCounts = {};
+      const yearGroups = {};
       for (const item of items) {
         const file = path.join(classifiedDir, `${item.id}.json`);
         let cls = null;
@@ -744,17 +751,41 @@ function buildIndex(tree, base, css, changelog) {
         const topic = (cls && cls.topic && cls.topic !== "기타") ? cls.topic : "";
         (topics[division] ||= {});
         if (topic) topics[division][topic] = (topics[division][topic] || 0) + 1;
+        divCounts[division] = (divCounts[division] || 0) + 1;
+        const yk = `${item.year}|${item.kind}`;
+        if (!yearGroups[yk]) yearGroups[yk] = { key: yk, year: item.year, kind: item.kind, count: 0 };
+        yearGroups[yk].count += 1;
       }
       examMeta = {
         count: items.length,
         divs: Object.keys(topics).sort(compareDivisions),
         years: [...new Set(items.map((item) => `${item.year}|${item.kind}`))].sort((a, b) => String(b).localeCompare(String(a))),
         topics: Object.fromEntries(
-          Object.entries(topics).map(([division, counts]) => [
-            division,
-            Object.keys(counts).sort((a, b) => String(a).localeCompare(String(b), "ko")),
-          ]),
+          Object.entries(topics).map(([division, counts]) => {
+            const order = topicOrderByDiv.get(division) || [];
+            const rank = new Map(order.map((title, index) => [title, index]));
+            const ranked = (title) => (rank.has(title) ? rank.get(title) : order.length);
+            return [
+              division,
+              Object.keys(counts).sort((a, b) => {
+                const diff = ranked(a) - ranked(b);
+                return diff !== 0 ? diff : String(a).localeCompare(String(b), "ko");
+              }),
+            ];
+          }),
         ),
+      };
+
+      const treePath = path.join(ROOT, "exam", "tree.json");
+      let examTree = { divisions: [] };
+      try { if (fs.existsSync(treePath)) examTree = JSON.parse(fs.readFileSync(treePath, "utf8")); } catch { examTree = { divisions: [] }; }
+      const divisions = examTree.divisions
+        .map((d) => ({ division: d.division, topics: d.topics.map((t) => t.topic) }))
+        .sort((a, b) => compareDivisions(a.division, b.division));
+      progressTree = divisions;
+      progressExam = {
+        years: Object.values(yearGroups),
+        divs: divisions.map((d) => ({ division: d.division, count: divCounts[d.division] || 0 })),
       };
     }
   } catch { examCount = 0; }
@@ -943,6 +974,7 @@ ${recentRows}
 <div class="tabs" role="tablist" aria-label="보기 선택">
   <button class="tab" role="tab" id="tab-base" aria-controls="panel-base" aria-selected="true">기본 교재<span class="tab-count">${base.length}</span></button>
   <button class="tab" role="tab" id="tab-exam" aria-controls="panel-exam" aria-selected="false">기출 문제<span class="tab-count">${examCount}</span></button>
+  <button class="tab" role="tab" id="tab-progress" aria-controls="panel-progress" aria-selected="false">진도표</button>
   <button class="tab" role="tab" id="tab-extra" aria-controls="panel-extra" aria-selected="false">추가 내용<span class="tab-count">${live.length}</span></button>
   <button class="tab" role="tab" id="tab-log" aria-controls="panel-log" aria-selected="false">업데이트 로그<span class="tab-count">${days.length}</span></button>
 </div>
@@ -990,6 +1022,33 @@ ${recentRows}
 ${baseRows}
   </ul>
   <p class="filter-empty" id="divFilterEmpty" hidden>해당하는 단원이 없습니다.</p>
+</section>
+
+<section class="tab-panel" id="panel-progress" role="tabpanel" aria-labelledby="tab-progress" tabindex="0" hidden>
+  <p class="panel-lede">폰 교재 홈의 진도표와 같은 기록입니다. 기출 풀이 진도는 내 ID별로, 내용 정리 보강은 공용으로 깃허브에 저장됩니다.</p>
+  <section class="prog" id="homeProgress">
+    <div class="progid">
+      <label class="uidlabel" for="hmUid">내 ID</label>
+      <input id="hmUid" class="uidinput" list="hmUidList" type="text" maxlength="40" placeholder="예: metformin95" autocomplete="off">
+      <datalist id="hmUidList"></datalist>
+      <button class="chip" id="hmUidSave">사용</button>
+      <button class="chip" id="hmUidUsers">다른 사용자</button>
+      <span class="uidmsg" id="hmUidMsg"></span>
+    </div>
+    <div id="hmUsers" class="rvusers"></div>
+
+    <h2 class="progh">기출 풀이 진도 <span class="proghint">사람별 · 내 ID 기준</span></h2>
+    <div class="psum" id="progSummary"></div>
+    <div class="ptables">
+      <div class="tablewrap"><table class="ptable" id="examYearTable"></table></div>
+      <div class="tablewrap"><table class="ptable" id="examDivTable"></table></div>
+    </div>
+
+    <h2 class="progh">내용 정리 보강 <span class="proghint">공용 · 누구나 열람</span></h2>
+    <p class="prognote">대단원 체크를 누르면 소속 소단원이 한꺼번에 켜지고 꺼진다. 소단원 목록은 ▸ 를 눌러 펼친다.
+      <span class="uidmsg" id="contentState"></span></p>
+    <div id="contentList" class="clist"></div>
+  </section>
 </section>
 
 <section class="tab-panel" id="panel-extra" role="tabpanel" aria-labelledby="tab-extra" tabindex="0" hidden>
@@ -1072,10 +1131,15 @@ ${logRows}
 </script>`;
 
   const memoScript = fs.readFileSync(path.join(TEMPLATES, "memo-sync.js"), "utf8");
+  const checklistScript = fs.readFileSync(path.join(TEMPLATES, "checklist.js"), "utf8");
   const examScript = fs.readFileSync(path.join(TEMPLATES, "exam-index.js"), "utf8");
   return buildPage({
     title: "가정의학과 기출 개념 단권화",
-    body: body + `<script>${memoScript}</script><script>window.FM_EXAM_META=${JSON.stringify(examMeta).replace(/</g, "\\u003c")};</script><script>${examScript}</script>`,
+    body: body +
+      `<script>${memoScript}</script>` +
+      `<script>window.FM_TREE=${JSON.stringify(progressTree).replace(/</g, "\\u003c")};window.FM_EXAM=${JSON.stringify(progressExam).replace(/</g, "\\u003c")};</script>` +
+      `<script>${checklistScript}</script>` +
+      `<script>window.FM_EXAM_META=${JSON.stringify(examMeta).replace(/</g, "\\u003c")};</script><script>${examScript}</script>`,
     css,
     page: "index",
     highlight: false,
