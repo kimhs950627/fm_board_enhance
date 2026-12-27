@@ -2,6 +2,7 @@
 id: 20261226-012453-qgoq
 title: 폐암검진(흡연자 or CT상 우연히 발견)
 created: 2026-12-26T01:24:53
+merged: true
 division: 호흡기
 topics: 폐결절과 폐암
 ---

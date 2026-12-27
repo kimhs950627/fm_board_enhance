@@ -2,6 +2,7 @@
 id: 20261225-224831-g567
 title: COPD 보강
 created: 2026-12-25T22:48:31
+merged: true
 division: 호흡기
 topics: COPD
 ---
