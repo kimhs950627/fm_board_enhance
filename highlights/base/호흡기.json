@@ -1,6 +1,6 @@
 {
  "page": "base/호흡기",
- "updated": "2026-12-27T02:34:21.104Z",
+ "updated": "2026-12-27T02:34:34.104Z",
  "items": [
   {
    "id": "hmxndqvuc-bcsg",
@@ -200,6 +200,16 @@
    "c": "#f7e07a",
    "q": ". 의식이 있는 호흡성 산증(pH < 7.35 or PaCO2 > 45mmHg)인 경우 초기 처치로 HFNC(High flow nasal can",
    "ts": 1798338858981,
+   "d": 0
+  },
+  {
+   "id": "hmy58j6kg-1nzr",
+   "s": 7857,
+   "e": 7876,
+   "t": "hl",
+   "c": "#f6c2d4",
+   "q": ". Target SpO2 88~92",
+   "ts": 1798338872320,
    "d": 0
   }
  ]
