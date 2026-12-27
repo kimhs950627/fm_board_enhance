@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:55:44.695Z",
+ "updated": "2026-12-27T16:55:48.584Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -450,8 +450,8 @@
    "updated": "2026-12-27T16:32:31.683Z"
   },
   "2022-training-95": {
-   "text": "HIV 진단 flow는 국제표준상에서는 HIV RNA, Ag/Ab test지만 한국에서는 아직 ELISA->ELISA->WB or PCR\n노출 후 예방은 Zido+Rami 1 mo, 그러나 HIV (+)라면 평생 ART. Viral load 억제 시 성관계를 통한 전파는 없다.\n보건소에 ",
-   "updated": "2026-12-27T16:55:44.085Z"
+   "text": "HIV 진단 flow는 국제표준상에서는 HIV RNA, Ag/Ab test지만 한국에서는 아직 ELISA->ELISA->WB or PCR\n노출 후 예방은 Zido+Rami 1 mo, 그러나 HIV (+)라면 평생 ART. Viral load 억제 시 성관계를 통한 전파는 없다.\n",
+   "updated": "2026-12-27T16:55:46.358Z"
   }
  },
  "cases": {
