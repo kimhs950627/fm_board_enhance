@@ -4,18 +4,52 @@
   {
    "date": "2026-12-27",
    "commits": [
-    "새벽 병합"
+    "nightly: 미병합 기록 3건 병합 (COPD 보강·폐암검진·신질환 평가)"
    ],
    "divisions": [
+    {
+     "name": "호흡기",
+     "added": 71,
+     "removed": 3
+    },
+    {
+     "name": "신장, 비뇨기",
+     "added": 6,
+     "removed": 10
+    }
+   ],
+   "notes": [
+    {
+     "title": "COPD 보강",
+     "division": "호흡기",
+     "topics": "COPD"
+    },
+    {
+     "title": "폐암검진(흡연자 or CT상 우연히 발견)",
+     "division": "호흡기",
+     "topics": "폐결절과 폐암"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "commits": [
+    "nightly: 계층 정리·기록 병합",
+    "feat(base): 화상 1차의료 처치 상세 보강 및 피부과 질환 번호 정비",
+    "docs(base): 피부과 PDF·DOCX 내용을 질환별로 A* 병합",
+    "refactor(base): 피부과 질환별 위계로 재구성",
+    "fix(base): 피부과 단원 분류·표 렌더링 정리 및 기출 분류 통일"
+   ],
+   "divisions": [
+    {
+     "name": "피부과",
+     "added": 589,
+     "removed": 272
+    },
     {
      "name": "신장, 비뇨기",
      "added": 9,
      "removed": 5
-    },
-    {
-     "name": "피부과",
-     "added": 4,
-     "removed": 4
     }
    ],
    "notes": [
@@ -25,23 +59,6 @@
      "topics": "Introduction"
     }
    ]
-  },
-  {
-   "date": "2026-12-26",
-   "commits": [
-    "feat(base): 화상 1차의료 처치 상세 보강 및 피부과 질환 번호 정비",
-    "docs(base): 피부과 PDF·DOCX 내용을 질환별로 A* 병합",
-    "refactor(base): 피부과 질환별 위계로 재구성",
-    "fix(base): 피부과 단원 분류·표 렌더링 정리 및 기출 분류 통일"
-   ],
-   "divisions": [
-    {
-     "name": "피부과",
-     "added": 585,
-     "removed": 268
-    }
-   ],
-   "notes": []
   },
   {
    "date": "2026-12-23",
