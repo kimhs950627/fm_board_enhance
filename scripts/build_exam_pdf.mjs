@@ -366,9 +366,22 @@ function main() {
 
   const divisionGroups = new Map();
   for (const item of items) {
-    const key = item.div || "기타";
-    if (!divisionGroups.has(key)) divisionGroups.set(key, []);
-    divisionGroups.get(key).push(item);
+    // 분류가 겹치는 문항(also)은 해당 대단원 각각의 단원별 책에 싣는다.
+    // 같은 대단원 안에서 소단원만 둘인 경우 그 대단원 책에는 한 번만.
+    const rawCats = (item.cats && item.cats.length) ? item.cats : [{ div: item.div, topic: item.topic, sub: item.sub }];
+    const cats = [];
+    const seenDiv = new Set();
+    for (const c of rawCats) {
+      const div = c.div || "기타";
+      if (seenDiv.has(div)) continue;
+      seenDiv.add(div);
+      cats.push(c);
+    }
+    for (const cat of cats) {
+      const key = cat.div || "기타";
+      if (!divisionGroups.has(key)) divisionGroups.set(key, []);
+      divisionGroups.get(key).push({ ...item, div: cat.div || "기타", topic: cat.topic || "기타", sub: cat.sub || null });
+    }
   }
   const byDivision = [...divisionGroups.entries()]
     .sort((a, b) => compareDivisions(a[0], b[0]))

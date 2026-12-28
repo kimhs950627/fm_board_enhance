@@ -1,0 +1,36 @@
+{
+ "src_page": 3,
+ "qnum": "2교시 10",
+ "stem": "60대남자 기침 발한 체중감소.. lab 보여주고.. Ct상 좌상엽 공동소견..",
+ "options": [
+  "폐렴",
+  "폐결핵",
+  "폐암",
+  "등등.."
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "검사 결과가 제시되지 않아 정답은 확정하지 않습니다. 기침, 발한, 체중감소와 좌상엽 공동은 폐결핵을 우선 고려하게 하지만, 60대 남성에서는 폐암 감별이 필수입니다.[1][2][3] 폐결핵 의심 시 객담 AFB 도말 3회와 배양, 핵산증폭검사를 시행하며 배양이 확진의 표준입니다.[5] 급성 발열과 화농성 객담이면 폐농양을, 흡연력과 두꺼운 벽의 종괴가 강조되면 폐암을 고려합니다.[2][3]\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
+ "images_hint": [
+  "Ct상 좌상엽 공동소견"
+ ],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-10",
+ "images": [
+  "exam/images/2026-exam-2/p0003-1.webp"
+ ],
+ "stem_clean": "60대남자 기침 발한 체중감소.. lab 보여주고.. Ct상 좌상엽 공동소견..",
+ "options_clean": [
+  "폐렴",
+  "폐결핵",
+  "폐암",
+  "등등.."
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['lab'] extra=[]"
+}

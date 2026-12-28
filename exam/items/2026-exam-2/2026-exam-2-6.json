@@ -1,0 +1,38 @@
+{
+ "src_page": 2,
+ "qnum": "2교시 6",
+ "stem": "6세 남자아이 예방접종 다 맞음 기침하면서 구토 b.pertussis positive",
+ "options": [
+  "cefazolin iv",
+  "doxycycline",
+  "moxifloxacin",
+  "clarithromycin",
+  "amox-clav"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": "정답은 4) clarithromycin입니다. 백일해 치료의 1차 약제는 마크로라이드 계열이며 보기 중 해당하는 것은 clarithromycin뿐입니다.[1][2] 접종을 완료했더라도 면역 감소로 학동기 아동에서 백일해가 발생할 수 있고, 기침 후 구토는 전형적 소견입니다.[4] 오답인 2) doxycycline은 소아에서 권장되지 않으며 8세 미만에서는 치아 착색 등으로 금기입니다.[3]\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-6",
+ "images": [
+  "exam/images/2026-exam-2/p0002-2.webp"
+ ],
+ "stem_clean": "6세 남자아이 예방접종 다 맞음 기침하면서 구토 b.pertussis positive",
+ "options_clean": [
+  "cefazolin iv",
+  "doxycycline",
+  "moxifloxacin",
+  "clarithromycin",
+  "amox-clav"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['positive'] extra=[]"
+}

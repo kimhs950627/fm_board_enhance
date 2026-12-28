@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-2-4",
+ "division": "감염",
+ "topic": "주요 기생충 감염",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "민물생선 생식 후 소화불량·욕지기, 복부초음파/대변검사 소견으로 간흡충증 등 기생충 감염이 의심되고 치료는 프라지콴텔",
+ "also": [
+  {
+   "division": "소화기",
+   "topic": "담낭/담도 질환",
+   "subtopic": null,
+   "confidence": 0.55,
+   "reason": "간흡충증은 담도계를 침범할 수 있어 소화기 담도 질환과도 관련"
+  }
+ ]
+}

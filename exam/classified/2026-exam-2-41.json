@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-2-41",
+ "division": "이비인후과",
+ "topic": "비과학",
+ "subtopic": null,
+ "confidence": 0.95,
+ "reason": "급성 부비동염의 얼굴 압통과 항생제 치료 선택",
+ "also": [
+  {
+   "division": "감염",
+   "topic": "지역사회획득감염",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": "급성 부비동염은 지역사회획득 감염의 흔한 형태"
+  }
+ ]
+}

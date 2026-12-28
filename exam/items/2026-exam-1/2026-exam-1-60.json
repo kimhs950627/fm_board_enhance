@@ -1,0 +1,33 @@
+{
+ "src_page": 7,
+ "qnum": "1교시 60",
+ "stem": "긴장성 두통 족보문제 46세 여자. 몇년동안 띠를 두른듯한 통증, 우울 식욕저하 불면 동반, 진통제 효과 없음. 예방약물?",
+ "options": [
+  "naproxen",
+  "amitriptyline",
+  "propranolol",
+  "gabapentin",
+  "carbamazepine"
+ ],
+ "answer": "2",
+ "answer_source": "교재",
+ "explanation": "정답은 2) amitriptyline이다. 교재는 긴장형두통의 예방적 치료로 항우울제(예: amitriptyline)를 고려한다고 제시한다. 일반 진통제에 효과가 없고 재발 방지를 원할 때 amitriptyline을 사용한다고도 명시한다. 이 환자는 수년간 띠를 두른 듯한 통증과 우울, 식욕저하, 불면이 있고 진통제 효과가 없어 예방치료 대상에 해당한다. propranolol은 편두통 예방약물로 제시되어 있어 긴장형두통 예방의 우선 근거와 구별된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2026-exam-1",
+ "id": "2026-exam-1-60",
+ "stem_clean": "긴장성 두통 족보문제 46세 여자. 몇년동안 띠를 두른듯한 통증, 우울 식욕저하 불면 동반, 진통제 효과 없음. 예방약물?",
+ "options_clean": [
+  "naproxen",
+  "amitriptyline",
+  "propranolol",
+  "gabapentin",
+  "carbamazepine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['1', '2', '3', '4', '5']"
+}

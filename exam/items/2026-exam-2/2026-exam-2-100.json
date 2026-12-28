@@ -1,0 +1,24 @@
+{
+ "src_page": 15,
+ "qnum": "2교시 100",
+ "stem": "철결핍빈혈",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "철결핍빈혈은 Hb, Hct 감소와 MCV <80fL의 소적혈구성, MCH·MCHC 감소의 저색소성 빈혈로 나타납니다. 혈청 페리틴은 <15 ng/mL로 감소하고 혈청 철도 감소하며 총 철결합능(TIBC)은 증가합니다. 말초혈액도말에서는 소적혈구·저색소성 변화와 타겟 셀이 가능합니다. 만성질환빈혈은 페리틴이 정상 또는 증가하고 TIBC가 정상이며 MCV가 정상이거나 약간 감소하는 점에서 구별합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-100",
+ "stem_raw": "철결핍빈혈",
+ "stem_clean": "철결핍빈혈",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

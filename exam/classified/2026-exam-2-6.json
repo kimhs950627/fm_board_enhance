@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-2-6",
+ "division": "감염",
+ "topic": "그람 음성균에 의한 질병들",
+ "subtopic": null,
+ "confidence": 0.82,
+ "reason": "백일해(Bordetella pertussis) 양성 소아의 항생제 치료 선택",
+ "also": [
+  {
+   "division": "소아과",
+   "topic": "세균감염",
+   "subtopic": null,
+   "confidence": 0.72,
+   "reason": "6세 소아의 세균성 호흡기 감염 질환"
+  }
+ ]
+}

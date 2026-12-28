@@ -1,0 +1,38 @@
+{
+ "src_page": 3,
+ "qnum": "2교시 9",
+ "stem": "28?세 남자. 엄청 가렵지는 않았다 등 사진 2개 주고 귀뒤가 엄청 아픈 다음에 갑자기 발진이 등부터 생겼다. V/s은 비교적 stable. 치료는 ?",
+ "options": [
+  "Infliximab",
+  "acyclovir",
+  "azythronycin",
+  "doxycycline",
+  "penicillin V"
+ ],
+ "answer": "4",
+ "answer_source": "교재",
+ "explanation": "정답은 4) doxycycline이다. 교재는 쯔쯔가무시병에서 발열과 피부발진, 가피, 림프절 종대가 나타나며 치료에 Doxycycline을 사용한다고 제시한다. 귀 뒤 통증 후 등부터 발진이 생긴 양상은 가피를 동반한 쯔쯔가무시병에 부합한다. 3) azithromycin도 가능하다고 되어 있으나 교재는 Doxycycline을 기본 치료로 먼저 제시하므로 정답은 doxycycline이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [
+  "등 사진 2개"
+ ],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-9",
+ "images": [
+  "exam/images/2026-exam-2/p0003-1.webp"
+ ],
+ "stem_clean": "28?세 남자. 엄청 가렵지는 않았다 등 사진 2개 주고 귀뒤가 엄청 아픈 다음에 갑자기 발진이 등부터 생겼다. V/s은 비교적 stable. 치료는 ?",
+ "options_clean": [
+  "Infliximab",
+  "acyclovir",
+  "azythronycin",
+  "doxycycline",
+  "penicillin V"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['azythronycin', 'stable'] extra=['azithromycin']"
+}

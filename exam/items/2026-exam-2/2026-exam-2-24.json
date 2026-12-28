@@ -1,0 +1,33 @@
+{
+ "src_page": 5,
+ "qnum": "2교시 24",
+ "stem": "2,30대 여성 PCOS 초음파 사진, 생리 불규칙적, 여드름 많이 남, 최근 결혼해서 임신 준비 중일 때 치료",
+ "options": [
+  "클로미펜",
+  "metformin"
+ ],
+ "answer": "클로미펜",
+ "answer_source": "원문",
+ "explanation": "정답은 1) 클로미펜입니다. 교재의 PCOS 난임 치료 항목에는 clomiphene citrate와 letrozole이 제시되어 있습니다. 이 환자는 생리 불규칙과 여드름이 있고 임신을 준비 중이므로 PCOS 난임 치료에 해당합니다. Metformin은 교재의 PCOS 치료 항목에서 난임 치료제로 제시되지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [
+  "PCOS 초음파 사진"
+ ],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-24",
+ "images": [
+  "exam/images/2026-exam-2/p0005-1.webp"
+ ],
+ "stem_clean": "2,30대 여성 PCOS 초음파 사진, 생리 불규칙적, 여드름 많이 남, 최근 결혼해서 임신 준비 중일 때 치료",
+ "options_clean": [
+  "클로미펜",
+  "metformin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['230'] extra=['20', '30']",
+ "explanation_raw": "추가)FBS 126정도는 확실하고 hba1c는 7점대였던듯 체중이 10kg인가 늘었다고 내원한것같기도. 다른보기에 metformin도 있었습니다 metformin은 병용투여약이라 클로미펜이 답일듯 -A1c 7보다 낮았던걸로 기억해요"
+}

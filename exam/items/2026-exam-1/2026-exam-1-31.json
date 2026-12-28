@@ -1,0 +1,29 @@
+{
+ "src_page": 4,
+ "qnum": "1교시 31",
+ "stem": "복부초음파 사진. acoustic shadow 없고 용종으로 보임. 1.3cm 치료는?",
+ "options": [
+  "경과관찰",
+  "담낭절제술"
+ ],
+ "answer": "2",
+ "answer_source": "교재",
+ "explanation": "정답은 2) 담낭절제술이다. 교재는 담낭용종이 1cm 이상이면 담낭절제술을 권장하고, 6~9mm 용종과 담석이 동반된 경우에도 권장한다고 설명한다. 문제의 용종은 1.3cm로 1cm 기준을 넘으므로 담낭절제술 권장 대상에 해당한다. 교재가 든 concerning feature는 벽비후, 무경성, 유의한 성장이지만, 이 문항은 크기 기준만으로도 수술 권장 대상이다. 경과관찰은 1cm 이상 용종에 대한 교재의 권장 치료로 제시되지 않으므로 선택하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [
+  "복부초음파 사진"
+ ],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2026-exam-1",
+ "id": "2026-exam-1-31",
+ "stem_clean": "복부초음파 사진. acoustic shadow 없고 용종으로 보임. 1.3cm 치료는?",
+ "options_clean": [
+  "경과관찰",
+  "담낭절제술"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['shadow'] extra=[]"
+}

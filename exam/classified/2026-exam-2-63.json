@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-2-63",
+ "division": "정형외과",
+ "topic": "고관절/대퇴부",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "외측 대퇴 표피 신경 포착(meralgia paresthetica)",
+ "also": [
+  {
+   "division": "신경과",
+   "topic": "말초신경 / 신경이음부 / 근육 질환",
+   "subtopic": null,
+   "confidence": 0.7,
+   "reason": "말초 감각신경 포착"
+  }
+ ]
+}

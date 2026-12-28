@@ -1,0 +1,40 @@
+{
+ "src_page": 14,
+ "qnum": "2교시 85",
+ "stem": "족보문제 그대로 8세 남아가 학교만 가려고 하면 복통을 호소한다. 막상 학교에 가면 잘논다. 치료는??",
+ "options": [
+  "propranolol",
+  "carbamazepine",
+  "fluoxetine",
+  "haloperidol",
+  "lorazepam"
+ ],
+ "answer": "3",
+ "answer_source": "원문",
+ "explanation": "정답은 3) fluoxetine입니다. 교재에서 학교 가기 싫어하는 아이의 분리불안장애 치료로 TCA(imipramine)와 SSRI(Fluoxetine)를 제시한다. 이 사례는 학교에 가려 하면 복통을 호소하지만 학교에서는 잘 지내는 학교 거부 양상으로 분리불안장애 범위에서 fluoxetine을 고려할 수 있다. Haloperidol은 틱 장애 치료에 쓰이는 약물이므로 이 사례의 1차 선택으로 보지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-85",
+ "stem_raw": "족보문제 그대로 8세 남아가 학교만 가려고 하면 복통을 호소한다. 막상 학교에 가면 잘논다. 치료는??",
+ "stem_clean": "8세 남아가 학교에 가려고만 하면 복통을 호소한다. 막상 학교에 가면 잘 논다. 치료는 무엇인가?",
+ "options_raw": [
+  "propranolol",
+  "carbamazepine",
+  "fluoxetine",
+  "haloperidol",
+  "lorazepam"
+ ],
+ "options_clean": [
+  "propranolol",
+  "carbamazepine",
+  "fluoxetine",
+  "haloperidol",
+  "lorazepam"
+ ],
+ "rewrite": "ok"
+}

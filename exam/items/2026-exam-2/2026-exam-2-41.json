@@ -1,0 +1,22 @@
+{
+ "src_page": 8,
+ "qnum": "2교시 41",
+ "stem": "급성 부비동염. 얼굴에 압통있음. 치료는?",
+ "options": [],
+ "answer": "amoxillin/clavulanate",
+ "answer_source": "원문",
+ "explanation": "부비동염은 코막힘, 두통, 안면통증, 후비루를 보이며 증상 기간과 전신 증상 유무가 치료 방향을 결정한다. 교재는 10일 이하이면 대증요법과 생리식염수 비강세척을 시행한다고 제시한다. 10일 이상이거나 심한 안면통, 고열, 화농성비루가 있으면 Amoxicillin-clavulanate 또는 Amoxicillin을 사용한다. 페니실린 알레르기 시에는 Doxycycline, 3rd Cepha, FQ를 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-41",
+ "stem_raw": "급성 부비동염. 얼굴에 압통있음. 치료는?",
+ "stem_clean": "급성 부비동염으로 얼굴에 압통이 있다. 치료는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

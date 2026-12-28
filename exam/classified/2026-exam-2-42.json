@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-2-42",
+ "division": "소아과",
+ "topic": "세균감염",
+ "subtopic": null,
+ "confidence": 0.8,
+ "reason": "소아 A군 연쇄구균 인두염 의심, 신속항원 음성 시 인후도말배양으로 확인",
+ "also": [
+  {
+   "division": "이비인후과",
+   "topic": "구강 & 인후두",
+   "subtopic": null,
+   "confidence": 0.55,
+   "reason": "편도염/인두염의 임상 양상과 검사"
+  }
+ ]
+}

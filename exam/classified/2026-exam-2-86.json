@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-2-86",
+ "division": "정신과",
+ "topic": "기분장애",
+ "subtopic": null,
+ "confidence": 0.8,
+ "reason": "우울증과 신경병성 통증을 동반한 환자에서 SNRI 선택",
+ "also": [
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": null,
+   "confidence": 0.55,
+   "reason": "당뇨병성 말초신경병증 통증과 관련"
+  }
+ ]
+}

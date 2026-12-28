@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-1-37",
+ "division": "소화기",
+ "topic": "간기능 평가",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "AMA 양성 원발성 담즙성 담관염(PBC), UDCA 치료",
+ "also": [
+  {
+   "division": "소화기",
+   "topic": "간염",
+   "subtopic": null,
+   "confidence": 0.65,
+   "reason": "자가면역성 간질환 감별"
+  }
+ ]
+}

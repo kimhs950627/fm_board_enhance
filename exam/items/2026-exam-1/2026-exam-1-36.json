@@ -1,0 +1,42 @@
+{
+ "src_page": 4,
+ "qnum": "1교시 36",
+ "stem": "57세 남자 3개월 전부터 피로감 있어 내원함. 흡연력 없었고 음주력도 많지 않았던 것으로 기억. 황달/복수/ 간비대 등 없다. 혈액검사 결과 - CBC 정상 AST/ALT 60대/80 HBsAg/Ab (+/-) HBeAg/Ab (+/-) HBV dna 600만대 copies/ml 치료는?",
+ "options": [
+  "Cidofovir",
+  "Entecavir",
+  "Ledipasivir",
+  "Lamivudine",
+  "Prednisolone"
+ ],
+ "answer": "2",
+ "answer_source": "oe",
+ "explanation": "정답은 2번 Entecavir이다. 이 환자는 HBsAg 양성, HBeAg 양성, HBV DNA 600만대 copies/mL로 만성 B형 간염의 증식기이며 AST/ALT 상승을 동반한다. 교재 기준 HBeAg 양성 만성간염에서 HBV DNA가 20,000 이상이고 AST/ALT 상승 또는 간생검 이상이면 항바이러스 치료 대상이다. 만성 B형 간염의 치료제는 Tenofovir, Entecavir, Besifovir이므로 보기 중 Entecavir가 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2026-exam-1",
+ "id": "2026-exam-1-36",
+ "stem_raw": "57세 남자 3개월 전부터 피로감 있어 내원함. 흡연력 없었고 음주력도 많지 않았던 것으로 기억. 황달/복수/ 간비대 등 없다. 혈액검사 결과 - CBC 정상 AST/ALT 60대/80 HBsAg/Ab (+/-) HBeAg/Ab (+/-) HBV dna 600만대 copies/ml 치료는?",
+ "stem_clean": "57세 남자가 3개월 전부터 피로감을 느껴 내원하였다. 흡연력은 없었고, 음주력도 많지 않았던 것으로 기억한다. 황달, 복수, 간비대 등은 없다. 혈액검사 결과 - CBC 정상, AST/ALT 60대/80, HBsAg/Ab (+/-), HBeAg/Ab (+/-), HBV DNA 600만대 copies/mL. 치료는 무엇인가?",
+ "options_raw": [
+  "Cidofovir",
+  "Entecavir",
+  "Ledipasivir",
+  "Lamivudine",
+  "Prednisolone"
+ ],
+ "options_clean": [
+  "Cidofovir",
+  "Entecavir",
+  "Ledipasivir",
+  "Lamivudine",
+  "Prednisolone"
+ ],
+ "rewrite": "ok"
+}

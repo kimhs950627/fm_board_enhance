@@ -1,0 +1,22 @@
+{
+ "src_page": 2,
+ "qnum": "1교시 16",
+ "stem": "20대 남자 2개월전 발열 오한 설사 후 무릎 발 통증 무릎 및 발 중간지에 압통 천추압통 xray는 발에 osteophyte?(흰색 솜같이) 있었음",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "복기된 내용은 반응성 관절염(Reiter syndrome)에 해당하는 개념으로 볼 수 있다. 교재에서 반응성 관절염은 보통 Chlamydia 감염 후 발생하며 HLA-B27과 연관된다. 관절염, 요도염, 결막염, 피부병변이 나타나고 비대칭성 하부 관절염과 발바닥 각화성 병변이 흔하다. 다만 설사 후 발병이나 X-ray의 osteophyte 소견은 교재에 없어 정답 선지는 고르지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2026-exam-1",
+ "id": "2026-exam-1-16",
+ "stem_raw": "20대 남자 2개월전 발열 오한 설사 후 무릎 발 통증 무릎 및 발 중간지에 압통 천추압통 xray는 발에 osteophyte?(흰색 솜같이) 있었음",
+ "stem_clean": "20대 남자가 2개월 전 발열, 오한, 설사 후 무릎과 발 통증, 무릎 및 발 중간지에 압통, 천추압통이 있었고, X-ray상 발에 osteophyte?(흰색 솜같이)가 있었다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

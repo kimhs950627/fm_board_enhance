@@ -90,9 +90,13 @@
     }).join("");
     var hasAns = !!String(it.answer || "").trim();
     var expl = it.explanation || "";
+    var cats = (it.cats && it.cats.length) ? it.cats : [{ div: it.div, topic: it.topic }];
+    var divs = Array.from(new Set(cats.map(function (c) { return c.div; })));
+    var topics = Array.from(new Set(cats.map(function (c) { return c.topic; })));
     return '<article class="exam-q" id="' + esc(it.id) + '" data-id="' + esc(it.id) + '"' +
-      ' data-div="' + esc(it.div) + '" data-kind="' + esc(it.kind) + '" data-year="' + esc(it.year) + '"' +
-      ' data-topic="' + esc(it.topic || "") + '">' +
+      ' data-div="' + esc(it.div) + '" data-divs="' + esc(divs.join("|")) + '"' +
+      ' data-kind="' + esc(it.kind) + '" data-year="' + esc(it.year) + '"' +
+      ' data-topic="' + esc(it.topic || "") + '" data-topics="' + esc(topics.join("|")) + '">' +
       '<div class="exam-qhead"><span class="exam-badge">' + badge + '</span>' +
       '<span class="exam-qno">' + esc(it.qnum || "") + "</span></div>" +
       '<div class="exam-stem">' + mdHtml(it.stem) + "</div>" +
@@ -131,8 +135,8 @@
   function yearKey(q) { return q.dataset.year + "|" + q.dataset.kind; }
 
   function matches(q) {
-    if (anySel(divSel) && !divSel[q.dataset.div]) return false;
-    if (anySel(topicSel) && !topicSel[q.dataset.topic]) return false;
+    if (anySel(divSel) && !(q.dataset.divs || q.dataset.div || "").split("|").some(function (d) { return divSel[d]; })) return false;
+    if (anySel(topicSel) && !(q.dataset.topics || q.dataset.topic || "").split("|").some(function (t) { return topicSel[t]; })) return false;
     if (anySel(yearSel) && !yearSel[yearKey(q)]) return false;
     return true;
   }

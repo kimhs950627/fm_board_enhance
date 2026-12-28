@@ -1,0 +1,25 @@
+{
+ "src_page": 10,
+ "qnum": "1교시 91",
+ "stem": "사진3개나오고 svc synd. 증상 주면서 푸는 문제였습니다\n상대정맥증후군 ? Chest CT에서 우측 폐문부에 irregular mass 덩어리 큰것 보이고\n가슴피부에 정맥 쪼글쪼글 확장되어있는사진 있고… 두통 안면부종? 이런 증상 있었던 듯..",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "복원이 짧고 보기가 없어 정답은 확정하지 않습니다. 우측 폐문부 종괴와 안면부종, 두통, 흉벽 측부정맥 확장은 악성 상대정맥증후군에 합당합니다.[1] 진단은 임상 소견과 조영 증강 흉부 CT로 하며, 폐암이 의심되면 치료 전 조직학적 확진을 권고합니다.[1][2][3] 다만 기도폐쇄나 뇌부종 등 생명 위협 증상이 있으면 ABC 안정화 후 스텐트 등 즉시 혈관내 치료를 하고 조직검사는 뒤로 미룹니다.[5] 방사선이나 스테로이드를 먼저 쓰면 조직 진단이 어려워질 수 있습니다.[4]\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
+ "images_hint": [
+  "사진3개",
+  "Chest CT에서 우측 폐문부에 irregular mass 덩어리 큰것",
+  "가슴피부에 정맥 쪼글쪼글 확장되어있는사진"
+ ],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2026-exam-1",
+ "id": "2026-exam-1-91",
+ "stem_clean": "사진3개나오고 svc synd. 증상 주면서 푸는 문제였습니다\n상대정맥증후군 ? Chest CT에서 우측 폐문부에 irregular mass 덩어리 큰것 보이고\n가슴피부에 정맥 쪼글쪼글 확장되어있는사진 있고… 두통 안면부종? 이런 증상 있었던 듯..",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['3', 'irregular', 'mass', 'svc', 'synd'] extra=[]"
+}

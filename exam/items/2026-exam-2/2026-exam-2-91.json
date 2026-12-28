@@ -1,0 +1,23 @@
+{
+ "src_page": 14,
+ "qnum": "2교시 91",
+ "stem": "하지불안증후군 지문 나왔습니다.",
+ "options": [],
+ "answer": "pramipexole~가바팬틴",
+ "answer_source": "원문",
+ "explanation": "하지불안증후군은 주로 밤에 다리 불편 감각과 움직이고 싶은 충동을 보이며 움직이면 증상이 완화된다. 비약물치료로 카페인, 알코올, 니코틴 제한과 적당한 운동을 시행하고 ferritin ≤50이면 철분보충을 고려한다. 국내 TOC는 dopamine agonist이며 1차 약물은 Pramipexole, Ropinirole이고, 미국 가이드라인에서는 Gabapentinoid가 1차 치료제로 바뀌었다. 말초신경병증이 동반되면 Gabapentin, Pregabalin을, 수면장애가 있으면 Clonazepam을, 중증에서는 Tramadol, Oxycodone을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-91",
+ "stem_raw": "하지불안증후군 지문 나왔습니다.",
+ "stem_clean": "하지불안증후군에 관한 지문이 제시되었다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "explanation_raw": "선택지에 없었습니다"
+}

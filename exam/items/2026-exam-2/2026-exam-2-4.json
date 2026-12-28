@@ -1,0 +1,42 @@
+{
+ "src_page": 1,
+ "qnum": "2교시 4",
+ "stem": "60세 남자 건강검진 이상으로 내원함. 소화불량 욕지기 있음. 작년 여름휴가 때 민물생선 회를 먹었다. 다음은 복부초음파(사진1,2), 대변검사 (사진3)이다. 치료는?",
+ "options": [
+  "albendazole",
+  "praziquantel",
+  "metronidazole",
+  "udca",
+  "laparoscopic cholecystectomy"
+ ],
+ "answer": "2",
+ "answer_source": "교재",
+ "explanation": "정답은 2) praziquantel이다. 민물고기 생식을 한 환자에서 간흡충증을 의심하며, 교재는 간흡충증의 위험인자로 민물고기 생식을 제시한다. 간흡충증의 치료는 praziquantel이다. Albendazole은 장내선충증·회충증·요충증 등에 사용하는 약물로 제시되어 있어 간흡충증 치료와 구분된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [
+  "복부초음파(사진1,2)",
+  "대변검사 (사진3)"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-4",
+ "images": [
+  "exam/images/2026-exam-2/p0001-2.webp"
+ ],
+ "stem_clean": "60세 남자 건강검진 이상으로 내원함. 소화불량 욕지기 있음. 작년 여름휴가 때 민물생선 회를 먹었다. 다음은 복부초음파(사진1,2), 대변검사 (사진3)이다. 치료는?",
+ "options_clean": [
+  "albendazole",
+  "praziquantel",
+  "metronidazole",
+  "udca",
+  "laparoscopic cholecystectomy"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['12'] extra=['1', '2']",
+ "explanation_raw": "사진1,2는 a사진 하나씩 완전 비슷하게 나왔고 사진3은 화질 구지였어요. 간흡충 case"
+}

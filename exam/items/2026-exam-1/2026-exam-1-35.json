@@ -1,0 +1,36 @@
+{
+ "src_page": 4,
+ "qnum": "1교시 35",
+ "stem": "45세 여자 1일전부터 배가 아파서 내원했다. 구역 구토 식욕부진이 동반되었다. 37도 체온 제외 vs stable. hx 고혈압 고지혈증(과거력 확실하지 않음) 장음이 약간 감소 되었고 아랫배에 압통과 반발압통이 있었다. lab wbc약간 상승, crp 상승, 그 외 amylase 포함 이상 없음. 복부 xray - ileus…? 잘 모르겠습니다 복부 ct 두개 - appe? 조치는?",
+ "options": [
+  "수술",
+  "항응고제",
+  "항결핵제",
+  "항생제",
+  "nsaid"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "복부 CT 소견이 불확실해 정답을 확정할 수 없습니다. 하복부 통증, 구역·구토, 식욕부진, WBC·CRP 상승, 국소 압통과 반발압통은 급성 충수염에 부합하며, CT에서 충수염이 확인되고 복막자극이 있으면 수술이 우선입니다[1][2]. 항생제 단독은 CT로 확인된 비복잡성 충수염에서 선택적으로 고려하지만 복막염 환자는 대개 제외됩니다[1][4]. 항응고제·항결핵제·NSAID는 원인 치료가 아니므로 적절하지 않습니다[2].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
+ "images_hint": [
+  "복부 xray",
+  "복부 ct 두개"
+ ],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2026-exam-1",
+ "id": "2026-exam-1-35",
+ "stem_clean": "45세 여자 1일전부터 배가 아파서 내원했다. 구역 구토 식욕부진이 동반되었다. 37도 체온 제외 vs stable. hx 고혈압 고지혈증(과거력 확실하지 않음) 장음이 약간 감소 되었고 아랫배에 압통과 반발압통이 있었다. lab wbc약간 상승, crp 상승, 그 외 amylase 포함 이상 없음. 복부 xray - ileus…? 잘 모르겠습니다 복부 ct 두개 - appe? 조치는?",
+ "options_clean": [
+  "수술",
+  "항응고제",
+  "항결핵제",
+  "항생제",
+  "nsaid"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['amylase', 'crp', 'ileus', 'lab', 'stable'] extra=[]"
+}

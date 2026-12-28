@@ -1,0 +1,23 @@
+{
+ "src_page": 5,
+ "qnum": "1교시 37",
+ "stem": "50세 여자, 피로로 내원 AMA positive 치료는?",
+ "options": [],
+ "answer": "UDCA",
+ "answer_source": "원문",
+ "explanation": "복기된 상황에서 AMA 양성은 원발성 담즙성 담관염(PBC)을 시사하는 특징적 소견으로 교재에 정리되어 있다. PBC는 담즙 정체로 ALP와 GGT가 상승하는 질환으로 설명되며, AMA 양성 여부가 진단적 단서로 제시된다. 교재에서는 PBC의 1차 치료를 UDCA로 명시하고 있다. 따라서 AMA 양성 소견을 보인 경우 PBC의 담즙 정체 개념과 UDCA를 이용한 1차 치료 원칙을 함께 연결해 이해한다. 이러한 연결은 AMA 양성 환자에서 PBC를 먼저 고려하고 UDCA 치료를 적용하는 기본 개념으로 요약된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2026-exam-1",
+ "id": "2026-exam-1-37",
+ "stem_raw": "50세 여자, 피로로 내원 AMA positive 치료는?",
+ "stem_clean": "50세 여자, 피로로 내원. AMA positive. 치료는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok",
+ "explanation_raw": "기록된 정답은 UDCA이다. 다만 제공된 교재 발췌에는 AMA 양성 질환이나 UDCA 치료에 관한 내용이 없어, 이 문항의 개념을 교재 범위 안에서 구체적으로 정리할 수 없다. 교재는 B형·C형·A형 간염의 진단과 전파, 치료 목표를 다루는 데 그치고 있다. 따라서 short 문항으로서 기록된 정답은 유지하되, 교재에 없는 근거를 추가로 채우지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다."
+}

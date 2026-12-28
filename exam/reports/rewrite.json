@@ -1,7 +1,7 @@
 {
  "stats": {
-  "ok": 1518,
-  "reject": 783
+  "ok": 1554,
+  "reject": 824
  },
  "rejected": [
   {
@@ -3135,6 +3135,174 @@
   {
    "id": "2025-training-2-89",
    "why": "token_mismatch missing=['0.6', '0.60', '118', '12.7', '138'] extra=[]"
+  },
+  {
+   "id": "2026-exam-1-22",
+   "why": "token_mismatch missing=['abscess', 'fever', 'lab', 'leukocytosis', 'stable'] extra=['d-dimer']"
+  },
+  {
+   "id": "2026-exam-1-31",
+   "why": "token_mismatch missing=['shadow'] extra=[]"
+  },
+  {
+   "id": "2026-exam-1-25",
+   "why": "token_mismatch missing=['5', 'pylori'] extra=[]"
+  },
+  {
+   "id": "2026-exam-1-28",
+   "why": "token_mismatch missing=['2.', '67'] extra=['ki-67']"
+  },
+  {
+   "id": "2026-exam-1-33",
+   "why": "token_mismatch missing=[] extra=['1', '2', '3', '4']"
+  },
+  {
+   "id": "2026-exam-1-35",
+   "why": "token_mismatch missing=['amylase', 'crp', 'ileus', 'lab', 'stable'] extra=[]"
+  },
+  {
+   "id": "2026-exam-1-5",
+   "why": "token_mismatch missing=[] extra=['1', '2', '4', '5']"
+  },
+  {
+   "id": "2026-exam-1-42",
+   "why": "json"
+  },
+  {
+   "id": "2026-exam-1-60",
+   "why": "token_mismatch missing=[] extra=['1', '2', '3', '4', '5']"
+  },
+  {
+   "id": "2026-exam-1-53",
+   "why": "token_mismatch missing=['2'] extra=[]"
+  },
+  {
+   "id": "2026-exam-1-6",
+   "why": "token_mismatch missing=[] extra=['1', '3', '4', '5']"
+  },
+  {
+   "id": "2026-exam-1-63",
+   "why": "token_mismatch missing=['dre'] extra=[]"
+  },
+  {
+   "id": "2026-exam-1-61",
+   "why": "token_mismatch missing=['4', 'atorvastatin', 'tia'] extra=[]"
+  },
+  {
+   "id": "2026-exam-1-85",
+   "why": "token_mismatch missing=['negative', 'positive'] extra=[]"
+  },
+  {
+   "id": "2026-exam-1-71",
+   "why": "token_mismatch missing=['ige'] extra=['pheniramine']"
+  },
+  {
+   "id": "2026-exam-1-91",
+   "why": "token_mismatch missing=['3', 'irregular', 'mass', 'svc', 'synd'] extra=[]"
+  },
+  {
+   "id": "2026-exam-1-95",
+   "why": "token_mismatch missing=['carboxy', 'jak2', 'plt', 'polysomonography'] extra=['2', 'carboxyhemoglobin', 'janus', 'kinase', 'polysomnography']"
+  },
+  {
+   "id": "2026-exam-2-10",
+   "why": "token_mismatch missing=['lab'] extra=[]"
+  },
+  {
+   "id": "2026-exam-2-14",
+   "why": "token_mismatch missing=['acyclovir'] extra=['1', '2', '3']"
+  },
+  {
+   "id": "2026-exam-2-16",
+   "why": "token_mismatch missing=[] extra=['1', '3', '4']"
+  },
+  {
+   "id": "2026-exam-2-24",
+   "why": "token_mismatch missing=['230'] extra=['20', '30']"
+  },
+  {
+   "id": "2026-exam-2-20",
+   "why": "json"
+  },
+  {
+   "id": "2026-exam-2-25",
+   "why": "token_mismatch missing=['0.92', '12', '125', '160', '185'] extra=['0.92.', '1', '12.', '125.', '160.']"
+  },
+  {
+   "id": "2026-exam-2-4",
+   "why": "token_mismatch missing=['12'] extra=['1', '2']"
+  },
+  {
+   "id": "2026-exam-2-33",
+   "why": "json"
+  },
+  {
+   "id": "2026-exam-2-28",
+   "why": "json"
+  },
+  {
+   "id": "2026-exam-2-36",
+   "why": "token_mismatch missing=['b2-agonist'] extra=['agonist']"
+  },
+  {
+   "id": "2026-exam-2-42",
+   "why": "json"
+  },
+  {
+   "id": "2026-exam-2-6",
+   "why": "token_mismatch missing=['positive'] extra=[]"
+  },
+  {
+   "id": "2026-exam-2-58",
+   "why": "token_mismatch missing=['ekg', 'fib', 'lab'] extra=['a-fib']"
+  },
+  {
+   "id": "2026-exam-2-63",
+   "why": "token_mismatch missing=['dtr', 'slrt'] extra=[]"
+  },
+  {
+   "id": "2026-exam-2-55",
+   "why": "token_mismatch missing=[] extra=['1', '2', '3', '4']"
+  },
+  {
+   "id": "2026-exam-2-61",
+   "why": "token_mismatch missing=['bp140', 'ccb', 'thiazide'] extra=['140']"
+  },
+  {
+   "id": "2026-exam-2-70",
+   "why": "token_mismatch missing=[] extra=['2', '3']"
+  },
+  {
+   "id": "2026-exam-2-66",
+   "why": "token_mismatch missing=['chest', 'pericardial', 'pericarditis'] extra=[]"
+  },
+  {
+   "id": "2026-exam-2-82",
+   "why": "token_mismatch missing=['lab', 'naltrexon', 'normal'] extra=['naltrexone']"
+  },
+  {
+   "id": "2026-exam-2-84",
+   "why": "token_mismatch missing=[] extra=['1', '2', '3']"
+  },
+  {
+   "id": "2026-exam-2-86",
+   "why": "token_mismatch missing=['560'] extra=['50', '60']"
+  },
+  {
+   "id": "2026-exam-2-71",
+   "why": "json"
+  },
+  {
+   "id": "2026-exam-2-99",
+   "why": "token_mismatch missing=['vitb12'] extra=['b12']"
+  },
+  {
+   "id": "2026-exam-2-9",
+   "why": "token_mismatch missing=['azythronycin', 'stable'] extra=['azithromycin']"
   }
- ]
+ ],
+ "merged_2026": {
+  "ok": 36,
+  "reject": 41
+ }
 }

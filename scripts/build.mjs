@@ -747,11 +747,31 @@ function buildIndex(tree, base, css, changelog) {
         const file = path.join(classifiedDir, `${item.id}.json`);
         let cls = null;
         try { cls = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : null; } catch { cls = null; }
-        const division = (cls && cls.division) || "기타";
-        const topic = (cls && cls.topic && cls.topic !== "기타") ? cls.topic : "";
-        (topics[division] ||= {});
-        if (topic) topics[division][topic] = (topics[division][topic] || 0) + 1;
-        divCounts[division] = (divCounts[division] || 0) + 1;
+        const cats = [];
+        const seenCat = new Set();
+        const pushCat = (c) => {
+          if (!c || !c.division) return;
+          const key = `${c.division}\u0000${c.topic || ""}`;
+          if (seenCat.has(key)) return;
+          seenCat.add(key);
+          cats.push({ division: c.division, topic: c.topic || "" });
+        };
+        if (cls) {
+          pushCat(cls);
+          for (const a of cls.also || []) pushCat(a);
+        }
+        if (!cats.length) pushCat({ division: "기타", topic: "기타" });
+        const seenDiv = new Set();
+        for (const c of cats) {
+          const division = c.division || "기타";
+          const topic = (c.topic && c.topic !== "기타") ? c.topic : "";
+          (topics[division] ||= {});
+          if (topic) topics[division][topic] = (topics[division][topic] || 0) + 1;
+          if (!seenDiv.has(division)) {
+            seenDiv.add(division);
+            divCounts[division] = (divCounts[division] || 0) + 1;
+          }
+        }
         const yk = `${item.year}|${item.kind}`;
         if (!yearGroups[yk]) yearGroups[yk] = { key: yk, year: item.year, kind: item.kind, count: 0 };
         yearGroups[yk].count += 1;

@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-1-55",
+ "division": "신경과",
+ "topic": "감염질환",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "Kernig 양성, 뇌척수액 호중구 우세 및 저포도당으로 세균성 뇌수막염 진단 및 경험적 항생제 치료",
+ "also": [
+  {
+   "division": "감염",
+   "topic": "지역사회획득감염",
+   "subtopic": null,
+   "confidence": 0.55,
+   "reason": "지역사회에서 발생한 세균성 뇌수막염"
+  }
+ ]
+}

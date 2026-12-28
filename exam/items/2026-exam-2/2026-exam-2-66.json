@@ -1,0 +1,21 @@
+{
+ "src_page": 12,
+ "qnum": "2교시 66",
+ "stem": "숨 깊이 들이쉴때 악화되고 몸을 앞으로 굽히면 호전되는 흉통. 심음이 희미하게 들림. EKG는 Pericarditis EKG가 아니라 정상을 줬음. 근데 chest CT상에서 Pericardial fluid가 증가되어 보였음. 치료는?",
+ "options": [],
+ "answer": "Ibuprofen",
+ "answer_source": "원문",
+ "explanation": "교재에서 급성 바이러스성 심낭염의 전형적 흉통은 흡기와 기침 시 악화된다고 정리한다. 치료는 원인 질환 치료와 함께 NSAIDs(Aspirin, Ibuprofen)를 사용하고 Colchicine을 병용할 수 있다. 심장압전은 저혈압, 경정맥 확장, 심음 감소의 Beck triad와 pulsus paradoxus로 의심하며 Echo로 진단한다. 복기된 심낭삼출 상황에서 Ibuprofen은 교재의 NSAIDs 치료 범위에 해당하나, 짧은 복원만으로 정답 선지를 확정하지는 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-66",
+ "stem_clean": "숨 깊이 들이쉴때 악화되고 몸을 앞으로 굽히면 호전되는 흉통. 심음이 희미하게 들림. EKG는 Pericarditis EKG가 아니라 정상을 줬음. 근데 chest CT상에서 Pericardial fluid가 증가되어 보였음. 치료는?",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['chest', 'pericardial', 'pericarditis'] extra=[]"
+}

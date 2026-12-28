@@ -1,0 +1,22 @@
+{
+ "src_page": 9,
+ "qnum": "1교시 82",
+ "stem": "족보 열성 경련\n5분 이하 경련 하고 지금은 열만 남음",
+ "options": [],
+ "answer": "aap",
+ "answer_source": "원문",
+ "explanation": "기록된 정답은 aap이다. 교재는 10분 이상 지속되는 열성 경련을 지속형으로 구분하고 Diazepam, Lorazepam을 정주 또는 항문으로 투여한다고 설명한다. 지속성 경련 상태는 응급 상황으로 산소 공급 및 기도 확보가 최우선이다. 간질 가족력이 있는 경우 EEG 촬영을 통해 뇌전증 이행 가능성을 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2026-exam-1",
+ "id": "2026-exam-1-82",
+ "stem_raw": "족보 열성 경련\n5분 이하 경련 하고 지금은 열만 남음",
+ "stem_clean": "가족력상 열성 경련이 있고, 5분 이하의 경련 후 현재는 발열만 남아 있다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "ok"
+}

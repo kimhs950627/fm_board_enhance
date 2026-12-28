@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-2-85",
+ "division": "정신과",
+ "topic": "소아, 청소년 정신의학",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "학교 거부와 신체 증상을 보이는 소아 불안 관련 치료",
+ "also": [
+  {
+   "division": "소아과",
+   "topic": "아동기 정신장애",
+   "subtopic": null,
+   "confidence": 0.75,
+   "reason": "학령기 아동의 정신·행동 문제"
+  }
+ ]
+}

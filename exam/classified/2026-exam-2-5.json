@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-2-5",
+ "division": "피부과",
+ "topic": "진균 피부질환",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "등 상부에 퍼진 비소양성 병변은 어루러기(지루성 피부염 등 감별)로, 광범위 진균 피부질환 치료로 이트라코나졸 경구를 고려",
+ "also": [
+  {
+   "division": "감염",
+   "topic": "진균 감염",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": "피부 진균 감염의 치료 선택"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "src_page": 3,
+ "qnum": "1교시 22",
+ "stem": "72세 남성 3일전부터 시작된 우측 상복부 통증을 주소로 내원함. 고혈압 당뇨 알코올성 간질환 과거력 있으며 경구혈당강하제 항고혈압약제 복용중임. 발열 오심 구토 식욕부진 증상 동반되었으며 신체진찰상 우측 상복부 압통과 반발압통 관찰됨. fever 37.8 도 있었으며 v/s stable, leukocytosis, CRP 상승 d dimer상승 등 lab 소견 있었음. 복부 xray 사진과 APCT상 liver abscess 로 생각되는 간내 조영증강 소견 있었습니다.",
+ "options": [
+  "경과관찰",
+  "항생제 투여",
+  "경피적 흡인",
+  "간절제",
+  "간생검"
+ ],
+ "answer": "3",
+ "answer_source": "교재",
+ "explanation": "정답은 3) 경피적 흡인이다. 교재는 간농양의 치료로 항생제와 경피적 배액을 함께 제시한다. 환자는 발열, 우상복부 통증과 압통, 백혈구 증가 및 CRP 상승, 영상에서 간농양 소견을 보여 배액이 필요한 상황으로 볼 수 있다. 항생제 단독인 2)는 교재의 병합 치료와 맞지 않고, 경과관찰이나 간생검은 제시된 치료가 아니다. 간절제도 교재에 간농양의 기본 치료로 제시되지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2026-exam-1",
+ "id": "2026-exam-1-22",
+ "stem_clean": "72세 남성 3일전부터 시작된 우측 상복부 통증을 주소로 내원함. 고혈압 당뇨 알코올성 간질환 과거력 있으며 경구혈당강하제 항고혈압약제 복용중임. 발열 오심 구토 식욕부진 증상 동반되었으며 신체진찰상 우측 상복부 압통과 반발압통 관찰됨. fever 37.8 도 있었으며 v/s stable, leukocytosis, CRP 상승 d dimer상승 등 lab 소견 있었음. 복부 xray 사진과 APCT상 liver abscess 로 생각되는 간내 조영증강 소견 있었습니다.",
+ "options_clean": [
+  "경과관찰",
+  "항생제 투여",
+  "경피적 흡인",
+  "간절제",
+  "간생검"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['abscess', 'fever', 'lab', 'leukocytosis', 'stable'] extra=['d-dimer']"
+}

@@ -1,0 +1,34 @@
+{
+ "src_page": 7,
+ "qnum": "2교시 36",
+ "stem": "60대 남성 3개월 전부터 호흡곤란 악화되어 내원. 아침에 일어나면 기침, 가래 있었으며 언덕을 오를 때 숨이 차다. 40갑년 흡연력 있었다.\nCBC, PFT, Chest X-ray, HRCT 결과는 다음과 같다. 진단은?\n\nCBC: 정상 소견\n\n PFT: (L는 기억 못하겠고 %만 대략적으로 적음)\n                B2-agonist 투약 전    투약 후       변화량\n        FVC         70%대(?)        70%대(?)        8%\n        FEV1           53%              58%              5%\n       FEV1/FVC   52%              52%\nCXR: 혈관음영이 아주 살짝 증가해보이는 것 외엔 뚜렷하게 이상소견은 안보였음\n\nHRCT (2장): 국소적으로 emphysematous하게 보이는 사진 1장 + 아주 경미한 bronchiectasis 소견 (signet ring sign) 보이는 사진 1장 제시됨",
+ "options": [
+  "천식",
+  "과민폐렴",
+  "비정형폐렴",
+  "간질성폐질환",
+  "만성폐쇄성폐질환"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": "정답은 5) 만성폐쇄성폐질환이다. 40갑년 흡연력과 만성 기침·가래·운동 시 호흡곤란이 있고, 폐기능검사에서 FEV1/FVC가 52%로 70% 미만이다. HRCT의 폐기종 소견도 COPD에 부합한다. 천식 등 다른 선택지는 교재의 COPD 진단 기준과 흡연력·폐기종 소견을 설명하지 못한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-36",
+ "stem_clean": "60대 남성 3개월 전부터 호흡곤란 악화되어 내원. 아침에 일어나면 기침, 가래 있었으며 언덕을 오를 때 숨이 차다. 40갑년 흡연력 있었다.\nCBC, PFT, Chest X-ray, HRCT 결과는 다음과 같다. 진단은?\n\nCBC: 정상 소견\n\n PFT: (L는 기억 못하겠고 %만 대략적으로 적음)\n                B2-agonist 투약 전    투약 후       변화량\n        FVC         70%대(?)        70%대(?)        8%\n        FEV1           53%              58%              5%\n       FEV1/FVC   52%              52%\nCXR: 혈관음영이 아주 살짝 증가해보이는 것 외엔 뚜렷하게 이상소견은 안보였음\n\nHRCT (2장): 국소적으로 emphysematous하게 보이는 사진 1장 + 아주 경미한 bronchiectasis 소견 (signet ring sign) 보이는 사진 1장 제시됨",
+ "options_clean": [
+  "천식",
+  "과민폐렴",
+  "비정형폐렴",
+  "간질성폐질환",
+  "만성폐쇄성폐질환"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['b2-agonist'] extra=['agonist']",
+ "explanation_raw": "ct empysema 소견이엇음 empysema 형 copd 의도한걸로 보임"
+}

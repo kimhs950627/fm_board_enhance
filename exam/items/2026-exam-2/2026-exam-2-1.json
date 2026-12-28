@@ -1,0 +1,37 @@
+{
+ "src_page": 1,
+ "qnum": "2교시 1",
+ "stem": "72세 남자. 엉덩이 사진. 여름에 악화 겨울 완화된다. 치료?",
+ "options": [
+  "terbinafine",
+  "hydrocortisone"
+ ],
+ "answer": "1",
+ "answer_source": "교재",
+ "explanation": "정답은 1) terbinafine이다. 교재에서 샅백선은 체부백선에 준해 치료하고, 체부백선에는 국소 항진균제 또는 경구 Terbinafine을 사용한다. Hydrocortisone은 항진균제가 아니므로 진균 감염 치료로 선택하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [
+  "엉덩이 사진",
+  "기저귀발진 같은 사진"
+ ],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-1",
+ "images": [
+  "exam/images/2026-exam-2/p0001-1.webp"
+ ],
+ "stem_raw": "72세 남자. 엉덩이 사진. 여름에 악화 겨울 완화된다. 치료?",
+ "stem_clean": "72세 남자 환자. 엉덩이 사진. 여름에 악화되고 겨울에 완화된다. 치료는 무엇인가?",
+ "options_raw": [
+  "terbinafine",
+  "hydrocortisone"
+ ],
+ "options_clean": [
+  "terbinafine",
+  "hydrocortisone"
+ ],
+ "rewrite": "ok"
+}

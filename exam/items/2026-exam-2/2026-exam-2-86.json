@@ -1,0 +1,21 @@
+{
+ "src_page": 14,
+ "qnum": "2교시 86",
+ "stem": "손/발 통증을 동반한 우울한 환자. 지문에 5,60대 여성, 우울함이 CC고, 고혈압, 당뇨 동반. 최근 1개월 전부터 손발에 신경통을 암시하는 통증 동반된다고 설명.",
+ "options": [],
+ "answer": "SNRI (duloxetine)",
+ "answer_source": "원문",
+ "explanation": "교재에서 SNRI에는 Venlafaxine과 Duloxetine이 있으며 우울증 치료에 사용한다고 정리한다. SNRI 부작용은 소화기증상, 성기능장애, 금단증상이고 용량의존적으로 혈압상승, 발한, 구갈이 나타날 수 있다. 당뇨 환자에서 발저림 등 말초신경병증 증상이 있으면 Metformin에 의한 vitamin B12 결핍도 확인하도록 되어 있다. 복기된 Duloxetine은 교재의 SNRI 항우울제 범위에 해당하나, 짧은 복원만으로 손발 통증에 대한 정답 선지를 확정하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-86",
+ "stem_clean": "손/발 통증을 동반한 우울한 환자. 지문에 5,60대 여성, 우울함이 CC고, 고혈압, 당뇨 동반. 최근 1개월 전부터 손발에 신경통을 암시하는 통증 동반된다고 설명.",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['560'] extra=['50', '60']"
+}

@@ -1,0 +1,31 @@
+{
+ "src_page": 10,
+ "qnum": "1교시 95",
+ "stem": "족보의 적혈구 증가증 문제와 유사 + 이전과 다르게 “비장비대” 소견을 줌\nHb만 증가, wbc/plt 정상, epo 증가? 흡연력 + 비장비대 로 기억함.\n\n다음 해야할 검사는?",
+ "options": [
+  "polysomonography?carboxy - hb",
+  "",
+  "",
+  "JAK2 V617F mutation (실제로는 더 길게 풀어서 풀네임)"
+ ],
+ "answer": "2",
+ "answer_source": "교재",
+ "explanation": "정답은 2) JAK2 V617F mutation이다. 교재에서 진성 적혈구 증가증은 JAK2 돌연변이를 동반하며 비장비대가 의심 소견으로 제시된다. 따라서 비장비대가 있는 적혈구 증가증에서는 JAK2 돌연변이를 확인하는 것이 교재 근거에 부합한다. 흡연은 상대적 적혈구 증가증의 원인으로 금연이 치료이며, 교재에는 polysomnography나 carboxy-Hb 검사가 제시되어 있지 않다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2026-exam-1",
+ "id": "2026-exam-1-95",
+ "stem_clean": "족보의 적혈구 증가증 문제와 유사 + 이전과 다르게 “비장비대” 소견을 줌\nHb만 증가, wbc/plt 정상, epo 증가? 흡연력 + 비장비대 로 기억함.\n\n다음 해야할 검사는?",
+ "options_clean": [
+  "polysomonography?carboxy - hb",
+  "",
+  "",
+  "JAK2 V617F mutation (실제로는 더 길게 풀어서 풀네임)"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['carboxy', 'jak2', 'plt', 'polysomonography'] extra=['2', 'carboxyhemoglobin', 'janus', 'kinase', 'polysomnography']"
+}

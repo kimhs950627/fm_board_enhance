@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-1-85",
+ "division": "부인과",
+ "topic": "성전파성 질환과 요로감염",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "VDRL 양성/TPHA 음성으로 비트레포네마 위양성을 판별하는 성전파성 질환 문항",
+ "also": [
+  {
+   "division": "신장, 비뇨기",
+   "topic": "성매개 감염",
+   "subtopic": null,
+   "confidence": 0.7,
+   "reason": "매독 검사 해석은 성매개 감염 영역에도 해당"
+  }
+ ]
+}

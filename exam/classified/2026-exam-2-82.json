@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-2-82",
+ "division": "정신과",
+ "topic": "물질 관련 및 중독성 장애",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "알코올 의존 금주 약물(날트렉손) 선택",
+ "also": [
+  {
+   "division": "가정의학",
+   "topic": "건강 증진의 주요 영역 / 음주",
+   "subtopic": null,
+   "confidence": 0.7,
+   "reason": "음주 문제 관리 및 금주 약물"
+  }
+ ]
+}

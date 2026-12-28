@@ -1,0 +1,31 @@
+{
+ "src_page": 3,
+ "qnum": "2교시 14",
+ "stem": "치료는?",
+ "options": [
+  "po acyclovir",
+  "스테로이드 연고",
+  "무피로신연고 등등"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "복원 내용만으로는 병변 양상과 환자 요인이 빠져 정답을 확정할 수 없다. 무피로신 연고는 꿀색 가피를 동반한 국소 농가진에서 선택하며, 경구 acyclovir는 초감염·면역저하·광범위 병변 등에서 고려한다.[1][2][3][4] 스테로이드 연고는 습진성 병변에 쓰고 감염성 병변에는 단독 사용하지 않는다. 군집성 소수포와 전구증상·재발력이 있으면 HSV, 소아의 꿀색 가피면 농가진을 감별한다.[1][4]\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-14",
+ "stem_clean": "치료는?",
+ "options_clean": [
+  "po acyclovir",
+  "스테로이드 연고",
+  "무피로신연고 등등"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['acyclovir'] extra=['1', '2', '3']"
+}

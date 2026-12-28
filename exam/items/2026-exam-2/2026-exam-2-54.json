@@ -1,0 +1,50 @@
+{
+ "src_page": 9,
+ "qnum": "2교시 54",
+ "stem": "70대 여성. 사고 이후 최근 재활치료중. 오늘 아침부터 호흡곤란 발생함. 치료는?",
+ "options": [
+  "",
+  "",
+  "IVC filter",
+  "",
+  "Embolectomy"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "정답을 확정할 수 없습니다. 보기에 항응고제나 혈전용해제가 없고 혈역학 상태도 제시되지 않아 급성 폐색전증의 치료 단계를 판단하기 어렵습니다. 급성 폐색전증의 기본 치료는 항응고요법이며, 혈역학적으로 불안정한 고위험 폐색전증에는 혈전용해제를 권고합니다.[1][2][3] 혈전용해제 금기면 카테터 기반 치료나 외과적 색전절제술을 고려할 수 있고, IVC 필터는 항응고 금기나 적정 항응고에도 재발한 경우에 선택적으로 사용합니다.[1][4]\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
+ "images_hint": [
+  "EKG",
+  "CXR",
+  "Lt. PTE 사진",
+  "비슷한 병변 위치의 사진 가져왔습니다"
+ ],
+ "flags": [
+  "split"
+ ],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-54",
+ "images": [
+  "exam/images/2026-exam-2/p0009-page.webp"
+ ],
+ "stem_raw": "70대 여성. 사고 이후 최근 재활치료중. 오늘 아침부터 호흡곤란 발생함. 치료는?",
+ "stem_clean": "70대 여성. 사고 이후 최근 재활 치료 중. 오늘 아침부터 호흡곤란이 발생함. 치료는?",
+ "options_raw": [
+  "",
+  "",
+  "IVC filter",
+  "",
+  "Embolectomy"
+ ],
+ "options_clean": [
+  "",
+  "",
+  "IVC filter",
+  "",
+  "Embolectomy"
+ ],
+ "rewrite": "ok"
+}

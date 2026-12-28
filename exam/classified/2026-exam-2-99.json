@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-2-99",
+ "division": "혈액종양",
+ "topic": "거대적혈모구 빈혈 ⊂ 대적혈구 빈혈",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "위궤양수술 후 MCV 증가·B12 감소 → B12 결핍성 거대적혈구 빈혈",
+ "also": [
+  {
+   "division": "소화기",
+   "topic": "소화성 궤양",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": "위궤양 수술 과거력"
+  }
+ ]
+}

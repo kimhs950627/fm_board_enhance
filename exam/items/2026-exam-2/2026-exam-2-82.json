@@ -1,0 +1,35 @@
+{
+ "src_page": 14,
+ "qnum": "2교시 82",
+ "stem": "금주 약 고르기 당뇨있음 lab normal",
+ "options": [
+  "quetiapine",
+  "thiamine",
+  "lorazepam",
+  "naltrexon",
+  "topiramate"
+ ],
+ "answer": "날트렉손",
+ "answer_source": "원문",
+ "explanation": "교재에서 알코올 의존 약물치료의 Naltrexone은 음주 욕구를 감소시키고 황홀감을 억제하며 간기능 저하에서 주의하도록 정리한다. Acamprosate는 금주 유지와 금주 후 불안·불면 등 신경 증상 완화에 초점을 두고, Disulfiram은 간기능 저하에서 사용하지 않는다. 금단 섬망에는 Lorazepam 등 BZD를 사용하고, 베르니케 증후군에는 Thiamine 결핍을 고려한다. 복기된 날트렉손은 교재의 금주 약물 범위에 해당하나 짧은 복원만으로 정답 번호를 확정하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-82",
+ "stem_clean": "금주 약 고르기 당뇨있음 lab normal",
+ "options_clean": [
+  "quetiapine",
+  "thiamine",
+  "lorazepam",
+  "naltrexon",
+  "topiramate"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['lab', 'naltrexon', 'normal'] extra=['naltrexone']"
+}

@@ -1,0 +1,29 @@
+{
+ "src_page": 12,
+ "qnum": "2교시 70",
+ "stem": "임신 35주 정기검진 태아 저성장 양수지수 10cm 제대도플러검사 자료 보여줌. 다음 조치는?",
+ "options": [
+  "NST",
+  "1주 후 도플러 재확인",
+  "C/S"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "이 문항은 제대도플러 결과가 제시되지 않아 정답을 확정할 수 없습니다. FGR에서는 제대동맥 도플러를 반복 시행하며 NST 같은 태아 안녕 검사를 함께 시행합니다.[2] 확장기 혈류가 남아 있고 양수량이 정상이며 동반 질환이 없는 FGR은 주 1~2회 산전 감시를 고려할 수 있습니다.[1] AEDV/REDV가 없으면 매주 CTG(NST)를 제안하지만, 도플러 이상이 있으면 입원과 분만 시기를 앞당기는 방향으로 판단이 달라집니다.[2]\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-70",
+ "stem_clean": "임신 35주 정기검진 태아 저성장 양수지수 10cm 제대도플러검사 자료 보여줌. 다음 조치는?",
+ "options_clean": [
+  "NST",
+  "1주 후 도플러 재확인",
+  "C/S"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=[] extra=['2', '3']"
+}

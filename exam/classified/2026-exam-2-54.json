@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-2-54",
+ "division": "심혈관",
+ "topic": "심부정맥혈전증 / 폐색전증",
+ "subtopic": null,
+ "confidence": 0.95,
+ "reason": "영상에서 좌측 폐색전증이 제시되고 치료 선택을 묻는 문항",
+ "also": [
+  {
+   "division": "응급의학",
+   "topic": "호흡기 응급의학",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": "급성 호흡곤란으로 응급실 내원한 폐색전증"
+  }
+ ]
+}

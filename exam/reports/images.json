@@ -62,5 +62,13 @@
  "2025-training-2": {
   "crops": 72,
   "assigned": 72
+ },
+ "2026-exam-1": {
+  "crops": 2,
+  "assigned": 2
+ },
+ "2026-exam-2": {
+  "crops": 10,
+  "assigned": 12
  }
 }

@@ -1,0 +1,33 @@
+{
+ "src_page": 6,
+ "qnum": "2교시 28",
+ "stem": "70세 남자가 최근 혈당이 잘 조절되지 않는다며 왔다. 20년 전부터 고혈압, 당뇨, 고지혈증으로 metformin 1000mg, telmisartan 40mg, rosuvastatin 10mg 복용중이다. 5년전 급성심근경색, 심부전 진단 후 약물치료 중이다. 171cm 80kg 130/85 84 18 36.7 조치는?\n\nFBS 165 Hba1c 8.5\nc-peptide 2.6\nBUN/Cr 22/1.1\nBNP 300(<100)",
+ "options": [
+  "insulin",
+  "glimepiride",
+  "vildagliptin",
+  "pioglitazone",
+  "Empagliflozin"
+ ],
+ "answer": "5",
+ "answer_source": "oe",
+ "explanation": "정답은 5) Empagliflozin이다. 교재는 심부전 환자에서 SGLT2 억제제(Dapagliflozin, Empagliflozin)가 당뇨 유무와 관계없이 심부전 입원율을 감소시킨다고 설명한다. 이 환자는 심근경색과 심부전 병력이 있으면서 혈당 조절이 불충분하므로 Empagliflozin 추가가 교재 근거에 부합한다. Pioglitazone은 체액 저류를 일으켜 심부전을 악화시키는 약물로 분류되므로 선택하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-28",
+ "stem_clean": "70세 남자가 최근 혈당이 잘 조절되지 않는다며 왔다. 20년 전부터 고혈압, 당뇨, 고지혈증으로 metformin 1000mg, telmisartan 40mg, rosuvastatin 10mg 복용중이다. 5년전 급성심근경색, 심부전 진단 후 약물치료 중이다. 171cm 80kg 130/85 84 18 36.7 조치는?\n\nFBS 165 Hba1c 8.5\nc-peptide 2.6\nBUN/Cr 22/1.1\nBNP 300(<100)",
+ "options_clean": [
+  "insulin",
+  "glimepiride",
+  "vildagliptin",
+  "pioglitazone",
+  "Empagliflozin"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "json"
+}

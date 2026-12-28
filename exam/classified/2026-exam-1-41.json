@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-1-41",
+ "division": "산과",
+ "topic": "산후관리",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "출산 10일 후 수유 중 발열과 유방 국소 압통·열감은 산후 유선염 관리",
+ "also": [
+  {
+   "division": "외과 총론",
+   "topic": "유방질환",
+   "subtopic": null,
+   "confidence": 0.7,
+   "reason": "수유성 유선염은 유방질환으로도 분류 가능"
+  }
+ ]
+}

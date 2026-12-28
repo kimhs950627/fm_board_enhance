@@ -447,8 +447,26 @@ function build() {
   // 문항은 JSON 으로 빼고 브라우저가 렌더한다(파일 크기·메모리 한계 회피)
   const itemsMain = items.filter((it) => (it.cls && it.cls.division) !== "기타");
   const itemsOther = items.filter((it) => (it.cls && it.cls.division) === "기타");
+  const catsOf = (it) => {
+    const cls = it.cls || {};
+    const raw = [];
+    if (cls.division) raw.push({ div: cls.division, topic: cls.topic || "기타", sub: cls.subtopic || null });
+    for (const a of cls.also || []) {
+      if (a && a.division) raw.push({ div: a.division, topic: a.topic || "기타", sub: a.subtopic || null });
+    }
+    if (!raw.length) raw.push({ div: "기타", topic: "기타", sub: null });
+    // 같은 (대단원, 소단원) 은 한 번만
+    const seen = new Set();
+    return raw.filter((c) => {
+      const k = c.div + "\u0000" + c.topic;
+      if (seen.has(k)) return false;
+      seen.add(k);
+      return true;
+    });
+  };
   const itemsData = [...itemsMain, ...itemsOther].map((it) => {
     const options = it.options_clean || it.options || [];
+    const cats = catsOf(it);
     return {
       id: it.id, qnum: it.qnum, stem: it.stem_clean || it.stem,
       options,
@@ -459,21 +477,27 @@ function build() {
       div: (it.cls && it.cls.division) || "기타",
       topic: (it.cls && it.cls.topic) || "기타",
       sub: (it.cls && it.cls.subtopic) || null,
+      cats,
+      divs: [...new Set(cats.map((c) => c.div))],
+      topics: [...new Set(cats.map((c) => c.topic))],
       flags: it.flags || [],
     };
   });
   const itemsHtml = "";
   const divCounts = {};
   for (const it of items) {
-    const k = (it.cls && it.cls.division) || "기타";
-    divCounts[k] = (divCounts[k] || 0) + 1;
+    for (const div of new Set(catsOf(it).map((c) => c.div))) {
+      divCounts[div] = (divCounts[div] || 0) + 1;
+    }
   }
 
   // 대단원별 소단원(### 제목) 위치를 본문에서 찾아 앵커를 심는다.
   const topicCounts = {};
   for (const it of itemsData) {
-    const k = it.div + "\u0000" + it.topic;
-    topicCounts[k] = (topicCounts[k] || 0) + 1;
+    for (const c of it.cats) {
+      const k = c.div + "\u0000" + c.topic;
+      topicCounts[k] = (topicCounts[k] || 0) + 1;
+    }
   }
 
   // 소단원 이름은 base md 트리(tree.json)에서 온다. 문항 수는 분류 결과에서 센다.

@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-2-1",
+ "division": "피부과",
+ "topic": "진균 피부질환",
+ "subtopic": "백선",
+ "confidence": 0.9,
+ "reason": "여름에 악화되고 겨울에 완화되는 엉덩이 병변으로 피부사상균 감염을 의심하며 terbinafine 치료를 묻는 문제",
+ "also": [
+  {
+   "division": "감염",
+   "topic": "진균 감염",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": "피부 진균감염은 감염 대단원의 진균 감염에도 해당"
+  }
+ ]
+}

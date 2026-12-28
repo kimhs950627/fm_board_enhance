@@ -1,0 +1,35 @@
+{
+ "src_page": 5,
+ "qnum": "2교시 25",
+ "stem": "젊은 남자 검진결과 갑상선 기능 이상 / 지질검사 이상 있어서 내원\n무증상 v/s stable 갑상선비대 피부건조\nCBC 및 기타 다른 lab 정상\nTC TC HDL LDL 250 320 35 160\nanti tpo 185\ntsh 12\nft4 0.92\nt3 125",
+ "options": [
+  "6mo f/u",
+  "fibrate",
+  "atovastatin",
+  "methimazole",
+  "levothiroxine"
+ ],
+ "answer": "5",
+ "answer_source": "oe",
+ "explanation": "정답은 5) levothyroxine이다. 항TPO 항체 양성과 TSH 상승, FT4 정상은 하시모토 갑상선염에서 나타날 수 있는 소견이고, 교재는 갑상선 기능저하증의 치료로 levothyroxine을 제시한다. 교재에서 하시모토 갑상선염은 Anti-TPO 항체 양성과 TSH 증가를 보이며 FT4, T3가 정상이었다가 점차 감소할 수 있다고 설명한다. Methimazole은 갑상선 기능항진증 치료제이므로 이 환자의 치료 선택으로 적절하지 않다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-25",
+ "stem_clean": "젊은 남자 검진결과 갑상선 기능 이상 / 지질검사 이상 있어서 내원\n무증상 v/s stable 갑상선비대 피부건조\nCBC 및 기타 다른 lab 정상\nTC TC HDL LDL 250 320 35 160\nanti tpo 185\ntsh 12\nft4 0.92\nt3 125",
+ "options_clean": [
+  "6mo f/u",
+  "fibrate",
+  "atovastatin",
+  "methimazole",
+  "levothiroxine"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['0.92', '12', '125', '160', '185'] extra=['0.92.', '1', '12.', '125.', '160.']"
+}

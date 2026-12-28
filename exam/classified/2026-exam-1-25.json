@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-1-25",
+ "division": "소화기",
+ "topic": "GU와 H. pylori 동반 시 치료 흐름",
+ "subtopic": null,
+ "confidence": 0.86,
+ "reason": "H. pylori 제균치료 후 추적 내시경 소견과 이후 조치를 묻는 문항으로, 궤양 및 H. pylori 치료 흐름에 해당",
+ "also": [
+  {
+   "division": "소화기",
+   "topic": "소화성 궤양",
+   "subtopic": null,
+   "confidence": 0.62,
+   "reason": "내시경상 궤양 병변과 제균 후 추적관리가 핵심"
+  }
+ ]
+}

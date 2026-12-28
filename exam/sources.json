@@ -325,6 +325,26 @@
    "pages": 207,
    "text_ok": false,
    "ocr": true
+  },
+  {
+   "slug": "2026-exam-1",
+   "year": 2026,
+   "kind": "전문의시험",
+   "part": "1교시",
+   "file": "2026 기출 1교시.pdf",
+   "pages": 11,
+   "text_ok": true,
+   "ocr": false
+  },
+  {
+   "slug": "2026-exam-2",
+   "year": 2026,
+   "kind": "전문의시험",
+   "part": "2교시",
+   "file": "2026 기출 2교시.pdf",
+   "pages": 15,
+   "text_ok": true,
+   "ocr": false
   }
  ]
 }

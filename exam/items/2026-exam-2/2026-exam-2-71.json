@@ -1,0 +1,36 @@
+{
+ "src_page": 13,
+ "qnum": "2교시 71",
+ "stem": "산과력 0-0-0-0인 임신한 여성 35세, 현재 36주 5일 되었고 하루전부터 배가 뭉치는 느낌 든다하여 내원하였다. 통증은 불규칙하였다. 질분비물은 없었으며 내진상 자궁목은 닫혀있었다. 현재 쌍둥이 임신중이고 일주일 내원당시의 산전검사상 이상소견은 없었다. NST 검사결과는 다음과 같다.",
+ "options": [
+  "경과관찰",
+  "cesarean section",
+  "입원후 지속적 NST 모니터링",
+  "steroid IV",
+  "ritodrine IV"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "NST 결과가 제시되지 않아 정답을 확정할 수 없습니다. 조기진통은 규칙적인 자궁수축에 자궁경부 개대나 소실 같은 변화가 동반될 때 진단합니다.[1] 불규칙한 수축과 닫힌 자궁목만 있으면 진성 조기진통이 아니므로 경과관찰이 기본이고, 안심할 수 있는 NST라면 입원할 이유가 없습니다.[1] 다만 NST가 non-reassuring이거나 규칙적 진통이 진행되면 입원이나 분만을 고려해야 합니다.[1][2]\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-71",
+ "images": [
+  "exam/images/2026-exam-2/p0013-1.webp"
+ ],
+ "stem_clean": "산과력 0-0-0-0인 임신한 여성 35세, 현재 36주 5일 되었고 하루전부터 배가 뭉치는 느낌 든다하여 내원하였다. 통증은 불규칙하였다. 질분비물은 없었으며 내진상 자궁목은 닫혀있었다. 현재 쌍둥이 임신중이고 일주일 내원당시의 산전검사상 이상소견은 없었다. NST 검사결과는 다음과 같다.",
+ "options_clean": [
+  "경과관찰",
+  "cesarean section",
+  "입원후 지속적 NST 모니터링",
+  "steroid IV",
+  "ritodrine IV"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "json"
+}

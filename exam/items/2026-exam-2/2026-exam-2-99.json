@@ -1,0 +1,21 @@
+{
+ "src_page": 15,
+ "qnum": "2교시 99",
+ "stem": "40대(?) 남자, 위궤양수술 과거력 Hb 8.5 MCV 증가. vitB12 수치 감소(참고치 줌) 치료는?",
+ "options": [],
+ "answer": "vitB 12 근육 주사",
+ "answer_source": "원문",
+ "explanation": "비타민 B12 결핍은 위 절제술, 위축성 위염, 회장 말단 질환 등과 관련되며 MCV 증가와 신경학적 증상이 나타날 수 있다. 교재는 비타민 B12 결핍의 치료를 비타민 B12 근육주사로 제시하며 매월 근육주사로 유지한다고 설명한다. 위궤양 수술 과거력과 Hb 8.5, MCV 증가, 비타민 B12 감소는 B12 결핍에 부합한다. 따라서 치료 개념은 비타민 B12 근육주사이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-99",
+ "stem_clean": "40대(?) 남자, 위궤양수술 과거력 Hb 8.5 MCV 증가. vitB12 수치 감소(참고치 줌) 치료는?",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['vitb12'] extra=['b12']"
+}

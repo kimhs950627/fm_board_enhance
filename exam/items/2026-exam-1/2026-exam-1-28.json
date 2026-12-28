@@ -1,0 +1,35 @@
+{
+ "src_page": 3,
+ "qnum": "1교시 28",
+ "stem": "52세 남자가 건강검진에서 시행한 위내시경에서 위궤양에 조직검사를 했다. 5년전 위선종에 대해 위점막하절제술 받은 적 있다. 조치는? 2. Tubular adenoma with low grade dysplasia P53 + Ki 67 80%",
+ "options": [
+  "8주 PPI 투여 후 재검사",
+  "쐐기절제",
+  "점막하절제",
+  "위전절제",
+  "위대부분절제"
+ ],
+ "answer": "3",
+ "answer_source": "oe",
+ "explanation": "정답은 3) 점막하절제입니다. 생검상 저등급 이형성은 표본추출 오류 등으로 과소평가될 수 있고, 보이는 이형성 병변은 내시경 절제가 원칙입니다[1][2][3]. 이 증례는 궤양을 동반하고 Ki-67 80%·p53 양성으로 악성 잠재력이 큰 단서가 있어 일괄절제가 가능한 ESD가 적절합니다[2]. 1) 8주 PPI 후 재검사는 양성 궤양 접근으로, 이미 선종과 이형성이 확인된 상황에서는 치료를 지연시키므로 부적절합니다[3].\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
+ "images_hint": [],
+ "flags": [
+  "split"
+ ],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2026-exam-1",
+ "id": "2026-exam-1-28",
+ "stem_clean": "52세 남자가 건강검진에서 시행한 위내시경에서 위궤양에 조직검사를 했다. 5년전 위선종에 대해 위점막하절제술 받은 적 있다. 조치는? 2. Tubular adenoma with low grade dysplasia P53 + Ki 67 80%",
+ "options_clean": [
+  "8주 PPI 투여 후 재검사",
+  "쐐기절제",
+  "점막하절제",
+  "위전절제",
+  "위대부분절제"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['2.', '67'] extra=['ki-67']"
+}

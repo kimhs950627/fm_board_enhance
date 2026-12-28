@@ -1,0 +1,33 @@
+{
+ "src_page": 4,
+ "qnum": "2교시 20",
+ "stem": "23세 남자환자 1개월동안 7kg 체중감소, 평소에 입마름과 소변 자주 보는 증상있었고, 110/70 80 16 36.4, 다음은 혈액검사 결과이다. 치료제는? glucose 354, HbA1c 9.8 C-peptide 0.1(정상범위 줌) BUN/cr 31/1.3 Urine glucose (+)",
+ "options": [
+  "insulin",
+  "metformin",
+  "linaglitn",
+  "empagloflozin",
+  "liragultide"
+ ],
+ "answer": "1",
+ "answer_source": "답",
+ "explanation": "정답은 1) insulin입니다. 교재에서 C-peptide는 T1DM에서 감소(<0.6 ng/mL), T2DM에서 약간 증가(1.0-1.2 ng/mL)한다고 하였습니다. 이 환자는 C-peptide 0.1로 감소되어 있고, 체중감소·다음·다뇨와 혈당 354, HbA1c 9.8을 보여 인슐린 결핍을 시사합니다. 따라서 인슐린 치료가 필요하며, metformin 등 경구제를 우선할 근거는 교재에 없습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-20",
+ "stem_clean": "23세 남자환자 1개월동안 7kg 체중감소, 평소에 입마름과 소변 자주 보는 증상있었고, 110/70 80 16 36.4, 다음은 혈액검사 결과이다. 치료제는? glucose 354, HbA1c 9.8 C-peptide 0.1(정상범위 줌) BUN/cr 31/1.3 Urine glucose (+)",
+ "options_clean": [
+  "insulin",
+  "metformin",
+  "linaglitn",
+  "empagloflozin",
+  "liragultide"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "json"
+}

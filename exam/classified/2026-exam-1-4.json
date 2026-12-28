@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-1-4",
+ "division": "가정의학",
+ "topic": "질병 예방과 건강 증진",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "41세 여성의 암검진 적응 검사 선택, 일차의료 예방검진",
+ "also": [
+  {
+   "division": "부인과",
+   "topic": "자궁경부암",
+   "subtopic": null,
+   "confidence": 0.65,
+   "reason": "자궁경부세포진검사가 정답인 자궁경부암 검진 문항"
+  }
+ ]
+}

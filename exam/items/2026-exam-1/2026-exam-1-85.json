@@ -1,0 +1,33 @@
+{
+ "src_page": 9,
+ "qnum": "1교시 85",
+ "stem": "27세 여환, 결혼 전 검진을 위해 내원\nVDRL positive, 1:4\nTPHA negative\n진단은??",
+ "options": [
+  "1기매독",
+  "2기매독",
+  "3기매독",
+  "무증상매독",
+  "비트레포네마 위양성"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "정답은 5) 비트레포네마 위양성입니다. VDRL은 양성(1:4)이나 TPHA가 음성이므로, 비트레포네마 검사 양성에 트레포네마 검사 음성인 생물학적 위양성으로 해석합니다.[1] 저역가 위양성은 임신, 급성 열성 질환, 자가면역질환, C형 간염, HIV 등에서 볼 수 있습니다.[2][3] 헷갈리는 4) 무증상매독은 비트레포네마와 트레포네마 검사가 모두 양성이어야 하므로 TPHA 음성인 이 환자에는 해당하지 않습니다.[1] 최근 노출이 의심되면 2~4주 후 재검을 고려합니다.[2]\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2026-exam-1",
+ "id": "2026-exam-1-85",
+ "stem_clean": "27세 여환, 결혼 전 검진을 위해 내원\nVDRL positive, 1:4\nTPHA negative\n진단은??",
+ "options_clean": [
+  "1기매독",
+  "2기매독",
+  "3기매독",
+  "무증상매독",
+  "비트레포네마 위양성"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['negative', 'positive'] extra=[]"
+}

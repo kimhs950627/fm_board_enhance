@@ -1,0 +1,36 @@
+{
+ "src_page": 11,
+ "qnum": "2교시 58",
+ "stem": "어지럼증으로 내원함. 당뇨, 고지혈증, 고혈압으로 치료중. 신경학적 검사 정상. EF 60%, 판막정상. 그외 증상 없음 Lab fbs 140대. Hba1c 6.2 Tft 정상 지질lab 정상 다른 lab 정상. Ekg : a. Fib (동일하진 않지만 비슷한거 구글가져옴)",
+ "options": [
+  "Cilostazol",
+  "Aspirin",
+  "Clopidogrel",
+  "Dabigatran"
+ ],
+ "answer": "4",
+ "answer_source": "원문",
+ "explanation": "정답은 4) Dabigatran입니다. 판막이 정상이고 EF 60%인 비판막성 심방세동에서 고혈압과 당뇨가 있으면 CHA₂DS₂-VASc가 최소 2점이므로 뇌졸중 예방을 위한 항응고제가 권고됩니다.[1][2] 판막성 심방세동이 아니므로 와파린보다 DOAC이 우선이며, dabigatran은 대표적인 DOAC입니다.[1][4] 항응고 대상에서 aspirin 단독이나 clopidogrel은 대안으로 권고되지 않고, cilostazol은 심방세동 색전 예방 약제가 아닙니다.[1]\n\n※ 이 해설은 deepseek-v4.1-flash 가 OpenEvidence 를 참고해 정리했습니다.",
+ "explanation_source": "oe",
+ "images_hint": [
+  "EKG: a. Fib (동일하진 않지만 비슷한거 구글가져옴)"
+ ],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2026-exam-2",
+ "id": "2026-exam-2-58",
+ "images": [
+  "exam/images/2026-exam-2/p0011-1.webp"
+ ],
+ "stem_clean": "어지럼증으로 내원함. 당뇨, 고지혈증, 고혈압으로 치료중. 신경학적 검사 정상. EF 60%, 판막정상. 그외 증상 없음 Lab fbs 140대. Hba1c 6.2 Tft 정상 지질lab 정상 다른 lab 정상. Ekg : a. Fib (동일하진 않지만 비슷한거 구글가져옴)",
+ "options_clean": [
+  "Cilostazol",
+  "Aspirin",
+  "Clopidogrel",
+  "Dabigatran"
+ ],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['ekg', 'fib', 'lab'] extra=['a-fib']"
+}

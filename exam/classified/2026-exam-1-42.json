@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-1-42",
+ "division": "신장, 비뇨기",
+ "topic": "단백뇨",
+ "subtopic": null,
+ "confidence": 0.88,
+ "reason": "소아 검진상 단백뇨 및 기립성 단백뇨 의심, 추적검사 선택",
+ "also": [
+  {
+   "division": "소아과",
+   "topic": "신장",
+   "subtopic": null,
+   "confidence": 0.7,
+   "reason": "12세 소아의 단백뇨 평가"
+  }
+ ]
+}

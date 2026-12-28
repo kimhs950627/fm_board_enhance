@@ -150,7 +150,10 @@
   function renderTopicQuiz(div, topic) {
     flushDirtyMemos();
     const box = $("#topicQuiz");
-    const hit = ITEMS.filter(it => it.div === div && it.topic === topic);
+    const hit = ITEMS.filter(it => {
+      const cats = it.cats && it.cats.length ? it.cats : [{ div: it.div, topic: it.topic }];
+      return cats.some(c => c.div === div && c.topic === topic);
+    });
     if (!hit.length) {
       box.innerHTML = '<div class="empty-state">이 소단원으로 분류된 문항이 아직 없습니다.</div>';
       return;
@@ -189,8 +192,12 @@
       '<img class="qimg" src="' + esc(src) + '" alt="문제 그림" loading="lazy">').join("");
     const hasAns = Boolean(String(it.answer || "").trim());
     const expl = it.explanation || "";
+    const divs = (it.divs && it.divs.length ? it.divs : (it.cats && it.cats.length ? it.cats.map(c => c.div) : [it.div]));
+    const topics = (it.topics && it.topics.length ? it.topics : (it.cats && it.cats.length ? it.cats.map(c => c.topic) : [it.topic]));
     return '<article class="q" data-id="' + esc(it.id) + '"' +
       ' data-div="' + esc(it.div) + '"' +
+      ' data-divs="' + esc(Array.from(new Set(divs)).join("|")) + '"' +
+      ' data-topics="' + esc(Array.from(new Set(topics)).join("|")) + '"' +
       ' data-kind="' + esc(it.kind) + '"' +
       ' data-year="' + esc(it.year) + '">' +
       '<div class="qhead"><span class="qbadge">' + badge + '</span>' +
@@ -234,7 +241,7 @@
   function yearKey(q) { return q.dataset.year + "|" + q.dataset.kind; }
 
   function matches(q) {
-    if (anySel(divSel) && !divSel[q.dataset.div]) return false;
+    if (anySel(divSel) && !(q.dataset.divs || q.dataset.div || "").split("|").some(d => divSel[d])) return false;
     if (anySel(yearSel) && !yearSel[yearKey(q)]) return false;
     if (anySel(kindSel) && !kindSel[q.dataset.kind]) return false;
     return true;
@@ -271,7 +278,7 @@
     const order = window.FM_DIV_ORDER || [];
     const rank = {};
     order.forEach((d, i) => { rank[d] = i; });
-    const divs = Array.from(new Set(cs.map(q => q.dataset.div)))
+    const divs = Array.from(new Set(cs.flatMap(q => (q.dataset.divs || q.dataset.div || "").split("|").filter(Boolean))))
       .sort((a, b) => {
         const ra = a in rank ? rank[a] : order.length;
         const rb = b in rank ? rank[b] : order.length;

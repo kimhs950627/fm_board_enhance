@@ -1,0 +1,21 @@
+{
+ "src_page": 7,
+ "qnum": "1교시 61",
+ "stem": "TIA 문제 4~50대 남성이 전날 왼쪽 상 하지가 움직이지 않는 증상이 있어 병원에 내원 하였다. 증상은 호전된 상태이며. 몇 개월 전에도 똑같은 증상이 있었다고 했다. 현재 고혈압과 고지혈증으로 amlodipine, atorvastatin 복용 중이며 내원 후 실시한 심전도 심 초음파 뇌 MRI 검사 상 이상은 없었다 이 때 필요한 조치는? V/S bp 140/88 외 이상 없음 혈액검사 특이사항 없었음",
+ "options": [],
+ "answer": "Aspirin+clopidogrel",
+ "answer_source": "원문",
+ "explanation": "기록된 정답은 Aspirin+clopidogrel이다. 교재는 NIHSS 3점 이하의 경한 뇌경색 또는 ABCD2 4점 이상의 TIA에서 DAPT를 시작하고 3주 후 monotherapy로 전환한다고 설명한다. DAPT의 목적은 급성기 뇌경색 약 3주 동안 재발 방지에 있다. 심인성 원인이 확인되면 anticoagulation을 우선하고, 6시간 이상 경과한 비심인성 뇌경색에서 뇌출혈이 없으면 항혈소판제를 사용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
+ "explanation_source": "교재",
+ "images_hint": [],
+ "flags": [],
+ "year": 2026,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2026-exam-1",
+ "id": "2026-exam-1-61",
+ "stem_clean": "TIA 문제 4~50대 남성이 전날 왼쪽 상 하지가 움직이지 않는 증상이 있어 병원에 내원 하였다. 증상은 호전된 상태이며. 몇 개월 전에도 똑같은 증상이 있었다고 했다. 현재 고혈압과 고지혈증으로 amlodipine, atorvastatin 복용 중이며 내원 후 실시한 심전도 심 초음파 뇌 MRI 검사 상 이상은 없었다 이 때 필요한 조치는? V/S bp 140/88 외 이상 없음 혈액검사 특이사항 없었음",
+ "options_clean": [],
+ "rewrite": "raw",
+ "rewrite_reject": "token_mismatch missing=['4', 'atorvastatin', 'tia'] extra=[]"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "2026-exam-2-60",
+ "division": "심혈관",
+ "topic": "크롬친화세포종(Pheochromocytoma)",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "크롬친화세포종 의심 환자의 진단 검사 선택",
+ "also": [
+  {
+   "division": "내분비",
+   "topic": "부신질환",
+   "subtopic": null,
+   "confidence": 0.75,
+   "reason": "부신 수질 종양인 크롬친화세포종의 내분비적 평가"
+  }
+ ]
+}
