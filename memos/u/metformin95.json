@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:35:14.777Z",
+ "updated": "2026-12-28T06:32:39.720Z",
  "memos": {
   "2020-exam-1": {
    "text": "깃허브 동기화 검증 — 2026-12-07T12:10:29.511Z",
@@ -468,6 +468,10 @@
   "2025-training-1-h8e159708": {
    "text": "림프사상충 감염에 의한 Elephantiasis",
    "updated": "2026-12-27T17:22:59.049Z"
+  },
+  "2020-training-105": {
+   "text": "**결론: HCQ 아님. 이 증례의 답은 4번 MTX임.** HBsAg(+)를 “간염이라서 MTX 금기”로 해석하는 것이 함정임.\n\n**1. 이 환자는 HCQ 적응증이 아님**\nHCQ는 **경증 질병활성도** 또는 MTX를 쓸 수 없을 때의 대안임. 이 환자는 anti-CCP(+), RF 234, ESR 40·CRP 12.8, 2시간 조조강직, X선 **미란·골감소**로 중등도 이상 활성도 + 불량 예후 인자를 가진 침식성 혈청양성 RA임. ACR 2021은 DMARD-naive 중등도 이상 활성도에서 **MTX 단독을 HCQ·SSZ·LEF·병합요법보다 강하게 권고**하고, 국내 지침도 특별한 비적응증이 없으면 MTX를 기본으로 함. HCQ 단독으로는 미란 진행을 막기 어려움.\n\n**2. HBsAg(+)는 MTX 절대금기 사유가 아님**\n- 활성 간염이 아니라 **inactive carrier** 패턴(HBsAg+, ALT 23·AST 30 정상)임. 이 경우 간세포 염증·섬유화가 없음을 확인한 뒤 MTX를 사용할 수 있음.\n- KASL 2026은 HBsAg(+)에서 **MTX·LEF·HCQ를 HBV 재활성화 저위험(<1%)**으로 분류하고, 예방요법 없이 **1–3개월 HBsAg/HBV DNA 감시 + 재활성화 시 선제 항바이러스**를 권고함(Table 7, Rec 2–3). AGA 2025도 저위험 약제는 감시를 조건부 권고함.\n- 오히려 **HBV DNA·HBeAg·anti-HBe·간섬유화(초음파/탄성도)** 를 확인해야 하며, 진행된 섬유화·간경변이면 저위험 약제라도 예방요법을 고려함.\n- 향후 스테로이드 고용량 병용, anti-TNF·rituximab·JAK 억제제로 상향 시에는 고위험으로 분류되어 TAF/TDF/ETV 예방요법이 필요함(rituximab은 면역억제 종료 후 12개월 유지).\n\n**3. 시험 정답 관련**\n공식 정답표는 확인하지 못했으나, HCQ가 정답이라는 해석은 “HBsAg(+) = 만성 활동성 간염 = MTX 금기”라는 전제에 기관함. 현재 근거(ACR 2021, EULAR, KASL 2026, AGA 2025, 대한내과학회지 2022)로는 **HBV 비활동성 보균자에서 미란성 항CCP(+) RA의 1차 치료는 MTX + HBV 감시**가 맞음. MTX 금기가 되는 경우는 중증 간질환/간경변, CrCl <30, 심한 골수억제, 임신 등임.\n\n**4. HCQ를 선택할 수 있는 경우**\n질병활성도가 경증이고 미란이 없을 때, MTX를 견디지 못하거나 금기일 때, 또는 MTX 병합요법의 보조제로 쓸 때임. 이 환자처럼 불량 예후 인자가 있는 경우 HCQ 단독은 부적절함.\n\n출처: ACR 2021 (Fraenkel L, et al. Arthritis Rheumatol 2021;73:1108-23); Lee JJ. Korean J Med 2022;97(2):93-98; KASL 2026 (Choi WM, et al. Clin Mol Hepatol 2026;32(3):1029-1116, PMID 42281419, Table 7·Rec 2–3); AGA 2025 (Ali FS, et al. Gastroenterology 2025;168:267-84); OE https://www.openevidence.com/ask/814d8996-a544-4de6-9128-b3cd11fa2159.\n\n면허 임상의의 최종 판단을 대체하지 않음. HBV DNA는 `[needs input]`.",
+   "updated": "2026-12-28T06:32:36.808Z"
   }
  },
  "cases": {
