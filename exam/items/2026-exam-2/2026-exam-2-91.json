@@ -5,8 +5,8 @@
  "options": [],
  "answer": "pramipexole~가바팬틴",
  "answer_source": "원문",
- "explanation": "하지불안증후군은 주로 밤에 다리 불편 감각과 움직이고 싶은 충동을 보이며 움직이면 증상이 완화된다. 비약물치료로 카페인, 알코올, 니코틴 제한과 적당한 운동을 시행하고 ferritin ≤50이면 철분보충을 고려한다. 국내 TOC는 dopamine agonist이며 1차 약물은 Pramipexole, Ropinirole이고, 미국 가이드라인에서는 Gabapentinoid가 1차 치료제로 바뀌었다. 말초신경병증이 동반되면 Gabapentin, Pregabalin을, 수면장애가 있으면 Clonazepam을, 중증에서는 Tramadol, Oxycodone을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "하지불안증후군은 주로 밤에 다리 불편 감각과 움직이고 싶은 충동을 보이며 움직이면 증상이 완화된다. 비약물치료로 카페인, 알코올, 니코틴 제한과 적당한 운동을 시행하고 ferritin ≤50이면 철분보충을 고려한다. 국내 TOC는 dopamine agonist이며 1차 약물은 Pramipexole, Ropinirole이고, 미국 가이드라인에서는 Gabapentinoid가 1차 치료제로 바뀌었다. 말초신경병증이 동반되면 Gabapentin, Pregabalin을, 수면장애가 있으면 Clonazepam을, 중증에서는 Tramadol, Oxycodone을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【OpenEvidence 재추론 보강】\n[정답확인] **\"pramipexole~가바펜틴\"이라는 복원 정답은 최신 근거에서 부분적으로만 타당하다.** 최신 미국 지침은 gabapentinoid(gabapentin, gabapentin enacarbil, pregabalin)를 1차 약물로 권고한다. dopamine agonist(ropinirole, pramipexole, rotigotine)는 augmentation(연 7~10%) 위험 때문에 더는 1차로 권고되지 않는다. 국내 교재(dopamine agonist가 1차) 기준의 문항이라면 pramipexole도 정답이 되지만, \"현재 1차 치료\"를 묻는 문항이라면 gabapentinoid가 정답이다.[6]\n\n[보강] 철분 보충 기준이 교재(ferritin ≤50)와 다르다. JAMA 리뷰는 ferritin ≤100 ng/mL 또는 transferrin saturation <20%이면 ferrous sulfate 325~650 mg 매일 또는 격일, 또는 IV iron 1000 mg을 시작하도록 한다. 가능하면 SSRI 등 세로토닌성 항우울제, 도파민 길항제, 진정성 항히스타민제(diphenhydramine)를 중단해야 한다. 네트워크 메타분석에서 두 계열의 효능은 차이가 없었고, gabapentinoid는 augmentation 증거가 없다. 다만 체중 증가, 낙상, 우울 악화가 우려되면 dopamine agonist를 쓸 수 있으며, 이때 pramipexole 0.5 mg, ropinirole 2.0 mg, rotigotine 3.0 mg을 최대 용량으로 둔다. 불응성 또는 augmentation 환자에서는 저용량 opioid(methadone 5~10 mg/일)가 도움이 된다. 기존 해설의 clonazepam은 최신 지침에서 표준 치료가 아니다. gabapentinoid는 신기능에 따라 감량해야 한다.[6]\n\n※ 이 보강은 OpenEvidence로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+oe",
  "images_hint": [],
  "flags": [],
  "year": 2026,
@@ -19,5 +19,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "ok",
- "explanation_raw": "선택지에 없었습니다"
+ "explanation_raw": "선택지에 없었습니다",
+ "augmented": [
+  {
+   "provider": "oe",
+   "model": "openevidence",
+   "batch": 9,
+   "at": "2026-12-29T00:44:17Z",
+   "chars": 923
+  }
+ ]
 }

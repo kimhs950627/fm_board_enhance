@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "oe",
- "explanation": "정답은 2번 Entecavir이다. 이 환자는 HBsAg 양성, HBeAg 양성, HBV DNA 600만대 copies/mL로 만성 B형 간염의 증식기이며 AST/ALT 상승을 동반한다. 교재 기준 HBeAg 양성 만성간염에서 HBV DNA가 20,000 이상이고 AST/ALT 상승 또는 간생검 이상이면 항바이러스 치료 대상이다. 만성 B형 간염의 치료제는 Tenofovir, Entecavir, Besifovir이므로 보기 중 Entecavir가 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "정답은 2번 Entecavir이다. 이 환자는 HBsAg 양성, HBeAg 양성, HBV DNA 600만대 copies/mL로 만성 B형 간염의 증식기이며 AST/ALT 상승을 동반한다. 교재 기준 HBeAg 양성 만성간염에서 HBV DNA가 20,000 이상이고 AST/ALT 상승 또는 간생검 이상이면 항바이러스 치료 대상이다. 만성 B형 간염의 치료제는 Tenofovir, Entecavir, Besifovir이므로 보기 중 Entecavir가 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【OpenEvidence 재추론 보강】\n[정답확인] **기존 정답 2) Entecavir는 타당**하다. HBV DNA 600만 copies/mL는 약 107만 IU/mL로 환산되어(1 IU ≈ 5.6 copies) HBeAg 양성 기준치(>20,000 IU/mL)를 크게 넘는다. [1]\n\n\\[6{,}000{,}000 / 5.6 = 1{,}071{,}428.5714285716\\]\n\n[보강] 단위 함정이 있다. 문항은 copies/mL, 지침 기준은 IU/mL이므로 환산하지 않으면 기준치를 잘못 판단하기 쉽다.[1] ALT 기준은 지침마다 다르다. AASLD는 ULN을 남 35 U/L로 보아 ALT 80이 2×ULN을 넘고, APASL은 ULN 40 U/L에서 \">2×ULN\"이므로 ALT 80은 경계값이다.[2] EASL 2025는 HBV DNA >2000 IU/mL와 ALT >ULN이면 치료 대상으로 본다. 선택지 감별은 다음과 같다.[3] Lamivudine은 내성률이 높아 선호되지 않고, Cidofovir는 CMV, Ledipasvir는 HCV 약제이며, Prednisolone은 해당하지 않는다. 치료 전에는 섬유화 평가(간탄성도 등)와 HCV·HDV·HIV 동반감염 선별을 시행한다.[1][3] Entecavir는 CrCl <50 mL/min에서 용량 조절이 필요하고, 이전 lamivudine 내성이 있으면 선호되지 않는다. 치료 중에도 HCC 감시를 지속한다. 고바이러스혈증에서 entecavir의 48주 바이러스학적 반응이 TDF·TAF보다 낮았다는 후향 연구가 있으나, 지침은 약제 간 우월성을 인정하지 않고 내성 장벽이 높은 약제를 모두 선호 약제로 둔다.[2][4][2]\n\n※ 이 보강은 OpenEvidence로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+oe",
  "images_hint": [],
  "flags": [
   "split"
@@ -38,5 +38,14 @@
   "Lamivudine",
   "Prednisolone"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "oe",
+   "model": "openevidence",
+   "batch": 2,
+   "at": "2026-12-29T00:36:36Z",
+   "chars": 818
+  }
+ ]
 }

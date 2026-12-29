@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "정답은 5) 만성폐쇄성폐질환이다. 40갑년 흡연력과 만성 기침·가래·운동 시 호흡곤란이 있고, 폐기능검사에서 FEV1/FVC가 52%로 70% 미만이다. HRCT의 폐기종 소견도 COPD에 부합한다. 천식 등 다른 선택지는 교재의 COPD 진단 기준과 흡연력·폐기종 소견을 설명하지 못한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "정답은 5) 만성폐쇄성폐질환이다. 40갑년 흡연력과 만성 기침·가래·운동 시 호흡곤란이 있고, 폐기능검사에서 FEV1/FVC가 52%로 70% 미만이다. HRCT의 폐기종 소견도 COPD에 부합한다. 천식 등 다른 선택지는 교재의 COPD 진단 기준과 흡연력·폐기종 소견을 설명하지 못한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 정답 5) 만성폐쇄성폐질환은 유지함. 40갑년, 아침 기침·가래, 언덕 호흡곤란, 확장제 후 FEV1/FVC 52%는 지속 기류제한임.\n[보강] GOLD는 증상과 유해물질 노출이 있을 때 기관지확장제 후 FEV1/FVC <0.7로 COPD를 확정함. FEV1 변화 5%, FVC 변화 8%는 천식의 유의한 가역성 기준인 FEV1 12% 이상 그리고 200 mL 이상에 못 미침. 확장제 후 FEV1 58%면 GOLD 2임. HRCT 폐기종은 일치하고, 경미한 signet ring은 동반 기관지확장증일 뿐 주진단을 바꾸지 않음. 과민폐렴·간질성폐질환은 보통 비율이 보존되거나 제한성이고, 비정형폐렴은 이 만성 경과와 정상 CBC에 맞지 않음.[10][11][12]\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2026,
@@ -30,5 +30,14 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['b2-agonist'] extra=['agonist']",
- "explanation_raw": "ct empysema 소견이엇음 empysema 형 copd 의도한걸로 보임"
+ "explanation_raw": "ct empysema 소견이엇음 empysema 형 copd 의도한걸로 보임",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "batch": 0,
+   "at": "2026-12-29T00:47:27Z",
+   "chars": 381
+  }
+ ]
 }

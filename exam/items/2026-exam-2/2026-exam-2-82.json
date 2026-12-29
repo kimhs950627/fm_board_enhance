@@ -11,8 +11,8 @@
  ],
  "answer": "날트렉손",
  "answer_source": "원문",
- "explanation": "교재에서 알코올 의존 약물치료의 Naltrexone은 음주 욕구를 감소시키고 황홀감을 억제하며 간기능 저하에서 주의하도록 정리한다. Acamprosate는 금주 유지와 금주 후 불안·불면 등 신경 증상 완화에 초점을 두고, Disulfiram은 간기능 저하에서 사용하지 않는다. 금단 섬망에는 Lorazepam 등 BZD를 사용하고, 베르니케 증후군에는 Thiamine 결핍을 고려한다. 복기된 날트렉손은 교재의 금주 약물 범위에 해당하나 짧은 복원만으로 정답 번호를 확정하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "교재에서 알코올 의존 약물치료의 Naltrexone은 음주 욕구를 감소시키고 황홀감을 억제하며 간기능 저하에서 주의하도록 정리한다. Acamprosate는 금주 유지와 금주 후 불안·불면 등 신경 증상 완화에 초점을 두고, Disulfiram은 간기능 저하에서 사용하지 않는다. 금단 섬망에는 Lorazepam 등 BZD를 사용하고, 베르니케 증후군에는 Thiamine 결핍을 고려한다. 복기된 날트렉손은 교재의 금주 약물 범위에 해당하나 짧은 복원만으로 정답 번호를 확정하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 정답 'naltrexone' 타당함. 문제의 키는 \"금주 약 + lab 정상\"에 있음 — 간기능 정상이므로 간독성 제약이 있는 naltrexone 사용이 가능하고, '금주 유지 목적 약물' 중 1차 선택지로 가장 무난함. 당뇨 동반은 naltrexone 금기사항이 아니므로 방해 정보로 봄.\n\n[보강] Naltrexone(경구 50 mg/d)과 acamprosate가 알코올 사용장애 약물치료의 근거 수준이 가장 높은 1차 약제이며, 118개 RCT 메타분석에서 둘 다 음주 관련 결과를 유의하게 개선함. 선지별 정리: lorazepam은 금단·진전섬망 치료제이지 금주 유지약이 아니고, thiamine은 베르니케 뇌증 예방·치료제로 '금주약'이 아님 — 이 둘은 시험에서 자주 낚시로 나옴. Quetiapine은 AUD 적응증이 아니고, topiramate는 오프라벨로 음주 감소 효과는 있으나 표준 1제 등급이 아님(단, 목표가 '음주량 감소'일 때 선택 가능한 약제로 최근 지침에 포함됨). Naltrexone의 핵심 금기·주의는 간부전·급성 간염, 그리고 오피오이드 복용 중인 환자(급성 금단 유발)이므로 lab 정상이라는 정보가 정답 방향을 확정해 줌. 시작 시점은 아직 음주 중이어도 가능하다는 점도 실무 팁임.[11][12][13][14]\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+pplx",
  "images_hint": [],
  "flags": [
   "split"
@@ -31,5 +31,14 @@
   "topiramate"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['lab', 'naltrexon', 'normal'] extra=['naltrexone']"
+ "rewrite_reject": "token_mismatch missing=['lab', 'naltrexon', 'normal'] extra=['naltrexone']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "batch": 0,
+   "at": "2026-12-29T00:45:48Z",
+   "chars": 654
+  }
+ ]
 }

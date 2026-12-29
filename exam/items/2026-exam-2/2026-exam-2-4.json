@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "교재",
- "explanation": "정답은 2) praziquantel이다. 민물고기 생식을 한 환자에서 간흡충증을 의심하며, 교재는 간흡충증의 위험인자로 민물고기 생식을 제시한다. 간흡충증의 치료는 praziquantel이다. Albendazole은 장내선충증·회충증·요충증 등에 사용하는 약물로 제시되어 있어 간흡충증 치료와 구분된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "정답은 2) praziquantel이다. 민물고기 생식을 한 환자에서 간흡충증을 의심하며, 교재는 간흡충증의 위험인자로 민물고기 생식을 제시한다. 간흡충증의 치료는 praziquantel이다. Albendazole은 장내선충증·회충증·요충증 등에 사용하는 약물로 제시되어 있어 간흡충증 치료와 구분된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 정답 2) praziquantel은 유지함. 민물생선회 후 소화불량, 간내담도 초음파, 대변 충란은 간흡충증이고 1차 약은 praziquantel임.\n[보강] CDC는 praziquantel 75 mg/kg/일을 2–3회 분할해 2일 투여를 1차 치료로 제시하고, albendazole은 대체약임. 국내 시험 용량은 보통 25 mg/kg 1일 3회, 1–2일이므로 albendazole을 고르면 안 됨. 수생식물 매개 간질은 praziquantel에 잘 안 듣지만, 노출이 민물회라 해당하지 않음. 요코가와흡충도 유사 충란과 같은 약이지만, 간내담도 확장은 간흡충 쪽임. 담도암은 장기 위험이고, UDCA나 복강경담낭절제술은 충체를 없애지 못함.[13]\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+pplx",
  "images_hint": [
   "복부초음파(사진1,2)",
   "대변검사 (사진3)"
@@ -38,5 +38,14 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['12'] extra=['1', '2']",
- "explanation_raw": "사진1,2는 a사진 하나씩 완전 비슷하게 나왔고 사진3은 화질 구지였어요. 간흡충 case"
+ "explanation_raw": "사진1,2는 a사진 하나씩 완전 비슷하게 나왔고 사진3은 화질 구지였어요. 간흡충 case",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "batch": 0,
+   "at": "2026-12-29T00:47:27Z",
+   "chars": 375
+  }
+ ]
 }

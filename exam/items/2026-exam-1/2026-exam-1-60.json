@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "교재",
- "explanation": "정답은 2) amitriptyline이다. 교재는 긴장형두통의 예방적 치료로 항우울제(예: amitriptyline)를 고려한다고 제시한다. 일반 진통제에 효과가 없고 재발 방지를 원할 때 amitriptyline을 사용한다고도 명시한다. 이 환자는 수년간 띠를 두른 듯한 통증과 우울, 식욕저하, 불면이 있고 진통제 효과가 없어 예방치료 대상에 해당한다. propranolol은 편두통 예방약물로 제시되어 있어 긴장형두통 예방의 우선 근거와 구별된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "정답은 2) amitriptyline이다. 교재는 긴장형두통의 예방적 치료로 항우울제(예: amitriptyline)를 고려한다고 제시한다. 일반 진통제에 효과가 없고 재발 방지를 원할 때 amitriptyline을 사용한다고도 명시한다. 이 환자는 수년간 띠를 두른 듯한 통증과 우울, 식욕저하, 불면이 있고 진통제 효과가 없어 예방치료 대상에 해당한다. propranolol은 편두통 예방약물로 제시되어 있어 긴장형두통 예방의 우선 근거와 구별된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【OpenEvidence 재추론 보강】\n[정답확인] 타당. 만성 긴장형두통(15일/월 이상, 3개월 이상)의 예방약물 1차는 amitriptyline이다. 우울·불면·식욕저하 동반도 TCA 선택을 지지한다. naproxen은 급성기 치료제이고, propranolol은 편두통 예방제이며, gabapentin·carbamazepine은 근거가 부족하다.[4][5]\n\n[보강] 미국 VA/DoD 지침은 amitriptyline 50~100 mg을 예방치료로 권고한다(\"weak for\"). 일반적으로는 10~25 mg 취침 전에서 시작해 증량하며, 차선책은 mirtazapine 15~30 mg과 venlafaxine(최대 150 mg)이다. 이를 지지하는 근거로, 네트워크 메타분석에서 amitriptyline 100 mg이 월 두통일 감소 순위 1위였다. 다만 근거 확실성은 낮거나 매우 낮다. 시판 중인 항우울제 중에서는 SSRI/SNRI가 TCA보다 우월하지 않았고, 진통제 사용 감소 효과는 amitriptyline이 더 컸다. 이상반응은 졸림, 구갈, 변비, 체중 증가이며 고령자와 심질환자에서는 항콜린 효과와 부정맥을 주의해야 한다.[5][4][6][7][8][5][7] Amitriptyline과 스트레스 관리(CBT·biofeedback) 병합은 50% 이상 반응률을 높였다. \"진통제 무효\"는 약물과용두통과 편두통 동반 여부를 먼저 확인해야 하는 함정이다.[9] Botulinum toxin은 만성 긴장형두통에서 권고되지 않는다.[5]\n\n※ 이 보강은 OpenEvidence로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+oe",
  "images_hint": [],
  "flags": [],
  "year": 2026,
@@ -29,5 +29,14 @@
   "carbamazepine"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['1', '2', '3', '4', '5']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['1', '2', '3', '4', '5']",
+ "augmented": [
+  {
+   "provider": "oe",
+   "model": "openevidence",
+   "batch": 3,
+   "at": "2026-12-29T00:37:48Z",
+   "chars": 733
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "경과관찰",
  "answer_source": "가답안",
- "explanation": "기록된 정답은 경과관찰이다. 교재는 UACR 30mg/g 미만을 정상으로, 30~300mg/g을 microalbuminuria, 300mg/g 초과를 macroalbuminuria로 구분한다. 24시간 소변 단백량은 1.5g/day 미만까지 정상범위이고 3.5g/day 초과이면 신증후군성 단백뇨를 의심한다. 젊은 사람의 무증상 단백뇨에서는 기립성 단백뇨를 우선 배제하고 아침 첫 소변 등에서 UPCR과 UACR을 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "기록된 정답은 경과관찰이다. 교재는 UACR 30mg/g 미만을 정상으로, 30~300mg/g을 microalbuminuria, 300mg/g 초과를 macroalbuminuria로 구분한다. 24시간 소변 단백량은 1.5g/day 미만까지 정상범위이고 3.5g/day 초과이면 신증후군성 단백뇨를 의심한다. 젊은 사람의 무증상 단백뇨에서는 기립성 단백뇨를 우선 배제하고 아침 첫 소변 등에서 UPCR과 UACR을 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【OpenEvidence 재추론 보강】\n[정답확인] **기존 정답 경과관찰은 타당**합니다. 소변 거품만 있고 혈액·소변 검사가 모두 정상이며 UACR 7 mg/g(<30)이므로 임상적으로 의미 있는 단백뇨의 근거가 없습니다.\n\n[보강] 거품뇨는 소변 농축이나 배뇨 속도 같은 물리적 요인에서 흔하고, 단백뇨와의 상관은 낮습니다. 정상 UACR과 음성 dipstick이면 신증후군이나 당뇨·고혈압성 신질환 가능성은 낮습니다. 기존 해설의 \"24시간 소변 단백 1.5 g/day 미만까지 정상\"은 일반적인 정상 기준(<150 mg/day)과 다르므로 재확인이 필요합니다. 한계는 dipstick과 UACR이 알부민 위주라는 점입니다. 경쇄 같은 비알부민 단백뇨는 놓칠 수 있으므로, 빈혈·고칼슘혈증·신기능 저하 등 형질세포 질환의 단서가 있을 때만 UPCR과 SPEP/UPEP로 확장합니다. 이 환자는 해당 단서가 없고, 증상이 지속되거나 재측정에서 이상이 나오면 그때 재평가합니다.\n\n※ 이 보강은 OpenEvidence로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+oe",
  "images_hint": [],
  "flags": [],
  "year": 2026,
@@ -18,5 +18,14 @@
  "stem_clean": "46세 여자가 소변에 거품이 나온다고 내원하였다. 소변 볼 때 다른 특이 증상은 없다. 키 163cm, 몸무게 57kg이다. 조치는 무엇인가?\n<혈액검사>\n괄호 안에 기본 수치를 제공하고, 모두 정상인 검사 결과\n<소변검사>\n괄호 안에 기본 수치를 제공하고, 모두 정상인 검사 결과\nurine Alb/Cr = 7 (정상 범위 안에 있는 것으로 제공)",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "oe",
+   "model": "openevidence",
+   "batch": 4,
+   "at": "2026-12-29T00:38:49Z",
+   "chars": 471
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "oe",
- "explanation": "정답은 5) Empagliflozin이다. 교재는 심부전 환자에서 SGLT2 억제제(Dapagliflozin, Empagliflozin)가 당뇨 유무와 관계없이 심부전 입원율을 감소시킨다고 설명한다. 이 환자는 심근경색과 심부전 병력이 있으면서 혈당 조절이 불충분하므로 Empagliflozin 추가가 교재 근거에 부합한다. Pioglitazone은 체액 저류를 일으켜 심부전을 악화시키는 약물로 분류되므로 선택하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "정답은 5) Empagliflozin이다. 교재는 심부전 환자에서 SGLT2 억제제(Dapagliflozin, Empagliflozin)가 당뇨 유무와 관계없이 심부전 입원율을 감소시킨다고 설명한다. 이 환자는 심근경색과 심부전 병력이 있으면서 혈당 조절이 불충분하므로 Empagliflozin 추가가 교재 근거에 부합한다. Pioglitazone은 체액 저류를 일으켜 심부전을 악화시키는 약물로 분류되므로 선택하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 정답 5) empagliflozin은 타당함. 심근경색과 심부전이 있는 2형당뇨에서 HbA1c 8.5여도 보기 중 SGLT2억제제가 우선임.\n[보강] 2023 대한당뇨병학회는 심부전에서 HbA1c와 무관하게 이익이 입증된 SGLT2억제제를 우선하고, 금기·부작용이 없으면 유지함. Pioglitazone은 체액저류로 심부전을 악화시키며, 증상성 심부전에서는 권하지 않고 NYHA III–IV에서 시작은 금기임. Cr 1.1은 시작 장애가 아니고, C-peptide 2.6에 활력징후가 안정되어 인슐린이 당장 필수는 아님. Vildagliptin과 glimepiride는 심부전 사건 감소 근거가 없고, 70세에서 sulfonylurea는 저혈당 함정임. BNP 300은 만성 심부전을 뒷받침할 뿐 금기가 아니며, 이뇨제 병용 시 탈수와 sick-day 중단만 교육하면 됨.[5][6][7]\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2026,
@@ -29,5 +29,14 @@
   "Empagliflozin"
  ],
  "rewrite": "raw",
- "rewrite_reject": "json"
+ "rewrite_reject": "json",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "batch": 0,
+   "at": "2026-12-29T00:47:27Z",
+   "chars": 451
+  }
+ ]
 }

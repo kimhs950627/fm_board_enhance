@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "교재",
- "explanation": "정답은 3) 혈청 Ca입니다. 교재는 갑상샘절제술 후 손끝·입 주위 감각이상이 칼슘 저하와 관련될 수 있다고 설명합니다. 또한 thyroidectomy 이후에는 serum calcium 검사를 시행해 의인성 부갑상선기능저하증을 의심한다고 하였습니다. 갑상샘 호르몬 검사는 수술 후 칼슘 저하를 직접 확인하는 검사로 제시되지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "정답은 3) 혈청 Ca입니다. 교재는 갑상샘절제술 후 손끝·입 주위 감각이상이 칼슘 저하와 관련될 수 있다고 설명합니다. 또한 thyroidectomy 이후에는 serum calcium 검사를 시행해 의인성 부갑상선기능저하증을 의심한다고 하였습니다. 갑상샘 호르몬 검사는 수술 후 칼슘 저하를 직접 확인하는 검사로 제시되지 않습니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 정답 3) 혈청 Ca 타당함.\n[보강] 갑상샘전절제술 후 부갑상샘 손상·허혈로 발생하는 저칼슘혈증은 손발 저림·근육경련뿐 아니라 불안·우울 같은 신경정신 증상도 동반할 수 있음. 검사 시 단순 총 칼슘보다 알부민 보정 칼슘(albumin-adjusted Ca) 또는 이온화 칼슘(ionized Ca)으로 확인해야 하며, 확진을 위해 intact PTH(저하 또는 부적절한 정상), 혈청 인(상승), 25(OH)D를 함께 측정함. 특히 저마그네슘혈증은 PTH 분비와 말초 작용을 억제해 저칼슘혈증 교정을 방해하므로 혈청 마그네슘 확인과 동반 교정이 필수 함정 포인트임. 치료는 경구 칼슘과 활성형 비타민 D(calcitriol)가 기본이며, 보정 칼슘 <7.2 mg/dL이거나 심한 증상 동반 시 즉각적인 정맥 칼슘 투여가 필요함.[20][21][22][23][24]\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2026,
@@ -39,5 +39,14 @@
   "갑상샘 호르몬",
   "프로트롬빈 시간"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "batch": 0,
+   "at": "2026-12-29T00:45:25Z",
+   "chars": 438
+  }
+ ]
 }

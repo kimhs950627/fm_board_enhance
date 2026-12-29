@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "철결핍빈혈은 Hb, Hct 감소와 MCV <80fL의 소적혈구성, MCH·MCHC 감소의 저색소성 빈혈로 나타납니다. 혈청 페리틴은 <15 ng/mL로 감소하고 혈청 철도 감소하며 총 철결합능(TIBC)은 증가합니다. 말초혈액도말에서는 소적혈구·저색소성 변화와 타겟 셀이 가능합니다. 만성질환빈혈은 페리틴이 정상 또는 증가하고 TIBC가 정상이며 MCV가 정상이거나 약간 감소하는 점에서 구별합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "철결핍빈혈은 Hb, Hct 감소와 MCV <80fL의 소적혈구성, MCH·MCHC 감소의 저색소성 빈혈로 나타납니다. 혈청 페리틴은 <15 ng/mL로 감소하고 혈청 철도 감소하며 총 철결합능(TIBC)은 증가합니다. 말초혈액도말에서는 소적혈구·저색소성 변화와 타겟 셀이 가능합니다. 만성질환빈혈은 페리틴이 정상 또는 증가하고 TIBC가 정상이며 MCV가 정상이거나 약간 감소하는 점에서 구별합니다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 보기와 기존 정답이 복원되지 않아 정답 확정 불가함. 다만 기존 해설의 소적혈구·저색소성 빈혈, 페리틴 감소, TIBC 증가, 만성질환빈혈 감별 핵심은 타당함.\n[보강] AGA 가이드라인은 빈혈 환자의 철결핍 진단 페리틴 기준을 기존 <15 ng/mL보다 민감도가 높은 <45 ng/mL로 권고하며, 2026 ASH 가이드라인도 염증이 없는 일반 성인에서 ≤30 ng/mL 기준을 제시함. 철결핍빈혈이 확진된 무증상 남성과 폐경 후 여성에서는 위장관 출혈·악성종양 배제를 위해 상·하부 위장관 양방향 내시경(bidirectional endoscopy)을 강력 권고하며, *H. pylori* 및 셀리악병 비침습 검사도 고려함. 경구 철분제는 매일 복용과 혈색소 개선 효과가 유사하면서 위장관 부작용을 줄이고 흡수율을 높일 수 있어 격일 요법(alternate-day dosing)이 권고됨. 염증 동반 시 페리틴이 정상 또는 상승으로 위장될 수 있으므로 트랜스페린 포화도(TSAT <20%)를 함께 확인해야 함이 핵심 함정임.[1][2][3][4][5][6][7]\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+pplx",
  "images_hint": [],
  "flags": [
   "split"
@@ -20,5 +20,14 @@
  "stem_clean": "철결핍빈혈",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "batch": 0,
+   "at": "2026-12-29T00:45:25Z",
+   "chars": 546
+  }
+ ]
 }

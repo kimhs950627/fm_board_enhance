@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Aspirin+clopidogrel",
  "answer_source": "원문",
- "explanation": "기록된 정답은 Aspirin+clopidogrel이다. 교재는 NIHSS 3점 이하의 경한 뇌경색 또는 ABCD2 4점 이상의 TIA에서 DAPT를 시작하고 3주 후 monotherapy로 전환한다고 설명한다. DAPT의 목적은 급성기 뇌경색 약 3주 동안 재발 방지에 있다. 심인성 원인이 확인되면 anticoagulation을 우선하고, 6시간 이상 경과한 비심인성 뇌경색에서 뇌출혈이 없으면 항혈소판제를 사용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "기록된 정답은 Aspirin+clopidogrel이다. 교재는 NIHSS 3점 이하의 경한 뇌경색 또는 ABCD2 4점 이상의 TIA에서 DAPT를 시작하고 3주 후 monotherapy로 전환한다고 설명한다. DAPT의 목적은 급성기 뇌경색 약 3주 동안 재발 방지에 있다. 심인성 원인이 확인되면 anticoagulation을 우선하고, 6시간 이상 경과한 비심인성 뇌경색에서 뇌출혈이 없으면 항혈소판제를 사용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【OpenEvidence 재추론 보강】\n[정답확인] 조건부 타당. 고위험 TIA(ABCD2 ≥4)에서는 비심인성이면 aspirin + clopidogrel을 21일 사용한 뒤 단일 항혈소판제로 전환한다.[10][11] ABCD2는 편측 위약(2) + 수축기혈압 ≥140(1) + 지속시간(1~2)으로 최소 4점 이상이라 해당한다. 그러나 이는 증상 발생 후 12~24시간 이내 시작을 전제로 한 근거이며, 이 증례는 \"전날\" 증상이고 증상이 이미 호전된 상태다. 지침은 늦어도 7일 이내를 허용한다.[11]\n\n[보강] 몇 개월 전 동일 증상이 있었다는 점은 상동성(stereotyped) TIA이므로 경동맥 또는 두개내 동맥의 협착을 시사한다. 따라서 경동맥 초음파/CTA/MRA로 두경부 혈관을 평가해야 하며, 증상성 경동맥 협착이 크면 동맥내막절제술이나 스텐트를 2주 이내에 고려한다. 정상 ECG·심초음파가 발작성 심방세동을 배제하지 못하므로 연장 심전도 감시(Holter 이상)를 시행하고, 심방세동이 확인되면 DAPT가 아니라 항응고요법으로 전환한다. Clopidogrel은 CYP2C19 기능소실 대립유전자 보유 시 효과가 감소하며 아시아인에서 약 60%가 보유한다. 이 경우 고위험 TIA에서 ticagrelor + aspirin 30일 요법이 대안이지만 출혈 위험이 더 높다.[12][11] DAPT 기간은 90일을 넘기면 출혈 위험이 증가한다. 병행해서 atorvastatin 고강도 증량과 LDL 목표(약 70 mg/dL 미만), 혈압 130/80 미만 조절, HbA1c 확인이 필요하다.[11]\n\n※ 이 보강은 OpenEvidence로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+oe",
  "images_hint": [],
  "flags": [],
  "year": 2026,
@@ -17,5 +17,14 @@
  "stem_clean": "TIA 문제 4~50대 남성이 전날 왼쪽 상 하지가 움직이지 않는 증상이 있어 병원에 내원 하였다. 증상은 호전된 상태이며. 몇 개월 전에도 똑같은 증상이 있었다고 했다. 현재 고혈압과 고지혈증으로 amlodipine, atorvastatin 복용 중이며 내원 후 실시한 심전도 심 초음파 뇌 MRI 검사 상 이상은 없었다 이 때 필요한 조치는? V/S bp 140/88 외 이상 없음 혈액검사 특이사항 없었음",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['4', 'atorvastatin', 'tia'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['4', 'atorvastatin', 'tia'] extra=[]",
+ "augmented": [
+  {
+   "provider": "oe",
+   "model": "openevidence",
+   "batch": 3,
+   "at": "2026-12-29T00:37:48Z",
+   "chars": 769
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "교재",
- "explanation": "정답은 4) doxycycline이다. 교재는 쯔쯔가무시병에서 발열과 피부발진, 가피, 림프절 종대가 나타나며 치료에 Doxycycline을 사용한다고 제시한다. 귀 뒤 통증 후 등부터 발진이 생긴 양상은 가피를 동반한 쯔쯔가무시병에 부합한다. 3) azithromycin도 가능하다고 되어 있으나 교재는 Doxycycline을 기본 치료로 먼저 제시하므로 정답은 doxycycline이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "정답은 4) doxycycline이다. 교재는 쯔쯔가무시병에서 발열과 피부발진, 가피, 림프절 종대가 나타나며 치료에 Doxycycline을 사용한다고 제시한다. 귀 뒤 통증 후 등부터 발진이 생긴 양상은 가피를 동반한 쯔쯔가무시병에 부합한다. 3) azithromycin도 가능하다고 되어 있으나 교재는 Doxycycline을 기본 치료로 먼저 제시하므로 정답은 doxycycline이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【OpenEvidence 재추론 보강】\n[정답확인] **doxycycline은 쯔쯔가무시병이 맞다면 타당하나, 사진 2장이 복원되지 않아 확정은 어렵다.** 쯔쯔가무시병은 급성 발열, 두통, 기침, 호흡곤란에 더해 진드기 교상 부위의 가피가 특징적인 단서이고, 표준 치료는 doxycycline 100 mg 하루 2회 7일이다. 귀 뒤라는 부위와 발진 양상은 가피, 림프절 종대, 몸통 중심 반점구진 발진이 확인될 때만 일치한다.[3][4]\n\n[보강] 보기 중 오답은 각각 다른 진단의 치료이다. acyclovir는 대상포진 등 피부분절 수포, infliximab은 염증성 질환, penicillin은 매독이다. 매독 2기 발진은 손바닥·발바닥을 침범하는 것이 단서이며, 치료는 benzathine penicillin G이므로 penicillin V는 부적절한 선택지이다. 경증에서는 azithromycin 500 mg 단회 요법이 doxycycline 200 mg/일 7일과 동등했던 소규모 한국 RCT가 있다. 그러나 메타분석에서는 중증 군에서 doxycycline이 해열이 더 빨랐다(평균 약 10시간 차이). 따라서 doxycycline을 1차로 고르는 것이 맞고, azithromycin은 임신부와 소아에서 대안이다. 중증(다장기부전·쇼크)에서는 정맥 병합요법이 단독요법보다 복합 일차결과(28일 사망, 7일 지속 합병증, 5일 지속 발열)를 줄였다는 INTREST 결과가 있다.[3][5][3]\n\n※ 이 보강은 OpenEvidence로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+oe",
  "images_hint": [
   "등 사진 2개"
  ],
@@ -34,5 +34,14 @@
   "penicillin V"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['azythronycin', 'stable'] extra=['azithromycin']"
+ "rewrite_reject": "token_mismatch missing=['azythronycin', 'stable'] extra=['azithromycin']",
+ "augmented": [
+  {
+   "provider": "oe",
+   "model": "openevidence",
+   "batch": 9,
+   "at": "2026-12-29T00:44:17Z",
+   "chars": 708
+  }
+ ]
 }

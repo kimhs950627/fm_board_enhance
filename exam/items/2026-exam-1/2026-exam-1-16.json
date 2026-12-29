@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "복기된 내용은 반응성 관절염(Reiter syndrome)에 해당하는 개념으로 볼 수 있다. 교재에서 반응성 관절염은 보통 Chlamydia 감염 후 발생하며 HLA-B27과 연관된다. 관절염, 요도염, 결막염, 피부병변이 나타나고 비대칭성 하부 관절염과 발바닥 각화성 병변이 흔하다. 다만 설사 후 발병이나 X-ray의 osteophyte 소견은 교재에 없어 정답 선지는 고르지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "복기된 내용은 반응성 관절염(Reiter syndrome)에 해당하는 개념으로 볼 수 있다. 교재에서 반응성 관절염은 보통 Chlamydia 감염 후 발생하며 HLA-B27과 연관된다. 관절염, 요도염, 결막염, 피부병변이 나타나고 비대칭성 하부 관절염과 발바닥 각화성 병변이 흔하다. 다만 설사 후 발병이나 X-ray의 osteophyte 소견은 교재에 없어 정답 선지는 고르지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 진단을 묻는 문항이었다면 반응성 관절염이 가장 개연성 높음. 다만 질문·선지·원본 영상이 없어 정답 확정은 불가함.[3][4]\n[보강] *Campylobacter*, *Salmonella*, *Shigella*, *Yersinia* 장염 후에도 발생하며, 관절 증상은 대개 감염 후 1–6주 내 시작하므로 ‘2개월 전’이 장염 시점인지, 장염에서 관절통까지의 간격인지 구분해야 함.  결막염·요도염이 없어도 배제되지 않으며, 발의 ‘솜 같은’ 음영은 골막성 신생골이나 부착부 골증식일 수 있으나 건선관절염에서도 보여 진단적이지 않음.  현재 무릎이 뜨겁고 부어 관절액이 차 있다면 감염성 관절염을 먼저 배제하기 위해 관절액을 채취해 세포수·그람염색·배양·결정 검사를 시행함.  감염성 관절염이 배제된 뒤 증상 치료는 NSAID가 1차이며, 이미 해소된 장염에 관절 증상만을 이유로 항생제를 시작하지 않음.[3][4][5][6][7]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2026,
@@ -18,5 +18,14 @@
  "stem_clean": "20대 남자가 2개월 전 발열, 오한, 설사 후 무릎과 발 통증, 무릎 및 발 중간지에 압통, 천추압통이 있었고, X-ray상 발에 osteophyte?(흰색 솜같이)가 있었다.",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "batch": 0,
+   "at": "2026-12-29T00:44:55Z",
+   "chars": 472
+  }
+ ]
 }

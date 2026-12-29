@@ -5,8 +5,8 @@
  "options": [],
  "answer": "adhesive capsulitis",
  "answer_source": "원문",
- "explanation": "유착성 관절낭염(Frozen shoulder, Adhesive capsulitis)은 능동 운동과 수동 운동이 모두 제한되는 질환이다. 특히 외회전 감소가 두드러지고 모든 운동범위가 감소한 양상이 특징이다. 진단에는 Apley Scratch Test와 Range of motion test를 사용한다. Neer test가 음성이면 회전근개 질환을 배제하고 유착성 관절낭염 또는 AC 관절염 가능성을 보며, 외회전 제한이 동반되면 유착성 관절낭염으로 보고 Glenohumeral joint steroid injection을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "유착성 관절낭염(Frozen shoulder, Adhesive capsulitis)은 능동 운동과 수동 운동이 모두 제한되는 질환이다. 특히 외회전 감소가 두드러지고 모든 운동범위가 감소한 양상이 특징이다. 진단에는 Apley Scratch Test와 Range of motion test를 사용한다. Neer test가 음성이면 회전근개 질환을 배제하고 유착성 관절낭염 또는 AC 관절염 가능성을 보며, 외회전 제한이 동반되면 유착성 관절낭염으로 보고 Glenohumeral joint steroid injection을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【OpenEvidence 재추론 보강】\n[정답확인] **기존 정답 adhesive capsulitis는 타당**합니다. 수동·능동 관절가동범위가 모두 제한되고 특히 수동 운동이 제한되는 양상은 회전근개 질환(수동 ROM은 보존)과 감별됩니다. 최근 수술 후 부동이 선행했으므로 이차성 유착성 관절낭염으로 볼 수 있습니다.\n\n[보강] 외회전 제한이 가장 특징적이고 관절와상완관절의 모든 방향 수동 ROM 감소가 진단의 핵심입니다. 수술 후 동결견은 부동이 위험인자이고 당뇨, 갑상선 질환이 있으면 더 흔하므로 이를 확인합니다. 단순 X-ray로 관절염, 석회성 건염, 후방 탈구(수동 외회전이 막히는 함정)를 배제합니다. 회전근개 파열이나 충돌은 수동 ROM이 보존되므로 Neer test 양성 여부로는 유착성 관절낭염을 확진하지 못합니다. 치료는 진통제, 물리치료·스트레칭, 관절강 내 스테로이드 주사이며, 수개월 이상 호전이 없으면 도수 수기나 관절 확장술을 고려합니다. 이 문단은 문헌 검색 결과가 아닌 일반 임상 지식에 근거합니다.\n\n※ 이 보강은 OpenEvidence로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+oe",
  "images_hint": [],
  "flags": [],
  "year": 2026,
@@ -18,5 +18,14 @@
  "stem_clean": "최근 수술로 인해 운동을 많이 하지 못했으며, 수동·능동 운동이 제한되었고, 특히 수동 운동이 제한되었다.",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "oe",
+   "model": "openevidence",
+   "batch": 4,
+   "at": "2026-12-29T00:38:49Z",
+   "chars": 502
+  }
+ ]
 }

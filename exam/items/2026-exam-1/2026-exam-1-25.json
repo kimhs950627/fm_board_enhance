@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "복기된 내용은 위궤양과 H. pylori 제균 후 추적검사 흐름에 해당한다. 교재에서 GU와 H. pylori가 함께 있으면 10일까지 PAMC 후 2달을 PPI/PCAB으로 채운다. 이후 약을 종료하고 2주 후 추적 EGD로 궤양 치유를 확인하면서 CLO 또는 UBT를 시행한다. 완치판정과 재발평가는 UBT로 하며 PPI/항생제 종료 후 2주 이상 지나야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "복기된 내용은 위궤양과 H. pylori 제균 후 추적검사 흐름에 해당한다. 교재에서 GU와 H. pylori가 함께 있으면 10일까지 PAMC 후 2달을 PPI/PCAB으로 채운다. 이후 약을 종료하고 2주 후 추적 EGD로 궤양 치유를 확인하면서 CLO 또는 UBT를 시행한다. 완치판정과 재발평가는 UBT로 하며 PPI/항생제 종료 후 2주 이상 지나야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 처음 위궤양의 양성 조직 소견이 확인됐고 추적 내시경에서 치유됐다면 복원된 5) 요소호기검사(UBT)가 가장 개연성 높음. 최초 병리가 확인되지 않고 추적 영상에 잔존 궤양이나 의심스러운 반흔이 있다면 조직검사가 우선이므로, 복원 정보만으로 단일 정답을 확정할 수 없음.[13][14]\n[보강] 내시경상 궤양 치유는 *H. pylori* 제균 성공을 뜻하지 않으므로, 요소호기검사나 대변항원검사로 제균 여부를 별도로 확인함.  위음성을 줄이려면 항생제·비스무트 종료 후 최소 4주, PPI·PCAB 중단 후 최소 2주를 각각 충족해야 하며, 기존 해설의 ‘항생제 종료 후 2주’는 교정해야 함.  처음 위궤양을 생검하지 못했다면 영국소화기학회 합의 지침은 암 진단 지연을 피하기 위해 2주 이내 재내시경을 권고하며, 추적 때 융기성 반흔이 보이면 치유된 것처럼 보여도 표적 생검이 중요함.  문제에 생검 기록이 없다는 것은 실제로 생검을 하지 않았다는 뜻이 아니므로, 최초 병리 결과와 추적 영상의 반흔 형태가 두 선지를 가르는 핵심임.[13][14][15]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2026,
@@ -17,5 +17,14 @@
  "stem_clean": "71세 남자 2개월전 위내시경 실시했고 H.pylori 발견되어 제균치료 받았다. 2개월 후 내시경 사진이다. 이후 조치는? (내시경 사진 2개 주어짐. 사진 1은 궤양보이는 사진, 사진 2는 완치된 듯한 사진) 2개월전에 조직검사 했는지 여부는 나와있지 않았음 5번 보기가 요소호기 검사 그 외에 H.pylori 제균치료 등 있었음 +보기항에 위조영술, 조직검사 있었음",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['5', 'pylori'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['5', 'pylori'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "batch": 0,
+   "at": "2026-12-29T00:44:55Z",
+   "chars": 543
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Ibuprofen",
  "answer_source": "원문",
- "explanation": "교재에서 급성 바이러스성 심낭염의 전형적 흉통은 흡기와 기침 시 악화된다고 정리한다. 치료는 원인 질환 치료와 함께 NSAIDs(Aspirin, Ibuprofen)를 사용하고 Colchicine을 병용할 수 있다. 심장압전은 저혈압, 경정맥 확장, 심음 감소의 Beck triad와 pulsus paradoxus로 의심하며 Echo로 진단한다. 복기된 심낭삼출 상황에서 Ibuprofen은 교재의 NSAIDs 치료 범위에 해당하나, 짧은 복원만으로 정답 선지를 확정하지는 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "교재에서 급성 바이러스성 심낭염의 전형적 흉통은 흡기와 기침 시 악화된다고 정리한다. 치료는 원인 질환 치료와 함께 NSAIDs(Aspirin, Ibuprofen)를 사용하고 Colchicine을 병용할 수 있다. 심장압전은 저혈압, 경정맥 확장, 심음 감소의 Beck triad와 pulsus paradoxus로 의심하며 Echo로 진단한다. 복기된 심낭삼출 상황에서 Ibuprofen은 교재의 NSAIDs 치료 범위에 해당하나, 짧은 복원만으로 정답 선지를 확정하지는 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 정답 'Ibuprofen' 타당함. 흡기 악화 + 전굴 시 호전이라는 흉통 양상은 급성 심낭염의 전형적 양상이고, 심음 저하와 CT상 심낭삼출 증가는 동반 심낭삼출을 시사함. EKG가 정상이더라도 급성 심낭염 배제 불가 — 전형적 미만성 ST 상승/PR 하강은 시간 경과에 따라만 나타나고, 실제 sensitivity는 완전하지 않음. 치료 1제는 여전히 NSAIDs이며 그중 ibuprofen이 가장 널리 쓰임.[8]\n\n[보강] 진단 기준(심낭성 흉통, 마찰음, 전형적 EKG, 심낭삼출 중 2개 이상)을 보면 EKG 음성이어도 흉통 + 삼출 2개로 진단 충족 가능함 — 이 문항의 함정 포인트임. Ibuprofen은 300~800 mg TID를 1~2주 사용 후 서서히 감량하는 것이 표준이고, CRP 정상화까지 유지하는 것이 재발 방지에 중요함. Colchicine 병용(0.5 mg, 3개월)은 재발 위험을 절반 이하로 줄이므로(NNT=4) 보기에 있었다면 고려 대상이었을 것임. 심낭삼출 있으면 심장압전 징후(Beck triad, pulsus paradoxus)와 echo 평가가 필수이고, 초기 스테로이드 단독 사용은 재발을 높여 2제로 미루는 것이 원칙임. NSAIDs 금기(신부전, 급성 심근경색 후 심낭염 등) 또는 거부 시에만 저용량 스테로이드를 검토함.[8][9][10]\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2026,
@@ -17,5 +17,14 @@
  "stem_clean": "숨 깊이 들이쉴때 악화되고 몸을 앞으로 굽히면 호전되는 흉통. 심음이 희미하게 들림. EKG는 Pericarditis EKG가 아니라 정상을 줬음. 근데 chest CT상에서 Pericardial fluid가 증가되어 보였음. 치료는?",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['chest', 'pericardial', 'pericarditis'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['chest', 'pericardial', 'pericarditis'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "batch": 0,
+   "at": "2026-12-29T00:45:48Z",
+   "chars": 676
+  }
+ ]
 }

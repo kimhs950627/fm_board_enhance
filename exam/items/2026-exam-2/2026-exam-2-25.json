@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "oe",
- "explanation": "정답은 5) levothyroxine이다. 항TPO 항체 양성과 TSH 상승, FT4 정상은 하시모토 갑상선염에서 나타날 수 있는 소견이고, 교재는 갑상선 기능저하증의 치료로 levothyroxine을 제시한다. 교재에서 하시모토 갑상선염은 Anti-TPO 항체 양성과 TSH 증가를 보이며 FT4, T3가 정상이었다가 점차 감소할 수 있다고 설명한다. Methimazole은 갑상선 기능항진증 치료제이므로 이 환자의 치료 선택으로 적절하지 않다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "정답은 5) levothyroxine이다. 항TPO 항체 양성과 TSH 상승, FT4 정상은 하시모토 갑상선염에서 나타날 수 있는 소견이고, 교재는 갑상선 기능저하증의 치료로 levothyroxine을 제시한다. 교재에서 하시모토 갑상선염은 Anti-TPO 항체 양성과 TSH 증가를 보이며 FT4, T3가 정상이었다가 점차 감소할 수 있다고 설명한다. Methimazole은 갑상선 기능항진증 치료제이므로 이 환자의 치료 선택으로 적절하지 않다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 정답 5) levothyroxine은 유지함. 젊은 남자에서 TSH 12, FT4 0.92의 정상 하한, anti-TPO 양성, 갑상선비대·피부건조, 이상지질이 있으면 6개월 관찰이나 지질약 선행보다 LT4가 맞음.\n[보강] 수치는 TC 250, TG 320, HDL 35, LDL 160으로 읽는 것이 맞음. Friedewald로도 LDL이 150대라 두 번째 TC는 TG임. 2023 KTA는 TSH 6.8 초과를 무증상저하, 10 초과를 중증으로 보고, 70세 미만에서 관상동맥질환·심부전이 있으면 치료가 필요하며 이상지질에는 치료를 고려함. ATA는 TSH 10 초과에서 LT4를 권하고, TPO 양성은 현성 저하로 진행 위험을 높임. Methimazole은 기능을 더 떨어뜨리고, statin·fibrate는 이차성 이상지질을 원인 교정 전에 고정하는 함정임. LT4 시작 후 6–8주에 TSH를 보고, 정상화 뒤 지질을 다시 재 평생 지질약 여부를 정함.[1][2][3][4]\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+pplx",
  "images_hint": [],
  "flags": [
   "split"
@@ -31,5 +31,14 @@
   "levothiroxine"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.92', '12', '125', '160', '185'] extra=['0.92.', '1', '12.', '125.', '160.']"
+ "rewrite_reject": "token_mismatch missing=['0.92', '12', '125', '160', '185'] extra=['0.92.', '1', '12.', '125.', '160.']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "batch": 0,
+   "at": "2026-12-29T00:47:27Z",
+   "chars": 506
+  }
+ ]
 }

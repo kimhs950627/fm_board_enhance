@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문",
- "explanation": "정답은 3) fluoxetine입니다. 교재에서 학교 가기 싫어하는 아이의 분리불안장애 치료로 TCA(imipramine)와 SSRI(Fluoxetine)를 제시한다. 이 사례는 학교에 가려 하면 복통을 호소하지만 학교에서는 잘 지내는 학교 거부 양상으로 분리불안장애 범위에서 fluoxetine을 고려할 수 있다. Haloperidol은 틱 장애 치료에 쓰이는 약물이므로 이 사례의 1차 선택으로 보지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "정답은 3) fluoxetine입니다. 교재에서 학교 가기 싫어하는 아이의 분리불안장애 치료로 TCA(imipramine)와 SSRI(Fluoxetine)를 제시한다. 이 사례는 학교에 가려 하면 복통을 호소하지만 학교에서는 잘 지내는 학교 거부 양상으로 분리불안장애 범위에서 fluoxetine을 고려할 수 있다. Haloperidol은 틱 장애 치료에 쓰이는 약물이므로 이 사례의 1차 선택으로 보지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 정답 '3) fluoxetine' 타당함. 학교에 가려고 할 때만 신체 증상(복통)이 나오고 막상 가면 잘 노는 양상은 '분리불안 기반 학교 거부(school refusal)'의 고전적 그림이고, 약물 선택에서 소아 불안장애 1차는 SSRI임.[18][19]\n\n[보강] 원칙적으로 소아 불안장애의 1차 치료는 인지행동치료(CBT)이고 약물은 중등도~중증 또는 CBT 불충분 시 병용하는 것이 지침이나, '약물 고르기' 문항에서는 SSRI가 정답 방향임. 근거로 CAMS 연구(7~17세, 분리불안·범불안·사회불안)에서 sertraline 단독 55%, CBT+SSRI 병용 81% 개선율로 병용이 최우수였고, fluoxetine은 소아에서 FDA 승인된 대표 SSRI임. 다른 선지 함정 정리: propranolol은 수행불안의 대증제, lorazepam은 단기 전처치 수준(의존 위험으로 소아 불안 1제 아님), carbamazepine은 항경련제/기분안정제로 불안장애 무관, haloperidol은 틱·정신증용 — 소아에서 extrapyramidal 부작용 커 분리불안에 사용 안 함. 치료 목표는 '가능한 빨리 등교 재개'이며 재택학습은 회피를 강화해 원칙적으로 금기인 점도 실무면에서 중요함. 항우울제 시작 시 소아에서 suicidality black-box warning 모니터링 필요함을 기억할 것.[19][20][21]\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2026,
@@ -36,5 +36,14 @@
   "haloperidol",
   "lorazepam"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "batch": 0,
+   "at": "2026-12-29T00:45:48Z",
+   "chars": 699
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "중증 근무력증",
  "answer_source": "원문",
- "explanation": "기록된 정답은 중증 근무력증이다. 교재는 중증근무력증에서 근력 약화와 오후에 심해지는 복시, 안검하수가 나타난다고 설명한다. 흔한 동반질환은 thymoma이며 종격동 CT로 확인한다. 악화 약물로 항생제, 신경근육차단제, 항부정맥제, 베타차단제 등이 제시되어 있고 ciprofloxacin에 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "기록된 정답은 중증 근무력증이다. 교재는 중증근무력증에서 근력 약화와 오후에 심해지는 복시, 안검하수가 나타난다고 설명한다. 흔한 동반질환은 thymoma이며 종격동 CT로 확인한다. 악화 약물로 항생제, 신경근육차단제, 항부정맥제, 베타차단제 등이 제시되어 있고 ciprofloxacin에 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【OpenEvidence 재추론 보강】\n[정답확인] 타당. 일중 변동(오후 악화)하는 안검하수와 복시, 그리고 삼킴곤란(구인두근 침범)은 중증근무력증의 전형이다.\n\n[보강] 이 영역은 검색된 문헌 근거 없이 일반 임상 지식에 따른다. 진단은 항AChR 항체(음성이면 MuSK·LRP4), 반복신경자극검사 또는 단일섬유 근전도, 얼음팩 검사로 확인한다. 삼킴곤란은 구마비(bulbar) 침범으로 근무력 위기(호흡부전)의 위험 신호이므로 강제폐활량(FVC)·최대흡기압을 확인하고 필요시 입원한다. 감별은 Lambert-Eaton 증후군(운동 후 호전, 자율신경증상, 소세포폐암·흡연력), 갑상선 안병증, 뇌간 병변, 보툴리눔 독소증이다. 치료는 pyridostigmine, 면역억제제(스테로이드 등), 위기 시 IVIG 또는 혈장교환이며, AChR 항체 양성 전신형은 65세 미만에서 흉선절제술이 권고된다. 흉선종 평가를 위한 흉부 CT/MRI를 시행하고, fluoroquinolone·macrolide·aminoglycoside·β-차단제·Mg 정맥주사는 악화 약물이므로 피한다.\n\n※ 이 보강은 OpenEvidence로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+oe",
  "images_hint": [],
  "flags": [],
  "year": 2026,
@@ -18,5 +18,14 @@
  "stem_clean": "60대 초반 여성. 오후가 될수록 눈꺼풀이 처지고 복시가 생긴다. 최근에는 삼킴 기능에도 문제가 생겼다. 진단은?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "oe",
+   "model": "openevidence",
+   "batch": 3,
+   "at": "2026-12-29T00:37:48Z",
+   "chars": 525
+  }
+ ]
 }

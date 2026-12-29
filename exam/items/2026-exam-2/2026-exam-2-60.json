@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "교재",
- "explanation": "정답은 4) 24시간 요 catecholamine 검사입니다. 교재는 크롬친화세포종에서 두통, 발한, 빈맥, 기립성 저혈압, 운동 시 호흡곤란을 보이며, 진단은 24시간 소변 내 메타네프린 및 노르-메타네프린 검사로 카테콜아민 증가를 확인한다고 설명한다. 24시간 소변 코르티솔이나 저용량 덱사메타손 억제검사는 교재에서 쿠싱증후군 선별·확진 검사로 제시된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.",
- "explanation_source": "교재",
+ "explanation": "정답은 4) 24시간 요 catecholamine 검사입니다. 교재는 크롬친화세포종에서 두통, 발한, 빈맥, 기립성 저혈압, 운동 시 호흡곤란을 보이며, 진단은 24시간 소변 내 메타네프린 및 노르-메타네프린 검사로 카테콜아민 증가를 확인한다고 설명한다. 24시간 소변 코르티솔이나 저용량 덱사메타손 억제검사는 교재에서 쿠싱증후군 선별·확진 검사로 제시된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재(개념설명) 를 참고해 정리했습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 4) 24시간 요 catecholamine이 타당함. 30세에 두통·발한·빈맥의 삼징과 지속적인 고혈압(170/110)이 있으면 크롬친화세포종을 먼저 의심하고 생화학적 확진부터 해야 함. 소변 코티솔·저용량 덱사메타손 검사는 쿠싱증후군 검사이고, FSH/LH는 해당 없음. 2번 보기는 판독 불가라 평가하지 못함.\n[보강] 현재 지침상 가장 민감한 검사는 혈장 유리 metanephrine임. 혈장 유리 metanephrine은 소변·혈장 catecholamine 및 소변 대사산물보다 민감도와 특이도가 우수하다고 보고됨. 실제로는 소변 분획 metanephrine도 많이 쓰이며, 혈장 검사는 앉은 자세에서도 소변 metanephrine과 비교한 진단 정확도가 연구됨. 시험 선지에 혈장 metanephrine이 없어서 소변 검사가 답이 된 것으로 보임. 함정은 영상 먼저 시행, 그리고 alpha 차단 없이 beta 차단제를 먼저 쓰는 것임. 이 경우 반사적 alpha 수축으로 고혈압 위기가 올 수 있음. 확진 후에는 phenoxybenzamine 같은 alpha 차단제를 먼저 쓰고 그 뒤에 beta 차단제를 추가하며 충분한 수액을 공급한 뒤 수술함. 30세는 유전성(MEN2, VHL, NF1, SDH 변이) 가능성이 높아 유전자 검사와 가족 선별이 필요함.[3][4]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "교재+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2026,
@@ -36,5 +36,14 @@
   "24시간 요 catecholamine",
   "저용량 덱사 검사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "batch": 0,
+   "at": "2026-12-29T00:45:05Z",
+   "chars": 666
+  }
+ ]
 }
