@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-100",
+ "division": "산과",
+ "topic": "임신 중 소화기 질환",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "임신 30주 역류성 식도염/소화불량에 사용 가능한 약물을 묻는 임신 중 소화기 질환 문항",
+ "also": [
+  {
+   "division": "소화기",
+   "topic": "식도 질환",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": "흉골 후 작열감과 소화장애가 GERD/식도 질환에 해당"
+  }
+ ]
+}

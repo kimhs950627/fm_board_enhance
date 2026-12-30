@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-104",
+ "division": "응급의학",
+ "topic": "화상",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "화재현장 화상 환자에서 쉰목소리, 재, 천명음으로 흡입손상을 인지하고 기도삽관을 결정하는 화상 응급 문항",
+ "also": [
+  {
+   "division": "응급의학",
+   "topic": "호흡기 응급의학",
+   "subtopic": null,
+   "confidence": 0.5,
+   "reason": "흡입손상으로 인한 상기도 폐쇄/천명음의 기도 응급 처치와 관련"
+  }
+ ]
+}

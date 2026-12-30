@@ -1,0 +1,24 @@
+{
+ "id": "2024-exam-2-79",
+ "division": "류마티스",
+ "topic": "류마티스 관절염 (RA, Rheumatoid Arthritis)",
+ "subtopic": null,
+ "confidence": 0.95,
+ "reason": "양손 및 손목 통증, 2시간 이상 조조강직, ACCP 양성, CRP 상승으로 류마티스 관절염 치료를 묻는 문항",
+ "also": [
+  {
+   "division": "감염",
+   "topic": "DNA 바이러스 감염",
+   "subtopic": null,
+   "confidence": 0.5,
+   "reason": "HBsAg 양성 및 IgM HBc 양성으로 B형 간염 바이러스 감염 상태가 치료 선택에 영향"
+  },
+  {
+   "division": "소화기",
+   "topic": "간염",
+   "subtopic": null,
+   "confidence": 0.5,
+   "reason": "B형 간염 바이러스 감염 병력이 류마티스 관절염 치료제 선택에 관련"
+  }
+ ]
+}

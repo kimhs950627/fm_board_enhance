@@ -1,0 +1,43 @@
+{
+ "src_page": 178,
+ "qnum": "2교시 67",
+ "stem": "30대 여자, 열, 손목, 손가락마디, 무릎 통증 및 부종 간헐적으로 있음. 햇빛을 보았을 때 얼굴이 붉어지고 구강 궤양이 간헐적으로 동반됨 lab 소견상 WBC 3400 Hb 10 PLT normal RF+ anti SM+ ANA+ Anti-dsDNA+ U/A 단백뇨++ 일 때, 진단은?",
+ "options": [
+  "Adult onset Still's disease",
+  "Polymyalgia rheumatica",
+  "Systemic lupus erythematosus",
+  "Rheumatoid arthritis",
+  "gout"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "Anti-SM양성 : 루푸스에 특이적이죠 Anti ds-DNA+, ANA+ 거기에 광괴민성까지 줬네요 SLE가 맞을겁니다 따져보면 광과민성+구강궤양+관절염+신질환+ 면역학적장애, 이미 (11개중) 4개이상 만족합니다. 따라서 답은 SLE",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-67",
+ "stem_raw": "30대 여자, 열, 손목, 손가락마디, 무릎 통증 및 부종 간헐적으로 있음. 햇빛을 보았을 때 얼굴이 붉어지고 구강 궤양이 간헐적으로 동반됨 lab 소견상 WBC 3400 Hb 10 PLT normal RF+ anti SM+ ANA+ Anti-dsDNA+ U/A 단백뇨++ 일 때, 진단은?",
+ "stem_clean": "30대 여자, 열, 손목, 손가락마디, 무릎 통증 및 부종 간헐적으로 있음. 햇빛을 보았을 때 얼굴이 붉어지고 구강 궤양이 간헐적으로 동반됨 lab 소견상 WBC 3400 Hb 10 PLT normal RF+ anti SM+ ANA+ Anti-dsDNA+ U/A 단백뇨++ 일 때, 진단은?",
+ "options_raw": [
+  "Adult onset Still's disease",
+  "Polymyalgia rheumatica",
+  "Systemic lupus erythematosus",
+  "Rheumatoid arthritis",
+  "gout"
+ ],
+ "options_clean": [
+  "Adult onset Still's disease",
+  "Polymyalgia rheumatica",
+  "Systemic lupus erythematosus",
+  "Rheumatoid arthritis",
+  "gout"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3"
+}

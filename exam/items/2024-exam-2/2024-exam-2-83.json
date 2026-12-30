@@ -1,0 +1,43 @@
+{
+ "src_page": 194,
+ "qnum": "2교시 83",
+ "stem": "35세 남자가 고열로 내원하였다. 1주일전에 인도를 다녀왔으며 발열, 오한, 복통이 있었고 식욕부진, 변비가 동반되었다. 체온은 39도 맥박 수는 72회 였고 혈액검사상 WBC 4500, AST/ALT 60/75, 발열 초기에 가슴, 체부에 붉은 반점이 있다가 사라졌다. 대변 배양검사에서 다음과 같은 균이 확인되었으며, 과거 병력상 특별한 면역저하 상태는 없다, 치료는?",
+ "options": [
+  "Fluconazole",
+  "Ciprofloxacin",
+  "Amoxicillin",
+  "Ampicillin",
+  "Metronidazole"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "고열 오한 복통, 상대적서맥과 함께 장미진 소견을 보이는 환자입니다\n장티푸스를 의심해야겠습니다\n대변배양검사에서는 salmonella가 검출되었네요\n1차치료는 FQ 항생제 또는 Azithromycin 입니다.\n오답선지 해설: 1. Fluconazole : 항진균제\n2. Ciprofloxacin: fQ 1차선택 -> Azithromycin\n3. Amoxicillin : 내성으로 쓰지않음\n4. Ampicillin : 내성으로 쓰지않음\n5. Metronidazole : 살모넬라에 효과없음",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-83",
+ "stem_raw": "35세 남자가 고열로 내원하였다. 1주일전에 인도를 다녀왔으며 발열, 오한, 복통이 있었고 식욕부진, 변비가 동반되었다. 체온은 39도 맥박 수는 72회 였고 혈액검사상 WBC 4500, AST/ALT 60/75, 발열 초기에 가슴, 체부에 붉은 반점이 있다가 사라졌다. 대변 배양검사에서 다음과 같은 균이 확인되었으며, 과거 병력상 특별한 면역저하 상태는 없다, 치료는?",
+ "stem_clean": "35세 남자가 고열로 내원하였다. 1주일전에 인도를 다녀왔으며 발열, 오한, 복통이 있었고 식욕부진, 변비가 동반되었다. 체온은 39도 맥박 수는 72회 였고 혈액검사상 WBC 4500, AST/ALT 60/75, 발열 초기에 가슴, 체부에 붉은 반점이 있다가 사라졌다. 대변 배양검사에서 다음과 같은 균이 확인되었으며, 과거 병력상 특별한 면역저하 상태는 없다, 치료는?",
+ "options_raw": [
+  "Fluconazole",
+  "Ciprofloxacin",
+  "Amoxicillin",
+  "Ampicillin",
+  "Metronidazole"
+ ],
+ "options_clean": [
+  "Fluconazole",
+  "Ciprofloxacin",
+  "Amoxicillin",
+  "Ampicillin",
+  "Metronidazole"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "2"
+}

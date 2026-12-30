@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-64",
+ "division": "심혈관",
+ "topic": "3도 방실차단 (Complete AV block)",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "맥박 30회/분의 서맥과 심전도에서 완전 방실차단이 정답인 문항",
+ "also": [
+  {
+   "division": "심혈관",
+   "topic": "서맥성 부정맥",
+   "subtopic": null,
+   "confidence": 0.7,
+   "reason": "현저한 서맥을 동반한 방실차단 문항"
+  }
+ ]
+}

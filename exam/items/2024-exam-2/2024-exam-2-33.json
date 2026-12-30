@@ -1,0 +1,40 @@
+{
+ "src_page": 144,
+ "qnum": "2교시 33",
+ "stem": "20대 여성. 계속 직장에서 해고당함. 출근할 때 주차된 곳을 계속 확인하느라 지각하고, 출근해서도 집 문이 잘 잠겼나 확인하기 위해 집에 오기도 함. 치료는? (다른 보기 부정확)",
+ "options": [
+  "chlordiazepoxide",
+  "amitriptyline",
+  "paroxetine",
+  "venlafaxine"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "강박장애입니다. 특히 일상생활에도 지장을 줄정도(출근문제)니 약물치료가 필요하겠습니다. 1차치료는 SSRI 입니다.\n오답선지 해설: 1. chlordiazepoxide : BDZ 항불안제, 강박장애 치료용은 아님 2. amitriptyline : TCA, 우울증이나 신경병성 통증에 고려 4. venlafaxine : SNRI, 우울증이나 범불안장애에 사용합니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-33",
+ "stem_raw": "20대 여성. 계속 직장에서 해고당함. 출근할 때 주차된 곳을 계속 확인하느라 지각하고, 출근해서도 집 문이 잘 잠겼나 확인하기 위해 집에 오기도 함. 치료는? (다른 보기 부정확)",
+ "stem_clean": "20대 여성. 계속 직장에서 해고당함. 출근할 때 주차된 곳을 계속 확인하느라 지각하고, 출근해서도 집 문이 잘 잠겼나 확인하기 위해 집에 오기도 함. 치료는? (다른 보기 부정확)",
+ "options_raw": [
+  "chlordiazepoxide",
+  "amitriptyline",
+  "paroxetine",
+  "venlafaxine"
+ ],
+ "options_clean": [
+  "chlordiazepoxide",
+  "amitriptyline",
+  "paroxetine",
+  "venlafaxine"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3"
+}

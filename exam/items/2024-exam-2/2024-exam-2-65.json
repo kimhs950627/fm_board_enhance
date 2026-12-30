@@ -1,0 +1,41 @@
+{
+ "src_page": 176,
+ "qnum": "2교시 65",
+ "stem": "52세 여자 환자. 6개월 전부터 시작된 양측 손 통증으로 내원하였다. 오전에 주로 양측 손 통증과 뻣뻣함. 오후가 되면 나아졌다.\nV/S 140/70-70-16-36.3\n혈액 검사 결과\nWBC 12,392 (neutrophil 75%)\nESR 68 CRP 10.6(참고치<10)\nALB/Protein, AST/ALT, BUN/Cr 정상\nrheumatic factor 12 (참고치<15)\nanti-CCP Ab 8 (참고치<5) ANA (-)\n치료는?",
+ "options": [
+  "aspirin",
+  "pregabalin",
+  "oxycodone",
+  "adalimumab",
+  "methotrexate"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "RF음성이지만 항 CCP 항체 상승되어있습니다. 조조강직, 염증수치 상승등 많은 수치들이 RA를 시사하고 있습니다.\nRA의 초치료는 바뀐 가이드라인에 따르면 금기가 없는 이상 MTX입니다. 따라서 답은 5번",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-65",
+ "stem_raw": "52세 여자 환자. 6개월 전부터 시작된 양측 손 통증으로 내원하였다. 오전에 주로 양측 손 통증과 뻣뻣함. 오후가 되면 나아졌다.\nV/S 140/70-70-16-36.3\n혈액 검사 결과\nWBC 12,392 (neutrophil 75%)\nESR 68 CRP 10.6(참고치<10)\nALB/Protein, AST/ALT, BUN/Cr 정상\nrheumatic factor 12 (참고치<15)\nanti-CCP Ab 8 (참고치<5) ANA (-)\n치료는?",
+ "stem_clean": "52세 여자 환자. 6개월 전부터 시작된 양측 손 통증으로 내원하였다. 오전에 주로 양측 손 통증과 뻣뻣함. 오후가 되면 나아졌다.\nV/S 140/70-70-16-36.3\n혈액 검사 결과\nWBC 12,392 (neutrophil 75%)\nESR 68 CRP 10.6(참고치<10)\nALB/Protein, AST/ALT, BUN/Cr 정상\nrheumatic factor 12 (참고치<15)\nanti-CCP Ab 8 (참고치<5) ANA (-)\n치료는?",
+ "options_raw": [
+  "aspirin",
+  "pregabalin",
+  "oxycodone",
+  "adalimumab",
+  "methotrexate"
+ ],
+ "options_clean": [
+  "aspirin",
+  "pregabalin",
+  "oxycodone",
+  "adalimumab",
+  "methotrexate"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "5"
+}

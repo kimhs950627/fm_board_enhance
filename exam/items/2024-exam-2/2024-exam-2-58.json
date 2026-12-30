@@ -1,0 +1,44 @@
+{
+ "src_page": 169,
+ "qnum": "2교시 58",
+ "stem": "70대 남자 두근거림 어지러움. 호흡곤란으로 내원, 1년 전부터 간헐적으로 두근거림 있었으나 치료받지 않음, BP 70/40 HR 150 치료제는?",
+ "options": [
+  "digoxin",
+  "lidocaine",
+  "dopamine",
+  "9% normal saline",
+  "DC cardioversion"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "아니다 그런데 bp 70/40 이네요 누가봐도 혈역학적으로 불안정하다고 볼 수 있겠습니다. PSVT 불안정한 PSVT는 즉각적인 DC Cardioversion이 답이겠습니다. By KMC: 참고로 혈역학적으로 안정시 Valsalva manuver입니다. 오답선지 해설 By KMC: 1) digoxin : 강심제,,,심부전에서 쓸순있죠 2) lidocaine : Class IB 항부정맥제, VT치료 3) dopamine : bp가 낮아서 승압제 고려할수있는데 문제의 의도는 PSVT의 근본적치료를 묻는거고 이환자도 빈맥때문에 bp쳐지는거라 psvt호전되면 bp는 오를겁니다 4) 0.9% normal saline : 마찬가지로 근본적 해결책이 아님",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "aVR/ECG 관련 이미지 언급"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-58",
+ "stem_raw": "70대 남자 두근거림 어지러움. 호흡곤란으로 내원, 1년 전부터 간헐적으로 두근거림 있었으나 치료받지 않음, BP 70/40 HR 150 치료제는?",
+ "stem_clean": "70대 남자 두근거림 어지러움. 호흡곤란으로 내원, 1년 전부터 간헐적으로 두근거림 있었으나 치료받지 않음, BP 70/40 HR 150 치료제는?",
+ "options_raw": [
+  "digoxin",
+  "lidocaine",
+  "dopamine",
+  "9% normal saline",
+  "DC cardioversion"
+ ],
+ "options_clean": [
+  "digoxin",
+  "lidocaine",
+  "dopamine",
+  "9% normal saline",
+  "DC cardioversion"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "5",
+ "image_note": "원문 그림 메모: aVR/ECG 관련 이미지 언급"
+}

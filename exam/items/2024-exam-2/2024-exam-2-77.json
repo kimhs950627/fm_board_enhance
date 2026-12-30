@@ -1,0 +1,41 @@
+{
+ "src_page": 188,
+ "qnum": "2교시 77",
+ "stem": "72세 여성 일부 lab (Cr이 높았음. AST/ALT는 두자리수 )과 BMD 결과 주고 치료?",
+ "options": [
+  "alendronate",
+  "denosumab",
+  "teriparatide",
+  "zoledronate"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "T-Score -2.5 보다 작으므로 골다공증 진단기준을 만족합니다. Cr이 상승되어있으므로 CKD 가능성이있고 AST, ALT는 2자리수라고하니 일단 정상(~UNLx2)까지 생각하면 Alendronate, Zoledronate는 CKD에서 못쓰고 Teriparatide 또한 egfr낮을때 주의이므로 신기능과 무관한 Denosumab을 답으로 골라야겠습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "BMD 결과 제시"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-77",
+ "stem_raw": "72세 여성 일부 lab (Cr이 높았음. AST/ALT는 두자리수 )과 BMD 결과 주고 치료?",
+ "stem_clean": "72세 여성 일부 lab (Cr이 높았음. AST/ALT는 두자리수 )과 BMD 결과 주고 치료?",
+ "options_raw": [
+  "alendronate",
+  "denosumab",
+  "teriparatide",
+  "zoledronate"
+ ],
+ "options_clean": [
+  "alendronate",
+  "denosumab",
+  "teriparatide",
+  "zoledronate"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "2",
+ "image_note": "원문 그림 메모: BMD 결과 제시"
+}

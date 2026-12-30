@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-4",
+ "division": "호흡기",
+ "topic": "폐렴",
+ "subtopic": null,
+ "confidence": 0.95,
+ "reason": "기침, 노란 가래, 호흡곤란, 수포음 및 중증도 평가로 중환자실 입원을 결정하는 폐렴 문항",
+ "also": [
+  {
+   "division": "감염",
+   "topic": "지역사회획득감염",
+   "subtopic": null,
+   "confidence": 0.8,
+   "reason": "지역사회에서 발생한 폐렴의 중증도 평가 및 치료 결정 문항"
+  }
+ ]
+}

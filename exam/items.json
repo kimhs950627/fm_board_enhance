@@ -28306,5 +28306,1602 @@
   "has_explanation": true,
   "images": 0,
   "flags": []
+ },
+ {
+  "id": "2024-exam-2-1",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 1",
+  "src_page": 112,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-2",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 2",
+  "src_page": 113,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "미복원"
+  ]
+ },
+ {
+  "id": "2024-exam-2-3",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 3",
+  "src_page": 114,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-4",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 4",
+  "src_page": 115,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-5",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 5",
+  "src_page": 116,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-6",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 6",
+  "src_page": 117,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-7",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 7",
+  "src_page": 118,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-8",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 8",
+  "src_page": 119,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-9",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 9",
+  "src_page": 120,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-10",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 10",
+  "src_page": 121,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-11",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 11",
+  "src_page": 122,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-12",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 12",
+  "src_page": 123,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-13",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 13",
+  "src_page": 124,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-14",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 14",
+  "src_page": 125,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-15",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 15",
+  "src_page": 126,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "가배정",
+   "미복원"
+  ]
+ },
+ {
+  "id": "2024-exam-2-16",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 16",
+  "src_page": 127,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-17",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 17",
+  "src_page": 128,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-18",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 18",
+  "src_page": 129,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-19",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 19",
+  "src_page": 130,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-20",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 20",
+  "src_page": 131,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-21",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 21",
+  "src_page": 132,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-22",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 22",
+  "src_page": 133,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-23",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 23",
+  "src_page": 134,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-24",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 24",
+  "src_page": 135,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-25",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 25",
+  "src_page": 136,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-26",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 26",
+  "src_page": 137,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-27",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 27",
+  "src_page": 138,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-28",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 28",
+  "src_page": 139,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-29",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 29",
+  "src_page": 140,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-30",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 30",
+  "src_page": 141,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2024-exam-2-31",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 31",
+  "src_page": 142,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-32",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 32",
+  "src_page": 143,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-33",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 33",
+  "src_page": 144,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-34",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 34",
+  "src_page": 145,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-35",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 35",
+  "src_page": 146,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-36",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 36",
+  "src_page": 147,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-37",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 37",
+  "src_page": 148,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-38",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 38",
+  "src_page": 149,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-39",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 39",
+  "src_page": 150,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "미복원"
+  ]
+ },
+ {
+  "id": "2024-exam-2-40",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 40",
+  "src_page": 151,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-41",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 41",
+  "src_page": 152,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-42",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 42",
+  "src_page": 153,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-43",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 43",
+  "src_page": 154,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-44",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 44",
+  "src_page": 155,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2024-exam-2-45",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 45",
+  "src_page": 156,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-46",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 46",
+  "src_page": 157,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-47",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 47",
+  "src_page": 158,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-48",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 48",
+  "src_page": 159,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-49",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 49",
+  "src_page": 160,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-50",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 50",
+  "src_page": 161,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-51",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 51",
+  "src_page": 162,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-52",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 52",
+  "src_page": 163,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "미복원"
+  ]
+ },
+ {
+  "id": "2024-exam-2-53",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 53",
+  "src_page": 164,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2024-exam-2-54",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 54",
+  "src_page": 165,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-55",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 55",
+  "src_page": 166,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-56",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 56",
+  "src_page": 167,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-57",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 57",
+  "src_page": 168,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-58",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 58",
+  "src_page": 169,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-59",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 59",
+  "src_page": 170,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-60",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 60",
+  "src_page": 171,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-61",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 61",
+  "src_page": 172,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-62",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 62",
+  "src_page": 173,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-63",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 63",
+  "src_page": 174,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-64",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 64",
+  "src_page": 175,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-65",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 65",
+  "src_page": 176,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-66",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 66",
+  "src_page": 177,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-67",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 67",
+  "src_page": 178,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-68",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 68",
+  "src_page": 179,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-69",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 69",
+  "src_page": 180,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "미복원"
+  ]
+ },
+ {
+  "id": "2024-exam-2-70",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 70",
+  "src_page": 181,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-71",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 71",
+  "src_page": 182,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented",
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-72",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 72",
+  "src_page": 183,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-73",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 73",
+  "src_page": 184,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-74",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 74",
+  "src_page": 185,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-75",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 75",
+  "src_page": 186,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-76",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 76",
+  "src_page": 187,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-77",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 77",
+  "src_page": 188,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-78",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 78",
+  "src_page": 189,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-79",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 79",
+  "src_page": 190,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-80",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 80",
+  "src_page": 191,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "미복원"
+  ]
+ },
+ {
+  "id": "2024-exam-2-81",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 81",
+  "src_page": 192,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-82",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 82",
+  "src_page": 193,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-83",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 83",
+  "src_page": 194,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-84",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 84",
+  "src_page": 195,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-85",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 85",
+  "src_page": 196,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-86",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 86",
+  "src_page": 197,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-87",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 87",
+  "src_page": 198,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-88",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 88",
+  "src_page": 199,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "미복원"
+  ]
+ },
+ {
+  "id": "2024-exam-2-89",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 89",
+  "src_page": 200,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "미복원"
+  ]
+ },
+ {
+  "id": "2024-exam-2-90",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 90",
+  "src_page": 201,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-91",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 91",
+  "src_page": 202,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented",
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-92",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 92",
+  "src_page": 203,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2024-exam-2-93",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 93",
+  "src_page": 204,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-94",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 94",
+  "src_page": 205,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-95",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 95",
+  "src_page": 206,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-96",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 96",
+  "src_page": 207,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-97",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 97",
+  "src_page": 208,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-98",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 98",
+  "src_page": 209,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-99",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 99",
+  "src_page": 210,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-100",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 100",
+  "src_page": 211,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-101",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 101",
+  "src_page": 212,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-102",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 102",
+  "src_page": 213,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-103",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 103",
+  "src_page": 214,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-104",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 104",
+  "src_page": 215,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-105",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 105",
+  "src_page": 216,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
+ },
+ {
+  "id": "2024-exam-2-106",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 106",
+  "src_page": 217,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented",
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-107",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 107",
+  "src_page": 218,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정",
+   "제작문제"
+  ]
+ },
+ {
+  "id": "2024-exam-2-108",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 108",
+  "src_page": 219,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-109",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 109",
+  "src_page": 220,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2024-exam-2-110",
+  "slug": "2024-exam-2",
+  "year": 2024,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2교시 110",
+  "src_page": 221,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "가배정"
+  ]
  }
 ]

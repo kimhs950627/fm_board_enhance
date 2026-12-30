@@ -1,0 +1,44 @@
+{
+ "src_page": 192,
+ "qnum": "2교시 81",
+ "stem": "53세 여성이 양손 손가락 부위의 통증을 5일 전부터 호소하기 시작했다. 피검사에서 Rheumatoid factor는 약간 높았지만, ESR과 CRP는 정상 범위를 보였다. 조조강직은 거의 없으며, 환자는 갑작스럽게 손가락에 통증이 생겼다고 한다. 이 환자에서 우선적으로 고려해야 할 약물 치료는 무엇인가?",
+ "options": [
+  "MTX",
+  "Sulfasalazin",
+  "Celecoxib",
+  "leflunomide",
+  "Hydroxychloroquine"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "RA 진단을 할 수 없습니다. RA는 최소 6주 이상 지속되고, 초기 단기증상으로 보고 RA로 확진할 수 없으니 NSAIDs가 적절합니다. RF가 약간 높다고 해서 바로 ESR도 높아야 하는 것은 아니므로, 현재 환자는 같은 소염진통제로 초치료하는 게 좋겠습니다. DMARDs는 바로 쓰는 것이 아닙니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정",
+  "제작문제"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-81",
+ "stem_raw": "53세 여성이 양손 손가락 부위의 통증을 5일 전부터 호소하기 시작했다. 피검사에서 Rheumatoid factor는 약간 높았지만, ESR과 CRP는 정상 범위를 보였다. 조조강직은 거의 없으며, 환자는 갑작스럽게 손가락에 통증이 생겼다고 한다. 이 환자에서 우선적으로 고려해야 할 약물 치료는 무엇인가?",
+ "stem_clean": "53세 여성이 양손 손가락 부위의 통증을 5일 전부터 호소하기 시작했다. 피검사에서 Rheumatoid factor는 약간 높았지만, ESR과 CRP는 정상 범위를 보였다. 조조강직은 거의 없으며, 환자는 갑작스럽게 손가락에 통증이 생겼다고 한다. 이 환자에서 우선적으로 고려해야 할 약물 치료는 무엇인가?",
+ "options_raw": [
+  "MTX",
+  "Sulfasalazin",
+  "Celecoxib",
+  "leflunomide",
+  "Hydroxychloroquine"
+ ],
+ "options_clean": [
+  "MTX",
+  "Sulfasalazin",
+  "Celecoxib",
+  "leflunomide",
+  "Hydroxychloroquine"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3"
+}

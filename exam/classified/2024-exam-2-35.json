@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-35",
+ "division": "감염",
+ "topic": "원충 감염",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "동남아 여행 후 설사와 편모를 가진 원충(람블편모충 등) 감염이 의심되고 metronidazole 치료가 적절하다.",
+ "also": [
+  {
+   "division": "감염",
+   "topic": "해외유입 감염병",
+   "subtopic": null,
+   "confidence": 0.75,
+   "reason": "해외 여행력 후 발생한 감염성 설사로 해외유입 감염병에도 해당한다."
+  }
+ ]
+}

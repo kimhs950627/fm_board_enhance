@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-51",
+ "division": "심혈관",
+ "topic": "크롬친화세포종(Pheochromocytoma)",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "발작성 두통, 발한, 심계항진과 혈압 변동으로 크롬친화세포종을 의심하고 24시간 소변 metanephrine을 확인",
+ "also": [
+  {
+   "division": "내분비",
+   "topic": "부신질환",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

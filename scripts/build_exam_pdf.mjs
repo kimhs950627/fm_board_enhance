@@ -187,6 +187,13 @@ function questionHtml(item, memos, imgMap = {}) {
   ${item.imageNote ? `<p class="imgnote">${esc(item.imageNote)}</p>` : ""}
   <ol class="opts">${options}</ol>
   <p class="answer">정답 <b>${esc(answerText)}</b>${ai >= 0 && item.options && item.options[ai] ? ` · ${esc(item.options[ai])}` : ""}</p>
+  ${(() => {
+    const inferred = String(item.answerInferred || item.answer_inferred || "").trim();
+    if (!inferred) return "";
+    const idx = /^[1-9]$/.test(inferred) ? Number(inferred) - 1 : -1;
+    const label = idx >= 0 && item.options && item.options[idx] ? `${idx + 1} · ${item.options[idx]}` : inferred;
+    return `<p class="answer inferred">추론 정답 <b>${esc(label)}</b></p>`;
+  })()}
   ${explanation ? `<div class="expl"><div class="explbody">${mdHtml(explanation)}</div></div>` : ""}
   ${memo ? `<div class="memo"><span class="memo-head">내 메모</span><div class="memo-body">${esc(memo)}</div></div>` : ""}
 </article>`;

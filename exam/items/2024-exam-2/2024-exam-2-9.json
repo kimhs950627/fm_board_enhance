@@ -1,0 +1,44 @@
+{
+ "src_page": 120,
+ "qnum": "2교시 9",
+ "stem": "인도네시아에서 이주해온 7세 남아가 2주 전부터 머리카락이 빠지고 두피에 인설이 발생하여 내원하였다. 머리사진은 다음과 같다면 치료는?",
+ "options": [
+  "Terbinafine 연고도포",
+  "Clotrimazole 크림 도포",
+  "Griseofulvin 경구 투여",
+  "Metrodinazole 경구 투여",
+  "Clindamycin 경구 투여"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "사진은 이건 아니고... 그 2023int 풀어보셨으면 교수님이? 직접 봉사가서 찍은사진? 같은 그사진 계열입니다 ㅎ... 문제 사진은 구글링해서 나온 두부백선입니다. 두부백선은 연고(국소치료)보다는 반드시 경구항진균제로 치료해야합니다. (모발속 깊이 침투한 균을 제거해야함) 따라서 PO 항진균제인 Griseofulvin (소아두부백선 1차치료약입니다)",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "두피/머리 사진"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-9",
+ "stem_raw": "인도네시아에서 이주해온 7세 남아가 2주 전부터 머리카락이 빠지고 두피에 인설이 발생하여 내원하였다. 머리사진은 다음과 같다면 치료는?",
+ "stem_clean": "인도네시아에서 이주해온 7세 남아가 2주 전부터 머리카락이 빠지고 두피에 인설이 발생하여 내원하였다. 머리사진은 다음과 같다면 치료는?",
+ "options_raw": [
+  "Terbinafine 연고도포",
+  "Clotrimazole 크림 도포",
+  "Griseofulvin 경구 투여",
+  "Metrodinazole 경구 투여",
+  "Clindamycin 경구 투여"
+ ],
+ "options_clean": [
+  "Terbinafine 연고도포",
+  "Clotrimazole 크림 도포",
+  "Griseofulvin 경구 투여",
+  "Metrodinazole 경구 투여",
+  "Clindamycin 경구 투여"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3",
+ "image_note": "원문 그림 메모: 두피/머리 사진"
+}

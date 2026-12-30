@@ -1,0 +1,43 @@
+{
+ "src_page": 129,
+ "qnum": "2교시 18",
+ "stem": "36세 여성, 2주 전 코로나 걸리고 목통증. 미열. 체중감소. v/s BT 37.6, HR 88, TSH 0.01, fT4 2.8, ESR 65, TPO Ab (+), TSHR Ab (-), Thyroglobulin Ab (-). 치료는?",
+ "options": [
+  "Naproxen",
+  "Propranolol",
+  "Levothyroxine",
+  "Methimazole",
+  "Propylthiouracil"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "주로 상기도 감염 이후의 목통증과 함께 오는 일시적 갑상선중독(TSH 감소, fT4 상승)을 주는 아급성 갑상선염입니다. ESR 오른 것을 볼 수 있습니다. 1차 치료는 대증치료, 선지 중에는 NSAIDS가 답입니다. 오답선지 해설: 2) Propranolol: 심계항진을 주로 주면 고려해볼 만합니다. 3) Levothyroxine: 갑상선기능저하에 주지요. 4) Methimazole: 항갑상선제 - 자가면역 음성이라 안 씁니다. 5) Propylthiouracil: 항갑상선제 - 자가면역 음성이라 안 씁니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-18",
+ "stem_raw": "36세 여성, 2주 전 코로나 걸리고 목통증. 미열. 체중감소. v/s BT 37.6, HR 88, TSH 0.01, fT4 2.8, ESR 65, TPO Ab (+), TSHR Ab (-), Thyroglobulin Ab (-). 치료는?",
+ "stem_clean": "36세 여성, 2주 전 코로나 걸리고 목통증. 미열. 체중감소. v/s BT 37.6, HR 88, TSH 0.01, fT4 2.8, ESR 65, TPO Ab (+), TSHR Ab (-), Thyroglobulin Ab (-). 치료는?",
+ "options_raw": [
+  "Naproxen",
+  "Propranolol",
+  "Levothyroxine",
+  "Methimazole",
+  "Propylthiouracil"
+ ],
+ "options_clean": [
+  "Naproxen",
+  "Propranolol",
+  "Levothyroxine",
+  "Methimazole",
+  "Propylthiouracil"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1"
+}

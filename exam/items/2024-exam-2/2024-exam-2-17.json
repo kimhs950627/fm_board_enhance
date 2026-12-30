@@ -1,0 +1,44 @@
+{
+ "src_page": 128,
+ "qnum": "2교시 17",
+ "stem": "48세 남자가 6개월 전부터 피곤하다며 내원하였다. 특이 병력은 없으며 결막이 창백하였고, 혈압 120/80mmHg, 맥박수 분당 90회, 호흡수 분당 20회, 체온 36.8도이다. 진단은?",
+ "options": [
+  "Iron deficiency anemia",
+  "Sickle cell anemia",
+  "Aplastic anemia",
+  "Anemia of chronic disease",
+  "Vitamin B12 deficiency"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "Hypersegmented neutrophil입니다. Megaloblastic anemia를 먼저 생각해봐야겠습니다. 따라서 이를 유발할 수 있는 B12 결핍, 5번 검사를 해봐야겠습니다. 오답선지 해설: 1) Iron deficiency anemia: IDA는 microcytic이죠. 2) Sickle cell anemia: Sickled, 낫형, 겸상 적혈구가 보여야 합니다. 3) Aplastic anemia: 범혈구감소증이면 Aplastic marrow 소견이겠지요. 4) Anemia of chronic disease: PBS는 정상입니다.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "혈액도말검사 결과 사진: Hypersegmented neutrophil"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-17",
+ "stem_raw": "48세 남자가 6개월 전부터 피곤하다며 내원하였다. 특이 병력은 없으며 결막이 창백하였고, 혈압 120/80mmHg, 맥박수 분당 90회, 호흡수 분당 20회, 체온 36.8도이다. 진단은?",
+ "stem_clean": "48세 남자가 6개월 전부터 피곤하다며 내원하였다. 특이 병력은 없으며 결막이 창백하였고, 혈압 120/80mmHg, 맥박수 분당 90회, 호흡수 분당 20회, 체온 36.8도이다. 진단은?",
+ "options_raw": [
+  "Iron deficiency anemia",
+  "Sickle cell anemia",
+  "Aplastic anemia",
+  "Anemia of chronic disease",
+  "Vitamin B12 deficiency"
+ ],
+ "options_clean": [
+  "Iron deficiency anemia",
+  "Sickle cell anemia",
+  "Aplastic anemia",
+  "Anemia of chronic disease",
+  "Vitamin B12 deficiency"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "5",
+ "image_note": "원문 그림 메모: 혈액도말검사 결과 사진: Hypersegmented neutrophil"
+}

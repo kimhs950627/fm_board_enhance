@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-107",
+ "division": "신장, 비뇨기",
+ "topic": "기타 콩팥 질환",
+ "subtopic": null,
+ "confidence": 0.75,
+ "reason": "심방세동 및 와파린 복용력, 옆구리 통증과 염증 소견, 정상 소변검사로 신장경색을 진단하는 문항",
+ "also": [
+  {
+   "division": "심혈관",
+   "topic": "기타",
+   "subtopic": null,
+   "confidence": 0.5,
+   "reason": "심방세동 관련 색전성 신장경색으로 심혈관계 질환 맥락이 있음"
+  }
+ ]
+}

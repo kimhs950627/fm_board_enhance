@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-7",
+ "division": "호흡기",
+ "topic": "과민성 폐렴 / 호산구 폐침윤",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "버섯 농사 후 호흡곤란·기침, 정상 CXR, TLV 감소 및 항원 회피 치료로 과민성 폐렴을 시사하는 문항",
+ "also": [
+  {
+   "division": "호흡기",
+   "topic": "환경성(직업성) 폐질환",
+   "subtopic": null,
+   "confidence": 0.75,
+   "reason": "버섯 농사라는 직업적 노출과 관련된 폐질환 문항"
+  }
+ ]
+}

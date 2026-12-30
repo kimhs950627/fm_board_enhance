@@ -1,0 +1,44 @@
+{
+ "src_page": 152,
+ "qnum": "2교시 41",
+ "stem": "60대 여환 15일전부터 우측허벅지 바깥,앞 감각이상, 운동정상, dtr정상, 밤에심해짐 통증차트(그림) 보여줌 치료?",
+ "options": [
+  "증식치료",
+  "충격파",
+  "초음파 물리치료",
+  "tpi",
+  "steroid injection"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "Meralgia Paresthetica 대퇴감각이상증입니다\nLFCN Lateral femoral cutaneous nerve 압박으로 발생하며\n허벅지 바깥쪽 & 앞쪽의 감각 이상 및 통증을 호소합니다 (운동 기능은 정상), 야간악화\n정답은 초음파 물리치료로 신경압박완화해주는게 좋겠습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "통증차트(그림)"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-41",
+ "stem_raw": "60대 여환 15일전부터 우측허벅지 바깥,앞 감각이상, 운동정상, dtr정상, 밤에심해짐 통증차트(그림) 보여줌 치료?",
+ "stem_clean": "60대 여환 15일전부터 우측허벅지 바깥,앞 감각이상, 운동정상, dtr정상, 밤에심해짐 통증차트(그림) 보여줌 치료?",
+ "options_raw": [
+  "증식치료",
+  "충격파",
+  "초음파 물리치료",
+  "tpi",
+  "steroid injection"
+ ],
+ "options_clean": [
+  "증식치료",
+  "충격파",
+  "초음파 물리치료",
+  "tpi",
+  "steroid injection"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3",
+ "image_note": "원문 그림 메모: 통증차트(그림)"
+}

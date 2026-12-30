@@ -1,0 +1,44 @@
+{
+ "src_page": 160,
+ "qnum": "2교시 49",
+ "stem": "48세 여자 혈압이 조절되지않는다고 해서 내원함. 따로 먹는 약 없고, 체중변화 생리에 따른 변화 없음. 기타 다른 불편한 증상 없음. 혈압약으로 amlodipine 5mg, valsartan 80mg 복용하고 있다. v/s 160/100-60-18-37.2 이다. 조치는?",
+ "options": [
+  "amlodipine 증량",
+  "valsartan 증량",
+  "minoxidil 추가",
+  "metoprolol 추가",
+  "chlorthalidone 추가"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "동의합니다. 단일 약제로 혈압 조절이 안 되면 이중 병용 요법 (CCB+ARB) 사용하고 여기서도 혈압 조절 불량 시, 3제 요법 고려하는데 이뇨제(Thiazide or Thiazide-like) 추가가 가장 일반적인 선택입니다.\n오답선지 해설: 1) amlodipine 증량 : CCB증가보다는 3제로 추가하는게 낫습니다 2) valsartan 증량: ARB증가보다는 3제로 추가하는게 낫습니다 3) minoxidil 추가 : 강력한 혈관확장제로 저항성고혈압에씁니다, 추가3제용으로 부적절 4) metoprolol 추가 : BB는 심부전 협심증 등이 있을때 씁니다, 추가3제용으로 부적절",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "그림 8 혈압의 정도와 심뇌혈관 위험도에 따른 단일 또는 병용약의 선택"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-49",
+ "stem_raw": "48세 여자 혈압이 조절되지않는다고 해서 내원함. 따로 먹는 약 없고, 체중변화 생리에 따른 변화 없음. 기타 다른 불편한 증상 없음. 혈압약으로 amlodipine 5mg, valsartan 80mg 복용하고 있다. v/s 160/100-60-18-37.2 이다. 조치는?",
+ "stem_clean": "48세 여자 혈압이 조절되지않는다고 해서 내원함. 따로 먹는 약 없고, 체중변화 생리에 따른 변화 없음. 기타 다른 불편한 증상 없음. 혈압약으로 amlodipine 5mg, valsartan 80mg 복용하고 있다. v/s 160/100-60-18-37.2 이다. 조치는?",
+ "options_raw": [
+  "amlodipine 증량",
+  "valsartan 증량",
+  "minoxidil 추가",
+  "metoprolol 추가",
+  "chlorthalidone 추가"
+ ],
+ "options_clean": [
+  "amlodipine 증량",
+  "valsartan 증량",
+  "minoxidil 추가",
+  "metoprolol 추가",
+  "chlorthalidone 추가"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "5",
+ "image_note": "원문 그림 메모: 그림 8 혈압의 정도와 심뇌혈관 위험도에 따른 단일 또는 병용약의 선택"
+}

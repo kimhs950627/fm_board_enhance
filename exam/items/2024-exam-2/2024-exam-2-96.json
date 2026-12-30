@@ -1,0 +1,41 @@
+{
+ "src_page": 207,
+ "qnum": "2교시 96",
+ "stem": "15세 남아 2주 전부터 설사, 발열 있었고 그 후, 얼굴이 창백하고 자꾸 잠만 자려고 한다. 소변량 줄었음. 치료는?\n(Lab 수치 정확합니다.)\nHb 6 WBC 9600, platlet 6만 LDH 500, BUN/Cr 29/2.2 PBS상 helmet cell, burr cell",
+ "options": [
+  "혈장 수혈",
+  "혈소판 수혈",
+  "적혈구 수혈",
+  "헤파린 투여",
+  "항생제 투여"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "혈소판감소증+급성신손상+용혈성빈혈, 3개를 다 일으키는 HUS를 가장먼저 의심해봐야겠습니다. 치료는 대증치료(신장보호가 가장중요)입니다. ABX는 금기입니다 (세균융해되면서 독소가 증가할 수 있음). 그러나 중증빈혈시 RBC 수혈이 필요합니다. 오답선지: 3) 적혈구 수혈: Hb 6 이하로 중증이라 수혈 필요, RBC 수혈이 가장 적절한 치료. 4) 헤파린 투여: DIC. 5) 항생제 투여: HUS에서는 Abx 금기.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-96",
+ "stem_raw": "15세 남아 2주 전부터 설사, 발열 있었고 그 후, 얼굴이 창백하고 자꾸 잠만 자려고 한다. 소변량 줄었음. 치료는?\n(Lab 수치 정확합니다.)\nHb 6 WBC 9600, platlet 6만 LDH 500, BUN/Cr 29/2.2 PBS상 helmet cell, burr cell",
+ "stem_clean": "15세 남아 2주 전부터 설사, 발열 있었고 그 후, 얼굴이 창백하고 자꾸 잠만 자려고 한다. 소변량 줄었음. 치료는?\n(Lab 수치 정확합니다.)\nHb 6 WBC 9600, platlet 6만 LDH 500, BUN/Cr 29/2.2 PBS상 helmet cell, burr cell",
+ "options_raw": [
+  "혈장 수혈",
+  "혈소판 수혈",
+  "적혈구 수혈",
+  "헤파린 투여",
+  "항생제 투여"
+ ],
+ "options_clean": [
+  "혈장 수혈",
+  "혈소판 수혈",
+  "적혈구 수혈",
+  "헤파린 투여",
+  "항생제 투여"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3"
+}

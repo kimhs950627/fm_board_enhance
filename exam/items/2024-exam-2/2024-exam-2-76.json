@@ -1,0 +1,44 @@
+{
+ "src_page": 187,
+ "qnum": "2교시 76",
+ "stem": "45세 여자 5개월전부터 온몸이 아프다 밤엔 아파서 잘 못자고 낮에는 피곤한 증상 CBC: Normal, ESR 7.5 CRP 1.0 후면 전면 (압점은 위사진에서 4-5개정도 빠진듯, 목 골반에만 있음) 알맞은 치료는?",
+ "options": [
+  "infliximab",
+  "propranolol",
+  "amytriptyline",
+  "MTX",
+  "glucocorticoid"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "만성 전신통증+수면장애+ 염증수치전상+\"압통점\" 이 존재하므로 섬유근육통을 생각해봐야겠습니다. 섬유근육통의 치료는 TCA(Amitriptylin), SNRI (Duloxetine), Pregabalin 등이 가능합니다 답은 3번 4] 오답선지 해설 By KMC: 1. infliximab : bDMARDs, RA제제죠 2. propranolol: BB... 섬유근육통과 무관 4. MTX : RA치료제죠 5. glucocorticoid : 염증성질환에 효과있죠, 섬유근육통은 염증성질환이 아닙니다. 가답안 by KMC",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "후면/전면 사진, 압통점 표시"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-76",
+ "stem_raw": "45세 여자 5개월전부터 온몸이 아프다 밤엔 아파서 잘 못자고 낮에는 피곤한 증상 CBC: Normal, ESR 7.5 CRP 1.0 후면 전면 (압점은 위사진에서 4-5개정도 빠진듯, 목 골반에만 있음) 알맞은 치료는?",
+ "stem_clean": "45세 여자 5개월전부터 온몸이 아프다 밤엔 아파서 잘 못자고 낮에는 피곤한 증상 CBC: Normal, ESR 7.5 CRP 1.0 후면 전면 (압점은 위사진에서 4-5개정도 빠진듯, 목 골반에만 있음) 알맞은 치료는?",
+ "options_raw": [
+  "infliximab",
+  "propranolol",
+  "amytriptyline",
+  "MTX",
+  "glucocorticoid"
+ ],
+ "options_clean": [
+  "infliximab",
+  "propranolol",
+  "amytriptyline",
+  "MTX",
+  "glucocorticoid"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1",
+ "image_note": "원문 그림 메모: 후면/전면 사진, 압통점 표시"
+}

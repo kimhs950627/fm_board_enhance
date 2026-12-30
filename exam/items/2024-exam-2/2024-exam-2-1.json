@@ -1,0 +1,47 @@
+{
+ "src_page": 112,
+ "qnum": "2교시 1",
+ "stem": "50세 남자가 갑자기 고열과 심한 두통, 근육통이 발생하였다고 한다. 5일전 단풍구경을 다녀왔으며 종아리와 등의 근육통을 호소하였다. 환자의 병변 사진이다. 의심되는 진단을 고르시오",
+ "options": [
+  "Scrub Typhus",
+  "Hantan Virus",
+  "Hemorrhagic fever",
+  "Leptospirosis",
+  "MurineTypus"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. 실제국시에서도 매우 애매한 사진을 줬습니다. 실제 저런 느낌으로 위상단에 Eschar 하나 있고 아니면 좀 헷갈릴만한 보기. 결막충혈은 안줬고, 5일+야외+하지통증+고열 등으로 렙토가 생각되나 사진에 가피가 있어 쯔쯔가무시를 고르는 문제였습니다. 보기는 다 영어로 주어졌습니다. 오답선지: 1. Scrub Typhus: 가피를 사진으로 줘서 1번; 2. Hantan Virus: 신부전 소견과 출혈을 줬겠지요?; 3. Hemorrhagic fever: 출혈소견이 없음; 4. Leptospirosis: 가을성열성질환이고 5일정도의 잠복기를 따지면 가장 합당합니다만 결막충혈이 없고 사진에서 가피를 줘서 1번하겠습니다; 5. Murine Typhus: 벼룩전파...",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "환자의 병변 사진",
+  "가피 사진"
+ ],
+ "flags": [
+  "제작문제"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-1",
+ "stem_raw": "50세 남자가 갑자기 고열과 심한 두통, 근육통이 발생하였다고 한다. 5일전 단풍구경을 다녀왔으며 종아리와 등의 근육통을 호소하였다. 환자의 병변 사진이다. 의심되는 진단을 고르시오",
+ "stem_clean": "50세 남자가 갑자기 고열과 심한 두통, 근육통이 발생하였다고 한다. 5일전 단풍구경을 다녀왔으며 종아리와 등의 근육통을 호소하였다. 환자의 병변 사진이다. 의심되는 진단을 고르시오",
+ "options_raw": [
+  "Scrub Typhus",
+  "Hantan Virus",
+  "Hemorrhagic fever",
+  "Leptospirosis",
+  "MurineTypus"
+ ],
+ "options_clean": [
+  "Scrub Typhus",
+  "Hantan Virus",
+  "Hemorrhagic fever",
+  "Leptospirosis",
+  "MurineTypus"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1",
+ "image_note": "원문 그림 메모: 환자의 병변 사진 / 가피 사진"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-95",
+ "division": "가정의학",
+ "topic": "호스피스, 완화 의학",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "호스피스 말기 환자의 저알부민혈증 및 부종에서 알부민 투여를 묻는 완화의학 문항",
+ "also": [
+  {
+   "division": "심혈관",
+   "topic": "심혈관계 증상 - 부종 (Edema)",
+   "subtopic": null,
+   "confidence": 0.45,
+   "reason": "하지 오목부종이 주요 소견으로 부종 증상 단원과도 관련됨"
+  }
+ ]
+}

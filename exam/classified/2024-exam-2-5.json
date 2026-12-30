@@ -1,0 +1,24 @@
+{
+ "id": "2024-exam-2-5",
+ "division": "감염",
+ "topic": "해외유입 감염병",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "동남아시아 여행 후 발열, 간비대 및 두통·피로로 말라리아를 의심하고 치료약을 선택하는 문항",
+ "also": [
+  {
+   "division": "감염",
+   "topic": "원충 감염",
+   "subtopic": null,
+   "confidence": 0.7,
+   "reason": "말라리아는 원충 감염에 해당"
+  },
+  {
+   "division": "가정의학",
+   "topic": "여행 의학",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": "해외 여행력과 여행 후 발열에 대한 평가 및 예방·치료 문항"
+  }
+ ]
+}

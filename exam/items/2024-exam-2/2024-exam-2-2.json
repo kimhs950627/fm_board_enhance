@@ -1,0 +1,25 @@
+{
+ "src_page": 113,
+ "qnum": "2교시 2",
+ "stem": "미복원 [0점] 미복원으로 점수없음, 열성질환 추정",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "가을철 열성질환은 렙토스피라증, 쯔쯔가무시병, 신증후군 출혈열 등을 포함한다. 렙토스피라증은 Leptospira spp.에 의해 발생하며 잠복기는 1~2주이고 농부가 위험인자이다. 발열, 근육통, 두통과 결막출혈, 객혈, 황달, 신부전이 나타날 수 있으며 Doxycycline을 기본으로 치료한다. 쯔쯔가무시병은 Orientia tsutsugamushi에 의한 질환으로 발열, 피부발진, 가피, 림프절 종대를 보이고 Doxycycline 등으로 치료한다. 신증후군 출혈열은 한탄바이러스나 Seoul virus에 의해 발생하며 잠복기는 2~4주이고 대증치료와 필요 시 신대체요법을 시행한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "미복원"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-2",
+ "stem_raw": "미복원 [0점] 미복원으로 점수없음, 열성질환 추정",
+ "stem_clean": "미복원 [0점] 미복원으로 점수없음, 열성질환 추정",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw"
+}

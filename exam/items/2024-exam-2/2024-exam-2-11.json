@@ -1,0 +1,44 @@
+{
+ "src_page": 122,
+ "qnum": "2교시 11",
+ "stem": "남자 가슴에 갈색반이 여러개 있는 사진이었고, 위궤양 과거력이었는지 위궤양수술 과거력 인지 위궤양 관련 과거력 있었습니다. 치료제는?",
+ "options": [
+  "Burrow 용액",
+  "경구 terbinafine",
+  "경구 itraconazole",
+  "fucidic acid 도포",
+  "steroid(성분명) 도포"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "어루러기 입니다. Malassezia 균감염으로 생기므로 항진균제가 치료입니다. 보기중에서는 itrconazole을 골라야겠습니다.\n4] 오답선지 해설 By KMC:\n1. Burrow 용액, 습진에서 사용\n2. 경구 terbinafine : tinea에 효과있습니다만 Malassezia에 효과 없음\n3. 경구 itraconazole: 국소 항진균제(케토코나졸크림등)써보고 안나으면 PO 로 가는게 맞다고 생각하나 항진균제가 3번밖에 없어 3을 답으로 합니다.\n4. fucidic acid 도포 : 항생제라 답이 아닙니다.\n5. steroid(성분명) 도포 : 진균감염악회시킬수 있습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "남자 가슴에 갈색반이 여러개 있는 사진"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-11",
+ "stem_raw": "남자 가슴에 갈색반이 여러개 있는 사진이었고, 위궤양 과거력이었는지 위궤양수술 과거력 인지 위궤양 관련 과거력 있었습니다. 치료제는?",
+ "stem_clean": "남자 가슴에 갈색반이 여러개 있는 사진이었고, 위궤양 과거력이었는지 위궤양수술 과거력 인지 위궤양 관련 과거력 있었습니다. 치료제는?",
+ "options_raw": [
+  "Burrow 용액",
+  "경구 terbinafine",
+  "경구 itraconazole",
+  "fucidic acid 도포",
+  "steroid(성분명) 도포"
+ ],
+ "options_clean": [
+  "Burrow 용액",
+  "경구 terbinafine",
+  "경구 itraconazole",
+  "fucidic acid 도포",
+  "steroid(성분명) 도포"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3",
+ "image_note": "원문 그림 메모: 남자 가슴에 갈색반이 여러개 있는 사진"
+}

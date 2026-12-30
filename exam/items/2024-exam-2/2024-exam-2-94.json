@@ -1,0 +1,44 @@
+{
+ "src_page": 205,
+ "qnum": "2교시 94",
+ "stem": "올해 88세 여성환자, 현재 병원에서 여러 합병증으로 연명치료 중이다. 최근 소변량이 급격히 감소했으며 어제부터 목에서 '꾸르륵' 하는 소리가 들리기 시작하여 보호자들이 불편감을 호소한다면 투여할 약제를 고르시오.",
+ "options": [
+  "Lorazepam",
+  "Fluoxetine",
+  "Loperamide",
+  "Morphine",
+  "Scopolamine"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. 고령의 환자가 임종단계에 들어갈 때 들리는 Death Rattle을 표현한 문제라고 생각되어집니다. 호흡기 분비물이 기도로 넘어오면서 나는 소리로, 항콜린제인 Scopolamin을 투여하여 기관지분비물을 줄여 death rattle을 줄여줍니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정",
+  "제작문제"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-94",
+ "stem_raw": "올해 88세 여성환자, 현재 병원에서 여러 합병증으로 연명치료 중이다. 최근 소변량이 급격히 감소했으며 어제부터 목에서 '꾸르륵' 하는 소리가 들리기 시작하여 보호자들이 불편감을 호소한다면 투여할 약제를 고르시오.",
+ "stem_clean": "올해 88세 여성환자, 현재 병원에서 여러 합병증으로 연명치료 중이다. 최근 소변량이 급격히 감소했으며 어제부터 목에서 '꾸르륵' 하는 소리가 들리기 시작하여 보호자들이 불편감을 호소한다면 투여할 약제를 고르시오.",
+ "options_raw": [
+  "Lorazepam",
+  "Fluoxetine",
+  "Loperamide",
+  "Morphine",
+  "Scopolamine"
+ ],
+ "options_clean": [
+  "Lorazepam",
+  "Fluoxetine",
+  "Loperamide",
+  "Morphine",
+  "Scopolamine"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "5"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-81",
+ "division": "류마티스",
+ "topic": "골관절염 (OA, Osteoarthritis)",
+ "subtopic": null,
+ "confidence": 0.75,
+ "reason": "급성 손가락 통증, 조조강직 없음, ESR/CRP 정상, RF 경도 상승 소견으로 골관절염이 우선 고려되며 Celecoxib가 선택지로 제시됨",
+ "also": [
+  {
+   "division": "정형외과",
+   "topic": "손과 손목",
+   "subtopic": null,
+   "confidence": 0.45,
+   "reason": "손가락 부위 통증을 호소하는 증상 부위가 손과 손목에 해당"
+  }
+ ]
+}

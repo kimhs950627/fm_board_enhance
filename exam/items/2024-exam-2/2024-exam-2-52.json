@@ -1,0 +1,25 @@
+{
+ "src_page": 163,
+ "qnum": "2교시 52",
+ "stem": "미복원 [0점]",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "미복원"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-52",
+ "stem_raw": "미복원 [0점]",
+ "stem_clean": "미복원 [0점]",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw"
+}

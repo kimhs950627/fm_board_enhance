@@ -1,0 +1,41 @@
+{
+ "src_page": 161,
+ "qnum": "2교시 50",
+ "stem": "42세 여자 2달 전부터 시작된 피로, 식욕부진으로 내원 lab상 E' 정상, 아침 cortisol, ACTH 수치 모두 감소 (정상 수치 괄호 안에 명시) 다음 시행할 검사는? (보기 모두 한글로 출제, 1,3,4번 보기 부정확)",
+ "options": [
+  "24hr urinary free cortisol",
+  "overnight DMX suppression test",
+  "low dose DMX test",
+  "24hr urine catecholamine",
+  "rapid ACTH stimulation test"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "5\n피로감, 식욕부진이 계속되고 전해질은정상 (E'정상이 아마 Electro 정상으로 보입니다) 코티솔, ACTH 둘다 부족한 adrenal insufficiency 아닐까 생각합니다 따라서 Rapid ACTH를 통하여 부신의 코티솔분비능력을 평가해야겠습니다. (자극된 코티솔이 18ug/dL(500 nmol/L)보다 높고 기저치보다 7ug/dL(200nmol/L)이상 상승)하면 정상\n오답선지 해설: 1. 24hr urinary free cortisol : 쿠싱감별용 2. overnight DMX suppression test : 쿠싱증후군 선별검사 3. low dose DMX test : 저용량 덱세메타손억제, 쿠싱증후군 진단 4. 24hr urine catecholamine : 갈색세포종 진단검사",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-50",
+ "stem_raw": "42세 여자 2달 전부터 시작된 피로, 식욕부진으로 내원 lab상 E' 정상, 아침 cortisol, ACTH 수치 모두 감소 (정상 수치 괄호 안에 명시) 다음 시행할 검사는? (보기 모두 한글로 출제, 1,3,4번 보기 부정확)",
+ "stem_clean": "42세 여자 2달 전부터 시작된 피로, 식욕부진으로 내원 lab상 E' 정상, 아침 cortisol, ACTH 수치 모두 감소 (정상 수치 괄호 안에 명시) 다음 시행할 검사는? (보기 모두 한글로 출제, 1,3,4번 보기 부정확)",
+ "options_raw": [
+  "24hr urinary free cortisol",
+  "overnight DMX suppression test",
+  "low dose DMX test",
+  "24hr urine catecholamine",
+  "rapid ACTH stimulation test"
+ ],
+ "options_clean": [
+  "24hr urinary free cortisol",
+  "overnight DMX suppression test",
+  "low dose DMX test",
+  "24hr urine catecholamine",
+  "rapid ACTH stimulation test"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "5"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-92",
+ "division": "산과",
+ "topic": "산전관리",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "임신 32주 임산부의 예방접종 상담 및 Tdap 접종에 대한 문항",
+ "also": [
+  {
+   "division": "감염",
+   "topic": "예방접종",
+   "subtopic": null,
+   "confidence": 0.8,
+   "reason": "임신 중 예방접종 적응증을 묻는 문항으로 예방접종 단원과도 관련됨"
+  }
+ ]
+}

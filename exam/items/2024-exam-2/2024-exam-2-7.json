@@ -1,0 +1,43 @@
+{
+ "src_page": 118,
+ "qnum": "2교시 7",
+ "stem": "건강한 45세 남자가 1년 전부터 버섯 농사를 시작하였고 호흡곤란과 기침으로 내원하였다. 지금까지 특이 병력 없었고 흡연력없으며 CXR에서 이상 소견 없었다. ESR 45, 호산구 증가는 없었고 FEV1 정상, TLV 감소 소견이 관찰되었을 때 처치는?",
+ "options": [
+  "항생제",
+  "프레드리니솔론",
+  "Cyclosporine",
+  "B2 agonist 흡입",
+  "Antigen avoidance"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "전형적인 과민성 폐렴 양상입니다. CXR은 정상 (미만성 침윤있을지도)+호산구 증가가 없는 제한성 pft 따라서 치료는 항원회피(격리) 입니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-7",
+ "stem_raw": "건강한 45세 남자가 1년 전부터 버섯 농사를 시작하였고 호흡곤란과 기침으로 내원하였다. 지금까지 특이 병력 없었고 흡연력없으며 CXR에서 이상 소견 없었다. ESR 45, 호산구 증가는 없었고 FEV1 정상, TLV 감소 소견이 관찰되었을 때 처치는?",
+ "stem_clean": "건강한 45세 남자가 1년 전부터 버섯 농사를 시작하였고 호흡곤란과 기침으로 내원하였다. 지금까지 특이 병력 없었고 흡연력없으며 CXR에서 이상 소견 없었다. ESR 45, 호산구 증가는 없었고 FEV1 정상, TLV 감소 소견이 관찰되었을 때 처치는?",
+ "options_raw": [
+  "항생제",
+  "프레드리니솔론",
+  "Cyclosporine",
+  "B2 agonist 흡입",
+  "Antigen avoidance"
+ ],
+ "options_clean": [
+  "항생제",
+  "프레드리니솔론",
+  "Cyclosporine",
+  "B2 agonist 흡입",
+  "Antigen avoidance"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "5"
+}

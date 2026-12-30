@@ -1,0 +1,44 @@
+{
+ "src_page": 146,
+ "qnum": "2교시 35",
+ "stem": "30대 초반 여성 말레이시아?? 동남아 여행 다녀온 뒤 복통, 발열, 설사(혈변은 없었던 듯) 등등 증상 대변 속 미생물 사진 이렇게 생긴 균이었습니다, 편모있었음 치료는?",
+ "options": [
+  "fluconazole",
+  "Ciprofloxacin",
+  "Levofloxacin",
+  "Ampicilin",
+  "Metronidazole"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "By KMC: 람블편모충 항원충제인 ... 수양성 설사(혈변X) + 편모원충입니다. 기생충감염을 생각해봐야겠습니다. 아마 Giardia lamblia. 사례인듯 하네요, 검사는 항원 ELSIA를 시행하고 치료는 Metronidazole 5-7일 입니다. 오답선지 해설 By KMC: 1 fluconazole : 항진균제 2 Ciprofloxacin : FQ.. E.coli등 세균감염 여행자설사에 사용하는데 얘는 편모(원충)감염입니다. 3 Levofloxacin : 마찬가지로 원충감염에 효과 없음 4. Ampicilin : 마찬가지로 원충감염에 효과 없음",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "대변 속 미생물 사진(편모 있음)"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-35",
+ "stem_raw": "30대 초반 여성 말레이시아?? 동남아 여행 다녀온 뒤 복통, 발열, 설사(혈변은 없었던 듯) 등등 증상 대변 속 미생물 사진 이렇게 생긴 균이었습니다, 편모있었음 치료는?",
+ "stem_clean": "30대 초반 여성 말레이시아?? 동남아 여행 다녀온 뒤 복통, 발열, 설사(혈변은 없었던 듯) 등등 증상 대변 속 미생물 사진 이렇게 생긴 균이었습니다, 편모있었음 치료는?",
+ "options_raw": [
+  "fluconazole",
+  "Ciprofloxacin",
+  "Levofloxacin",
+  "Ampicilin",
+  "Metronidazole"
+ ],
+ "options_clean": [
+  "fluconazole",
+  "Ciprofloxacin",
+  "Levofloxacin",
+  "Ampicilin",
+  "Metronidazole"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "5",
+ "image_note": "원문 그림 메모: 대변 속 미생물 사진(편모 있음)"
+}

@@ -1,0 +1,43 @@
+{
+ "src_page": 217,
+ "qnum": "2교시 106",
+ "stem": "60대 남성이 전립선비대증을 진단받고 3일 전부터 Tamsulosin 복용을 시작하였다. 전립선 크기는 30ml로 이전보다 줄었으나 빈뇨, 야간뇨 등의 증상의 개선이 없다고 한다. 다음 조치는?",
+ "options": [
+  "현재치료 유지",
+  "tamsulosin 용량증량",
+  "finasteride 추가",
+  "alfuzosin으로 변경"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "복원된 답: 1번 현재치료 유지. 추론한 답: 1번 현재치료 유지. Tamsulosin은 투여 후 1주 내부터 증상 개선이 시작될 수 있고 0.4mg에 2~4주 반응이 없을 때 증량을 고려하므로, 시작 3일째 무반응만으로 용량 증량이나 약제 변경을 하지 않습니다. Finasteride 병용은 전립선 용적이나 PSA 등에 따라 고려하지만 현재는 치료 반응을 평가할 시점이 아닙니다. 부작용이 없다면 현재 치료를 유지하며 증상과 반응을 재평가하는 것이 적절합니다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented",
+  "가배정",
+  "제작문제"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-106",
+ "stem_raw": "60대 남성이 전립선비대증을 진단받고 3일 전부터 Tamsulosin 복용을 시작하였다. 전립선 크기는 30ml로 이전보다 줄었으나 빈뇨, 야간뇨 등의 증상의 개선이 없다고 한다. 다음 조치는?",
+ "stem_clean": "60대 남성이 전립선비대증을 진단받고 3일 전부터 Tamsulosin 복용을 시작하였다. 전립선 크기는 30ml로 이전보다 줄었으나 빈뇨, 야간뇨 등의 증상의 개선이 없다고 한다. 다음 조치는?",
+ "options_raw": [
+  "현재치료 유지",
+  "tamsulosin 용량증량",
+  "finasteride 추가",
+  "alfuzosin으로 변경"
+ ],
+ "options_clean": [
+  "현재치료 유지",
+  "tamsulosin 용량증량",
+  "finasteride 추가",
+  "alfuzosin으로 변경"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1",
+ "answer_inferred": "1"
+}

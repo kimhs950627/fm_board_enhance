@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-83",
+ "division": "감염",
+ "topic": "그람 음성균에 의한 질병들",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "인도 여행력, 상대적 서맥, 장미진, 대변 배양 소견은 장티푸스(Salmonella typhi)에 합당하며 Ciprofloxacin이 치료로 제시됨",
+ "also": [
+  {
+   "division": "감염",
+   "topic": "해외유입 감염병",
+   "subtopic": null,
+   "confidence": 0.8,
+   "reason": "인도 여행 후 발열 및 장티푸스 소견으로 해외유입 감염병에 해당"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "src_page": 214,
+ "qnum": "2교시 103",
+ "stem": "23세 여자가 질분비물로 내원하였다. 분비물에서는 생선비린내가 난다고 한다. 질경검사를 한 결과 병변은 사진과 같다. 적절한 조치는?",
+ "options": [
+  "metronidazole 경구 투여",
+  "azithromycin 경구 투여",
+  "estrogen 질크림",
+  "clotrimazole 질정",
+  "fluconazole 경구 투여"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "생선비린내 세균성질염을 고려합니다. 딸기 자궁경부를 준 것을 보면 트리코모나스 질염을 시사하겠습니다. (분비물을 준다면 황록색을 줄겁니다) 치료는 메트로디나졸 2g 단회 or 500mg bid *7days 입니다. 오답선지 해설: 2) azithromycin 경구 투여: 클라미디아감염에 씁니다. 3) estrogen 질크림: 폐경-위축성질염 치료. 4) clotrimazole 질정: 칸디다 질염 치료. 5) fluconazole 경구 투여: 칸디다질염 치료.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "질경검사 병변 사진"
+ ],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-103",
+ "stem_raw": "23세 여자가 질분비물로 내원하였다. 분비물에서는 생선비린내가 난다고 한다. 질경검사를 한 결과 병변은 사진과 같다. 적절한 조치는?",
+ "stem_clean": "23세 여자가 질분비물로 내원하였다. 분비물에서는 생선비린내가 난다고 한다. 질경검사를 한 결과 병변은 사진과 같다. 적절한 조치는?",
+ "options_raw": [
+  "metronidazole 경구 투여",
+  "azithromycin 경구 투여",
+  "estrogen 질크림",
+  "clotrimazole 질정",
+  "fluconazole 경구 투여"
+ ],
+ "options_clean": [
+  "metronidazole 경구 투여",
+  "azithromycin 경구 투여",
+  "estrogen 질크림",
+  "clotrimazole 질정",
+  "fluconazole 경구 투여"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1",
+ "image_note": "원문 그림 메모: 질경검사 병변 사진"
+}

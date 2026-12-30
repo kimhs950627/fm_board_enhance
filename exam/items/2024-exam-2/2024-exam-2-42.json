@@ -1,0 +1,41 @@
+{
+ "src_page": 153,
+ "qnum": "2교시 42",
+ "stem": "5일 전부터 발생한 상하지 위약감과 상지 이상감각을 주소로 내원. 증상 생기기5일전 위장관감염 증상이 있었다고 한다. 적절한 치료는?",
+ "options": [
+  "Corticosteroid",
+  "Intravenous immunoglobulin (IVIG)",
+  "Plasma exchange",
+  "Amantadine",
+  "NSAIDs"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "GBS가 2번나왔습니다. 선행감염(GI) 이 있었고 점진적으로 시작된 위약감과 이상감각을 주소로하는 점에서 GBS를 의심해봐야겠습니다. (예접후 상행성 GBS가 가장 흔한케이스임)\n일단 준게 감염hx + 5일정도후 진행되는 감각저하+ 위약감이라... 치료는 고용량 IVIG입니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-42",
+ "stem_raw": "5일 전부터 발생한 상하지 위약감과 상지 이상감각을 주소로 내원. 증상 생기기5일전 위장관감염 증상이 있었다고 한다. 적절한 치료는?",
+ "stem_clean": "5일 전부터 발생한 상하지 위약감과 상지 이상감각을 주소로 내원. 증상 생기기5일전 위장관감염 증상이 있었다고 한다. 적절한 치료는?",
+ "options_raw": [
+  "Corticosteroid",
+  "Intravenous immunoglobulin (IVIG)",
+  "Plasma exchange",
+  "Amantadine",
+  "NSAIDs"
+ ],
+ "options_clean": [
+  "Corticosteroid",
+  "Intravenous immunoglobulin (IVIG)",
+  "Plasma exchange",
+  "Amantadine",
+  "NSAIDs"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "2"
+}

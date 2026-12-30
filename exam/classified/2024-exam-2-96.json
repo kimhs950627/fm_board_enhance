@@ -1,0 +1,24 @@
+{
+ "id": "2024-exam-2-96",
+ "division": "소아과",
+ "topic": "신장",
+ "subtopic": null,
+ "confidence": 0.8,
+ "reason": "설사 후 용혈성 요독 증후군이 의심되는 15세 남아의 치료(적혈구 수혈)를 묻는 문항",
+ "also": [
+  {
+   "division": "신장, 비뇨기",
+   "topic": "급성 신손상",
+   "subtopic": null,
+   "confidence": 0.7,
+   "reason": "BUN/Cr 상승과 소변량 감소로 급성 신손상이 동반된 HUS 문항"
+  },
+  {
+   "division": "소아과",
+   "topic": "혈액",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": "Hb 6, 혈소판 6만, helmet cell/burr cell 등 용혈성 빈혈 및 혈소판감소 소견과 관련됨"
+  }
+ ]
+}

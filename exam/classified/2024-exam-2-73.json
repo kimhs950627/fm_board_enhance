@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-73",
+ "division": "정형외과",
+ "topic": "척추",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "요통과 하지 방사통, 신경근 증상으로 추간판탈출/척추 신경근병변을 묻는 문항",
+ "also": [
+  {
+   "division": "신경과",
+   "topic": "말초신경 / 신경이음부 / 근육 질환",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": "좌측 다리 외측 및 발가락 저림은 신경근병변의 신경학적 증상에 해당"
+  }
+ ]
+}

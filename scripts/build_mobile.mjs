@@ -470,7 +470,7 @@ function build() {
     return {
       id: it.id, qnum: it.qnum, stem: it.stem_clean || it.stem,
       options,
-      answer: it.answer, explanation: it.explanation, exsrc: it.explanation_source,
+      answer: it.answer, answerInferred: it.answer_inferred || null, explanation: it.explanation, exsrc: it.explanation_source,
       answerIndex: resolveAnswerIndex(it, options),
       year: it.year, kind: it.kind, images: (it.images || []).map((s2) => s2.replace(/^exam\//, "assets/")),
       imageNote: it.image_note || null,

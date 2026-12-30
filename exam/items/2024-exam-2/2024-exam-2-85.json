@@ -1,0 +1,44 @@
+{
+ "src_page": 196,
+ "qnum": "2교시 85",
+ "stem": "50세 여성이 2주 전부터 앞 목 통증을 호소하며 내원하였다. 신체검진에서 갑상샘이 전체적으로 부어 있고 압통이 있었으며, 혈액검사상 ESR 45, TFT는 TSH는 0.03 free T4는 2.3으로 상승된 상태였다. 이 환자에게 가장 적절한 치료는?",
+ "options": [
+  "Naproxen",
+  "Prednisolone",
+  "Propranolol",
+  "Methimazole",
+  "Propylthiouracil"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "전형적인 아급성 갑상샘염입니다.\n통증 + ESR상승, 일시적 갑상샘기능항진 등....\n무통성갑상샘염과 달리 뚜렷한 통증, 높은 ESR을 보여줍니다\n따라서 경도~중등도에서는 NSAIDS를 사용하여 염증을 완화하는것이 1차선택입니다\n만일 ESR이 높거나 NSAIDS로 불충분한경우 Steroid를 고려해볼수 있겠네요\n2. Prednisolone NSAIDS호전없을시 고려\n3. Propranolol Palpitation증상 심할때\n4. Methimazole 조직파괴되면서 TSH가 오르는거라 TSH생성억제가 의미없음\n5. Propylthiouracil 조직파괴되면서 TSH가 오르는거라 TSH생성억제가 의미없음",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정",
+  "제작문제"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-85",
+ "stem_raw": "50세 여성이 2주 전부터 앞 목 통증을 호소하며 내원하였다. 신체검진에서 갑상샘이 전체적으로 부어 있고 압통이 있었으며, 혈액검사상 ESR 45, TFT는 TSH는 0.03 free T4는 2.3으로 상승된 상태였다. 이 환자에게 가장 적절한 치료는?",
+ "stem_clean": "50세 여성이 2주 전부터 앞 목 통증을 호소하며 내원하였다. 신체검진에서 갑상샘이 전체적으로 부어 있고 압통이 있었으며, 혈액검사상 ESR 45, TFT는 TSH는 0.03 free T4는 2.3으로 상승된 상태였다. 이 환자에게 가장 적절한 치료는?",
+ "options_raw": [
+  "Naproxen",
+  "Prednisolone",
+  "Propranolol",
+  "Methimazole",
+  "Propylthiouracil"
+ ],
+ "options_clean": [
+  "Naproxen",
+  "Prednisolone",
+  "Propranolol",
+  "Methimazole",
+  "Propylthiouracil"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1"
+}

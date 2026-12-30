@@ -1,0 +1,44 @@
+{
+ "src_page": 116,
+ "qnum": "2교시 5",
+ "stem": "35세 남자가 동남아시아 지역으로 여행을 다녀왔다. 최근 시행한 검진에서 간이 커져 있지만 혈액검사상 간 기능 검사 정상이라고 들었고, 현재 두통 및 피로감과 함께 37.8'의 열이 있다. 치료약제로 적절한 선택은 무엇인가?",
+ "options": [
+  "Chloroquine",
+  "Mefloquine",
+  "Hydroxychloroquine sulfate",
+  "Artesunate",
+  "Mefloquine + Primaquine"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n국가는 정확히 기억이 안나서 일단 동남아로 퉁쳤습니다. 동남아는 클로로퀸 내성이 흔하므로 클로로퀸 단독치료를 하지 않습니다. 따라서 메플로퀸치료를 해야합니다.\ncf. \"말라리아 열원충의 종류나 약물내성 여부가 불확실한 경우에는 열대열 말라리아로 간주하고 치료한다 & 합병증없는 해외유입 삼일열, 난형열 말라리아의 치료 = [아토바/프로구아닐 or 피로나리딘-아르테수네이트 or 메플로퀸] + 프리마퀸 // from 말라리아 진료가이드)\n따라서 프리마퀸을 줘야겠고 사실 주기전에 G6PD검사를 해야합니다만...(가이드라인해서 검사하고 주라함) 실국시에서 G6PD를 줬나 안줬나 기억이안나네요...\n간이 커져있다는 아마 P.Vivax의 휴면기를 고려하고 p.vivax 치료를 위해서 프리마퀸을 넣으라는게 문제의 의도로 보입니다.\n오답선지 해설 By KMC:\n1. Chloroquine : 동남아는 클로로퀸 내성률이 높습니다\n2. Mefloquine : 재발방지치료인 프리마퀸을 같이줘야겠습니다\n3. Hydroxychloroquine sulfate : X\n4. artesunate : 중증에서 IV로 줍니다. 우선은 메플+프리마퀸이 낫겠습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정",
+  "제작문제"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-5",
+ "stem_raw": "35세 남자가 동남아시아 지역으로 여행을 다녀왔다. 최근 시행한 검진에서 간이 커져 있지만 혈액검사상 간 기능 검사 정상이라고 들었고, 현재 두통 및 피로감과 함께 37.8'의 열이 있다. 치료약제로 적절한 선택은 무엇인가?",
+ "stem_clean": "35세 남자가 동남아시아 지역으로 여행을 다녀왔다. 최근 시행한 검진에서 간이 커져 있지만 혈액검사상 간 기능 검사 정상이라고 들었고, 현재 두통 및 피로감과 함께 37.8'의 열이 있다. 치료약제로 적절한 선택은 무엇인가?",
+ "options_raw": [
+  "Chloroquine",
+  "Mefloquine",
+  "Hydroxychloroquine sulfate",
+  "Artesunate",
+  "Mefloquine + Primaquine"
+ ],
+ "options_clean": [
+  "Chloroquine",
+  "Mefloquine",
+  "Hydroxychloroquine sulfate",
+  "Artesunate",
+  "Mefloquine + Primaquine"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "5"
+}

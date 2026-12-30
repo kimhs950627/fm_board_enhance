@@ -1,0 +1,43 @@
+{
+ "src_page": 173,
+ "qnum": "2교시 62",
+ "stem": "19세 6개월간 고혈압치료 않던 중 밤에 숨찬 증상, 호흡곤란으로 내원 함. 혈압 160/90mmHg, 맥박수 110회/분이었으며 양측 폐기저부 수포음 들렸으며 심초음파에서 LVEDP 65mmHg, EF 25%였다. 환자의 장기생존율 높이는 약은?",
+ "options": [
+  "aspirin",
+  "amlodipine",
+  "carvedilol",
+  "furosemide",
+  "isosorbide dinitrate"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "3 2021-02\n게시글 링크: https://cafe.naver.com/fmboardman/13268\nHCMP인가.. 여튼 답을 보았을때 매번 나오는 HFrEF의 생존률 고르시면 되겠습니다.\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\nHCVP가 뭔지모르겠네요 높이는 약\n제문제라고 생각합니다.\n장기생존률 개선은 BB를\n(BB, ACEi, ARB 등)\n1) aspirin : 단독으로 높이지 않습니다\n2) amlodipine: CCB는 생존률 개선효과없음\n3) carvedilol1 : BB는 입증되어있습니다.\n4) furosemide : 이뇨제는 증상완화! 용이지 생존률증가효과 없음\n5) isosorbide dinitrate: 생존률증가효과 없음.....",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-62",
+ "stem_raw": "19세 6개월간 고혈압치료 않던 중 밤에 숨찬 증상, 호흡곤란으로 내원 함. 혈압 160/90mmHg, 맥박수 110회/분이었으며 양측 폐기저부 수포음 들렸으며 심초음파에서 LVEDP 65mmHg, EF 25%였다. 환자의 장기생존율 높이는 약은?",
+ "stem_clean": "19세 6개월간 고혈압치료 않던 중 밤에 숨찬 증상, 호흡곤란으로 내원 함. 혈압 160/90mmHg, 맥박수 110회/분이었으며 양측 폐기저부 수포음 들렸으며 심초음파에서 LVEDP 65mmHg, EF 25%였다. 환자의 장기생존율 높이는 약은?",
+ "options_raw": [
+  "aspirin",
+  "amlodipine",
+  "carvedilol",
+  "furosemide",
+  "isosorbide dinitrate"
+ ],
+ "options_clean": [
+  "aspirin",
+  "amlodipine",
+  "carvedilol",
+  "furosemide",
+  "isosorbide dinitrate"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3"
+}

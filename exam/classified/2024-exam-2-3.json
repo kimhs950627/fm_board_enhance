@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-3",
+ "division": "정신과",
+ "topic": "수면장애",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "코골이, BMI 30, 무호흡-저호흡지수 33으로 폐쇄성 수면무호흡증을 진단하고 CPAP 치료를 묻는 문항",
+ "also": [
+  {
+   "division": "이비인후과",
+   "topic": "비과학",
+   "subtopic": null,
+   "confidence": 0.5,
+   "reason": "코골이 및 수면무호흡 평가와 치료가 이비인후과 비과학 영역에도 해당"
+  }
+ ]
+}

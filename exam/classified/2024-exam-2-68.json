@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-68",
+ "division": "소아과",
+ "topic": "골격계",
+ "subtopic": null,
+ "confidence": 0.8,
+ "reason": "3세 소아에서 팔을 당긴 후 통증을 호소하고 X선상 골절이 없는 요골두 아탈구(팔꿈치 끌림)의 처치를 묻는 문항",
+ "also": [
+  {
+   "division": "정형외과",
+   "topic": "팔꿈치",
+   "subtopic": null,
+   "confidence": 0.7,
+   "reason": "요골두 아탈구는 팔꿈치 부위 정형외과적 질환으로도 해당"
+  }
+ ]
+}

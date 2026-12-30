@@ -1,0 +1,41 @@
+{
+ "src_page": 157,
+ "qnum": "2교시 46",
+ "stem": "54세 남자가 어제부터 생긴 발열, 오한, 빈뇨, 회음부 통증으로 왔다. 체온 39℃이다. 혈액검사에서 WBC 16,000/mm3, CRP 9 mg/dL, 소변검사에서 WBC many/HPF, RBC 40/HPF이다. 치료는?",
+ "options": [
+  "penicillin 2주",
+  "clindamycin 2주",
+  "ciprofloxacin 2주",
+  "cefuroxime 6주",
+  "levofloxacin 6주"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "회음부 통증, 빈뇨 발열, 소변검사에서 WBC (농뇨) 및 혈뇨, 혈액검사에서 전형적인 급성 세균성 전립선염으로 주원인이 WBC CRP 상승소견입니다. E.Coli가 흔합니다. 요로감염진료지침에서 경구항생제 대비 정주용항생제가 효과적인가에 대한 논의는 애매합니다. 좋긴한데 강하게 권고하진 않습니다. (근거수준 낮음), 어쨋든 치료는 경구FQ-> IV 3세파로 보는 게 타당한듯 보이구요 보기중에 FQ 2주 PO가 있어서 3번을 하고 안나으면 4주 6주를 고려해보겠습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-46",
+ "stem_raw": "54세 남자가 어제부터 생긴 발열, 오한, 빈뇨, 회음부 통증으로 왔다. 체온 39℃이다. 혈액검사에서 WBC 16,000/mm3, CRP 9 mg/dL, 소변검사에서 WBC many/HPF, RBC 40/HPF이다. 치료는?",
+ "stem_clean": "54세 남자가 어제부터 생긴 발열, 오한, 빈뇨, 회음부 통증으로 왔다. 체온 39℃이다. 혈액검사에서 WBC 16,000/mm3, CRP 9 mg/dL, 소변검사에서 WBC many/HPF, RBC 40/HPF이다. 치료는?",
+ "options_raw": [
+  "penicillin 2주",
+  "clindamycin 2주",
+  "ciprofloxacin 2주",
+  "cefuroxime 6주",
+  "levofloxacin 6주"
+ ],
+ "options_clean": [
+  "penicillin 2주",
+  "clindamycin 2주",
+  "ciprofloxacin 2주",
+  "cefuroxime 6주",
+  "levofloxacin 6주"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3"
+}

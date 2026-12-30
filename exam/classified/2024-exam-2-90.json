@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-90",
+ "division": "부인과",
+ "topic": "무월경",
+ "subtopic": null,
+ "confidence": 0.75,
+ "reason": "무월경을 주소로 내원한 여성에서 β-hCG 상승과 자궁외 임신 소견을 묻는 문항",
+ "also": [
+  {
+   "division": "산과",
+   "topic": "총론",
+   "subtopic": null,
+   "confidence": 0.5,
+   "reason": "자궁외임신은 초기 임신 관련 질환으로 산과 총론에서도 다룰 수 있음"
+  }
+ ]
+}

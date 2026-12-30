@@ -1,0 +1,43 @@
+{
+ "src_page": 156,
+ "qnum": "2교시 45",
+ "stem": "65세 여자 수년 전부터 다리에 불편한 느낌과 통증이 있어 왔다. 최근 더 심해져서 밤에 잠들기 어려웠다. 아래는 검사결과이다. 치료는?\nHb 12.1 glucose 97 mg/dL AST/ALT 24/27 BUN 13 Scr 0.8 TSH 2.3\nUrine protein(-) Stool occult blood (-)",
+ "options": [
+  "amitriptyline",
+  "sertraline",
+  "methylphenidate",
+  "alprazolam",
+  "pramipexole"
+ ],
+ "answer": "pramipexole",
+ "answer_source": "가답안",
+ "explanation": "다리에 불쾌한 감각(저림, 벌레느낌 등)과 함께 야간증상악화로 수면장애를 유발하는 하지불안 증후군입니다. 1차치료제는 도파민효능제인 Pramipexole입니다. (Ropinirole, Rotigotine등도 가능)",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-45",
+ "stem_raw": "65세 여자 수년 전부터 다리에 불편한 느낌과 통증이 있어 왔다. 최근 더 심해져서 밤에 잠들기 어려웠다. 아래는 검사결과이다. 치료는?\nHb 12.1 glucose 97 mg/dL AST/ALT 24/27 BUN 13 Scr 0.8 TSH 2.3\nUrine protein(-) Stool occult blood (-)",
+ "stem_clean": "65세 여자 수년 전부터 다리에 불편한 느낌과 통증이 있어 왔다. 최근 더 심해져서 밤에 잠들기 어려웠다. 아래는 검사결과이다. 치료는?\nHb 12.1 glucose 97 mg/dL AST/ALT 24/27 BUN 13 Scr 0.8 TSH 2.3\nUrine protein(-) Stool occult blood (-)",
+ "options_raw": [
+  "amitriptyline",
+  "sertraline",
+  "methylphenidate",
+  "alprazolam",
+  "pramipexole"
+ ],
+ "options_clean": [
+  "amitriptyline",
+  "sertraline",
+  "methylphenidate",
+  "alprazolam",
+  "pramipexole"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "pramipexole"
+}

@@ -1,0 +1,43 @@
+{
+ "src_page": 175,
+ "qnum": "2교시 64",
+ "stem": "60세 남성 이전에 서맥이 있다는 말을 들은 적 있음, HR 30회 측정되어 시행한 심전도가 다음과 같다.",
+ "options": [
+  "A. fib",
+  "A.flutter",
+  "Complete AV block",
+  "PSVT"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "AV conduction이 완전히 없습니다. 즉 P파와 QRS가 따로 뛰는 경우 3도방실차단입니다.\n치료는 영구 Pacemaker입니다.\n참고로 QRS는 방실의 escape rhythm인 Junctional escape rhythm (HR 40-60)입니다.",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "심전도"
+ ],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-64",
+ "stem_raw": "60세 남성 이전에 서맥이 있다는 말을 들은 적 있음, HR 30회 측정되어 시행한 심전도가 다음과 같다.",
+ "stem_clean": "60세 남성 이전에 서맥이 있다는 말을 들은 적 있음, HR 30회 측정되어 시행한 심전도가 다음과 같다.",
+ "options_raw": [
+  "A. fib",
+  "A.flutter",
+  "Complete AV block",
+  "PSVT"
+ ],
+ "options_clean": [
+  "A. fib",
+  "A.flutter",
+  "Complete AV block",
+  "PSVT"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3",
+ "image_note": "원문 그림 메모: 심전도"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-98",
+ "division": "산과",
+ "topic": "임신 중 감염",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "임신 34주 반복 요로감염의 무증상 세균뇨/억제요법을 묻는 임신 중 감염 문항",
+ "also": [
+  {
+   "division": "신장, 비뇨기",
+   "topic": "요로감염",
+   "subtopic": null,
+   "confidence": 0.7,
+   "reason": "요로감염의 임신 중 치료 및 예방적 항생제 선택과 관련"
+  }
+ ]
+}

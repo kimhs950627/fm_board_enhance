@@ -74,12 +74,31 @@
     }).join("");
   }
 
+  function answerText(it) {
+    var ans = String(it.answer || "").trim();
+    var ai = Number.isInteger(it.answerIndex) ? it.answerIndex : -1;
+    if (ai < 0) return ans || "원문에 없음";
+    var opt = (it.options || [])[ai] || "";
+    return (ai + 1) + (opt ? " · " + opt : "");
+  }
+
   function answerLabel(it) {
     var ans = String(it.answer || "").trim();
     var ai = Number.isInteger(it.answerIndex) ? it.answerIndex : -1;
     if (ai < 0) return ans || "원문에 없음";
     var opt = (it.options || [])[ai] || "";
     return (ai + 1) + (opt ? " · " + opt : "");
+  }
+
+  function inferredLabel(it) {
+    var ans = String(it.answerInferred || it.answer_inferred || "").trim();
+    if (!ans) return "";
+    var ai = /^[1-9]$/.test(ans) ? Number(ans) - 1 : -1;
+    if (ai >= 0 && ai < (it.options || []).length) {
+      var opt = (it.options || [])[ai] || "";
+      return (ai + 1) + (opt ? " · " + opt : "");
+    }
+    return ans;
   }
 
   function itemHtml(it) {
@@ -108,6 +127,7 @@
       "</div>" +
       '<details class="exam-reveal"><summary>정답' + (expl ? " · 해설" : "") + "</summary>" +
       '<div class="exam-ans"><p>정답 <b>' + (hasAns || Number.isInteger(it.answerIndex) ? esc(answerLabel(it)) : "원문에 없음") + "</b></p>" +
+      (inferredLabel(it) ? '<p class="exam-inferred"><span>추론 정답</span> <b>' + esc(inferredLabel(it)) + "</b></p>" : "") +
       (expl
         ? '<div class="exam-expl"><div class="exam-explhead">해설 <span class="exam-src">' + esc(it.exsrc || "원문") + "</span></div><div class=\"exam-explbody\">" +
           mdHtml(expl) + "</div></div>"

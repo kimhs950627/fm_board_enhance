@@ -1,0 +1,43 @@
+{
+ "src_page": 151,
+ "qnum": "2교시 40",
+ "stem": "49세 여자가 손발 통증으로 찾아왔다. 5개월전 췌장암 말기 진단 받고 항암치료를 받았으나 항암치료 실패를 했다. 복부 통증은 몰핀으로 잘 조절되었다. 항암치료 이후부터 손발에 핀으로 찌르는 듯한 통증과 먹먹한 증상이 지속되어 내원했다. 이에 대한 치료는?",
+ "options": [
+  "Celecoxib",
+  "Naproxen",
+  "Fluoxetin",
+  "Duloxetine",
+  "Tramadol"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "이거 Duloxetine입니다. 보기 복원이 안됐네요\n문제의 49세 여자가 호소하는 증상은 항암치료후 말초신경병증 Chemotherapy-induced peripheral neuropathy, CIPN 이며 치료원칙은 항암제 중단/용량 조절 및 신경병증성 통증치료제 Duloxetine, GBP 입니다.\n살리신분이 SSRI 해놓으셨는데 SNRI인 Duloxetine이 답입니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-40",
+ "stem_raw": "49세 여자가 손발 통증으로 찾아왔다. 5개월전 췌장암 말기 진단 받고 항암치료를 받았으나 항암치료 실패를 했다. 복부 통증은 몰핀으로 잘 조절되었다. 항암치료 이후부터 손발에 핀으로 찌르는 듯한 통증과 먹먹한 증상이 지속되어 내원했다. 이에 대한 치료는?",
+ "stem_clean": "49세 여자가 손발 통증으로 찾아왔다. 5개월전 췌장암 말기 진단 받고 항암치료를 받았으나 항암치료 실패를 했다. 복부 통증은 몰핀으로 잘 조절되었다. 항암치료 이후부터 손발에 핀으로 찌르는 듯한 통증과 먹먹한 증상이 지속되어 내원했다. 이에 대한 치료는?",
+ "options_raw": [
+  "Celecoxib",
+  "Naproxen",
+  "Fluoxetin",
+  "Duloxetine",
+  "Tramadol"
+ ],
+ "options_clean": [
+  "Celecoxib",
+  "Naproxen",
+  "Fluoxetin",
+  "Duloxetine",
+  "Tramadol"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "4"
+}

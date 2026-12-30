@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-38",
+ "division": "감염",
+ "topic": "그람 음성균에 의한 질병들",
+ "subtopic": null,
+ "confidence": 0.65,
+ "reason": "발열, 대변 백혈구, 장벽 비후를 동반한 급성 세균성 장염으로 ciprofloxacin 치료가 적절하며 그람 음성 장내세균 감염에 해당한다.",
+ "also": [
+  {
+   "division": "감염",
+   "topic": "지역사회획득감염",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": "지역사회에서 발생한 급성 감염성 설사로 볼 수 있다."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "src_page": 131,
+ "qnum": "2교시 20",
+ "stem": "20대 여자 콜라색 소변, Hb 낮고.. lab 수치들 잘 기억이 나지 않습니다, MCV는 (100이상 folate 좀낮다?)",
+ "options": [
+  "Rhabdomyolysis",
+  "G6PD deficiency",
+  "Aplastic anemia",
+  "Paroxysmal Nocturnal Hemoglobinuria",
+  "Autoimmune hemolytic anemia"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "4 전형적인 발작석 야간 혈색뇨증 PNH 입니다. 콜라색소변 + 용혈반응(망상적혈구증가, bill상승) PT.PTT정상이므로 응고보다는 용혈성빈혈가능성이 높고, 따라서 야간동안 용혈이 진행되어 아침에 콜라색소변을 보는 PNH 입니다. (참고로 PNH는 coombs음성)\n오답선지 해설: 1) Rhabdomyolysis: 랍도는 미오글로빈뇨, CK상승을 줍니다 (문제에서 안줌, 빈혈원인도아님) 2) G6PD deficiency : 혈소판감소가 없고 PBS에서 bite cell 소견이 있습니다. (문제에서 안줌) 3) Aplastic anemia: 범혈구 감소증, 다만 Reti증가를 보이지 않네요 (PBS안주기도했고) 5) Autoimmune hemolytic anemia : Coombs 양성입니다, 윗문제 보면 PLT가 감소하지 않습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-20",
+ "stem_raw": "20대 여자 콜라색 소변, Hb 낮고.. lab 수치들 잘 기억이 나지 않습니다, MCV는 (100이상 folate 좀낮다?)",
+ "stem_clean": "20대 여자 콜라색 소변, Hb 낮고.. lab 수치들 잘 기억이 나지 않습니다, MCV는 (100이상 folate 좀낮다?)",
+ "options_raw": [
+  "Rhabdomyolysis",
+  "G6PD deficiency",
+  "Aplastic anemia",
+  "Paroxysmal Nocturnal Hemoglobinuria",
+  "Autoimmune hemolytic anemia"
+ ],
+ "options_clean": [
+  "Rhabdomyolysis",
+  "G6PD deficiency",
+  "Aplastic anemia",
+  "Paroxysmal Nocturnal Hemoglobinuria",
+  "Autoimmune hemolytic anemia"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "4"
+}

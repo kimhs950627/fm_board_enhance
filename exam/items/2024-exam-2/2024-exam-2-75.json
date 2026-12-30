@@ -1,0 +1,43 @@
+{
+ "src_page": 186,
+ "qnum": "2교시 75",
+ "stem": "팔 위로들고 페인트질 작업을 많이하는 남자가있다 우측 어깨통증과 운동범위저하를 주소로 내원하였다. 시행하여야 하는 검사는?",
+ "options": [
+  "Spurling Test",
+  "neer impingment test",
+  "소뇌기능검사",
+  "근전도검사",
+  "Drop-Arm 검사"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "검사는 족보, Neer impingment test. 작업으로 인해 발생하는 어깨충돌증후군 입니다. 이 발생하여 운동범위가 제한됩니다. test : 병증 검사 문제의심시 시행 병증 의심시 시행 4. 근전도검사 : 말초 신경 5. Drop-Arm 검사: 회전근개파열에서 시행",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-75",
+ "stem_raw": "팔 위로들고 페인트질 작업을 많이하는 남자가있다 우측 어깨통증과 운동범위저하를 주소로 내원하였다. 시행하여야 하는 검사는?",
+ "stem_clean": "팔 위로들고 페인트질 작업을 많이하는 남자가있다 우측 어깨통증과 운동범위저하를 주소로 내원하였다. 시행하여야 하는 검사는?",
+ "options_raw": [
+  "Spurling Test",
+  "neer impingment test",
+  "소뇌기능검사",
+  "근전도검사",
+  "Drop-Arm 검사"
+ ],
+ "options_clean": [
+  "Spurling Test",
+  "neer impingment test",
+  "소뇌기능검사",
+  "근전도검사",
+  "Drop-Arm 검사"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "2"
+}

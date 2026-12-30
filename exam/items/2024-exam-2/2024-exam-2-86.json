@@ -1,0 +1,43 @@
+{
+ "src_page": 197,
+ "qnum": "2교시 86",
+ "stem": "30대 중반 여성 2주전부터 두근거림 땀이 남. 3개월전 분만, 모유수유없었음. 혈압 정상, 맥박 80, 호흡수 18?? 16?? 압통은 느껴지지 않았다고함. TSH<0.01,T3, fT4 elevation antithyroid peroxidase antibiody (+) 치료는?",
+ "options": [
+  "Naproxen",
+  "Propranolol",
+  "Levothyroxine",
+  "Methimazole",
+  "PTU"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "산후갑상샘염 문제인듯 보입니다.\nBB는 임산부에게서 Labetalol 말곤 쓰기쉽지않아서....\n무튼 출산 3-6개월에 주로 발생하는 산후 무통성갑상샘염입니다.\n보통 자가면역 (Anti TPO Ab+)때문에 갑상샘조직이 일시적으로 파괴되면서 호르몬이 빠져나오는\n과정에서 초기 갑상샘 항진증 증상을 보입니다. 따라서 PTU같은 제제 보다는 증상(Palpitation)에\n대한 치료로 BB를 사용합니다. 대부분은 자연회복되므로 경과관찰하면서 증상에대한 조절로 BB를\n사용합니다.\n1) Naproxen : 무통성이라 필요없음\n3) Levothyroxine: T4... 지금 T4 많습니다.\n4) Methimazole : 갑상선 조직파괴로 인한 일시적 유출이라 효과없음\n5) PTU : 갑상선 조직파괴로 인한 일시적 유출이라 효과없음",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-86",
+ "stem_raw": "30대 중반 여성 2주전부터 두근거림 땀이 남. 3개월전 분만, 모유수유없었음. 혈압 정상, 맥박 80, 호흡수 18?? 16?? 압통은 느껴지지 않았다고함. TSH<0.01,T3, fT4 elevation antithyroid peroxidase antibiody (+) 치료는?",
+ "stem_clean": "30대 중반 여성 2주전부터 두근거림 땀이 남. 3개월전 분만, 모유수유없었음. 혈압 정상, 맥박 80, 호흡수 18?? 16?? 압통은 느껴지지 않았다고함. TSH<0.01,T3, fT4 elevation antithyroid peroxidase antibiody (+) 치료는?",
+ "options_raw": [
+  "Naproxen",
+  "Propranolol",
+  "Levothyroxine",
+  "Methimazole",
+  "PTU"
+ ],
+ "options_clean": [
+  "Naproxen",
+  "Propranolol",
+  "Levothyroxine",
+  "Methimazole",
+  "PTU"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "2"
+}

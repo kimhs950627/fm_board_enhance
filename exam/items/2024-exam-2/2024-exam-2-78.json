@@ -1,0 +1,41 @@
+{
+ "src_page": 189,
+ "qnum": "2교시 78",
+ "stem": "술을 먹으면 심해짐. 매운거 먹으면 얼굴이 따끔. 치료약은? 주사.",
+ "options": [
+  "Metronidazole",
+  "Benzoyl peroxide",
+  "Isotretinoin",
+  "ibuprofen",
+  "prednisolone"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "매번나오는 Rosacea 주사피부염입니다. 1차치료는 Topical Metronidazole을 고르는게 나을듯합니다. 피부과학 7판에서는 Rosacea의 치료에서 악화인자를 피하고 vermectin 1%, metronidazole 0.75~1%, azelaic acid 15%, sodium sulfacetamide/sulphur, benzoyl peroxide, 레티노이드 국소도포제를 사용한다. 그 외에도 erythromycin 2%, tretinoin, isotretinoin, clindamycin, permethrin 등의 국소도포제가 사용될 수 있다. 단독요법보다는 복합요법이 추천된다. 경구 복용으로 doxycycline 100 mg 하루 두 번, minocycline 50 mg이나 erythromycin 500 mg 하루 두 번도 효과적이다. 중증에서는 metronidazole, clindamycin, azithromycin을 경구 복용하면 erythromycin보다 소화기 부작용이 적고, minocycline보다 과색소침착이 적게 발생한다. 홍반이 동반되어 있으면 brimonidine, oxymetazoline 국소도포제로 치료한다. 비후형의 치료는 피지선 억제와 항염증 효과를 위해 저용량의 isotretinoin을 복용한다. 우선은 메트로니다졸 Topical인 1번을 고르겠습니다. 오답선지: 2. Benzoyl peroxide: 여드름 치료제. 3. Isotretinoin: 단독 말고 병용해야 할 듯합니다. 4. ibuprofen: 진통소염제. 5. prednisolone: 주사에서는 금기입니다!(악화 가능성 있음)",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-78",
+ "stem_raw": "술을 먹으면 심해짐. 매운거 먹으면 얼굴이 따끔. 치료약은? 주사.",
+ "stem_clean": "술을 먹으면 심해짐. 매운거 먹으면 얼굴이 따끔. 치료약은? 주사.",
+ "options_raw": [
+  "Metronidazole",
+  "Benzoyl peroxide",
+  "Isotretinoin",
+  "ibuprofen",
+  "prednisolone"
+ ],
+ "options_clean": [
+  "Metronidazole",
+  "Benzoyl peroxide",
+  "Isotretinoin",
+  "ibuprofen",
+  "prednisolone"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1"
+}

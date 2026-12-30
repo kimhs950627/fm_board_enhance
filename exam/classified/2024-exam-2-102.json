@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-102",
+ "division": "산과",
+ "topic": "임신 중 고혈압",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "임신 22주 고혈압(임신 전부터 상승)과 단백뇨에서 nifedipine을 선택하는 임신 중 고혈압 문항",
+ "also": [
+  {
+   "division": "심혈관",
+   "topic": "고혈압",
+   "subtopic": null,
+   "confidence": 0.65,
+   "reason": "만성 고혈압의 임신 중 약물 치료와 관련"
+  }
+ ]
+}

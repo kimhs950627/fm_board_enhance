@@ -1,0 +1,41 @@
+{
+ "src_page": 136,
+ "qnum": "2교시 25",
+ "stem": "35세 여자가 항갑상선제 복용 2주정도 되었다, 우선시행할 검사는? 미열이 있고 무릎도 아프고 잇몸에 출혈이 있다고 한다.",
+ "options": [
+  "CBC",
+  "TSH",
+  "fT4",
+  "CXR",
+  "Thyroid Scan"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "MMI PTU 복용후 2-8주만에 오는 부작용중 흔히 찾을수 있는 무과립구증입니다. CBC검사상 WBC<1000, Neutrophil감소를 보여줍니다. 따라서 답은 1번입니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-25",
+ "stem_raw": "35세 여자가 항갑상선제 복용 2주정도 되었다, 우선시행할 검사는? 미열이 있고 무릎도 아프고 잇몸에 출혈이 있다고 한다.",
+ "stem_clean": "35세 여자가 항갑상선제 복용 2주정도 되었다, 우선시행할 검사는? 미열이 있고 무릎도 아프고 잇몸에 출혈이 있다고 한다.",
+ "options_raw": [
+  "CBC",
+  "TSH",
+  "fT4",
+  "CXR",
+  "Thyroid Scan"
+ ],
+ "options_clean": [
+  "CBC",
+  "TSH",
+  "fT4",
+  "CXR",
+  "Thyroid Scan"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1"
+}

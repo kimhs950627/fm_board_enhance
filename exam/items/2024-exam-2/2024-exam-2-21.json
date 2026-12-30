@@ -1,0 +1,41 @@
+{
+ "src_page": 132,
+ "qnum": "2교시 21",
+ "stem": "70대 여성이 최근 주가 기력 저하와 식욕감소로 내원하였다. 과거력으로 특별한 만성 질환은 없다고 한다. 진찰 시 창백함이 관찰되고, 다음과 같은 CBC 결과가 확인되었다. Hb: 7.5 g/dL WBC 1500 PLT : 85,000 MCV 91 (정상범위), MCHC(정상), RDW : 정상보다 약간증가 평균적혈구용적(MCV): 91 fL (정상 범위) 평균적혈구혈색소농도(MCHC): 정상 적혈구분포폭(RDW): 정상 상한 또는 약간 증가 확진검사는?",
+ "options": [
+  "TIBC",
+  "Serum Vit B 12",
+  "Reticulocyte Count",
+  "EPO",
+  "Bone marrow biopsy"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "족보가 살아있는게 별로긴합니다. 우선 pancytopenia 느낌이있고 MCV는 정상인데 RDW증가한거보면 골수기능이상을 의심해봅니다. MDS 혹은 AA 의심하 Bone marrow Bx가 정답이되겠습니다.\n오답선지 해설 By KMC :\n1. TIBC: IDA 감별용.. MCV정상입니다\n2. Serum Vit B 12: -MCV증가해야죠\n3. Reticulocyte Count : 골수기능저하는 체크되나 확진이아님\n4. EPO : 신부전 hx도 안줬습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-21",
+ "stem_raw": "70대 여성이 최근 주가 기력 저하와 식욕감소로 내원하였다. 과거력으로 특별한 만성 질환은 없다고 한다. 진찰 시 창백함이 관찰되고, 다음과 같은 CBC 결과가 확인되었다. Hb: 7.5 g/dL WBC 1500 PLT : 85,000 MCV 91 (정상범위), MCHC(정상), RDW : 정상보다 약간증가 평균적혈구용적(MCV): 91 fL (정상 범위) 평균적혈구혈색소농도(MCHC): 정상 적혈구분포폭(RDW): 정상 상한 또는 약간 증가 확진검사는?",
+ "stem_clean": "70대 여성이 최근 주가 기력 저하와 식욕감소로 내원하였다. 과거력으로 특별한 만성 질환은 없다고 한다. 진찰 시 창백함이 관찰되고, 다음과 같은 CBC 결과가 확인되었다. Hb: 7.5 g/dL WBC 1500 PLT : 85,000 MCV 91 (정상범위), MCHC(정상), RDW : 정상보다 약간증가 평균적혈구용적(MCV): 91 fL (정상 범위) 평균적혈구혈색소농도(MCHC): 정상 적혈구분포폭(RDW): 정상 상한 또는 약간 증가 확진검사는?",
+ "options_raw": [
+  "TIBC",
+  "Serum Vit B 12",
+  "Reticulocyte Count",
+  "EPO",
+  "Bone marrow biopsy"
+ ],
+ "options_clean": [
+  "TIBC",
+  "Serum Vit B 12",
+  "Reticulocyte Count",
+  "EPO",
+  "Bone marrow biopsy"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "5"
+}

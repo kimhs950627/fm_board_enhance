@@ -1,0 +1,43 @@
+{
+ "src_page": 221,
+ "qnum": "2교시 110",
+ "stem": "아기가 1주 전부터 생긴 전신부종으로 왔다. 특이 과거력은 없으나 2주 전 감기에 걸렸다가 치료받고 나았다. 혈액검사 및 소변검사 결과이다. 치료는? 혈액: BUN 7.0 mg/dL, Cr 0.68 mg/dL, protein 6.0 g/dL(참고치 6.5-8.0), albumin 2.4 g/dL(참고치 3.5-5.5), ANA (-), anti-dsDNA (-) 소변: 24-hour urine protein 4,433 mg/day (참고치 20-120)",
+ "options": [
+  "급성사구체신염",
+  "IgA 신병증",
+  "신증후군",
+  "SLE",
+  "급성신부전"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "소아 신증후군은 24시간 단백뇨 3.5g이상입니다 따라서 신증후군 기준을 만족하므로 3번 군을 우선적으로고르면 될듯 합니다. (기준 : 심한단백뇨> 3.5 / 저알부민<3.0 ㄹ 신부종) 원인은 주로 MCD(Minimal Change Dz)로 알려져있으며 치료는 Steroid (23국시답)입니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-110",
+ "stem_raw": "아기가 1주 전부터 생긴 전신부종으로 왔다. 특이 과거력은 없으나 2주 전 감기에 걸렸다가 치료받고 나았다. 혈액검사 및 소변검사 결과이다. 치료는? 혈액: BUN 7.0 mg/dL, Cr 0.68 mg/dL, protein 6.0 g/dL(참고치 6.5-8.0), albumin 2.4 g/dL(참고치 3.5-5.5), ANA (-), anti-dsDNA (-) 소변: 24-hour urine protein 4,433 mg/day (참고치 20-120)",
+ "stem_clean": "아기가 1주 전부터 생긴 전신부종으로 왔다. 특이 과거력은 없으나 2주 전 감기에 걸렸다가 치료받고 나았다. 혈액검사 및 소변검사 결과이다. 치료는? 혈액: BUN 7.0 mg/dL, Cr 0.68 mg/dL, protein 6.0 g/dL(참고치 6.5-8.0), albumin 2.4 g/dL(참고치 3.5-5.5), ANA (-), anti-dsDNA (-) 소변: 24-hour urine protein 4,433 mg/day (참고치 20-120)",
+ "options_raw": [
+  "급성사구체신염",
+  "IgA 신병증",
+  "신증후군",
+  "SLE",
+  "급성신부전"
+ ],
+ "options_clean": [
+  "급성사구체신염",
+  "IgA 신병증",
+  "신증후군",
+  "SLE",
+  "급성신부전"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3"
+}

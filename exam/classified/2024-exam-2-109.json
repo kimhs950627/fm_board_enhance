@@ -1,0 +1,24 @@
+{
+ "id": "2024-exam-2-109",
+ "division": "신장, 비뇨기",
+ "topic": "기타 콩팥 질환",
+ "subtopic": null,
+ "confidence": 0.7,
+ "reason": "콜라색 소변, 근육통, CK 5210 U/L, BUN/Cr 상승으로 횡문근융해증을 진단하는 문항",
+ "also": [
+  {
+   "division": "신경과",
+   "topic": "말초신경 / 신경이음부 / 근육 질환",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": "횡문근융해증은 근육 질환에 해당"
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "급성 신손상",
+   "subtopic": null,
+   "confidence": 0.55,
+   "reason": "횡문근융해증으로 급성 신손상 소견(BUN/Cr 상승)이 동반됨"
+  }
+ ]
+}

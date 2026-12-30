@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-110",
+ "division": "소아과",
+ "topic": "신장",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "감기 후 전신부종, 저알부민혈증, 대량 단백뇨를 보인 소아 신증후군 문항",
+ "also": [
+  {
+   "division": "신장, 비뇨기",
+   "topic": "단백뇨",
+   "subtopic": null,
+   "confidence": 0.7,
+   "reason": "24시간 요단백 4,433 mg/day로 대량 단백뇨가 확인됨"
+  }
+ ]
+}

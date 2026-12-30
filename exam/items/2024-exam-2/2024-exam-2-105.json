@@ -1,0 +1,43 @@
+{
+ "src_page": 216,
+ "qnum": "2교시 105",
+ "stem": "생후 7일된 환아, 황달을 주소로 내원하였다. 환아는 잘 먹고 특별한 문제는 없어보였으며, vital sign은 정상이었다. 혈액검사 결과 total bilirubin은 15.0, indirect bilirubin 14.2였다. 이 환아의 황달 원인일 가능성이 높은 것은 무엇인가?",
+ "options": [
+  "생리적 황달",
+  "모유 황달",
+  "undiagnosed septic condition",
+  "major antigen mismatch",
+  "minor antigen mismatch"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "2012 출제된 문제로 논란이 정말 많았던 문제였습니다. 살아있는 족보에서는 direct bil이 14.2였는데 시험에서 실제로 보니까 indirect였습니다.... 간접빌리루빈이 뜨고 생후 2-4일에 시작 7일 내로 최고치를 찍는 전형적인 생리적 황달입니다. 활력징후 정상이므로 경과관찰하면 됩니다. 답은 1번. 오답선지 해설: 2) 모유황달: 생후 1-2주 내내 지속되면 모유황달을 의심할 수 있겠습니다. 3) undiagnosed septic condition: 신생아 패혈증은 현재 환아 활력징후가 정상이라 답이라 보기 힘들겠네요. 4) major antigen mismatch: Rh 부적합으로 24시간 내 심한 황달 및 용혈반응을 보입니다. 7일이니 아니죠. 5) minor antigen mismatch: ABO 부적합도 24-28시간 내 심한 황달 유발 가능합니다. 다만 7일이니 아니죠.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-105",
+ "stem_raw": "생후 7일된 환아, 황달을 주소로 내원하였다. 환아는 잘 먹고 특별한 문제는 없어보였으며, vital sign은 정상이었다. 혈액검사 결과 total bilirubin은 15.0, indirect bilirubin 14.2였다. 이 환아의 황달 원인일 가능성이 높은 것은 무엇인가?",
+ "stem_clean": "생후 7일된 환아, 황달을 주소로 내원하였다. 환아는 잘 먹고 특별한 문제는 없어보였으며, vital sign은 정상이었다. 혈액검사 결과 total bilirubin은 15.0, indirect bilirubin 14.2였다. 이 환아의 황달 원인일 가능성이 높은 것은 무엇인가?",
+ "options_raw": [
+  "생리적 황달",
+  "모유 황달",
+  "undiagnosed septic condition",
+  "major antigen mismatch",
+  "minor antigen mismatch"
+ ],
+ "options_clean": [
+  "생리적 황달",
+  "모유 황달",
+  "undiagnosed septic condition",
+  "major antigen mismatch",
+  "minor antigen mismatch"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-76",
+ "division": "정형외과",
+ "topic": "섬유근통 (Fibromyalgia, FM)",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "전신 통증, 수면장애, 피로, 정상 염증수치 및 압통점으로 섬유근통을 묻는 문항",
+ "also": [
+  {
+   "division": "류마티스",
+   "topic": "기타 류마티스 질환",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": "섬유근통은 류마티스 영역의 기타 류마티스 질환으로도 다뤄짐"
+  }
+ ]
+}

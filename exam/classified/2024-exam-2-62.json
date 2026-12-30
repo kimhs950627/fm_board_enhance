@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-62",
+ "division": "심혈관",
+ "topic": "만성 심부전(Chronic HF) 치료",
+ "subtopic": null,
+ "confidence": 0.8,
+ "reason": "EF 25%의 심부전 환자에서 장기생존율을 높이는 약(carvedilol)을 묻는 문항",
+ "also": [
+  {
+   "division": "심혈관",
+   "topic": "확장성 심근병증 (DCMP)",
+   "subtopic": null,
+   "confidence": 0.7,
+   "reason": "LVEDP 상승, EF 25%의 확장성 심근병증 소견을 보이는 심부전 문항"
+  }
+ ]
+}

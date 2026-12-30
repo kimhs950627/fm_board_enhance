@@ -1,0 +1,38 @@
+{
+ "src_page": 164,
+ "qnum": "2교시 53",
+ "stem": "67세 여자가 담낭절제술 전 심혈관질환 위험도 평가를 위해 내원함. 고혈압, 고지혈증으로 디아클로짇/BB/ARB, atorvastatin 복용 중임. [그림1] [그림2] 환자의 심혈관질환 위험도는?",
+ "options": [
+  "indefinite",
+  "minimal"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "심혈관·가정의학 교재에 수술 전 관상동맥 칼슘(CAC) 점수 기반 위험도 분류를 직접 정리한 절이 없어 교재 요약을 제시할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [
+  "그림1: calcium score 1333 표(LM=0, LAD=700대, LCX=300대, RCA=100대 정도)",
+  "그림2: 연령 대비 현재 상태 그래프(동 연령대 대비 90퍼센타일 이상)"
+ ],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-53",
+ "stem_raw": "67세 여자가 담낭절제술 전 심혈관질환 위험도 평가를 위해 내원함. 고혈압, 고지혈증으로 디아클로짇/BB/ARB, atorvastatin 복용 중임. [그림1] [그림2] 환자의 심혈관질환 위험도는?",
+ "stem_clean": "67세 여자가 담낭절제술 전 심혈관질환 위험도 평가를 위해 내원함. 고혈압, 고지혈증으로 디아클로짇/BB/ARB, atorvastatin 복용 중임. [그림1] [그림2] 환자의 심혈관질환 위험도는?",
+ "options_raw": [
+  "indefinite",
+  "minimal"
+ ],
+ "options_clean": [
+  "indefinite",
+  "minimal"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1",
+ "image_note": "원문 그림 메모: 그림1: calcium score 1333 표(LM=0, LAD=700대, LCX=300대, RCA=100대 정도) / 그림2: 연령 대비 현재 상태 그래프(동 연령대 대비 90퍼센타일 이상)"
+}

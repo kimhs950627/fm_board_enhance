@@ -1,0 +1,43 @@
+{
+ "src_page": 190,
+ "qnum": "2교시 79",
+ "stem": "65세 여성 1년전부터 양 손 및 손목 통증으로 내원. 일어난 후 2시간 동안 통증 지속되었으며 RF 음 ACCP 약간양성, 점수가 4점인가 6개월되고 작은관절있고 CRP high / HBs Ag+ IgM HBC+ / ALT 10 AST 15",
+ "options": [
+  "MTX",
+  "Sulfasalazin",
+  "Celecoxib",
+  "leflunomide",
+  "Hydroxychloroquine"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "양손 손목통증 및 조조강직+ RF는 음성이지만 Anti CCP 양성인 점을 미루어보면 RA로 의심해볼 수 있습니다. RA의 치료는 DMARDs이나 이 환자의 경우 HBs Ag+ IgM HBC+ 급성 혹은 최근 HBV감염을 시사합니다. MTX의 중요도가 높아졌다고 하나 급성간염에서의 사용은 금기이기 때문에 MTX, SSZ는 사용할 수 없고 HCQ가 가장 낫겠습니다. 오답선지: 1. MTX 급성간염 금기, 2. Sulfasalazin 급성간염 금기, 3. Celecoxib 근본치료 아님, 4. leflunomide 급성간염 금기, 5. Hydroxychloroquine 상대적으로 고를 수 있는 제제",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-79",
+ "stem_raw": "65세 여성 1년전부터 양 손 및 손목 통증으로 내원. 일어난 후 2시간 동안 통증 지속되었으며 RF 음 ACCP 약간양성, 점수가 4점인가 6개월되고 작은관절있고 CRP high / HBs Ag+ IgM HBC+ / ALT 10 AST 15",
+ "stem_clean": "65세 여성 1년전부터 양 손 및 손목 통증으로 내원. 일어난 후 2시간 동안 통증 지속되었으며 RF 음 ACCP 약간양성, 점수가 4점인가 6개월되고 작은관절있고 CRP high / HBs Ag+ IgM HBC+ / ALT 10 AST 15",
+ "options_raw": [
+  "MTX",
+  "Sulfasalazin",
+  "Celecoxib",
+  "leflunomide",
+  "Hydroxychloroquine"
+ ],
+ "options_clean": [
+  "MTX",
+  "Sulfasalazin",
+  "Celecoxib",
+  "leflunomide",
+  "Hydroxychloroquine"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "5"
+}

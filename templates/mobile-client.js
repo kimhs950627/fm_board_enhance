@@ -186,6 +186,17 @@
     return (ai + 1) + (opt ? " · " + opt : "");
   }
 
+  function inferredLabel(it) {
+    const ans = String(it.answerInferred || it.answer_inferred || "").trim();
+    if (!ans) return "";
+    const ai = /^[1-9]$/.test(ans) ? Number(ans) - 1 : -1;
+    if (ai >= 0 && ai < (it.options || []).length) {
+      const opt = (it.options || [])[ai] || "";
+      return (ai + 1) + (opt ? " · " + opt : "");
+    }
+    return ans;
+  }
+
   function itemHtml(it) {
     const badge = esc(it.div) + (it.sub ? " · " + esc(it.sub) : (it.topic && it.topic !== "기타" ? " · " + esc(it.topic) : ""));
     const imgs = (it.images || []).map(src =>
@@ -211,6 +222,7 @@
       '</div>' +
       '<details class="reveal"><summary>정답' + (expl ? " · 해설" : "") + '</summary>' +
       '<div class="ansbox"><p class="ans">정답 <b>' + (hasAns || Number.isInteger(it.answerIndex) ? esc(answerLabel(it)) : "원문에 없음") + '</b></p>' +
+      (inferredLabel(it) ? '<p class="ans inferred"><span>추론 정답</span> <b>' + esc(inferredLabel(it)) + '</b></p>' : '') +
       (expl
         ? '<div class="expl"><div class="explhead">해설 <span class="exsrc">' + esc(it.exsrc || "원문") + '</span></div><div class="explbody">' + mdHtml(expl) + '</div></div>'
         : '<p class="noexpl">해설 없음</p>') +

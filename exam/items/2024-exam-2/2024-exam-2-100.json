@@ -1,0 +1,43 @@
+{
+ "src_page": 211,
+ "qnum": "2교시 100",
+ "stem": "30주 임산부가 흉골 뒤부터 목까지 올라오는 타는 듯한 느낌과 함께 소화장애가 동반되었다. 이 환자에게 사용할 수 있는 약물은?",
+ "options": [
+  "우유",
+  "페퍼민트차",
+  "lansoprazole",
+  "macperan",
+  "misoprostol"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "임산부 GERD증례입니다. GERD의 진단이자 치료는 PPI이며 PPI는 임산부에게 사용가능합니다. 따라서 답은 3번\n오답선지 해설: 1. 우유 : 일시적으로 효과있으나 결국 우유먹고난이후 위산분비가 촉진되므로 의미없음\n2. 페퍼민트차 : ?.... 진정..? 답은 아닌듯하네요\n3. lansoprazole : 임신에서 상대적으로 안전 (FDA Cat.B)\n4. macperan 1차 선택제는 아닙니다. gerd에 대한 PPI효과를 생각하면 PPI가 답으로생각되어집니다.\n5. misoprostol : 기형유발......",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-100",
+ "stem_raw": "30주 임산부가 흉골 뒤부터 목까지 올라오는 타는 듯한 느낌과 함께 소화장애가 동반되었다. 이 환자에게 사용할 수 있는 약물은?",
+ "stem_clean": "30주 임산부가 흉골 뒤부터 목까지 올라오는 타는 듯한 느낌과 함께 소화장애가 동반되었다. 이 환자에게 사용할 수 있는 약물은?",
+ "options_raw": [
+  "우유",
+  "페퍼민트차",
+  "lansoprazole",
+  "macperan",
+  "misoprostol"
+ ],
+ "options_clean": [
+  "우유",
+  "페퍼민트차",
+  "lansoprazole",
+  "macperan",
+  "misoprostol"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3"
+}

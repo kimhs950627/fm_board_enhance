@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-91",
+ "division": "산과",
+ "topic": "산전관리",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "임신 9주 첫 산전 방문에서 시행할 검사에 대한 문항",
+ "also": [
+  {
+   "division": "부인과",
+   "topic": "자궁경부암",
+   "subtopic": null,
+   "confidence": 0.55,
+   "reason": "정답이 자궁경부 세포검사(Pap smear)로 자궁경부암 선별검사와 관련됨"
+  }
+ ]
+}

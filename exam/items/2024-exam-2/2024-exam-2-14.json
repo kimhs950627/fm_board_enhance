@@ -1,0 +1,44 @@
+{
+ "src_page": 125,
+ "qnum": "2교시 14",
+ "stem": "55세 남자가 당뇨병 진단 후 경구약을 시작하기 위해 내원하였다. 과거에 B형 간염 또는 간질환 병력이 있으며, 혈액검사결과는 다음과 같다\nAST 160 ALT 180 eGFR 30\n치료약제를 고르시오",
+ "options": [
+  "repaglinide",
+  "pioglitazone",
+  "Metformin",
+  "Vidagliptin x",
+  "Dapagliflozin X"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n우선 1교시 29랑 비슷한문제 아닌가 싶은데 새로 만들어보았습니다.\n간기능수치가 UNL 3배이상이므로 Metformin도 쓰면안될거같고 TZD금기입니다 TZD답아님\nDPP4i도 간기능 이상이고 미국에서 우선순위 떨어지는중입니다\nSGLT2i는 추가하면 좋은약입니다. (혈당조절은 효과없으나 CV Risk 감소)\n따라서 간기능저하&신기능저하 환자에게서 그나마 괜찮은 Repaglinide를 고르는게 문제의 의도라고 생각되어집니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정",
+  "제작문제"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-14",
+ "stem_raw": "55세 남자가 당뇨병 진단 후 경구약을 시작하기 위해 내원하였다. 과거에 B형 간염 또는 간질환 병력이 있으며, 혈액검사결과는 다음과 같다\nAST 160 ALT 180 eGFR 30\n치료약제를 고르시오",
+ "stem_clean": "55세 남자가 당뇨병 진단 후 경구약을 시작하기 위해 내원하였다. 과거에 B형 간염 또는 간질환 병력이 있으며, 혈액검사결과는 다음과 같다\nAST 160 ALT 180 eGFR 30\n치료약제를 고르시오",
+ "options_raw": [
+  "repaglinide",
+  "pioglitazone",
+  "Metformin",
+  "Vidagliptin x",
+  "Dapagliflozin X"
+ ],
+ "options_clean": [
+  "repaglinide",
+  "pioglitazone",
+  "Metformin",
+  "Vidagliptin x",
+  "Dapagliflozin X"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1"
+}

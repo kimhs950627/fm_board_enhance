@@ -1,0 +1,41 @@
+{
+ "src_page": 158,
+ "qnum": "2교시 47",
+ "stem": "50대 여성. 3개월 전부터 우울하다며 왔다. 멍하고 기운도 없고 식욕이 없다고 한다. 3개월 전부터 체중이 3kg 줄었다고 한다. 이전에 우울증으로 약물치료하던 중 식욕 떨어지고 체중 감소하여 중단한 적이 있다. 치료는?",
+ "options": [
+  "fluoxetine",
+  "duloxetine",
+  "mirtazapine",
+  "valproic acid",
+  "escitalopram"
+ ],
+ "answer": "3",
+ "answer_source": "가답안",
+ "explanation": "3개월전부터 우울증증상이 있고 이전에도 치료hx도 있습니다. MDD로 봐도 되겠는데, 체중감소 부작용경험이 있어서 피해야겠습니다. 체중증가 가능성이 있는 약물은 선택 SSRI SNRI NaSSA중 체중증가 가능성이 있는 NaSSA인 mirtazapine이 좋겠습니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-47",
+ "stem_raw": "50대 여성. 3개월 전부터 우울하다며 왔다. 멍하고 기운도 없고 식욕이 없다고 한다. 3개월 전부터 체중이 3kg 줄었다고 한다. 이전에 우울증으로 약물치료하던 중 식욕 떨어지고 체중 감소하여 중단한 적이 있다. 치료는?",
+ "stem_clean": "50대 여성. 3개월 전부터 우울하다며 왔다. 멍하고 기운도 없고 식욕이 없다고 한다. 3개월 전부터 체중이 3kg 줄었다고 한다. 이전에 우울증으로 약물치료하던 중 식욕 떨어지고 체중 감소하여 중단한 적이 있다. 치료는?",
+ "options_raw": [
+  "fluoxetine",
+  "duloxetine",
+  "mirtazapine",
+  "valproic acid",
+  "escitalopram"
+ ],
+ "options_clean": [
+  "fluoxetine",
+  "duloxetine",
+  "mirtazapine",
+  "valproic acid",
+  "escitalopram"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3"
+}

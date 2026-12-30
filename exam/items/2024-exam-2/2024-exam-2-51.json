@@ -1,0 +1,41 @@
+{
+ "src_page": 162,
+ "qnum": "2교시 51",
+ "stem": "45세 여자가 6개월 전부터 시작된 발작적인 두통, 발한, 가슴 두근거림으로 왔다. 현재 진료실 혈압은 정상이나 집에서 혈압을 재면 혈압편차가 심하다고 한다. 검사는?",
+ "options": [
+  "TSH",
+  "Renal Doppler Test",
+  "24hr urine cortisol",
+  "24hr urine metanephrine",
+  "1mg dexamethasone suppression test"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "두통 발한 두근거림, 혈압변동심함... 갈색세포종 의심해야겠죠? 1차검사는 24시간 소변 메타네프린을 시행후 추가적으로CT를 시행합니다. 치료는 수술적제거...\n오답선지 해설: 1. TSH : 갑상선항진증 보고 고르라는건데 갑상선 항진증은 혈압변동이 없습니다. 2. Renal Doppler Test : 신장고혈압있을때... 3. 24hr urine cortisol : 쿠싱감별이죠? 쿠싱은 지속적인 고혈압으로 줍니다. 5. 1mg dexamethasone suppression test : 마찬가지로 쿠싱선별검사",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-51",
+ "stem_raw": "45세 여자가 6개월 전부터 시작된 발작적인 두통, 발한, 가슴 두근거림으로 왔다. 현재 진료실 혈압은 정상이나 집에서 혈압을 재면 혈압편차가 심하다고 한다. 검사는?",
+ "stem_clean": "45세 여자가 6개월 전부터 시작된 발작적인 두통, 발한, 가슴 두근거림으로 왔다. 현재 진료실 혈압은 정상이나 집에서 혈압을 재면 혈압편차가 심하다고 한다. 검사는?",
+ "options_raw": [
+  "TSH",
+  "Renal Doppler Test",
+  "24hr urine cortisol",
+  "24hr urine metanephrine",
+  "1mg dexamethasone suppression test"
+ ],
+ "options_clean": [
+  "TSH",
+  "Renal Doppler Test",
+  "24hr urine cortisol",
+  "24hr urine metanephrine",
+  "1mg dexamethasone suppression test"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "4"
+}

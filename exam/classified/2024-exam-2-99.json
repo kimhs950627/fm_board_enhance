@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-99",
+ "division": "산과",
+ "topic": "산전관리",
+ "subtopic": null,
+ "confidence": 0.7,
+ "reason": "임신 계획 중 ARB(telmisartan)를 labetalol로 교체하는 preconception 약물 조정 문항",
+ "also": [
+  {
+   "division": "심혈관",
+   "topic": "고혈압",
+   "subtopic": null,
+   "confidence": 0.65,
+   "reason": "임신 전 고혈압 약제 선택 및 변경과 관련"
+  }
+ ]
+}

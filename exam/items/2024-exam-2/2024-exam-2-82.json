@@ -1,0 +1,46 @@
+{
+ "src_page": 193,
+ "qnum": "2교시 82",
+ "stem": "섬진강에서 민물회를 먹은 48세 남자가 복통 오심 구토를 주소로 내원하였다. 간초음파사진은 다음과 같다. 치료제는?",
+ "options": [
+  "Ceftriaxone",
+  "Praziquantel",
+  "Albendazol",
+  "Ciprofloxacin",
+  "Piperacillin-tazo"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "간 흡충증입니다. 초음파 출처는 Endo Tdoay입니다. US에서 Clonorchis sinensis 소견이 확인됩니다. 감염경로를 통해 십이지장에서 유충이 나와 담관내 기생을 해서 초음파처럼 보입니다. 1차치료는 프라지콴텔 (Tid x2days)\n오답선지 해설: 1. Ceftriaxone : 기생충에 효과없음\n3. Albendazol : 간흡충에 효과없음, 산모충증,회충.조충에 사용\n4. Ciprofloxacin : 기생충에 효과없음\n5. Piperacillin-tazo: 간흡충증 치료제로 부적절함",
+ "explanation_source": "KMC",
+ "images_hint": [
+  "간초음파 사진(A,B)"
+ ],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-82",
+ "stem_raw": "섬진강에서 민물회를 먹은 48세 남자가 복통 오심 구토를 주소로 내원하였다. 간초음파사진은 다음과 같다. 치료제는?",
+ "stem_clean": "섬진강에서 민물회를 먹은 48세 남자가 복통 오심 구토를 주소로 내원하였다. 간초음파사진은 다음과 같다. 치료제는?",
+ "options_raw": [
+  "Ceftriaxone",
+  "Praziquantel",
+  "Albendazol",
+  "Ciprofloxacin",
+  "Piperacillin-tazo"
+ ],
+ "options_clean": [
+  "Ceftriaxone",
+  "Praziquantel",
+  "Albendazol",
+  "Ciprofloxacin",
+  "Piperacillin-tazo"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1",
+ "image_note": "원문 그림 메모: 간초음파 사진(A,B)"
+}

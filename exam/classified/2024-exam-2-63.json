@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-63",
+ "division": "심혈관",
+ "topic": "심방세동 (Atrial fibrillation, AF, A.fib)",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "발작성 두근거림의 심전도 전후 비교에서 심방세동이 확인되고 항응고제(아픽사반) 선택을 묻는 문항",
+ "also": [
+  {
+   "division": "심혈관",
+   "topic": "빈맥성 부정맥",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": "맥박 132회/분의 빈맥성 부정맥으로서 심방세동 문항"
+  }
+ ]
+}

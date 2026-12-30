@@ -1,0 +1,41 @@
+{
+ "src_page": 139,
+ "qnum": "2교시 28",
+ "stem": "73세 남성 3년 전 왼쪽부터 몸이 잘 안 듣기 시작하더니 지금은 전신이 다 움직이기 힘들다. 동작 느려지고 종종걸음, 표정은 무표정. 가만히 있어도 떨리는 증상. 치료약은? 파킨슨.",
+ "options": [
+  "Donepezil",
+  "Levodopa",
+  "Benztropine",
+  "Atenolol",
+  "Risperidone"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "안정시 떨림을 주네요, 점진적인 운동저하, 무표정 등에서 파킨슨병을 생각해봐야겠습니다. (Bardykinesia, Rigidity, resting Tremor, 보행불안) 원인으로는 도파민 분비감소 및 경로이상으로 알려져있으며 1차적으로는 도파민전구체인 Levodopa를 씁니다만 파킨슨초기에 Levodopa 사용을 늦추기위헤 Dopamine agonist인 Pramipixole을 사용하기도 합니다. 항콜린제(Benztropine)은 Tremor에 쓰기도하는데 근본치료는 우선 2번",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-28",
+ "stem_raw": "73세 남성 3년 전 왼쪽부터 몸이 잘 안 듣기 시작하더니 지금은 전신이 다 움직이기 힘들다. 동작 느려지고 종종걸음, 표정은 무표정. 가만히 있어도 떨리는 증상. 치료약은? 파킨슨.",
+ "stem_clean": "73세 남성 3년 전 왼쪽부터 몸이 잘 안 듣기 시작하더니 지금은 전신이 다 움직이기 힘들다. 동작 느려지고 종종걸음, 표정은 무표정. 가만히 있어도 떨리는 증상. 치료약은? 파킨슨.",
+ "options_raw": [
+  "Donepezil",
+  "Levodopa",
+  "Benztropine",
+  "Atenolol",
+  "Risperidone"
+ ],
+ "options_clean": [
+  "Donepezil",
+  "Levodopa",
+  "Benztropine",
+  "Atenolol",
+  "Risperidone"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "2"
+}

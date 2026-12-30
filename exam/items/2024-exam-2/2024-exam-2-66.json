@@ -1,0 +1,43 @@
+{
+ "src_page": 177,
+ "qnum": "2교시 66",
+ "stem": "원본족보 : ?인가 빗질못하겟다고 하는 아주머니\n유사족보문항\n53세 여자가 3개월 전부터 지속된 양쪽 어깨와 엉덩이 통증으로 왔다. 야간에 미열이 있고, 최근 체중이 3 kg 감소했다. 계단 오르기가 점점 힘들어졌고, tramadol 복용 중에도 통증이 지속된다. 어깨와 엉덩 관절 X-선 검사에서 이상 소견은 없다. 다음은 혈액검사 결과이다. 치료제는?\nWBC 7,910/mm3(neutrophil 56.2%), ESR 111mm/h (참고치 0-20)\nRheumatoid factor (-), Anti-CCP Ab (-), HLA-B27 (-)",
+ "options": [
+  "ibuprofen",
+  "sulfasalazine",
+  "methotrexate",
+  "prednisolone",
+  "colchicine"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "4\n아마 류마섹션에 빗질힘들다=어깨아프다로 생각합니다\n비슷한 PMR 다발근육통 증후군 족보를 들고왔습니다.\nWBC, ESR 상승 염증반응\nRF- Anti CCP -: RA가능성낮고 HLA-B27 음성으로 AS가능성도 적습니다\n따라서 근력자체는 정상이나 근육통과 뻣뻣함을 호소하는 (그래서 24국시에서는 빗질이 힘든)다발근육통증후군을 의심해볼수있겠습니다. (다발근육통증증후군의경우 GCA거대세포동맥염을 동반하는경우가 흔하며, 치료는 Steroid 입니다. steroid치료후 1-2일내에 급격히 호전됩니다. GCA동반시 고용량 스테로이드가 답이되겠습니다.\n가답안 by KMC\n1) ibuprofen: NSAIDs는 증상완화만\n2) sulfasaslazine : RA치료제죠 PMR에 효과없음\n3) methotrexate : RA치료제죠 PMR 1차치료제가이님\n4) prednisolone : PMR 1차치료제\n5) colchicine : 통풍치료제",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-66",
+ "stem_raw": "원본족보 : ?인가 빗질못하겟다고 하는 아주머니\n유사족보문항\n53세 여자가 3개월 전부터 지속된 양쪽 어깨와 엉덩이 통증으로 왔다. 야간에 미열이 있고, 최근 체중이 3 kg 감소했다. 계단 오르기가 점점 힘들어졌고, tramadol 복용 중에도 통증이 지속된다. 어깨와 엉덩 관절 X-선 검사에서 이상 소견은 없다. 다음은 혈액검사 결과이다. 치료제는?\nWBC 7,910/mm3(neutrophil 56.2%), ESR 111mm/h (참고치 0-20)\nRheumatoid factor (-), Anti-CCP Ab (-), HLA-B27 (-)",
+ "stem_clean": "원본족보 : ?인가 빗질못하겟다고 하는 아주머니\n유사족보문항\n53세 여자가 3개월 전부터 지속된 양쪽 어깨와 엉덩이 통증으로 왔다. 야간에 미열이 있고, 최근 체중이 3 kg 감소했다. 계단 오르기가 점점 힘들어졌고, tramadol 복용 중에도 통증이 지속된다. 어깨와 엉덩 관절 X-선 검사에서 이상 소견은 없다. 다음은 혈액검사 결과이다. 치료제는?\nWBC 7,910/mm3(neutrophil 56.2%), ESR 111mm/h (참고치 0-20)\nRheumatoid factor (-), Anti-CCP Ab (-), HLA-B27 (-)",
+ "options_raw": [
+  "ibuprofen",
+  "sulfasalazine",
+  "methotrexate",
+  "prednisolone",
+  "colchicine"
+ ],
+ "options_clean": [
+  "ibuprofen",
+  "sulfasalazine",
+  "methotrexate",
+  "prednisolone",
+  "colchicine"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "4"
+}

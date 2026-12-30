@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-58",
+ "division": "심혈관",
+ "topic": "빈맥성 부정맥",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "맥박 150회/분의 빈맥과 혈압 70/40의 혈역학적 불안정에서 DC cardioversion이 정답인 빈맥성 부정맥 문항",
+ "also": [
+  {
+   "division": "응급의학",
+   "topic": "소생응급의학",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": "혈역학적으로 불안정한 빈맥의 응급 전기적 심율동전환이라는 응급 처치 측면"
+  }
+ ]
+}

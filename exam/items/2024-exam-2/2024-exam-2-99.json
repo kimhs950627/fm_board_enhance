@@ -1,0 +1,44 @@
+{
+ "src_page": 210,
+ "qnum": "2교시 99",
+ "stem": "32세 여성 Termisartan 복용중으로 혈압조절은 잘되고 있다. 현재 임신계획중일 때 약제 변경을 해야 하는가?",
+ "options": [
+  "Termisartan 유지",
+  "Labetall로 교체",
+  "Diltiazem으로 교체",
+  "Ramipril로 교체",
+  "Termisartan 증량"
+ ],
+ "answer": "2",
+ "answer_source": "가답안",
+ "explanation": "2 임신중 ARB 금기입니다. Labetarol이 좋겠습니다. 따라서 BB(Labetarol)나 CCB(nifedipin)로 교체해야 합니다. 오답선지 해설: 1. Termisartan 유지: 금기. 3. Diltiazem으로 교체: CCB는 nifedipine을 우선적으로 쓰며 Diltiazem은 안정성 확립 안되어 있음. 4. Ramipril로 교체: ACEi 또한 태아신기능영향 고려하여 금기. 5. Termisartan 증량: ARB 금기.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정",
+  "제작문제"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-99",
+ "stem_raw": "32세 여성 Termisartan 복용중으로 혈압조절은 잘되고 있다. 현재 임신계획중일 때 약제 변경을 해야 하는가?",
+ "stem_clean": "32세 여성 Termisartan 복용중으로 혈압조절은 잘되고 있다. 현재 임신계획중일 때 약제 변경을 해야 하는가?",
+ "options_raw": [
+  "Termisartan 유지",
+  "Labetall로 교체",
+  "Diltiazem으로 교체",
+  "Ramipril로 교체",
+  "Termisartan 증량"
+ ],
+ "options_clean": [
+  "Termisartan 유지",
+  "Labetall로 교체",
+  "Diltiazem으로 교체",
+  "Ramipril로 교체",
+  "Termisartan 증량"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "2"
+}

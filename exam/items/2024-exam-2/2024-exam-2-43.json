@@ -1,0 +1,41 @@
+{
+ "src_page": 154,
+ "qnum": "2교시 43",
+ "stem": "74세 여성이 한 달 전부터 기운이 없고 근육통이 있어 내원하였다. 발열이나 오한은 없었다. 원래 amlodipine 5mg를 복용중이고, 콜레스테롤이 높아 3개월 전부터 atorvastatin 10mg, ezetimibe 10mg를 복용하였다. 체중 변화는 없었다. 혈압 134/78 맥박 84회/분 호흡수 18회/분 체온 36.5도 이다. 다음은 혈액검사 결과이다. 조치는?\nBUN/Cr 20.1/0.85\nFBS 87 Ca/P 9.3/3.3\nAST/ALT/ALP 63/74/16\nT.chol/TG/HDL/LDL 129/96/44/77\nCK 887 참고치 주어짐 ↑\nTSH 2.06 참고치 주어짐\nVit D 24 참고치 주어짐",
+ "options": [
+  "Tramadol 경구 투여",
+  "Vit D 경구 투여",
+  "Coenzyme Q 10 경구 투여",
+  "Amlodipine 중단",
+  "Atorvastatin 중단"
+ ],
+ "answer": "5",
+ "answer_source": "가답안",
+ "explanation": "스타틴 복용후 CK가 오르는 스타틴유발 근육병증입니다. 고령+여러약물복용(CYP3)대사가 유발하는 것으로 알려져있습니다. 근육통or근육약화를 호소하며 내원하며 CK상승을 특징적으로 합니다 (물론 TFT등으로 갑상선질환이나 Vit D 결핍(결핍시 근육통이나 CK상승될수있음)이 배제되어야합니다.) 치료는 당연히 스타틴 즉시 중단 후 // 증상개선이 되면 저용량스타틴 or 약제변경 입니다.",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-43",
+ "stem_raw": "74세 여성이 한 달 전부터 기운이 없고 근육통이 있어 내원하였다. 발열이나 오한은 없었다. 원래 amlodipine 5mg를 복용중이고, 콜레스테롤이 높아 3개월 전부터 atorvastatin 10mg, ezetimibe 10mg를 복용하였다. 체중 변화는 없었다. 혈압 134/78 맥박 84회/분 호흡수 18회/분 체온 36.5도 이다. 다음은 혈액검사 결과이다. 조치는?\nBUN/Cr 20.1/0.85\nFBS 87 Ca/P 9.3/3.3\nAST/ALT/ALP 63/74/16\nT.chol/TG/HDL/LDL 129/96/44/77\nCK 887 참고치 주어짐 ↑\nTSH 2.06 참고치 주어짐\nVit D 24 참고치 주어짐",
+ "stem_clean": "74세 여성이 한 달 전부터 기운이 없고 근육통이 있어 내원하였다. 발열이나 오한은 없었다. 원래 amlodipine 5mg를 복용중이고, 콜레스테롤이 높아 3개월 전부터 atorvastatin 10mg, ezetimibe 10mg를 복용하였다. 체중 변화는 없었다. 혈압 134/78 맥박 84회/분 호흡수 18회/분 체온 36.5도 이다. 다음은 혈액검사 결과이다. 조치는?\nBUN/Cr 20.1/0.85\nFBS 87 Ca/P 9.3/3.3\nAST/ALT/ALP 63/74/16\nT.chol/TG/HDL/LDL 129/96/44/77\nCK 887 참고치 주어짐 ↑\nTSH 2.06 참고치 주어짐\nVit D 24 참고치 주어짐",
+ "options_raw": [
+  "Tramadol 경구 투여",
+  "Vit D 경구 투여",
+  "Coenzyme Q 10 경구 투여",
+  "Amlodipine 중단",
+  "Atorvastatin 중단"
+ ],
+ "options_clean": [
+  "Tramadol 경구 투여",
+  "Vit D 경구 투여",
+  "Coenzyme Q 10 경구 투여",
+  "Amlodipine 중단",
+  "Atorvastatin 중단"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "5"
+}

@@ -1,0 +1,43 @@
+{
+ "src_page": 124,
+ "qnum": "2교시 13",
+ "stem": "28세 여환. (중간내용은 정확히 기억 안남) 의식소실로 왔는데 특별한 약물복용력이나 과거력이 없었고, 호흡시 달달한 향이 났다. Na/K/CI 정상, glucose 551 urine ketone 4+ 적절한 처치는?",
+ "options": [
+  "Long acting Insulin",
+  "HCO3",
+  "3% Saline",
+  "9% Normal saline",
+  "5% Dextrose half saline"
+ ],
+ "answer": "4",
+ "answer_source": "가답안",
+ "explanation": "호흡시 달달한향 = 케톤호흡입니다.\n551로 고혈당이구요 Keton 4+이니까025\n케톤뇨네요\nDKA를 생각해봐야겠습니다.\nDKA의 치료는 우선 수액치료(탈수보충) 이후 인슐린투여(Short-acting)으로 이루어집니다\n또한 인슐린 투여서 K+가 감소하므로 K도 인슐린투여시 같이 보충해줘야겠습니다.\n4번",
+ "explanation_source": "KMC",
+ "images_hint": [],
+ "flags": [
+  "가배정"
+ ],
+ "year": 2024,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2024-exam-2",
+ "id": "2024-exam-2-13",
+ "stem_raw": "28세 여환. (중간내용은 정확히 기억 안남) 의식소실로 왔는데 특별한 약물복용력이나 과거력이 없었고, 호흡시 달달한 향이 났다. Na/K/CI 정상, glucose 551 urine ketone 4+ 적절한 처치는?",
+ "stem_clean": "28세 여환. (중간내용은 정확히 기억 안남) 의식소실로 왔는데 특별한 약물복용력이나 과거력이 없었고, 호흡시 달달한 향이 났다. Na/K/CI 정상, glucose 551 urine ketone 4+ 적절한 처치는?",
+ "options_raw": [
+  "Long acting Insulin",
+  "HCO3",
+  "3% Saline",
+  "9% Normal saline",
+  "5% Dextrose half saline"
+ ],
+ "options_clean": [
+  "Long acting Insulin",
+  "HCO3",
+  "3% Saline",
+  "9% Normal saline",
+  "5% Dextrose half saline"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "4"
+}

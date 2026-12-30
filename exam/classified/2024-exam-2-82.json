@@ -1,0 +1,17 @@
+{
+ "id": "2024-exam-2-82",
+ "division": "소화기",
+ "topic": "간농양",
+ "subtopic": null,
+ "confidence": 0.6,
+ "reason": "민물회 섭취력과 간초음파 소견, Ceftriaxone 선택지를 고려할 때 간농양 및 관련 감염 치료 문항으로 추정",
+ "also": [
+  {
+   "division": "감염",
+   "topic": "주요 기생충 감염",
+   "subtopic": null,
+   "confidence": 0.5,
+   "reason": "섬진강 민물회 섭취력은 간흡충 등 주요 기생충 감염 노출력으로 볼 수 있음"
+  }
+ ]
+}
