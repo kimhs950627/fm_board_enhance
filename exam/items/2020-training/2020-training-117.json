@@ -42,5 +42,8 @@
   "급성췌장염"
  ],
  "rewrite": "ok",
- "image_note": "그림(원문 참조)"
+ "image_note": "그림(원문 참조)",
+ "images": [
+  "exam/images/2020-training/p0147-fig1.webp"
+ ]
 }

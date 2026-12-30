@@ -24,5 +24,8 @@
  "options_clean": [],
  "rewrite": "raw",
  "answer_restored": "압박 치료",
- "images": []
+ "images": [],
+ "explanation_images": [
+  "exam/images/2020-exam-add/p0005-ref1.webp"
+ ]
 }
