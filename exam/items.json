@@ -4176,7 +4176,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-10",
@@ -4188,11 +4189,12 @@
   "src_page": 26,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 0,
   "flags": [
    "answer_from_discussion",
    "options_unusual"
-  ]
+  ],
+  "explanation_images": 1
  },
  {
   "id": "2021-exam-100",
@@ -4207,7 +4209,8 @@
   "images": 0,
   "flags": [
    "option_missing_text"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-102",
@@ -4220,7 +4223,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-103",
@@ -4233,7 +4237,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-105",
@@ -4250,7 +4255,8 @@
    "incomplete",
    "note",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-106",
@@ -4268,7 +4274,8 @@
    "no_options",
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-107",
@@ -4283,7 +4290,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-108",
@@ -4296,7 +4304,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-109",
@@ -4309,7 +4318,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-112",
@@ -4324,7 +4334,8 @@
   "images": 0,
   "flags": [
    "incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-113",
@@ -4340,7 +4351,8 @@
   "flags": [
    "options_incomplete",
    "불완전"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-114",
@@ -4356,7 +4368,8 @@
   "flags": [
    "no_options",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-12",
@@ -4369,7 +4382,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-122",
@@ -4385,7 +4399,8 @@
   "flags": [
    "no_options",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-123",
@@ -4401,7 +4416,8 @@
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-124",
@@ -4418,7 +4434,8 @@
    "options_incomplete",
    "options_missing",
    "recalled"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-127",
@@ -4433,7 +4450,8 @@
   "images": 0,
   "flags": [
    "uncertain_answer"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-128",
@@ -4448,7 +4466,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-129",
@@ -4465,7 +4484,8 @@
    "incomplete_options",
    "no_answer",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-13",
@@ -4478,7 +4498,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-130",
@@ -4493,7 +4514,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-14",
@@ -4506,7 +4528,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-15",
@@ -4523,7 +4546,8 @@
    "ambiguous_qnum",
    "incomplete_options",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-16",
@@ -4536,7 +4560,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-19",
@@ -4551,7 +4576,8 @@
   "images": 0,
   "flags": [
    "incomplete_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-2",
@@ -4564,7 +4590,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-22",
@@ -4577,7 +4604,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-23",
@@ -4592,7 +4620,8 @@
   "images": 0,
   "flags": [
    "no_answer"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-24",
@@ -4609,7 +4638,8 @@
    "recalled",
    "options_incomplete",
    "answer_missing"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-27",
@@ -4622,7 +4652,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-28",
@@ -4634,11 +4665,12 @@
   "src_page": 41,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 0,
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 1
  },
  {
   "id": "2021-exam-29",
@@ -4651,7 +4683,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-3",
@@ -4666,7 +4699,8 @@
   "images": 0,
   "flags": [
    "qnum_ambiguous"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-30",
@@ -4682,7 +4716,8 @@
   "flags": [
    "answer_uncertain",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-32",
@@ -4697,7 +4732,8 @@
   "images": 0,
   "flags": [
    "answer_uncertain"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-33",
@@ -4712,7 +4748,8 @@
   "images": 0,
   "flags": [
    "uncertain_answer"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-34",
@@ -4727,7 +4764,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-35",
@@ -4740,7 +4778,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-39",
@@ -4753,7 +4792,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-4",
@@ -4768,7 +4808,8 @@
   "images": 0,
   "flags": [
    "options_unusual"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-41",
@@ -4781,7 +4822,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-42",
@@ -4796,7 +4838,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-43",
@@ -4811,7 +4854,8 @@
   "images": 0,
   "flags": [
    "no_answer"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-44",
@@ -4826,7 +4870,8 @@
   "images": 0,
   "flags": [
    "answer_uncertain"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-45",
@@ -4841,7 +4886,8 @@
   "images": 0,
   "flags": [
    "incomplete_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-48",
@@ -4857,7 +4903,8 @@
   "flags": [
    "no_answer",
    "blank_option"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-5",
@@ -4873,7 +4920,8 @@
   "flags": [
    "options_unusual",
    "r_type"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-51",
@@ -4888,7 +4936,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-53",
@@ -4901,7 +4950,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-57",
@@ -4916,7 +4966,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-6",
@@ -4932,7 +4983,8 @@
   "flags": [
    "fragment",
    "options_unusual"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-60",
@@ -4948,7 +5000,8 @@
   "flags": [
    "no_options",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-61",
@@ -4961,7 +5014,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-62",
@@ -4977,7 +5031,8 @@
   "flags": [
    "fragment",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-63",
@@ -4990,7 +5045,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-64",
@@ -5002,10 +5058,11 @@
   "src_page": 32,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-66",
@@ -5020,7 +5077,8 @@
   "images": 0,
   "flags": [
    "보기일부"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-67",
@@ -5033,7 +5091,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-68",
@@ -5046,7 +5105,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-69",
@@ -5061,7 +5121,8 @@
   "images": 1,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-7",
@@ -5074,7 +5135,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-70",
@@ -5090,7 +5152,8 @@
   "flags": [
    "options_incomplete",
    "options_partial"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-71",
@@ -5103,7 +5166,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-73",
@@ -5119,7 +5183,8 @@
   "flags": [
    "incomplete_options",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-74",
@@ -5132,7 +5197,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-75",
@@ -5145,7 +5211,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-76",
@@ -5158,7 +5225,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-77",
@@ -5171,7 +5239,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-8",
@@ -5186,7 +5255,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-80",
@@ -5201,7 +5271,8 @@
   "images": 1,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-81",
@@ -5217,7 +5288,8 @@
   "flags": [
    "no_options",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-82",
@@ -5232,7 +5304,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-85",
@@ -5247,7 +5320,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-88",
@@ -5262,7 +5336,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-9",
@@ -5274,8 +5349,9 @@
   "src_page": 19,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
-  "flags": []
+  "images": 0,
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-90",
@@ -5288,7 +5364,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-93",
@@ -5301,7 +5378,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-94",
@@ -5314,7 +5392,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-95",
@@ -5329,7 +5408,8 @@
   "images": 0,
   "flags": [
    "option_order_uncertain"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-96",
@@ -5346,7 +5426,8 @@
    "incomplete_options",
    "options_incomplete",
    "uncertain_answer"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-97",
@@ -5359,7 +5440,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-99",
@@ -5375,7 +5457,8 @@
   "flags": [
    "incomplete_options",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h0057a47f",
@@ -5390,7 +5473,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h00a703b7",
@@ -5407,7 +5491,8 @@
    "no_options",
    "no_qnum",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h02d3fac5",
@@ -5422,7 +5507,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h055c724d",
@@ -5437,7 +5523,8 @@
   "images": 0,
   "flags": [
    "no_qnum"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h081f4692",
@@ -5452,7 +5539,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h0c321705",
@@ -5467,7 +5555,8 @@
   "images": 0,
   "flags": [
    "ambiguous"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h0f8bc847",
@@ -5484,7 +5573,8 @@
    "no_options",
    "no_question",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h0fe7148d",
@@ -5500,7 +5590,8 @@
   "flags": [
    "option_bank",
    "options_unusual"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h12aff4e7",
@@ -5517,7 +5608,8 @@
    "incomplete_options",
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h22c869f2",
@@ -5532,7 +5624,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h27d9a6e8",
@@ -5547,7 +5640,8 @@
   "images": 0,
   "flags": [
    "no_qnum"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h2bbe0201",
@@ -5562,7 +5656,8 @@
   "images": 0,
   "flags": [
    "추정"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h2d33304e",
@@ -5577,7 +5672,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h3f8695f2",
@@ -5593,7 +5689,8 @@
   "flags": [
    "incomplete",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h3f97e9be",
@@ -5606,7 +5703,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h48503c98",
@@ -5621,7 +5719,8 @@
   "images": 0,
   "flags": [
    "no_answer"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h4cf52868",
@@ -5638,7 +5737,8 @@
    "options_incomplete",
    "split",
    "추정"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h55922e16",
@@ -5650,13 +5750,14 @@
   "src_page": 18,
   "has_answer": true,
   "has_explanation": true,
-  "images": 2,
+  "images": 0,
   "flags": [
    "incomplete_options",
    "options_incomplete",
    "recollection",
    "split"
-  ]
+  ],
+  "explanation_images": 2
  },
  {
   "id": "2021-exam-h598c716c",
@@ -5671,7 +5772,8 @@
   "images": 0,
   "flags": [
    "incomplete_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h5f4bc39e",
@@ -5686,7 +5788,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h61267dde",
@@ -5702,7 +5805,8 @@
   "flags": [
    "incomplete_options",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h661ddeb2",
@@ -5718,7 +5822,8 @@
   "flags": [
    "options_incomplete",
    "불완전"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h6b0b54e0",
@@ -5734,7 +5839,8 @@
   "flags": [
    "no_qnum",
    "no_answer"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h79f75e9a",
@@ -5749,7 +5855,8 @@
   "images": 0,
   "flags": [
    "no_answer"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h7ad5dcc9",
@@ -5765,7 +5872,8 @@
   "flags": [
    "options_incomplete",
    "복수문항"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h7c5b3052",
@@ -5777,11 +5885,12 @@
   "src_page": 41,
   "has_answer": true,
   "has_explanation": true,
-  "images": 2,
+  "images": 1,
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h7cc03481",
@@ -5794,7 +5903,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h883bb222",
@@ -5809,7 +5919,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h88fa44c5",
@@ -5824,7 +5935,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h893cc57e",
@@ -5839,7 +5951,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h8c31e50e",
@@ -5855,7 +5968,8 @@
   "flags": [
    "options_incomplete",
    "보기일부"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h9331ab83",
@@ -5871,7 +5985,8 @@
   "flags": [
    "incomplete_options",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h9781defc",
@@ -5884,7 +5999,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h97bc7652",
@@ -5901,7 +6017,8 @@
    "no_qnum",
    "options_incomplete",
    "answer_missing"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h9800da2f",
@@ -5916,7 +6033,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h99dab027",
@@ -5931,7 +6049,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h9a0d1f38",
@@ -5946,7 +6065,8 @@
   "images": 0,
   "flags": [
    "no_qnum"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h9cc63557",
@@ -5961,7 +6081,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-h9f08c6e1",
@@ -5977,7 +6098,8 @@
   "flags": [
    "incomplete_options",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-ha0e1c1f3",
@@ -5992,7 +6114,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-ha2a95919",
@@ -6005,7 +6128,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-ha52a92c1",
@@ -6020,7 +6144,8 @@
   "images": 0,
   "flags": [
    "no_answer"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-ha57b05ef",
@@ -6035,7 +6160,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hacb8440c",
@@ -6051,7 +6177,8 @@
   "flags": [
    "incomplete",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hb0b839da",
@@ -6066,7 +6193,8 @@
   "images": 0,
   "flags": [
    "no_qnum"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hb116821a",
@@ -6081,7 +6209,8 @@
   "images": 0,
   "flags": [
    "uncertain"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hbf7dfd7f",
@@ -6094,7 +6223,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hbfcf1d84",
@@ -6109,7 +6239,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hc084d8f4",
@@ -6122,7 +6253,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hc1cbad3c",
@@ -6135,7 +6267,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hc4dfacbd",
@@ -6150,7 +6283,8 @@
   "images": 0,
   "flags": [
    "uncertain_answer"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hc760349f",
@@ -6166,7 +6300,8 @@
   "flags": [
    "options_incomplete",
    "추정"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hcbd444f2",
@@ -6179,7 +6314,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hcbe12032",
@@ -6192,7 +6328,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hcf67e20f",
@@ -6207,7 +6344,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hd09717f3",
@@ -6222,7 +6360,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hd3bd18ce",
@@ -6237,7 +6376,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hdc2c2daf",
@@ -6252,7 +6392,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-he0df0155",
@@ -6268,7 +6409,8 @@
   "flags": [
    "no_qnum",
    "image"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-he24abbbc",
@@ -6283,7 +6425,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-he8ec1814",
@@ -6299,7 +6442,8 @@
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-he8ec5947",
@@ -6315,7 +6459,8 @@
   "flags": [
    "no_options",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hf0662acc",
@@ -6333,7 +6478,8 @@
    "incomplete_options",
    "no_qnum",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hf7ba803a",
@@ -6348,7 +6494,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hf944916e",
@@ -6363,7 +6510,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hf95374fb",
@@ -6378,7 +6526,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hf9ca92ed",
@@ -6395,7 +6544,8 @@
    "no_qnum",
    "fragment",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hf9eeab20",
@@ -6410,7 +6560,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hfaa86f05",
@@ -6426,7 +6577,8 @@
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-hfef74c31",
@@ -6441,7 +6593,8 @@
   "images": 0,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-01",
@@ -6454,7 +6607,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-02",
@@ -6467,7 +6621,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-03",
@@ -6480,7 +6635,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-04",
@@ -6495,7 +6651,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-05",
@@ -6510,7 +6667,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-06",
@@ -6523,7 +6681,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-07",
@@ -6538,7 +6697,8 @@
   "images": 1,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-08",
@@ -6551,7 +6711,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-09",
@@ -6566,7 +6727,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-10",
@@ -6579,7 +6741,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-100",
@@ -6592,7 +6755,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-101",
@@ -6605,7 +6769,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-102",
@@ -6618,7 +6783,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-103",
@@ -6631,7 +6797,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-104",
@@ -6644,7 +6811,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-105",
@@ -6657,7 +6825,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-106",
@@ -6670,7 +6839,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-107",
@@ -6685,7 +6855,8 @@
   "images": 1,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-108",
@@ -6697,8 +6868,9 @@
   "src_page": 133,
   "has_answer": true,
   "has_explanation": true,
-  "images": 3,
-  "flags": []
+  "images": 1,
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-109",
@@ -6711,7 +6883,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-11",
@@ -6724,7 +6897,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-110",
@@ -6737,7 +6911,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-111",
@@ -6750,7 +6925,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-112",
@@ -6763,7 +6939,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-113",
@@ -6776,7 +6953,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-114",
@@ -6789,7 +6967,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-115",
@@ -6802,7 +6981,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-116",
@@ -6818,7 +6998,8 @@
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-117",
@@ -6830,10 +7011,11 @@
   "src_page": 143,
   "has_answer": true,
   "has_explanation": true,
-  "images": 2,
+  "images": 1,
   "flags": [
    "duplicate"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-118",
@@ -6848,7 +7030,8 @@
   "images": 0,
   "flags": [
    "options_unusual"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-119",
@@ -6863,7 +7046,8 @@
   "images": 0,
   "flags": [
    "options_unusual"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-12",
@@ -6878,7 +7062,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-120",
@@ -6893,7 +7078,8 @@
   "images": 0,
   "flags": [
    "options_unusual"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-121",
@@ -6909,7 +7095,8 @@
   "flags": [
    "answer_changed",
    "options_unusual"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-122",
@@ -6924,7 +7111,8 @@
   "images": 0,
   "flags": [
    "options_unusual"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-123",
@@ -6939,7 +7127,8 @@
   "images": 0,
   "flags": [
    "options_unusual"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-124",
@@ -6954,7 +7143,8 @@
   "images": 1,
   "flags": [
    "options_unusual"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-125",
@@ -6966,10 +7156,11 @@
   "src_page": 152,
   "has_answer": true,
   "has_explanation": true,
-  "images": 2,
+  "images": 1,
   "flags": [
    "options_unusual"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-13",
@@ -6984,7 +7175,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-14",
@@ -6997,7 +7189,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-15",
@@ -7010,7 +7203,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-16",
@@ -7023,7 +7217,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-17",
@@ -7038,7 +7233,8 @@
   "images": 1,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-18",
@@ -7051,7 +7247,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-19",
@@ -7066,7 +7263,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-20",
@@ -7081,7 +7279,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-21",
@@ -7096,7 +7295,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-22",
@@ -7109,7 +7309,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-23",
@@ -7122,7 +7323,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-24",
@@ -7135,7 +7337,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-25",
@@ -7150,7 +7353,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-26",
@@ -7163,7 +7367,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-27",
@@ -7178,7 +7383,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-28",
@@ -7191,7 +7397,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-29",
@@ -7204,7 +7411,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-30",
@@ -7217,7 +7425,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-31",
@@ -7230,7 +7439,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-32",
@@ -7245,7 +7455,8 @@
   "images": 0,
   "flags": [
    "answer_changed"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-33",
@@ -7258,7 +7469,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-34",
@@ -7271,7 +7483,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-35",
@@ -7284,7 +7497,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-36",
@@ -7297,7 +7511,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-37",
@@ -7310,7 +7525,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-38",
@@ -7323,7 +7539,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-39",
@@ -7338,7 +7555,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-40",
@@ -7351,7 +7569,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-41",
@@ -7364,7 +7583,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-42",
@@ -7379,7 +7599,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-43",
@@ -7392,7 +7613,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-44",
@@ -7407,7 +7629,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-45",
@@ -7422,7 +7645,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-46",
@@ -7437,7 +7661,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-47",
@@ -7452,7 +7677,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-48",
@@ -7465,7 +7691,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-49",
@@ -7478,7 +7705,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-50",
@@ -7493,7 +7721,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-51",
@@ -7505,8 +7734,9 @@
   "src_page": 65,
   "has_answer": true,
   "has_explanation": true,
-  "images": 2,
-  "flags": []
+  "images": 1,
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-52",
@@ -7519,7 +7749,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-53",
@@ -7534,7 +7765,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-54",
@@ -7547,7 +7779,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-55",
@@ -7562,7 +7795,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-56",
@@ -7577,7 +7811,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-57",
@@ -7589,10 +7824,11 @@
   "src_page": 71,
   "has_answer": true,
   "has_explanation": true,
-  "images": 3,
+  "images": 1,
   "flags": [
    "cross_page"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-58",
@@ -7605,7 +7841,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-59",
@@ -7620,7 +7857,8 @@
   "images": 0,
   "flags": [
    "answer_ambiguous"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-60",
@@ -7636,7 +7874,8 @@
   "flags": [
    "split",
    "answer_ambiguous"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-61",
@@ -7651,7 +7890,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-62",
@@ -7664,7 +7904,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-63",
@@ -7677,7 +7918,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-64",
@@ -7690,7 +7932,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-65",
@@ -7703,7 +7946,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-66",
@@ -7718,7 +7962,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-67",
@@ -7733,7 +7978,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-68",
@@ -7746,7 +7992,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-69",
@@ -7759,7 +8006,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-70",
@@ -7772,7 +8020,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-71",
@@ -7785,7 +8034,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-72",
@@ -7800,7 +8050,8 @@
   "images": 1,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-73",
@@ -7813,7 +8064,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-74",
@@ -7828,7 +8080,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-75",
@@ -7843,7 +8096,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-76",
@@ -7856,7 +8110,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-77",
@@ -7871,7 +8126,8 @@
   "images": 1,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-78",
@@ -7886,7 +8142,8 @@
   "images": 0,
   "flags": [
    "duplicate_page"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-79",
@@ -7899,7 +8156,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-80",
@@ -7912,7 +8170,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-81",
@@ -7927,7 +8186,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-82",
@@ -7942,7 +8202,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-83",
@@ -7957,7 +8218,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-84",
@@ -7972,7 +8234,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-85",
@@ -7987,7 +8250,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-86",
@@ -8000,7 +8264,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-87",
@@ -8013,7 +8278,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-88",
@@ -8026,7 +8292,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-89",
@@ -8039,7 +8306,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-90",
@@ -8054,7 +8322,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-91",
@@ -8069,7 +8338,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-92",
@@ -8082,7 +8352,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-93",
@@ -8095,7 +8366,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-94",
@@ -8108,7 +8380,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-95",
@@ -8121,7 +8394,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-96",
@@ -8134,7 +8408,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-97",
@@ -8149,7 +8424,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-98",
@@ -8162,7 +8438,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-99",
@@ -8177,7 +8454,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-h1938cd49",
@@ -8192,7 +8470,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-h3529708e",
@@ -8204,10 +8483,11 @@
   "src_page": 143,
   "has_answer": true,
   "has_explanation": true,
-  "images": 2,
+  "images": 1,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-haedbc469",
@@ -8223,7 +8503,8 @@
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-training-hd1949923",
@@ -8236,7 +8517,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2022-exam-1",
@@ -33747,7 +34029,8 @@
   "flags": [
    "answer_supplemented",
    "answer_uncertain"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-2",
@@ -33764,7 +34047,8 @@
    "answer_unclear",
    "concept_only",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-3",
@@ -33780,7 +34064,8 @@
   "flags": [
    "concept_only",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-4",
@@ -33796,7 +34081,8 @@
   "flags": [
    "answer_supplemented",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-5",
@@ -33808,12 +34094,13 @@
   "src_page": 2,
   "has_answer": false,
   "has_explanation": true,
-  "images": 1,
+  "images": 0,
   "flags": [
    "answer_unclear",
    "concept_only",
    "no_options"
-  ]
+  ],
+  "explanation_images": 1
  },
  {
   "id": "2021-exam-add-6",
@@ -33829,7 +34116,8 @@
   "flags": [
    "answer_missing",
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-7",
@@ -33845,7 +34133,8 @@
   "flags": [
    "answer_supplemented",
    "추정"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-8",
@@ -33861,7 +34150,8 @@
   "flags": [
    "concept_only",
    "보기일부"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-9",
@@ -33877,7 +34167,8 @@
   "flags": [
    "concept_only",
    "incomplete_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-10",
@@ -33893,7 +34184,8 @@
   "flags": [
    "answer_supplemented",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-11",
@@ -33909,7 +34201,8 @@
   "flags": [
    "concept_only",
    "incomplete_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-12",
@@ -33921,12 +34214,13 @@
   "src_page": 8,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 0,
   "flags": [
    "concept_only",
    "no_options",
    "split"
-  ]
+  ],
+  "explanation_images": 1
  },
  {
   "id": "2021-exam-add-13",
@@ -33943,7 +34237,8 @@
    "concept_only",
    "incomplete_options",
    "uncertain_qnum"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-14",
@@ -33959,7 +34254,8 @@
   "flags": [
    "concept_only",
    "incomplete_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-15",
@@ -33971,11 +34267,12 @@
   "src_page": 9,
   "has_answer": false,
   "has_explanation": true,
-  "images": 1,
+  "images": 0,
   "flags": [
    "concept_only",
    "incomplete_options"
-  ]
+  ],
+  "explanation_images": 1
  },
  {
   "id": "2021-exam-add-16",
@@ -33991,7 +34288,8 @@
   "flags": [
    "concept_only",
    "incomplete_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-17",
@@ -34007,7 +34305,8 @@
   "flags": [
    "concept_only",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-18",
@@ -34022,7 +34321,8 @@
   "images": 0,
   "flags": [
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-19",
@@ -34037,7 +34337,8 @@
   "images": 0,
   "flags": [
    "answer_supplemented"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-20",
@@ -34052,7 +34353,8 @@
   "images": 0,
   "flags": [
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-21",
@@ -34068,7 +34370,8 @@
   "flags": [
    "concept_only",
    "중복번호"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-22",
@@ -34080,11 +34383,12 @@
   "src_page": 17,
   "has_answer": false,
   "has_explanation": true,
-  "images": 1,
+  "images": 0,
   "flags": [
    "concept_only",
    "불완전"
-  ]
+  ],
+  "explanation_images": 1
  },
  {
   "id": "2021-exam-add-23",
@@ -34100,7 +34404,8 @@
   "flags": [
    "answer_supplemented",
    "중복번호"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-24",
@@ -34116,7 +34421,8 @@
   "flags": [
    "concept_only",
    "no_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-25",
@@ -34131,7 +34437,8 @@
   "images": 0,
   "flags": [
    "answer_supplemented"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-26",
@@ -34146,7 +34453,8 @@
   "images": 0,
   "flags": [
    "answer_supplemented"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-27",
@@ -34162,7 +34470,8 @@
   "flags": [
    "concept_only",
    "incomplete_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-28",
@@ -34177,7 +34486,8 @@
   "images": 0,
   "flags": [
    "answer_supplemented"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-29",
@@ -34192,7 +34502,8 @@
   "images": 0,
   "flags": [
    "answer_supplemented"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-30",
@@ -34208,7 +34519,8 @@
   "flags": [
    "concept_only",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-31",
@@ -34225,7 +34537,8 @@
    "concept_only",
    "incomplete",
    "reconstructed"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-32",
@@ -34241,7 +34554,8 @@
   "flags": [
    "concept_only",
    "incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-33",
@@ -34257,7 +34571,8 @@
   "flags": [
    "concept_only",
    "incomplete_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-34",
@@ -34272,7 +34587,8 @@
   "images": 0,
   "flags": [
    "answer_supplemented"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-35",
@@ -34289,7 +34605,8 @@
    "answer_uncertain",
    "concept_only",
    "options_missing"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-36",
@@ -34305,7 +34622,8 @@
   "flags": [
    "concept_only",
    "no_answer"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-37",
@@ -34320,7 +34638,8 @@
   "images": 0,
   "flags": [
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-38",
@@ -34335,7 +34654,8 @@
   "images": 0,
   "flags": [
    "answer_supplemented"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-39",
@@ -34350,7 +34670,8 @@
   "images": 0,
   "flags": [
    "answer_supplemented"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-40",
@@ -34367,7 +34688,8 @@
    "concept_only",
    "incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-41",
@@ -34382,7 +34704,8 @@
   "images": 0,
   "flags": [
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-42",
@@ -34397,7 +34720,8 @@
   "images": 0,
   "flags": [
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-43",
@@ -34415,7 +34739,8 @@
    "concept_only",
    "fragment",
    "no_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-44",
@@ -34431,7 +34756,8 @@
   "flags": [
    "concept_only",
    "no_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-45",
@@ -34448,7 +34774,8 @@
    "concept_only",
    "fragment",
    "no_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-46",
@@ -34460,12 +34787,13 @@
   "src_page": null,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "concept_only",
    "incomplete_options",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-47",
@@ -34481,7 +34809,8 @@
   "flags": [
    "answer_missing",
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-48",
@@ -34497,7 +34826,8 @@
   "flags": [
    "concept_only",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-49",
@@ -34512,7 +34842,8 @@
   "images": 0,
   "flags": [
    "answer_supplemented"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-50",
@@ -34524,11 +34855,12 @@
   "src_page": null,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "concept_only",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-51",
@@ -34545,7 +34877,8 @@
    "concept_only",
    "incomplete_options",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-52",
@@ -34563,7 +34896,8 @@
    "incomplete_options",
    "no_answer",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-53",
@@ -34579,7 +34913,8 @@
   "flags": [
    "concept_only",
    "no_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-54",
@@ -34596,7 +34931,8 @@
    "concept_only",
    "incomplete",
    "note"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-55",
@@ -34613,7 +34949,8 @@
    "concept_only",
    "incomplete",
    "note"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-56",
@@ -34632,7 +34969,8 @@
    "incomplete",
    "note",
    "r형"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-57",
@@ -34649,7 +34987,8 @@
    "concept_only",
    "incomplete_options",
    "note"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-58",
@@ -34666,7 +35005,8 @@
    "concept_only",
    "incomplete",
    "note"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-59",
@@ -34683,7 +35023,8 @@
    "concept_only",
    "incomplete",
    "note"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-60",
@@ -34699,7 +35040,8 @@
   "flags": [
    "answer_supplemented",
    "answer_uncertain"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-61",
@@ -34714,7 +35056,8 @@
   "images": 0,
   "flags": [
    "answer_supplemented"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-62",
@@ -34730,7 +35073,8 @@
   "flags": [
    "concept_only",
    "fragment"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-63",
@@ -34746,7 +35090,8 @@
   "flags": [
    "concept_only",
    "no_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-64",
@@ -34761,7 +35106,8 @@
   "images": 0,
   "flags": [
    "answer_supplemented"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-65",
@@ -34776,7 +35122,8 @@
   "images": 0,
   "flags": [
    "answer_supplemented"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-66",
@@ -34792,7 +35139,8 @@
   "flags": [
    "answer_supplemented",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-67",
@@ -34807,7 +35155,8 @@
   "images": 0,
   "flags": [
    "answer_supplemented"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-68",
@@ -34822,7 +35171,8 @@
   "images": 0,
   "flags": [
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-69",
@@ -34838,7 +35188,8 @@
   "flags": [
    "concept_only",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-70",
@@ -34853,7 +35204,8 @@
   "images": 0,
   "flags": [
    "answer_supplemented"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-71",
@@ -34868,7 +35220,8 @@
   "images": 0,
   "flags": [
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-72",
@@ -34883,7 +35236,8 @@
   "images": 0,
   "flags": [
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-73",
@@ -34898,7 +35252,8 @@
   "images": 0,
   "flags": [
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-74",
@@ -34913,7 +35268,8 @@
   "images": 0,
   "flags": [
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-75",
@@ -34928,7 +35284,8 @@
   "images": 0,
   "flags": [
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-76",
@@ -34943,7 +35300,8 @@
   "images": 0,
   "flags": [
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-77",
@@ -34959,7 +35317,8 @@
   "flags": [
    "concept_only",
    "no_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-78",
@@ -34974,7 +35333,8 @@
   "images": 0,
   "flags": [
    "answer_supplemented"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-79",
@@ -34990,7 +35350,8 @@
   "flags": [
    "ambiguous",
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-80",
@@ -35007,7 +35368,8 @@
    "concept_only",
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-81",
@@ -35024,7 +35386,8 @@
    "concept_only",
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-82",
@@ -35041,7 +35404,8 @@
    "answer_supplemented",
    "options_incomplete",
    "qnum_ambiguous"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-83",
@@ -35057,7 +35421,8 @@
   "flags": [
    "answer_supplemented",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-84",
@@ -35072,7 +35437,8 @@
   "images": 0,
   "flags": [
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2021-exam-add-85",
@@ -35087,7 +35453,8 @@
   "images": 0,
   "flags": [
    "concept_only"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2020-exam-add-1",

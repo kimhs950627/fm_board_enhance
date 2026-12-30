@@ -24,7 +24,8 @@
  "options_clean": [],
  "rewrite": "raw",
  "answer_restored": "클로로퀸 + 프리마퀸",
- "images": [
+ "images": [],
+ "explanation_images": [
   "exam/images/2021-exam-add/p0008-m1.webp"
  ]
 }

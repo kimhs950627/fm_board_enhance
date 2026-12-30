@@ -28,7 +28,8 @@
   "mupirocin 연고 도포"
  ],
  "rewrite": "raw",
- "images": [
+ "images": [],
+ "explanation_images": [
   "exam/images/2021-exam-add/p0009-m1.webp"
  ]
 }

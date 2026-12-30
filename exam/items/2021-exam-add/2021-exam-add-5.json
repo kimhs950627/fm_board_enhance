@@ -23,7 +23,8 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "images": [
+ "images": [],
+ "explanation_images": [
   "exam/images/2021-exam-add/p0002-m1.webp"
  ]
 }

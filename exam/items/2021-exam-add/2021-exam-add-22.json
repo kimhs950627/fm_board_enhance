@@ -28,7 +28,8 @@
   "내시경적 제거"
  ],
  "rewrite": "raw",
- "images": [
+ "images": [],
+ "explanation_images": [
   "exam/images/2021-exam-add/p0017-m1.webp"
  ]
 }

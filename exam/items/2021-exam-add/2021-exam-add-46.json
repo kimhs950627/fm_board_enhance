@@ -32,5 +32,8 @@
   "급성 장마비"
  ],
  "rewrite": "raw",
- "answer_restored": "가"
+ "answer_restored": "가",
+ "images": [
+  "exam/images/2021-exam-add/p0038-m1.webp"
+ ]
 }
