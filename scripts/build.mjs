@@ -619,7 +619,7 @@ function buildBook(tree, base, css, pages = null) {
   그 아래 <strong>기록</strong>은 시험을 보며 새로 적은 내용이다. 기록은 매일 아침 기본 정리에 흡수된다.</p>
   <p><span class="yama" aria-label="야마: 자주 출제">야마</span> 표시는 족보에 반복해서 나오는 항목이다. 먼저 훑고,
   남는 시간에 나머지를 훑는다.</p>
-  <p>대단원과 소단원은 PDF 북마크에 그대로 들어 있다. 쪽 번호는 아래 목차와 각 쪽 아래에 있다.</p>
+  <p>대단원과 소단원은 PDF 북마크에 그대로 들어 있다. 쪽 번호는 앞 목차와 각 쪽 아래에 있다.</p>
 </section>`;
 
   const noteArticle = (note) => `<article class="note">
@@ -719,7 +719,7 @@ ${tocRows}
   return buildPage({
     title: "가정의학과 기출 개념 단권화",
     css,
-    body: `${cover}\n${preface}\n${toc}\n${chaptersHtml}`,
+    body: `${cover}\n${toc}\n${preface}\n${chaptersHtml}`,
   });
 }
 

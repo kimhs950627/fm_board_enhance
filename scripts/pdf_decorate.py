@@ -23,6 +23,7 @@ KOREAN_FONTS = [
     "/usr/share/fonts/truetype/nanum/NanumGothic.ttf",
     "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
     "/usr/share/fonts/truetype/noto/NotoSansCJK-Regular.ttc",
+    os.path.expanduser("~/.fonts/NanumGothic.ttf"),
 ]
 
 MUTED = (0.42, 0.44, 0.47)

@@ -18,7 +18,7 @@
   var CFG = window.FMHL_CFG || {};
   var COLORS = ["#f7e07a", "#b8e6b4", "#f6c2d4", "#bcd8f5"];
   // 종류별 기본색 — 형광펜 위에 밑줄을 그어도 보이도록 밑줄은 진한 잉크색을 쓴다
-  var DEFAULT_COLOR = { hl: "#f7e07a", u: "#0d6c87", w: "#0d6c87", erase: "#f7e07a" };
+  var DEFAULT_COLOR = { hl: "#f7e07a", u: "#745928", w: "#745928", erase: "#f7e07a" };
   var userColor = {};   // 사용자가 고른 색(종류별)
   var TYPES = { hl: "형광펜", u: "밑줄", w: "물결 밑줄" };
   var TAGS = { hl: "mark", u: "span", w: "span" };
@@ -618,6 +618,30 @@
     });
   }
 
+  function measureBar() {
+    var h = bar && !bar.hidden ? Math.ceil(bar.getBoundingClientRect().height) : 0;
+    document.documentElement.style.setProperty("--fmhl-h", h + "px");
+  }
+
+  function setBarVisible(visible) {
+    if (!bar) return;
+    var wasVisible = !bar.hidden;
+    var y = document.body.scrollTop || window.scrollY || document.documentElement.scrollTop || 0;
+    bar.hidden = !visible;
+    if (visible) {
+      document.documentElement.classList.add("fmhl-on");
+    } else {
+      document.documentElement.classList.remove("fmhl-on");
+    }
+    measureBar();
+    if (wasVisible !== visible) {
+      requestAnimationFrame(function () {
+        if (visible) document.body.scrollTop = y;
+        else window.scrollTo(0, y);
+      });
+    }
+  }
+
   function buildBar() {
     bar = document.createElement("div");
     bar.className = "fmhl-bar";
@@ -645,6 +669,11 @@
       "</span>" +
       '<span class="fmhl-hint"></span>';
     document.body.appendChild(bar);
+    measureBar();
+    if (window.ResizeObserver) {
+      new ResizeObserver(measureBar).observe(bar);
+    }
+    window.addEventListener("resize", measureBar, { passive: true });
     countEl = bar.querySelector(".fmhl-count");
     statusEl = bar.querySelector(".fmhl-status");
 
@@ -702,10 +731,10 @@
     bar.querySelector('[data-act="download"]').addEventListener("click", download);
     bar.querySelector('[data-act="sync"]').addEventListener("click", syncNow);
     bar.querySelector('[data-act="hide"]').addEventListener("click", function () {
-      bar.hidden = true;
-      document.documentElement.classList.remove("fmhl-on");
+      setBarVisible(false);
     });
     document.documentElement.classList.add("fmhl-on");
+    measureBar();
     document.documentElement.classList.toggle("fmhl-tool", mode !== "view");
     updateHint();
     updateCount();
@@ -715,8 +744,7 @@
     // 같은 버튼을 다시 누르면 도구를 놓는다(보기 모드)
     mode = (next === mode || next === "view") ? "view" : next;
     if (mode !== "view") color = colorFor(mode);
-    bar.hidden = false;
-    document.documentElement.classList.add("fmhl-on");
+    setBarVisible(true);
     // 도구가 없으면 본문은 평소처럼 선택·복사할 수 있게 한다
     document.documentElement.classList.toggle("fmhl-tool", mode !== "view");
     updateHint();
@@ -761,7 +789,7 @@
       clearSelection();
       return;
     }
-    if (bar && bar.hidden) bar.hidden = false;
+    if (bar && bar.hidden) setBarVisible(true);
     if (mode === "view") {
       // 도구를 고르지 않았으면 그냥 선택만 남긴다(복사·붙여넣기 가능)
       return;

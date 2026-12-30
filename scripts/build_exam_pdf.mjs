@@ -88,11 +88,22 @@ function tableHtml(rows) {
     "</table></div>"
   );
 }
+function inlineMd(line) {
+  return line
+    .replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/(^|[^*])\*([^*\n]+)\*(?!\*)/g, "$1<em>$2</em>");
+}
 function mdHtml(text) {
   const lines = esc(text).replace(/\r/g, "").split("\n");
   const out = [];
   for (let i = 0; i < lines.length; i += 1) {
-    if (!isTableRow(lines[i])) { out.push(lines[i]); continue; }
+    if (!isTableRow(lines[i])) {
+      const line = lines[i];
+      const heading = line.match(/^#{1,6}\s+(.+)$/);
+      if (heading) out.push('<strong class="md-heading">' + inlineMd(heading[1]) + '</strong>');
+      else out.push(inlineMd(line));
+      continue;
+    }
     const rows = [];
     while (i < lines.length && isTableRow(lines[i])) { rows.push(tableCells(lines[i])); i += 1; }
     i -= 1;
@@ -207,75 +218,164 @@ function questionHtml(item, memos, imgMap = {}) {
 }
 
 const PRINT_CSS = `
-  :root { --accent: #0e7490; --ink: #0f171c; --soft: #4f585c; --muted: #5d6468; --line: rgba(15,23,28,.16); }
+  :root {
+    --accent: #745928;
+    --accent-strong: #57431E;
+    --ink: #1A1A1A;
+    --soft: #595650;
+    --muted: #615C56;
+    --paper: #FFFDF8;
+    --wash: #F6F1E7;
+    --line: rgba(26, 26, 26, 0.15);
+    --line-strong: rgba(26, 26, 26, 0.30);
+  }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
   body {
     margin: 0;
     color: var(--ink);
+    background: var(--paper);
     font-family: "Noto Sans CJK KR", "Noto Sans KR", "NanumGothic", "Malgun Gothic", sans-serif;
-    font-size: 9.6pt;
-    line-height: 1.62;
+    font-size: 9.7pt;
+    line-height: 1.68;
     word-break: keep-all;
     overflow-wrap: break-word;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
-  @page { size: A4; margin: 16mm 15mm 15mm; }
+  @page { size: A4; margin: 17mm 15mm 16mm; }
 
   .cover {
-    height: 250mm;
+    height: 252mm;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: 6mm;
+    gap: 5mm;
     break-after: page;
   }
-  .cover-kicker { font-size: 10pt; font-weight: 700; letter-spacing: .14em; color: var(--accent); }
-  .cover h1 { margin: 0; font-size: 30pt; line-height: 1.15; letter-spacing: -.03em; }
-  .cover-lede { max-width: 120mm; margin: 0; font-size: 11pt; color: var(--soft); }
-  .cover-meta { margin-top: 6mm; padding-top: 4mm; border-top: 1px solid var(--line); font-size: 9pt; color: var(--muted); }
+  .cover-kicker {
+    margin: 0;
+    font-size: 9.5pt;
+    font-weight: 700;
+    letter-spacing: .18em;
+    color: var(--accent);
+  }
+  .cover h1 {
+    margin: 0;
+    font-family: "NanumMyeongjo", "Noto Serif KR", serif;
+    font-size: 34pt;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -.03em;
+    color: var(--ink);
+  }
+  .cover-rule { width: 30mm; height: 2.2pt; background: var(--accent); margin: 1mm 0 1mm; }
+  .cover-lede { max-width: 118mm; margin: 0; font-size: 11.2pt; line-height: 1.8; color: var(--soft); }
+  .cover-meta {
+    margin-top: 7mm;
+    padding-top: 4mm;
+    border-top: .75pt solid var(--line-strong);
+    font-size: 8.8pt;
+    color: var(--muted);
+  }
+  .cover-foot {
+    margin-top: 2mm;
+    font-family: "NanumMyeongjo", "Noto Serif KR", serif;
+    font-size: 10pt;
+    color: var(--accent-strong);
+    letter-spacing: .02em;
+  }
+
+  .frontmatter.toc { break-before: page; break-after: page; }
+  .toc-title {
+    margin: 0 0 4mm;
+    padding-bottom: 2.5mm;
+    border-bottom: 1.5pt solid var(--ink);
+    font-family: "NanumMyeongjo", "Noto Serif KR", serif;
+    font-size: 20pt;
+    font-weight: 700;
+    letter-spacing: -.02em;
+  }
+  .toc-note { margin: 0 0 5mm; font-size: 8.8pt; color: var(--muted); }
+  .toc-list { list-style: none; margin: 0; padding: 0; }
+  .toc-row {
+    display: flex; align-items: baseline; gap: 2.2mm;
+    margin: 0; padding: 1.65mm 0;
+    font-size: 9.5pt; line-height: 1.45;
+  }
+  .toc-row.level-1 .toc-title-text { font-weight: 700; color: var(--ink); }
+  .toc-row.level-2 { padding: 0.9mm 0 0.9mm 7mm; font-size: 8.8pt; color: var(--soft); }
+  .toc-title-text { flex: 0 1 auto; }
+  .toc-dots { flex: 1; border-bottom: .6pt dotted var(--line-strong); transform: translateY(-.32em); }
+  .toc-page { flex: none; min-width: 10mm; text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
 
   .group { break-before: page; position: relative; }
   .group-title {
     display: flex; align-items: baseline; justify-content: space-between; gap: 6mm;
-    margin: 0 0 5mm; padding-bottom: 2.5mm; border-bottom: 2px solid var(--ink);
-    font-size: 15pt; letter-spacing: -.02em;
+    margin: 0 0 5mm; padding-bottom: 2.5mm;
+    border-bottom: 1.5pt solid var(--ink);
+    font-family: "NanumMyeongjo", "Noto Serif KR", serif;
+    font-size: 16pt; font-weight: 700; letter-spacing: -.02em;
   }
   /* PDF 북마크용 투명 표식 — 화면·인쇄에서는 안 보이고 텍스트층에만 남는다 */
   .pdfmark { position: absolute; top: 0; left: 0; font-size: 1px; color: #fff; pointer-events: none; }
-  .group-count { font-size: 9pt; font-weight: 400; color: var(--muted); }
+  .group-count { font-family: "Noto Sans CJK KR", sans-serif; font-size: 8.8pt; font-weight: 400; color: var(--muted); }
 
-  .q { padding: 0 0 4.5mm; margin: 0 0 4.5mm; border-bottom: 1px solid var(--line); }
+  .q { padding: 0 0 4.5mm; margin: 0 0 4.5mm; border-bottom: .6pt solid var(--line); }
   .q:last-child { border-bottom: 0; margin-bottom: 0; }
   .qhead { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; font-size: 8.4pt; color: var(--muted); }
-  .qbadge { font-weight: 700; color: var(--accent); }
-  .stem { margin: 1.6mm 0 2.4mm; font-weight: 600; font-size: 9.8pt; }
+  .qbadge { font-weight: 700; color: var(--accent-strong); }
+  .qsrc { font-variant-numeric: tabular-nums; }
+  .stem { margin: 1.6mm 0 2.4mm; font-weight: 600; font-size: 9.9pt; }
   .qimg { margin: 0 0 2.5mm; break-inside: avoid; }
-  .qimg img { max-width: 100%; max-height: 70mm; height: auto; border: 1px solid var(--line); }
-  .imgnote { margin: 0 0 2mm; font-size: 8.4pt; color: var(--muted); }
+  .qimg img { max-width: 100%; max-height: 70mm; height: auto; border: .5pt solid var(--line); border-radius: 1mm; }
+  .imgnote { margin: 0 0 2mm; font-size: 8.3pt; line-height: 1.55; color: var(--muted); }
   .opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 1mm; }
   .opt { display: flex; gap: 2.5mm; }
   .opt .n { flex: none; width: 4mm; color: var(--muted); }
   .opt.is-correct { font-weight: 700; }
   .opt.is-correct .n { color: var(--accent); }
   .answer { margin: 2.2mm 0 0; font-size: 9pt; }
-  .answer b { color: var(--accent); }
-  .expl { margin-top: 1.8mm; padding: 2.2mm 3mm; background: #f1f5f6; border-radius: 1.5mm; font-size: 8.8pt; color: #2b3337; }
+  .answer b { color: var(--accent-strong); }
+  .expl {
+    margin-top: 1.8mm; padding: 2.8mm 3.5mm 3mm;
+    background: var(--wash); border-left: 2.2pt solid var(--accent);
+    border-radius: 0 1.4mm 1.4mm 0; font-size: 8.9pt; line-height: 1.68; color: #2B2722;
+  }
   .expl p { margin: 0; }
   .mdtable { margin: 1.4mm 0; }
-  .mdtable table { border-collapse: collapse; font-size: 8.4pt; }
-  .mdtable th, .mdtable td { border: 0.25mm solid rgba(15,23,28,.22); padding: 0.8mm 1.6mm; text-align: left; }
+  .mdtable table { border-collapse: collapse; font-size: 8.4pt; line-height: 1.5; }
+  .mdtable th, .mdtable td { border: .25mm solid var(--line-strong); padding: .9mm 1.6mm; text-align: left; vertical-align: top; }
+  .mdtable th { background: #EDE7DB; font-weight: 700; }
   .memo {
-    margin-top: 2.4mm; padding: 2.4mm 3mm;
-    border-left: 2.5pt solid var(--accent); background: #f2fafc;
-    font-size: 8.8pt; color: #17333b;
+    margin-top: 2.4mm; padding: 2.6mm 3.2mm;
+    border-left: 2.2pt solid var(--accent); background: var(--wash);
+    font-size: 8.8pt; color: #332B22;
   }
-  .memo-head { display: block; margin-bottom: 1mm; font-size: 7.8pt; font-weight: 700; letter-spacing: .08em; color: var(--accent); }
+  .memo-head { display: block; margin-bottom: 1mm; font-size: 7.8pt; font-weight: 700; letter-spacing: .08em; color: var(--accent-strong); }
   .memo-body { white-space: pre-wrap; }
   h2 { break-after: avoid; }
   p, li { orphans: 2; widows: 2; }
 `;
 
-function documentHtml({ title, kicker, lede, groups, total, memoInfo, imgMap = {} }) {
+function tocHtml(items, pages) {
+  const rows = items
+    .map((item, index) => {
+      const level = Math.max(1, Math.min(Number(item.level) || 1, 2));
+      const page = pages && pages[index] ? String(pages[index]) : "";
+      return `<li class="toc-row level-${level}"><span class="toc-title-text">${esc(item.title)}</span><span class="toc-dots" aria-hidden="true"></span><span class="toc-page">${esc(page)}</span></li>`;
+    })
+    .join("\n");
+  return `<section class="frontmatter toc">
+  <h2 class="toc-title">목차</h2>
+  <p class="toc-note">PDF 북마크에서 장을 바로 열 수 있습니다. 쪽 번호는 PDF 쪽 번호입니다.</p>
+  <ol class="toc-list">
+${rows}
+  </ol>
+</section>`;
+}
+
+function documentHtml({ title, kicker, lede, groups, total, memoInfo, imgMap = {}, tocItems = [], pages = null }) {
   const built = new Date();
   const heads = groups
     .map((group) => `<section class="group">${group.marker ? `<span class="pdfmark" aria-hidden="true">${esc(group.marker)}</span>` : ""}<h2 class="group-title"><span>${esc(group.title)}</span><span class="group-count">${group.items.length}문항</span></h2>${group.items.map((item) => questionHtml(item, memoInfo.memos, imgMap)).join("")}</section>`)
@@ -285,9 +385,12 @@ function documentHtml({ title, kicker, lede, groups, total, memoInfo, imgMap = {
 <section class="cover">
   <p class="cover-kicker">${esc(kicker)}</p>
   <h1>${esc(title)}</h1>
+  <div class="cover-rule"></div>
   <p class="cover-lede">${esc(lede)}</p>
   <p class="cover-meta">${total.toLocaleString("en-US")}문항 · ${groups.length}개 묶음 · 메모 ${Object.keys(memoInfo.memos).length}건(${esc(memoInfo.source)}) · ${built.getFullYear()}년 ${built.getMonth() + 1}월 ${built.getDate()}일 인쇄</p>
+  <p class="cover-foot">가정의학과 전문의 시험 준비 · fm_board_enhance</p>
 </section>
+${tocHtml(tocItems, pages)}
 ${heads}
 </body></html>`;
 }
@@ -311,25 +414,19 @@ function printPdf(chrome, htmlPath, pdfPath) {
   }
 }
 
-/* Chrome 은 북마크(아웃라인)를 만들지 않는다 — pdf_outline.py 가 PDF 를 열어 심는다.
- * 제목이 아니라 투명 표식(⟦D01⟧)으로 쪽을 찾으므로 제목 글자가 겹쳐도 안전하다. */
-function addOutline(pdfPath, items) {
-  if (!items.length) return;
-  const specPath = `${pdfPath}.outline.json`;
-  fs.writeFileSync(specPath, JSON.stringify({ items }), "utf8");
-  try {
-    const result = spawnSync("python3", [path.join(ROOT, "scripts", "pdf_outline.py"), pdfPath, specPath], {
-      cwd: ROOT,
-      encoding: "utf8",
-    });
-    if (result.status !== 0) {
-      const detail = (result.stderr || result.stdout || "").trim().split("\n").slice(-3).join(" ");
-      throw new Error(`PDF 북마크 생성 실패: ${detail}`);
-    }
-    if (result.stdout.trim()) console.log(result.stdout.trim());
-  } finally {
-    fs.rmSync(specPath, { force: true });
+/* Chrome 은 북마크·쪽번호를 만들지 않는다 — pdf_exam_finalize.py 가 인쇄된 PDF 를
+ * 한 번만 열어 북마크, 목차 쪽번호, 쪽번호·러닝헤드를 한 번에 심는다(재인쇄 없음). */
+function finalizeExamPdf(pdfPath, specPath, title) {
+  const result = spawnSync(
+    "python3",
+    [path.join(ROOT, "scripts", "pdf_exam_finalize.py"), pdfPath, specPath, title],
+    { cwd: ROOT, encoding: "utf8" },
+  );
+  if (result.status !== 0) {
+    const detail = (result.stderr || result.stdout || "").trim().split("\n").slice(-3).join(" ");
+    throw new Error(`PDF 마무리 실패: ${detail}`);
   }
+  if (result.stdout.trim()) console.log(result.stdout.trim());
 }
 
 /* 기출 그림을 인쇄용 JPEG 로 줄여 dist/pdf/_img 에 만든다.
@@ -440,43 +537,53 @@ function main() {
     {
       file: "exam_by_division.pdf",
       html: "_exam_by_division.html",
+      title: "단원별 기출문제",
+      kicker: "가정의학과 기출 · 단원별",
+      lede: "대단원 순서로 묶은 기출·인트레이닝 문항. 정답과 해설, 내 메모를 함께 인쇄한다.",
+      groups: byDivision,
       outline: byDivision.map((group) => ({ level: 1, title: group.title, marker: group.marker })),
-      doc: documentHtml({
-        title: "단원별 기출문제",
-        kicker: "가정의학과 기출 · 단원별",
-        lede: "대단원 순서로 묶은 기출·인트레이닝 문항. 정답과 해설, 내 메모를 함께 인쇄한다.",
-        groups: byDivision,
-        total: items.length,
-        memoInfo,
-        imgMap,
-      }),
     },
     {
       file: "exam_by_year.pdf",
       html: "_exam_by_year.html",
+      title: "연도별 기출문제",
+      kicker: "가정의학과 기출 · 연도별",
+      lede: "최근 연도부터 묶은 기출·인트레이닝 문항. 정답과 해설, 내 메모를 함께 인쇄한다.",
+      groups: byYear,
       outline: yearOutline,
-      doc: documentHtml({
-        title: "연도별 기출문제",
-        kicker: "가정의학과 기출 · 연도별",
-        lede: "최근 연도부터 묶은 기출·인트레이닝 문항. 정답과 해설, 내 메모를 함께 인쇄한다.",
-        groups: byYear,
-        total: items.length,
-        memoInfo,
-        imgMap,
-      }),
     },
   ];
 
   for (const job of jobs) {
     const htmlPath = path.join(PDF_DIR, job.html);
     const pdfPath = path.join(PDF_DIR, job.file);
-    fs.writeFileSync(htmlPath, job.doc, "utf8");
-    try {
+    const outlinePath = `${pdfPath}.outline.json`;
+
+    const printOnce = (pages) => {
+      const html = documentHtml({
+        title: job.title,
+        kicker: job.kicker,
+        lede: job.lede,
+        groups: job.groups,
+        total: items.length,
+        memoInfo,
+        imgMap,
+        tocItems: job.outline,
+        pages,
+      });
+      fs.writeFileSync(htmlPath, html, "utf8");
+      fs.writeFileSync(outlinePath, JSON.stringify({ items: job.outline }), "utf8");
       printPdf(chrome, htmlPath, pdfPath);
-      addOutline(pdfPath, job.outline);
+      return html;
+    };
+
+    try {
+      printOnce(null);
+      finalizeExamPdf(pdfPath, outlinePath, job.title);
       console.log(`${job.file}: ${Math.round(fs.statSync(pdfPath).size / 1024)}KB`);
     } finally {
       fs.rmSync(htmlPath, { force: true });
+      fs.rmSync(outlinePath, { force: true });
     }
   }
   fs.rmSync(path.join(PDF_DIR, "_img"), { recursive: true, force: true });

@@ -223,33 +223,44 @@ function mobileCss() {
   return base + `
 
 /* ===== 모바일 레이어 (phone-first) ===== */
-:root { --tab-h: 56px; }
+:root { --tab-h: 56px; --mob-head-h: 54px; }
+/* 본문 스크롤 영역을 하단 탭 높이만큼 줄여 탭 바가 글자를 가리지 않게 한다 */
+html { height: 100%; overflow: hidden; }
 html, body { overscroll-behavior-y: contain; }
-body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
+body {
+  height: calc(100vh - var(--tab-h) - env(safe-area-inset-bottom));
+  height: calc(100dvh - var(--tab-h) - env(safe-area-inset-bottom));
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-bottom: 0;
+  -webkit-overflow-scrolling: touch;
+}
 
 .mob-head {
   position: sticky; top: 0; z-index: 40;
-  background: var(--color-surface-1);
+  min-height: var(--mob-head-h);
+  background: var(--color-paper);
   border-bottom: var(--hairline);
-  padding: 10px 16px calc(10px + env(safe-area-inset-top));
+  padding: calc(10px + env(safe-area-inset-top)) 22px 10px;
   display: flex; align-items: center; gap: 10px;
 }
-.mob-title { font-weight: 700; font-size: 15px; flex: 1; }
+.mob-title { font-family: var(--font-display); font-weight: 700; font-size: 17px; flex: 1; letter-spacing: -0.015em; }
 .mob-progress { font-size: 12px; color: var(--color-text-3); font-variant-numeric: tabular-nums; }
 .mob-pc {
   flex: none; font-size: 11.5px; font-weight: 700; line-height: 1.2;
   color: var(--color-accent-strong); text-decoration: none;
-  background: var(--color-paper); border: 1px solid var(--color-border);
-  border-radius: 999px; padding: 5px 9px; white-space: nowrap;
+  background: var(--color-surface-0); border: 1px solid var(--color-border);
+  border-radius: 999px; padding: 5px 10px; white-space: nowrap;
 }
 .mob-pc:active { background: var(--color-surface-2); }
 
 .tabs {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
   display: grid; grid-template-columns: repeat(5, 1fr);
-  background: var(--color-surface-1);
-  border-top: var(--hairline);
-  padding-bottom: env(safe-area-inset-bottom);
+  background: var(--color-paper);
+  border-top: 1px solid var(--color-border-strong);
+  padding: 0 28px env(safe-area-inset-bottom);
+  box-shadow: 0 -8px 24px -20px rgba(26, 26, 26, 0.4);
 }
 .tab {
   height: var(--tab-h); border: 0; background: none; cursor: pointer;
@@ -257,17 +268,18 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
 }
 .tab .ico { font-size: 17px; line-height: 1; }
-.tab[aria-selected="true"] { color: var(--color-accent); font-weight: 700; }
+.tab[aria-selected="true"] { color: var(--color-accent-strong); font-weight: 700; }
 
-.panel { display: none; padding: 14px 16px 40px; max-width: 72ch; margin: 0 auto; }
+.panel { display: none; padding: 18px clamp(28px, 7vw, 34px) 32px; max-width: 76ch; margin: 0 auto; }
 .panel.on { display: block; }
 
 /* 문항 카드 */
 .q {
   background: var(--color-paper);
-  border: var(--hairline); border-radius: 10px;
-  padding: 16px; margin: 0 0 14px;
-  scroll-margin-top: 72px; /* sticky 헤더에 제목이 가리지 않게 */
+  border: var(--hairline); border-radius: 12px;
+  padding: 18px 16px 16px; margin: 0 0 16px;
+  box-shadow: 0 1px 2px rgba(26, 26, 26, 0.03), 0 10px 24px -22px rgba(26, 26, 26, 0.28);
+  scroll-margin-top: calc(var(--mob-head-h) + 14px); /* sticky 헤더에 제목이 가리지 않게 */
   /* 1,900문항을 한 번에 그린다 — 화면 밖 카드는 레이아웃·페인트를 건너뛴다 */
   content-visibility: auto;
   contain-intrinsic-size: auto 300px;
@@ -275,24 +287,25 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
 /* 측정된 높이를 스크롤바에 반영한다(전부 재면 스크롤이 튄다) */
 .q-hit { animation: qhit 1.8s ease-out; }
 @keyframes qhit {
-  0% { box-shadow: 0 0 0 0 rgba(13, 108, 135, 0.55); }
-  30% { box-shadow: 0 0 0 4px rgba(13, 108, 135, 0.35); }
-  100% { box-shadow: 0 0 0 0 rgba(13, 108, 135, 0); }
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-accent) 55%, transparent); }
+  30% { box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-accent) 35%, transparent); }
+  100% { box-shadow: 0 0 0 0 transparent; }
 }
 .qhead { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 10px; }
 .qbadge { font-size: 11.5px; color: var(--color-accent-strong); background: var(--color-accent-quiet);
   padding: 2px 8px; border-radius: 999px; }
 .qno { font-size: 12px; color: var(--color-text-3); font-variant-numeric: tabular-nums; }
-.stem { font-size: 16.5px; line-height: 1.62; margin: 0 0 12px; word-break: keep-all; }
+.stem { font-size: 17px; line-height: 1.74; margin: 0 0 14px; word-break: keep-all; }
 
 .opts { display: grid; gap: 8px; }
 .opt {
   display: flex; gap: 10px; align-items: flex-start; text-align: left;
-  width: 100%; padding: 11px 12px; min-height: 44px;
-  border: 1.5px solid var(--color-border); border-radius: 8px;
+  width: 100%; padding: 12px 13px; min-height: 46px;
+  border: 1.5px solid var(--color-border); border-radius: 10px;
   background: var(--color-paper); color: var(--color-text-1);
-  font: inherit; font-size: 15px; line-height: 1.5; cursor: pointer;
+  font: inherit; font-size: 15.5px; line-height: 1.58; cursor: pointer;
   word-break: keep-all;
+  transition: background 150ms ease, border-color 150ms ease;
 }
 .opt .on { flex: 0 0 18px; font-weight: 700; color: var(--color-text-3); font-size: 13px; padding-top: 2px; }
 .opt .ot { flex: 1; }
@@ -304,23 +317,36 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
   font-size: 11.5px; color: var(--color-text-3); }
 .flag { color: var(--color-warning); }
 
-.reveal { margin-top: 10px; border-top: dashed var(--hairline); padding-top: 8px; }
-.reveal summary { cursor: pointer; font-size: 13px; color: var(--color-accent); padding: 6px 0; }
-.ansbox { padding-top: 6px; }
-.ans { font-size: 14px; margin: 0 0 10px; }
-.expl { background: var(--color-surface-1); border-radius: 8px; padding: 12px; }
-.explhead { font-size: 12px; color: var(--color-text-2); font-weight: 700; margin-bottom: 6px; }
-.exsrc { font-weight: 400; color: var(--color-text-3); background: var(--color-surface-2);
-  padding: 1px 6px; border-radius: 4px; margin-left: 6px; }
-.expl p { font-size: 14.5px; line-height: 1.65; margin: 0; word-break: keep-all; }
-.expl .explbody { font-size: 14.5px; line-height: 1.65; word-break: keep-all; }
-.noexpl { font-size: 13px; color: var(--color-text-3); }
+.reveal { margin-top: 12px; border-top: 1px solid var(--color-border); padding-top: 10px; }
+.reveal summary {
+  display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+  font-size: 13.5px; color: var(--color-accent-strong); padding: 7px 13px;
+  border: var(--hairline); border-radius: 999px; background: var(--color-surface-0);
+  list-style: none; user-select: none;
+}
+.reveal summary::-webkit-details-marker { display: none; }
+.reveal summary::before { content: "▸"; font-size: 11px; line-height: 1; }
+.reveal[open] summary::before { content: "▾"; }
+.ansbox { padding-top: 12px; }
+.ans { font-size: 14.5px; margin: 0 0 10px; }
+.expl {
+  background: var(--color-expl); border-left: 3px solid var(--color-accent);
+  border-radius: 0 10px 10px 0; padding: 15px 16px 16px;
+}
+.explhead { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--color-accent-strong); font-weight: 700; letter-spacing: .04em; margin-bottom: 8px; }
+.exsrc { font-weight: 400; color: var(--color-text-2); background: var(--color-surface-1);
+  padding: 2px 8px; border-radius: 999px; margin-left: 0; letter-spacing: 0; }
+.expl p { font-size: 15.5px; line-height: 1.78; margin: 0.5em 0; word-break: keep-all; }
+.expl p:first-child { margin-top: 0; }
+.expl p:last-child { margin-bottom: 0; }
+.expl .explbody { font-size: 15.5px; line-height: 1.78; word-break: keep-all; }
+.noexpl { font-size: 13.5px; color: var(--color-text-3); }
 
 /* 문제·해설에 붙은 마크다운 표 */
-.mdtable { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 8px 0 12px; }
-.mdtable table { border-collapse: collapse; font-size: 13.5px; }
-.mdtable th, .mdtable td { border: 1px solid var(--color-border); padding: 6px 10px; text-align: left;
-  white-space: nowrap; font-variant-numeric: tabular-nums; }
+.mdtable { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 10px 0 12px; }
+.mdtable table { border-collapse: collapse; font-size: 14px; line-height: 1.55; }
+.mdtable th, .mdtable td { border: 1px solid var(--color-border); padding: 7px 10px; text-align: left;
+  white-space: normal; vertical-align: top; font-variant-numeric: tabular-nums; }
 .mdtable th { background: var(--color-surface-1); font-weight: 700; }
 
 /* 편집기 아래 메모 — 16px 미만이면 iOS 가 입력할 때 화면을 확대한다 */
@@ -340,8 +366,8 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
   color: var(--color-text-1); font-family: inherit; }
 .randrow span { font-size: 13px; color: var(--color-text-3); }
 .qcount { font-size: 12px; color: var(--color-text-3); margin: 2px 0 10px; font-variant-numeric: tabular-nums; }
-.qimgs { display: grid; gap: 8px; margin: 0 0 12px; }
-.qimgs img { max-width: 100%; height: auto; border-radius: 8px; border: var(--hairline);
+.qimgs { display: grid; gap: 10px; margin: 0 0 14px; }
+.qimgs img { max-width: 100%; height: auto; border-radius: 10px; border: var(--hairline);
   background: var(--color-paper); }
 .filters { display: flex; flex-wrap: wrap; gap: 8px; overflow-x: auto; padding-bottom: 10px; margin-bottom: 6px;
   scrollbar-width: none; }
@@ -424,11 +450,13 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-surface-0: #10161a; --color-surface-1: #171f24; --color-surface-2: #1f292f;
-    --color-paper: #141c21; --color-text-1: #e6edf0; --color-text-2: #b3bfc5;
-    --color-text-3: #8b979d; --color-border: rgba(230,237,240,.16);
+    --color-surface-0: #15130F; --color-surface-1: #211D17; --color-surface-2: #2E2921;
+    --color-paper: #1B1813; --color-expl: #201C16;
+    --color-text-1: #F2ECE1; --color-text-2: #C4BBAE; --color-text-3: #A1988A;
+    --color-border: rgba(242,236,225,.16); --color-border-strong: rgba(242,236,225,.32);
+    --color-accent: #D9A05B; --color-accent-quiet: #3A2F21; --color-accent-strong: #F0C58B;
   }
-  .opt.picked { background: rgba(13,108,135,.28); }
+  .opt.picked { background: color-mix(in srgb, var(--color-accent) 22%, var(--color-paper)); }
 }
 `;
 }
@@ -541,7 +569,7 @@ function build() {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#0d6c87">
+<meta name="theme-color" content="#FAF7F1">
 <title>FM 보드 — 폰 교재</title>
 <style>${css}</style>
 </head>
@@ -577,7 +605,7 @@ function build() {
     <div id="contentList" class="clist"></div>
   </section>
 
-  <div class="searchbox"><input id="divSearch" type="search" placeholder="대단원 검색"></div>
+  <div class="searchbox"><input id="divSearch" type="search" placeholder="대단원 검색" aria-label="대단원 검색"></div>
   <div class="card-grid" id="divList">${divCards}</div>
   <div id="conceptBody"></div>
   <div class="topicbar" id="topicBar" hidden>
@@ -666,11 +694,10 @@ ${conceptHtml}
   // 배포 직후 옛 스크립트/목록이 캐시로 남지 않도록 빌드마다 버전을 붙인다
   const assetVersion = Date.now().toString(36);
   const buildSha = process.env.GITHUB_SHA || "";
-  // 화면 어딘가에 빌드 시각을 남겨, 어떤 판을 보고 있는지 사용자가 바로 확인할 수 있게 한다
+  // 빌드 판은 meta/version.json으로만 남기고 화면 하단에는 글을 덧대지 않는다
   const stampedHtml = html
     .replace(/__BUILD__/g, assetVersion)
-    .replace(/__SHA__/g, buildSha)
-    .replace("</body>", `<script>document.addEventListener("DOMContentLoaded",function(){var d=document.createElement("p");d.style.cssText="margin:18px 0 28px;font-size:10.5px;color:#8a949a;text-align:center";d.textContent="build " + ${JSON.stringify(assetVersion)};var m=document.querySelector("main")||document.body;m.appendChild(d);});</script></body>`);
+    .replace(/__SHA__/g, buildSha);
   fs.writeFileSync(path.join(DIST, "index.html"), stampedHtml, "utf8");
   fs.writeFileSync(path.join(DIST, "items.json"), JSON.stringify(itemsData), "utf8");
   // 브라우저가 옛 index.html 을 캐시에 들고 있어도 스스로 새 판을 받아오게 하는 표식

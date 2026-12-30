@@ -48,11 +48,22 @@
       }).join("") + "</tbody>" : "") +
       "</table></div>";
   }
+  function inlineMd(line) {
+    return line
+      .replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>")
+      .replace(/(^|[^*])\*([^*\n]+)\*(?!\*)/g, "$1<em>$2</em>");
+  }
   function mdHtml(text) {
     var lines = esc(text).replace(/\r/g, "").split("\n");
     var out = [];
     for (var i = 0; i < lines.length; i += 1) {
-      if (!isTableRow(lines[i])) { out.push(lines[i]); continue; }
+      if (!isTableRow(lines[i])) {
+        var line = lines[i];
+        var heading = line.match(/^#{1,6}\s+(.+)$/);
+        if (heading) out.push('<strong class="md-heading">' + inlineMd(heading[1]) + '</strong>');
+        else out.push(inlineMd(line));
+        continue;
+      }
       var rows = [];
       while (i < lines.length && isTableRow(lines[i])) { rows.push(tableCells(lines[i])); i += 1; }
       i -= 1;
