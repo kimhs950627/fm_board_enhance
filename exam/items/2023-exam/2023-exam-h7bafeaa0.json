@@ -3,10 +3,10 @@
  "qnum": null,
  "stem": "몬테지아 골절 손상되는 신경은?",
  "options": [],
- "answer": null,
+ "answer": "후골간신경",
  "answer_source": null,
- "explanation": "몬테지아 골절은 척골 근위부 골절과 요골두 탈구가 동반되는 손상이다. 요골 신경 또는 후골간신경 손상이 흔히 동반되어 손목과 손가락 신전 약화를 확인해야 한다. 전형적으로 전완부 변형과 요골두 탈구 소견을 영상에서 평가한다. 신경혈관 상태를 확인하고 정복 및 고정 여부를 결정하며, 수술적 정복이 필요한 경우가 많다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "첨부 X선에서 근위 척골 골절과 요골두 탈구가 의심되는 몬테지아 골절 소견이다. 몬테지아 골절에서는 요골신경의 깊은가지가 후골간신경으로 이어지며 요골두 주변을 지나므로 탈구된 요골두에 의해 압박·견인 손상을 받기 쉽다. 후골간신경은 주로 운동신경으로 엄지·손가락 펴기 약화를 일으키고 피부 감각은 비교적 보존된다. 실제 진료에서는 정면·측면 영상에서 요골두 정렬을 확인하고 정복 전후 신경학적 검사를 기록해야 한다.\n\n※ Vera Health에 X선 사진을 첨부해 판독·질의한 결과를 반영했습니다.",
+ "explanation_source": "vera+vision+ai",
  "images_hint": [],
  "flags": [
   "options_incomplete",
@@ -22,5 +22,8 @@
  "stem_clean": "몬테지아 골절에서 손상되는 신경은?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam/p0038-m1.webp"
+ ]
 }

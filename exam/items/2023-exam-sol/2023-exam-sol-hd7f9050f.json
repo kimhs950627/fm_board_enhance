@@ -21,5 +21,8 @@
  "stem_clean": "손목에 결절(ganglion)이 있는 여성이 경미한 불편감과 튀어나온 덩이를 주소로 내원하였다. 처치는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-exam-sol/p0091-1-c.webp"
+ ]
 }

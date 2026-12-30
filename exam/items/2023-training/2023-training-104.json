@@ -39,5 +39,8 @@
   "갑상선 세침검사",
   "목 전산화단층촬영"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-training/p0093-1.webp"
+ ]
 }

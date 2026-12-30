@@ -17,12 +17,12 @@
  "slug": "2023-exam",
  "id": "2023-exam-144",
  "answer_raw": "아지스로마이신",
- "images": [
-  "exam/images/2023-exam/p0048-1.webp"
- ],
  "stem_raw": "임산부 쯔쯔가무시 치료는?",
  "stem_clean": "임산부의 쯔쯔가무시 치료는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "explanation_images": [
+  "exam/images/2023-exam/p0048-1.webp"
+ ]
 }

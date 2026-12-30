@@ -23,5 +23,9 @@
  "options_clean": [],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['syndrome'] extra=[]",
- "images": []
+ "images": [
+  "exam/images/2023-exam/p0024-1.webp",
+  "exam/images/2023-exam/p0024-2.webp",
+  "exam/images/2023-exam/p0024-3.webp"
+ ]
 }

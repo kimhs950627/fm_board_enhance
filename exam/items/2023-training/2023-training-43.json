@@ -39,5 +39,8 @@
   "복부 CT",
   "종양표지자검사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2023-training/p0040-1.webp"
+ ]
 }

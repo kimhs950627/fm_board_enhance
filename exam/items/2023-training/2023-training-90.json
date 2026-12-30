@@ -36,7 +36,6 @@
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['cl-139'] extra=['139']",
  "images": [
-  "exam/images/2023-training/p0080-m1.webp",
   "exam/images/2023-training/p0080-m2.webp"
  ]
 }
