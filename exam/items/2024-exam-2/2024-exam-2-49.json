@@ -41,7 +41,8 @@
  "rewrite": "raw",
  "answer_restored": "5",
  "image_note": "원문 그림 메모: 그림 8 혈압의 정도와 심뇌혈관 위험도에 따른 단일 또는 병용약의 선택",
- "images": [
+ "images": [],
+ "explanation_images": [
   "exam/images/2024-exam-2/p0050-m1.webp"
  ]
 }

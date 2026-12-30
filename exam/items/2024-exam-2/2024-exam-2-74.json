@@ -40,7 +40,8 @@
  ],
  "rewrite": "raw",
  "answer_restored": "3",
- "images": [
+ "images": [],
+ "explanation_images": [
   "exam/images/2024-exam-2/p0075-m1.webp"
  ]
 }

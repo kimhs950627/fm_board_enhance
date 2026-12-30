@@ -34,7 +34,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['ray'] extra=['air', 'x-ray']",
- "images": [
-  "exam/images/2024-exam-kmc/p0049-m1.webp"
- ]
+ "images": []
 }
