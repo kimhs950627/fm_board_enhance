@@ -1,5 +1,5 @@
 {
- "src_page": null,
+ "src_page": 57,
  "qnum": "38",
  "stem": "18세 여자가 10일 전부터 기침과 코막힘이 있다. 가래는 거의 없지만 목뒤로 뼈가 뼈는 느낌이 있다. 재채기는 오른 은 없다. 얼굴 양쪽에 뺨 부위에서 딱지가 있다. 약국에서 약을 사서 복용하였으나 호전이 없다. 혈압 124/75 mmHg, 맥박 94회/분, 호흡 14회/분, 체온 37.8℃이다. 후비루는 없고, 양쪽 뺨에서 압통이 있다. 양쪽 아랫니 앞에서 흰줄이 만져지고 누르면 압통이 있다. 호흡음은 정상이고 심잡음은 없다. 혈액 검사 결과는 다음과 같다. 두경(transillumination) <사진 1>과 가슴 X선 <사진 2>, Water's view X선 <사진 3>이다. 치료는? Hb 13.5 g/dL, Hct 40.3%, WBC 10,000/mm³ (neut 54.8%, lympho 22.1%, monocyte 16.7%, eosinophil 6.3%), platelet 151,000/mm³, ESR 16 mm/hr, hs-CRP 0.86 mg/dL (참고치, <1.0)",
  "options": [],
@@ -21,5 +21,8 @@
  "stem_clean": "18세 여자가 10일 전부터 기침과 코막힘이 있다. 가래는 거의 없지만 목뒤로 뼈가 뼈는 느낌이 있다. 재채기는 오른 은 없다. 얼굴 양쪽에 뺨 부위에서 딱지가 있다. 약국에서 약을 사서 복용하였으나 호전이 없다. 혈압 124/75 mmHg, 맥박 94회/분, 호흡 14회/분, 체온 37.8℃이다. 후비루는 없고, 양쪽 뺨에서 압통이 있다. 양쪽 아랫니 앞에서 흰줄이 만져지고 누르면 압통이 있다. 호흡음은 정상이고 심잡음은 없다. 혈액 검사 결과는 다음과 같다. 두경(transillumination) <사진 1>과 가슴 X선 <사진 2>, Water's view X선 <사진 3>이다. 치료는? Hb 13.5 g/dL, Hct 40.3%, WBC 10,000/mm³ (neut 54.8%, lympho 22.1%, monocyte 16.7%, eosinophil 6.3%), platelet 151,000/mm³, ESR 16 mm/hr, hs-CRP 0.86 mg/dL (참고치, <1.0)",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "images": [
+  "exam/images/2025-training-2-add/p0057-m1.webp"
+ ]
 }

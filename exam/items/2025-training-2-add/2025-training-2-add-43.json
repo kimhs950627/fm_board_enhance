@@ -1,5 +1,5 @@
 {
- "src_page": null,
+ "src_page": 67,
  "qnum": "43",
  "stem": "69세 여자가 2주 전부터 간헐적으로 기침을 한다. 고혈압, 이상지질혈증, 갑상선저하증, 폐결핵으로 인한 폐섬유화, 폐기종, 비타민 D 결핍, 비타민 B12 결핍, 철 결핍성 빈혈로 약을 복용 중이다. 키는 150 cm이고 몸무게는 48.9 kg이다. 혈압 150/90 mmHg, 맥박 66회/분, 호흡 20회/분, 체온 37.0°C이다. 흉부 X선 사진은 다음과 같다. 이 여자에서 가장 의심되는 폐 질환은?",
  "options": [],
@@ -22,5 +22,8 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "3"
+ "answer_restored": "3",
+ "images": [
+  "exam/images/2025-training-2-add/p0067-m1.webp"
+ ]
 }

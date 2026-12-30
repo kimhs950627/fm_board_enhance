@@ -35006,10 +35006,10 @@
   "kind": "인트레이닝",
   "part": "문제",
   "qnum": "38",
-  "src_page": null,
+  "src_page": 57,
   "has_answer": false,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "concept_only",
    "options_incomplete"
@@ -35022,10 +35022,10 @@
   "kind": "인트레이닝",
   "part": "문제",
   "qnum": "43",
-  "src_page": null,
+  "src_page": 67,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "concept_only",
    "options_incomplete"
