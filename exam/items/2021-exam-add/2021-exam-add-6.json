@@ -1,0 +1,43 @@
+{
+ "src_page": null,
+ "qnum": "1교시 97",
+ "stem": "간찰진. 62세 여자환자가 겨드랑이 피부 병변을 주소로 내원하였다. 점히는 부위가 처음에는 화끈거리고 가렵다가 시간이 지나면서 짓무르고 진물이 흘렀다. 환자는 당뇨 진단을 받았으며, 158cm, 70kg 이었다. 치료는?",
+ "options": [
+  "doxycyclin",
+  "erythromycin",
+  "sulfonimide",
+  "ketoconazole ???",
+  "steroid?? (prednisolone?)"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "간찰진은 피부가 접히는 부위에서 마찰과 습기, 열이 작용해 발생하는 염증성 피부질환으로 비만과 당뇨가 위험인자가 될 수 있다. 겨드랑이 등에 화끈거림과 가려움, 짓무름, 진물이 나타나며 세균이나 칸디다에 의한 2차 감염을 감별해야 한다. 치료는 습기와 마찰을 줄이고 피부를 건조하게 유지하면서 국소 항염증제와 감염 동반 여부에 따른 처치를 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "answer_missing",
+  "concept_only"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-6",
+ "stem_raw": "간찰진. 62세 여자환자가 겨드랑이 피부 병변을 주소로 내원하였다. 점히는 부위가 처음에는 화끈거리고 가렵다가 시간이 지나면서 짓무르고 진물이 흘렀다. 환자는 당뇨 진단을 받았으며, 158cm, 70kg 이었다. 치료는?",
+ "stem_clean": "간찰진. 62세 여자환자가 겨드랑이 피부 병변을 주소로 내원하였다. 점히는 부위가 처음에는 화끈거리고 가렵다가 시간이 지나면서 짓무르고 진물이 흘렀다. 환자는 당뇨 진단을 받았으며, 158cm, 70kg 이었다. 치료는?",
+ "options_raw": [
+  "doxycyclin",
+  "erythromycin",
+  "sulfonimide",
+  "ketoconazole ???",
+  "steroid?? (prednisolone?)"
+ ],
+ "options_clean": [
+  "doxycyclin",
+  "erythromycin",
+  "sulfonimide",
+  "ketoconazole ???",
+  "steroid?? (prednisolone?)"
+ ],
+ "rewrite": "raw"
+}

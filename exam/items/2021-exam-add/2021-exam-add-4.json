@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "1교시 86",
+ "stem": "30대 남자 간헐적인 복부 불편감으로 시행한 검사상 AST/ALT 60/80 HbA1c 6.3 이외 기본적인 Lab들 및 viral marker 쭉 있었고 모두 정상소견. Lipid profile 있었는데 계산해 보면 LDL 타겟안에 들고 있었습니다 키 170cm, 86kg. 적절한 치료는?",
+ "options": [
+  "라미부딘",
+  "지도부딘",
+  "운동요법",
+  "스타틴"
+ ],
+ "answer": "운동요법",
+ "answer_source": null,
+ "explanation": "복원된 답: 3) 운동요법. 추론한 답: 3) 운동요법. 비만과 대사 위험을 동반한 지방간질환에서 근거는 생활습관 교정과 동반질환 관리를 일차 치료로 제시한다. 운동은 체중 감량과 대사 개선을 위한 기본 중재이며, 항바이러스제는 바이러스 간염이 아니므로 적절하지 않다. LDL이 목표 범위이고 간수치 상승이 지방간과 관련된 상황이므로 스타틴을 우선 추가하기보다 운동요법이 맞다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-4",
+ "stem_raw": "30대 남자 간헐적인 복부 불편감으로 시행한 검사상 AST/ALT 60/80 HbA1c 6.3 이외 기본적인 Lab들 및 viral marker 쭉 있었고 모두 정상소견. Lipid profile 있었는데 계산해 보면 LDL 타겟안에 들고 있었습니다 키 170cm, 86kg. 적절한 치료는?",
+ "stem_clean": "30대 남자 간헐적인 복부 불편감으로 시행한 검사상 AST/ALT 60/80 HbA1c 6.3 이외 기본적인 Lab들 및 viral marker 쭉 있었고 모두 정상소견. Lipid profile 있었는데 계산해 보면 LDL 타겟안에 들고 있었습니다 키 170cm, 86kg. 적절한 치료는?",
+ "options_raw": [
+  "라미부딘",
+  "지도부딘",
+  "운동요법",
+  "스타틴"
+ ],
+ "options_clean": [
+  "라미부딘",
+  "지도부딘",
+  "운동요법",
+  "스타틴"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "운동요법",
+ "answer_inferred": "3) 운동요법"
+}

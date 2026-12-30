@@ -1,0 +1,44 @@
+{
+ "src_page": null,
+ "qnum": "2교시 R형 2",
+ "stem": "28세 여자가 우측 유두 혈성분비물 주소로 내원하였다. 유두하부에 2.5cm mass 만져졌음. 진단은?",
+ "options": [
+  "acute mastitis",
+  "breast abscess",
+  "galactocele",
+  "intraductal papilloma",
+  "invasive ductal carcinoma"
+ ],
+ "answer": "intraductal papilloma",
+ "answer_source": null,
+ "explanation": "복원된 답: 4) intraductal papilloma. 추론한 답: 4) intraductal papilloma. 젊은 여성에서 한쪽 유두의 혈성 분비물과 유두하부 종괴가 함께 나타나는 것은 유관내 유두종의 전형적인 임상 양상이다. 급성 유방염이나 유방농양은 염증 증상이, 유즙류는 수유력이, 침윤성 유관암은 고령이나 악성 영상 소견이 상대적으로 중요하므로 제시된 상황에서는 유관내 유두종이 가장 타당하다. 확진에는 영상과 조직검사가 필요하지만 선택지 중에서는 유관내 유두종이 가장 적합하다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-67",
+ "stem_raw": "28세 여자가 우측 유두 혈성분비물 주소로 내원하였다. 유두하부에 2.5cm mass 만져졌음. 진단은?",
+ "stem_clean": "28세 여자가 우측 유두 혈성분비물 주소로 내원하였다. 유두하부에 2.5cm mass 만져졌음. 진단은?",
+ "options_raw": [
+  "acute mastitis",
+  "breast abscess",
+  "galactocele",
+  "intraductal papilloma",
+  "invasive ductal carcinoma"
+ ],
+ "options_clean": [
+  "acute mastitis",
+  "breast abscess",
+  "galactocele",
+  "intraductal papilloma",
+  "invasive ductal carcinoma"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "intraductal papilloma",
+ "answer_inferred": "4) intraductal papilloma"
+}

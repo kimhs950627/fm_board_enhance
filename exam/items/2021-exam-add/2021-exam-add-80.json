@@ -1,0 +1,27 @@
+{
+ "src_page": null,
+ "qnum": "130",
+ "stem": "증례설명은 기억안나는데 PCKD CT coronal view 문제였고 환자에서 시행해야 할 검사는?",
+ "options": [],
+ "answer": "뇌mri",
+ "answer_source": null,
+ "explanation": "다낭성 콩팥병은 영상에서 양측성 낭성 변화가 확인되는 유전성 질환으로, 고혈압 조절이 말기신장질환으로의 진행을 늦추는 데 중요하다. 두개내 동맥류 동반 가능성을 평가하기 위해 뇌 MRI를 고려하며, 가족력과 신경 증상도 함께 확인한다. 신장 기능과 혈압, 낭성 변화의 합병증을 추적 관찰한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "options_incomplete",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-80",
+ "stem_raw": "증례설명은 기억안나는데 PCKD CT coronal view 문제였고 환자에서 시행해야 할 검사는?",
+ "stem_clean": "증례설명은 기억안나는데 PCKD CT coronal view 문제였고 환자에서 시행해야 할 검사는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "뇌mri"
+}

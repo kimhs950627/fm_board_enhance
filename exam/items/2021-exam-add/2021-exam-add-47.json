@@ -1,0 +1,43 @@
+{
+ "src_page": null,
+ "qnum": "29",
+ "stem": "79세 남성이 의식 혼수상태인 채로 실려왔다. 소변량이 하루 400cc 이하를 보였다. 원인은? Lab: Na/K/Cl 158/3.1/137, HCO3- 18, 소변 Na 10meq/L",
+ "options": [
+  "설사",
+  "요붕증",
+  "이뇨제",
+  "만성신질환",
+  "감상선저하증"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "의식저하와 소변량 감소가 동반되면 수분 상태와 전해질, 신기능을 함께 평가한다. 혈청 나트륨 상승과 소변 나트륨 저하가 있으면 수분 부족을 고려할 수 있다. 저칼륨혈증은 3.5 mEq/L 미만으로 정의되며 구토 등이 위험인자가 될 수 있다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "answer_missing",
+  "concept_only"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-47",
+ "stem_raw": "79세 남성이 의식 혼수상태인 채로 실려왔다. 소변량이 하루 400cc 이하를 보였다. 원인은? Lab: Na/K/Cl 158/3.1/137, HCO3- 18, 소변 Na 10meq/L",
+ "stem_clean": "79세 남성이 의식 혼수상태인 채로 실려왔다. 소변량이 하루 400cc 이하를 보였다. 원인은? Lab: Na/K/Cl 158/3.1/137, HCO3- 18, 소변 Na 10meq/L",
+ "options_raw": [
+  "설사",
+  "요붕증",
+  "이뇨제",
+  "만성신질환",
+  "감상선저하증"
+ ],
+ "options_clean": [
+  "설사",
+  "요붕증",
+  "이뇨제",
+  "만성신질환",
+  "감상선저하증"
+ ],
+ "rewrite": "raw"
+}

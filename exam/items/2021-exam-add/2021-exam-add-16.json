@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "96",
+ "stem": "주상골 골절 문제였습니다. X-ray 상 fx 소견 없었다. 넘어지면서 손목 질은 후로 anatomical snuff box 압통",
+ "options": [],
+ "answer": "2주간 석고 고정 후 x-ray f/u",
+ "answer_source": null,
+ "explanation": "주상골 골절은 넘어지면서 손을 짚은 뒤 발생할 수 있으며 해부학적 코담배갑 부위의 압통이 중요한 임상 단서이다. 초기 X선에서 골절선이 보이지 않을 수 있으므로 임상적으로 의심되면 석고 고정 후 2주 정도 뒤 재촬영하거나 추가 영상검사를 고려한다. 전위 여부와 혈류 공급 특성을 고려해 보존적 고정 또는 수술적 치료를 결정한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete_options"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-16",
+ "stem_raw": "주상골 골절 문제였습니다. X-ray 상 fx 소견 없었다. 넘어지면서 손목 질은 후로 anatomical snuff box 압통",
+ "stem_clean": "주상골 골절 문제였습니다. X-ray 상 fx 소견 없었다. 넘어지면서 손목 질은 후로 anatomical snuff box 압통",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "2주간 석고 고정 후 x-ray f/u"
+}

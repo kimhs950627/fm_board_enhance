@@ -1,0 +1,44 @@
+{
+ "src_page": null,
+ "qnum": "51",
+ "stem": "26세 여자 두통이 심해서 왔다. 두통은 3년전부터 시작되었고 옥신거리는 양상이다. 월경 전에 더 심한 듯 하고 최근에는 일상이 힘든 정도 아픈시간이 길어지고 횟수도 잦아졌다. 기저로 천식. 비만이 있다. 1차 선택 약제는?",
+ "options": [
+  "propranolol",
+  "amitriptyline",
+  "topiramate",
+  "valproic acid",
+  "acetaminophen"
+ ],
+ "answer": "3",
+ "answer_source": null,
+ "explanation": "복원된 답: 3) topiramate. 추론한 답: 3) topiramate. 박동성 두통이 월경 전 악화되고 최근 빈도와 지속시간이 늘어 일상 기능을 저하시키므로 편두통 예방치료 적응을 고려한다. 근거는 프로프라놀롤·토피라메이트·아미트립틸린을 예방 1차 약물로 제시하고, 베타차단제는 천식에서 주의하며 발프로산은 임신 가능 여성에서 피하도록 한다. 천식과 비만이 있는 젊은 여성에서는 프로프라놀롤과 발프로산이 불리하고, 아세트아미노펜은 급성기 진통제이므로 예방 1차 선택으로는 토피라메이트가 가장 타당하다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-19",
+ "stem_raw": "26세 여자 두통이 심해서 왔다. 두통은 3년전부터 시작되었고 옥신거리는 양상이다. 월경 전에 더 심한 듯 하고 최근에는 일상이 힘든 정도 아픈시간이 길어지고 횟수도 잦아졌다. 기저로 천식. 비만이 있다. 1차 선택 약제는?",
+ "stem_clean": "26세 여자 두통이 심해서 왔다. 두통은 3년전부터 시작되었고 옥신거리는 양상이다. 월경 전에 더 심한 듯 하고 최근에는 일상이 힘든 정도 아픈시간이 길어지고 횟수도 잦아졌다. 기저로 천식. 비만이 있다. 1차 선택 약제는?",
+ "options_raw": [
+  "propranolol",
+  "amitriptyline",
+  "topiramate",
+  "valproic acid",
+  "acetaminophen"
+ ],
+ "options_clean": [
+  "propranolol",
+  "amitriptyline",
+  "topiramate",
+  "valproic acid",
+  "acetaminophen"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3",
+ "answer_inferred": "3) topiramate"
+}

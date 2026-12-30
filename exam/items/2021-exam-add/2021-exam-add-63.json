@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "94",
+ "stem": "젊은 남성이 오른쪽 어깨를 다쳐 내원하였다. 삼각근 부근이 평평해지고 견봉 바로 밑이 옴폭 들어가 있었다. 환자는 내전 및 내회전 시 통증이 심해졌고 어깨 전방 불안정 검사 (anterior apprehension test) 상 전방으로 힘을 가할 때 어깨에 힘을 주어 저항하였다. 올바른 처치는?",
+ "options": [],
+ "answer": "엎드려 손목에 추 매달기",
+ "answer_source": null,
+ "explanation": "어깨 통증과 운동제한에서는 Neer 및 Hawkins 검사로 충돌증후군을, Drop Arm 검사로 회전근개 파열을 감별한다. 흉곽출구증후군은 Roos test, 유착성 관절낭염은 Apley Scratch Test와 운동범위 검사로 평가한다. 전방 불안정 검사 소견과 삼각근 평평함, 견봉하 함몰에 대한 처치 내용은 참고교재에 제시되어 있지 않다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "no_options"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-63",
+ "stem_raw": "젊은 남성이 오른쪽 어깨를 다쳐 내원하였다. 삼각근 부근이 평평해지고 견봉 바로 밑이 옴폭 들어가 있었다. 환자는 내전 및 내회전 시 통증이 심해졌고 어깨 전방 불안정 검사 (anterior apprehension test) 상 전방으로 힘을 가할 때 어깨에 힘을 주어 저항하였다. 올바른 처치는?",
+ "stem_clean": "젊은 남성이 오른쪽 어깨를 다쳐 내원하였다. 삼각근 부근이 평평해지고 견봉 바로 밑이 옴폭 들어가 있었다. 환자는 내전 및 내회전 시 통증이 심해졌고 어깨 전방 불안정 검사 (anterior apprehension test) 상 전방으로 힘을 가할 때 어깨에 힘을 주어 저항하였다. 올바른 처치는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "엎드려 손목에 추 매달기"
+}

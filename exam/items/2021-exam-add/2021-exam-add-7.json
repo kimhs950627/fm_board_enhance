@@ -1,0 +1,39 @@
+{
+ "src_page": null,
+ "qnum": "109",
+ "stem": "중년 여자 환자 히스토리가 RA도 아닌것이 OA도 아닌것이 진찰상 손에 결절이 있다 양쪽 손 사진 x-ray 올려놨는데 bone 주위로 결절같은게 있었음??",
+ "options": [
+  "RA",
+  "OA",
+  "칼슘 피로인산염 관절염"
+ ],
+ "answer": "5",
+ "answer_source": null,
+ "explanation": "복원된 답: 5) 제시되지 않은 선택지. 추론한 답: 2) 골관절염. 제시된 보기에는 5번이 없어 복원 답과 번호를 직접 맞출 수 없지만, 중년 여성의 손 결절과 양측 손 X선의 뼈 주변 변화는 손 골관절염의 결절성 변화와 부합한다. 근거는 손 골관절염을 손 통증·강직과 Heberden/Bouchard 결절, 관절 비대, DIP 침범으로 진단하고 X선을 확진·감별에 사용한다고 설명한다. RA는 염증성 다관절 침범과 MCP·손목 침범이 특징이고 칼슘 피로인산염 관절염은 급성 단관절염 감별에서 결정 검사로 구분하는 질환이다. 따라서 문구 기준으로는 OA가 가장 타당하다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented",
+  "추정"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-7",
+ "stem_raw": "중년 여자 환자 히스토리가 RA도 아닌것이 OA도 아닌것이 진찰상 손에 결절이 있다 양쪽 손 사진 x-ray 올려놨는데 bone 주위로 결절같은게 있었음??",
+ "stem_clean": "중년 여자 환자 히스토리가 RA도 아닌것이 OA도 아닌것이 진찰상 손에 결절이 있다 양쪽 손 사진 x-ray 올려놨는데 bone 주위로 결절같은게 있었음??",
+ "options_raw": [
+  "RA",
+  "OA",
+  "칼슘 피로인산염 관절염"
+ ],
+ "options_clean": [
+  "RA",
+  "OA",
+  "칼슘 피로인산염 관절염"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "5",
+ "answer_inferred": "2) 골관절염"
+}

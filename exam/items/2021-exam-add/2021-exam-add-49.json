@@ -1,0 +1,44 @@
+{
+ "src_page": null,
+ "qnum": "28",
+ "stem": "50대 남자 이상지질혈증으로 3개월 동안 생활습관 관리 및 체중조절 후 f/u 함. f/u lab 상 TG 350, HDL 45, LDL 196. 치료는?",
+ "options": [
+  "statin",
+  "ezetimibe",
+  "statin + n-3 fatty acid",
+  "statin + fibrate",
+  "statin + ezetimibe"
+ ],
+ "answer": "1",
+ "answer_source": null,
+ "explanation": "복원된 답: 1) statin. 추론한 답: 1) statin. LDL 196은 근거에서 위험도 계산 없이 최대 내약 스타틴을 고려하는 LDL ≥190 기준에 해당한다. TG 350만으로 피브레이트나 n-3 지방산 병용을 초기부터 우선할 근거는 제시되지 않았고, 에제티미브는 스타틴 후 목표 미달 시 추가한다. 따라서 생활습관 교정 후에도 LDL이 높은 이 환자에게는 스타틴 단독 시작이 가장 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-49",
+ "stem_raw": "50대 남자 이상지질혈증으로 3개월 동안 생활습관 관리 및 체중조절 후 f/u 함. f/u lab 상 TG 350, HDL 45, LDL 196. 치료는?",
+ "stem_clean": "50대 남자 이상지질혈증으로 3개월 동안 생활습관 관리 및 체중조절 후 f/u 함. f/u lab 상 TG 350, HDL 45, LDL 196. 치료는?",
+ "options_raw": [
+  "statin",
+  "ezetimibe",
+  "statin + n-3 fatty acid",
+  "statin + fibrate",
+  "statin + ezetimibe"
+ ],
+ "options_clean": [
+  "statin",
+  "ezetimibe",
+  "statin + n-3 fatty acid",
+  "statin + fibrate",
+  "statin + ezetimibe"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1",
+ "answer_inferred": "1) statin"
+}

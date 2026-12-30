@@ -1,0 +1,44 @@
+{
+ "src_page": null,
+ "qnum": "61",
+ "stem": "52세 여자 환자가 갑자기 심한 안구동통 및 두통이 있어 내원하였다. 시야는 뿌옇고 올려거림이 동반했다. 대광반사 소실, 종등도 동공확장, 주변부 결막출혈이 동반되었다. 안압은 우측 27mmHg, 좌측 25mmHg로 관측되었다. 치료는?",
+ "options": [
+  "ofloxacin",
+  "fluorometholone",
+  "pilocarpine",
+  "cyclocerine",
+  "mitomycin"
+ ],
+ "answer": "3",
+ "answer_source": null,
+ "explanation": "복원된 답: 3) pilocarpine. 추론한 답: 3) pilocarpine. 갑작스러운 심한 안통과 두통, 시야 혼탁, 중등도 동공확장과 대광반사 소실, 결막출혈 및 안압 상승은 급성 폐쇄각녹내장을 시사한다. 근거는 급성 폐쇄각녹내장을 안과 응급으로 보고 약물로 안압을 빠르게 낮춘 뒤 레이저홍채절개술이나 수술로 확정 치료한다고 설명한다. pilocarpine은 축동을 유도해 폐쇄각을 열어주는 부교감신경작용제이므로 선택지 중 적절하며, 산동을 일으키는 약제나 항생제·스테로이드 단독은 우선 치료가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-29",
+ "stem_raw": "52세 여자 환자가 갑자기 심한 안구동통 및 두통이 있어 내원하였다. 시야는 뿌옇고 올려거림이 동반했다. 대광반사 소실, 종등도 동공확장, 주변부 결막출혈이 동반되었다. 안압은 우측 27mmHg, 좌측 25mmHg로 관측되었다. 치료는?",
+ "stem_clean": "52세 여자 환자가 갑자기 심한 안구동통 및 두통이 있어 내원하였다. 시야는 뿌옇고 올려거림이 동반했다. 대광반사 소실, 종등도 동공확장, 주변부 결막출혈이 동반되었다. 안압은 우측 27mmHg, 좌측 25mmHg로 관측되었다. 치료는?",
+ "options_raw": [
+  "ofloxacin",
+  "fluorometholone",
+  "pilocarpine",
+  "cyclocerine",
+  "mitomycin"
+ ],
+ "options_clean": [
+  "ofloxacin",
+  "fluorometholone",
+  "pilocarpine",
+  "cyclocerine",
+  "mitomycin"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3",
+ "answer_inferred": "3) pilocarpine"
+}

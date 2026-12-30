@@ -1,0 +1,27 @@
+{
+ "src_page": null,
+ "qnum": "5",
+ "stem": "가정 간문맥. 아들 셋있는 할머니. 환자와의 대화에서 의사가 파악하려는 것을 묻는 문제.",
+ "options": [],
+ "answer": "가족 기능 파악",
+ "answer_source": null,
+ "explanation": "질병에 대한 가족의 정서 반응은 부정, 불안, 죄책감, 분노, 우울, 수용의 단계로 설명된다. 가족 내 관계와 역동을 파악할 때는 환자 개인뿐 아니라 가족 구성원의 정서 반응과 역할 관계를 함께 살펴야 한다. 대화에서 의사가 가족의 반응 단계와 관계 양상을 이해하려는 것인지 확인하는 관점이 필요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete",
+  "note"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-54",
+ "stem_raw": "가정 간문맥. 아들 셋있는 할머니. 환자와의 대화에서 의사가 파악하려는 것을 묻는 문제.",
+ "stem_clean": "가정 간문맥. 아들 셋있는 할머니. 환자와의 대화에서 의사가 파악하려는 것을 묻는 문제.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "가족 기능 파악"
+}

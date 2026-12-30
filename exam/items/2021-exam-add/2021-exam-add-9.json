@@ -1,0 +1,31 @@
+{
+ "src_page": null,
+ "qnum": "73",
+ "stem": "5개월여아 호흡곤란 소견 / 발열, 호흡시 chest retraction, xray 상 폐의 과팽창?",
+ "options": [
+  "세기관지염"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "영아의 급성 세기관지염은 주로 RSV 감염으로 발생하며 콧물과 재채기 같은 전구 증상 뒤에 빈호흡, 천명음, 흉부 함몰과 폐 과팽창이 나타난다. 진단은 임상 양상과 연령을 바탕으로 하며, 산소포화도와 호흡 상태를 평가해 수분 공급과 산소 치료 등 지지 요법을 시행한다. 세균성 폐렴이 의심되지 않으면 항생제는 일반적으로 필요하지 않다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete_options"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-9",
+ "stem_raw": "5개월여아 호흡곤란 소견 / 발열, 호흡시 chest retraction, xray 상 폐의 과팽창?",
+ "stem_clean": "5개월여아 호흡곤란 소견 / 발열, 호흡시 chest retraction, xray 상 폐의 과팽창?",
+ "options_raw": [
+  "세기관지염"
+ ],
+ "options_clean": [
+  "세기관지염"
+ ],
+ "rewrite": "raw"
+}

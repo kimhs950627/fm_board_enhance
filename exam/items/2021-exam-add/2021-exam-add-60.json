@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "44",
+ "stem": "79세 남성이 의식저하로 응급실에 내원하였다. 다음중 원인은? Na 158 - K 3.1- Cl 137 -HCO3 18 urine output <400/d , uNa 10",
+ "options": [
+  "설사",
+  "요붕증",
+  "이뇨제",
+  "SIADH"
+ ],
+ "answer": "1",
+ "answer_source": null,
+ "explanation": "복원된 답: 1) 설사. 추론한 답: 1) 설사. Na 158의 고나트륨혈증에 K 3.1의 저칼륨혈증, HCO3 18의 대사성 산증, 소변량 감소와 낮은 소변 Na가 동반되어 세포외액 감소와 위장관 소실을 시사한다. 요붕증은 다량의 묽은 소변을 보이고, 이뇨제는 소변 Na 증가나 다른 산염기 변화를 동반하며, SIADH는 저나트륨혈증을 일으키므로 맞지 않는다. 따라서 설사로 인한 탈수와 전해질 소실이 가장 잘 설명된다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented",
+  "answer_uncertain"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-60",
+ "stem_raw": "79세 남성이 의식저하로 응급실에 내원하였다. 다음중 원인은? Na 158 - K 3.1- Cl 137 -HCO3 18 urine output <400/d , uNa 10",
+ "stem_clean": "79세 남성이 의식저하로 응급실에 내원하였다. 다음중 원인은? Na 158 - K 3.1- Cl 137 -HCO3 18 urine output <400/d , uNa 10",
+ "options_raw": [
+  "설사",
+  "요붕증",
+  "이뇨제",
+  "SIADH"
+ ],
+ "options_clean": [
+  "설사",
+  "요붕증",
+  "이뇨제",
+  "SIADH"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1",
+ "answer_inferred": "1) 설사"
+}

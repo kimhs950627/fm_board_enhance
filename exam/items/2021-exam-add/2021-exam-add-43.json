@@ -1,0 +1,27 @@
+{
+ "src_page": null,
+ "qnum": "42",
+ "stem": "강박장애 문제 치료는?",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "강박장애는 과도하고 비현실적인 강박 사고와 행동을 억제하려 하지만 실패하는 상태이다. 치료에는 약물치료와 행동치료가 있으며 SSRI나 TCA 계열 약물, 노출 및 반응 방지 치료가 사용된다. 강박성 인격장애는 자아 동질성을 보여 감별이 필요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "ambiguous_qnum",
+  "concept_only",
+  "fragment",
+  "no_options"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-43",
+ "stem_raw": "강박장애 문제 치료는?",
+ "stem_clean": "강박장애 문제 치료는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw"
+}

@@ -1,0 +1,27 @@
+{
+ "src_page": null,
+ "qnum": "32",
+ "stem": "난환 1개월 전부터 딸이 많아지고 갈비뼈 물건을 사고 잠을 안자고 행동이 분주해짐. 진단은?",
+ "options": [],
+ "answer": "4",
+ "answer_source": null,
+ "explanation": "갑상선 기능항진증에서는 체중 감소, 더위 민감성, 빈맥, 손 떨림, 불안과 과다활동이 나타난다. 그레이브스병은 항진증의 가장 흔한 원인이며 TSH 저하와 Free T4/T3 상승, TSH 수용체 항체 양성을 보인다. 임상 증상과 갑상선 기능 검사, 항체 및 영상 소견을 종합해 원인을 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "answer_uncertain",
+  "concept_only",
+  "options_missing"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-35",
+ "stem_raw": "난환 1개월 전부터 딸이 많아지고 갈비뼈 물건을 사고 잠을 안자고 행동이 분주해짐. 진단은?",
+ "stem_clean": "난환 1개월 전부터 딸이 많아지고 갈비뼈 물건을 사고 잠을 안자고 행동이 분주해짐. 진단은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "4"
+}

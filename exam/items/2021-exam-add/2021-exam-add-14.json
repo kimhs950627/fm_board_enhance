@@ -1,0 +1,35 @@
+{
+ "src_page": null,
+ "qnum": "2",
+ "stem": "여자 환자가 이유 없이 계속 짜증이남. 남편과 아이한테도 짜증나고 예민해지는 등등의 내용...",
+ "options": [
+  "강박장애",
+  "병불안장애"
+ ],
+ "answer": "병불안장애",
+ "answer_source": null,
+ "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete_options"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-14",
+ "stem_raw": "여자 환자가 이유 없이 계속 짜증이남. 남편과 아이한테도 짜증나고 예민해지는 등등의 내용...",
+ "stem_clean": "여자 환자가 이유 없이 계속 짜증이남. 남편과 아이한테도 짜증나고 예민해지는 등등의 내용...",
+ "options_raw": [
+  "강박장애",
+  "병불안장애"
+ ],
+ "options_clean": [
+  "강박장애",
+  "병불안장애"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "병불안장애"
+}

@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "8",
+ "stem": "만성 신부전으로 혈액투석중인 50세 여자 환자의 혈액검사 결과이다. 치료는? Hb 9.0, WBC 4500, PLT 150000 MCV 90, MCH 33 Ferritin 170, TIBC 320",
+ "options": [
+  "Folate 경구투여",
+  "비타민 B12 근육주사",
+  "Erythropoietin 정맥주사",
+  "Ferrous sulfate 경구투여",
+  "Sodium ferric gluconate 정맥주사"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-71",
+ "stem_raw": "만성 신부전으로 혈액투석중인 50세 여자 환자의 혈액검사 결과이다. 치료는? Hb 9.0, WBC 4500, PLT 150000 MCV 90, MCH 33 Ferritin 170, TIBC 320",
+ "stem_clean": "만성 신부전으로 혈액투석중인 50세 여자 환자의 혈액검사 결과이다. 치료는? Hb 9.0, WBC 4500, PLT 150000 MCV 90, MCH 33 Ferritin 170, TIBC 320",
+ "options_raw": [
+  "Folate 경구투여",
+  "비타민 B12 근육주사",
+  "Erythropoietin 정맥주사",
+  "Ferrous sulfate 경구투여",
+  "Sodium ferric gluconate 정맥주사"
+ ],
+ "options_clean": [
+  "Folate 경구투여",
+  "비타민 B12 근육주사",
+  "Erythropoietin 정맥주사",
+  "Ferrous sulfate 경구투여",
+  "Sodium ferric gluconate 정맥주사"
+ ],
+ "rewrite": "raw"
+}

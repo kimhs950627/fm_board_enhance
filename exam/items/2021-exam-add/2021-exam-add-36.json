@@ -1,0 +1,43 @@
+{
+ "src_page": null,
+ "qnum": "23",
+ "stem": "64세 남자 환자가 다리가 아프다고 내원하였다. 20년전부터 당뇨를 앓고 있으며 인슐린으로 조절중이다. 발목 아래 양쪽 반사 소실 되었고 무릎 아래로는 진동 감각이 소실 되었다. 현재 HbA1c 9.4% 소변 알부민 100mg/dL 일 때 알맞은 치료는?",
+ "options": [
+  "Tramadol",
+  "Pregabalin",
+  "Naproxen",
+  "Acetaminophen",
+  "Fluoxetine"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "장기간 당뇨병에서는 말초신경병증과 당뇨병성 신증 같은 만성 합병증이 발생할 수 있다. 말초신경병증은 반사 소실과 진동 감각 저하로 나타나고, 신증은 알부민뇨로 평가한다. 혈당 조절 상태와 신기능, 알부민뇨를 함께 확인하며 합병증 진행을 평가한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "no_answer"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-36",
+ "stem_raw": "64세 남자 환자가 다리가 아프다고 내원하였다. 20년전부터 당뇨를 앓고 있으며 인슐린으로 조절중이다. 발목 아래 양쪽 반사 소실 되었고 무릎 아래로는 진동 감각이 소실 되었다. 현재 HbA1c 9.4% 소변 알부민 100mg/dL 일 때 알맞은 치료는?",
+ "stem_clean": "64세 남자 환자가 다리가 아프다고 내원하였다. 20년전부터 당뇨를 앓고 있으며 인슐린으로 조절중이다. 발목 아래 양쪽 반사 소실 되었고 무릎 아래로는 진동 감각이 소실 되었다. 현재 HbA1c 9.4% 소변 알부민 100mg/dL 일 때 알맞은 치료는?",
+ "options_raw": [
+  "Tramadol",
+  "Pregabalin",
+  "Naproxen",
+  "Acetaminophen",
+  "Fluoxetine"
+ ],
+ "options_clean": [
+  "Tramadol",
+  "Pregabalin",
+  "Naproxen",
+  "Acetaminophen",
+  "Fluoxetine"
+ ],
+ "rewrite": "raw"
+}

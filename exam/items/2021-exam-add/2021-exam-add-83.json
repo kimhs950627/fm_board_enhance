@@ -1,0 +1,39 @@
+{
+ "src_page": null,
+ "qnum": "103",
+ "stem": "19세 여환이 이마에 구진과 면포로 내원. 결절없음. 치료는?",
+ "options": [
+  "tretinoin 연고",
+  "clindamycin 경구",
+  "isotretinoin 경구"
+ ],
+ "answer": "tretinoin 연고",
+ "answer_source": null,
+ "explanation": "복원된 답: 1) tretinoin 연고. 추론한 답: 1) tretinoin 연고. 이마의 구진과 면포만 있고 결절이 없는 경우 경도 또는 면포성 여드름으로 볼 수 있다. 근거에서 경도·면포성 여드름의 중심 치료는 국소 레티노이드이며, 경구 항생제는 제한적으로 국소제와 병용한다. 이소트레티노인은 중증이거나 표준 치료에 실패한 경우에 권고되므로 이 환자에게는 국소 tretinoin이 가장 타당하다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-83",
+ "stem_raw": "19세 여환이 이마에 구진과 면포로 내원. 결절없음. 치료는?",
+ "stem_clean": "19세 여환이 이마에 구진과 면포로 내원. 결절없음. 치료는?",
+ "options_raw": [
+  "tretinoin 연고",
+  "clindamycin 경구",
+  "isotretinoin 경구"
+ ],
+ "options_clean": [
+  "tretinoin 연고",
+  "clindamycin 경구",
+  "isotretinoin 경구"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "tretinoin 연고",
+ "answer_inferred": "1) tretinoin 연고"
+}

@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "16",
+ "stem": "50대 여자 오른쪽 어깨통증으로 내원함. 엑스레이상 우측 humerus에 석회.",
+ "options": [],
+ "answer": "다. 석회성 건염",
+ "answer_source": null,
+ "explanation": "어깨통증과 운동제한이 있을 때 능동·수동 운동범위를 모두 평가하고 외회전 감소가 두드러지는지 확인한다. 유착성 관절낭염은 모든 운동범위가 감소하는 양상으로, 흉곽출구 증후군은 Roos test와 영상검사로 평가한다. 충돌증후군과 회전근개 문제는 Neer, Hawkins, Drop Arm 검사 결과를 함께 해석해 감별한다. 제공된 교재에는 석회화 병변 자체의 해석은 제시되지 않는다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-50",
+ "stem_raw": "50대 여자 오른쪽 어깨통증으로 내원함. 엑스레이상 우측 humerus에 석회.",
+ "stem_clean": "50대 여자 오른쪽 어깨통증으로 내원함. 엑스레이상 우측 humerus에 석회.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "다. 석회성 건염"
+}

@@ -1,0 +1,28 @@
+{
+ "src_page": null,
+ "qnum": "105",
+ "stem": "가슴에 부드럽게 잘만져지는 종괴 통증없음 8개월전까지 수유. 녹색 크림같은 양상으로 나옴.",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "수유 중 또는 수유 직후 부드럽고 잘 만져지는 무통성 종괴와 녹색 크림 같은 분비물이 나타나면 유루낭종을 고려한다. 감염 증상인 발열, 발적, 통증이 동반되지 않으면 경과관찰이 기본이며 필요할 때 내용물을 흡인한다. 양성 종괴는 피부변화 없이 움직이고 경계가 잘 지어져 있는 양상으로 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "answer_uncertain",
+  "concept_only",
+  "incomplete",
+  "note",
+  "r형"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-56",
+ "stem_raw": "가슴에 부드럽게 잘만져지는 종괴 통증없음 8개월전까지 수유. 녹색 크림같은 양상으로 나옴.",
+ "stem_clean": "가슴에 부드럽게 잘만져지는 종괴 통증없음 8개월전까지 수유. 녹색 크림같은 양상으로 나옴.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw"
+}

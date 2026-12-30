@@ -32315,5 +32315,1361 @@
   "flags": [
    "concept_only"
   ]
+ },
+ {
+  "id": "2021-exam-add-1",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "1교시 8",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented",
+   "answer_uncertain"
+  ]
+ },
+ {
+  "id": "2021-exam-add-2",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "1교시 108",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_unclear",
+   "concept_only",
+   "options_incomplete"
+  ]
+ },
+ {
+  "id": "2021-exam-add-3",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "2교시 108",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "options_incomplete"
+  ]
+ },
+ {
+  "id": "2021-exam-add-4",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "1교시 86",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented",
+   "split"
+  ]
+ },
+ {
+  "id": "2021-exam-add-5",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "2교시 86",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_unclear",
+   "concept_only",
+   "no_options"
+  ]
+ },
+ {
+  "id": "2021-exam-add-6",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "1교시 97",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_missing",
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2021-exam-add-7",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "109",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented",
+   "추정"
+  ]
+ },
+ {
+  "id": "2021-exam-add-8",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "45",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "보기일부"
+  ]
+ },
+ {
+  "id": "2021-exam-add-9",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "73",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete_options"
+  ]
+ },
+ {
+  "id": "2021-exam-add-10",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "39",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented",
+   "split"
+  ]
+ },
+ {
+  "id": "2021-exam-add-11",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "19",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete_options"
+  ]
+ },
+ {
+  "id": "2021-exam-add-12",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "33",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "no_options",
+   "split"
+  ]
+ },
+ {
+  "id": "2021-exam-add-13",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "1",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete_options",
+   "uncertain_qnum"
+  ]
+ },
+ {
+  "id": "2021-exam-add-14",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "2",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete_options"
+  ]
+ },
+ {
+  "id": "2021-exam-add-15",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "93",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete_options"
+  ]
+ },
+ {
+  "id": "2021-exam-add-16",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "96",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete_options"
+  ]
+ },
+ {
+  "id": "2021-exam-add-17",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "68",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "split"
+  ]
+ },
+ {
+  "id": "2021-exam-add-18",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "35",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2021-exam-add-19",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "51",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2021-exam-add-20",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "30",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2021-exam-add-21",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "30",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "중복번호"
+  ]
+ },
+ {
+  "id": "2021-exam-add-22",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "35",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "불완전"
+  ]
+ },
+ {
+  "id": "2021-exam-add-23",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "13",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented",
+   "중복번호"
+  ]
+ },
+ {
+  "id": "2021-exam-add-24",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "9",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "no_options"
+  ]
+ },
+ {
+  "id": "2021-exam-add-25",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "9",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2021-exam-add-26",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "57",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2021-exam-add-27",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "1",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete_options"
+  ]
+ },
+ {
+  "id": "2021-exam-add-28",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "9",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2021-exam-add-29",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "61",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2021-exam-add-30",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "12",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "split"
+  ]
+ },
+ {
+  "id": "2021-exam-add-31",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "2",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete",
+   "reconstructed"
+  ]
+ },
+ {
+  "id": "2021-exam-add-32",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "102",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete"
+  ]
+ },
+ {
+  "id": "2021-exam-add-33",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "14",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete_options"
+  ]
+ },
+ {
+  "id": "2021-exam-add-34",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "95",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2021-exam-add-35",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "32",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_uncertain",
+   "concept_only",
+   "options_missing"
+  ]
+ },
+ {
+  "id": "2021-exam-add-36",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "23",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "no_answer"
+  ]
+ },
+ {
+  "id": "2021-exam-add-37",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "76",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2021-exam-add-38",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "64",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2021-exam-add-39",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "2",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2021-exam-add-40",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "2",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete",
+   "split"
+  ]
+ },
+ {
+  "id": "2021-exam-add-41",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "1",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2021-exam-add-42",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "41",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2021-exam-add-43",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "42",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "ambiguous_qnum",
+   "concept_only",
+   "fragment",
+   "no_options"
+  ]
+ },
+ {
+  "id": "2021-exam-add-44",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "60",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "no_options"
+  ]
+ },
+ {
+  "id": "2021-exam-add-45",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "22",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "fragment",
+   "no_options"
+  ]
+ },
+ {
+  "id": "2021-exam-add-46",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "80",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete_options",
+   "split"
+  ]
+ },
+ {
+  "id": "2021-exam-add-47",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "29",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_missing",
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2021-exam-add-48",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "24",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "options_incomplete"
+  ]
+ },
+ {
+  "id": "2021-exam-add-49",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "28",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2021-exam-add-50",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "16",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "split"
+  ]
+ },
+ {
+  "id": "2021-exam-add-51",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "15",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete_options",
+   "split"
+  ]
+ },
+ {
+  "id": "2021-exam-add-52",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "16",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete_options",
+   "no_answer",
+   "split"
+  ]
+ },
+ {
+  "id": "2021-exam-add-53",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "48",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "no_options"
+  ]
+ },
+ {
+  "id": "2021-exam-add-54",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "5",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete",
+   "note"
+  ]
+ },
+ {
+  "id": "2021-exam-add-55",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "5",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete",
+   "note"
+  ]
+ },
+ {
+  "id": "2021-exam-add-56",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "105",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_uncertain",
+   "concept_only",
+   "incomplete",
+   "note",
+   "r형"
+  ]
+ },
+ {
+  "id": "2021-exam-add-57",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "44",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete_options",
+   "note"
+  ]
+ },
+ {
+  "id": "2021-exam-add-58",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "45",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete",
+   "note"
+  ]
+ },
+ {
+  "id": "2021-exam-add-59",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "45",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete",
+   "note"
+  ]
+ },
+ {
+  "id": "2021-exam-add-60",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "44",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented",
+   "answer_uncertain"
+  ]
+ },
+ {
+  "id": "2021-exam-add-61",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "85",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2021-exam-add-62",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "62",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "fragment"
+  ]
+ },
+ {
+  "id": "2021-exam-add-63",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "94",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "no_options"
+  ]
+ },
+ {
+  "id": "2021-exam-add-64",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "53",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2021-exam-add-65",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "6",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2021-exam-add-66",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "2교시 6",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented",
+   "split"
+  ]
+ },
+ {
+  "id": "2021-exam-add-67",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "2교시 R형 2",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2021-exam-add-68",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "2교시 43",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2021-exam-add-69",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "1교시 88",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "split"
+  ]
+ },
+ {
+  "id": "2021-exam-add-70",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "69",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2021-exam-add-71",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "8",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2021-exam-add-72",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "23",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2021-exam-add-73",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "23",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2021-exam-add-74",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "75",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2021-exam-add-75",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "74",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2021-exam-add-76",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "71",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2021-exam-add-77",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "34",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "no_options"
+  ]
+ },
+ {
+  "id": "2021-exam-add-78",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "82",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2021-exam-add-79",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "30",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "ambiguous",
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2021-exam-add-80",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "130",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "options_incomplete",
+   "split"
+  ]
+ },
+ {
+  "id": "2021-exam-add-81",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "43",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "options_incomplete",
+   "split"
+  ]
+ },
+ {
+  "id": "2021-exam-add-82",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "3",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented",
+   "options_incomplete",
+   "qnum_ambiguous"
+  ]
+ },
+ {
+  "id": "2021-exam-add-83",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "103",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented",
+   "options_incomplete"
+  ]
+ },
+ {
+  "id": "2021-exam-add-84",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "63",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2021-exam-add-85",
+  "slug": "2021-exam-add",
+  "year": 2021,
+  "kind": "전문의시험",
+  "part": "복원",
+  "qnum": "63",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
  }
 ]

@@ -1,0 +1,38 @@
+{
+ "src_page": null,
+ "qnum": "82",
+ "stem": "2교시 82번: 50-70대 여성. 소변에서 균 있어서 항생제 치료 받았는데 지속적으로 열이나다. 균 감수성검사결과가 첩부됐었고, 치료로 적절한 항생제는? [ESBL positive]",
+ "options": [
+  "penicillin계",
+  "cephalosporin계",
+  "imipenem"
+ ],
+ "answer": "imipenem",
+ "answer_source": null,
+ "explanation": "복원된 답: 3) imipenem. 추론한 답: 3) imipenem. ESBL 양성균은 다제내성균으로 분류되어 페니실린계나 세팔로스포린계가 적절하지 않을 수 있다. 지속적인 발열은 단순 방광염보다 복잡성 또는 전신성 요로감염을 시사하므로 감수성 결과와 중증도를 고려한 정맥 항생제가 필요하다. 근거에서도 중증 입원 요로감염의 정맥 항생제로 카바페넴을 포함하므로 imipenem이 가장 타당하다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-78",
+ "stem_raw": "2교시 82번: 50-70대 여성. 소변에서 균 있어서 항생제 치료 받았는데 지속적으로 열이나다. 균 감수성검사결과가 첩부됐었고, 치료로 적절한 항생제는? [ESBL positive]",
+ "stem_clean": "2교시 82번: 50-70대 여성. 소변에서 균 있어서 항생제 치료 받았는데 지속적으로 열이나다. 균 감수성검사결과가 첩부됐었고, 치료로 적절한 항생제는? [ESBL positive]",
+ "options_raw": [
+  "penicillin계",
+  "cephalosporin계",
+  "imipenem"
+ ],
+ "options_clean": [
+  "penicillin계",
+  "cephalosporin계",
+  "imipenem"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "imipenem",
+ "answer_inferred": "3) imipenem"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "2021-exam-add-4",
+ "division": "소화기",
+ "topic": "비알코올 지방간질환",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "비만과 당뇨 전단계에서 AST ALT 상승 및 바이러스 표지자 정상으로 NAFLD 치료를 묻는 문제",
+ "also": [
+  {
+   "division": "내분비",
+   "topic": "당뇨",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

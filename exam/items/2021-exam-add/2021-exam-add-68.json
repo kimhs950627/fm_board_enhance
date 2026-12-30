@@ -1,0 +1,25 @@
+{
+ "src_page": null,
+ "qnum": "2교시 43",
+ "stem": "64세 세균걱정에 손을 자주 씻고 대변보는거 때문에 음식을 적게 먹는 강박증환자 케이스였습니다 치료제는",
+ "options": [],
+ "answer": "SSRI fluoxetine",
+ "answer_source": null,
+ "explanation": "강박장애는 과도하고 비현실적인 강박 사고와 행동을 억제하려다 실패하며 일상 기능이 저하되는 질환이다. 강박성 인격장애는 자아 동질성을 보여 자신의 완벽주의를 당연하게 여기는 점에서 감별한다. 치료는 SSRI 또는 clomipramine과 노출 및 반응 방지 치료를 병행한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-68",
+ "stem_raw": "64세 세균걱정에 손을 자주 씻고 대변보는거 때문에 음식을 적게 먹는 강박증환자 케이스였습니다 치료제는",
+ "stem_clean": "64세 세균걱정에 손을 자주 씻고 대변보는거 때문에 음식을 적게 먹는 강박증환자 케이스였습니다 치료제는",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "SSRI fluoxetine"
+}

@@ -1,0 +1,44 @@
+{
+ "src_page": null,
+ "qnum": "9",
+ "stem": "65(?)세 남자. 지속되는 피로감으로 내원. 창백한 결막 외 신체진찰 정상. 위내시경 정상. 다음 검사? wbc 3900 Hb7.2 Hct 26% MCV(microcytic) Reti 4.8%",
+ "options": [
+  "골수검사",
+  "복부 초음파",
+  "복부 CT",
+  "복부 MRI",
+  "대장내시경"
+ ],
+ "answer": "마",
+ "answer_source": null,
+ "explanation": "복원된 답: 5) 대장내시경. 추론한 답: 5) 대장내시경. 남성에서 지속되는 피로와 창백, 소구성 빈혈이 있고 위내시경은 정상이므로 철결핍을 동반한 위장관 출혈을 먼저 평가해야 한다. 근거에서도 성인 철결핍성 빈혈의 가장 흔한 원인으로 위장관 출혈을 들고 병인 평가를 강조한다. 고령 남성에서 상부 위장관 평가가 정상이라면 대장내시경으로 하부 위장관 병변을 확인하는 것이 다음 단계이며, 골수검사나 복부 영상검사가 우선은 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-28",
+ "stem_raw": "65(?)세 남자. 지속되는 피로감으로 내원. 창백한 결막 외 신체진찰 정상. 위내시경 정상. 다음 검사? wbc 3900 Hb7.2 Hct 26% MCV(microcytic) Reti 4.8%",
+ "stem_clean": "65(?)세 남자. 지속되는 피로감으로 내원. 창백한 결막 외 신체진찰 정상. 위내시경 정상. 다음 검사? wbc 3900 Hb7.2 Hct 26% MCV(microcytic) Reti 4.8%",
+ "options_raw": [
+  "골수검사",
+  "복부 초음파",
+  "복부 CT",
+  "복부 MRI",
+  "대장내시경"
+ ],
+ "options_clean": [
+  "골수검사",
+  "복부 초음파",
+  "복부 CT",
+  "복부 MRI",
+  "대장내시경"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "마",
+ "answer_inferred": "5) 대장내시경"
+}

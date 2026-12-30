@@ -1,0 +1,44 @@
+{
+ "src_page": null,
+ "qnum": "57",
+ "stem": "60대 여성 잠을 쉽게 들수 없어서 내원. 절였을 때부터 그랬지만 최근들어 심해짐. 한번 잠이 들면 계속 잔다. 다리에 벌레가 기어다니는 느낌이 난다. 다리를 움직이면 괜찮지만 가만히 있으면 불편하다. 조치는?",
+ "options": [
+  "amitriptyline",
+  "benz???",
+  "clonazepam",
+  "pramipexole",
+  "???"
+ ],
+ "answer": "4",
+ "answer_source": null,
+ "explanation": "복원된 답: 4) pramipexole. 추론한 답: 4) pramipexole. 다리에 벌레가 기어다니는 느낌이 가만히 있을 때 불편하고 움직이면 완화되는 양상은 하지불안증후군을 시사하며, 입면 곤란도 이와 관련될 수 있다. 근거는 불면장애 평가에서 RLS를 감별해야 한다고 제시한다. pramipexole은 RLS에 사용하는 도파민 작용제이고, amitriptyline이나 벤조디아제핀 계열은 원인 치료로 적절하지 않다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-26",
+ "stem_raw": "60대 여성 잠을 쉽게 들수 없어서 내원. 절였을 때부터 그랬지만 최근들어 심해짐. 한번 잠이 들면 계속 잔다. 다리에 벌레가 기어다니는 느낌이 난다. 다리를 움직이면 괜찮지만 가만히 있으면 불편하다. 조치는?",
+ "stem_clean": "60대 여성 잠을 쉽게 들수 없어서 내원. 절였을 때부터 그랬지만 최근들어 심해짐. 한번 잠이 들면 계속 잔다. 다리에 벌레가 기어다니는 느낌이 난다. 다리를 움직이면 괜찮지만 가만히 있으면 불편하다. 조치는?",
+ "options_raw": [
+  "amitriptyline",
+  "benz???",
+  "clonazepam",
+  "pramipexole",
+  "???"
+ ],
+ "options_clean": [
+  "amitriptyline",
+  "benz???",
+  "clonazepam",
+  "pramipexole",
+  "???"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "4",
+ "answer_inferred": "4) pramipexole"
+}

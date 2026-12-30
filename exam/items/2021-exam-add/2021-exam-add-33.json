@@ -1,0 +1,37 @@
+{
+ "src_page": null,
+ "qnum": "14",
+ "stem": "75kg인 사람이 8MET 로 운동할 때 400kcal 소모하려면 얼마동안해야 하나?",
+ "options": [
+  "20분",
+  "40분",
+  "60분"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "MET는 안정 시 산소 소비량을 기준으로 운동 강도를 표현하는 지표로, 체중과 운동 시간을 함께 고려해 에너지 소비량을 추정한다. 목표 열량에 도달하는 시간은 개인의 체력과 운동 효율에 따라 달라질 수 있으므로 임상 상태를 함께 고려한다. 고혈압이 동반된 운동선수에서는 베타차단제와 이뇨제 사용에 주의하고 ACEi/ARB를 고려할 수 있다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete_options"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-33",
+ "stem_raw": "75kg인 사람이 8MET 로 운동할 때 400kcal 소모하려면 얼마동안해야 하나?",
+ "stem_clean": "75kg인 사람이 8MET 로 운동할 때 400kcal 소모하려면 얼마동안해야 하나?",
+ "options_raw": [
+  "20분",
+  "40분",
+  "60분"
+ ],
+ "options_clean": [
+  "20분",
+  "40분",
+  "60분"
+ ],
+ "rewrite": "raw"
+}

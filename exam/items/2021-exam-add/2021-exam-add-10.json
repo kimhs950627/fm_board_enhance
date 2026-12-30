@@ -1,0 +1,45 @@
+{
+ "src_page": null,
+ "qnum": "39",
+ "stem": "27세 여자가 갑자기 죽을 것 같은 흉통으로 내원하였다. 외상은 없었으며 이전에 진단받은 질환이나 복용하는 약은 없었다. 과거에도 같은 증상이 있었는데 당시 치료 없이 20분 뒤 증상 소실하였다. 혈압 130/80mmHg, 맥박 110회/분, 호흡 28회/분, 체온은 36.8도였다. 심전도는 다음과 같다. (EKG : sinus tachycardia) 치료는?",
+ "options": [
+  "aspirin 경구 투여",
+  "fluoxetine 경구 투여",
+  "lorazepam 근육 투여",
+  "metoprolol 정맥 투여",
+  "adenosine 정맥 투여"
+ ],
+ "answer": "3",
+ "answer_source": null,
+ "explanation": "복원된 답: 3) lorazepam 근육 투여. 추론한 답: 3) lorazepam 근육 투여. 갑작스러운 죽음에 대한 공포와 흉통, 빈맥·빈호흡이 있고 이전 유사 발작이 저절로 소실된 점은 공황발작을 시사하며 심전도는 동성 빈맥뿐이다. 급성기에는 벤조디아제핀으로 증상을 완화할 수 있으나, 근거는 벤조디아제핀을 일차 장기치료로 권하지 않고 SSRI 효과가 나타날 때까지 단기간 사용하도록 제한한다. fluoxetine은 유지치료용이고 aspirin·metoprolol·adenosine은 이 상황의 우선 치료가 아니다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-10",
+ "stem_raw": "27세 여자가 갑자기 죽을 것 같은 흉통으로 내원하였다. 외상은 없었으며 이전에 진단받은 질환이나 복용하는 약은 없었다. 과거에도 같은 증상이 있었는데 당시 치료 없이 20분 뒤 증상 소실하였다. 혈압 130/80mmHg, 맥박 110회/분, 호흡 28회/분, 체온은 36.8도였다. 심전도는 다음과 같다. (EKG : sinus tachycardia) 치료는?",
+ "stem_clean": "27세 여자가 갑자기 죽을 것 같은 흉통으로 내원하였다. 외상은 없었으며 이전에 진단받은 질환이나 복용하는 약은 없었다. 과거에도 같은 증상이 있었는데 당시 치료 없이 20분 뒤 증상 소실하였다. 혈압 130/80mmHg, 맥박 110회/분, 호흡 28회/분, 체온은 36.8도였다. 심전도는 다음과 같다. (EKG : sinus tachycardia) 치료는?",
+ "options_raw": [
+  "aspirin 경구 투여",
+  "fluoxetine 경구 투여",
+  "lorazepam 근육 투여",
+  "metoprolol 정맥 투여",
+  "adenosine 정맥 투여"
+ ],
+ "options_clean": [
+  "aspirin 경구 투여",
+  "fluoxetine 경구 투여",
+  "lorazepam 근육 투여",
+  "metoprolol 정맥 투여",
+  "adenosine 정맥 투여"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3",
+ "answer_inferred": "3) lorazepam 근육 투여"
+}

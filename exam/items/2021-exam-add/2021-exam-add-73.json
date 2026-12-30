@@ -1,0 +1,24 @@
+{
+ "src_page": null,
+ "qnum": "23",
+ "stem": "DM neuropathy 증례 (당뇨환자 소변에 microalbuminuria도 있고... 찌르는 듯한 통증, 진동감각 소실 등등 내용) 주고 치료제?",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-73",
+ "stem_raw": "DM neuropathy 증례 (당뇨환자 소변에 microalbuminuria도 있고... 찌르는 듯한 통증, 진동감각 소실 등등 내용) 주고 치료제?",
+ "stem_clean": "DM neuropathy 증례 (당뇨환자 소변에 microalbuminuria도 있고... 찌르는 듯한 통증, 진동감각 소실 등등 내용) 주고 치료제?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw"
+}

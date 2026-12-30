@@ -1,0 +1,25 @@
+{
+ "src_page": null,
+ "qnum": "23",
+ "stem": "더러운 wound. 이전에 파상풍 예방접종은 3회 모두 완료했고 마지막 파상풍 예방접종은 7년 경과 -> 투여해야할 것?",
+ "options": [],
+ "answer": "파상풍 백신 단독",
+ "answer_source": null,
+ "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-72",
+ "stem_raw": "더러운 wound. 이전에 파상풍 예방접종은 3회 모두 완료했고 마지막 파상풍 예방접종은 7년 경과 -> 투여해야할 것?",
+ "stem_clean": "더러운 wound. 이전에 파상풍 예방접종은 3회 모두 완료했고 마지막 파상풍 예방접종은 7년 경과 -> 투여해야할 것?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "파상풍 백신 단독"
+}

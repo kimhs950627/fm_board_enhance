@@ -1,0 +1,38 @@
+{
+ "src_page": null,
+ "qnum": "53",
+ "stem": "치과진료후 얼굴에날카로운통증 두통 삼차신경통이라생각하고",
+ "options": [
+  "프레가발린",
+  "아세트아미노펜",
+  "nsaid"
+ ],
+ "answer": "프레가발린",
+ "answer_source": null,
+ "explanation": "복원된 답: 1) 프레가발린. 추론한 답: 1) 프레가발린. 치과 진료 후 발생한 얼굴의 날카로운 통증과 두통은 삼차신경통 또는 신경병성 통증을 시사한다. 제시된 선택지 중 프레가발린은 gabapentinoid 계열로 신경병성 통증에 사용되는 약제이며, 아세트아미노펜과 NSAID는 일반 진통제에 해당한다. 근거 자료가 삼차신경통 자체를 직접 다루지는 않지만 신경병성 통증 치료 맥락에서 선택지 중 가장 타당하다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-64",
+ "stem_raw": "치과진료후 얼굴에날카로운통증 두통 삼차신경통이라생각하고",
+ "stem_clean": "치과진료후 얼굴에날카로운통증 두통 삼차신경통이라생각하고",
+ "options_raw": [
+  "프레가발린",
+  "아세트아미노펜",
+  "nsaid"
+ ],
+ "options_clean": [
+  "프레가발린",
+  "아세트아미노펜",
+  "nsaid"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "프레가발린",
+ "answer_inferred": "1) 프레가발린"
+}

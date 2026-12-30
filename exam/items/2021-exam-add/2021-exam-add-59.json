@@ -1,0 +1,27 @@
+{
+ "src_page": null,
+ "qnum": "45",
+ "stem": "피아노 전공인데 남들앞에서 연주하기가 두렵고 누군가와 어울리기가 어려운게 그 사람이 나를 좋아할까 두려워... 이 질환에서 쉽게 나타날수 있는 인격장애",
+ "options": [],
+ "answer": "회피성",
+ "answer_source": null,
+ "explanation": "사회불안장애는 발표나 무대 같은 사회적 수행 상황에서 두근거림과 심한 불안을 보이며 수행불안과 무대공포가 나타난다. 사회적 상황을 회피하는 양상 때문에 회피성 인격장애가 동반되기 쉽다. 치료는 SSRI를 중심으로 하고 일시적 증상완화에 BZD, 수행불안에는 베타차단제를 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete",
+  "note"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-59",
+ "stem_raw": "피아노 전공인데 남들앞에서 연주하기가 두렵고 누군가와 어울리기가 어려운게 그 사람이 나를 좋아할까 두려워... 이 질환에서 쉽게 나타날수 있는 인격장애",
+ "stem_clean": "피아노 전공인데 남들앞에서 연주하기가 두렵고 누군가와 어울리기가 어려운게 그 사람이 나를 좋아할까 두려워... 이 질환에서 쉽게 나타날수 있는 인격장애",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "회피성"
+}

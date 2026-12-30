@@ -1,0 +1,25 @@
+{
+ "src_page": null,
+ "qnum": "30",
+ "stem": "50세 남자 환자 뇌전증 기왕력. 건강화로 금주 원하는 상태이고 단주 기간동안 좋지 않은 느낌 차단을 위해 치료 받기를 원함.",
+ "options": [],
+ "answer": "Acamprosate",
+ "answer_source": null,
+ "explanation": "제공된 참고교재에는 기분부전장애, 순환성기분장애, 양극성장애의 증상과 감별, 항우울제 및 양극성장애 치료만 제시되어 있다. 따라서 뇌전증 기왕력이 있는 환자의 금주와 단주 기간 불편감 차단 치료에 관한 주제 개념은 원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-20",
+ "stem_raw": "50세 남자 환자 뇌전증 기왕력. 건강화로 금주 원하는 상태이고 단주 기간동안 좋지 않은 느낌 차단을 위해 치료 받기를 원함.",
+ "stem_clean": "50세 남자 환자 뇌전증 기왕력. 건강화로 금주 원하는 상태이고 단주 기간동안 좋지 않은 느낌 차단을 위해 치료 받기를 원함.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "Acamprosate"
+}

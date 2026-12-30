@@ -1,0 +1,27 @@
+{
+ "src_page": null,
+ "qnum": "45",
+ "stem": "normal TFT 주제이고 thyroid sono에서 5*5*11mm sized hypoechoic spiculated solid mass",
+ "options": [],
+ "answer": "FNA",
+ "answer_source": null,
+ "explanation": "참고교재는 갑상선 기능 이상과 수술 후 저칼슘혈증 중심이며, 정상 TFT에서 저에코·침상·고형 결절의 초음파 위험도나 조직검사 기준은 제시하지 않는다. 따라서 해당 초음파 소견에 따른 평가를 이 참고교재만으로 특정할 수 없다. 갑상선 결절은 기능 상태와 초음파 소견을 함께 해석해야 한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete",
+  "note"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-58",
+ "stem_raw": "normal TFT 주제이고 thyroid sono에서 5*5*11mm sized hypoechoic spiculated solid mass",
+ "stem_clean": "normal TFT 주제이고 thyroid sono에서 5*5*11mm sized hypoechoic spiculated solid mass",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "FNA"
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": null,
+ "qnum": "75",
+ "stem": "(족보문제) 목 이물감, heartburn 증상 있는 중년 여성. 내시경 결과 만성 위축성 위염. 다음 검사는?",
+ "options": [],
+ "answer": "후두경",
+ "answer_source": null,
+ "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-74",
+ "stem_raw": "(족보문제) 목 이물감, heartburn 증상 있는 중년 여성. 내시경 결과 만성 위축성 위염. 다음 검사는?",
+ "stem_clean": "(족보문제) 목 이물감, heartburn 증상 있는 중년 여성. 내시경 결과 만성 위축성 위염. 다음 검사는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "후두경"
+}

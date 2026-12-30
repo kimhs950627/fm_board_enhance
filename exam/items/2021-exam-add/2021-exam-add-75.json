@@ -1,0 +1,39 @@
+{
+ "src_page": null,
+ "qnum": "74",
+ "stem": "50대 남자, 항고혈압제 복용중. 내시경검사에서 다음과 같은 소견 (식도 칸디다증 사진) 치료는?\n고혈압 치료중. 지문에 공복에 증상 악화, 아저씨 술 많이마심",
+ "options": [
+  "fluconazole",
+  "acyclovir",
+  "PPI",
+  "steroid(?"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "식도 칸디다증은 내시경에서 white patch로 확인되며 fluconazole을 사용하고, 정상면역자의 경증은 구강위생 교육 후 경과관찰할 수 있다. GERD는 CCB, BB, 항콜린제, BZD, NSAIDs 등이 유발 또는 악화 요인이 될 수 있어 복용 약물을 확인한다. 장기간 GERD에서 연하곤란이 새로 생기면 내시경과 조직검사로 소화성 협착과 식도암을 배제한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-75",
+ "stem_raw": "50대 남자, 항고혈압제 복용중. 내시경검사에서 다음과 같은 소견 (식도 칸디다증 사진) 치료는?\n고혈압 치료중. 지문에 공복에 증상 악화, 아저씨 술 많이마심",
+ "stem_clean": "50대 남자, 항고혈압제 복용중. 내시경검사에서 다음과 같은 소견 (식도 칸디다증 사진) 치료는?\n고혈압 치료중. 지문에 공복에 증상 악화, 아저씨 술 많이마심",
+ "options_raw": [
+  "fluconazole",
+  "acyclovir",
+  "PPI",
+  "steroid(?"
+ ],
+ "options_clean": [
+  "fluconazole",
+  "acyclovir",
+  "PPI",
+  "steroid(?"
+ ],
+ "rewrite": "raw"
+}

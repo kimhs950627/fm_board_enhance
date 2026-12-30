@@ -1,0 +1,36 @@
+{
+ "src_page": null,
+ "qnum": "15",
+ "stem": "20대 남자가 새로 운동 시작하고나서 콜라색 소변 무순검사해야될까??",
+ "options": [
+  "마이오글로빈",
+  "Ck"
+ ],
+ "answer": "Ck",
+ "answer_source": null,
+ "explanation": "운동선수에서 고혈압이 동반되면 ACEi/ARB는 유산소 운동능력을 크게 떨어뜨리지 않으면서 혈압을 낮추는 데 유용하다. 베타차단제와 이뇨제는 금지 약물에 해당하고 카페인·몰핀도 금지되며 항우울제는 허용된다. 다만 새로 운동한 뒤 콜라색 소변의 원인 감별은 제공된 참고교재만으로 특정할 수 없다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete_options",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-51",
+ "stem_raw": "20대 남자가 새로 운동 시작하고나서 콜라색 소변 무순검사해야될까??",
+ "stem_clean": "20대 남자가 새로 운동 시작하고나서 콜라색 소변 무순검사해야될까??",
+ "options_raw": [
+  "마이오글로빈",
+  "Ck"
+ ],
+ "options_clean": [
+  "마이오글로빈",
+  "Ck"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "Ck"
+}

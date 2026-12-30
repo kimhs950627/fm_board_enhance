@@ -1,0 +1,35 @@
+{
+ "src_page": null,
+ "qnum": "19",
+ "stem": "LUL 에 consolidation 있는 x-ray 사진. 미열, URI sx. 있던 환자, 기침 2주간. 검사는?",
+ "options": [
+  "가래배양",
+  "가래 항산균도말검사"
+ ],
+ "answer": "가래 항산균도말검사",
+ "answer_source": null,
+ "explanation": "폐결핵이 의심되면 흉부 X선으로 병변을 확인한 뒤 객담 항산균 도말과 배양검사를 시행한다. 배양은 시간이 오래 걸리므로 결핵균 핵산증폭검사로 빠르게 확인하는 것이 중요하다. 임상적으로 결핵 가능성이 높으면 검사 결과를 기다리는 동안 격리와 전파 방지 조치를 함께 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete_options"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-11",
+ "stem_raw": "LUL 에 consolidation 있는 x-ray 사진. 미열, URI sx. 있던 환자, 기침 2주간. 검사는?",
+ "stem_clean": "LUL 에 consolidation 있는 x-ray 사진. 미열, URI sx. 있던 환자, 기침 2주간. 검사는?",
+ "options_raw": [
+  "가래배양",
+  "가래 항산균도말검사"
+ ],
+ "options_clean": [
+  "가래배양",
+  "가래 항산균도말검사"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "가래 항산균도말검사"
+}

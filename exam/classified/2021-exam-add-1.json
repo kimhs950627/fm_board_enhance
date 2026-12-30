@@ -1,0 +1,17 @@
+{
+ "id": "2021-exam-add-1",
+ "division": "가정의학",
+ "topic": "가정 의학 윤리",
+ "subtopic": null,
+ "confidence": 0.7,
+ "reason": "진단기준 미충족 PTSD에 대한 진단서 발급 요구와 훼손되는 윤리적 가치를 묻는 문제",
+ "also": [
+  {
+   "division": "정신과",
+   "topic": "외상 및 스트레스 관련 장애",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

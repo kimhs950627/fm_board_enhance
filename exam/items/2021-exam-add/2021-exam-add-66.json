@@ -1,0 +1,45 @@
+{
+ "src_page": null,
+ "qnum": "2교시 6",
+ "stem": "5세 남아 2주전부터 설사, 발열있었고 그 후, 얼굴이 창백하고 자주 잠만 자려고 한다. 소변량 줄었음. 치료는? (Lab 수치 정확합니다.) Hb 6, WBC 9600, platlet 6만 LDH 500, BUN/Cr 29/2.2 PBS상 helmet cell, burr cell",
+ "options": [
+  "혈장 수혈",
+  "혈소판 수혈",
+  "적혈구 수혈",
+  "헤파린 투여",
+  "항생제투여"
+ ],
+ "answer": "3",
+ "answer_source": null,
+ "explanation": "복원된 답: 3) 적혈구 수혈. 추론한 답: 3) 적혈구 수혈. 설사와 발열 후 창백, 기면, 소변량 감소가 나타났고 helmet cell과 burr cell, 혈소판 감소, 신기능 저하가 동반되어 미세혈관병성 용혈성 빈혈을 동반한 용혈성 요독증후군이 의심된다. Hb 6의 중증 빈혈로 창백과 기면이 있으므로 증상성 빈혈에 대한 적혈구 수혈이 우선 고려된다. 혈소판 수혈은 출혈이나 시술 상황이 없는 한 통상적 치료가 아니고, 헤파린이나 항생제는 이 임상상의 주된 치료로 제시되지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-66",
+ "stem_raw": "5세 남아 2주전부터 설사, 발열있었고 그 후, 얼굴이 창백하고 자주 잠만 자려고 한다. 소변량 줄었음. 치료는? (Lab 수치 정확합니다.) Hb 6, WBC 9600, platlet 6만 LDH 500, BUN/Cr 29/2.2 PBS상 helmet cell, burr cell",
+ "stem_clean": "5세 남아 2주전부터 설사, 발열있었고 그 후, 얼굴이 창백하고 자주 잠만 자려고 한다. 소변량 줄었음. 치료는? (Lab 수치 정확합니다.) Hb 6, WBC 9600, platlet 6만 LDH 500, BUN/Cr 29/2.2 PBS상 helmet cell, burr cell",
+ "options_raw": [
+  "혈장 수혈",
+  "혈소판 수혈",
+  "적혈구 수혈",
+  "헤파린 투여",
+  "항생제투여"
+ ],
+ "options_clean": [
+  "혈장 수혈",
+  "혈소판 수혈",
+  "적혈구 수혈",
+  "헤파린 투여",
+  "항생제투여"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3",
+ "answer_inferred": "3) 적혈구 수혈"
+}

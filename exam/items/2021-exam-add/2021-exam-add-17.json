@@ -1,0 +1,37 @@
+{
+ "src_page": null,
+ "qnum": "68",
+ "stem": "2교시 68번. 천식이 있는 70세 남자가 독감 예방접종을 받지 않았다고 한다. 현재 거주지역에 독감이 유행하고 있다. 조치는?",
+ "options": [
+  "경과관찰",
+  "oseltamivir 투여",
+  "zanamivir 투여"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "천식 등 만성 호흡기질환자는 독감 합병증 위험이 높아 예방접종 대상으로 고려한다. 70세 고령자에서는 폐렴구균 접종도 함께 검토하며, 폐암 환자에서도 폐렴과 독감 예방접종이 필요하다고 제시한다. 생백신은 임신이나 면역저하 상태에서 금기이다. 독감 유행 중 미접종자의 접종 시점과 백신 종류는 지역 유행, 접종력, 금기를 종합해 판단한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-17",
+ "stem_raw": "2교시 68번. 천식이 있는 70세 남자가 독감 예방접종을 받지 않았다고 한다. 현재 거주지역에 독감이 유행하고 있다. 조치는?",
+ "stem_clean": "2교시 68번. 천식이 있는 70세 남자가 독감 예방접종을 받지 않았다고 한다. 현재 거주지역에 독감이 유행하고 있다. 조치는?",
+ "options_raw": [
+  "경과관찰",
+  "oseltamivir 투여",
+  "zanamivir 투여"
+ ],
+ "options_clean": [
+  "경과관찰",
+  "oseltamivir 투여",
+  "zanamivir 투여"
+ ],
+ "rewrite": "raw"
+}

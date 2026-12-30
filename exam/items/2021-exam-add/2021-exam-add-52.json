@@ -1,0 +1,39 @@
+{
+ "src_page": null,
+ "qnum": "16",
+ "stem": "70세 남자가 소변검사 이상으로 내원. 소변은 약간 노란빛이었다. 배뇨 관련 증상 없고, 30년 페인트공으로 일한 hx. 고혈압으로 약 복용중이다. 소변검사상 RBC 20-30? Wbc 0",
+ "options": [
+  "ct",
+  "방광경",
+  "조직검사"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "무증상 혈뇨는 요잠혈 양성이라도 현미경적 RBC가 없을 수 있어 횡문근융해증과 용혈질환을 감별하고 재검한다. 지속되면 CT와 방광경으로 암을 배제하고 추적검사를 시행한다. 50세 이상, 흡연, 염료·페인트 산업 노출은 방광암 위험인자이며 육안 혈뇨와 위험인자가 있으면 방광경을 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete_options",
+  "no_answer",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-52",
+ "stem_raw": "70세 남자가 소변검사 이상으로 내원. 소변은 약간 노란빛이었다. 배뇨 관련 증상 없고, 30년 페인트공으로 일한 hx. 고혈압으로 약 복용중이다. 소변검사상 RBC 20-30? Wbc 0",
+ "stem_clean": "70세 남자가 소변검사 이상으로 내원. 소변은 약간 노란빛이었다. 배뇨 관련 증상 없고, 30년 페인트공으로 일한 hx. 고혈압으로 약 복용중이다. 소변검사상 RBC 20-30? Wbc 0",
+ "options_raw": [
+  "ct",
+  "방광경",
+  "조직검사"
+ ],
+ "options_clean": [
+  "ct",
+  "방광경",
+  "조직검사"
+ ],
+ "rewrite": "raw"
+}

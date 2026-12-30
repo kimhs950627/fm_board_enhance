@@ -1,0 +1,25 @@
+{
+ "src_page": null,
+ "qnum": "9",
+ "stem": "39세 남자 8주간 기침이 있었다. 감기약 먹어도 그대로다. 호흡곤란, 가래 등 증상은 없다. 13년간 하루 반갑의 담배를 피웠고 고혈압, 고지혈증 약을 복용중이다. v/s stable 주어진 chest PA 는 정상으로 보였고 폐기능 검사는 FEV1 : 53 -> 62 / FEV1/FVC 77 진단은?",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "천식 치료는 증상 빈도와 악화 위험에 따라 step 1~5로 단계화한다. 초치료는 대부분 step 1의 필요 시 저용량 ICS-formoterol로 시작하지만 폐기능 저하나 야간 각성이 있으면 step 3 이상을 고려한다. 흡입 스테로이드가 근본 치료이며 류코트리엔 조절제와 생물학적 제제를 중증 호산구성 천식 등에 사용한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "no_options"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-24",
+ "stem_raw": "39세 남자 8주간 기침이 있었다. 감기약 먹어도 그대로다. 호흡곤란, 가래 등 증상은 없다. 13년간 하루 반갑의 담배를 피웠고 고혈압, 고지혈증 약을 복용중이다. v/s stable 주어진 chest PA 는 정상으로 보였고 폐기능 검사는 FEV1 : 53 -> 62 / FEV1/FVC 77 진단은?",
+ "stem_clean": "39세 남자 8주간 기침이 있었다. 감기약 먹어도 그대로다. 호흡곤란, 가래 등 증상은 없다. 13년간 하루 반갑의 담배를 피웠고 고혈압, 고지혈증 약을 복용중이다. v/s stable 주어진 chest PA 는 정상으로 보였고 폐기능 검사는 FEV1 : 53 -> 62 / FEV1/FVC 77 진단은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw"
+}

@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "48",
+ "stem": "??세 여자 유방 종괴 2.5cm 바이옵시에서 intraductal papilloma 치료는?",
+ "options": [],
+ "answer": "절제생검",
+ "answer_source": null,
+ "explanation": "관내 유두종은 유두혈성 분비물의 가장 흔한 원인이며 유두 바로 아래 종괴로 발생할 수 있다. 유방 양성 종괴는 피부변화 없이 부드럽고 움직이며 경계가 잘 지어져 있고, 악성은 딱딱하고 주변조직에 고정된다. 관내 유두종은 병변을 제거하는 국소 절제술로 치료하는 개념이 제시된다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "no_options"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-53",
+ "stem_raw": "??세 여자 유방 종괴 2.5cm 바이옵시에서 intraductal papilloma 치료는?",
+ "stem_clean": "??세 여자 유방 종괴 2.5cm 바이옵시에서 intraductal papilloma 치료는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "절제생검"
+}

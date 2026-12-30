@@ -1,0 +1,32 @@
+{
+ "src_page": null,
+ "qnum": "44",
+ "stem": "70세? 남성. 세뇨 주소로 내원. DRE 정상. PSA 4.75, velocity 1.0 필요한 조치는?",
+ "options": [
+  "1년 뒤 PSA, DRE 재검"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "제공된 참고교재에는 전립샘암의 PSA 해석이나 PSA velocity에 따른 추가 조치가 제시되어 있지 않다. 따라서 DRE 정상, PSA 4.75, velocity 1.0 상황에서 필요한 조치를 이 참고교재만으로 특정할 수 없다. PSA 수치와 변화율은 단독으로 해석하지 않고 임상 상황과 함께 평가해야 한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete_options",
+  "note"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-57",
+ "stem_raw": "70세? 남성. 세뇨 주소로 내원. DRE 정상. PSA 4.75, velocity 1.0 필요한 조치는?",
+ "stem_clean": "70세? 남성. 세뇨 주소로 내원. DRE 정상. PSA 4.75, velocity 1.0 필요한 조치는?",
+ "options_raw": [
+  "1년 뒤 PSA, DRE 재검"
+ ],
+ "options_clean": [
+  "1년 뒤 PSA, DRE 재검"
+ ],
+ "rewrite": "raw"
+}

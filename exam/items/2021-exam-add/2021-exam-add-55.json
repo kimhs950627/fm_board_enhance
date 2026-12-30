@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "5",
+ "stem": "anemia고 lab은 indirect 비율 높고 reti 높은 hemolytic lab이였고 비장 3지촉지 smear그림에서는 동글동글 생겼습니다.",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "제공된 참고교재는 65세 이상에서 철결핍 빈혈이 있을 때 위·대장내시경으로 출혈 원인을 감별해야 한다는 내용만 제시한다. 간접빌리루빈 상승, 망상적혈구 증가, 비장비대, 말초혈액 도말 소견을 종합한 용혈성 빈혈의 감별은 이 참고교재만으로 특정할 수 없다. 빈혈의 망상적혈구 반응과 용혈 지표를 함께 해석하는 것이 필요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete",
+  "note"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-55",
+ "stem_raw": "anemia고 lab은 indirect 비율 높고 reti 높은 hemolytic lab이였고 비장 3지촉지 smear그림에서는 동글동글 생겼습니다.",
+ "stem_clean": "anemia고 lab은 indirect 비율 높고 reti 높은 hemolytic lab이였고 비장 3지촉지 smear그림에서는 동글동글 생겼습니다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw"
+}

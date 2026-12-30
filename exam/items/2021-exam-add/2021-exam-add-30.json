@@ -1,0 +1,25 @@
+{
+ "src_page": null,
+ "qnum": "12",
+ "stem": "60대 남자, 위암 복막전이로 호스피스 치료중. oxycodone 40mg 아침, 저녁 복용하며 추가로 5mg 하",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "말기 암환자 통증 관리는 경구약부터 시작하며, opioid 불응성 통증에는 NSAIDs를 추가할 수 있다. Meperidine과 pentazocine은 대사산물 독성, 신경독성, 금단증상 및 통증 증가 작용 때문에 암성·만성 통증에서 권장되지 않는다. 신경병증성 통증에는 gabapentin 또는 pregabalin을 1차로 고려하고 duloxetine 또는 amitriptyline 등을 다음으로 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-30",
+ "stem_raw": "60대 남자, 위암 복막전이로 호스피스 치료중. oxycodone 40mg 아침, 저녁 복용하며 추가로 5mg 하",
+ "stem_clean": "60대 남자, 위암 복막전이로 호스피스 치료중. oxycodone 40mg 아침, 저녁 복용하며 추가로 5mg 하",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw"
+}

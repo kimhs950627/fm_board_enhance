@@ -1,0 +1,32 @@
+{
+ "src_page": null,
+ "qnum": "1",
+ "stem": "49세 여자 환자가 밤으로 찌르는 듯한 통증을 호소함. 5개월전 항암치료 받다가 중단하였으며 찌르는 듯한 통증으로 gabapentin 복용중이었으나 호전 없음. 더 추가해야할 약제?",
+ "options": [
+  "duloxetine"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "항암치료 후 발생한 찌르는 듯한 통증은 말초신경병증에 의한 신경병성 통증으로 평가할 수 있다. 가바펜틴계 약물에 반응이 불충분하면 삼환계 항우울제나 SNRI 등 다른 기전의 약제를 병용하거나 교체하는 전략을 고려한다. 통증을 악화시키는 약물과 기저 질환, 수면 및 기능 상태를 함께 평가해 치료를 조정한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete_options",
+  "uncertain_qnum"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-13",
+ "stem_raw": "49세 여자 환자가 밤으로 찌르는 듯한 통증을 호소함. 5개월전 항암치료 받다가 중단하였으며 찌르는 듯한 통증으로 gabapentin 복용중이었으나 호전 없음. 더 추가해야할 약제?",
+ "stem_clean": "49세 여자 환자가 밤으로 찌르는 듯한 통증을 호소함. 5개월전 항암치료 받다가 중단하였으며 찌르는 듯한 통증으로 gabapentin 복용중이었으나 호전 없음. 더 추가해야할 약제?",
+ "options_raw": [
+  "duloxetine"
+ ],
+ "options_clean": [
+  "duloxetine"
+ ],
+ "rewrite": "raw"
+}

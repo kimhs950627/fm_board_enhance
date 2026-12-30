@@ -1,0 +1,9 @@
+{
+ "id": "2021-exam-add-11",
+ "division": "감염",
+ "topic": "폐결핵",
+ "subtopic": null,
+ "confidence": 0.75,
+ "reason": "2주 이상 기침, 미열, LUL consolidation은 폐결핵 검사(객담 항산균)를 고려하는 상황",
+ "also": []
+}

@@ -1,0 +1,36 @@
+{
+ "src_page": null,
+ "qnum": "80",
+ "stem": "43세 남자 12시간 전 시작된 복통으로 내원하였다. 10년 전 충수돌기염으로 수술한 적 있고, 장음은 항진되어있다. 복부 x-ray는 다음과 같다. 진단은?",
+ "options": [
+  "급성 장폐색",
+  "급성 장마비"
+ ],
+ "answer": "가",
+ "answer_source": null,
+ "explanation": "기계적 장폐색은 수술 후 장 유착이 가장 흔한 원인이며 급성 복통, 복부팽만, 구토로 나타난다. X-ray에서 높이가 다른 다수의 level이 step-ladder sign으로 보일 수 있으나 특이도가 제한적이어서 CT로 확인한다. 마비성 장폐색은 비교적 같은 높이의 level과 소장·대장 gas가 동반된다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete_options",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-46",
+ "stem_raw": "43세 남자 12시간 전 시작된 복통으로 내원하였다. 10년 전 충수돌기염으로 수술한 적 있고, 장음은 항진되어있다. 복부 x-ray는 다음과 같다. 진단은?",
+ "stem_clean": "43세 남자 12시간 전 시작된 복통으로 내원하였다. 10년 전 충수돌기염으로 수술한 적 있고, 장음은 항진되어있다. 복부 x-ray는 다음과 같다. 진단은?",
+ "options_raw": [
+  "급성 장폐색",
+  "급성 장마비"
+ ],
+ "options_clean": [
+  "급성 장폐색",
+  "급성 장마비"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "가"
+}

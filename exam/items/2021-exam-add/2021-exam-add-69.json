@@ -1,0 +1,25 @@
+{
+ "src_page": null,
+ "qnum": "1교시 88",
+ "stem": "77세 남자 4개월전부터 시작된 식사 후 더부룩한 증상으로 내원함. 식사 후 소화될때쯤 증상 발생함. 육지기도 발생. 식사 후 몇시간 뒤 트림이 나오고나면 조금 호전되는것 같음. 사진상 담낭 커져있고. 담석으로 보이는 게 보임",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "담낭염은 금식, 수액, NSAIDs로 치료하고 감염이 있으면 3세대 cephalosporin 또는 ciprofloxacin과 metronidazole을 사용하며 중증에는 piperacillin-tazobactam을 고려한다. 담석으로 인한 증상이 있으면 담낭절제술을 고려하고, 총담관담석이 동반되면 ERCP로 제거한 뒤 복강경 담낭절제술을 시행한다. 증상 없는 담석이라도 3cm 이상, 석회화 담낭, 췌담관 합류이상이면 수술을 권장한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-69",
+ "stem_raw": "77세 남자 4개월전부터 시작된 식사 후 더부룩한 증상으로 내원함. 식사 후 소화될때쯤 증상 발생함. 육지기도 발생. 식사 후 몇시간 뒤 트림이 나오고나면 조금 호전되는것 같음. 사진상 담낭 커져있고. 담석으로 보이는 게 보임",
+ "stem_clean": "77세 남자 4개월전부터 시작된 식사 후 더부룩한 증상으로 내원함. 식사 후 소화될때쯤 증상 발생함. 육지기도 발생. 식사 후 몇시간 뒤 트림이 나오고나면 조금 호전되는것 같음. 사진상 담낭 커져있고. 담석으로 보이는 게 보임",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw"
+}

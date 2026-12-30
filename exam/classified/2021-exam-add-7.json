@@ -1,0 +1,17 @@
+{
+ "id": "2021-exam-add-7",
+ "division": "류마티스",
+ "topic": "골관절염 (OA, Osteoarthritis)",
+ "subtopic": null,
+ "confidence": 0.65,
+ "reason": "중년 여성의 양측 손 결절과 방사선 소견으로 골관절염 관련 감별을 묻는 문제",
+ "also": [
+  {
+   "division": "정형외과",
+   "topic": "손과 손목",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

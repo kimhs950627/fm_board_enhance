@@ -1,0 +1,35 @@
+{
+ "src_page": null,
+ "qnum": "102",
+ "stem": "남자. 2주전부터 동전 크기의 원형 탈모. 치료?",
+ "options": [
+  "경과관찰",
+  "Finasteride"
+ ],
+ "answer": "경과관찰",
+ "answer_source": null,
+ "explanation": "원형탈모증은 자가면역 기전으로 동전 성상의 원형 탈모반, 감탄부호모발, 손발톱 변화가 나타난다. 치료는 3개월 정도 경과관찰하며 스테로이드 도포와 병터 내 스테로이드 주사(4~6주 간격)가 효과적이다. 미녹시딜 5% 용액, 면역치료, 냉동치료, 광선치료도 사용한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-32",
+ "stem_raw": "남자. 2주전부터 동전 크기의 원형 탈모. 치료?",
+ "stem_clean": "남자. 2주전부터 동전 크기의 원형 탈모. 치료?",
+ "options_raw": [
+  "경과관찰",
+  "Finasteride"
+ ],
+ "options_clean": [
+  "경과관찰",
+  "Finasteride"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "경과관찰"
+}

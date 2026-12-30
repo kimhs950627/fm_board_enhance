@@ -1,0 +1,27 @@
+{
+ "src_page": null,
+ "qnum": "2",
+ "stem": "78세 남자. 부인에게 구타. 부인과 여생을 다하고 싶다고 함. 의사로서 할 행동?",
+ "options": [],
+ "answer": "같이 살될 폭력을 피할 방법을 강구한다.",
+ "answer_source": null,
+ "explanation": "제공된 참고교재에는 노인의 ADL 및 IADL 기능 평가, 시계 그리기와 Timed get up and go test를 이용한 인지·이동 평가만 제시되어 있다. 부인 구타와 여생을 다하고 싶다는 표현에 대한 의사로서의 대응은 참고교재에 없어 원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete",
+  "reconstructed"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-31",
+ "stem_raw": "78세 남자. 부인에게 구타. 부인과 여생을 다하고 싶다고 함. 의사로서 할 행동?",
+ "stem_clean": "78세 남자. 부인에게 구타. 부인과 여생을 다하고 싶다고 함. 의사로서 할 행동?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "같이 살될 폭력을 피할 방법을 강구한다."
+}

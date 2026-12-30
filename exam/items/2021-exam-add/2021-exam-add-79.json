@@ -1,0 +1,37 @@
+{
+ "src_page": null,
+ "qnum": "30",
+ "stem": "1교시 30번: 발열 구진 막 이러거 있어서 병원입원해서 cef iv맞고 4일만에 임상증세는 호전되었는데 HIV: intermediate로 나온문제",
+ "options": [
+  "Elisa 재검",
+  "지금 바로 재검",
+  "3개월 후 재검"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "사람면역결핍 바이러스는 혈액, 정액, 질액, 모유를 통해 전파된다. 발열이나 피부 증상이 있을 때도 노출 경로와 위험 행동을 확인하는 것이 중요하다. 검사 결과는 임상 경과와 함께 해석하고, 확진이나 추적 검사가 필요하면 의료진이 종합적으로 판단한다. 급성 감염 여부는 증상 시점과 검사 시기를 함께 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "ambiguous",
+  "concept_only"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-79",
+ "stem_raw": "1교시 30번: 발열 구진 막 이러거 있어서 병원입원해서 cef iv맞고 4일만에 임상증세는 호전되었는데 HIV: intermediate로 나온문제",
+ "stem_clean": "1교시 30번: 발열 구진 막 이러거 있어서 병원입원해서 cef iv맞고 4일만에 임상증세는 호전되었는데 HIV: intermediate로 나온문제",
+ "options_raw": [
+  "Elisa 재검",
+  "지금 바로 재검",
+  "3개월 후 재검"
+ ],
+ "options_clean": [
+  "Elisa 재검",
+  "지금 바로 재검",
+  "3개월 후 재검"
+ ],
+ "rewrite": "raw"
+}

@@ -1,0 +1,35 @@
+{
+ "src_page": null,
+ "qnum": "1교시 108",
+ "stem": "1.4족지 통증 부종 발적환자. 최근 운동 과도하게 한 후 탈수되었을것 같은 Hx 주어짐. lab 수치 uric acid 8.0 이외에는 저명한 소견 없었음. 확진을 위한 검사는? (gout는 attack시 단관절이라고 알고있는데 알단 gout 의심하고 풀었습니다)",
+ "options": [
+  "foot x-ray",
+  "24h urine urate"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "통풍은 요산 결정이 관절에 침착해 급성 단관절염을 일으키는 질환으로, 제1중족지관절을 흔히 침범하며 심한 통증과 부종, 발적이 나타난다. 혈중 요산 상승은 진단에 도움이 되지만 확진은 관절 천자에서 바늘 모양의 요산 결정을 확인하는 것이며, 이중에너지 CT도 보조적으로 이용할 수 있다. 급성 발작에는 콜히친, NSAIDs, 스테로이드로 염증을 조절하고, 재발 예방에는 요산 저하제를 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "answer_unclear",
+  "concept_only",
+  "options_incomplete"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-2",
+ "stem_raw": "1.4족지 통증 부종 발적환자. 최근 운동 과도하게 한 후 탈수되었을것 같은 Hx 주어짐. lab 수치 uric acid 8.0 이외에는 저명한 소견 없었음. 확진을 위한 검사는? (gout는 attack시 단관절이라고 알고있는데 알단 gout 의심하고 풀었습니다)",
+ "stem_clean": "1.4족지 통증 부종 발적환자. 최근 운동 과도하게 한 후 탈수되었을것 같은 Hx 주어짐. lab 수치 uric acid 8.0 이외에는 저명한 소견 없었음. 확진을 위한 검사는? (gout는 attack시 단관절이라고 알고있는데 알단 gout 의심하고 풀었습니다)",
+ "options_raw": [
+  "foot x-ray",
+  "24h urine urate"
+ ],
+ "options_clean": [
+  "foot x-ray",
+  "24h urine urate"
+ ],
+ "rewrite": "raw"
+}

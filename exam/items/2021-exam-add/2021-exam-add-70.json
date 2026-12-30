@@ -1,0 +1,44 @@
+{
+ "src_page": null,
+ "qnum": "69",
+ "stem": "당뇨 있는 35세 임신 10주 임신부가 10월 중순 인플루엔자 예방접종 위해 왔다. 열은 없고 계란 알레르기가나 이전 인플루엔자 백신 부작용 없더. 조치는?",
+ "options": [
+  "예방적 amantadine 투여",
+  "지금 백신 1회 근주",
+  "증상 생기면 zanamivir 투여",
+  "증상 생기면 oseltamivir 투여",
+  "출산후 백신 1회 근주"
+ ],
+ "answer": "2",
+ "answer_source": null,
+ "explanation": "복원된 답: 2) 지금 백신 1회 근주. 추론한 답: 2) 지금 백신 1회 근주. 임신 중에는 생백신이 금기지만 불활화 백신은 대체로 가능하고, 계란 알레르기도 인플루엔자 백신의 금기가 아니다. 열이 없는 경미한 상태는 접종을 미룰 주의 사유가 아니므로 출산 후로 연기하거나 항바이러스제를 예방적으로 쓰기보다 지금 불활화 백신을 근주하는 것이 타당하다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-70",
+ "stem_raw": "당뇨 있는 35세 임신 10주 임신부가 10월 중순 인플루엔자 예방접종 위해 왔다. 열은 없고 계란 알레르기가나 이전 인플루엔자 백신 부작용 없더. 조치는?",
+ "stem_clean": "당뇨 있는 35세 임신 10주 임신부가 10월 중순 인플루엔자 예방접종 위해 왔다. 열은 없고 계란 알레르기가나 이전 인플루엔자 백신 부작용 없더. 조치는?",
+ "options_raw": [
+  "예방적 amantadine 투여",
+  "지금 백신 1회 근주",
+  "증상 생기면 zanamivir 투여",
+  "증상 생기면 oseltamivir 투여",
+  "출산후 백신 1회 근주"
+ ],
+ "options_clean": [
+  "예방적 amantadine 투여",
+  "지금 백신 1회 근주",
+  "증상 생기면 zanamivir 투여",
+  "증상 생기면 oseltamivir 투여",
+  "출산후 백신 1회 근주"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "2",
+ "answer_inferred": "2) 지금 백신 1회 근주"
+}

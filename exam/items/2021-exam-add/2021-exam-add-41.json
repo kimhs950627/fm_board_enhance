@@ -1,0 +1,30 @@
+{
+ "src_page": null,
+ "qnum": "1",
+ "stem": "얼마전까지 수유하던 여성, 녹색의 분비물이 유두에서 나옴.",
+ "options": [
+  "galactocele"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "유루낭종은 수유 중이나 수유 직후 발생하는 부드러운 무통성 종괴로, 녹색 크림 같은 분비물이 나타날 수 있다. 발열이나 발적, 통증 같은 감염 증상은 동반되지 않는다. 관내 유두종은 유두혈성 분비물의 흔한 원인이며 국소 절제로 평가한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-41",
+ "stem_raw": "얼마전까지 수유하던 여성, 녹색의 분비물이 유두에서 나옴.",
+ "stem_clean": "얼마전까지 수유하던 여성, 녹색의 분비물이 유두에서 나옴.",
+ "options_raw": [
+  "galactocele"
+ ],
+ "options_clean": [
+  "galactocele"
+ ],
+ "rewrite": "raw"
+}

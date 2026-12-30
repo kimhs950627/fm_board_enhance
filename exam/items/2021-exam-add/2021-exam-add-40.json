@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "2",
+ "stem": "젊은 여성, 어지러움 등으로 내원. 최근 8일정도 생리하고 생리량 많았음. 랩은 IDA 양상이었고, Hb이",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "철결핍 빈혈은 Hb와 Hct 감소, MCV 감소, MCH/MCHC 감소의 소적혈구 저색소성 빈혈로 나타난다. 혈청 페리틴과 철은 감소하고 총 철결합능은 증가한다. 만성질환빈혈에서는 페리틴이 정상 또는 증가하고 총 철결합능은 정상인 경우가 많아 감별이 필요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete",
+  "split"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-40",
+ "stem_raw": "젊은 여성, 어지러움 등으로 내원. 최근 8일정도 생리하고 생리량 많았음. 랩은 IDA 양상이었고, Hb이",
+ "stem_clean": "젊은 여성, 어지러움 등으로 내원. 최근 8일정도 생리하고 생리량 많았음. 랩은 IDA 양상이었고, Hb이",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw"
+}

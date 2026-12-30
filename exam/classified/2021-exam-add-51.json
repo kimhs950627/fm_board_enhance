@@ -1,0 +1,17 @@
+{
+ "id": "2021-exam-add-51",
+ "division": "가정의학",
+ "topic": "스포츠 의학",
+ "subtopic": null,
+ "confidence": 0.72,
+ "reason": "새로 운동 시작 후 콜라색 소변은 운동 유발 횡문근융해증을 시사하며, CK·미오글로빈·신기능 등 검사 평가가 스포츠 의학 영역에 해당",
+ "also": [
+  {
+   "division": "신장, 비뇨기",
+   "topic": "급성 신손상",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

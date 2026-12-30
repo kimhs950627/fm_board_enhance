@@ -1,0 +1,31 @@
+{
+ "src_page": null,
+ "qnum": "93",
+ "stem": "6세 남아 3일 전부터 입과 코 주위 병변. 유치원 친구들도 비슷한 증상 있다고 했다. 치료는?",
+ "options": [
+  "mupirocin 연고 도포"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "농가진은 소아에서 흔한 전염성 세균 피부감염으로 입과 코 주위에 홍반과 물집, 꿀색 딱지가 생길 수 있다. 포도알균이나 사슬알균이 원인이며 접촉을 통해 유치원 등에서 쉽게 전파되므로 손 위생과 병변 접촉 관리가 중요하다. 병변 범위와 전신 증상에 따라 국소 또는 전신 항생제 치료를 고려하고 주변 감염 여부를 확인한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "incomplete_options"
+ ],
+ "year": 2021,
+ "kind": "전문의시험",
+ "part": "복원",
+ "slug": "2021-exam-add",
+ "id": "2021-exam-add-15",
+ "stem_raw": "6세 남아 3일 전부터 입과 코 주위 병변. 유치원 친구들도 비슷한 증상 있다고 했다. 치료는?",
+ "stem_clean": "6세 남아 3일 전부터 입과 코 주위 병변. 유치원 친구들도 비슷한 증상 있다고 했다. 치료는?",
+ "options_raw": [
+  "mupirocin 연고 도포"
+ ],
+ "options_clean": [
+  "mupirocin 연고 도포"
+ ],
+ "rewrite": "raw"
+}
