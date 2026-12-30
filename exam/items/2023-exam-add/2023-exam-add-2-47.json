@@ -1,6 +1,6 @@
 {
- "src_page": null,
- "qnum": "2교시교시 47",
+ "src_page": 30,
+ "qnum": "2교시 47",
  "stem": "당뇨 아저씨 식도 내시경사진, 치료는?",
  "options": [
   "PPI",
@@ -17,7 +17,7 @@
  ],
  "year": 2023,
  "kind": "전문의시험",
- "part": "2교시교시",
+ "part": "2교시",
  "slug": "2023-exam-add",
  "id": "2023-exam-add-2-47",
  "stem_raw": "당뇨 아저씨 식도 내시경사진, 치료는?",
@@ -30,5 +30,8 @@
   "PPI",
   "플루코나졸 경구"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "images": [
+  "exam/images/2023-exam-add/p0030-m1.webp"
+ ]
 }

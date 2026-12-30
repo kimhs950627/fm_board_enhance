@@ -1,6 +1,6 @@
 {
  "src_page": null,
- "qnum": "2교시교시 6",
+ "qnum": "2교시 6",
  "stem": "30대 남자, 요도 분비물로 왔다. 1개월전 임균요도염으로 동네의원 치료. 발열 체중감소 없음. 혈액: Hb 14.5? WBC 9000, PLT? 소변: RBC? WBC many/HPF. 치료제는?",
  "options": [
   "amikacin",
@@ -17,7 +17,7 @@
  "flags": [],
  "year": 2023,
  "kind": "전문의시험",
- "part": "2교시교시",
+ "part": "2교시",
  "slug": "2023-exam-add",
  "id": "2023-exam-add-2-6",
  "stem_raw": "30대 남자, 요도 분비물로 왔다. 1개월전 임균요도염으로 동네의원 치료. 발열 체중감소 없음. 혈액: Hb 14.5? WBC 9000, PLT? 소변: RBC? WBC many/HPF. 치료제는?",
