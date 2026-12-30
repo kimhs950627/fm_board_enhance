@@ -641,9 +641,9 @@ hr {
 
   /* 목차는 한 쪽에 들어가야 한다 — 2단으로 조판해 넘침을 막는다 */
   .frontmatter.toc .toc-list { column-count: 2; column-gap: 10mm; }
-  .toc-item { font-size: 8.2pt; margin: 0.55mm 0; break-inside: avoid; }
-  .toc-item.is-level-1 { font-size: 8.9pt; margin-top: 1.6mm; }
-  .toc-item.is-level-2 { font-size: 8pt; }
+  .toc-item { font-size: 7.8pt; line-height: 1.22; margin: 0.08mm 0; break-inside: avoid; }
+  .toc-item.is-level-1 { font-size: 8.4pt; margin-top: 0.9mm; }
+  .toc-item.is-level-2 { font-size: 7.6pt; margin: 0; }
   .frontmatter.toc .front-title { margin-bottom: 3.5mm; }
 
   .chapter-head { margin-bottom: 6mm; padding-bottom: 3mm; break-after: avoid; }
