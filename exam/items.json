@@ -34998,5 +34998,52 @@
    "concept_only",
    "ocr"
   ]
+ },
+ {
+  "id": "2025-training-2-add-38",
+  "slug": "2025-training-2-add",
+  "year": 2025,
+  "kind": "인트레이닝",
+  "part": "문제",
+  "qnum": "38",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "options_incomplete"
+  ]
+ },
+ {
+  "id": "2025-training-2-add-43",
+  "slug": "2025-training-2-add",
+  "year": 2025,
+  "kind": "인트레이닝",
+  "part": "문제",
+  "qnum": "43",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "options_incomplete"
+  ]
+ },
+ {
+  "id": "2025-training-2-add-127",
+  "slug": "2025-training-2-add",
+  "year": 2025,
+  "kind": "인트레이닝",
+  "part": "문제",
+  "qnum": "127",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
  }
 ]
