@@ -107,6 +107,9 @@
       // 목록 페이지는 dist/ 루트에 있으므로 그림은 mobile/ 아래를 가리킨다.
       return '<img src="' + esc("mobile/" + String(src).replace(/^\/?assets\//, "assets/")) + '" alt="문제 그림" loading="lazy">';
     }).join("");
+    var explImgs = (it.explanationImages || []).map(function (src) {
+      return '<img src="' + esc("mobile/" + String(src).replace(/^\/?assets\//, "assets/")) + '" alt="해설 그림" loading="lazy">';
+    }).join("");
     var hasAns = !!String(it.answer || "").trim();
     var expl = it.explanation || "";
     var cats = (it.cats && it.cats.length) ? it.cats : [{ div: it.div, topic: it.topic }];
@@ -130,7 +133,7 @@
       (inferredLabel(it) ? '<p class="exam-inferred"><span>추론 정답</span> <b>' + esc(inferredLabel(it)) + "</b></p>" : "") +
       (expl
         ? '<div class="exam-expl"><div class="exam-explhead">해설 <span class="exam-src">' + esc(it.exsrc || "원문") + "</span></div><div class=\"exam-explbody\">" +
-          mdHtml(expl) + "</div></div>"
+          mdHtml(expl) + "</div>" + (explImgs ? '<div class=\"exam-imgs exam-explimgs\">' + explImgs + "</div>" : "") + "</div>"
         : '<p class="exam-noexpl">해설 없음</p>') +
       "</div></details>" +
       '<p class="memo-preview" data-preview="' + esc(it.id) + '" hidden></p>' +

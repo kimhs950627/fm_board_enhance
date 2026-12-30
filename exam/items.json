@@ -27825,7 +27825,7 @@
   "part": "2교시",
   "qnum": "2교시 14",
   "src_page": 3,
-  "has_answer": false,
+  "has_answer": true,
   "has_explanation": true,
   "images": 1,
   "flags": [
@@ -28019,7 +28019,7 @@
   "part": "2교시",
   "qnum": "2교시 5",
   "src_page": 2,
-  "has_answer": false,
+  "has_answer": true,
   "has_explanation": true,
   "images": 1,
   "flags": []
@@ -28183,7 +28183,7 @@
   "part": "2교시",
   "qnum": "2교시 71",
   "src_page": 13,
-  "has_answer": false,
+  "has_answer": true,
   "has_explanation": true,
   "images": 1,
   "flags": []

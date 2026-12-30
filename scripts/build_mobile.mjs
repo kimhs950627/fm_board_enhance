@@ -188,6 +188,10 @@ function renderItem(it) {
     const rel = src.replace(/^exam\//, "assets/");
     return `<img class="qimg" src="${esc(rel)}" alt="문제 그림" loading="lazy">`;
   }).join("");
+  const explImgs = (it.explanation_images || []).map((src) => {
+    const rel = src.replace(/^exam\//, "assets/");
+    return `<img class="qimg" src="${esc(rel)}" alt="해설 그림" loading="lazy">`;
+  }).join("");
   return `<article class="q" id="${esc(it.id)}"
     data-id="${esc(it.id)}" data-div="${esc(division)}" data-topic="${esc(topic)}"
     data-kind="${esc(it.kind)}" data-year="${esc(it.year)}"
@@ -473,6 +477,7 @@ function build() {
       answer: it.answer, answerInferred: it.answer_inferred || null, explanation: it.explanation, exsrc: it.explanation_source,
       answerIndex: resolveAnswerIndex(it, options),
       year: it.year, kind: it.kind, images: (it.images || []).map((s2) => s2.replace(/^exam\//, "assets/")),
+      explanationImages: (it.explanation_images || []).map((s2) => s2.replace(/^exam\//, "assets/")),
       imageNote: it.image_note || null,
       div: (it.cls && it.cls.division) || "기타",
       topic: (it.cls && it.cls.topic) || "기타",

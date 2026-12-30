@@ -201,6 +201,8 @@
     const badge = esc(it.div) + (it.sub ? " · " + esc(it.sub) : (it.topic && it.topic !== "기타" ? " · " + esc(it.topic) : ""));
     const imgs = (it.images || []).map(src =>
       '<img class="qimg" src="' + esc(src) + '" alt="문제 그림" loading="lazy">').join("");
+    const explImgs = (it.explanationImages || []).map(src =>
+      '<img class="qimg" src="' + esc(src) + '" alt="해설 그림" loading="lazy">').join("");
     const hasAns = Boolean(String(it.answer || "").trim());
     const expl = it.explanation || "";
     const divs = (it.divs && it.divs.length ? it.divs : (it.cats && it.cats.length ? it.cats.map(c => c.div) : [it.div]));
@@ -224,7 +226,7 @@
       '<div class="ansbox"><p class="ans">정답 <b>' + (hasAns || Number.isInteger(it.answerIndex) ? esc(answerLabel(it)) : "원문에 없음") + '</b></p>' +
       (inferredLabel(it) ? '<p class="ans inferred"><span>추론 정답</span> <b>' + esc(inferredLabel(it)) + '</b></p>' : '') +
       (expl
-        ? '<div class="expl"><div class="explhead">해설 <span class="exsrc">' + esc(it.exsrc || "원문") + '</span></div><div class="explbody">' + mdHtml(expl) + '</div></div>'
+        ? '<div class="expl"><div class="explhead">해설 <span class="exsrc">' + esc(it.exsrc || "원문") + '</span></div><div class="explbody">' + mdHtml(expl) + '</div>' + (explImgs ? '<div class="qimgs explimgs">' + explImgs + '</div>' : '') + '</div>'
         : '<p class="noexpl">해설 없음</p>') +
       '</div></details>' +
       '<p class="memo-preview" data-preview="' + esc(it.id) + '" hidden></p>' +

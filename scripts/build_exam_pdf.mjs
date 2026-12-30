@@ -175,6 +175,13 @@ function questionHtml(item, memos, imgMap = {}) {
       return `<figure class="qimg"><img src="${target}" alt="문제 그림"></figure>`;
     })
     .join("");
+  const explImgs = (item.explanation_images || [])
+    .map((raw) => {
+      const src = String(raw).replace(/^(\.\/)+/, "");
+      const target = imgMap[src] ? `_img/${esc(imgMap[src])}` : `../mobile/${esc(src)}`;
+      return `<figure class="qimg"><img src="${target}" alt="해설 그림"></figure>`;
+    })
+    .join("");
   const memo = memos[item.id];
   const answerText = ai >= 0 ? `${ai + 1}` : String(item.answer || "").trim() || "원문에 없음";
   const explanation = String(item.explanation || "").trim();
@@ -194,7 +201,7 @@ function questionHtml(item, memos, imgMap = {}) {
     const label = idx >= 0 && item.options && item.options[idx] ? `${idx + 1} · ${item.options[idx]}` : inferred;
     return `<p class="answer inferred">추론 정답 <b>${esc(label)}</b></p>`;
   })()}
-  ${explanation ? `<div class="expl"><div class="explbody">${mdHtml(explanation)}</div></div>` : ""}
+  ${explanation ? `<div class="expl"><div class="explbody">${mdHtml(explanation)}</div>${explImgs ? `<div class="explimgs">${explImgs}</div>` : ""}</div>` : ""}
   ${memo ? `<div class="memo"><span class="memo-head">내 메모</span><div class="memo-body">${esc(memo)}</div></div>` : ""}
 </article>`;
 }
