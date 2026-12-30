@@ -32388,10 +32388,10 @@
   "kind": "전문의시험",
   "part": "복원",
   "qnum": "2교시 86",
-  "src_page": null,
+  "src_page": 2,
   "has_answer": false,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "answer_unclear",
    "concept_only",
@@ -32501,10 +32501,10 @@
   "kind": "전문의시험",
   "part": "복원",
   "qnum": "33",
-  "src_page": null,
+  "src_page": 8,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "concept_only",
    "no_options",
@@ -32551,10 +32551,10 @@
   "kind": "전문의시험",
   "part": "복원",
   "qnum": "93",
-  "src_page": null,
+  "src_page": 9,
   "has_answer": false,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "concept_only",
    "incomplete_options"
@@ -32660,10 +32660,10 @@
   "kind": "전문의시험",
   "part": "복원",
   "qnum": "35",
-  "src_page": null,
+  "src_page": 17,
   "has_answer": false,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "concept_only",
    "불완전"
@@ -32897,7 +32897,7 @@
   "kind": "전문의시험",
   "part": "복원",
   "qnum": "76",
-  "src_page": null,
+  "src_page": 31,
   "has_answer": false,
   "has_explanation": true,
   "images": 0,
@@ -33007,10 +33007,10 @@
   "kind": "전문의시험",
   "part": "복원",
   "qnum": "60",
-  "src_page": null,
+  "src_page": 36,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "concept_only",
    "no_options"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "imipramine",
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "소아 분리불안장애는 발달 수준에 비해 과도한 분리불안이 등교·수면 등 일상 기능을 저하시키는지 평가하는 것이 핵심이다. 경증~중등도에서는 보호자가 참여하는 인지행동치료로 분리 상황에 점진적으로 적응하도록 돕는 것이 우선이다. 기능 손상이 심하거나 인지행동치료만으로 충분하지 않으면 SSRI 병용을 고려할 수 있으며, 국내 허가사항과 초기 초조·행동변화·자살사고 관찰을 함께 고려한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only",

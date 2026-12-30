@@ -5,8 +5,8 @@
  "options": [],
  "answer": "파상풍 백신 단독",
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "오염 창상에서는 상처 세척과 필요 시 변연절제를 시행하고, 기초접종 3회 완료 여부와 마지막 접종 후 경과를 함께 평가한다. 질병관리청 기준상 오염되거나 큰 상처는 기초접종 완료 후 5년 이상 경과 시 파상풍 포함 백신(Td 또는 Tdap) 추가접종을 고려한다. 면역기능이 정상이고 기초접종을 완료했다면 파상풍 면역글로불린은 통상 필요하지 않으나, HIV 감염이나 중증 면역결핍에서는 적응증을 다시 평가한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only"

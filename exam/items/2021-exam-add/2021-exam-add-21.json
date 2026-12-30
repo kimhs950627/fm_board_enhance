@@ -5,8 +5,8 @@
  "options": [],
  "answer": "ELISA 재검",
  "answer_source": null,
- "explanation": "제공된 참고교재에는 HIV가 혈액, 정액, 질액, 모유로 전파된다는 원인 및 위험인자만 제시되어 있다. HIV ELISA 중간 결과 이후의 추가 검사에 관한 진단 내용은 참고교재에 없으며, 원문 복원이 부족하여 해당 주제를 특정할 수 없습니다. 확정 검사나 추적 검사에 관한 구체적 개념은 제시된 자료만으로 요약할 수 없다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "먼저 ELISA 결과가 선별검사의 경계·반복 반응성인지, 양성 선별 후 확인검사의 판정불가인지 원래 검사 단계를 확인해야 한다. 선별검사가 경계 또는 반복 반응성이면 검사실 재검 절차와 국내 확인검사(항체 감별 또는 웨스턴블롯 등)를 진행하고, 확인검사가 판정불가이면 새 검체로 추가 확인검사를 시행한다. 급성 감염이 의심되면 HIV-1 RNA 핵산검사를 신속히 시행하며 초기 음성이어도 최근 노출이 있으면 추적 재검을 고려한다. 항생제 투여 후 발진이 호전됐다는 사실만으로 급성 HIV 감염을 배제할 수 없다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only",

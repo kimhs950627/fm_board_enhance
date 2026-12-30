@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "혈액투석 환자의 Hb 9.0 g/dL, MCV 90 fL는 신성 빈혈에 합당한 정구성 빈혈이지만 철결핍을 배제할 수 없다. 페리틴 170 ng/mL와 TIBC 320만으로는 트랜스페린포화도(TSAT)를 계산할 수 없어 혈청 철을 확인하고 출혈 등 교정 가능한 원인을 평가해야 한다. KDIGO 기준으로 페리틴 ≤500 ng/mL이면서 TSAT ≤30%이면 정맥 철분을 우선 고려하고, 원인 교정 후 Hb 9~10 g/dL에서 적혈구생성자극제 시작을 고려한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only"

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "같이 살될 폭력을 피할 방법을 강구한다.",
  "answer_source": null,
- "explanation": "제공된 참고교재에는 노인의 ADL 및 IADL 기능 평가, 시계 그리기와 Timed get up and go test를 이용한 인지·이동 평가만 제시되어 있다. 부인 구타와 여생을 다하고 싶다는 표현에 대한 의사로서의 대응은 참고교재에 없어 원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "노인학대가 의심되면 배우자와 분리해 면담하고 손상과 재폭력 위험을 평가하며 진술과 진찰 소견을 객관적으로 기록한다. 의료인은 65세 이상 노인 학대를 알게 되면 노인복지법에 따라 노인보호전문기관이나 수사기관에 지체 없이 신고해야 하며, 동거 희망은 존중하되 신고를 미룰 이유는 아니다. 안전한 귀가와 재폭력 시 대피·연락 계획을 함께 세우고 즉각적 위험이 있으면 112에 연락한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only",

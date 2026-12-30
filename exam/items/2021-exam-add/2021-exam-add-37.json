@@ -1,5 +1,5 @@
 {
- "src_page": null,
+ "src_page": 31,
  "qnum": "76",
  "stem": "속쓰림으로 내원함. 과식하면 심해짐?",
  "options": [
@@ -9,8 +9,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "과식 후 속쓰림은 위식도역류질환에서 나타날 수 있으나 그 단서만으로 확진할 수 없고, 흉골 뒤 작열감·신물 역류와 명치 부위 불편감을 구분해야 한다. 경고 증상이 없는 전형적 역류 증상에서는 국내 지침상 표준용량 프로톤펌프억제제 2주 시험 투여를 진단에 활용할 수 있고 초기 치료는 4~8주를 고려한다. 연하곤란, 비의도적 체중 감소, 토혈 등 경고 증상이 있으면 경험적 투약보다 상부위장관 내시경 평가를 우선한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -32,5 +32,6 @@
   "misoprostol",
   "lansoprazole"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "images": []
 }

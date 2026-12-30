@@ -1,5 +1,5 @@
 {
- "src_page": null,
+ "src_page": 17,
  "qnum": "35",
  "stem": "이런느낌의 고래회충문제였습니다",
  "options": [
@@ -27,5 +27,8 @@
  "options_clean": [
   "내시경적 제거"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "images": [
+  "exam/images/2021-exam-add/p0017-m1.webp"
+ ]
 }

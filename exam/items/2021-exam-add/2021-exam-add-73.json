@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "양쪽 발끝부터 대칭적으로 찌르는 통증과 진동감각 저하는 원위부 대칭성 다발신경병증을 시사하므로 다른 신경병증 원인과 발 상처를 함께 평가한다. 대한당뇨병학회 지침에 따라 통증 치료는 SNRI나 가바펜티노이드 계열 등을 저용량으로 시작해 효과와 내약성을 보며 증량할 수 있다. 알부민뇨 자체가 진통제 선택을 결정하지 않으며, 실제 신기능을 확인해 가바펜티노이드 용량을 조절하고 SNRI는 중증 신기능 저하나 투석 시 회피를 고려한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only"

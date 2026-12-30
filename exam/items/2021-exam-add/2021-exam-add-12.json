@@ -1,5 +1,5 @@
 {
- "src_page": null,
+ "src_page": 8,
  "qnum": "33",
  "stem": "25살 남자, 5일전부터 미열, 오한, 근육통 등 있었고 2일전부터 구역,구토 1회정도 있었음. 그외 발진(?), 수막자극 징후는 없었다. (해외여행력등은 언급없었음) Lab: Hb 10점대(?), 그외 LFT, BUN/Cr등 다른 이상소견 없었음. PBS: 말라리아 소견.",
  "options": [],
@@ -23,5 +23,8 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "클로로퀸 + 프리마퀸"
+ "answer_restored": "클로로퀸 + 프리마퀸",
+ "images": [
+  "exam/images/2021-exam-add/p0008-m1.webp"
+ ]
 }

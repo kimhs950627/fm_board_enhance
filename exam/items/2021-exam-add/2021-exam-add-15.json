@@ -1,5 +1,5 @@
 {
- "src_page": null,
+ "src_page": 9,
  "qnum": "93",
  "stem": "6세 남아 3일 전부터 입과 코 주위 병변. 유치원 친구들도 비슷한 증상 있다고 했다. 치료는?",
  "options": [
@@ -27,5 +27,8 @@
  "options_clean": [
   "mupirocin 연고 도포"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "images": [
+  "exam/images/2021-exam-add/p0009-m1.webp"
+ ]
 }

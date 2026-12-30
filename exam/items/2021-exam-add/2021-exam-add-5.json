@@ -1,5 +1,5 @@
 {
- "src_page": null,
+ "src_page": 2,
  "qnum": "2교시 86",
  "stem": "Ureter stone 고르는 문제였는데 아래처럼 돌 보이는 KUB 사진 주어졌던 걸로 기억합니다",
  "options": [],
@@ -22,5 +22,8 @@
  "stem_clean": "Ureter stone 고르는 문제였는데 아래처럼 돌 보이는 KUB 사진 주어졌던 걸로 기억합니다",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "images": [
+  "exam/images/2021-exam-add/p0002-m1.webp"
+ ]
 }

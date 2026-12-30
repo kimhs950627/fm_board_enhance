@@ -7,8 +7,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "제공된 참고교재에는 전립샘암의 PSA 해석이나 PSA velocity에 따른 추가 조치가 제시되어 있지 않다. 따라서 DRE 정상, PSA 4.75, velocity 1.0 상황에서 필요한 조치를 이 참고교재만으로 특정할 수 없다. PSA 수치와 변화율은 단독으로 해석하지 않고 임상 상황과 함께 평가해야 한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "세뇨는 전립샘암에 특이적이지 않고 정상 직장수지검사로도 암을 배제할 수 없으므로 배뇨 증상과 요로감염·요폐·최근 기구 조작 등 일시적 원인을 함께 평가한다. 새로 확인된 PSA 4.75 ng/mL는 일시적 상승 요인을 고려해 재검하고, 상승속도 1.0 ng/mL/년만으로 MRI나 조직검사를 결정하지 않는다. 재검에서도 상승이 지속되면 비뇨의학과에서 기대여명, 가족력, PSA 밀도, 다중매개변수 MRI를 종합해 조직검사 필요성을 판단한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only",

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "렙토스피라( 야마타문제)",
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "‘병농사하는 농부’라는 직업 단서만으로는 노출, 증상, 발병 시점을 알 수 없어 특정 질환이나 진료지침을 적용할 수 없다. ‘벼농사’의 오기인지 확인하고 발열·피부병변·호흡기 증상, 작업 중 노출 및 진찰·검사 소견 등 나머지 지문이 필요하다. 원문 확인 전에는 진단을 추정하지 않는 것이 적절하다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only",

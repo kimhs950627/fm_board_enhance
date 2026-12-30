@@ -8,8 +8,8 @@
  ],
  "answer": "병불안장애",
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "월경 전 마지막 주에 짜증·분노와 가족 갈등이 반복되고 월경 시작 후 며칠 내 호전되어 월경 후 거의 사라지는지 확인해야 한다. 월경전불쾌장애는 핵심 기분 증상 1개를 포함한 총 5개 이상 증상과 뚜렷한 기능 저하가 있고, 최소 2회 월경주기 동안 매일 기록해 주기성을 확인할 때 진단을 고려한다. 짜증만으로 진단하지 않으며 월경 후에도 지속되면 우울·불안장애나 기존 질환의 월경 전 악화를 평가하고, 자해·자살 위험과 수면·스트레스·신체질환도 함께 살핀다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
