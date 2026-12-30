@@ -31,5 +31,6 @@
   "위대부분절제"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['2.', '67'] extra=['ki-67']"
+ "rewrite_reject": "token_mismatch missing=['2.', '67'] extra=['ki-67']",
+ "images": []
 }

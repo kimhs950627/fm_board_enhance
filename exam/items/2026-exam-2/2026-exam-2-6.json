@@ -22,9 +22,7 @@
  "part": "2교시",
  "slug": "2026-exam-2",
  "id": "2026-exam-2-6",
- "images": [
-  "exam/images/2026-exam-2/p0002-2.webp"
- ],
+ "images": [],
  "stem_clean": "6세 남자아이 예방접종 다 맞음 기침하면서 구토 b.pertussis positive",
  "options_clean": [
   "cefazolin iv",

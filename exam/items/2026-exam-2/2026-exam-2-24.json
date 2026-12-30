@@ -19,9 +19,7 @@
  "part": "2교시",
  "slug": "2026-exam-2",
  "id": "2026-exam-2-24",
- "images": [
-  "exam/images/2026-exam-2/p0005-1.webp"
- ],
+ "images": [],
  "stem_clean": "2,30대 여성 PCOS 초음파 사진, 생리 불규칙적, 여드름 많이 남, 최근 결혼해서 임신 준비 중일 때 치료",
  "options_clean": [
   "클로미펜",

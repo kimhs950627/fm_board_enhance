@@ -20,9 +20,7 @@
  "part": "2교시",
  "slug": "2026-exam-2",
  "id": "2026-exam-2-1",
- "images": [
-  "exam/images/2026-exam-2/p0001-1.webp"
- ],
+ "images": [],
  "stem_raw": "72세 남자. 엉덩이 사진. 여름에 악화 겨울 완화된다. 치료?",
  "stem_clean": "72세 남자 환자. 엉덩이 사진. 여름에 악화되고 겨울에 완화된다. 치료는 무엇인가?",
  "options_raw": [

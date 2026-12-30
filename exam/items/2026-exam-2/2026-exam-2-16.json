@@ -27,5 +27,6 @@
   "부프로피온날록손"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['1', '3', '4']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['1', '3', '4']",
+ "images": []
 }

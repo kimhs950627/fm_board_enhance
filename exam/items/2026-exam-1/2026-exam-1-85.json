@@ -29,5 +29,6 @@
   "비트레포네마 위양성"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['negative', 'positive'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['negative', 'positive'] extra=[]",
+ "images": []
 }

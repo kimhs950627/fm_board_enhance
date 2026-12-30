@@ -27786,7 +27786,7 @@
   "src_page": 1,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 0,
   "flags": []
  },
  {
@@ -27799,7 +27799,7 @@
   "src_page": 3,
   "has_answer": false,
   "has_explanation": true,
-  "images": 1,
+  "images": 0,
   "flags": []
  },
  {
@@ -27827,7 +27827,7 @@
   "src_page": 3,
   "has_answer": false,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "split"
   ]
@@ -27865,10 +27865,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 22",
-  "src_page": 4,
+  "src_page": 5,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "split"
   ]
@@ -27883,7 +27883,7 @@
   "src_page": 5,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 0,
   "flags": []
  },
  {
@@ -27896,7 +27896,7 @@
   "src_page": 5,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 0,
   "flags": []
  },
  {
@@ -27980,7 +27980,7 @@
   "src_page": 1,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 3,
   "flags": [
    "split"
   ]
@@ -28059,7 +28059,7 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 54",
-  "src_page": 9,
+  "src_page": 10,
   "has_answer": false,
   "has_explanation": true,
   "images": 1,
@@ -28077,7 +28077,7 @@
   "src_page": 10,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 0,
   "flags": []
  },
  {
@@ -28103,7 +28103,7 @@
   "src_page": 2,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 0,
   "flags": [
    "split"
   ]
@@ -28278,7 +28278,7 @@
   "src_page": 3,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 0,
   "flags": []
  },
  {

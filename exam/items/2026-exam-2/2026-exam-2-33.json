@@ -31,5 +31,6 @@
   "로라제팜"
  ],
  "rewrite": "raw",
- "rewrite_reject": "json"
+ "rewrite_reject": "json",
+ "images": []
 }

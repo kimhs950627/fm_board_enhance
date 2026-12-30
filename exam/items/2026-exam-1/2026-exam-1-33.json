@@ -29,5 +29,6 @@
   "대장전절제"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['1', '2', '3', '4']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['1', '2', '3', '4']",
+ "images": []
 }

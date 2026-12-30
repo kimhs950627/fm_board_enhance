@@ -21,5 +21,6 @@
  "stem_clean": "사진3개나오고 svc synd. 증상 주면서 푸는 문제였습니다\n상대정맥증후군 ? Chest CT에서 우측 폐문부에 irregular mass 덩어리 큰것 보이고\n가슴피부에 정맥 쪼글쪼글 확장되어있는사진 있고… 두통 안면부종? 이런 증상 있었던 듯..",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['3', 'irregular', 'mass', 'svc', 'synd'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['3', 'irregular', 'mass', 'svc', 'synd'] extra=[]",
+ "images": []
 }

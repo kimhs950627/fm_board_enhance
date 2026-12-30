@@ -32,5 +32,6 @@
   "nsaid"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['amylase', 'crp', 'ileus', 'lab', 'stable'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['amylase', 'crp', 'ileus', 'lab', 'stable'] extra=[]",
+ "images": []
 }

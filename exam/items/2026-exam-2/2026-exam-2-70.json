@@ -25,5 +25,6 @@
   "C/S"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['2', '3']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['2', '3']",
+ "images": []
 }

@@ -27,5 +27,8 @@
   "무피로신연고 등등"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['acyclovir'] extra=['1', '2', '3']"
+ "rewrite_reject": "token_mismatch missing=['acyclovir'] extra=['1', '2', '3']",
+ "images": [
+  "exam/images/2026-exam-2/p0003-m1.webp"
+ ]
 }
