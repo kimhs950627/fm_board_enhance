@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "혈색소 7.5 g/dL로 확인되고 백혈구와 혈소판이 함께 감소하면 범혈구감소증으로 평가하며, 적혈구 7.5 mg/dL 표기는 단위를 원본 검사지에서 확인해야 한다. MCV 99 fL는 참고범위보다 높지만 그 자체로 거대적혈모구빈혈을 확진하지 않으므로 혈구계산 재검과 백혈구 감별계산, 망상적혈구, 말초혈액도말, 비타민 B12·엽산을 확인한다. 원인이 설명되지 않거나 모세포 등 골수질환 소견이 있으면 혈액내과에 의뢰해 골수흡인·생검과 세포유전학 검사를 고려한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only"

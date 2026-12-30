@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "가족 적응력-결속력 척도는 가족의 균형과 유대를 평가하는 도구이나, 참고교재에는 질병에 대한 가족의 정서 반응이 부정, 불안, 죄책감, 분노, 우울, 수용의 단계로 제시되어 있을 뿐 FACES의 양호 기준은 제시되어 있지 않다. 따라서 제시된 자료만으로 가족기능 양호를 판단하는 척도 기준을 특정하기 어렵다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "가족 적응력-결속력 척도(FACES)에서 양호한 가족기능은 적응력과 결속력이 모두 중간 범위에 있는 균형형으로 해석한다. 적응력은 상황 변화에 따라 역할과 규칙을 조정하는 구조화형 또는 유연형, 결속력은 정서적 유대와 개인 자율성을 함께 유지하는 분리형 또는 연결형이 이에 해당한다. 따라서 두 점수가 가장 높은 조합이 아니라 균형과 유연성을 평가하는 것이 핵심이다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only"

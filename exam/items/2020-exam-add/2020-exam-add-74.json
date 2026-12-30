@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "연 1회 정주 비스포스포네이트 요법은 국내 권고상 3년 투여 후 골절 위험을 재평가하여 고위험이 아니면 휴약기를 고려한다. 추적 T-score가 정확히 −2.3이고 취약골절력 등 고위험 요인이 없으면 휴약을 고려할 수 있으나, ‘−2.3 이하’는 −2.5 이하도 포함하므로 수치만으로 휴약을 단정할 수 없다. 고관절·척추 골절력, 치료 중 골절, 측정 부위와 정확한 값을 함께 판단하며, 지속 시 신기능·칼슘 상태를 확인하고 크레아티닌 청소율 35 mL/min 미만이나 저칼슘혈증 등은 금기로 본다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only"

@@ -7,8 +7,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "소세포암 항암치료 중 양하지 마비, 흉부 이하 감각소실, 요폐가 나타난 경우 척수압박을 응급 상황으로 평가해야 한다. 그러나 참고교재에는 두개내 혈종과 뇌압 조절만 제시되어 있어 이 척수 응급 상황의 구체적 치료 내용은 확인되지 않는다. 따라서 원문 복원만으로는 치료를 특정하기 어렵다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "소세포폐암 환자에서 양측 하지마비, 가슴 이하 감각수준, 요폐가 갑자기 나타나면 전이성 척수압박을 우선 의심하는 종양 응급상황이다. 영상 결과를 기다리지 말고 척수 부종 완화를 위한 스테로이드 투여를 즉시 고려하면서 전 척추 MRI를 가능한 빨리, 늦어도 24시간 이내 시행해야 한다. 척추외과·신경외과 및 방사선종양학과 협진으로 감압·고정술 또는 응급 방사선치료의 적합성을 결정한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only",

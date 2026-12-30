@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "갑상선 결절은 초음파의 taller than wide, 저에코, 내부 혈류 증가 같은 악성 의심 소견과 FNA 결과를 종합해 수술 여부를 판단하는 것이 일반적 개념이다. 여포성 종괴는 세포학만으로 양성과 악성을 구분하기 어려워 추가 평가가 필요하지만, 참고교재에는 이에 대한 구체적 다음 조치가 제시되어 있지 않다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "세침흡인에서 여포성 종양(Bethesda IV)은 여포선종과 여포암을 세포검사만으로 구별할 수 없으므로, 피막 또는 혈관 침범을 확인할 수 있는 진단적 엽절제술을 우선 고려한다. 2023 대한갑상선학회 권고안은 2 cm 이상 여포성 종양에서 수술적 평가를 고려하도록 하며, 저에코·세로로 긴 모양은 악성 의심을 높이지만 도플러 혈류 증가만으로 암을 확진하지는 못한다. 분자검사는 검사 가능성과 환자 선호에 따라 위험도 평가를 보완할 수 있다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only"

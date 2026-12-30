@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "건강검진에서 어떤 검사 항목이 어떤 이상을 보였는지 제시되지 않아 다음 검사를 특정할 수 없다. 판단에는 검진 항목과 실제 수치·단위·참고범위, 영상검사라면 판독 소견, 관련 증상과 병력이 필요하며 필요 시 이전 검사와 비교한다. 결과 원문을 확인한 뒤 이상의 임상적 의미와 중증도에 따라 추가 검사 방향을 정해야 한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only"

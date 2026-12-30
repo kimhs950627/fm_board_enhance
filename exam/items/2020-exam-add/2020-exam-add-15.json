@@ -1,5 +1,5 @@
 {
- "src_page": null,
+ "src_page": 5,
  "qnum": "60",
  "stem": "심혈관 31페이지 1번 2018족보 변형문제 다만 증례가 중년 여성 난소암 환자였습니다. 한쪽 다리에만 부종이 있었습니다. 제가 답이라고 생각한 1번 선지는 '압박 치료'였습니다. (압박 스타킹, 압박 붕대 아님)",
  "options": [],
@@ -23,5 +23,6 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "압박 치료"
+ "answer_restored": "압박 치료",
+ "images": []
 }

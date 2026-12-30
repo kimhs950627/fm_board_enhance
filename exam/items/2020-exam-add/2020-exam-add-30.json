@@ -9,8 +9,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "Hb 10.8과 MCV 감소, ferritin 300은 철결핍빈혈의 낮은 ferritin 기준과 맞지 않아 만성질환빈혈을 감별하는 맥락으로 이해할 수 있다. 만성질환빈혈에서는 ferritin이 정상 또는 증가하고 TIBC는 정상이며 MCV는 정상이거나 약간 감소할 수 있다. 치료는 기저 염증성 질환 평가가 중심이나 참고교재에는 구체적 치료 내용이 없다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "평균적혈구용적이 낮아도 페리틴이 300 ng/mL로 참고범위 상한이면 전형적인 절대적 철결핍빈혈로 보기 어려워 원인 감별이 우선이다. 페리틴은 염증으로 상승할 수 있으므로 혈청 철, 총철결합능, 트랜스페린 포화도, CRP를 함께 확인해 만성염증성 빈혈과 지중해빈혈 등을 구분한다. 기저질환을 치료하고 철결핍이 확인된 경우에만 임상 상황에 맞춰 철 보충을 고려한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only"

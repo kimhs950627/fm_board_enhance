@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "J-turn 내시경 사진에서는 위각부를 해부학적 기준점으로 삼아 병변의 상대적 위치를 판단하는 것이 핵심이다. 복원 정보상 사진의 우측에 위각부가 보이고 병변은 그보다 근위부에 있었다고 되어 있으나, 참고교재에는 이 사진 판독에 대한 구체적 설명이 없어 위치를 단정하기 어렵다. 내시경 사진 문제는 회전 방향과 기준 구조물을 먼저 확인하는 방식으로 접근해야 한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "위각은 위소만에서 위체부와 전정부가 만나는 해부학적 굽이이며, J-turn(반전) 영상에서는 내시경 회전에 따라 화면 좌우가 달라질 수 있어 화면 위치만으로 벽면을 확정하기 어렵다. 위각보다 분문 쪽으로 근위부이면서 소만을 따라 병변이 있다면 위체부 소만 병변으로 해석하는 것이 타당하다. 다만 전벽·후벽 여부는 주변 점막주름과 실제 내시경 사진을 함께 확인해야 한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only"

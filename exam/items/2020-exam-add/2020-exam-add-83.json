@@ -5,8 +5,8 @@
  "options": [],
  "answer": "천식? GERD?",
  "answer_source": "원문",
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "성인에서 8주 이상 지속되는 기침은 만성기침으로 접근하며, 인후두 진찰과 흉부 X선이 정상이어도 상기도기침증후군, 기침형 천식, 비천식성 호산구성 기관지염, 위식도역류 및 약물성 기침을 감별해야 한다. 정상 진찰과 영상만으로 한 원인을 확진하거나 다른 원인을 배제할 수 없고, 흡연·ACE 억제제 복용, 비염과 역류 증상을 확인한 뒤 폐활량검사를 시행한다. 폐활량이 정상이어도 기침형 천식이 의심되면 기관지유발검사와 호산구성 기도염증 평가를 고려하며, 객혈·체중감소·호흡곤란이 있으면 정상 X선이라도 신속한 추가 평가가 필요하다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "R-type",

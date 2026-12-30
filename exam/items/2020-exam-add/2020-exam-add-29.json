@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "철결핍빈혈은 Hb와 Hct 감소, MCV 80 미만의 소적혈구성 저색소성 변화, ferritin 15 미만, 혈청 철 감소, TIBC 증가로 진단한다. 말초혈액도말에서 소적혈구와 저색소성, 필요 시 타겟 셀이 관찰될 수 있다. 항문출혈이 동반된 경우 출혈 원인 평가가 중요하지만, 참고교재에는 수혈이나 철분 보충의 구체적 치료 기준이 제시되어 있지 않다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "호흡곤란을 동반한 Hb 6.5 g/dL의 철결핍빈혈에서는 활력징후와 지속 출혈을 즉시 평가하고 농축적혈구 수혈을 우선 고려한다. 국내 수혈가이드라인은 비대량 위장관출혈에서 Hb 7 g/dL을 수혈 기준으로, 수혈 후 7–9 g/dL을 목표로 권고하며 혈역학적 불안정이나 대량출혈이 있으면 Hb만으로 판단하지 않는다. 수혈 후에도 저장철 회복을 위한 철분 보충이 필요하고, 항문출혈을 치핵으로 단정하지 말고 대장내시경 등으로 출혈원을 확인해야 한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
