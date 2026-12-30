@@ -27241,7 +27241,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-10",
@@ -27254,7 +27255,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-100",
@@ -27269,7 +27271,8 @@
   "images": 1,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-101",
@@ -27282,7 +27285,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-102",
@@ -27295,7 +27299,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-103",
@@ -27308,7 +27313,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-104",
@@ -27321,7 +27327,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-105",
@@ -27333,10 +27340,11 @@
   "src_page": 164,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-106",
@@ -27349,7 +27357,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-107",
@@ -27364,7 +27373,8 @@
   "images": 1,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-108",
@@ -27377,7 +27387,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-109",
@@ -27390,7 +27401,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-11",
@@ -27403,7 +27415,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-110",
@@ -27418,7 +27431,8 @@
   "images": 0,
   "flags": [
    "ocr"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-111",
@@ -27431,7 +27445,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-112",
@@ -27444,7 +27459,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-113",
@@ -27459,7 +27475,8 @@
   "images": 0,
   "flags": [
    "options_unusual"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-114",
@@ -27471,11 +27488,12 @@
   "src_page": 180,
   "has_answer": false,
   "has_explanation": true,
-  "images": 1,
+  "images": 3,
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-115",
@@ -27487,11 +27505,12 @@
   "src_page": 183,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "split",
    "options_mismatch"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-116",
@@ -27504,7 +27523,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-117",
@@ -27517,7 +27537,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-118",
@@ -27532,7 +27553,8 @@
   "images": 1,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-119",
@@ -27545,7 +27567,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-12",
@@ -27557,10 +27580,11 @@
   "src_page": 12,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-120",
@@ -27573,7 +27597,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-121",
@@ -27585,11 +27610,12 @@
   "src_page": 191,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "split",
    "ocr"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-122",
@@ -27604,7 +27630,8 @@
   "images": 0,
   "flags": [
    "ocr"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-123",
@@ -27617,7 +27644,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-124",
@@ -27630,7 +27658,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-125",
@@ -27643,7 +27672,8 @@
   "has_answer": false,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-126",
@@ -27660,7 +27690,8 @@
    "ocr_corruption",
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-128",
@@ -27672,10 +27703,11 @@
   "src_page": 199,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 4,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-129",
@@ -27688,7 +27720,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-13",
@@ -27704,7 +27737,8 @@
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-130",
@@ -27716,11 +27750,12 @@
   "src_page": 204,
   "has_answer": false,
   "has_explanation": true,
-  "images": 1,
+  "images": 4,
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-14",
@@ -27733,7 +27768,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-15",
@@ -27748,7 +27784,8 @@
   "images": 1,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-16",
@@ -27763,7 +27800,8 @@
   "images": 0,
   "flags": [
    "ocr"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-17",
@@ -27778,7 +27816,8 @@
   "images": 0,
   "flags": [
    "ocr"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-18",
@@ -27791,7 +27830,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-19",
@@ -27803,8 +27843,9 @@
   "src_page": 23,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
-  "flags": []
+  "images": 1,
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-2",
@@ -27817,7 +27858,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-20",
@@ -27829,10 +27871,11 @@
   "src_page": 24,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 1
  },
  {
   "id": "2025-training-2-21",
@@ -27845,7 +27888,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-22",
@@ -27857,11 +27901,12 @@
   "src_page": 27,
   "has_answer": false,
   "has_explanation": true,
-  "images": 1,
+  "images": 3,
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-23",
@@ -27874,7 +27919,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-24",
@@ -27887,7 +27933,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-25",
@@ -27900,7 +27947,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-26",
@@ -27912,10 +27960,11 @@
   "src_page": 35,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 3,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-27",
@@ -27927,10 +27976,11 @@
   "src_page": 38,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-28",
@@ -27942,11 +27992,12 @@
   "src_page": 40,
   "has_answer": false,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-29",
@@ -27958,8 +28009,9 @@
   "src_page": 43,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
-  "flags": []
+  "images": 2,
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-3",
@@ -27972,7 +28024,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-30",
@@ -27987,7 +28040,8 @@
   "images": 0,
   "flags": [
    "ocr"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-31",
@@ -28000,7 +28054,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-32",
@@ -28015,7 +28070,8 @@
   "images": 0,
   "flags": [
    "ocr"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-33",
@@ -28030,7 +28086,8 @@
   "images": 0,
   "flags": [
    "ocr"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-34",
@@ -28042,11 +28099,12 @@
   "src_page": 48,
   "has_answer": false,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-35",
@@ -28061,7 +28119,8 @@
   "images": 0,
   "flags": [
    "ocr_corrupt_options"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-36",
@@ -28073,10 +28132,11 @@
   "src_page": 53,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-37",
@@ -28088,8 +28148,9 @@
   "src_page": 56,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
-  "flags": []
+  "images": 1,
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-39",
@@ -28101,10 +28162,11 @@
   "src_page": 62,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-4",
@@ -28117,7 +28179,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-40",
@@ -28130,7 +28193,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-41",
@@ -28143,7 +28207,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-42",
@@ -28156,7 +28221,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-44",
@@ -28168,8 +28234,9 @@
   "src_page": 73,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
-  "flags": []
+  "images": 1,
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-45",
@@ -28181,10 +28248,11 @@
   "src_page": 75,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 3,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-46",
@@ -28196,10 +28264,11 @@
   "src_page": 79,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "options_unusual"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-47",
@@ -28212,7 +28281,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-48",
@@ -28224,11 +28294,12 @@
   "src_page": 81,
   "has_answer": true,
   "has_explanation": true,
-  "images": 2,
+  "images": 1,
   "flags": [
    "no_options",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 1
  },
  {
   "id": "2025-training-2-49",
@@ -28241,7 +28312,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-5",
@@ -28254,7 +28326,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-50",
@@ -28266,10 +28339,11 @@
   "src_page": 84,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-51",
@@ -28282,7 +28356,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-52",
@@ -28295,7 +28370,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-53",
@@ -28308,7 +28384,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-54",
@@ -28323,7 +28400,8 @@
   "images": 2,
   "flags": [
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-55",
@@ -28336,7 +28414,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-56",
@@ -28351,7 +28430,8 @@
   "images": 0,
   "flags": [
    "ocr"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-57",
@@ -28363,12 +28443,13 @@
   "src_page": 93,
   "has_answer": false,
   "has_explanation": true,
-  "images": 3,
+  "images": 8,
   "flags": [
    "ocr",
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-58",
@@ -28381,7 +28462,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-59",
@@ -28396,7 +28478,8 @@
   "images": 0,
   "flags": [
    "ocr"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-6",
@@ -28411,7 +28494,8 @@
   "images": 0,
   "flags": [
    "ocr"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-60",
@@ -28423,10 +28507,11 @@
   "src_page": 99,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 3,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-61",
@@ -28438,10 +28523,11 @@
   "src_page": 102,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 3,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-62",
@@ -28456,7 +28542,8 @@
   "images": 0,
   "flags": [
    "ocr"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-63",
@@ -28468,10 +28555,11 @@
   "src_page": 106,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-64",
@@ -28484,7 +28572,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-65",
@@ -28499,7 +28588,8 @@
   "images": 1,
   "flags": [
    "ocr"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-66",
@@ -28512,7 +28602,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-67",
@@ -28527,7 +28618,8 @@
   "images": 0,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-68",
@@ -28540,7 +28632,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-69",
@@ -28553,7 +28646,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-7",
@@ -28568,7 +28662,8 @@
   "images": 1,
   "flags": [
    "ocr"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-70",
@@ -28581,7 +28676,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-71",
@@ -28594,7 +28690,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-72",
@@ -28606,10 +28703,11 @@
   "src_page": 117,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 3,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-73",
@@ -28621,11 +28719,12 @@
   "src_page": 120,
   "has_answer": false,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-74",
@@ -28638,7 +28737,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-75",
@@ -28653,7 +28753,8 @@
   "images": 0,
   "flags": [
    "options_unusual"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-76",
@@ -28665,10 +28766,11 @@
   "src_page": 124,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-77",
@@ -28681,7 +28783,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-78",
@@ -28693,10 +28796,11 @@
   "src_page": 127,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-79",
@@ -28709,7 +28813,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-8",
@@ -28722,7 +28827,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-80",
@@ -28739,7 +28845,8 @@
    "options_incomplete",
    "options_missing",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-81",
@@ -28751,10 +28858,11 @@
   "src_page": 134,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-82",
@@ -28766,11 +28874,12 @@
   "src_page": 136,
   "has_answer": false,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-83",
@@ -28782,8 +28891,9 @@
   "src_page": 138,
   "has_answer": true,
   "has_explanation": true,
-  "images": 2,
-  "flags": []
+  "images": 1,
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-84",
@@ -28796,7 +28906,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-85",
@@ -28809,7 +28920,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-86",
@@ -28822,7 +28934,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-87",
@@ -28835,7 +28948,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-88",
@@ -28848,7 +28962,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-89",
@@ -28861,7 +28976,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-9",
@@ -28873,8 +28989,9 @@
   "src_page": 9,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
-  "flags": []
+  "images": 1,
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-90",
@@ -28889,7 +29006,8 @@
   "images": 0,
   "flags": [
    "ocr"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-91",
@@ -28902,7 +29020,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-92",
@@ -28917,7 +29036,8 @@
   "images": 1,
   "flags": [
    "image"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-93",
@@ -28930,7 +29050,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 1,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-94",
@@ -28942,10 +29063,11 @@
   "src_page": 149,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 2,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-95",
@@ -28958,7 +29080,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-96",
@@ -28970,11 +29093,12 @@
   "src_page": 152,
   "has_answer": false,
   "has_explanation": true,
-  "images": 1,
+  "images": 3,
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-97",
@@ -28987,7 +29111,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-98",
@@ -29000,7 +29125,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-99",
@@ -29013,7 +29139,8 @@
   "has_answer": true,
   "has_explanation": true,
   "images": 0,
-  "flags": []
+  "flags": [],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-h15401599",
@@ -29025,10 +29152,11 @@
   "src_page": 205,
   "has_answer": true,
   "has_explanation": true,
-  "images": 3,
+  "images": 4,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-h259427f2",
@@ -29040,12 +29168,13 @@
   "src_page": 131,
   "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 3,
   "flags": [
    "split",
    "no_qnum",
    "ocr"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-h7f09541e",
@@ -29057,11 +29186,12 @@
   "src_page": 14,
   "has_answer": false,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "options_incomplete",
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-h8cf55205",
@@ -29076,7 +29206,8 @@
   "images": 1,
   "flags": [
    "split"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2026-exam-1-1",
@@ -37246,13 +37377,14 @@
   "part": "문제",
   "qnum": "38",
   "src_page": 57,
-  "has_answer": false,
+  "has_answer": true,
   "has_explanation": true,
-  "images": 1,
+  "images": 3,
   "flags": [
    "concept_only",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-add-43",
@@ -37268,7 +37400,8 @@
   "flags": [
    "concept_only",
    "options_incomplete"
-  ]
+  ],
+  "explanation_images": 0
  },
  {
   "id": "2025-training-2-add-127",
@@ -37283,6 +37416,7 @@
   "images": 0,
   "flags": [
    "answer_supplemented"
-  ]
+  ],
+  "explanation_images": 0
  }
 ]

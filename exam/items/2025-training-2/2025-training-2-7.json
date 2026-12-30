@@ -35,6 +35,6 @@
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['cellulitis'] extra=[]",
  "images": [
-  "exam/images/2025-training-2/p0007-fig1.webp"
+  "exam/images/2025-training-2/p0007-b1.webp"
  ]
 }

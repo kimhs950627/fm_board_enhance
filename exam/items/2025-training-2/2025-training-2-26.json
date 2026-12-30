@@ -38,6 +38,8 @@
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['t-c'] extra=[]",
  "images": [
-  "exam/images/2025-training-2/p0035-fig1.webp"
+  "exam/images/2025-training-2/p0035-b1.webp",
+  "exam/images/2025-training-2/p0036-b1.webp",
+  "exam/images/2025-training-2/p0037-b1.webp"
  ]
 }

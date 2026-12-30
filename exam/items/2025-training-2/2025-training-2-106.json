@@ -33,6 +33,6 @@
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['210', '232', '290', 'apoipoprotein', 'hdl-c'] extra=[]",
  "images": [
-  "exam/images/2025-training-2/p0166-fig1.webp"
+  "exam/images/2025-training-2/p0166-b1.webp"
  ]
 }

@@ -37,6 +37,7 @@
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['0', '0.5', '0.88', '1.41', '11.1'] extra=[]",
  "images": [
-  "exam/images/2025-training-2/p0191-fig1.webp"
+  "exam/images/2025-training-2/p0191-b1.webp",
+  "exam/images/2025-training-2/p0192-b1.webp"
  ]
 }
