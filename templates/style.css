@@ -749,11 +749,18 @@ span.fm-u.is-selected {
 
 .fmhl-bar[hidden] { display: none; }
 
-/* 도구 막대는 본문 스크롤 영역 밖에 도킹한다 — 글자를 가리지 않는다 */
+/* 도구 막대와 챕터 리모컨은 본문 스크롤 영역 밖의 하단 띠에 도킹한다 — 글자를 가리지 않는다 */
+html.fmqn-on { --fmqn-h: 56px; }
 html.fmhl-on { overflow: hidden; }
 html.fmhl-on body {
-  height: calc(100vh - var(--fmhl-h, 88px));
-  height: calc(100dvh - var(--fmhl-h, 88px));
+  height: calc(100vh - var(--fmhl-h, 88px) - var(--fmqn-h, 0px));
+  height: calc(100dvh - var(--fmhl-h, 88px) - var(--fmqn-h, 0px));
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+}
+html.fmqn-on:not(.fmhl-on) body {
+  height: calc(100vh - var(--fmqn-h, 56px));
+  height: calc(100dvh - var(--fmqn-h, 56px));
   overflow-y: auto;
   overscroll-behavior-y: contain;
 }
@@ -832,7 +839,7 @@ html.fmhl-on .sheet { padding-bottom: 56px; }
 @media print {
   .fmhl-bar { display: none !important; }
   html.fmhl-on { overflow: visible; }
-  html.fmhl-on body { height: auto; overflow: visible; }
+  html.fmhl-on body, html.fmqn-on body { height: auto; overflow: visible; }
   html.fmhl-on .sheet { padding-bottom: 0; }
   mark.fm-hl { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }

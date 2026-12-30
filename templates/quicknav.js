@@ -9,8 +9,6 @@
 
   var NOTE = document.querySelector(".note");
   if (!NOTE) return;
-  /* 폰 앱의 개념 iframe 안에서는 부모 화면과 겹치므로 띄우지 않는다 */
-  try { if (window.self !== window.top) return; } catch (e) { return; }
 
   var heads = Array.prototype.filter.call(
     NOTE.querySelectorAll("h2[id], h3[id]"),
@@ -24,14 +22,14 @@
 
   var style = document.createElement("style");
   style.textContent = [
-    ".fmqn{position:fixed;right:16px;bottom:16px;z-index:60;font-family:var(--font-body,system-ui,sans-serif)}",
+    ".fmqn{position:fixed;right:16px;bottom:calc(var(--fmhl-h,0px) + 10px);z-index:60;font-family:var(--font-body,system-ui,sans-serif)}",
     ".fmqn-btn{display:flex;align-items:center;gap:7px;height:42px;padding:0 14px;border-radius:999px;",
     "border:1px solid var(--color-border-strong,rgba(26,26,26,.3));background:var(--color-accent,#745928);",
     "color:var(--color-text-on-accent,#fff);font:inherit;font-size:13px;font-weight:700;cursor:pointer;",
     "box-shadow:0 6px 20px -10px rgba(26,26,26,.35)}",
     ".fmqn-btn:focus-visible{outline:2px solid var(--color-focus,#3351AC);outline-offset:2px}",
     ".fmqn-btn .fmqn-ico{font-size:14px;line-height:1}",
-    ".fmqn-btn .fmqn-now{display:none}",
+    ".fmqn-btn .fmqn-now{max-width:34vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:400;opacity:.9}",
     ".fmqn-panel{position:absolute;right:0;bottom:54px;width:min(320px,82vw);max-height:min(64vh,540px);",
     "display:flex;flex-direction:column;border:1px solid var(--color-border,rgba(26,26,26,.14));",
     "border-radius:12px;background:var(--color-paper,#FFFDF8);box-shadow:0 16px 40px -18px rgba(26,26,26,.35);overflow:hidden}",
@@ -50,7 +48,6 @@
     ".fmqn-list a.on{background:var(--color-accent-quiet,#E5DED1);border-left-color:var(--color-accent,#745928);",
     "color:var(--color-accent-strong,#57431E);font-weight:700}",
     ".fmqn-list a:focus-visible{outline:2px solid var(--color-focus,#3351AC);outline-offset:-2px}",
-    "@media (max-width:1120px){.fmqn{display:none!important}}",
     "@media print{.fmqn{display:none!important}}",
   ].join("");
   document.head.appendChild(style);
@@ -66,6 +63,7 @@
     '<span class="fmqn-ico" aria-hidden="true">☰</span><span>목차</span>' +
     '<span class="fmqn-now" id="fmqn-now"></span></button>';
   document.body.appendChild(root);
+  document.documentElement.classList.add("fmqn-on");
 
   var panel = root.querySelector(".fmqn-panel");
   var list = root.querySelector(".fmqn-list");
@@ -146,21 +144,5 @@
   setOpen(open);
   updateActive();
 
-  /* 형광펜 도구막대(하단 고정)와 겹치지 않게 그 높이만큼 위로 띄운다.
-   * 폰 앱 iframe 안에서는 부모가 막대를 숨기므로 16px 그대로다. */
-  function placeAboveToolbar() {
-    var bar = document.querySelector(".fmhl-bar");
-    var shift = 0;
-    if (bar && !bar.hidden && getComputedStyle(bar).display !== "none") {
-      var box = bar.getBoundingClientRect();
-      if (box.height) shift = box.height + 24;
-    }
-    root.style.bottom = (shift ? shift + 14 : 16) + "px";
-  }
-  placeAboveToolbar();
-  window.addEventListener("resize", placeAboveToolbar, { passive: true });
-  if (window.ResizeObserver) {
-    var bar = document.querySelector(".fmhl-bar");
-    if (bar) new ResizeObserver(placeAboveToolbar).observe(bar);
-  }
+  /* 하단 도크(--fmhl-h) 위의 예약된 띠에 떠 있고, 본문 스크롤 영역은 CSS가 그만큼 줄인다. */
 })();

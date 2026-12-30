@@ -148,7 +148,7 @@
         const d = fr.contentDocument;
         if (!d) return;
         const st = d.createElement("style");
-        st.textContent = ".fmhl-bar,.fmqn{display:none !important} html,body{height:auto !important;overflow:visible !important} .sheet{padding-bottom:28px !important;border:0 !important}";
+        st.textContent = ".fmhl-bar{display:none !important} html.fmhl-on{--fmhl-h:0px !important;overflow:hidden !important} html.fmhl-on body,html.fmqn-on:not(.fmhl-on) body{height:calc(100dvh - var(--fmqn-h,0px)) !important;overflow-y:auto !important;overflow-x:hidden !important} .sheet{padding-bottom:28px !important;border:0 !important}";
         d.head.appendChild(st);
       } catch (e) {}
     };
