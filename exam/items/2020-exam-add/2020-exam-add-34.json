@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "19",
+ "stem": "70세 여환, 2년전부터 턱과 손의 떨림과 보행 장애 나타나기 시작했다. 증상은 서서히 진행되었다. 평소 심한 변비 외 특이 질환력이나 가족력은 없다. 치료는?",
+ "options": [
+  "levodopa",
+  "clonazepam",
+  "propranolol",
+  "trihexyphenidyl",
+  "amantadine"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "노년기 떨림과 보행장애에서는 안정 시 떨림·경축·운동완만을 보이는 파킨슨병과 의도적 움직임 시 떨림을 보이는 본태떨림, 정상압 수두증 등을 감별하는 개념이 제시된다. 파킨슨병 치료에는 레보도파와 도파민 작용제가 사용되며 장기간 사용 시 이상운동증이나 운동기복, 졸림·환각·충동조절장애 등이 문제될 수 있다. 약물 유발 파킨슨증후군도 고령에서 흔하므로 약물력을 확인하는 것이 중요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-34",
+ "stem_raw": "70세 여환, 2년전부터 턱과 손의 떨림과 보행 장애 나타나기 시작했다. 증상은 서서히 진행되었다. 평소 심한 변비 외 특이 질환력이나 가족력은 없다. 치료는?",
+ "stem_clean": "70세 여환, 2년전부터 턱과 손의 떨림과 보행 장애 나타나기 시작했다. 증상은 서서히 진행되었다. 평소 심한 변비 외 특이 질환력이나 가족력은 없다. 치료는?",
+ "options_raw": [
+  "levodopa",
+  "clonazepam",
+  "propranolol",
+  "trihexyphenidyl",
+  "amantadine"
+ ],
+ "options_clean": [
+  "levodopa",
+  "clonazepam",
+  "propranolol",
+  "trihexyphenidyl",
+  "amantadine"
+ ],
+ "rewrite": "raw"
+}

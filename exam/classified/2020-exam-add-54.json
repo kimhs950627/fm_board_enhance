@@ -1,0 +1,17 @@
+{
+ "id": "2020-exam-add-54",
+ "division": "소아과",
+ "topic": "호흡기",
+ "subtopic": null,
+ "confidence": 0.78,
+ "reason": "5세 소아의 발열·기침·콧물·코막힘은 소아 상기도 호흡기 감염에 해당하며 치료 문항으로 소아과 호흡기 단원이 우선 적합함",
+ "also": [
+  {
+   "division": "감염",
+   "topic": "DNA, RNA 호흡기 바이러스 감염",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

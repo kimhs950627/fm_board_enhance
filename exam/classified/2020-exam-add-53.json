@@ -1,0 +1,9 @@
+{
+ "id": "2020-exam-add-53",
+ "division": "기타",
+ "topic": "기타",
+ "subtopic": null,
+ "confidence": 0.3,
+ "reason": "건강검진 이상소견의 구체적 내용이 제시되지 않아 어떤 질환·검사 영역인지 판단할 수 없음",
+ "also": []
+}

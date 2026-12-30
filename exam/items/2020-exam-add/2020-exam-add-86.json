@@ -1,0 +1,24 @@
+{
+ "src_page": null,
+ "qnum": "11",
+ "stem": "고혈압 약 복용중인데 혈압조절 안 되는 pheochromocytoma 의심 환자. 검사 고르기",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "크롬친화세포종은 두통, 발한, 빈맥, 기립성 저혈압, 운동 시 호흡곤란 등이 나타날 수 있다. 진단 평가로 24시간 소변 내 메타네프린 및 노르메타네프린 검사, 24시간 요 카테콜아민 검사를 시행한다. 혈압 조절이 어려운 경우에도 이 질환을 고려해 검사를 진행한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "R-type",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-86",
+ "stem_raw": "고혈압 약 복용중인데 혈압조절 안 되는 pheochromocytoma 의심 환자. 검사 고르기",
+ "stem_clean": "고혈압 약 복용중인데 혈압조절 안 되는 pheochromocytoma 의심 환자. 검사 고르기",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw"
+}

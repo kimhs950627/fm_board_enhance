@@ -1,0 +1,37 @@
+{
+ "src_page": null,
+ "qnum": "89",
+ "stem": "24세 사이클 선수가 오른쪽 무릎 관절 외측의 통증으로 내원하였다. 오른쪽 다리로 서서 무릎을 서서히 구부리면 통증이 발생하였다. 무릎 외상과 Lateral epicondyle을 누르면 압통이 있었다. 진단은?",
+ "options": [
+  "Prepatellar bursitis",
+  "Suprapatellar tendernitis",
+  "Illiotibial band friction syndrome"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "달리기나 사이클링을 반복하는 선수에서 무릎 외측 통증이 있고 무릎 굴곡 시 악화되며 외측 상과 부위 압통이 있으면 장경대 마찰 증후군을 고려한다. 반복적인 활동이 위험요인으로 작용한다. 무릎 외측 구조물과 반월판, 측부인대 손상 등을 증상과 이학적 검사로 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "split"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-71",
+ "stem_raw": "24세 사이클 선수가 오른쪽 무릎 관절 외측의 통증으로 내원하였다. 오른쪽 다리로 서서 무릎을 서서히 구부리면 통증이 발생하였다. 무릎 외상과 Lateral epicondyle을 누르면 압통이 있었다. 진단은?",
+ "stem_clean": "24세 사이클 선수가 오른쪽 무릎 관절 외측의 통증으로 내원하였다. 오른쪽 다리로 서서 무릎을 서서히 구부리면 통증이 발생하였다. 무릎 외상과 Lateral epicondyle을 누르면 압통이 있었다. 진단은?",
+ "options_raw": [
+  "Prepatellar bursitis",
+  "Suprapatellar tendernitis",
+  "Illiotibial band friction syndrome"
+ ],
+ "options_clean": [
+  "Prepatellar bursitis",
+  "Suprapatellar tendernitis",
+  "Illiotibial band friction syndrome"
+ ],
+ "rewrite": "raw"
+}

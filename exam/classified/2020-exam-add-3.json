@@ -1,0 +1,9 @@
+{
+ "id": "2020-exam-add-3",
+ "division": "가정의학",
+ "topic": "가족 내 관계와 역동",
+ "subtopic": null,
+ "confidence": 0.8,
+ "reason": "FACES는 가족 적응력과 결속력을 평가하는 가족기능 척도로 가족 관계와 역동에 해당",
+ "also": []
+}

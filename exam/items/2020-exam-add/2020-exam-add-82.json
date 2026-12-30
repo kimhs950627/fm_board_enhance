@@ -1,0 +1,44 @@
+{
+ "src_page": null,
+ "qnum": "103",
+ "stem": "16세 여자 3개월동안 지속되는 무월경이 있어 내원하였다. 평소 월경량이 많고 월경 주기가 길다고 했다. 다음으로 해야하는 검사는?",
+ "options": [
+  "골반초음파",
+  "TSH",
+  "urine HCG",
+  "FSH/LH",
+  "PRL"
+ ],
+ "answer": "3",
+ "answer_source": "원문",
+ "explanation": "복원된 답: 3. 추론한 답: 3. 16세 여성의 무월경에서는 월경력과 관계없이 임신 가능성을 먼저 배제해야 하므로 소변 HCG 검사가 첫 단계이다. 임신이 확인되면 즉시 산과적 평가와 상담이 필요하고, 음성이면 TSH·PRL·FSH/LH 및 골반초음파 등을 원인에 따라 순차적으로 고려한다. 평소 월경량이 많고 주기가 길다는 병력은 향후 내분비·부인과적 원인 평가에 도움이 되지만 임신 검사를 대신할 수 없다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-82",
+ "stem_raw": "16세 여자 3개월동안 지속되는 무월경이 있어 내원하였다. 평소 월경량이 많고 월경 주기가 길다고 했다. 다음으로 해야하는 검사는?",
+ "stem_clean": "16세 여자 3개월동안 지속되는 무월경이 있어 내원하였다. 평소 월경량이 많고 월경 주기가 길다고 했다. 다음으로 해야하는 검사는?",
+ "options_raw": [
+  "골반초음파",
+  "TSH",
+  "urine HCG",
+  "FSH/LH",
+  "PRL"
+ ],
+ "options_clean": [
+  "골반초음파",
+  "TSH",
+  "urine HCG",
+  "FSH/LH",
+  "PRL"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "3",
+ "answer_inferred": "3"
+}

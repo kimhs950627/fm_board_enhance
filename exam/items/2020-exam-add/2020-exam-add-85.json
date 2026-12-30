@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "8",
+ "stem": "7세 남아 하루전 부터 자반으로 내원. 3일 전부터 복통, 관절통 있어 이에 대한 검사시 이상 소견은 없었음. 진단명은?",
+ "options": [],
+ "answer": "HSP",
+ "answer_source": "원문",
+ "explanation": "혈관염 증후군은 혈관 염증으로 다양한 장기를 침범하며 발열, 체중 감소, 혈관 폐색에 따른 허혈 증상이 나타날 수 있다. 진단에는 ANCA 항체, 조직생검, 혈관조영술을 사용해 혈관 침범을 평가한다. 치료에는 스테로이드와 cyclophosphamide, rituximab 등 면역억제제를 사용한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "R-type",
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "R-type",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-85",
+ "stem_raw": "7세 남아 하루전 부터 자반으로 내원. 3일 전부터 복통, 관절통 있어 이에 대한 검사시 이상 소견은 없었음. 진단명은?",
+ "stem_clean": "7세 남아 하루전 부터 자반으로 내원. 3일 전부터 복통, 관절통 있어 이에 대한 검사시 이상 소견은 없었음. 진단명은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "HSP"
+}

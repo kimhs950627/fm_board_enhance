@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "99",
+ "stem": "70세 여환, 소변이 마려우면 참지 못하고 소변을 보는 증상. 치료제로 적절한 것은?",
+ "options": [
+  "ephedrine",
+  "duloxetine",
+  "estrogene",
+  "tolterodine",
+  "tamsulosin"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "절박요실금은 과민성 방광과 관련되며 갑자기 참을 수 없는 요의가 나타나 소변을 참기 어려운 유형이다. 치료에는 방광 훈련과 시간조절 배뇨, 카페인과 알코올 제한, 전기 자극 요법 등이 포함된다. 약물치료로 항콜린제나 선택적 β3 아드레날린 수용체 작용제를 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-78",
+ "stem_raw": "70세 여환, 소변이 마려우면 참지 못하고 소변을 보는 증상. 치료제로 적절한 것은?",
+ "stem_clean": "70세 여환, 소변이 마려우면 참지 못하고 소변을 보는 증상. 치료제로 적절한 것은?",
+ "options_raw": [
+  "ephedrine",
+  "duloxetine",
+  "estrogene",
+  "tolterodine",
+  "tamsulosin"
+ ],
+ "options_clean": [
+  "ephedrine",
+  "duloxetine",
+  "estrogene",
+  "tolterodine",
+  "tamsulosin"
+ ],
+ "rewrite": "raw"
+}

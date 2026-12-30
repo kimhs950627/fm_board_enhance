@@ -1,0 +1,24 @@
+{
+ "src_page": null,
+ "qnum": "36",
+ "stem": "40세 여자가 지속되는 귀 분비물로 내원하였다. 사진은 다음과 같다. 진단은?",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "만성 이루와 전음성 난청, 이통, 어지럼증이 있는 경우 중이 내 비정상 상피세포 증식과 뼈 파괴를 보이는 진주종성중이염을 고려하는 개념이 제시된다. 삼출성중이염은 소아에서 이명과 고막 광택 소실을 보이나 이통·발열은 없고, 미로염은 중이염 합병증으로 어지럼과 자발안진을 동반한다. 지속되는 귀 분비물에서는 중이 및 외이도 병변을 감별하고 청력 평가를 함께 하는 것이 중요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-40",
+ "stem_raw": "40세 여자가 지속되는 귀 분비물로 내원하였다. 사진은 다음과 같다. 진단은?",
+ "stem_clean": "40세 여자가 지속되는 귀 분비물로 내원하였다. 사진은 다음과 같다. 진단은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw"
+}

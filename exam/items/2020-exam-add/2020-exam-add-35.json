@@ -1,0 +1,25 @@
+{
+ "src_page": null,
+ "qnum": "21",
+ "stem": "65세 여자 수년 전부터 다리에 불편한 느낌이 있음. 잠들려고 누웠을 때 심하여 밤에 잠들기 어려움.",
+ "options": [],
+ "answer": "pramipexole",
+ "answer_source": "원문",
+ "explanation": "하지불안증후군은 주로 밤에 다리 불편감과 움직이고 싶은 충동이 나타나고 움직이면 완화되는 양상이 특징이다. 카페인·알코올·니코틴 제한과 적당한 운동, ferritin이 낮을 때 철분 보충, 유발 약물 중단 또는 교체를 고려한다. 국내에서는 도파민 작용제가, 미국 가이드라인에서는 가바펜티노이드 계열이 1차 치료 개념으로 제시되며 말초신경병증이나 수면장애 동반 여부에 따라 약물 선택을 달리한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-35",
+ "stem_raw": "65세 여자 수년 전부터 다리에 불편한 느낌이 있음. 잠들려고 누웠을 때 심하여 밤에 잠들기 어려움.",
+ "stem_clean": "65세 여자 수년 전부터 다리에 불편한 느낌이 있음. 잠들려고 누웠을 때 심하여 밤에 잠들기 어려움.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "pramipexole"
+}

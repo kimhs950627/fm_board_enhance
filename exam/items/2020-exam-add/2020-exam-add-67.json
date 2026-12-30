@@ -1,0 +1,25 @@
+{
+ "src_page": null,
+ "qnum": "85",
+ "stem": "여자 엄지손가락 굽힐 때 요골쪽 손목 통증",
+ "options": [],
+ "answer": "드퀘르벵",
+ "answer_source": "원문",
+ "explanation": "엄지손가락 쪽 손목 통증과 굽힘 시 통증은 드퀘르벵 건초염을 시사하며 Finkelstein 검사로 평가한다. 임신, 육아, 볼링 등 반복 사용이 위험요인으로 제시된다. 보존적 치료로 소염진통제와 손목 보호대를 고려하고, 효과가 없으면 스테로이드 주사를 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-67",
+ "stem_raw": "여자 엄지손가락 굽힐 때 요골쪽 손목 통증",
+ "stem_clean": "여자 엄지손가락 굽힐 때 요골쪽 손목 통증",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "드퀘르벵"
+}

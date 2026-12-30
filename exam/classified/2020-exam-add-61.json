@@ -1,0 +1,17 @@
+{
+ "id": "2020-exam-add-61",
+ "division": "호흡기",
+ "topic": "과민성 폐렴 / 호산구 폐침윤",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "버섯농사 작업 후 발생한 호흡기 증상과 ESR 상승으로 과민성 폐렴이 의심됨",
+ "also": [
+  {
+   "division": "호흡기",
+   "topic": "환경성(직업성) 폐질환",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

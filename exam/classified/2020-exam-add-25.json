@@ -1,0 +1,17 @@
+{
+ "id": "2020-exam-add-25",
+ "division": "응급의학",
+ "topic": "신경 응급의학",
+ "subtopic": null,
+ "confidence": 0.78,
+ "reason": "소세포암 항암치료 중 하지마비, 가슴 이하 감각소실, 요폐가 발생하여 척수압박 응급상황으로 판단되는 문항",
+ "also": [
+  {
+   "division": "신경과",
+   "topic": "기타증상",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

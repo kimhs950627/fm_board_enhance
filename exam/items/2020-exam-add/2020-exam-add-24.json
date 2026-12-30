@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "1",
+ "stem": "74세 여자 췌장음으로 호스피스 입원중으로 옥시코돈 2T로 통증 조절중이다. 그동안 잘 조절되었으나 갑자기 날카로운 찌르는 듯한 통증 발생하였다. 통증 조절은?",
+ "options": [
+  "meperidine",
+  "morphine",
+  "fentanyl patch",
+  "NSAIDs",
+  "pregabalin"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "기존 opioid로 통증이 조절되던 말기 암환자에서 갑자기 날카롭고 찌르는 통증이 나타나면 신경병증성 통증을 고려해 평가한다. 신경병증성 통증에는 gabapentin 또는 pregabalin을 우선 고려하고, duloxetine이나 amitriptyline 등도 선택 대상으로 정리되어 있다. opioid 불응성 통증에는 NSAIDs 추가를 고려하나, meperidine과 pentazocine은 말기 암 통증 관리에서 피해야 할 약물로 제시된다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-24",
+ "stem_raw": "74세 여자 췌장음으로 호스피스 입원중으로 옥시코돈 2T로 통증 조절중이다. 그동안 잘 조절되었으나 갑자기 날카로운 찌르는 듯한 통증 발생하였다. 통증 조절은?",
+ "stem_clean": "74세 여자 췌장음으로 호스피스 입원중으로 옥시코돈 2T로 통증 조절중이다. 그동안 잘 조절되었으나 갑자기 날카로운 찌르는 듯한 통증 발생하였다. 통증 조절은?",
+ "options_raw": [
+  "meperidine",
+  "morphine",
+  "fentanyl patch",
+  "NSAIDs",
+  "pregabalin"
+ ],
+ "options_clean": [
+  "meperidine",
+  "morphine",
+  "fentanyl patch",
+  "NSAIDs",
+  "pregabalin"
+ ],
+ "rewrite": "raw"
+}

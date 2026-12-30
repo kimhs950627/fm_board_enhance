@@ -1,0 +1,17 @@
+{
+ "id": "2020-exam-add-33",
+ "division": "소아과",
+ "topic": "호흡기",
+ "subtopic": null,
+ "confidence": 0.62,
+ "reason": "15개월 영아가 수유 중 갑작스러운 호흡곤란과 편측 병변을 보여 이물 흡인 등 소아 호흡기 문제로 분류",
+ "also": [
+  {
+   "division": "응급의학",
+   "topic": "호흡기 응급의학",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

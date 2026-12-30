@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "6",
+ "stem": "35세 여성 우측 갑상선의 3cm 종괴. 초음파상 taller than wide, hypoechoic. 도플러상 종괴 내 혈류 증가. FNA에서 여포성 종괴. 이후 시행할 조치는?",
+ "options": [
+  "경과관찰",
+  "갑상선 스캔",
+  "수술",
+  "3개월 후 갑상선 초음파",
+  "3개월 후 FNA"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "갑상선 결절은 초음파의 taller than wide, 저에코, 내부 혈류 증가 같은 악성 의심 소견과 FNA 결과를 종합해 수술 여부를 판단하는 것이 일반적 개념이다. 여포성 종괴는 세포학만으로 양성과 악성을 구분하기 어려워 추가 평가가 필요하지만, 참고교재에는 이에 대한 구체적 다음 조치가 제시되어 있지 않다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-27",
+ "stem_raw": "35세 여성 우측 갑상선의 3cm 종괴. 초음파상 taller than wide, hypoechoic. 도플러상 종괴 내 혈류 증가. FNA에서 여포성 종괴. 이후 시행할 조치는?",
+ "stem_clean": "35세 여성 우측 갑상선의 3cm 종괴. 초음파상 taller than wide, hypoechoic. 도플러상 종괴 내 혈류 증가. FNA에서 여포성 종괴. 이후 시행할 조치는?",
+ "options_raw": [
+  "경과관찰",
+  "갑상선 스캔",
+  "수술",
+  "3개월 후 갑상선 초음파",
+  "3개월 후 FNA"
+ ],
+ "options_clean": [
+  "경과관찰",
+  "갑상선 스캔",
+  "수술",
+  "3개월 후 갑상선 초음파",
+  "3개월 후 FNA"
+ ],
+ "rewrite": "raw"
+}

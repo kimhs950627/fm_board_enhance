@@ -1,0 +1,9 @@
+{
+ "id": "2020-exam-add-7",
+ "division": "가정의학",
+ "topic": "건강 증진의 주요 영역 / 음주",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "FRAMES는 음주 중재 요소이며 음주와 간수치 상승을 연결한 설명은 피드백에 해당",
+ "also": []
+}

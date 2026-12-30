@@ -1,0 +1,17 @@
+{
+ "id": "2020-exam-add-85",
+ "division": "류마티스",
+ "topic": "혈관염 증후군 (Vasculitis syndromes)",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "소아의 자반, 복통, 관절통은 IgA 혈관염을 시사",
+ "also": [
+  {
+   "division": "소아과",
+   "topic": "결체조직",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

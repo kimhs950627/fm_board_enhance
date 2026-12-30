@@ -1,0 +1,27 @@
+{
+ "src_page": null,
+ "qnum": "7",
+ "stem": "글루코사민이 관절염 치료에 효과가 있다는 것을 PICO에 바탕을 두고 가설을 세울 때 가장 적절한 것은?",
+ "options": [],
+ "answer": "마",
+ "answer_source": "원문",
+ "explanation": "PICO는 임상질문을 환자집단, 중재, 비교, 결과로 구조화하는 방법이다. 글루코사민 관련 질문에서는 정보를 얻고 싶은 집단을 P, 글루코사민을 I, 위약을 C, 무릎통증 호전을 O로 배치하는 구조가 제시된다. 이렇게 대상과 중재, 비교, 결과를 구체화하면 가설과 연구질문이 분명해진다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "answer_in_text",
+  "concept_only",
+  "options_missing"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-6",
+ "stem_raw": "글루코사민이 관절염 치료에 효과가 있다는 것을 PICO에 바탕을 두고 가설을 세울 때 가장 적절한 것은?",
+ "stem_clean": "글루코사민이 관절염 치료에 효과가 있다는 것을 PICO에 바탕을 두고 가설을 세울 때 가장 적절한 것은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "마"
+}

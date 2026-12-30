@@ -1,0 +1,17 @@
+{
+ "id": "2020-exam-add-30",
+ "division": "혈액종양",
+ "topic": "철결핍 및 기타 저증식성 빈혈",
+ "subtopic": null,
+ "confidence": 0.55,
+ "reason": "피로와 소구성 빈혈, ferritin 수치를 바탕으로 빈혈의 원인 감별 및 치료를 묻는 문항으로 혈액종양의 저증식성 빈혈 영역에 해당",
+ "also": [
+  {
+   "division": "가정의학",
+   "topic": "흔한 증상 / 피로",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

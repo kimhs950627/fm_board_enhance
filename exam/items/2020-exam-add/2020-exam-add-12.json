@@ -1,0 +1,32 @@
+{
+ "src_page": null,
+ "qnum": "32",
+ "stem": "20대 여자 구역 구토 내원. 4일전 감기 기운 있었다 AST/ALT1424/12?? T.bil 4.5/2.? B형 항체는 있다고 한다 다음 검사는?",
+ "options": [
+  "HAV IgM"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "급성 간염이 의심되면 병력과 약물·독성 노출, 바이러스 표지자, 자가면역 등 원인 검사를 단계적으로 시행한다. B형 항체가 있다는 정보만으로 B형 간염을 배제하지 않고 HBsAg과 anti-HBc IgM 등 필요한 표지자를 해석하며 다른 바이러스 간염도 평가한다. AST/ALT 상승 정도와 빌리루빈, PT/INR, 의식 변화를 확인해 중증 간손상 여부를 판정하고 원인에 맞는 추가 검사를 선택한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "options_incomplete",
+  "split"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-12",
+ "stem_raw": "20대 여자 구역 구토 내원. 4일전 감기 기운 있었다 AST/ALT1424/12?? T.bil 4.5/2.? B형 항체는 있다고 한다 다음 검사는?",
+ "stem_clean": "20대 여자 구역 구토 내원. 4일전 감기 기운 있었다 AST/ALT1424/12?? T.bil 4.5/2.? B형 항체는 있다고 한다 다음 검사는?",
+ "options_raw": [
+  "HAV IgM"
+ ],
+ "options_clean": [
+  "HAV IgM"
+ ],
+ "rewrite": "raw"
+}

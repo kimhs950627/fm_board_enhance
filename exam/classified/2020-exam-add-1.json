@@ -1,0 +1,9 @@
+{
+ "id": "2020-exam-add-1",
+ "division": "가정의학",
+ "topic": "질병 예방과 건강 증진",
+ "subtopic": null,
+ "confidence": 0.65,
+ "reason": "불필요한 PET-CT 요구와 폐암 걱정에 대한 설명은 예방 및 건강증진, 검사 적응 판단과 관련",
+ "also": []
+}

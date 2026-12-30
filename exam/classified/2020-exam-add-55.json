@@ -1,0 +1,17 @@
+{
+ "id": "2020-exam-add-55",
+ "division": "호흡기",
+ "topic": "폐렴",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "고열 기침 가래와 흉부엑스레이 침윤으로 폐렴이 의심되고 항생제 후 임상 호전에도 영상 악화 시 조치를 묻는 문항",
+ "also": [
+  {
+   "division": "감염",
+   "topic": "지역사회획득감염",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "src_page": null,
+ "qnum": "5",
+ "stem": "결핵노출 환자에 TST 실시, 양성 500명 중 IGRA 양성 300명, 음성 500명중 IGRA 양상 100명 이었다. IGRA가 절대표준이라고 할 때 특이도를 구하라",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "IGRA를 절대표준으로 두면 특이도는 표준검사에서 음성인 사람 중 대상검사도 음성인 비율로 정의된다. 주어진 자료에서는 IGRA 음성군이 TST 양성 중 IGRA 음성인 경우와 TST 음성 중 IGRA 음성인 경우로 구성되므로, 분모는 IGRA 음성 전체이고 분자는 그중 TST 음성인 경우가 된다. 민감도는 IGRA 양성군 중 TST 양성의 비율로 계산하는 것과 구별된다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "note"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-4",
+ "stem_raw": "결핵노출 환자에 TST 실시, 양성 500명 중 IGRA 양성 300명, 음성 500명중 IGRA 양상 100명 이었다. IGRA가 절대표준이라고 할 때 특이도를 구하라",
+ "stem_clean": "결핵노출 환자에 TST 실시, 양성 500명 중 IGRA 양성 300명, 음성 500명중 IGRA 양상 100명 이었다. IGRA가 절대표준이라고 할 때 특이도를 구하라",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw"
+}

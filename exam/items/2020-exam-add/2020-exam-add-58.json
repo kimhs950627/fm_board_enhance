@@ -1,0 +1,36 @@
+{
+ "src_page": null,
+ "qnum": "70",
+ "stem": "천식문제 숨차고 호흡곤란, 쌕쌕거림? 있는 사람, BA 주기 전이랑 후랑 비교해서 하는데 진단에 도움이 되는 지표는 무엇?",
+ "options": [
+  "FEV1",
+  "FEV1/FVC",
+  "FVC"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "참고교재는 천식의 증상 빈도와 악화 위험에 따른 단계별 치료, 흡입 스테로이드와 류코트리엔 조절제, 생물학적 제제를 정리한다. 그러나 기관지확장제 사용 전후를 비교하여 진단에 도움되는 폐기능 지표는 이 참고교재에 제시되어 있지 않다. 따라서 제공된 내용만으로는 해당 지표를 특정할 수 없다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-58",
+ "stem_raw": "천식문제 숨차고 호흡곤란, 쌕쌕거림? 있는 사람, BA 주기 전이랑 후랑 비교해서 하는데 진단에 도움이 되는 지표는 무엇?",
+ "stem_clean": "천식문제 숨차고 호흡곤란, 쌕쌕거림? 있는 사람, BA 주기 전이랑 후랑 비교해서 하는데 진단에 도움이 되는 지표는 무엇?",
+ "options_raw": [
+  "FEV1",
+  "FEV1/FVC",
+  "FVC"
+ ],
+ "options_clean": [
+  "FEV1",
+  "FEV1/FVC",
+  "FVC"
+ ],
+ "rewrite": "raw"
+}

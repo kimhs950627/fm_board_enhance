@@ -1,0 +1,9 @@
+{
+ "id": "2020-exam-add-42",
+ "division": "심혈관",
+ "topic": "고혈압",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "고혈압 환자의 동반질환을 고려한 항고혈압제 선택 문제",
+ "also": []
+}

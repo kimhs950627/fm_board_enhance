@@ -1,0 +1,25 @@
+{
+ "src_page": null,
+ "qnum": "12",
+ "stem": "78세 여환 기운 없고 어지러움으로 내원. 2년전 CAG. 과거력 있음. BP 80/60정도. PR 189. EKG 사진 제시(sinus rhythm이였고 QRS widening이 있어 ventricular tach",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "빈맥성 부정맥은 QRS 폭과 규칙성으로 감별하며 PAC는 조기 P파와 정상 QRS, VPC는 P파 없이 넓은 QRS, PSVT는 규칙적인 좁은 QRS를 보인다. PSVT의 1차 치료는 발살바와 경동맥마사지 후 adenosine을 시도하고 반응이 없으면 verapamil 등을 고려한다. 아데노신 불응성 PSVT에는 verapamil, β차단제 정맥투여 또는 cardioversion을 사용할 수 있다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "ocr"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "R-type",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-87",
+ "stem_raw": "78세 여환 기운 없고 어지러움으로 내원. 2년전 CAG. 과거력 있음. BP 80/60정도. PR 189. EKG 사진 제시(sinus rhythm이였고 QRS widening이 있어 ventricular tach",
+ "stem_clean": "78세 여환 기운 없고 어지러움으로 내원. 2년전 CAG. 과거력 있음. BP 80/60정도. PR 189. EKG 사진 제시(sinus rhythm이였고 QRS widening이 있어 ventricular tach",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw"
+}

@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "7",
+ "stem": "27세 남성 혈뇨로 내원함. 이틀전 전기감전 사고 있었음. 소변 dipstick Hb 양성, 현미경 RBC 0-2/HPF 확인됨. 가능성 있는 진단 한 가지는?",
+ "options": [],
+ "answer": "횡문근 융해증",
+ "answer_source": "원문",
+ "explanation": "요잠혈 양성이나 현미경적 적혈구가 거의 없을 때는 진짜 혈뇨인지 횡문근융해증이나 용혈질환에 의한 색소뇨인지 감별한다. 근육손상, 경련, 약제 등이 횡문근융해증을 유발할 수 있고 저혈량이나 산증 환자에서 흔히 발생한다. 재검에서도 이상이 있으면 영상검사와 방광경으로 요로계 원인을 평가한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "R-type",
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "R-type",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-84",
+ "stem_raw": "27세 남성 혈뇨로 내원함. 이틀전 전기감전 사고 있었음. 소변 dipstick Hb 양성, 현미경 RBC 0-2/HPF 확인됨. 가능성 있는 진단 한 가지는?",
+ "stem_clean": "27세 남성 혈뇨로 내원함. 이틀전 전기감전 사고 있었음. 소변 dipstick Hb 양성, 현미경 RBC 0-2/HPF 확인됨. 가능성 있는 진단 한 가지는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "횡문근 융해증"
+}

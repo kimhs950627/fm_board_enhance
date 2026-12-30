@@ -1,0 +1,24 @@
+{
+ "id": "2020-exam-add-47",
+ "division": "심혈관",
+ "topic": "심혈관계 신체검사 (진찰) & 판막질환",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "박출성 수축기잡음, 경동맥 방사, 맥박 지연, LVH로 대동맥판막협착증 의심",
+ "also": [
+  {
+   "division": "심혈관",
+   "topic": "심혈관계 증상 - 실신(syncope)",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  },
+  {
+   "division": "심혈관",
+   "topic": "심혈관계 증상 - 흉통 (Chest pain, Chest discomfort)",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

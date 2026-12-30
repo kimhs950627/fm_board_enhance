@@ -1,0 +1,17 @@
+{
+ "id": "2020-exam-add-87",
+ "division": "심혈관",
+ "topic": "빈맥성 부정맥",
+ "subtopic": null,
+ "confidence": 0.8,
+ "reason": "저혈압과 빈맥, QRS widening 소견은 빈맥성 부정맥 평가",
+ "also": [
+  {
+   "division": "응급의학",
+   "topic": "소생응급의학",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

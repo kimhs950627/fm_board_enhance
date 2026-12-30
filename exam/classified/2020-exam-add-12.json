@@ -1,0 +1,9 @@
+{
+ "id": "2020-exam-add-12",
+ "division": "소화기",
+ "topic": "간염",
+ "subtopic": null,
+ "confidence": 0.8,
+ "reason": "감기 증상 후 구역, 구토, 황달, 현저한 간수치 상승으로 급성 간염 평가가 필요함",
+ "also": []
+}

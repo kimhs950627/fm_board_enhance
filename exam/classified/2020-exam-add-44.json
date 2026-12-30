@@ -1,0 +1,17 @@
+{
+ "id": "2020-exam-add-44",
+ "division": "심혈관",
+ "topic": "허혈성 심질환",
+ "subtopic": null,
+ "confidence": 0.8,
+ "reason": "협심증 환자의 질산염 복용 후 두통 발생에 대한 조치",
+ "also": [
+  {
+   "division": "신경과",
+   "topic": "두통",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

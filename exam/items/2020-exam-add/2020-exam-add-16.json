@@ -1,0 +1,35 @@
+{
+ "src_page": null,
+ "qnum": "62",
+ "stem": "57세 남자환자. 알코올 중독으로 입원 치료중. 간경화는 있으나 복수나 정맥류는 없음. 퇴원 후 금주 유지를 위한 약물 치료는?",
+ "options": [
+  "acamprosate",
+  "naltrexone"
+ ],
+ "answer": "1번",
+ "answer_source": "원문",
+ "explanation": "알코올 사용장애의 재발 예방은 금주 유지와 재발 위험요인 관리, 심리사회적 치료를 중심으로 하며 약물치료를 보조적으로 고려한다. 간질환 유무와 중증도, 복용 중인 약물, 금기와 부작용을 확인해 개별화한다. 퇴원 후에는 추적 면담과 재발 조기 징후 교육, 가족과 사회적 지지 체계를 함께 계획한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "options_partial"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-16",
+ "stem_raw": "57세 남자환자. 알코올 중독으로 입원 치료중. 간경화는 있으나 복수나 정맥류는 없음. 퇴원 후 금주 유지를 위한 약물 치료는?",
+ "stem_clean": "57세 남자환자. 알코올 중독으로 입원 치료중. 간경화는 있으나 복수나 정맥류는 없음. 퇴원 후 금주 유지를 위한 약물 치료는?",
+ "options_raw": [
+  "acamprosate",
+  "naltrexone"
+ ],
+ "options_clean": [
+  "acamprosate",
+  "naltrexone"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1번"
+}

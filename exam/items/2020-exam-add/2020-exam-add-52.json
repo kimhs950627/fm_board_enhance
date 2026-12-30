@@ -1,0 +1,44 @@
+{
+ "src_page": null,
+ "qnum": "58",
+ "stem": "67/M 3일전 급성충수염으로 수술하였음. 우측 하지부종 및 호흡곤란 발생. 치료는? D-dimer 100(정상범위 0~0.5), BNP 약간 상승, CK-MB, Troponin 둘 다 정상범위",
+ "options": [
+  "t-PA",
+  "warfarin",
+  "Aspirin + clopidogrel",
+  "IVC filter",
+  "LMWH"
+ ],
+ "answer": "5",
+ "answer_source": "원문",
+ "explanation": "복원된 답: 5. 추론한 답: 5. 수술 후 우측 하지부종과 호흡곤란은 임상적 사전확률이 높은 급성 DVT·PE를 시사하므로 D-dimer가 정상이어도 영상검사로 평가하고 항응고 치료를 시작해야 한다. 혈역학적으로 안정된 환자에서 t-PA는 재관류 적응이 아니며, warfarin 단독은 초기 치료로 부적절하고, 항혈소판제나 IVC filter도 일차 치료가 아니다. 보기 중 초기 항응고제로 적절한 것은 LMWH이다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-52",
+ "stem_raw": "67/M 3일전 급성충수염으로 수술하였음. 우측 하지부종 및 호흡곤란 발생. 치료는? D-dimer 100(정상범위 0~0.5), BNP 약간 상승, CK-MB, Troponin 둘 다 정상범위",
+ "stem_clean": "67/M 3일전 급성충수염으로 수술하였음. 우측 하지부종 및 호흡곤란 발생. 치료는? D-dimer 100(정상범위 0~0.5), BNP 약간 상승, CK-MB, Troponin 둘 다 정상범위",
+ "options_raw": [
+  "t-PA",
+  "warfarin",
+  "Aspirin + clopidogrel",
+  "IVC filter",
+  "LMWH"
+ ],
+ "options_clean": [
+  "t-PA",
+  "warfarin",
+  "Aspirin + clopidogrel",
+  "IVC filter",
+  "LMWH"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "5",
+ "answer_inferred": "5"
+}

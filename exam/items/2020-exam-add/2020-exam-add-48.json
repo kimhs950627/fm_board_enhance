@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "52",
+ "stem": "17살 남학생이 달리기를 하던 중 갑자기 가슴이 두근거리고 어지러워 응급실에 내원하였다. 내원시 시행한 EKG는 아래와 같다.(전형적인 PSVT EKG) 경동맥동 마사지 후 증상은 호전되었다. 장기간 사용할 치료제는",
+ "options": [
+  "metoprolol",
+  "amlodipine",
+  "digoxin",
+  "adenosine",
+  "lidocaine"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "PSVT는 규칙적이고 좁은 QRS의 발작성 상심실성 빈맥으로 나타난다. 급성기에는 발살바와 경동맥마사지 후 adenosine, 반응이 없으면 verapamil이나 베타차단제, cardioversion을 고려한다. 장기 예방에는 verapamil이나 베타차단제를 사용하고 반복 재발 시 catheter ablation을 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-48",
+ "stem_raw": "17살 남학생이 달리기를 하던 중 갑자기 가슴이 두근거리고 어지러워 응급실에 내원하였다. 내원시 시행한 EKG는 아래와 같다.(전형적인 PSVT EKG) 경동맥동 마사지 후 증상은 호전되었다. 장기간 사용할 치료제는",
+ "stem_clean": "17살 남학생이 달리기를 하던 중 갑자기 가슴이 두근거리고 어지러워 응급실에 내원하였다. 내원시 시행한 EKG는 아래와 같다.(전형적인 PSVT EKG) 경동맥동 마사지 후 증상은 호전되었다. 장기간 사용할 치료제는",
+ "options_raw": [
+  "metoprolol",
+  "amlodipine",
+  "digoxin",
+  "adenosine",
+  "lidocaine"
+ ],
+ "options_clean": [
+  "metoprolol",
+  "amlodipine",
+  "digoxin",
+  "adenosine",
+  "lidocaine"
+ ],
+ "rewrite": "raw"
+}

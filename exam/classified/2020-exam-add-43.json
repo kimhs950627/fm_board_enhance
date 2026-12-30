@@ -1,0 +1,24 @@
+{
+ "id": "2020-exam-add-43",
+ "division": "심혈관",
+ "topic": "고혈압",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "통풍, 발기부전, 천식, 신기능 저하를 동반한 고혈압 약제 선택",
+ "also": [
+  {
+   "division": "류마티스",
+   "topic": "통풍 (Gout)",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  },
+  {
+   "division": "신장, 비뇨기",
+   "topic": "기타 콩팥 질환",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

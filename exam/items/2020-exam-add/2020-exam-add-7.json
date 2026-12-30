@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "10",
+ "stem": "술을 드셔서 간수치가 높아졌습니다 라고 말하는 것은 다음 중 무엇에 해당하는가 FRAMES중 S빼고 보기에 있었습니다.",
+ "options": [
+  "Feedback",
+  "Responsibility",
+  "Advise",
+  "Menu",
+  "Empathy"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "FRAMES에서 피드백은 객관적 의학적 증거를 제시하는 단계다. 술을 드셔서 간수치가 높아졌다는 표현은 현재 상태를 사실에 근거해 환자가 이해하도록 돕는 예시로 설명된다. 환자의 책임을 강조하거나 대안을 제시하고 자기효능감을 높이는 단계와 구별된다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-7",
+ "stem_raw": "술을 드셔서 간수치가 높아졌습니다 라고 말하는 것은 다음 중 무엇에 해당하는가 FRAMES중 S빼고 보기에 있었습니다.",
+ "stem_clean": "술을 드셔서 간수치가 높아졌습니다 라고 말하는 것은 다음 중 무엇에 해당하는가 FRAMES중 S빼고 보기에 있었습니다.",
+ "options_raw": [
+  "Feedback",
+  "Responsibility",
+  "Advise",
+  "Menu",
+  "Empathy"
+ ],
+ "options_clean": [
+  "Feedback",
+  "Responsibility",
+  "Advise",
+  "Menu",
+  "Empathy"
+ ],
+ "rewrite": "raw"
+}

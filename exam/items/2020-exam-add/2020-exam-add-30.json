@@ -1,0 +1,36 @@
+{
+ "src_page": null,
+ "qnum": "12",
+ "stem": "45세 여자, 피로함을 주소로 내원했다. (정상치 주어짐) HB 10.8 MCV 감소 ferritin 300 ( -300) 치료는 ?",
+ "options": [
+  "주사 철분제",
+  "경구 철분",
+  "스테로이드"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "Hb 10.8과 MCV 감소, ferritin 300은 철결핍빈혈의 낮은 ferritin 기준과 맞지 않아 만성질환빈혈을 감별하는 맥락으로 이해할 수 있다. 만성질환빈혈에서는 ferritin이 정상 또는 증가하고 TIBC는 정상이며 MCV는 정상이거나 약간 감소할 수 있다. 치료는 기저 염증성 질환 평가가 중심이나 참고교재에는 구체적 치료 내용이 없다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-30",
+ "stem_raw": "45세 여자, 피로함을 주소로 내원했다. (정상치 주어짐) HB 10.8 MCV 감소 ferritin 300 ( -300) 치료는 ?",
+ "stem_clean": "45세 여자, 피로함을 주소로 내원했다. (정상치 주어짐) HB 10.8 MCV 감소 ferritin 300 ( -300) 치료는 ?",
+ "options_raw": [
+  "주사 철분제",
+  "경구 철분",
+  "스테로이드"
+ ],
+ "options_clean": [
+  "주사 철분제",
+  "경구 철분",
+  "스테로이드"
+ ],
+ "rewrite": "raw"
+}

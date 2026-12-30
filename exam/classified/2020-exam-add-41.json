@@ -1,0 +1,17 @@
+{
+ "id": "2020-exam-add-41",
+ "division": "신경과",
+ "topic": "뇌졸중",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "급성 뇌경색 후 혈압 조절과 저혈압성 의식저하 관리 문제",
+ "also": [
+  {
+   "division": "심혈관",
+   "topic": "고혈압",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

@@ -33671,5 +33671,1332 @@
   "flags": [
    "concept_only"
   ]
+ },
+ {
+  "id": "2020-exam-add-1",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "1",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-2",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "2",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-3",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "3",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-4",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "5",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "note"
+  ]
+ },
+ {
+  "id": "2020-exam-add-5",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "6",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-6",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "7",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_in_text",
+   "concept_only",
+   "options_missing"
+  ]
+ },
+ {
+  "id": "2020-exam-add-7",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "10",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-8",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "11",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-9",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "22",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-10",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "28",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "image_hint",
+   "options_incomplete"
+  ]
+ },
+ {
+  "id": "2020-exam-add-11",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "30",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "image_hint",
+   "options_incomplete"
+  ]
+ },
+ {
+  "id": "2020-exam-add-12",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "32",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "options_incomplete",
+   "split"
+  ]
+ },
+ {
+  "id": "2020-exam-add-13",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "45",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-14",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "53",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-15",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "60",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_uncertain",
+   "concept_only",
+   "변형문제"
+  ]
+ },
+ {
+  "id": "2020-exam-add-16",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "62",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "options_partial"
+  ]
+ },
+ {
+  "id": "2020-exam-add-17",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "69",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-18",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "73",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-19",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "76",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-20",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "78",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-21",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "79",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-22",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "82",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-23",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "1교시",
+  "qnum": "119",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_only",
+   "concept_only",
+   "no_options"
+  ]
+ },
+ {
+  "id": "2020-exam-add-24",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "1",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-25",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "2",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "incomplete_options",
+   "split"
+  ]
+ },
+ {
+  "id": "2020-exam-add-26",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "5",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-27",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "6",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-28",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "8",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-29",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "10",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-30",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "12",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-31",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "13",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-32",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "14",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-33",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "16",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-34",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "19",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-35",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "21",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-36",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "26",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-37",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "33",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-38",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "34",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-39",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "35",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-40",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "36",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-41",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "38",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-42",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "39",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-43",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "41",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-44",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "42",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-45",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "43",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "blank_option",
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-46",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "50",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-47",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "51",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-48",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "52",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-49",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "55",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-50",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "56",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-51",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "57",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-52",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "58",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2020-exam-add-53",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "59",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-54",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "61",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-55",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "65",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-56",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "66",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-57",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "67",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-58",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "70",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-59",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "71",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-60",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "72",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2020-exam-add-61",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "74",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2020-exam-add-62",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "75",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-63",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "77",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-64",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "80",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-65",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "81",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-66",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "83",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-67",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "85",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-68",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "86",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-69",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "87",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-70",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "88",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-71",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "89",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "split"
+  ]
+ },
+ {
+  "id": "2020-exam-add-72",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "90",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-73",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "91",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-74",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "92",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-75",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "94",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-76",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "95",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-77",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "97",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2020-exam-add-78",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "99",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-79",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "100",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-80",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "101",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-81",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "102",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-82",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "2교시",
+  "qnum": "103",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2020-exam-add-83",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "R-type",
+  "qnum": "3",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "R-type",
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-84",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "R-type",
+  "qnum": "7",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "R-type",
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-85",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "R-type",
+  "qnum": "8",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "R-type",
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-86",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "R-type",
+  "qnum": "11",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2020-exam-add-87",
+  "slug": "2020-exam-add",
+  "year": 2020,
+  "kind": "전문의시험",
+  "part": "R-type",
+  "qnum": "12",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "ocr"
+  ]
  }
 ]

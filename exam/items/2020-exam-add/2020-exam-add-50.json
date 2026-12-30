@@ -1,0 +1,39 @@
+{
+ "src_page": null,
+ "qnum": "56",
+ "stem": "갑작스럽게 발생한 흉통으로 내원하였다. 훙통은 흉골 앞에서 시작하여 등으로 방사되는 양상이었다. 당시 혈압은 220/120, 심전도는 비특이적 T파가 관찰되었으며 흉부 x선 상에 종격동 확장소견이 관찰되었다.",
+ "options": [
+  "t-PA",
+  "Nitroprusside",
+  "Digitalis",
+  "Hydralazine"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "대동맥박리는 갑작스럽게 방사되는 흉통과 종격동 확장을 보이며 고혈압이 주요 원인이다. 치료는 베타차단제를 우선 사용해 수축기혈압 120 미만, 심박수 60 미만을 목표로 하고, 충분하지 않거나 금기면 non-DHP CCB나 nitroprusside를 고려한다. Hydralazine과 DHP CCB는 박리를 가속화할 수 있어 금기이며, 상행대동맥 침범 시 수술한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-50",
+ "stem_raw": "갑작스럽게 발생한 흉통으로 내원하였다. 훙통은 흉골 앞에서 시작하여 등으로 방사되는 양상이었다. 당시 혈압은 220/120, 심전도는 비특이적 T파가 관찰되었으며 흉부 x선 상에 종격동 확장소견이 관찰되었다.",
+ "stem_clean": "갑작스럽게 발생한 흉통으로 내원하였다. 훙통은 흉골 앞에서 시작하여 등으로 방사되는 양상이었다. 당시 혈압은 220/120, 심전도는 비특이적 T파가 관찰되었으며 흉부 x선 상에 종격동 확장소견이 관찰되었다.",
+ "options_raw": [
+  "t-PA",
+  "Nitroprusside",
+  "Digitalis",
+  "Hydralazine"
+ ],
+ "options_clean": [
+  "t-PA",
+  "Nitroprusside",
+  "Digitalis",
+  "Hydralazine"
+ ],
+ "rewrite": "raw"
+}

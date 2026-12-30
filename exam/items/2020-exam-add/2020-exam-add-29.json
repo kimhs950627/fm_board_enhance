@@ -1,0 +1,33 @@
+{
+ "src_page": null,
+ "qnum": "10",
+ "stem": "숨차고 항문출혈 3 회 철결핍 소견 hb 6.5 치료? (족보집문제)",
+ "options": [
+  "수혈과 경구 철분제",
+  "IV철분제"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "철결핍빈혈은 Hb와 Hct 감소, MCV 80 미만의 소적혈구성 저색소성 변화, ferritin 15 미만, 혈청 철 감소, TIBC 증가로 진단한다. 말초혈액도말에서 소적혈구와 저색소성, 필요 시 타겟 셀이 관찰될 수 있다. 항문출혈이 동반된 경우 출혈 원인 평가가 중요하지만, 참고교재에는 수혈이나 철분 보충의 구체적 치료 기준이 제시되어 있지 않다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-29",
+ "stem_raw": "숨차고 항문출혈 3 회 철결핍 소견 hb 6.5 치료? (족보집문제)",
+ "stem_clean": "숨차고 항문출혈 3 회 철결핍 소견 hb 6.5 치료? (족보집문제)",
+ "options_raw": [
+  "수혈과 경구 철분제",
+  "IV철분제"
+ ],
+ "options_clean": [
+  "수혈과 경구 철분제",
+  "IV철분제"
+ ],
+ "rewrite": "raw"
+}

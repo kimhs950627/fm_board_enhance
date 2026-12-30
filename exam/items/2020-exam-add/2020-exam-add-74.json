@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "92",
+ "stem": "4년전부터 IV zoledronate 1년마다 1회 치료중, 특별한 병력 없고, T score -2.3 이하 일때 치료는?",
+ "options": [
+  "휴식기 갖기",
+  "IV zoledronate 치료 유지",
+  "IV ibandronate 로 변경??",
+  "PO 다른 bisphosphonate로 변경 치료",
+  "SERM으로 변경 치료"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-74",
+ "stem_raw": "4년전부터 IV zoledronate 1년마다 1회 치료중, 특별한 병력 없고, T score -2.3 이하 일때 치료는?",
+ "stem_clean": "4년전부터 IV zoledronate 1년마다 1회 치료중, 특별한 병력 없고, T score -2.3 이하 일때 치료는?",
+ "options_raw": [
+  "휴식기 갖기",
+  "IV zoledronate 치료 유지",
+  "IV ibandronate 로 변경??",
+  "PO 다른 bisphosphonate로 변경 치료",
+  "SERM으로 변경 치료"
+ ],
+ "options_clean": [
+  "휴식기 갖기",
+  "IV zoledronate 치료 유지",
+  "IV ibandronate 로 변경??",
+  "PO 다른 bisphosphonate로 변경 치료",
+  "SERM으로 변경 치료"
+ ],
+ "rewrite": "raw"
+}

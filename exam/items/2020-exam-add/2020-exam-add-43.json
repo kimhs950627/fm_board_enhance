@@ -1,0 +1,39 @@
+{
+ "src_page": null,
+ "qnum": "41",
+ "stem": "47세 남환 통풍,발기부전,BMI28, 천식, Cr 2.5이다. BP 150/80 으로 알맞은 항고혈압약제는? (실제 보기는 성분명으로 나왔습니다 ex, losartan)",
+ "options": [
+  "CCB(felodipine)",
+  "ARB",
+  "BB",
+  "thiazide"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "고혈압 약제 선택에서는 신장기능과 동반질환을 함께 고려한다. ACEi/ARB는 신장 보호효과가 있어 당뇨병성 신증이나 CKD에서 우선 고려되지만 고칼륨혈증과 양측 신동맥 협착에 주의한다. ARB는 요산 배설 증가와 인슐린저항성 개선 효과가 있고, CCB는 CKD에서도 안전하며, 베타차단제는 인슐린저항성을 증가시킬 수 있다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-43",
+ "stem_raw": "47세 남환 통풍,발기부전,BMI28, 천식, Cr 2.5이다. BP 150/80 으로 알맞은 항고혈압약제는? (실제 보기는 성분명으로 나왔습니다 ex, losartan)",
+ "stem_clean": "47세 남환 통풍,발기부전,BMI28, 천식, Cr 2.5이다. BP 150/80 으로 알맞은 항고혈압약제는? (실제 보기는 성분명으로 나왔습니다 ex, losartan)",
+ "options_raw": [
+  "CCB(felodipine)",
+  "ARB",
+  "BB",
+  "thiazide"
+ ],
+ "options_clean": [
+  "CCB(felodipine)",
+  "ARB",
+  "BB",
+  "thiazide"
+ ],
+ "rewrite": "raw"
+}

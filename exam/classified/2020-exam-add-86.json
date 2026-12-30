@@ -1,0 +1,17 @@
+{
+ "id": "2020-exam-add-86",
+ "division": "심혈관",
+ "topic": "크롬친화세포종(Pheochromocytoma)",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "조절되지 않는 고혈압에서 크롬친화세포종 의심 시 검사 선택",
+ "also": [
+  {
+   "division": "내분비",
+   "topic": "부신질환",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "src_page": null,
+ "qnum": "43",
+ "stem": "32세여자 ptu 200mg 복용중 3개월간 무월경으로 임신검사했더니 양성이었다. 다 정상이고 TSH 0.3 (약간낮음) 조치는?",
+ "options": [
+  "PTU 증량",
+  "Ptu 감량",
+  "메티마졸 변경",
+  "현재용량 유지"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "임신 중 갑상선 항진증은 항갑상선제로 치료하며 PTU가 선호되고 최소용량으로 유지한다. 임신이 확인되면 bromocriptine 복용은 중단한다. 산후 1년 이내 갑상선 항진 증상은 산후 갑상선염에서 나타날 수 있고, 두근거림 조절에는 propranolol을 사용할 수 있다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "blank_option",
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-45",
+ "stem_raw": "32세여자 ptu 200mg 복용중 3개월간 무월경으로 임신검사했더니 양성이었다. 다 정상이고 TSH 0.3 (약간낮음) 조치는?",
+ "stem_clean": "32세여자 ptu 200mg 복용중 3개월간 무월경으로 임신검사했더니 양성이었다. 다 정상이고 TSH 0.3 (약간낮음) 조치는?",
+ "options_raw": [
+  "PTU 증량",
+  "Ptu 감량",
+  "메티마졸 변경",
+  "현재용량 유지"
+ ],
+ "options_clean": [
+  "PTU 증량",
+  "Ptu 감량",
+  "메티마졸 변경",
+  "현재용량 유지"
+ ],
+ "rewrite": "raw"
+}

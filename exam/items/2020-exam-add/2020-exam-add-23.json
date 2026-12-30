@@ -1,0 +1,27 @@
+{
+ "src_page": null,
+ "qnum": "119",
+ "stem": "? 보행이 힘들어지고 서서히 증상이 시작되었고 생활에 불편...야마탄 문제...파킨슨같음",
+ "options": [],
+ "answer": "레보도파",
+ "answer_source": "원문",
+ "explanation": "파킨슨병은 안정 시 떨림, 경축, 운동완만, 보행이상, 자세 불안정의 조합으로 의심하며, 고령 환자에서는 levosulpiride나 metoclopramide 등 약물력도 확인해 약물유발 파킨슨증후군과 감별한다. 치료는 도파민 경로를 보충하거나 자극하는 약물을 고려하지만, 장기 사용 시 이상운동증, 운동기복, 하지부종, 졸림, 환각, 충동조절장애 등 부작용을 함께 살펴야 한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "answer_only",
+  "concept_only",
+  "no_options"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-23",
+ "stem_raw": "? 보행이 힘들어지고 서서히 증상이 시작되었고 생활에 불편...야마탄 문제...파킨슨같음",
+ "stem_clean": "? 보행이 힘들어지고 서서히 증상이 시작되었고 생활에 불편...야마탄 문제...파킨슨같음",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "레보도파"
+}

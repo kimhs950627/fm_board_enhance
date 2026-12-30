@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "94",
+ "stem": "21세 남자 10일전 인후염 걸린 뒤 적갈색 뇨로 내원. 혈압 150/90, 양 다리 오목부종 혈액검사상 cr 1.2 c3 55(83-177), 소변검사상 rbc cast+ rbc many,",
+ "options": [
+  "fsgn",
+  "mpgn",
+  "막성신증",
+  "PSGN",
+  "미세신증"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "상기도 감염 1~2주 후 적갈색 소변, 고혈압, 부종, 적혈구 원주와 C3 감소가 나타나면 사슬알균 감염 후 급성 사구체신염을 고려한다. C4는 정상이거나 감소할 수 있으며, IgA 신병증은 감염 후 더 짧은 시기에 발생하고 보체가 정상인 점이 감별에 도움이 된다. 치료는 부종과 고혈압 조절, 수분·염분 제한 및 이뇨제 사용 등 대증적 관리 중심이다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-75",
+ "stem_raw": "21세 남자 10일전 인후염 걸린 뒤 적갈색 뇨로 내원. 혈압 150/90, 양 다리 오목부종 혈액검사상 cr 1.2 c3 55(83-177), 소변검사상 rbc cast+ rbc many,",
+ "stem_clean": "21세 남자 10일전 인후염 걸린 뒤 적갈색 뇨로 내원. 혈압 150/90, 양 다리 오목부종 혈액검사상 cr 1.2 c3 55(83-177), 소변검사상 rbc cast+ rbc many,",
+ "options_raw": [
+  "fsgn",
+  "mpgn",
+  "막성신증",
+  "PSGN",
+  "미세신증"
+ ],
+ "options_clean": [
+  "fsgn",
+  "mpgn",
+  "막성신증",
+  "PSGN",
+  "미세신증"
+ ],
+ "rewrite": "raw"
+}

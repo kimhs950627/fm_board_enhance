@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "39",
+ "stem": "40-50대 남자 혈압이 높아서 왔다. 150/90 BMI 27 복부둘레 91cm 이다. GERD가 있다. BUN/Cr 정상 uric acid 9.8",
+ "options": [
+  "sartan",
+  "carvedilol",
+  "amlodipine",
+  "verapamil",
+  "thiazide"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "진료실 혈압을 반복 측정해 수축기 140 또는 이완기 90 이상이면 고혈압으로 진단하고 약물치료를 시작한다. 치료는 ACEi/ARB와 이뇨제 또는 CCB의 복합제로 시작해 단계적으로 증량하며, ARB는 요산 배설과 인슐린저항성 개선에 유리하다. CCB와 베타차단제는 하부식도괄약근 압력이나 식도압을 변화시켜 GERD를 악화시킬 수 있고, 베타차단제는 대사증후군에서 선호되지 않는다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-42",
+ "stem_raw": "40-50대 남자 혈압이 높아서 왔다. 150/90 BMI 27 복부둘레 91cm 이다. GERD가 있다. BUN/Cr 정상 uric acid 9.8",
+ "stem_clean": "40-50대 남자 혈압이 높아서 왔다. 150/90 BMI 27 복부둘레 91cm 이다. GERD가 있다. BUN/Cr 정상 uric acid 9.8",
+ "options_raw": [
+  "sartan",
+  "carvedilol",
+  "amlodipine",
+  "verapamil",
+  "thiazide"
+ ],
+ "options_clean": [
+  "sartan",
+  "carvedilol",
+  "amlodipine",
+  "verapamil",
+  "thiazide"
+ ],
+ "rewrite": "raw"
+}

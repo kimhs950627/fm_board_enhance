@@ -1,0 +1,36 @@
+{
+ "src_page": null,
+ "qnum": "42",
+ "stem": "남자환자가 2주전 협심증 진단받고 아래 약 매일 아침 식후 1회 복용 흉통은 호전되었으나 두통 발생 조치는? 복욕약: isosorbid nitrate 있었고 그외 고혈압약들? 이었습니다..",
+ "options": [
+  "NSAIDs 복용",
+  "복용시간을 아침에서 저녁으로 변경",
+  "isosorbid 감량"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "안정형 협심증의 약물치료는 항혈소판제, 베타차단제, CCB, 질산염을 기본으로 하고 스타틴을 병용한다. 질산염은 급성 흉통 완화와 예방에 사용되지만 두통이 흔한 부작용이므로 증상과 혈압을 보며 용량 조절을 고려한다. 흉통이 호전되어도 두통이 지속되면 약물 조정이나 다른 약제 병용 여부를 평가한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-44",
+ "stem_raw": "남자환자가 2주전 협심증 진단받고 아래 약 매일 아침 식후 1회 복용 흉통은 호전되었으나 두통 발생 조치는? 복욕약: isosorbid nitrate 있었고 그외 고혈압약들? 이었습니다..",
+ "stem_clean": "남자환자가 2주전 협심증 진단받고 아래 약 매일 아침 식후 1회 복용 흉통은 호전되었으나 두통 발생 조치는? 복욕약: isosorbid nitrate 있었고 그외 고혈압약들? 이었습니다..",
+ "options_raw": [
+  "NSAIDs 복용",
+  "복용시간을 아침에서 저녁으로 변경",
+  "isosorbid 감량"
+ ],
+ "options_clean": [
+  "NSAIDs 복용",
+  "복용시간을 아침에서 저녁으로 변경",
+  "isosorbid 감량"
+ ],
+ "rewrite": "raw"
+}

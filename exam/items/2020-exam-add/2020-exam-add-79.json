@@ -1,0 +1,36 @@
+{
+ "src_page": null,
+ "qnum": "100",
+ "stem": "BPH 남성 doxazocin 복용 3일 지났으나 호전없음. 전립선 크기 40ml 다음 치료?",
+ "options": [
+  "치료유지",
+  "doxazocin 용량 증량",
+  "finasteride 추가"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "전립선비대증은 IPSS로 증상 중증도를 평가하고 환자의 불편감을 고려해 치료 방향을 정한다. 전립선 크기가 30ml 이상이면 α차단제와 5α환원효소억제제 병용을 고려하며 5α환원효소억제제는 6~12개월 뒤 최대 효과를 보인다. α차단제 효과는 약 2주 정도이며 비선택적 약물은 기립성 저혈압 위험이 있다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-79",
+ "stem_raw": "BPH 남성 doxazocin 복용 3일 지났으나 호전없음. 전립선 크기 40ml 다음 치료?",
+ "stem_clean": "BPH 남성 doxazocin 복용 3일 지났으나 호전없음. 전립선 크기 40ml 다음 치료?",
+ "options_raw": [
+  "치료유지",
+  "doxazocin 용량 증량",
+  "finasteride 추가"
+ ],
+ "options_clean": [
+  "치료유지",
+  "doxazocin 용량 증량",
+  "finasteride 추가"
+ ],
+ "rewrite": "raw"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "2020-exam-add-4",
+ "division": "가정의학",
+ "topic": "근거중심의학 / 가정의학 연구",
+ "subtopic": null,
+ "confidence": 0.8,
+ "reason": "IGRA를 절대표준으로 두고 TST의 특이도를 계산하는 진단검사 평가 문항",
+ "also": []
+}

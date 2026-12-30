@@ -1,0 +1,24 @@
+{
+ "src_page": null,
+ "qnum": "82",
+ "stem": "위각부(맞나요..ㅎ) 사진 보여주고 병변위치 물어보는 문제. J turn한 사진으로 위각부가 사진의 우측으로 보이고 그보다 더 proximal한 쪽으로 병변이 있었습니다.",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "J-turn 내시경 사진에서는 위각부를 해부학적 기준점으로 삼아 병변의 상대적 위치를 판단하는 것이 핵심이다. 복원 정보상 사진의 우측에 위각부가 보이고 병변은 그보다 근위부에 있었다고 되어 있으나, 참고교재에는 이 사진 판독에 대한 구체적 설명이 없어 위치를 단정하기 어렵다. 내시경 사진 문제는 회전 방향과 기준 구조물을 먼저 확인하는 방식으로 접근해야 한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-22",
+ "stem_raw": "위각부(맞나요..ㅎ) 사진 보여주고 병변위치 물어보는 문제. J turn한 사진으로 위각부가 사진의 우측으로 보이고 그보다 더 proximal한 쪽으로 병변이 있었습니다.",
+ "stem_clean": "위각부(맞나요..ㅎ) 사진 보여주고 병변위치 물어보는 문제. J turn한 사진으로 위각부가 사진의 우측으로 보이고 그보다 더 proximal한 쪽으로 병변이 있었습니다.",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw"
+}

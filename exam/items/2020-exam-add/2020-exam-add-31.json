@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "13",
+ "stem": "65세 여자환자 기력이 떨어지고 입맛이 없다고 하였다. 혈액검사는 아래와 같다. 검사는? 적혈구 7.5mg/dL 백혈구 1500/mm3 혈소판 80000/mm3 적혈구 평균 용적 99fL (참고치 79-93.3) 적",
+ "options": [
+  "Serum ferritin",
+  "Serum Fe",
+  "Serum haptoglobin",
+  "Vit B12, folate",
+  "Bone marrow biopsy"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-31",
+ "stem_raw": "65세 여자환자 기력이 떨어지고 입맛이 없다고 하였다. 혈액검사는 아래와 같다. 검사는? 적혈구 7.5mg/dL 백혈구 1500/mm3 혈소판 80000/mm3 적혈구 평균 용적 99fL (참고치 79-93.3) 적",
+ "stem_clean": "65세 여자환자 기력이 떨어지고 입맛이 없다고 하였다. 혈액검사는 아래와 같다. 검사는? 적혈구 7.5mg/dL 백혈구 1500/mm3 혈소판 80000/mm3 적혈구 평균 용적 99fL (참고치 79-93.3) 적",
+ "options_raw": [
+  "Serum ferritin",
+  "Serum Fe",
+  "Serum haptoglobin",
+  "Vit B12, folate",
+  "Bone marrow biopsy"
+ ],
+ "options_clean": [
+  "Serum ferritin",
+  "Serum Fe",
+  "Serum haptoglobin",
+  "Vit B12, folate",
+  "Bone marrow biopsy"
+ ],
+ "rewrite": "raw"
+}

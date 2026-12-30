@@ -1,0 +1,25 @@
+{
+ "src_page": null,
+ "qnum": "67",
+ "stem": "3개월 유아 처음에 콧물 정도로 증상.. 이후 호흡수60 해 줄 것은? (급성모세기관지염)",
+ "options": [],
+ "answer": "가습산소 흡입",
+ "answer_source": "원문",
+ "explanation": "급성 세기관지염은 주로 RSV 감염으로 발생하며 콧물, 재채기 뒤 호흡곤란, 빈호흡, 천명음, 폐과팽이 나타날 수 있다. 참고교재는 원인 확인이 치료 방향 설정에 도움을 준다고 설명하지만, 이 발문에 해당하는 구체적 처치 목록은 제시하지 않는다. 영아의 호흡수 증가와 호흡곤란은 중증도 평가가 필요한 소견으로 정리되어 있다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-57",
+ "stem_raw": "3개월 유아 처음에 콧물 정도로 증상.. 이후 호흡수60 해 줄 것은? (급성모세기관지염)",
+ "stem_clean": "3개월 유아 처음에 콧물 정도로 증상.. 이후 호흡수60 해 줄 것은? (급성모세기관지염)",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "가습산소 흡입"
+}

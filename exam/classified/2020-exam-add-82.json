@@ -1,0 +1,17 @@
+{
+ "id": "2020-exam-add-82",
+ "division": "부인과",
+ "topic": "무월경",
+ "subtopic": null,
+ "confidence": 0.7,
+ "reason": "16세 여성의 3개월 무월경과 월경력 이상으로 무월경 평가가 필요",
+ "also": [
+  {
+   "division": "부인과",
+   "topic": "다낭성 난소 증후군",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

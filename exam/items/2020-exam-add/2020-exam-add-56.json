@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "66",
+ "stem": "52세 여자 단풍구경 후 2주간 기침 지속. 근육통, 인후통 있었다가 호전, 3일전부터 가래가 누렇게 변함. 기침은 밤에 심해짐. 체온 37.1도. 청진과 CXR 정상. 원인균은?",
+ "options": [
+  "H.influenzae",
+  "레지오넬라",
+  "Parainfluenzavirus",
+  "Cryptococcous neoforman",
+  "S.pneumoniae"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "제공된 참고교재는 포도구균 독성쇼크증후군, 단순연조직염, 장구균 요로감염, 파상풍, 광견병 등 그람 양성균 관련 질환을 정리하고 있다. 발문의 지속성 기침, 근육통과 인후통의 선행, 누런 가래, 정상 청진 및 흉부영상에서 원인균을 특정하는 내용은 포함하지 않는다. 따라서 참고교재만으로는 해당 원인균을 확정할 수 없다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-56",
+ "stem_raw": "52세 여자 단풍구경 후 2주간 기침 지속. 근육통, 인후통 있었다가 호전, 3일전부터 가래가 누렇게 변함. 기침은 밤에 심해짐. 체온 37.1도. 청진과 CXR 정상. 원인균은?",
+ "stem_clean": "52세 여자 단풍구경 후 2주간 기침 지속. 근육통, 인후통 있었다가 호전, 3일전부터 가래가 누렇게 변함. 기침은 밤에 심해짐. 체온 37.1도. 청진과 CXR 정상. 원인균은?",
+ "options_raw": [
+  "H.influenzae",
+  "레지오넬라",
+  "Parainfluenzavirus",
+  "Cryptococcous neoforman",
+  "S.pneumoniae"
+ ],
+ "options_clean": [
+  "H.influenzae",
+  "레지오넬라",
+  "Parainfluenzavirus",
+  "Cryptococcous neoforman",
+  "S.pneumoniae"
+ ],
+ "rewrite": "raw"
+}

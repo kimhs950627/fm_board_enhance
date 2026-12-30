@@ -1,0 +1,17 @@
+{
+ "id": "2020-exam-add-49",
+ "division": "신경과",
+ "topic": "뇌졸중",
+ "subtopic": null,
+ "confidence": 0.95,
+ "reason": "12시간 전 발생한 편마비와 구음장애, 뇌 CT 저음영으로 급성 뇌졸중 치료 결정 문항",
+ "also": [
+  {
+   "division": "응급의학",
+   "topic": "신경 응급의학",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

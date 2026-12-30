@@ -1,0 +1,39 @@
+{
+ "src_page": null,
+ "qnum": "45",
+ "stem": "23세 여자가 복통을 호소하며 내원하였다. 환자는 이전 특이병력 및 약물 복용력이 없었다. 입에서 달콤한 냄새가 났다. 검사상 pH 7.35, Na/K/Cl/HCO3 142/5.1/97/9, glucose 551,",
+ "options": [
+  "normal saline",
+  "half saline",
+  "5% dextrose water",
+  "5% dextrose half saline"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "인슐린 부족과 감염·스트레스 등 유발요인으로 케톤 생성이 증가하면 당뇨병성 케톤산증이 발생한다. 다음·다뇨·탈수·구토·복통과 Kussmaul 호흡, 과일향 냄새가 특징이며 고혈당, 대사성 산증, 케톤혈증 또는 케톤뇨를 확인한다. 치료는 수액과 전해질 보충, 인슐린 투여, 유발요인 교정을 병행하며 칼륨과 산염기 상태를 면밀히 추적한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "1교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-13",
+ "stem_raw": "23세 여자가 복통을 호소하며 내원하였다. 환자는 이전 특이병력 및 약물 복용력이 없었다. 입에서 달콤한 냄새가 났다. 검사상 pH 7.35, Na/K/Cl/HCO3 142/5.1/97/9, glucose 551,",
+ "stem_clean": "23세 여자가 복통을 호소하며 내원하였다. 환자는 이전 특이병력 및 약물 복용력이 없었다. 입에서 달콤한 냄새가 났다. 검사상 pH 7.35, Na/K/Cl/HCO3 142/5.1/97/9, glucose 551,",
+ "options_raw": [
+  "normal saline",
+  "half saline",
+  "5% dextrose water",
+  "5% dextrose half saline"
+ ],
+ "options_clean": [
+  "normal saline",
+  "half saline",
+  "5% dextrose water",
+  "5% dextrose half saline"
+ ],
+ "rewrite": "raw"
+}

@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "55",
+ "stem": "60세 남자 12시간전부터 Rt. Hemiparesis, dysarthria 주소로 내원하였다. 조치는? BP 175/90, BT 38.5 BST 300, CT 왼쪽 대뇌반구 저음영",
+ "options": [
+  "diazepam iv",
+  "혈압유지한다",
+  "혈당유지한다",
+  "체온유지한다",
+  "rtPA iv"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "급성 허혈뇌경색은 증상 발생 후 4.5시간 이내 tPA, 6시간까지 thrombectomy를 고려하지만 시간이 지난 경우 항혈소판제 치료를 시행한다. 급성기 혈압은 과도하게 정상화하지 않고 220/120을 넘지 않게 조절하며, 혈당은 140~180mg/dL로 유지한다. LDL 목표는 70 미만으로 statin을 즉시 시작하고, 심인성 원인이 확인되면 항응고를 우선 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-49",
+ "stem_raw": "60세 남자 12시간전부터 Rt. Hemiparesis, dysarthria 주소로 내원하였다. 조치는? BP 175/90, BT 38.5 BST 300, CT 왼쪽 대뇌반구 저음영",
+ "stem_clean": "60세 남자 12시간전부터 Rt. Hemiparesis, dysarthria 주소로 내원하였다. 조치는? BP 175/90, BT 38.5 BST 300, CT 왼쪽 대뇌반구 저음영",
+ "options_raw": [
+  "diazepam iv",
+  "혈압유지한다",
+  "혈당유지한다",
+  "체온유지한다",
+  "rtPA iv"
+ ],
+ "options_clean": [
+  "diazepam iv",
+  "혈압유지한다",
+  "혈당유지한다",
+  "체온유지한다",
+  "rtPA iv"
+ ],
+ "rewrite": "raw"
+}

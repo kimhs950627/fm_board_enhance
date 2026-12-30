@@ -1,0 +1,17 @@
+{
+ "id": "2020-exam-add-45",
+ "division": "산과",
+ "topic": "임신 중 내분비 질환",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "임신 확인된 갑상선기능항진증 환자의 PTU 조절 문제",
+ "also": [
+  {
+   "division": "내분비",
+   "topic": "갑상선 질환",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

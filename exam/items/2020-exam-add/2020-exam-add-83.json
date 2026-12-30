@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "3",
+ "stem": "남자 (?)개월간 기침, 인후두 이상소견 없음, chest x-ray 이상소견 없음, 가능한 진단은?",
+ "options": [],
+ "answer": "천식? GERD?",
+ "answer_source": "원문",
+ "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "R-type",
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "R-type",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-83",
+ "stem_raw": "남자 (?)개월간 기침, 인후두 이상소견 없음, chest x-ray 이상소견 없음, 가능한 진단은?",
+ "stem_clean": "남자 (?)개월간 기침, 인후두 이상소견 없음, chest x-ray 이상소견 없음, 가능한 진단은?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "천식? GERD?"
+}

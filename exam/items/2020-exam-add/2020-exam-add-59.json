@@ -1,0 +1,25 @@
+{
+ "src_page": null,
+ "qnum": "71",
+ "stem": "성인 남자가 2년전부터 COPD로 LAMA 사용중이었고, 40갑년 과거력이 있으며 3일전 dyspnea 및 진한 노란 가래가 있어 내원하였다. 1년에 2-3회 정도 해당증상있었고 V/S 은 stable하였다. 적절한",
+ "options": [],
+ "answer": "LABA",
+ "answer_source": "원문",
+ "explanation": "COPD 급성 악화는 14일 이내 호흡곤란, 기침, 객담 증가가 일상 변동을 넘어 악화된 상태로 정의된다. 참고교재는 급성 악화 시 기관지확장제 증량, 전신 스테로이드, 필요 시 항생제와 산소 치료를 언급하며, 저산소혈증이나 고탄산혈증, 산증 여부로 중증도를 평가한다. 입원 여부는 중증도와 동반질환, 초기 치료 반응을 함께 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2020,
+ "kind": "전문의시험",
+ "part": "2교시",
+ "slug": "2020-exam-add",
+ "id": "2020-exam-add-59",
+ "stem_raw": "성인 남자가 2년전부터 COPD로 LAMA 사용중이었고, 40갑년 과거력이 있으며 3일전 dyspnea 및 진한 노란 가래가 있어 내원하였다. 1년에 2-3회 정도 해당증상있었고 V/S 은 stable하였다. 적절한",
+ "stem_clean": "성인 남자가 2년전부터 COPD로 LAMA 사용중이었고, 40갑년 과거력이 있으며 3일전 dyspnea 및 진한 노란 가래가 있어 내원하였다. 1년에 2-3회 정도 해당증상있었고 V/S 은 stable하였다. 적절한",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "LABA"
+}
