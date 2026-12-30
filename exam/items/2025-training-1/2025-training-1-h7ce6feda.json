@@ -44,8 +44,10 @@
  ],
  "rewrite": "ok",
  "images": [
-  "exam/images/2025-training-1/p0003-m1.webp",
   "exam/images/2025-training-1/p0003-m2.webp",
-  "exam/images/2025-training-1/p0004-m3.webp"
+  "exam/images/2025-training-1/p0004-1.webp",
+  "exam/images/2025-training-1/p0004-2.webp",
+  "exam/images/2025-training-1/p0004-3.webp",
+  "exam/images/2025-training-1/p0004-fix2.webp"
  ]
 }

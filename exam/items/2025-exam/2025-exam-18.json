@@ -27,5 +27,8 @@
   "소작술"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['htn'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['htn'] extra=[]",
+ "images": [
+  "exam/images/2025-exam/p0010-1.webp"
+ ]
 }

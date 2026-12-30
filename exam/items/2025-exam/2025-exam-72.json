@@ -38,5 +38,8 @@
   "체외충격파 쇄석술",
   "MRCP로 추가 평가 후 치료 결정"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "images": [
+  "exam/images/2025-exam/p0036-2.webp"
+ ]
 }

@@ -30,5 +30,6 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['1', '1.2', '13.2', '1700', '190'] extra=[]",
- "image_note": "그림(원문 참조)"
+ "image_note": "그림(원문 참조)",
+ "images": []
 }

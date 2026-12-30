@@ -29,5 +29,8 @@
   "다발성 표피낭종(Multiple epidermoid cysts)"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['bromatosis', 'neuro'] extra=['neurofibromatosis']"
+ "rewrite_reject": "token_mismatch missing=['bromatosis', 'neuro'] extra=['neurofibromatosis']",
+ "images": [
+  "exam/images/2025-exam/p0018-1.webp"
+ ]
 }

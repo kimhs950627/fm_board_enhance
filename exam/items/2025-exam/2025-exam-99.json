@@ -34,5 +34,7 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['12.8', '7800', '82', 'mn3'] extra=[]",
- "images": []
+ "images": [
+  "exam/images/2025-exam/p0049-1.webp"
+ ]
 }

@@ -29,5 +29,8 @@
   "소아 특발성 관절염(JIA)으로 판단하여 관절강 내 스테로이드 주사 시행"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.6'] extra=['0.6.']"
+ "rewrite_reject": "token_mismatch missing=['0.6'] extra=['0.6.']",
+ "images": [
+  "exam/images/2025-exam/p0009-1.webp"
+ ]
 }

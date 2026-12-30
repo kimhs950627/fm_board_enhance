@@ -27,5 +27,8 @@
   "망막분지정맥폐쇄"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.9.'] extra=['0.9']"
+ "rewrite_reject": "token_mismatch missing=['0.9.'] extra=['0.9']",
+ "images": [
+  "exam/images/2025-exam/p0005-1.webp"
+ ]
 }

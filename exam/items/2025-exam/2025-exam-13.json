@@ -29,5 +29,8 @@
   "제왕절개술"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['2500', '40', '6'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['2500', '40', '6'] extra=[]",
+ "images": [
+  "exam/images/2025-exam/p0007-1.webp"
+ ]
 }

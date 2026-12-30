@@ -31,5 +31,8 @@
   "흉추압박골절"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['lat'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['lat'] extra=[]",
+ "images": [
+  "exam/images/2025-exam/p0021-1.webp"
+ ]
 }

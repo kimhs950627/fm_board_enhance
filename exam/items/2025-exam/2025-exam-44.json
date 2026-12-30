@@ -27,5 +27,8 @@
   "경구 항생제(amoxicillin-clavulanate)"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['ciproaoxacin', 'terbini'] extra=['ciprofloxacin', 'terbinafine']"
+ "rewrite_reject": "token_mismatch missing=['ciproaoxacin', 'terbini'] extra=['ciprofloxacin', 'terbinafine']",
+ "images": [
+  "exam/images/2025-exam/p0023-1.webp"
+ ]
 }

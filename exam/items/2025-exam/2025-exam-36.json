@@ -30,8 +30,5 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['gastrectomy'] extra=[]",
- "images": [
-  "exam/images/2025-exam/p0020-m1.webp",
-  "exam/images/2025-exam/p0020-m2.webp"
- ]
+ "images": []
 }
