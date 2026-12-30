@@ -18,12 +18,12 @@
  "part": "문제",
  "slug": "2022-exam",
  "id": "2022-exam-h20f845da",
- "images": [
-  "exam/images/2022-exam/p0047-m1.webp",
-  "exam/images/2022-exam/p0047-m2.webp"
- ],
+ "images": [],
  "stem_clean": "Mohs Surgery",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['surgery'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['surgery'] extra=[]",
+ "explanation_images": [
+  "exam/images/2022-exam/p0047-m1.webp"
+ ]
 }

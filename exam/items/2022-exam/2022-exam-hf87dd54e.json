@@ -29,5 +29,8 @@
   "patella tendonitis"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['bakers', 'patella', 'prepatella', 'tendonitis'] extra=['baker', 'patellar', 'prepatellar', 'tendinitis']"
+ "rewrite_reject": "token_mismatch missing=['bakers', 'patella', 'prepatella', 'tendonitis'] extra=['baker', 'patellar', 'prepatellar', 'tendinitis']",
+ "images": [
+  "exam/images/2022-exam/p0027-1.webp"
+ ]
 }

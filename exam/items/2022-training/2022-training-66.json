@@ -36,7 +36,6 @@
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['alendronate'] extra=[]",
  "images": [
-  "exam/images/2022-training/p0076-m1.webp",
-  "exam/images/2022-training/p0076-m2.webp"
+  "exam/images/2022-training/p0076-m1.webp"
  ]
 }

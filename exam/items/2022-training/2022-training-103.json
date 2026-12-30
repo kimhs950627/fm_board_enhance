@@ -32,5 +32,8 @@
   "thrombotic thrombocytopenic purpura"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0', '1.5', '10000', '113', '20'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0', '1.5', '10000', '113', '20'] extra=[]",
+ "images": [
+  "exam/images/2022-training/p0117-1.webp"
+ ]
 }

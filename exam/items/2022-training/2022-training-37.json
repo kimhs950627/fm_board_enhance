@@ -36,7 +36,6 @@
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['antiplatelet', 'change', 'counterpulation', 'enhanced', 'external'] extra=[]",
  "images": [
-  "exam/images/2022-training/p0044-m1.webp",
-  "exam/images/2022-training/p0044-m2.webp"
+  "exam/images/2022-training/p0044-m1.webp"
  ]
 }

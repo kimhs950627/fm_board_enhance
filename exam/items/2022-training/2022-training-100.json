@@ -35,8 +35,7 @@
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['1.7', '12000', '56', 'amoxacillin', 'c-reactive'] extra=['amoxicillin']",
  "images": [
-  "exam/images/2022-training/p0113-m1.webp",
-  "exam/images/2022-training/p0113-m2.webp"
+  "exam/images/2022-training/p0113-m1.webp"
  ],
  "answer_raw": "5"
 }

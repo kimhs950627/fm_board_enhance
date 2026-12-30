@@ -21,9 +21,7 @@
  "slug": "2022-training-ans",
  "id": "2022-training-ans-hb9c252d9",
  "answer_raw": "4",
- "images": [
-  "exam/images/2022-training-ans/p0043-1.webp"
- ],
+ "images": [],
  "stem_raw": "급성 통풍 이후, 통증은 가라 앉음, 치료 어떤거?",
  "stem_clean": "급성 통풍 발작 후 통증이 가라앉은 경우, 치료는 무엇인가?",
  "options_raw": [
@@ -40,5 +38,8 @@
   "prednisolone",
   "acetaminophen"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "explanation_images": [
+  "exam/images/2022-training-ans/p0043-1.webp"
+ ]
 }

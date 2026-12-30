@@ -37,9 +37,7 @@
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['0.34', '0.7', '1.9', '10', '10.4'] extra=[]",
  "images": [
-  "exam/images/2022-training/p0033-m1.webp",
-  "exam/images/2022-training/p0033-m2.webp",
-  "exam/images/2022-training/p0033-m3.webp"
+  "exam/images/2022-training/p0033-m1.webp"
  ],
  "answer_raw": "3) 데노수맙 피하주사? 4) 이반드로네이트?***"
 }
