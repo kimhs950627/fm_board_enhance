@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "2교시교시 80",
+ "stem": "생후2개월 아기 손가락 항문에 넣으니 변이랑 방귀(congenital megacolon내용) 확진검사는?",
+ "options": [],
+ "answer": "직장흡인생검",
+ "answer_source": null,
+ "explanation": "선천성 거대결장은 원위부 장관의 신경절 세포 결핍으로 연동운동 장애와 기능적 폐쇄를 일으키는 질환이다. 생후 초기 배변 지연, 복부팽만, 구토 등이 나타날 수 있고 직장수지검사에서 변·가스 배출이 관찰되기도 한다. 진단은 병력과 임상양상, 영상 및 항문직장 기능평가, 조직학적 소견을 종합해 이루어지며 연령과 검사별 민감도·침습성을 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "short"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "2교시교시",
+ "slug": "2023-exam-add",
+ "id": "2023-exam-add-2-80",
+ "stem_raw": "생후2개월 아기 손가락 항문에 넣으니 변이랑 방귀(congenital megacolon내용) 확진검사는?",
+ "stem_clean": "생후2개월 아기 손가락 항문에 넣으니 변이랑 방귀(congenital megacolon내용) 확진검사는?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "직장흡인생검"
+}

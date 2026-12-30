@@ -1,0 +1,37 @@
+{
+ "src_page": null,
+ "qnum": "2교시교시 12",
+ "stem": "요새 RSV유행하는데 4살 어린이 저녁에 특히 dyspnea 심해져서 옴.",
+ "options": [
+  "po steroid",
+  "po항생제",
+  "epi 근주"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "영아·소아의 RSV 유행 시 호흡곤란, 빈호흡, 천명, 폐과팽이, 콧물·재채기 후 발열·폐잡음이 나타날 수 있다. 열 없이 상기도 증상으로 시작해 하기도 폐쇄로 진행하는 임상 양상을 이해한다. 급성 후두개염은 고열·침흘림·기도폐쇄, 후두염은 개짖는 기침·흡기성 천명으로 감별한다. RSV 감염은 대증치료와 습화 산소가 중심이며 고위험군에 팔리비주맙을 고려한다. 중증도와 기도폐쇄 징후를 신속히 평가한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "복원부족"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "2교시교시",
+ "slug": "2023-exam-add",
+ "id": "2023-exam-add-2-12",
+ "stem_raw": "요새 RSV유행하는데 4살 어린이 저녁에 특히 dyspnea 심해져서 옴.",
+ "stem_clean": "요새 RSV유행하는데 4살 어린이 저녁에 특히 dyspnea 심해져서 옴.",
+ "options_raw": [
+  "po steroid",
+  "po항생제",
+  "epi 근주"
+ ],
+ "options_clean": [
+  "po steroid",
+  "po항생제",
+  "epi 근주"
+ ],
+ "rewrite": "raw"
+}

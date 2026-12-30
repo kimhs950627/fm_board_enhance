@@ -1,0 +1,44 @@
+{
+ "src_page": null,
+ "qnum": "2교시교시 27",
+ "stem": "68세 남자가 갑자기 소변이 잘 나오지 않는다며 내원하였다. 3일 전 인후통 근육통 기침 콧물 코막힘 있어 감기약 복용 중이다. 다음 중 배뇨곤란을 일으킬수있는 약물은 ?",
+ "options": [
+  "Naproxen",
+  "Loratadine",
+  "Levodropropizine",
+  "Psuedoephedrine",
+  "Dextromethorphan"
+ ],
+ "answer": "4번?",
+ "answer_source": null,
+ "explanation": "복원된 답: 4번. 추론한 답: 4번. 68세 남성이 감기약 복용 후 급성 요폐를 보였다. 슈도에페드린은 α1 교감신경 작용제로 전립샘·내요도괄약근 긴장을 높여 배뇨곤란과 급성 요폐를 유발할 수 있다. 고령·BPH 남성에서 특히 위험하다. Loratadine은 항콜린 작용이 적고, levodropropizine·dextromethorphan은 연관성이 낮다. Naproxen도 드물게 요폐 위험이 있으나 감기약의 코막힘 성분 중 전형적 원인은 슈도에페드린이다. 따라서 4번이 가장 적절하다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "2교시교시",
+ "slug": "2023-exam-add",
+ "id": "2023-exam-add-2-27",
+ "stem_raw": "68세 남자가 갑자기 소변이 잘 나오지 않는다며 내원하였다. 3일 전 인후통 근육통 기침 콧물 코막힘 있어 감기약 복용 중이다. 다음 중 배뇨곤란을 일으킬수있는 약물은 ?",
+ "stem_clean": "68세 남자가 갑자기 소변이 잘 나오지 않는다며 내원하였다. 3일 전 인후통 근육통 기침 콧물 코막힘 있어 감기약 복용 중이다. 다음 중 배뇨곤란을 일으킬수있는 약물은 ?",
+ "options_raw": [
+  "Naproxen",
+  "Loratadine",
+  "Levodropropizine",
+  "Psuedoephedrine",
+  "Dextromethorphan"
+ ],
+ "options_clean": [
+  "Naproxen",
+  "Loratadine",
+  "Levodropropizine",
+  "Psuedoephedrine",
+  "Dextromethorphan"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "4번?",
+ "answer_inferred": "4번"
+}

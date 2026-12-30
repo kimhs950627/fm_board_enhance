@@ -1,0 +1,41 @@
+{
+ "src_page": null,
+ "qnum": "2교시교시 6",
+ "stem": "30대 남자, 요도 분비물로 왔다. 1개월전 임균요도염으로 동네의원 치료. 발열 체중감소 없음. 혈액: Hb 14.5? WBC 9000, PLT? 소변: RBC? WBC many/HPF. 치료제는?",
+ "options": [
+  "amikacin",
+  "ceftriaxone",
+  "doxycycline",
+  "spectinomycin",
+  "TMP-SMX"
+ ],
+ "answer": "1",
+ "answer_source": "가답안",
+ "explanation": "임균치료했는데 아직 증상이 있는 것은 클라미디아 중복감염으로 보고 마크로라이드로 치료하고 원래는 같이 줬어야 하는데 하나만 준 거 같아요. 비슷한 기출이 있습니다. 출제자가 원한 게 1) 클라미디아에 독시 쓸 수 있는 거 알아? 2) 임질은 걸리는 환자는 맨날 자주 걸리는 거 알아? 이 두 개 중에 뭐일지가 포인트일 거 같습니다. 클라미디아 = 마크로라이드 저도 이렇게만 외워서 이상하다 생각했습니다. 찾아보니 클라미디아에 마크로라이드가 아닌 독시도 쓰나 봅니다. 아지스로마이신으로 답을 줬으면 고민을 안 할 텐데 머리아픕니다. 치료의 근간을 묻는다면 트리악손 주사가 맞기 때문에 답 고르는데는 문제가 없을 듯 합니다. - 참고: 항생제 길잡이 4판",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "2교시교시",
+ "slug": "2023-exam-add",
+ "id": "2023-exam-add-2-6",
+ "stem_raw": "30대 남자, 요도 분비물로 왔다. 1개월전 임균요도염으로 동네의원 치료. 발열 체중감소 없음. 혈액: Hb 14.5? WBC 9000, PLT? 소변: RBC? WBC many/HPF. 치료제는?",
+ "stem_clean": "30대 남자, 요도 분비물로 왔다. 1개월전 임균요도염으로 동네의원 치료. 발열 체중감소 없음. 혈액: Hb 14.5? WBC 9000, PLT? 소변: RBC? WBC many/HPF. 치료제는?",
+ "options_raw": [
+  "amikacin",
+  "ceftriaxone",
+  "doxycycline",
+  "spectinomycin",
+  "TMP-SMX"
+ ],
+ "options_clean": [
+  "amikacin",
+  "ceftriaxone",
+  "doxycycline",
+  "spectinomycin",
+  "TMP-SMX"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1"
+}

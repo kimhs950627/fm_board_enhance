@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "1교시교시 94",
+ "stem": "발가락 오목각질용해증 사진 주고 치료?",
+ "options": [],
+ "answer": "20% 알루미늄",
+ "answer_source": "원문",
+ "explanation": "발가락 및 발바닥 체중부하 부위의 각질층이 세균성 단백질분해효소에 의해 국소적으로 녹아 작은 오목(pit)을 형성하는 질환이다. 땀과 습윤, 밀폐된 신발, 과다발한이 주요 악화 요인이며 악취와 각질 침연이 동반될 수 있다. 진단은 임상 양상으로 하며, 치료 개념은 습기를 줄이고 발을 건조하게 유지하는 환경 조절과 함께 각질 제거·항균 작용을 고려하는 것이다. 재발 방지를 위해 통기성 신발과 흡습성 양말, 발한 관리가 중요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "short"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "1교시교시",
+ "slug": "2023-exam-add",
+ "id": "2023-exam-add-1-94",
+ "stem_raw": "발가락 오목각질용해증 사진 주고 치료?",
+ "stem_clean": "발가락 오목각질용해증 사진 주고 치료?",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "answer_restored": "20% 알루미늄"
+}

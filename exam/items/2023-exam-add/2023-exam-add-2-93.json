@@ -1,0 +1,44 @@
+{
+ "src_page": null,
+ "qnum": "2교시교시 93",
+ "stem": "F/45, 8년 전부터 당뇨 치료, 1개월 전 경구혈당강하제 추가 1개월 간 6kg 체중 증가 청진 시 수포음, 오목부종 (+) BUN/Cr 40/2.8, K 5.1, albumin 2.4, 24시간 소변 protein 3.4g/day 치료는?",
+ "options": [
+  "Mannitol",
+  "Furosemide",
+  "Acetazolamide",
+  "Spironolactone",
+  "Thiazide"
+ ],
+ "answer": "2) Furosemide",
+ "answer_source": "원문",
+ "explanation": "복원된 답: 2) Furosemide. 추론한 답: 2) Furosemide. 8년 당뇨병, 24시간 단백뇨 3.4g, 알부민 2.4, 부종·수포음으로 당뇨병성 신증에 동반된 체액 과부하가 의심됩니다. 최근 경구혈당강하제 추가 후 6kg 체중 증가는 TZD 유발 체액 저류 가능성을 시사합니다. 신증후군 부종의 1차 치료는 루프 이뇨제이며, Cr 2.8로 GFR 저하가 있어 thiazide 단독은 효과가 떨어집니다. K 5.1에서는 spironolactone의 고칼륨혈증 위험이 크고, mannitol·acetazolamide는 부적절합니다. 따라서 furosemide가 가장 적절하며 원인 약제 중단·감량과 전해질·신기능 모니터링이 필요합니다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "2교시교시",
+ "slug": "2023-exam-add",
+ "id": "2023-exam-add-2-93",
+ "stem_raw": "F/45, 8년 전부터 당뇨 치료, 1개월 전 경구혈당강하제 추가 1개월 간 6kg 체중 증가 청진 시 수포음, 오목부종 (+) BUN/Cr 40/2.8, K 5.1, albumin 2.4, 24시간 소변 protein 3.4g/day 치료는?",
+ "stem_clean": "F/45, 8년 전부터 당뇨 치료, 1개월 전 경구혈당강하제 추가 1개월 간 6kg 체중 증가 청진 시 수포음, 오목부종 (+) BUN/Cr 40/2.8, K 5.1, albumin 2.4, 24시간 소변 protein 3.4g/day 치료는?",
+ "options_raw": [
+  "Mannitol",
+  "Furosemide",
+  "Acetazolamide",
+  "Spironolactone",
+  "Thiazide"
+ ],
+ "options_clean": [
+  "Mannitol",
+  "Furosemide",
+  "Acetazolamide",
+  "Spironolactone",
+  "Thiazide"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "2) Furosemide",
+ "answer_inferred": "2) Furosemide"
+}

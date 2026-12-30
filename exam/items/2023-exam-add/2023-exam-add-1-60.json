@@ -1,0 +1,31 @@
+{
+ "src_page": null,
+ "qnum": "1교시교시 60",
+ "stem": "85세 남자 평소 5천보 걸었으나 최근 아예 걷기 힘들고 resting tremor 가만히 있을 때 빙빙 돌리는 듯한 떨림 발생. 주변 사람들이 성격이 바뀌었다고(조용하고 우울해 보이게) 함. 치료제는?",
+ "options": [
+  "levodopa"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "안정 시 떨림, 운동완만·경축·보행장애 등 운동증상 조합으로 파킨슨병을 의심하며, 고령에서 약물유발 파킨슨증후군을 먼저 감별한다. 정상압 수두증, 루이소체 치매, 전두측두엽 치매 등도 임상 양상과 영상으로 구분한다. 치료는 도파민 결핍을 보충하는 방향으로 증상과 연령, 동반질환, 인지·정동 변화 및 장기 사용 시 운동합병증을 고려해 선택한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "복원부족"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "1교시교시",
+ "slug": "2023-exam-add",
+ "id": "2023-exam-add-1-60",
+ "stem_raw": "85세 남자 평소 5천보 걸었으나 최근 아예 걷기 힘들고 resting tremor 가만히 있을 때 빙빙 돌리는 듯한 떨림 발생. 주변 사람들이 성격이 바뀌었다고(조용하고 우울해 보이게) 함. 치료제는?",
+ "stem_clean": "85세 남자 평소 5천보 걸었으나 최근 아예 걷기 힘들고 resting tremor 가만히 있을 때 빙빙 돌리는 듯한 떨림 발생. 주변 사람들이 성격이 바뀌었다고(조용하고 우울해 보이게) 함. 치료제는?",
+ "options_raw": [
+  "levodopa"
+ ],
+ "options_clean": [
+  "levodopa"
+ ],
+ "rewrite": "raw"
+}

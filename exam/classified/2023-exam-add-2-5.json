@@ -1,0 +1,17 @@
+{
+ "id": "2023-exam-add-2-5",
+ "division": "신장, 비뇨기",
+ "topic": "성매개 감염",
+ "subtopic": null,
+ "confidence": 0.8,
+ "reason": "매독 혈청검사 양성 및 페니실린 투여 후 야리쉬-헤르크스하이머 반응으로 성매개 감염에 해당",
+ "also": [
+  {
+   "division": "부인과",
+   "topic": "성전파성 질환과 요로감염",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

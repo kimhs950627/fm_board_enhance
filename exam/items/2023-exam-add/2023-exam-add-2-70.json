@@ -1,0 +1,44 @@
+{
+ "src_page": null,
+ "qnum": "2교시교시 70",
+ "stem": "45세 남자가 피로, 체모감소, 수면장애, 성기능장애로 왔다. 20년 1갑씩 피우는 흡연자로 맥주 1캔을 주 3회 마신다. 키 180cm 체중 100kg, 혈압 140/80, 맥박 70, 호흡수 18, 체온 36.7이고, 혈액검사는 다음과 같다. 치료 약제는? Hb 16.5 fasting glucose 118 AST/ALT 45/48 TSH 2.03 (정상이고, 참고치 주어짐) PSA 1.4 (0.00-4.00) Total testosterone 3.2 (참고치 주어짐 9-37)",
+ "options": [
+  "Coenzyme Q10",
+  "Ursodeoxycholic acid",
+  "Metformin",
+  "Thyroxine",
+  "Testosterone undecanoate"
+ ],
+ "answer": "5번",
+ "answer_source": "원문",
+ "explanation": "복원된 답: 5번. 추론한 답: 5번. 피로·체모감소·수면장애·성기능장애와 총 테스토스테론 3.2(참고치 9–37)는 증상성 남성 성선기능저하증을 시사한다. TSH 2.03, PSA 1.4로 갑상선질환·전립선암 금기는 없으며, 공복혈당 118은 메트포르민 오답 유인이다. 따라서 테스토스테론 보충제인 testosterone undecanoate가 가장 적절하다. 다만 비만성 기능성 성선저하증 가능성이 있어 오전 2회 확진, 체중감량 우선, 헤모글로빈 16.5 및 수면무호흡 평가가 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash가 OpenEvidence 근거를 참고해 복원된 답과 추론한 답을 함께 보강했습니다.",
+ "explanation_source": "ai+oe",
+ "images_hint": [],
+ "flags": [
+  "answer_supplemented"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "2교시교시",
+ "slug": "2023-exam-add",
+ "id": "2023-exam-add-2-70",
+ "stem_raw": "45세 남자가 피로, 체모감소, 수면장애, 성기능장애로 왔다. 20년 1갑씩 피우는 흡연자로 맥주 1캔을 주 3회 마신다. 키 180cm 체중 100kg, 혈압 140/80, 맥박 70, 호흡수 18, 체온 36.7이고, 혈액검사는 다음과 같다. 치료 약제는? Hb 16.5 fasting glucose 118 AST/ALT 45/48 TSH 2.03 (정상이고, 참고치 주어짐) PSA 1.4 (0.00-4.00) Total testosterone 3.2 (참고치 주어짐 9-37)",
+ "stem_clean": "45세 남자가 피로, 체모감소, 수면장애, 성기능장애로 왔다. 20년 1갑씩 피우는 흡연자로 맥주 1캔을 주 3회 마신다. 키 180cm 체중 100kg, 혈압 140/80, 맥박 70, 호흡수 18, 체온 36.7이고, 혈액검사는 다음과 같다. 치료 약제는? Hb 16.5 fasting glucose 118 AST/ALT 45/48 TSH 2.03 (정상이고, 참고치 주어짐) PSA 1.4 (0.00-4.00) Total testosterone 3.2 (참고치 주어짐 9-37)",
+ "options_raw": [
+  "Coenzyme Q10",
+  "Ursodeoxycholic acid",
+  "Metformin",
+  "Thyroxine",
+  "Testosterone undecanoate"
+ ],
+ "options_clean": [
+  "Coenzyme Q10",
+  "Ursodeoxycholic acid",
+  "Metformin",
+  "Thyroxine",
+  "Testosterone undecanoate"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "5번",
+ "answer_inferred": "5) Testosterone undecanoate"
+}

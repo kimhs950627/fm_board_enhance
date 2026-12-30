@@ -1,0 +1,34 @@
+{
+ "src_page": null,
+ "qnum": "2교시교시 47",
+ "stem": "당뇨 아저씨 식도 내시경사진, 치료는?",
+ "options": [
+  "PPI",
+  "플루코나졸 경구"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "당뇨 등 면역저하 환자에서 식도 내시경 이상은 역류성 식도염, 감염성 식도염, 소화성 협착, 종양을 감별해야 한다. 만성 GERD에서 속쓰림이 줄고 연하곤란이 새로 생기면 협착과 암을 배제하도록 내시경 및 조직검사를 시행한다. GERD 치료는 PPI와 위장관 운동촉진제 병용이며 LA-B 이상에서는 PCAB/PPI를 고려한다. 장기 산억제 시 철·B12·Mg 흡수 저하를 주의하고, 면역 상태와 증상 중증도에 따라 감염성 병변의 치료 강도를 결정한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "short"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "2교시교시",
+ "slug": "2023-exam-add",
+ "id": "2023-exam-add-2-47",
+ "stem_raw": "당뇨 아저씨 식도 내시경사진, 치료는?",
+ "stem_clean": "당뇨 아저씨 식도 내시경사진, 치료는?",
+ "options_raw": [
+  "PPI",
+  "플루코나졸 경구"
+ ],
+ "options_clean": [
+  "PPI",
+  "플루코나졸 경구"
+ ],
+ "rewrite": "raw"
+}

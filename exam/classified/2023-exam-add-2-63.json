@@ -1,0 +1,17 @@
+{
+ "id": "2023-exam-add-2-63",
+ "division": "신장, 비뇨기",
+ "topic": "요로감염",
+ "subtopic": null,
+ "confidence": 0.92,
+ "reason": "임신 중 재발성 요로감염과 신우신염 예방을 위한 지속적 저용량 항생제 선택 문항으로 요로감염이 주 분류에 해당하며 임신 중 감염에도 관련됨.",
+ "also": [
+  {
+   "division": "산과",
+   "topic": "임신 중 감염",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

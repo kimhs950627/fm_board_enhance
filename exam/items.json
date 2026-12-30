@@ -29903,5 +29903,663 @@
   "flags": [
    "가배정"
   ]
+ },
+ {
+  "id": "2023-exam-add-1-3",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "1교시교시",
+  "qnum": "1교시교시 3",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "복원부족"
+  ]
+ },
+ {
+  "id": "2023-exam-add-1-11",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "1교시교시",
+  "qnum": "1교시교시 11",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2023-exam-add-1-25",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "1교시교시",
+  "qnum": "1교시교시 25",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2023-exam-add-1-32",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "1교시교시",
+  "qnum": "1교시교시 32",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "short",
+   "복원부족"
+  ]
+ },
+ {
+  "id": "2023-exam-add-1-38",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "1교시교시",
+  "qnum": "1교시교시 38",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "복원부족"
+  ]
+ },
+ {
+  "id": "2023-exam-add-1-43",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "1교시교시",
+  "qnum": "1교시교시 43",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "short",
+   "복원부족"
+  ]
+ },
+ {
+  "id": "2023-exam-add-1-51",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "1교시교시",
+  "qnum": "1교시교시 51",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "uncertain"
+  ]
+ },
+ {
+  "id": "2023-exam-add-1-55",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "1교시교시",
+  "qnum": "1교시교시 55",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2023-exam-add-1-60",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "1교시교시",
+  "qnum": "1교시교시 60",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "복원부족"
+  ]
+ },
+ {
+  "id": "2023-exam-add-1-88",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "1교시교시",
+  "qnum": "1교시교시 88",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "복원부족"
+  ]
+ },
+ {
+  "id": "2023-exam-add-1-91",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "1교시교시",
+  "qnum": "1교시교시 91",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2023-exam-add-1-94",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "1교시교시",
+  "qnum": "1교시교시 94",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "short"
+  ]
+ },
+ {
+  "id": "2023-exam-add-1-95",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "1교시교시",
+  "qnum": "1교시교시 95",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "복원부족"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-5",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 5",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-6",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 6",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2023-exam-add-2-9",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 9",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-10",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 10",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-12",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 12",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "복원부족"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-13",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 13",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented",
+   "복원부족"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-15",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 15",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-21",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 21",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-22",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 22",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "short",
+   "복원부족"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-27",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 27",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-28",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 28",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "short",
+   "복원부족"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-37",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 37",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-39",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 39",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "short",
+   "복원부족"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-44",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 44",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-47",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 47",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "short"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-48",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 48",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-58",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 58",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-59",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 59",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "복원부족"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-63",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 63",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2023-exam-add-2-69",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 69",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-70",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 70",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-72",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 72",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented",
+   "복원부족"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-74",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 74",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-76",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 76",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-77",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 77",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-80",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 80",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only",
+   "short"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-92",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 92",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
+ },
+ {
+  "id": "2023-exam-add-2-93",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 93",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "answer_supplemented"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-97",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 97",
+  "src_page": null,
+  "has_answer": false,
+  "has_explanation": true,
+  "images": 0,
+  "flags": [
+   "concept_only"
+  ]
+ },
+ {
+  "id": "2023-exam-add-2-100",
+  "slug": "2023-exam-add",
+  "year": 2023,
+  "kind": "전문의시험",
+  "part": "2교시교시",
+  "qnum": "2교시교시 100",
+  "src_page": null,
+  "has_answer": true,
+  "has_explanation": true,
+  "images": 0,
+  "flags": []
  }
 ]

@@ -1,0 +1,9 @@
+{
+ "id": "2023-exam-add-2-10",
+ "division": "소화기",
+ "topic": "간염",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "감기 증상 후 N/V, 황달, AST/ALT 1200/2000, 빌리루빈 상승으로 급성 간염이 의심되며 IgM anti-HAV 확인이 필요",
+ "also": []
+}

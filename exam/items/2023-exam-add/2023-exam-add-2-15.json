@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "2교시교시 15",
+ "stem": "50세 여자 폐결핵으로 치료 중 4개월 째 시행한 AFB에서 양성. Isoniazid - 내성, Rifampin - 내성, Ethambutol - 감수성, Pyrazinamide - 감수성 확인되었다. 조치는?",
+ "options": [
+  "폐 절제술",
+  "기존 약제로 9개월 간 치료",
+  "현재 약제를 모두 중단하고 다른 결핵약으로 변경",
+  "Ethambutol, Pyrazinamide 에 다른 결핵약을 추가",
+  "Isoniazid, Rifampin 을 빼고 다른 약제를 추가"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "결핵 치료 중 객담 항산균 양성은 치료 순응도, 약제 흡수, 내성 여부, 병변 진행 등을 함께 평가해야 하는 신호이다. 약제감수성검사에서 이소니아지드와 리팜핀에 동시 내성이 확인되면 다제내성 결핵의 개념으로 접근하며, 감수성 결과를 바탕으로 유효 약제를 충분히 포함한 재치료 원칙이 필요하다. 치료 변경 전후 객담 도말·배양과 핵산증폭검사로 반응을 추적하고, 간기능 및 약물 부작용, 복약 순응도와 직접복약 관찰을 확인한다. 호흡기 격리와 감염관리, 접촉자 평가도 함께 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "2교시교시",
+ "slug": "2023-exam-add",
+ "id": "2023-exam-add-2-15",
+ "stem_raw": "50세 여자 폐결핵으로 치료 중 4개월 째 시행한 AFB에서 양성. Isoniazid - 내성, Rifampin - 내성, Ethambutol - 감수성, Pyrazinamide - 감수성 확인되었다. 조치는?",
+ "stem_clean": "50세 여자 폐결핵으로 치료 중 4개월 째 시행한 AFB에서 양성. Isoniazid - 내성, Rifampin - 내성, Ethambutol - 감수성, Pyrazinamide - 감수성 확인되었다. 조치는?",
+ "options_raw": [
+  "폐 절제술",
+  "기존 약제로 9개월 간 치료",
+  "현재 약제를 모두 중단하고 다른 결핵약으로 변경",
+  "Ethambutol, Pyrazinamide 에 다른 결핵약을 추가",
+  "Isoniazid, Rifampin 을 빼고 다른 약제를 추가"
+ ],
+ "options_clean": [
+  "폐 절제술",
+  "기존 약제로 9개월 간 치료",
+  "현재 약제를 모두 중단하고 다른 결핵약으로 변경",
+  "Ethambutol, Pyrazinamide 에 다른 결핵약을 추가",
+  "Isoniazid, Rifampin 을 빼고 다른 약제를 추가"
+ ],
+ "rewrite": "raw"
+}

@@ -1,0 +1,41 @@
+{
+ "src_page": null,
+ "qnum": "2교시교시 63",
+ "stem": "4개월의 28세 임산부가 갑작스러운 고열과 갈비척추각 압통으로 왔다. 2개월 전에도 동일한 증상으로 입원하여 항생제(?) 치료한 적이 있었고 그 이후에도 두 차례 더 비슷한 일이 있었다. 이 환자에서 예방을 위해 지속적 저용량으로 투여를 고려할 수 있는 약제는?",
+ "options": [
+  "cephalexin",
+  "sulfonamide",
+  "clindamycin",
+  "levofloxacin",
+  "metronidazole"
+ ],
+ "answer": "1)",
+ "answer_source": "원문",
+ "explanation": "reference: 가정의학 개정5판 교과서 2082쪽\n예방: 재발성 요로감염의 위험에 있는 임산부는 임신 말기의 4개월 동안을 제외하고, nitrofurantoin이나 cephalexin으로 지속적 또는 성교 후 예방요법이 추천된다.",
+ "explanation_source": "원문",
+ "images_hint": [],
+ "flags": [],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "2교시교시",
+ "slug": "2023-exam-add",
+ "id": "2023-exam-add-2-63",
+ "stem_raw": "4개월의 28세 임산부가 갑작스러운 고열과 갈비척추각 압통으로 왔다. 2개월 전에도 동일한 증상으로 입원하여 항생제(?) 치료한 적이 있었고 그 이후에도 두 차례 더 비슷한 일이 있었다. 이 환자에서 예방을 위해 지속적 저용량으로 투여를 고려할 수 있는 약제는?",
+ "stem_clean": "4개월의 28세 임산부가 갑작스러운 고열과 갈비척추각 압통으로 왔다. 2개월 전에도 동일한 증상으로 입원하여 항생제(?) 치료한 적이 있었고 그 이후에도 두 차례 더 비슷한 일이 있었다. 이 환자에서 예방을 위해 지속적 저용량으로 투여를 고려할 수 있는 약제는?",
+ "options_raw": [
+  "cephalexin",
+  "sulfonamide",
+  "clindamycin",
+  "levofloxacin",
+  "metronidazole"
+ ],
+ "options_clean": [
+  "cephalexin",
+  "sulfonamide",
+  "clindamycin",
+  "levofloxacin",
+  "metronidazole"
+ ],
+ "rewrite": "raw",
+ "answer_restored": "1)"
+}

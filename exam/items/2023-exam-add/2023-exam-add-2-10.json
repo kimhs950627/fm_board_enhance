@@ -1,0 +1,39 @@
+{
+ "src_page": null,
+ "qnum": "2교시교시 10",
+ "stem": "24~26세 여자, 일주일 전부터 감기 증상 있어 Ibu 복용하였으나 3~4일 전부터 N/V 악화되어 내원. Mild fever 이외 v/s stable. B형 간염 항체 있다고 들음. AST/ALT 1200/2000, total bil./direct bil. 4점대/2.7. 검사는 (2020 유사)",
+ "options": [
+  "ANA",
+  "IgM anti-HAV",
+  "IgM anti-HBc",
+  "Ceruloplasmin"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "급성 간염은 발열·오심·구토·황달과 현저한 AST/ALT 상승으로 발현하며, 약제성 간손상·바이러스성 간염·자가면역성 간염 등을 감별해야 한다. Ibuprofen 등 최근 복용 약물과 보충제·한약·음주력을 확인하고, HAV IgM, HBsAg·IgM anti-HBc·anti-HBs, anti-HCV/HCV RNA 등 시기별 혈청표지자를 해석해야 한다. 항체 병력만으로 급성 HBV를 배제할 수 없으며, PT/INR·의식변화·저혈당 등 급성 간부전 징후와 임신 가능성도 함께 평가한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "2교시교시",
+ "slug": "2023-exam-add",
+ "id": "2023-exam-add-2-10",
+ "stem_raw": "24~26세 여자, 일주일 전부터 감기 증상 있어 Ibu 복용하였으나 3~4일 전부터 N/V 악화되어 내원. Mild fever 이외 v/s stable. B형 간염 항체 있다고 들음. AST/ALT 1200/2000, total bil./direct bil. 4점대/2.7. 검사는 (2020 유사)",
+ "stem_clean": "24~26세 여자, 일주일 전부터 감기 증상 있어 Ibu 복용하였으나 3~4일 전부터 N/V 악화되어 내원. Mild fever 이외 v/s stable. B형 간염 항체 있다고 들음. AST/ALT 1200/2000, total bil./direct bil. 4점대/2.7. 검사는 (2020 유사)",
+ "options_raw": [
+  "ANA",
+  "IgM anti-HAV",
+  "IgM anti-HBc",
+  "Ceruloplasmin"
+ ],
+ "options_clean": [
+  "ANA",
+  "IgM anti-HAV",
+  "IgM anti-HBc",
+  "Ceruloplasmin"
+ ],
+ "rewrite": "raw"
+}

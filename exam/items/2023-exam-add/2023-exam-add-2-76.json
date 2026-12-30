@@ -1,0 +1,42 @@
+{
+ "src_page": null,
+ "qnum": "2교시교시 76",
+ "stem": "30대 임산부, 기존 천식 진단 받았던 분, 호흡곤란으로 내원, 치료는?",
+ "options": [
+  "albutamol 흡입",
+  "theophyllin 경구",
+  "predinosolone? 경구",
+  "beclomethasone 흡입",
+  "cromolyn 흡입"
+ ],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "임신 중 호흡기 질환은 모체와 태아의 산소화에 영향을 줄 수 있어 기저 질환의 안정적 조절과 악화 예방이 중요하다. 천식은 기도 염증을 지속적으로 관리하는 것이 핵심이며, 약제 선택 시 임신 중 안전성과 전신 노출을 고려한다. 임신 중 사용 가능한 항히스타민제로는 1세대 chlorpheniramine, 2세대 cetirizine·loratadine 등이 알려져 있다. 호흡곤란 평가에서는 천식 악화와 임신 관련 호흡기 변화를 함께 살피고, 저산소증 및 태아 상태를 주의 깊게 관찰하는 원칙이 강조된다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2023,
+ "kind": "전문의시험",
+ "part": "2교시교시",
+ "slug": "2023-exam-add",
+ "id": "2023-exam-add-2-76",
+ "stem_raw": "30대 임산부, 기존 천식 진단 받았던 분, 호흡곤란으로 내원, 치료는?",
+ "stem_clean": "30대 임산부, 기존 천식 진단 받았던 분, 호흡곤란으로 내원, 치료는?",
+ "options_raw": [
+  "albutamol 흡입",
+  "theophyllin 경구",
+  "predinosolone? 경구",
+  "beclomethasone 흡입",
+  "cromolyn 흡입"
+ ],
+ "options_clean": [
+  "albutamol 흡입",
+  "theophyllin 경구",
+  "predinosolone? 경구",
+  "beclomethasone 흡입",
+  "cromolyn 흡입"
+ ],
+ "rewrite": "raw"
+}
