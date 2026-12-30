@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 49",
+ "stem": "본태성 떨림 -> propranolol",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "본태 떨림은 의도적 움직임 시 떨림이 나타나고 음주 시 완화되며 가족력이 있고 소뇌기능은 정상이다. 파킨슨병은 안정 시 떨림, 경축, 운동완만, 보행이상, 자세 불안정을 보이며 약물 유발 파킨슨증후군과 감별한다. 하지불안증후군은 주로 밤에 다리 불편감과 움직이고 싶은 충동을 보이고 움직이면 완화된다. 정상압 수두증은 보행장애, 요실금, 인지기능장애의 삼징후를 확인한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s49",
+ "stem_raw": "본태성 떨림 -> propranolol",
+ "stem_clean": "본태성 떨림 -> propranolol",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-49"
+}

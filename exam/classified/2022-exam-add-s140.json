@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s140",
+ "division": "호흡기",
+ "topic": "COPD",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "COPD 진행 속도를 늦추는 핵심은 금연",
+ "also": [
+  {
+   "division": "가정의학",
+   "topic": "건강 증진의 주요 영역 / 흡연",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

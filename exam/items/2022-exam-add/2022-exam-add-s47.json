@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 47",
+ "stem": "R type 청소 열심히 하는여자 -> 강박장애",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "강박장애는 과도하고 비현실적인 강박 사고와 행동을 억제하려 하지만 실패하고 일상·사회·직업 기능에 영향을 받는 상태이다. 강박성 인격장애는 자신의 완벽주의적 성향을 당연하게 여기는 자아 동질성을 보여 감별이 필요하다. 치료에는 SSRI나 TCA 계열 약물과 노출 및 반응 방지 치료를 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s47",
+ "stem_raw": "R type 청소 열심히 하는여자 -> 강박장애",
+ "stem_clean": "R type 청소 열심히 하는여자 -> 강박장애",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-47"
+}

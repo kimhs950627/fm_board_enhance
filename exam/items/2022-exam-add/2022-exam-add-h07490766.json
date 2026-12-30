@@ -1,0 +1,25 @@
+{
+ "src_page": null,
+ "qnum": null,
+ "stem": "월경마다 객혈",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "제공된 호흡기 총론 교재에는 월경 주기와 객혈의 연관성을 직접 다룬 내용이 없습니다. 교재는 폐기능검사에서 폐쇄성과 제한성 패턴을 구분하고 기관지 확장제 반응이나 메타콜린 유발 검사로 천식과 COPD를 감별하는 내용을 포함합니다. 만성 기침에서는 급성 기관지염 등 다른 원인을 감별하도록 제시하지만, 월경마다 객혈이라는 단서와 연결되는 개념은 확인되지 않습니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-h07490766",
+ "stem_raw": "월경마다 객혈",
+ "stem_clean": "월경마다 객혈",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-h07490766"
+}

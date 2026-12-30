@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s57",
+ "division": "산과",
+ "topic": "임신 중 감염",
+ "subtopic": null,
+ "confidence": 0.82,
+ "reason": "임신부 무증상 세균뇨와 요배양 재검은 임신 중 감염 관리에 해당",
+ "also": [
+  {
+   "division": "신장, 비뇨기",
+   "topic": "요로감염",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

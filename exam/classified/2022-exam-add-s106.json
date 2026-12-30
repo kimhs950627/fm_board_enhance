@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s106",
+ "division": "산과",
+ "topic": "임신 중 내분비 질환",
+ "subtopic": null,
+ "confidence": 0.78,
+ "reason": "임신 중 갑상선 유두암 확진 후 초음파 추적이라는 임신 중 내분비 질환 문항",
+ "also": [
+  {
+   "division": "내분비",
+   "topic": "갑상선 질환",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

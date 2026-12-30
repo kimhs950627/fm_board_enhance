@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s21",
+ "division": "소아과",
+ "topic": "골격계",
+ "subtopic": null,
+ "confidence": 0.75,
+ "reason": "소아 감기 후 발생한 일과성 활액막염은 소아 골격계 질환",
+ "also": [
+  {
+   "division": "정형외과",
+   "topic": "고관절/대퇴부",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

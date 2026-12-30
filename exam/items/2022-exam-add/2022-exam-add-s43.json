@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 43",
+ "stem": "오늘 250문제중에 유일하게 CVAT(+) 있었던 문제 -> 요배양검사(신우신염인 듯)",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "복잡 요로감염은 당뇨나 구조적·기능적 이상에서 호발하며, 반복적 신우신염과 무균성 농뇨 등이 있으면 요로결핵을 감별한다. 무증상 세균뇨는 대개 경과관찰하지만 임신 중이거나 비뇨기과 수술 예정인 경우에는 치료를 고려한다. 재발성 단순 방광염은 성교 후 재발 여부를 확인하고, 복잡 요로감염 치료에서는 항생제 반응을 보며 약제를 조정한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s43",
+ "stem_raw": "오늘 250문제중에 유일하게 CVAT(+) 있었던 문제 -> 요배양검사(신우신염인 듯)",
+ "stem_clean": "오늘 250문제중에 유일하게 CVAT(+) 있었던 문제 -> 요배양검사(신우신염인 듯)",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-43"
+}

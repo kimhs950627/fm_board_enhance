@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 96",
+ "stem": "요양병원 사면발이 -> 퍼메트린",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "동물 기생충성 피부질환(옴·이 등)은 밤에 심해지는 소양증과 굴·구진을 보이며 접촉을 통해 전파된다. 환자와 접촉자의 동시 치료와 세탁·소독이 필요하고, 퍼메트린 등 국소 항기생충제를 사용한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s96",
+ "stem_raw": "요양병원 사면발이 -> 퍼메트린",
+ "stem_clean": "요양병원 사면발이 -> 퍼메트린",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-96"
+}

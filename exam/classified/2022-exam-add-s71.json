@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s71",
+ "division": "응급의학",
+ "topic": "중독 응급의학",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "모르핀 중독 증상에 날록손 투여는 중독 응급의학에 해당",
+ "also": [
+  {
+   "division": "정신과",
+   "topic": "물질 관련 및 중독성 장애",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

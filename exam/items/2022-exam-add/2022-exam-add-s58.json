@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 58",
+ "stem": "R type 상기도감염 10일뒤 -> PSGN",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "포도구균 TSS는 독소성 외단백질로 고열·저혈압·전신발진 및 손발 탈락성 홍반, 다장기손상을 보이며 탐폰 제거·수액·혈압유지와 Vancomycin+Clindamycin이 핵심이다. 혈액배양 음성만으로 배제하지 않는다. 단독은 경계 명확한 홍반·열감·부종·빠른 진행이 단서이고 Penicillin·macrolide·Cefazolin을 고려한다. 장구균 요로감염은 Ampicillin/Imipenem, VRE에서는 Vancomycin을 피한다. 파상풍은 Td 접종력과 상처 오염도에 따라 Td/TIG를 결정하고, 광견병은 면역력 없으면 Vaccine+RIG를 사용한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s58",
+ "stem_raw": "R type 상기도감염 10일뒤 -> PSGN",
+ "stem_clean": "R type 상기도감염 10일뒤 -> PSGN",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-58"
+}

@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 120",
+ "stem": "HbsAg(+), HbeAg(+) 인 사람 -> 항바이러스제 투여",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "만성 B형 간염은 HBsAg 양성이 6개월 이상 유지되고 HBV DNA가 양성이면 확진하며 IgM anti-HBc를 확인한다. 자연경과는 면역관용기에서 HBeAg 양성 면역활성기로 진행하고 이후 비증식기로 이행한다. 치료 목표는 바이러스 증식과 간염 억제, 궁극적으로 HBsAg 소실 및 HBV DNA 불검출 상태의 유지이다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s120",
+ "stem_raw": "HbsAg(+), HbeAg(+) 인 사람 -> 항바이러스제 투여",
+ "stem_clean": "HbsAg(+), HbeAg(+) 인 사람 -> 항바이러스제 투여",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-120"
+}

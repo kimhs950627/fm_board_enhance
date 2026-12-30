@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 69",
+ "stem": "술 끊고 금주 유지할 약 고르는건데 간수치 세자리로 높았음 -> acamprosate",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "금주 유지 약물은 재발 예방과 음주 갈망 조절을 목표로 하며, 시작 전 간기능과 신기능, 동반 질환을 평가한다. 간수치가 현저히 높은 경우 간독성 또는 간대사 의존 약물은 피하고, 간손상에서 비교적 안전한 약물을 선택한다. 또한 복약 순응도, 금단·정신과적 동반질환, 심리사회적 지지를 함께 고려하고 치료 중 간기능을 추적한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s69",
+ "stem_raw": "술 끊고 금주 유지할 약 고르는건데 간수치 세자리로 높았음 -> acamprosate",
+ "stem_clean": "술 끊고 금주 유지할 약 고르는건데 간수치 세자리로 높았음 -> acamprosate",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-69"
+}

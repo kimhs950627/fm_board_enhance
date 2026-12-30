@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 35",
+ "stem": "대장 용종 3개 있었던 사람 f/u 주기 -> 3년",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "제공된 참고교재에는 대장 용종의 추적 주기에 관한 내용이 없고, 대장 흑색증의 원인과 고래회충·이소성 췌장·식도 칸디다증의 진단 및 치료가 정리되어 있다. 이소성 췌장은 초음파 내시경으로 확인하고 증상이 없으면 경과관찰하며, 고래회충은 내시경 소견으로 확인해 내시경적 제거를 시행한다. 식도 칸디다증은 식도 white patch 소견과 Fluconazole 치료를 연결해 기억한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s35",
+ "stem_raw": "대장 용종 3개 있었던 사람 f/u 주기 -> 3년",
+ "stem_clean": "대장 용종 3개 있었던 사람 f/u 주기 -> 3년",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-35"
+}

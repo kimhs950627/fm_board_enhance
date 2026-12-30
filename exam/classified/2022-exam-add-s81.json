@@ -1,0 +1,9 @@
+{
+ "id": "2022-exam-add-s81",
+ "division": "신경과",
+ "topic": "두통",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "긴장형두통과 NSAID 치료는 두통 질환에 해당",
+ "also": []
+}

@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 63",
+ "stem": "항암치료 예정인 사람 권장 백신 -> 인플루엔자, 폐렴구균",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "면역저하·임신에서는 MMR, 수두, 대상포진, 일본뇌염, 로타 등 생백신이 금기이며, 폐암 등에서는 인플루엔자·폐렴구균 접종을 고려한다. 폐렴구균은 PCV13과 PPV23의 순서·간격을 지키고, 65세 전후 및 기접종력에 따라 간격을 달리한다. HBsAg 양성 노출은 접종력과 Anti-HBs 형성 여부로 IG·백신 횟수를 구분하며, 항체 미상이면 Anti-HBs를 확인한다. 성지순례 상황에서는 수막알균·장티푸스 접종을 함께 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s63",
+ "stem_raw": "항암치료 예정인 사람 권장 백신 -> 인플루엔자, 폐렴구균",
+ "stem_clean": "항암치료 예정인 사람 권장 백신 -> 인플루엔자, 폐렴구균",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-63"
+}

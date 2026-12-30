@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 109",
+ "stem": "미혼여성 임신 -> 자율성 존중 원칙",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "자율성 존중 원칙은 환자가 충분한 정보를 바탕으로 스스로 결정하고 자신의 정보를 통제할 권리를 인정하는 것이다. 비밀 유지 요청은 대표적 적용이며, 다만 결핵·에이즈 등 공중보건상 타인에게 위해가 우려되는 감염병 정보 제공이나 약물 남용 방지를 위한 처방 등에서는 환자 자율성과 공익·타인 보호의 충돌을 형량해 예외를 검토한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s109",
+ "stem_raw": "미혼여성 임신 -> 자율성 존중 원칙",
+ "stem_clean": "미혼여성 임신 -> 자율성 존중 원칙",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-109"
+}

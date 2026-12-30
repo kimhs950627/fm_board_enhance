@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 106",
+ "stem": "임신시 결절 유두암 확진됨 -> 초음파 f/u",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "임신 중 갑상선 질환은 항진증과 결절 평가를 함께 고려한다. 임신 중 항진증은 항갑상선제로 조절하며 PTU를 최소용량으로 사용한다. 임신 중 발견된 갑상선 결절·유두암은 초음파 추적과 분만 후 치료 시점을 고려한다. 산후 1년 이내 두근거림 등 항진 증상은 산후 갑상선염일 수 있고 propranolol로 증상을 조절한다. 뇌하수체 선종으로 bromocriptine을 쓰던 경우 임신 확인 후 중단한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s106",
+ "stem_raw": "임신시 결절 유두암 확진됨 -> 초음파 f/u",
+ "stem_clean": "임신시 결절 유두암 확진됨 -> 초음파 f/u",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-106"
+}

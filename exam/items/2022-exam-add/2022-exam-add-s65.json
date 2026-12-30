@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 65",
+ "stem": "우울하고 체중증가 무서운 사람 금연약 -> 부프로피온",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "금연 약물 선택 시 우울감과 체중 증가 우려를 함께 고려해야 하며, 금연 보조제는 금연 의지와 행동요법을 바탕으로 개인별 금기·부작용·동반질환을 평가해 선택한다. 특히 기분장애 병력이나 체중 변화 우려가 있으면 해당 약물의 중추신경계 작용과 체중에 미치는 영향을 검토하고, 니코틴 대체요법과 비니코틴계 약물의 특성·금기를 비교한다. 약물만으로 결정하지 말고 상담, 행동요법, 추적관찰을 병행한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s65",
+ "stem_raw": "우울하고 체중증가 무서운 사람 금연약 -> 부프로피온",
+ "stem_clean": "우울하고 체중증가 무서운 사람 금연약 -> 부프로피온",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-65"
+}

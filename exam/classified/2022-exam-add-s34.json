@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s34",
+ "division": "가정의학",
+ "topic": "질병 예방과 건강 증진",
+ "subtopic": null,
+ "confidence": 0.62,
+ "reason": "대장암 가족력과 용종 병력에 따른 대장내시경 검사 적응을 묻는 예방검진 문항으로 판단됨",
+ "also": [
+  {
+   "division": "소화기",
+   "topic": "위장관 주요 검사",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

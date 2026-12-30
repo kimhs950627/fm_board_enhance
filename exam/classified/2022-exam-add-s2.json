@@ -1,0 +1,9 @@
+{
+ "id": "2022-exam-add-s2",
+ "division": "내분비",
+ "topic": "갑상선 질환",
+ "subtopic": null,
+ "confidence": 0.95,
+ "reason": "항갑상선제 복용 중 인후통과 발열은 무과립구증 의심으로 갑상선 질환 치료 부작용에 해당",
+ "also": []
+}

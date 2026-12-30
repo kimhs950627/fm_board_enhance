@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s119",
+ "division": "심혈관",
+ "topic": "심부정맥혈전증 / 폐색전증",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "비행기 여행 후 심부정맥혈전증은 심부정맥혈전증 및 폐색전증에 해당",
+ "also": [
+  {
+   "division": "가정의학",
+   "topic": "여행 의학",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

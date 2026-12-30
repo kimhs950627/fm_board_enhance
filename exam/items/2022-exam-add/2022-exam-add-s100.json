@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 100",
+ "stem": "가렵다고 긁어서 두꺼워진 사진 -> 만성 단순태선",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "습진성 질환에서는 가려움증과 피부 병변이 반복되며, 긁거나 문지르는 자극이 피부 두께 증가와 피부결 증대를 초래할 수 있다. 이러한 변화는 다시 가려움을 유발하여 긁기와 가려움의 악순환을 형성하므로, 국소 자극과 반복적 긁기를 줄이는 것이 중요하다. 교재에서는 병변의 만성화와 피부 증상의 악순환을 중심으로 이해하도록 제시한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s100",
+ "stem_raw": "가렵다고 긁어서 두꺼워진 사진 -> 만성 단순태선",
+ "stem_clean": "가렵다고 긁어서 두꺼워진 사진 -> 만성 단순태선",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-100"
+}

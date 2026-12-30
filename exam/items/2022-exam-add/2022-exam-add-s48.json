@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 48",
+ "stem": "교통사고 후 -> 지방색전증",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "제공된 참고교재는 외상 후 비장파열의 임상 양상만 다루고 지방색전증에 관한 내용은 제시하지 않는다. 비장파열은 좌측 하부 늑골 골절 시 흔한 합병증으로 좌측 상복부 통증, 좌측 어깨 방사통, 저혈압과 빈맥 등 쇼크 증상을 동반할 수 있다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s48",
+ "stem_raw": "교통사고 후 -> 지방색전증",
+ "stem_clean": "교통사고 후 -> 지방색전증",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-48"
+}

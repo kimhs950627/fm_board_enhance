@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 118",
+ "stem": "회사 잘린 사람 -> 적응장애",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "외상 및 스트레스 관련 장애는 사건과의 시간적 관계 및 증상 지속 기간으로 구분한다. PTSD는 외상 후 증상이 1개월 이상 지속되고, ASD는 1개월 내 나타난다. 적응장애는 스트레스 후 3개월 이내 과도한 정서·행동 증상과 기능 저하가 생기며, 자극이 사라지면 6개월 이상 지속되지 않는다. 주요우울장애 기준을 충족하면 배제한다. 상실 후 애도반응은 자기비하·자살사고 없이 6~12개월 내 자연 회복되는 정상적 슬픔이다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s118",
+ "stem_raw": "회사 잘린 사람 -> 적응장애",
+ "stem_clean": "회사 잘린 사람 -> 적응장애",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-118"
+}

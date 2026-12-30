@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 2",
+ "stem": "갑상선 항진 약 먹고 인후통에 발열, 편도부음 -> 약 끊고 항생제(무과립구증)",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "제공된 참고교재에는 항갑상선제 복용 중 인후통·발열·편도 부음과 무과립구증에 대한 내용이 없습니다. 따라서 해당 상황의 구체적 판단은 교재만으로 요약할 수 없습니다. 교재에는 갑상선 기능항진증의 가장 흔한 원인으로 그레이브스병을 우선 고려하고, TSH 저하와 Free T4/T3 상승, TSH 수용체 항체 양성, RAIU 증가로 진단하는 내용만 있습니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s2",
+ "stem_raw": "갑상선 항진 약 먹고 인후통에 발열, 편도부음 -> 약 끊고 항생제(무과립구증)",
+ "stem_clean": "갑상선 항진 약 먹고 인후통에 발열, 편도부음 -> 약 끊고 항생제(무과립구증)",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-2"
+}

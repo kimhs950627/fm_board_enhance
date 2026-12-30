@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 124",
+ "stem": "절박성 요실금 여자 -> oxybutynin",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "절박요실금은 과민성 방광과 관련되어 갑자기 참을 수 없는 요의가 나타나며 방광 훈련, 카페인·알코올 제한, 신경조절 치료를 시행한다. 약물로는 항콜린제나 선택적 베타3 작용제를 고려한다. 복압요실금은 기침·재채기 시 소변이 새며 케겔 운동, 체중 감량, 금연과 슬링 수술을 고려하고 약물 효과는 제한적이다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s124",
+ "stem_raw": "절박성 요실금 여자 -> oxybutynin",
+ "stem_clean": "절박성 요실금 여자 -> oxybutynin",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-124"
+}

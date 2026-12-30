@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 72",
+ "stem": "걍 자폐아가 답인 문제",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "야경증은 경련질환을 반드시 배제해야 하며 감별을 위해 수면뇌파(EEG)를 고려한다. 분리불안장애는 학교 가기를 싫어하는 양상으로 나타날 수 있고, TCA(imipramine)나 SSRI(fluoxetine)를 사용한다. 틱장애는 행동치료와 haloperidol 또는 pimozide를 기본으로 하며 risperidone, SSRI 등도 고려하고, ADHD가 동반되면 clonidine을 사용할 수 있다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s72",
+ "stem_raw": "걍 자폐아가 답인 문제",
+ "stem_clean": "걍 자폐아가 답인 문제",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-72"
+}

@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 53",
+ "stem": "폐병 하나 있는거 빼곤 MCV랑 ferritin TIBC 등등 이상 없는 빈혈 -> 만성질환에 의한 빈",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "철결핍 빈혈은 Hb와 Hct 감소, MCV 감소, MCH와 MCHC 감소를 보이며 혈청 페리틴과 철은 감소하고 TIBC는 증가한다. 만성질환 빈혈은 염증성 단백질인 페리틴이 정상 또는 증가하고 TIBC는 정상이며 MCV는 정상이거나 약간 감소한다. 두 빈혈은 철 저장량과 철결합능의 차이로 감별한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s53",
+ "stem_raw": "폐병 하나 있는거 빼곤 MCV랑 ferritin TIBC 등등 이상 없는 빈혈 -> 만성질환에 의한 빈",
+ "stem_clean": "폐병 하나 있는거 빼곤 MCV랑 ferritin TIBC 등등 이상 없는 빈혈 -> 만성질환에 의한 빈",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-53"
+}

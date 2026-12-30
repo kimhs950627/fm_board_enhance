@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 16",
+ "stem": "음성 예측도 96% 인 검사에서 음성 나왔는데 양성일 확률 답 4%",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "제공된 참고교재에는 음성 예측도와 검사 후 질병 확률을 계산하는 내용이 없습니다. 교재는 NNT와 NNH 계산, PICO 구조, 환자-대조군·코호트 연구, 이중맹검, ANOVA·Paired-T·카이제곱 검정 등 근거중심의학 연구방법을 다룹니다. 따라서 제시된 예측도 수치만으로 사후확률을 설명하기에는 참고 내용이 부족합니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s16",
+ "stem_raw": "음성 예측도 96% 인 검사에서 음성 나왔는데 양성일 확률 답 4%",
+ "stem_clean": "음성 예측도 96% 인 검사에서 음성 나왔는데 양성일 확률 답 4%",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-16"
+}

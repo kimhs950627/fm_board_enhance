@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 14",
+ "stem": "임신 초반에 풍진 얘기 -> 임신유지 & 산전검사",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "제공된 참고교재에는 임신 초기 풍진 감염이나 노출 시 임신 유지와 산전검사에 대한 내용이 없습니다. 교재의 산전관리는 임신 전 BMI에 따른 적절한 체중 증가량, 임신 한 달 전부터 제1삼분기까지 엽산 복용, 임신 16주 이후 철분 보충을 제시합니다. 따라서 풍진 관련 판단은 교재만으로 요약할 수 없습니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s14",
+ "stem_raw": "임신 초반에 풍진 얘기 -> 임신유지 & 산전검사",
+ "stem_clean": "임신 초반에 풍진 얘기 -> 임신유지 & 산전검사",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-14"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s22",
+ "division": "정형외과",
+ "topic": "무릎",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "Osgood-Schlatter 질환은 무릎 부위 견인성 골단염",
+ "also": [
+  {
+   "division": "소아과",
+   "topic": "골격계",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

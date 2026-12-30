@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 93",
+ "stem": "우울증 약 10일 먹고 효과 없다는 남자 -> 복용 지속 권유",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "우울장애에서 항우울제는 투여 후 2~3주가 지나야 효과가 나타나므로, 10일 정도 복용해 증상 호전이 없더라도 치료를 유지하는 것이 중요하다. 지속적 우울장애는 비교적 경미하지만 만성 경과를 보이며, 주요우울장애와는 경과의 만성성과 기능장애 정도를 비교해 감별한다. 치료는 우울장애와 유사하게 접근한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s93",
+ "stem_raw": "우울증 약 10일 먹고 효과 없다는 남자 -> 복용 지속 권유",
+ "stem_clean": "우울증 약 10일 먹고 효과 없다는 남자 -> 복용 지속 권유",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-93"
+}

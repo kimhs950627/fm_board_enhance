@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 81",
+ "stem": "조이는 듯 긴장형두통 -> NSAID",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "두통은 SNOOPP 등 적색징후가 있으면 이차성 두통을 의심해 영상검사를 고려하고, 벼락두통은 지주막하출혈을 염두에 둔다. 편두통은 4~72시간 지속되는 반복성 두통으로 박동성·중등도 이상·일상생활 장애 중 2개 이상과 구역·빛소리 공포증을 동반한다. 긴장형두통은 가장 흔한 일차성 두통으로 스트레스와 근육 과긴장에 의해 띠를 두른 듯한 압박감이 수시간 지속된다. 군발성두통은 눈 주위 심한 통증과 자율신경 증상을 보이며, 약물과용두통은 진통제 빈도·용량 확인이 진단 핵심이다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s81",
+ "stem_raw": "조이는 듯 긴장형두통 -> NSAID",
+ "stem_clean": "조이는 듯 긴장형두통 -> NSAID",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-81"
+}

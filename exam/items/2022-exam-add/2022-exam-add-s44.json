@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 44",
+ "stem": "R type 실신한 남자 수축기 심잡음 있는 case -> 심초음파, 24시간 홀터",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "실신은 뇌혈류 감소로 인한 진짜 의식 소실 에피소드이며, 의식 소실 없이 어지럽거나 아찔한 경우는 pre-syncope로 구분한다. 원인은 reflex, orthostatic, cardiogenic으로 나누고 기립성 저혈압은 기립 후 혈압 저하 양상으로 분류한다. 기립성 저혈압과 reflex의 감별에는 tilt-table을 활용하며, 실신 직전이나 직후 두근거림이 있으면 부정맥에 의한 실신을 먼저 의심한다. 치료는 생활습관 조절과 필요 시 약물 치료로 구성한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s44",
+ "stem_raw": "R type 실신한 남자 수축기 심잡음 있는 case -> 심초음파, 24시간 홀터",
+ "stem_clean": "R type 실신한 남자 수축기 심잡음 있는 case -> 심초음파, 24시간 홀터",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-44"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s60",
+ "division": "심혈관",
+ "topic": "심혈관계 증상 - 흉통 (Chest pain, Chest discomfort)",
+ "subtopic": null,
+ "confidence": 0.88,
+ "reason": "운동 시 흉통은 흉통 증상 평가와 운동부하검사 적응에 해당",
+ "also": [
+  {
+   "division": "심혈관",
+   "topic": "안정형 협심증 (Stable angina)",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

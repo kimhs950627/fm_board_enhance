@@ -1,0 +1,9 @@
+{
+ "id": "2022-exam-add-s63",
+ "division": "감염",
+ "topic": "예방접종",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "항암치료 예정 면역저하자 권장 백신은 예방접종에 해당",
+ "also": []
+}

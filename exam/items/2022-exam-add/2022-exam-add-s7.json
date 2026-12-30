@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 7",
+ "stem": "전완이랑 약지 저리고 스펄링, 틴넬 음성 -> 흉곽탈출증후군",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "제공된 참고교재에는 전완과 약지 저림, Tinel 음성 소견을 흉곽출구증후군과 연결하는 내용이 없습니다. 교재는 안면신경마비, 중증근무력증, 길랭-바레 증후군, Lambert-Eaton 증후군, 근긴장성 근이영양증 등의 원인·증상·진단·치료를 다룹니다. 따라서 해당 말초신경 증상 조합의 감별은 교재만으로 특정할 수 없습니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s7",
+ "stem_raw": "전완이랑 약지 저리고 스펄링, 틴넬 음성 -> 흉곽탈출증후군",
+ "stem_clean": "전완이랑 약지 저리고 스펄링, 틴넬 음성 -> 흉곽탈출증후군",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-7"
+}

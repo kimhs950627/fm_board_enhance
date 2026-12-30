@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 115",
+ "stem": "통증이 있더니 몸통에 생긴 병변 사진이 저명했음 -> 대상포진이 답인문제",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "피부절을 따라 한쪽으로 분포하는 통증성 수포성 발진은 잠복 바이러스가 신경절에서 재활성화되어 말초신경을 따라 피부로 이동하는 과정을 반영한다. 통증이 발진보다 먼저 나타날 수 있고, 수포는 군집성으로 발생하며 시간이 지나며 가피를 형성한다. 면역저하자나 고령에서는 합병증 위험이 커 조기 진단과 항바이러스 치료, 통증 조절, 병변 관리가 중요하다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s115",
+ "stem_raw": "통증이 있더니 몸통에 생긴 병변 사진이 저명했음 -> 대상포진이 답인문제",
+ "stem_clean": "통증이 있더니 몸통에 생긴 병변 사진이 저명했음 -> 대상포진이 답인문제",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-115"
+}

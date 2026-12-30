@@ -1,0 +1,9 @@
+{
+ "id": "2022-exam-add-s135",
+ "division": "부인과",
+ "topic": "자궁경부암",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "HSIL은 자궁경부 상피내 병변으로 질확대경 검사 적응",
+ "also": []
+}

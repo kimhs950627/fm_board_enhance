@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s129",
+ "division": "심혈관",
+ "topic": "크롬친화세포종(Pheochromocytoma)",
+ "subtopic": null,
+ "confidence": 0.95,
+ "reason": "두통, 심계항진, 발한 3대 증상과 24시간 카테콜아민 검사는 갈색세포종 진단에 해당",
+ "also": [
+  {
+   "division": "내분비",
+   "topic": "부신질환",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

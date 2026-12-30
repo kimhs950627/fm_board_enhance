@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 89",
+ "stem": "바이러스 뇌수막염이 답인거",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "바이러스성 수막염은 CSF에서 림프구 우세, 포도당 정상~경미 감소, 단백 정상~경미 상승을 보이고, 세균성은 중성구 우세와 포도당 감소가 특징이다. 세균성 수막염이 의심되면 금기상황을 배제하고 혈액배양 후 CSF 검사를 시행하며 연령별 경험적 항생제를 즉시 시작한다. 신생아는 Ampicillin+Gentamicin, 3개월~50세 미만은 Ceftriaxone+Vancomycin, 50세 이상은 Ampicillin을 추가하는 식으로 Listeria와 Pneumococcus, Meningococcus를 고려한다. 헤르페스 뇌염은 측두엽·전두엽 하부 침범과 발열·두통·발작·인지이상을 보이며 acyclovir IV 치료를 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s89",
+ "stem_raw": "바이러스 뇌수막염이 답인거",
+ "stem_clean": "바이러스 뇌수막염이 답인거",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-89"
+}

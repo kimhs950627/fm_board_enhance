@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 94",
+ "stem": "마라토너 무리하게 뛰고 나서 발톱에 까만게 보임 -> 치료 : 발톱 천공",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "고혈압이 있는 운동선수에서는 베타차단제와 이뇨제를 금지해야 한다. ACEi와 ARB는 유산소 운동능력을 떨어뜨리지 않으면서 혈압을 낮출 수 있고, 말초저항을 줄이며 심박수 변화 없이 심박출량을 증가시켜 운동하는 고혈압 환자에 유용하다. 운동선수에게 카페인, 몰핀, 베타차단제, 이뇨제는 금지되며 항우울제는 허용된다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s94",
+ "stem_raw": "마라토너 무리하게 뛰고 나서 발톱에 까만게 보임 -> 치료 : 발톱 천공",
+ "stem_clean": "마라토너 무리하게 뛰고 나서 발톱에 까만게 보임 -> 치료 : 발톱 천공",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-94"
+}

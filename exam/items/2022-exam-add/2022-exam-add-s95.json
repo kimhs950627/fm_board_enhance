@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 95",
+ "stem": "R type – 애가 밤에 돌아다님 -> 몽유병",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "몽유병은 소아 및 청소년기에서 흔하며 수면 중 일어나 돌아다니는 행동을 보이고 이후 기억상실이 나타난다. 야경증은 자다가 소리지름과 극심한 공포를 보이며 삽화 후 기억이 없는 점으로 구분한다. 치료에서는 환경 안전 조치를 우선하고, 심한 경우 벤조디아제핀계를 사용할 수 있다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s95",
+ "stem_raw": "R type – 애가 밤에 돌아다님 -> 몽유병",
+ "stem_clean": "R type – 애가 밤에 돌아다님 -> 몽유병",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-95"
+}

@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 103",
+ "stem": "고혈압, 당뇨 죄다 다른 내과로 쏴버리는 의사 -> 포괄성",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "포괄성은 환자의 건강 문제들을 모두 파악하고 이를 해결하기 위해 다양한 보건의료 서비스를 제공하는 일차의료의 속성이다. 금연 상담, 폐암 환자 관리, 임종 후 가족 관리까지 포괄적 돌봄의 범위에 포함된다. 일차의료는 지속적이며 포괄적인 의료를 제공하는 것을 핵심으로 하며, 조정기능을 통해 각 질환을 모두 다른 전문의에게 의뢰하는 방식에서 개선할 수 있다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s103",
+ "stem_raw": "고혈압, 당뇨 죄다 다른 내과로 쏴버리는 의사 -> 포괄성",
+ "stem_clean": "고혈압, 당뇨 죄다 다른 내과로 쏴버리는 의사 -> 포괄성",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-103"
+}

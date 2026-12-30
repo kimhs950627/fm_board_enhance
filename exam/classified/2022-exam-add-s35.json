@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s35",
+ "division": "소화기",
+ "topic": "위장관 주요 검사",
+ "subtopic": null,
+ "confidence": 0.6,
+ "reason": "대장 용종 3개 병력 후 추적 대장내시경 주기 문항으로 위장관 검사 및 용종 감시에 해당",
+ "also": [
+  {
+   "division": "가정의학",
+   "topic": "질병 예방과 건강 증진",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

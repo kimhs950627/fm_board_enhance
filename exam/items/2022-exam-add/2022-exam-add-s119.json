@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 119",
+ "stem": "비행기 탄 여자 -> 심부정맥 혈전증",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "심부정맥혈전증은 항응고 치료가 중심이며 LMWH에서 와파린으로 전환 시 bridging을 고려하고, DOAC 단독요법은 bridging이 불필요하다. 항응고 금기 시 IVC filter를 고려한다. 폐색전증 의심 시 조영증강 흉부 CT가 빠르고 정확하며, 골절 후에는 지방색전증을 감별해야 하고 점상출혈 등이 단서가 된다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s119",
+ "stem_raw": "비행기 탄 여자 -> 심부정맥 혈전증",
+ "stem_clean": "비행기 탄 여자 -> 심부정맥 혈전증",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-119"
+}

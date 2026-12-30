@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 4",
+ "stem": "지질 검사에서 TG 600 넘음 -> 피브릭산",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "제공된 참고교재에는 중성지방이 높은 경우의 치료나 피브레이트 계열 약물에 대한 내용이 없습니다. 교재는 스타틴 복용 후 근육 증상이 생기면 CK와 TSH를 확인하고, 횡문근융해가 아니면 원인을 평가한 뒤 재시도하는 원칙과 ALT 상승 시 중단 기준을 다룹니다. 따라서 지질 검사 수치만으로 약물 선택을 요약하기에는 참고 내용이 부족합니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s4",
+ "stem_raw": "지질 검사에서 TG 600 넘음 -> 피브릭산",
+ "stem_clean": "지질 검사에서 TG 600 넘음 -> 피브릭산",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-4"
+}

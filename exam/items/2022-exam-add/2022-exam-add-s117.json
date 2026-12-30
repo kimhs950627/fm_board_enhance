@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 117",
+ "stem": "섬망 치료 -> haloperidol 투여",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "섬망은 급성으로 발생하는 의식 및 주의력 저하와 함께 지남력 장애, 환각, 초조, 수면-각성 주기 변화를 보이는 신경인지장애이다. 감염, 약물, 대사·전해질 이상, 금단 등 유발 원인을 찾아 교정하고 환경을 안정화하며 환자와 주변인의 안전을 확보한다. 초조나 정신증상이 심해 위험하거나 비약물적 조치로 조절되지 않을 때는 짧은 기간의 항정신병약물을 신중히 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s117",
+ "stem_raw": "섬망 치료 -> haloperidol 투여",
+ "stem_clean": "섬망 치료 -> haloperidol 투여",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-117"
+}

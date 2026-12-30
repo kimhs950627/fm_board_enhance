@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 77",
+ "stem": "렙토스피라 고르는 문제",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "가을철 열성질환은 렙토스피라증, 쯔쯔가무시병, 신증후군 출혈열을 감별한다. 렙토스피라증은 Leptospira 감염으로 발열·근육통·두통, 결막출혈·객혈, 황달·신부전이 나타날 수 있고 농부가 위험인자이다. 쯔쯔가무시병은 Orientia tsutsugamushi 감염으로 발열·발진·가피·림프절 종대를 보이며, 신증후군 출혈열은 한탄바이러스 등과 연관되어 발열 후 저혈압·핍뇨·이뇨·회복 경과를 보일 수 있다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s77",
+ "stem_raw": "렙토스피라 고르는 문제",
+ "stem_clean": "렙토스피라 고르는 문제",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-77"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "2022-exam-add-s32",
+ "division": "심혈관",
+ "topic": "빈맥성 부정맥",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "PSVT에서 아데노신 무효 시 베라파밀 사용은 빈맥성 부정맥 치료임",
+ "also": []
+}

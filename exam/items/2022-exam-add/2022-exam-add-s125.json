@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 125",
+ "stem": "전립선 40ml에 낭종 동반 -> 알파블로커",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "양성전립샘비대증은 IPSS로 증상 중증도를 평가하되 치료 방향은 환자의 불편감을 가장 고려한다. 전립선 크기가 30ml 미만이면 알파차단제 단독, 30ml 이상이면 알파차단제와 5알파환원효소억제제 병용을 고려한다. 5알파환원효소억제제는 전립선 크기와 PSA에 영향을 주고 6~12개월 뒤 최대 효과를 보이며 성욕 감소·발기부전이 생길 수 있다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s125",
+ "stem_raw": "전립선 40ml에 낭종 동반 -> 알파블로커",
+ "stem_clean": "전립선 40ml에 낭종 동반 -> 알파블로커",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-125"
+}

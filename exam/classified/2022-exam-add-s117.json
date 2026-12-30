@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s117",
+ "division": "정신과",
+ "topic": "신경인지장애",
+ "subtopic": null,
+ "confidence": 0.75,
+ "reason": "섬망 치료에 할로페리돌을 투여하는 문제로 신경인지장애에 해당",
+ "also": [
+  {
+   "division": "가정의학",
+   "topic": "노인의학",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

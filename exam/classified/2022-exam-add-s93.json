@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s93",
+ "division": "정신과",
+ "topic": "기분장애",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "우울증 약물의 초기 반응과 지속 복용 권유는 기분장애 치료 및 순응도 문제",
+ "also": [
+  {
+   "division": "가정의학",
+   "topic": "환자 교육과 순응도",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

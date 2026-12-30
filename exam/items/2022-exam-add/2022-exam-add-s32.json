@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 32",
+ "stem": "PSVT 아데노신 효과없다 -> 베라파밀",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "PSVT는 규칙적이고 좁은 QRS를 보이는 발작성 상심실성 빈맥이다. 치료는 발살바와 경동맥마사지 후 아데노신을 시도하고, 반응이 없으면 베라파밀을 고려한다. 아데노신 불응성에는 베라파밀, 베타차단제 정맥투여, 심율동전환을 사용할 수 있으며, 장기 예방으로 베라파밀·베타차단제를 쓰고 반복 재발 시 카테터 절제를 고려한다. 복원 단서만으로 특정 약제를 확정할 수 없다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s32",
+ "stem_raw": "PSVT 아데노신 효과없다 -> 베라파밀",
+ "stem_clean": "PSVT 아데노신 효과없다 -> 베라파밀",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-32"
+}

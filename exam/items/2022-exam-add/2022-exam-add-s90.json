@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 90",
+ "stem": "나비모양 발진 -> 항핵항체",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "SLE는 자가면역 질환으로 나비모양 발진, 광과민성, 관절염, 신염, 신경학적 증상, 혈액학적 이상 등 장기 침범에 따라 다양하다. 선별검사로 ANA가 유용하고 anti-dsDNA와 anti-Sm을 함께 확인하며 anti-Sm은 특이적이다. 활성도는 SLEDAI와 보체 감소, anti-dsDNA 상승으로 평가한다. 경증에는 하이드록시클로로퀸, 중증에는 스테로이드와 면역억제제를 중증도와 장기 침범에 맞춰 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s90",
+ "stem_raw": "나비모양 발진 -> 항핵항체",
+ "stem_clean": "나비모양 발진 -> 항핵항체",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-90"
+}

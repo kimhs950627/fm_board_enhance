@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-h07490766",
+ "division": "호흡기",
+ "topic": "총론",
+ "subtopic": null,
+ "confidence": 0.55,
+ "reason": "월경 주기에 따라 반복되는 객혈은 월경 관련 호흡기 증상으로 호흡기 총론에 배정",
+ "also": [
+  {
+   "division": "부인과",
+   "topic": "총론",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

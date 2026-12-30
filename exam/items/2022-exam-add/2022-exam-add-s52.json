@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 52",
+ "stem": "Hb 19 -> 정맥절개술",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "제공된 참고교재에는 적혈구 증가증이나 골수증식성 질환의 진단·치료가 없고, 거대적혈모구 빈혈과 용혈성 빈혈의 병태생리만 정리되어 있다. 거대적혈모구 빈혈은 MCV 증가, 과분엽 호중구, LDH 및 간접 빌리루빈 상승을 보인다. 용혈성 빈혈은 망상적혈구 증가, LDH 및 간접 빌리루빈 증가, haptoglobin 감소를 보인다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s52",
+ "stem_raw": "Hb 19 -> 정맥절개술",
+ "stem_clean": "Hb 19 -> 정맥절개술",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-52"
+}

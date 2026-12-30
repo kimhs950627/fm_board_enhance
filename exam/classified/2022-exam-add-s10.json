@@ -1,0 +1,9 @@
+{
+ "id": "2022-exam-add-s10",
+ "division": "소화기",
+ "topic": "위장관 주요 증상 (구역, 변비, 위장관 출혈)",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "구토 병력 후 말로리바이스는 상부 위장관 출혈로 위장관 주요 증상 항목에 해당",
+ "also": []
+}

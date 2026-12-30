@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 140",
+ "stem": "COPD 병 속도 늦추는 방법 -> 금연",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "COPD는 만성 기침, 가래, 호흡곤란을 보이는 질환으로 가장 중요한 원인은 흡연이다. 치료의 기본은 금연과 기관지 확장제이며, 자연경과를 변화시킬 수 있는 치료로 금연, 산소요법, 폐용적 감소술이 제시된다. 급성악화 위험도와 증상에 따라 약물 및 비약물 치료를 함께 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s140",
+ "stem_raw": "COPD 병 속도 늦추는 방법 -> 금연",
+ "stem_clean": "COPD 병 속도 늦추는 방법 -> 금연",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-140"
+}

@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 110",
+ "stem": "얼마전 출산한 여자 finklestein 양성(+), 드퀘르벵 -> 국소 스테로이드",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "산후·육아 등 반복적 엄지 사용은 손목건초염 위험을 높인다. 엄지쪽 손목 통증과 Finkelstein 검사 양성은 드퀘르벵 병을 시사하며, 보존적 치료로 NSAIDs·보호대를 쓰고 반응이 없으면 국소 스테로이드 주사를 고려한다. 방아쇠 수지는 굽힘 후 펴기 힘듦, 수근관 증후군은 엄지~중지 저림·야간통, 주상골 골절은 손 짚고 넘어진 뒤 anatomical snuff box 압통으로 구분한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s110",
+ "stem_raw": "얼마전 출산한 여자 finklestein 양성(+), 드퀘르벵 -> 국소 스테로이드",
+ "stem_clean": "얼마전 출산한 여자 finklestein 양성(+), 드퀘르벵 -> 국소 스테로이드",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-110"
+}

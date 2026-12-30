@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s58",
+ "division": "감염",
+ "topic": "그람 양성균에 의한 질병들",
+ "subtopic": null,
+ "confidence": 0.75,
+ "reason": "연쇄구균 상기도감염 후 PSGN은 그람 양성균 감염 합병증에 해당",
+ "also": [
+  {
+   "division": "신장, 비뇨기",
+   "topic": "기타 콩팥 질환",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

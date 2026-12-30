@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s65",
+ "division": "가정의학",
+ "topic": "건강 증진의 주요 영역 / 흡연",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "우울 및 체중증가 우려 환자의 금연약 부프로피온 선택은 흡연 영역에 해당",
+ "also": [
+  {
+   "division": "정신과",
+   "topic": "물질 관련 및 중독성 장애",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

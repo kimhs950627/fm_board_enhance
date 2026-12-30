@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 114",
+ "stem": "난소암 환자 흉수 빼줘도 몇 시간 뒤에 다시 차는 문제 -> 재팽창성 폐부종",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "흉막액은 Light 기준으로 삼출액과 여출액을 감별한다. 흉막액/혈청 단백질 비가 0.5 초과, LDH 비가 0.6 초과, 흉막액 LDH가 혈청 LDH 상한의 2/3 이상 중 하나면 삼출액으로 판단한다. 치료에서는 국소화된 흉막액, pH 7.2 이하, 포도당 3.3mmol/L 미만, 그람염색 또는 배양 양성, 육안적 농양이 흉관 삽입 적응증이다. 검사 결과와 육안 소견을 함께 평가한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s114",
+ "stem_raw": "난소암 환자 흉수 빼줘도 몇 시간 뒤에 다시 차는 문제 -> 재팽창성 폐부종",
+ "stem_clean": "난소암 환자 흉수 빼줘도 몇 시간 뒤에 다시 차는 문제 -> 재팽창성 폐부종",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-114"
+}

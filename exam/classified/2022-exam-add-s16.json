@@ -1,0 +1,9 @@
+{
+ "id": "2022-exam-add-s16",
+ "division": "가정의학",
+ "topic": "근거중심의학 / 가정의학 연구",
+ "subtopic": null,
+ "confidence": 0.8,
+ "reason": "음성 예측도와 검사 후 확률 해석은 진단검사 해석 및 근거중심의학 영역",
+ "also": []
+}

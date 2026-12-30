@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 98",
+ "stem": "기저귀 피부염 -> 니스타틴+스테로이드",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "기저귀 피부염은 습기와 마찰, 소변·대변 자극이 피부 장벽을 손상시켜 생기는 자극성 접촉피부염이 가장 흔하다. 칸디다 감염이 병발하면 경계가 뚜렷한 홍반과 위성 병변이 나타날 수 있어 감염 여부를 확인하는 것이 중요하다. 치료의 기본은 자극원 제거와 보습·장벽 보호이며, 염증과 감염이 동반된 경우 각각에 맞는 국소 치료를 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s98",
+ "stem_raw": "기저귀 피부염 -> 니스타틴+스테로이드",
+ "stem_clean": "기저귀 피부염 -> 니스타틴+스테로이드",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-98"
+}

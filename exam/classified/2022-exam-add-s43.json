@@ -1,0 +1,9 @@
+{
+ "id": "2022-exam-add-s43",
+ "division": "신장, 비뇨기",
+ "topic": "요로감염",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "CVAT 양성과 요배양검사 언급은 신우신염을 포함한 요로감염 진단 문항으로 판단됨",
+ "also": []
+}

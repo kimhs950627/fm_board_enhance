@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s73",
+ "division": "소화기",
+ "topic": "식도 질환",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "Zenker diverticulum은 식도 질환에 해당",
+ "also": [
+  {
+   "division": "이비인후과",
+   "topic": "구강 & 인후두",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

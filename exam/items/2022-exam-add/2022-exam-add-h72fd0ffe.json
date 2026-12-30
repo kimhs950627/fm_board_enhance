@@ -1,0 +1,25 @@
+{
+ "src_page": null,
+ "qnum": null,
+ "stem": "낯선 곳이 두려운 자",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "광장공포증은 넓은 장소, 급히 빠져나갈 수 없는 장소, 도움받기 어려운 장소를 두려워하는 상태이다. 지하철, 시장, 교회 등에서 불안을 느낄 수 있으며 공황장애의 급성발작과 예기불안이 동반될 수 있다. 공황장애 급성기에는 벤조디아제핀이 단기간 사용되고, 예방치료에는 SSRI가 사용된다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-h72fd0ffe",
+ "stem_raw": "낯선 곳이 두려운 자",
+ "stem_clean": "낯선 곳이 두려운 자",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-h72fd0ffe"
+}

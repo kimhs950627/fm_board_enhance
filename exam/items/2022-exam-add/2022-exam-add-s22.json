@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 22",
+ "stem": "Osgood 사진 -> 부목고정하는거(경과 관찰이 없었음)",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "Osgood-Schlatter 병은 10~15세 활동성 강한 남성에서 호발하고 흔히 양측성이다. 동통과 종창이 있으며 계단오르기나 달리기 때 통증이 심해진다. 치료는 무릎 신전 후 고정, 정상 활동 유지, 안심시키기, 운동 후 20분 냉찜질로 정리된다. 복원 단서만으로 특정 처치를 확정할 수 없다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s22",
+ "stem_raw": "Osgood 사진 -> 부목고정하는거(경과 관찰이 없었음)",
+ "stem_clean": "Osgood 사진 -> 부목고정하는거(경과 관찰이 없었음)",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-22"
+}

@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 143",
+ "stem": "BPH 환자 기침하고, 주의해야할 약 -> 슈도에페드린 ㅎㅎ",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "양성전립샘비대증 환자에서는 배뇨장애를 유발하는 약물을 주의해야 한다. 감기약의 슈도에페드린이나 페닐에프린은 방광출구 수축을 증가시킬 수 있고, 항콜린제, NSAIDs, 칼슘차단제는 방광 수축을 억제할 수 있다. 진정제나 마약성 진통제도 방광 신경 조절을 억제하며, 소변이 나오지 않으면 도뇨관 삽입을 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s143",
+ "stem_raw": "BPH 환자 기침하고, 주의해야할 약 -> 슈도에페드린 ㅎㅎ",
+ "stem_clean": "BPH 환자 기침하고, 주의해야할 약 -> 슈도에페드린 ㅎㅎ",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-143"
+}

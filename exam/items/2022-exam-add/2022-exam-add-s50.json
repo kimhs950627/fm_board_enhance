@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 50",
+ "stem": "MMSE랑 다 괜찮고 걍 길 가끔씩 헤메는 여자 -> 주기적 인지기능검사",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "제공된 참고교재는 정신병리와 방어기제를 다루며 인지기능검사나 경도인지장애의 추적에 관한 내용은 포함하지 않는다. 전치는 감정을 다른 대상으로 옮기는 기제이고, 투사는 자신의 내적 갈등이나 부정적 감정을 타인에게 돌리는 기제이다. 합리화는 행동이나 감정을 그럴듯한 이유로 정당화하며, 억압은 불안을 유발하는 기억이나 감정을 의식에서 차단한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s50",
+ "stem_raw": "MMSE랑 다 괜찮고 걍 길 가끔씩 헤메는 여자 -> 주기적 인지기능검사",
+ "stem_clean": "MMSE랑 다 괜찮고 걍 길 가끔씩 헤메는 여자 -> 주기적 인지기능검사",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-50"
+}

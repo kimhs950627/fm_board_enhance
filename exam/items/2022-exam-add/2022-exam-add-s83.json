@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 83",
+ "stem": "SDH가 답인 사진 문제",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "비장파열은 좌측 하부 늑골 골절 시 흔히 동반되는 합병증으로, 복부 둔상 후 반드시 염두에 두어야 한다. 좌측 상복부 통증과 좌측 어깨로의 방사통인 Kehr 징후가 나타날 수 있고, 저혈압·빈맥 등 쇼크 증상을 동반할 수 있다. 외상 후 이러한 소견이 있으면 복부 손상과 출혈을 신속히 평가하고 혈역학 상태를 확인해야 한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s83",
+ "stem_raw": "SDH가 답인 사진 문제",
+ "stem_clean": "SDH가 답인 사진 문제",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-83"
+}

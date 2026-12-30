@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 20",
+ "stem": "애 자지러 울고 혈변(장폐색증) -> 공기정복술",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "제공된 참고교재에는 영아가 자지러지게 울고 혈변이 보이는 장중첩증이나 장폐색증, 공기정복술에 대한 내용이 없습니다. 교재의 소아과 범위는 소아 영양, 신생아 질환, 결핵 접촉자 관리, 성홍열 등입니다. 따라서 해당 증상 조합의 진단과 처치는 교재만으로 요약할 수 없습니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s20",
+ "stem_raw": "애 자지러 울고 혈변(장폐색증) -> 공기정복술",
+ "stem_clean": "애 자지러 울고 혈변(장폐색증) -> 공기정복술",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-20"
+}

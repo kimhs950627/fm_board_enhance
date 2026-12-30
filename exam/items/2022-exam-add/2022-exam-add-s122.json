@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 122",
+ "stem": "말라리아인데 신경증상있는거 -> artesunate",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "말라리아는 주기적 발열, 빈혈, 비장비대, 두통, 근육통, 황달을 보이며 말초혈액도말로 확진한다. 국내는 삼일열 말라리아가 흔하고 미얀마·태국 접경에서는 열대열 말라리아를 고려한다. 신경계 증상이 동반되면 중증 말라리아로 간주해 즉시 주사용 항말라리아 치료를 시작하고, 삼일열 치료 시 G6PD 결핍 여부를 확인한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s122",
+ "stem_raw": "말라리아인데 신경증상있는거 -> artesunate",
+ "stem_clean": "말라리아인데 신경증상있는거 -> artesunate",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-122"
+}

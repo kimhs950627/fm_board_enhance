@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 111",
+ "stem": "체중 주는 여자 우울증 약 -> Mirtazapine",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "지속적 우울장애는 만성·경미한 우울감과 피로가 특징이며 자살사고가 없을 수 있고, 주요우울장애는 2주 이상 급성 경과와 뚜렷한 기능장애로 감별한다. 순환성기분장애는 경미한 기분변동이 2년 이상 반복된다. 양극성장애는 우울삽화와 1주 이상의 조증삽화가 교차한다. 항우울제는 SSRI·SNRI·NDRI·NaSSA·SARI·TCA로 나뉘며, 각각 성기능장애, 금단, 혈압상승, 졸림·체중증가, 지속발기증, 항콜린성 부작용 등이 다르다. 투여 후 효과 발현까지 2~3주가 걸릴 수 있어 초기 반응만으로 중단하지 않는다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s111",
+ "stem_raw": "체중 주는 여자 우울증 약 -> Mirtazapine",
+ "stem_clean": "체중 주는 여자 우울증 약 -> Mirtazapine",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-111"
+}

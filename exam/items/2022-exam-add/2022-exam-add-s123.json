@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 123",
+ "stem": "딸기모양 자궁경부 -> 메트로니다졸 1회",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "트리코모나스 질염은 황녹색 분비물과 생선비린내, 딸기모양 자궁경부가 관찰되고 편모가 달린 타원형 원충이 확인된다. 세균성 질염은 맑고 균질한 회백색 분비물과 whiff 양성, KOH 검사 후 생선비린내로 진단한다. 원인에 맞는 항원충제 또는 항생제 치료 후 재발을 확인하고, 항원충제 복용 중에는 금주한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s123",
+ "stem_raw": "딸기모양 자궁경부 -> 메트로니다졸 1회",
+ "stem_clean": "딸기모양 자궁경부 -> 메트로니다졸 1회",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-123"
+}

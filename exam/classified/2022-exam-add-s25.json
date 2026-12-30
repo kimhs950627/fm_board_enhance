@@ -1,0 +1,9 @@
+{
+ "id": "2022-exam-add-s25",
+ "division": "신장, 비뇨기",
+ "topic": "요로결석",
+ "subtopic": null,
+ "confidence": 0.95,
+ "reason": "방광 초음파에서 결석과 후방음영은 방광결석을 시사",
+ "also": []
+}

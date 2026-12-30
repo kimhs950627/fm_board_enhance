@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s115",
+ "division": "피부과",
+ "topic": "바이러스 피부질환",
+ "subtopic": null,
+ "confidence": 0.8,
+ "reason": "통증 후 몸통 병변 사진으로 대상포진을 진단하는 문제로 바이러스 피부질환에 해당",
+ "also": [
+  {
+   "division": "신경과",
+   "topic": "감염질환",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

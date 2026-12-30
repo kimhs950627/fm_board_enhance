@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s96",
+ "division": "피부과",
+ "topic": "동물 기생충성 피부질환",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "사면발이와 퍼메트린 치료는 동물 기생충성 피부질환",
+ "also": [
+  {
+   "division": "감염",
+   "topic": "주요 기생충 감염",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

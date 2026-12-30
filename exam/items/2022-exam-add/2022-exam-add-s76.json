@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 76",
+ "stem": "증상있는 담낭돌 -> 담낭절제술",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "담낭·담도 질환은 담석의 증상 및 합병증 유무, 담낭용종의 크기·형태·성장, 담관 폐쇄 여부를 종합해 평가한다. 담낭염은 금식·수액·진통제와 필요 시 항생제로 치료하고, 총담관 담석은 ERCP 후 담낭절제술을 고려한다. 무증상 담석이라도 3cm 이상, 석회화 담낭, 췌담관 합류이상 등 고위험 소견이 있으면 수술을 권장한다. 담낭용종은 1cm 이상 또는 6~9mm에서 위험인자 동반 시 절제를 고려하며, 벽비후·무경성·성장은 악성 의심 소견이다. 담도폐쇄에서는 지용성 비타민 결핍에 주의한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s76",
+ "stem_raw": "증상있는 담낭돌 -> 담낭절제술",
+ "stem_clean": "증상있는 담낭돌 -> 담낭절제술",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-76"
+}

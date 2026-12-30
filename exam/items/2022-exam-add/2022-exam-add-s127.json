@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 127",
+ "stem": "유방어쩌고 호발균 -> S. aureus",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "급성 유방염은 수유기 세균감염으로 발열, 발적, 통증이 나타나며 고름 형성 전 항생제를 10~14일간 투여하고 모유수유를 지속한다. 유방 종괴는 부드럽고 잘 움직이며 경계가 명확하면 양성, 딱딱하고 고정되면 악성 가능성을 고려한다. 관내 유두종은 혈성 유두분비물의 흔한 원인으로 국소 절제술을, 유루낭종은 경과관찰 후 필요 시 흡인을 시행한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s127",
+ "stem_raw": "유방어쩌고 호발균 -> S. aureus",
+ "stem_clean": "유방어쩌고 호발균 -> S. aureus",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-127"
+}

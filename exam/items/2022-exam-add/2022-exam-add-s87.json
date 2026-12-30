@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 87",
+ "stem": "젊은 여자 부종 빠졌다 부었다 반복 -> 특발성 부종이 답",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "부종을 유발하는 약제로 CCB, NSAIDs, TZD, corticosteroid, estrogen 등이 있으므로 복용력과 중단 후 호전 여부를 확인한다. 특발성 부종은 여성에서 아침 얼굴·저녁 다리로 체액 이동이 나타나며 월경주기와 무관하게 주기적으로 발생하고, 월경전 부종은 생리 시작 후 호전된다. 림프부종은 암 치료 후 발생할 수 있어 Stemmer sign과 림프스캔을 평가하고 압박스타킹을 사용한다. 정맥부전 부종은 장시간 서 있을 때 심해지고 정맥류·도플러 초음파로 평가하며 이뇨제 반응이 없다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s87",
+ "stem_raw": "젊은 여자 부종 빠졌다 부었다 반복 -> 특발성 부종이 답",
+ "stem_clean": "젊은 여자 부종 빠졌다 부었다 반복 -> 특발성 부종이 답",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-87"
+}

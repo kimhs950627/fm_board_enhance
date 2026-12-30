@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s107",
+ "division": "산과",
+ "topic": "총론",
+ "subtopic": null,
+ "confidence": 0.66,
+ "reason": "하복부 통증과 질출혈 여성에서 자궁외 임신은 초기 임신 관련 응급질환",
+ "also": [
+  {
+   "division": "부인과",
+   "topic": "비정상 자궁출혈",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

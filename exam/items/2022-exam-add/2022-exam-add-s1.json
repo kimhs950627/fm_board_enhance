@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 1",
+ "stem": "TSH 낮고 T4 높음 다음 검사-> 갑상선 스캔",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "갑상선 기능항진증이 의심될 때는 TSH 저하와 Free T4/T3 상승을 확인하고, Tc-99m 갑상선 스캔으로 결절·염증·항진증·그레이브스병을 평가합니다. 항진 증상이 있으나 T4가 정상이고 TSH만 감소하면 T3를 검사하여 T3 독성증을 감별합니다. 그레이브스병에서는 TSH 수용체 항체 양성과 RAIU 증가가 특징입니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s1",
+ "stem_raw": "TSH 낮고 T4 높음 다음 검사-> 갑상선 스캔",
+ "stem_clean": "TSH 낮고 T4 높음 다음 검사-> 갑상선 스캔",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-1"
+}

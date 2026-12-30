@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 129",
+ "stem": "친절하게 두통, 심계항진, 발한 3대 증상 딱 줌 -> 24hr 카테콜아민 검사(갈색세포종)",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "크롬친화세포종은 카테콜아민 과다로 두통, 발한, 빈맥, 기립성 저혈압, 운동 시 호흡곤란 등 발작성 증상을 보인다. 진단은 24시간 소변 메타네프린 및 노르메타네프린 검사로 평가한다. 혈압 변동과 증상 발작을 확인하고 다른 이차성 고혈압 원인과 감별하며, 증상이 비전형적일 수 있어 임상 양상과 검사 결과를 함께 해석한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s129",
+ "stem_raw": "친절하게 두통, 심계항진, 발한 3대 증상 딱 줌 -> 24hr 카테콜아민 검사(갈색세포종)",
+ "stem_clean": "친절하게 두통, 심계항진, 발한 3대 증상 딱 줌 -> 24hr 카테콜아민 검사(갈색세포종)",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-129"
+}

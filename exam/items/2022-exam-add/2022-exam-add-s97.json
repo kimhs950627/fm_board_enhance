@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 97",
+ "stem": "안구건조증 -> 인공 눈물 점안",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "안구건조증에서는 항히스타민제, 삼환계 항우울제, SSRI, 이뇨제, 베타차단제, 항콜린제, 항정신병약, 호르몬제 등이 관련될 수 있으므로 복용 약물을 검토한다. 검사로는 눈물막 파괴시간검사, Schirmer 검사, 염색검사를 시행할 수 있다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s97",
+ "stem_raw": "안구건조증 -> 인공 눈물 점안",
+ "stem_clean": "안구건조증 -> 인공 눈물 점안",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-97"
+}

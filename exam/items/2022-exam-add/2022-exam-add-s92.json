@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 92",
+ "stem": "장음감소 남자 -> 마비성 장폐색",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "기계적 장폐색은 유착, 대장암, 꼬임 등으로 발생하고 X선의 step-ladder sign은 특이도가 제한적이어서 CT로 확인한다. 구불창자꼬임은 coffee-bean sign과 CT의 whirlpool sign을 보이며 내시경적 감압과 rectal tube 삽입을 고려한다. 마비성 장폐색은 수술 후 등 장운동 저하로 생기고 X선에서 비교적 같은 높이의 level과 소장·대장 gas가 동반된다. 두 유형 모두 수액공급과 비위관 삽입 등 보존적 감압을 기본으로 하되 원인과 합병증에 따라 치료를 결정한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s92",
+ "stem_raw": "장음감소 남자 -> 마비성 장폐색",
+ "stem_clean": "장음감소 남자 -> 마비성 장폐색",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-92"
+}

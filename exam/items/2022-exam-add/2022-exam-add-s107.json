@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 107",
+ "stem": "하복부 통증과 질출혈 여자! 정답 자궁외 임신!",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "임신주수는 마지막 월경 시작일을 기준으로 월은 9를 더하거나 3을 빼고, 일은 7을 더해 계산한다. 임신 초기 기형유발 물질 노출은 마지막 생리부터 4주(수정 후 약 2주)까지 all-or-none 시기로, 유산되거나 큰 영향 없이 지나갈 수 있다. 임신 10주경 산전진찰에서는 혈액형, 감염병 선별, 빈혈, 요검사, 초음파, 자궁경부 세포검사 등을 시행한다. 하복부 통증과 질출혈이 있으면 임신 여부와 주수를 확인하고 초기 임신 관련 상태를 감별한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s107",
+ "stem_raw": "하복부 통증과 질출혈 여자! 정답 자궁외 임신!",
+ "stem_clean": "하복부 통증과 질출혈 여자! 정답 자궁외 임신!",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-107"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s23",
+ "division": "소화기",
+ "topic": "위장관 주요 증상 (구역, 변비, 위장관 출혈)",
+ "subtopic": null,
+ "confidence": 0.7,
+ "reason": "대장 흑색증과 비사코딜은 변비 및 완하제 사용과 관련된 소화기 영역",
+ "also": [
+  {
+   "division": "소화기",
+   "topic": "위장관 주요 검사",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

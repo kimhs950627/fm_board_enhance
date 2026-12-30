@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 105",
+ "stem": "객혈있고 흉부 CT에 동글동글 넓어져 있는 기관지 보임 -> 기관지 확장증이 답인 문제",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "기관지 확장증은 기관지 벽의 만성 염증과 파괴로 기관지가 비가역적으로 확장되는 질환으로, 만성 기침·객혈·화농성 가래가 특징이며 흉부 CT에서 확장된 기관지가 동글동글하게 보일 수 있다. 폐농양은 폐실질의 화농성 괴사로 공동이 형성되는 병변으로 발열·기침·악취 가래 등이 나타나며 영상에서 공동과 액체 저류를 확인한다. 두 질환 모두 감염과 관련되어 감별과 적절한 항생제 및 배농 치료가 중요하다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s105",
+ "stem_raw": "객혈있고 흉부 CT에 동글동글 넓어져 있는 기관지 보임 -> 기관지 확장증이 답인 문제",
+ "stem_clean": "객혈있고 흉부 CT에 동글동글 넓어져 있는 기관지 보임 -> 기관지 확장증이 답인 문제",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-105"
+}

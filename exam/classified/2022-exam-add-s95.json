@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s95",
+ "division": "정신과",
+ "topic": "수면장애",
+ "subtopic": null,
+ "confidence": 0.9,
+ "reason": "밤에 돌아다니는 증상은 몽유병으로 수면장애에 해당",
+ "also": [
+  {
+   "division": "소아과",
+   "topic": "아동기 정신장애",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

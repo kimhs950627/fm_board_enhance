@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s72",
+ "division": "소아과",
+ "topic": "아동기 정신장애",
+ "subtopic": null,
+ "confidence": 0.55,
+ "reason": "자폐아가 답인 문제로 아동기 정신장애에 해당하나 문항 맥락이 매우 짧음",
+ "also": [
+  {
+   "division": "정신과",
+   "topic": "소아, 청소년 정신의학",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

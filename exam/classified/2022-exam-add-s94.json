@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s94",
+ "division": "가정의학",
+ "topic": "스포츠 의학",
+ "subtopic": null,
+ "confidence": 0.65,
+ "reason": "마라톤 후 발톱 혈종과 발톱 천공은 운동 손상 관련 문제",
+ "also": [
+  {
+   "division": "피부과",
+   "topic": "물리적 피부질환",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

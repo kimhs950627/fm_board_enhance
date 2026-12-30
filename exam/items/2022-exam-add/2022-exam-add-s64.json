@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 64",
+ "stem": "여친이랑 성관계, 최근 요도염 치료 받은 남자 관절통 -> 반응 관절염",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "최근 요도염·클라미디아 감염력 뒤 발생하는 비대칭성 하지 관절염은 HLA-B27 연관 면역반응을 고려한다. 요도염, 결막염, 피부병변 및 발바닥 각화성 병변이 동반될 수 있고, 척추·천장관절 염증과 아침 강직, 전방 포도막염은 축성 척추관절병증의 특징이다. 초기 천장관절 병변은 MRI가 민감하며, 치료는 NSAIDs를 우선하고 필요 시 TNF 억제제를 단계적으로 사용한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s64",
+ "stem_raw": "여친이랑 성관계, 최근 요도염 치료 받은 남자 관절통 -> 반응 관절염",
+ "stem_clean": "여친이랑 성관계, 최근 요도염 치료 받은 남자 관절통 -> 반응 관절염",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-64"
+}

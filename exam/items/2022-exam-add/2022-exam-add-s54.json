@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 54",
+ "stem": "Ca 높고 요통있고 Cr 도 높은 사람 진단검사? -> (Multiple Myeloma)단백 전기영동",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "제공된 참고교재는 빈혈질환만 다루고 형질세포질환의 진단검사에 관한 내용은 없다. 철결핍 빈혈은 MCV와 페리틴 감소, TIBC 증가를 보이고, 만성질환 빈혈은 페리틴 정상 또는 증가와 TIBC 정상으로 구분한다. 65세 이상에서 철결핍 빈혈이 있으면 위·대장내시경으로 출혈 원인을 감별하는 것이 필수이다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s54",
+ "stem_raw": "Ca 높고 요통있고 Cr 도 높은 사람 진단검사? -> (Multiple Myeloma)단백 전기영동",
+ "stem_clean": "Ca 높고 요통있고 Cr 도 높은 사람 진단검사? -> (Multiple Myeloma)단백 전기영동",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-54"
+}

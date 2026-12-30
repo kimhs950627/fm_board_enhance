@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 91",
+ "stem": "콘택트 렌즈끼고 자고나서 농성변화 ->항생제 점안",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "각막 가장자리에 백색 또는 회백색의 고리 모양 혼탁이 나타나는 노년환은 노화에 따른 자연스러운 변화로 볼 수 있다. 그러나 젊은 층에서 이러한 소견이 보이면 혈중 지방 수치가 높을 가능성이 있어 이상지질혈증을 확인해야 한다. 따라서 연령과 각막 혼탁의 분포를 함께 평가하여 병적 변화 여부를 판단한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s91",
+ "stem_raw": "콘택트 렌즈끼고 자고나서 농성변화 ->항생제 점안",
+ "stem_clean": "콘택트 렌즈끼고 자고나서 농성변화 ->항생제 점안",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-91"
+}

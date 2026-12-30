@@ -1,0 +1,9 @@
+{
+ "id": "2022-exam-add-s100",
+ "division": "피부과",
+ "topic": "습진성 질환",
+ "subtopic": null,
+ "confidence": 0.85,
+ "reason": "긁어서 두꺼워진 만성 단순태선은 습진성 질환에 해당",
+ "also": []
+}

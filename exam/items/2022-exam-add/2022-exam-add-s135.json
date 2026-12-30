@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 135",
+ "stem": "HSIL -> 질확대경 검사",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "자궁경부 세포검사 이상은 결과별로 HPV 검사와 질확대경 검사 시점을 결정한다. ASC-US는 HPV 양성일 때 질확대경을 시행하고 ASC-H와 HSIL은 즉시 질확대경을 시행하며 CIN2 이상이면 치료한다. AGC는 질확대경과 내막검사를 함께 시행하고, 침윤암이 의심되면 생검 후 원추절제술이나 자궁절제술을 단계적으로 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s135",
+ "stem_raw": "HSIL -> 질확대경 검사",
+ "stem_clean": "HSIL -> 질확대경 검사",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-135"
+}

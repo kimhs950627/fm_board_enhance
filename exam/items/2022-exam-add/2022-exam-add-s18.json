@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 18",
+ "stem": "사람 많은 곳 가면 돌아 올수 있을까, 실신 할거 같지만 실제로 하진 않음 -> 광장공포증",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "광장공포증에서는 넓은 장소, 급히 빠져나갈 수 없는 장소, 도움받기 어려운 장소를 두려워합니다. 지하철·시장·교회처럼 빠져나가기 어려운 상황에서 불안을 느끼는 양상이 단서가 됩니다. 공황장애의 급성 발작·예기불안과 구분하여 평가하며, 사회불안장애는 발표나 무대 같은 사회적 수행 상황에서의 불안이 두드러집니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s18",
+ "stem_raw": "사람 많은 곳 가면 돌아 올수 있을까, 실신 할거 같지만 실제로 하진 않음 -> 광장공포증",
+ "stem_clean": "사람 많은 곳 가면 돌아 올수 있을까, 실신 할거 같지만 실제로 하진 않음 -> 광장공포증",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-18"
+}

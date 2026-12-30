@@ -1,0 +1,9 @@
+{
+ "id": "2022-exam-add-s46",
+ "division": "기타",
+ "topic": "기타",
+ "subtopic": null,
+ "confidence": 0.3,
+ "reason": "성인 남자 서혜부 탈장의 바로수술 여부에 대한 짧은 복원 문항으로, 분류 트리에 탈장에 해당하는 명확한 division/topic이 없어 기타로 처리함",
+ "also": []
+}

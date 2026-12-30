@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 131",
+ "stem": "술먹고 흉통 -> 변이 협심증",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "변이 협심증은 활동 시 증상이 없고 휴식 시 심한 흉통이 발생하며 한밤중·새벽·이른 아침에 흔하다. 특히 술을 마신 다음 날 새벽에 흉통이 나타날 수 있고, 통증 발생 시 ST분절의 일시적 상승이 관찰되며 활동으로 유발되지 않는 점이 전형적 협심증과 구별된다. 치료는 질산염과 칼슘차단제를 사용해 관상동맥 경련을 조절한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s131",
+ "stem_raw": "술먹고 흉통 -> 변이 협심증",
+ "stem_clean": "술먹고 흉통 -> 변이 협심증",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-131"
+}

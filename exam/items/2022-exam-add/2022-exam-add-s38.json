@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 38",
+ "stem": "농구한다고 땀 흘린 청년 피부 병변 -> 어루러기",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "백선은 피부사상균 감염으로 Trichophyton, Microsporum, Epidermophyton이 원인이 되며 KOH 검사와 진균 배양으로 진단한다. M.canis 감염은 Wood lamp에서 황녹색 형광을 보이고, 머리백선은 황녹색, 어루러기는 황금색, 홍색음선은 붉은 산호빛 형광으로 요약된다. 땀을 많이 흘린 뒤 발생한 피부 병변에서는 진균성 피부질환을 감별하는 것이 중요하다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s38",
+ "stem_raw": "농구한다고 땀 흘린 청년 피부 병변 -> 어루러기",
+ "stem_clean": "농구한다고 땀 흘린 청년 피부 병변 -> 어루러기",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-38"
+}

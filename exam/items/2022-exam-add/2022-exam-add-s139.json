@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 139",
+ "stem": "결핵 증상있고 결핵 도말검사 4(+) 다음 검사 -> 결핵균 핵산증폭검사 PCR",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "폐결핵이 의심되면 흉부 X선을 먼저 시행하고 객담 항산균 도말 및 배양검사를 확인한다. 배양검사는 시간이 오래 걸리므로 결핵균 핵산증폭검사로 빠르게 확인할 수 있다. 임신 중 결핵 치료는 기존 치료를 유지하면서 피리독신을 병행하고 간기능을 모니터링해야 한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s139",
+ "stem_raw": "결핵 증상있고 결핵 도말검사 4(+) 다음 검사 -> 결핵균 핵산증폭검사 PCR",
+ "stem_clean": "결핵 증상있고 결핵 도말검사 4(+) 다음 검사 -> 결핵균 핵산증폭검사 PCR",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-139"
+}

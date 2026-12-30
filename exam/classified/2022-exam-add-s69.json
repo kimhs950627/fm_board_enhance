@@ -1,0 +1,17 @@
+{
+ "id": "2022-exam-add-s69",
+ "division": "정신과",
+ "topic": "물질 관련 및 중독성 장애",
+ "subtopic": null,
+ "confidence": 0.82,
+ "reason": "금주 유지 약물 선택과 간수치 고려는 알코올 중독 약물치료에 해당",
+ "also": [
+  {
+   "division": "가정의학",
+   "topic": "건강 증진의 주요 영역 / 음주",
+   "subtopic": null,
+   "confidence": 0.6,
+   "reason": ""
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 26",
+ "stem": "달덩이 얼굴 -> 야간 덱사메타손",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "쿠싱증후군은 중심성 비만, 달덩이 얼굴, 성욕감퇴, 피부 얇아짐, 자색선조, 멍 잘 듦 등이 나타나며 고혈압·당뇨·다모증이 동반될 수 있다. 선별검사로 24시간 소변 유리 코르티솔을 보며, 야간 1mg 덱사메타손 억제 검사에서 억제되지 않는 소견을 확인한다. Midnight plasma 또는 salivary cortisol 검사도 시행할 수 있고, 확진은 저용량 덱사메타손 억제 검사이다. 복원 단서만으로 특정 검사를 확정할 수 없다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s26",
+ "stem_raw": "달덩이 얼굴 -> 야간 덱사메타손",
+ "stem_clean": "달덩이 얼굴 -> 야간 덱사메타손",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-26"
+}

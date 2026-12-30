@@ -1,0 +1,26 @@
+{
+ "src_page": null,
+ "qnum": "복원 104",
+ "stem": "단독이 정답인 사진문제",
+ "options": [],
+ "answer": null,
+ "answer_source": null,
+ "explanation": "급성 세균성 피부감염은 주로 A군 베타용혈성 연쇄구균에 의해 발생하며, 경계가 뚜렷한 홍반성·부종성 판과 압통, 발열 및 오한을 특징으로 한다. 병변은 얼굴이나 하지에 호발하고 빠르게 확대될 수 있으며, 임상 소견으로 진단한다. 치료는 페니실린계 항생제가 기본이고, 중증이거나 합병증이 있으면 입원 치료를 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
+ "explanation_source": "concept",
+ "images_hint": [],
+ "flags": [
+  "concept_only",
+  "summary_only"
+ ],
+ "year": 2022,
+ "kind": "전문의시험",
+ "part": "문제복원",
+ "slug": "2022-exam-add",
+ "id": "2022-exam-add-s104",
+ "stem_raw": "단독이 정답인 사진문제",
+ "stem_clean": "단독이 정답인 사진문제",
+ "options_raw": [],
+ "options_clean": [],
+ "rewrite": "raw",
+ "orig_id": "2022-exam-104"
+}
