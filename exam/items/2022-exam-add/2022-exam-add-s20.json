@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "제공된 참고교재에는 영아가 자지러지게 울고 혈변이 보이는 장중첩증이나 장폐색증, 공기정복술에 대한 내용이 없습니다. 교재의 소아과 범위는 소아 영양, 신생아 질환, 결핵 접촉자 관리, 성홍열 등입니다. 따라서 해당 증상 조합의 진단과 처치는 교재만으로 요약할 수 없습니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "영유아가 갑자기 자지러지게 울다가 잠잠해지는 발작성 보챔과 점액성 혈변을 반복하면 장중첩증을 의심한다. 복부 초음파가 우선 진단검사이며 혈변이 아직 없어도 배제하지 않는다. 천공이나 복막염이 없고 활력징후가 안정적이면 영상 유도하 공기 또는 액체 관장 정복을 우선 고려하고, 정복 실패나 천공 의심 시 소아외과 평가와 수술을 고려한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only",

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "제공된 참고교재에는 전완과 약지 저림, Tinel 음성 소견을 흉곽출구증후군과 연결하는 내용이 없습니다. 교재는 안면신경마비, 중증근무력증, 길랭-바레 증후군, Lambert-Eaton 증후군, 근긴장성 근이영양증 등의 원인·증상·진단·치료를 다룹니다. 따라서 해당 말초신경 증상 조합의 감별은 교재만으로 특정할 수 없습니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "내측 전완과 약지·소지 저림이 팔을 들거나 머리 위 작업 시 재현되면 신경성 흉곽출구증후군을 의심할 수 있다. 그러나 Spurling 및 Tinel 음성만으로 경추 신경근병증이나 척골신경 포착을 배제하거나 흉곽출구증후군을 확진할 수 없으므로 감각 분포와 근력, 팔을 든 자세에서의 재현성을 확인하고 필요 시 신경전도·근전도 검사로 감별한다. 뚜렷한 근력저하나 근위축이 없으면 자세 교정과 유발 동작 조절, 물리치료 등 보존적 치료가 우선이며 진행성 근력저하나 손 기능 저하가 있으면 전문 평가를 통해 수술적 감압을 고려한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only",

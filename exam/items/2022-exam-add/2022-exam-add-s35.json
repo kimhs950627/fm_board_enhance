@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "제공된 참고교재에는 대장 용종의 추적 주기에 관한 내용이 없고, 대장 흑색증의 원인과 고래회충·이소성 췌장·식도 칸디다증의 진단 및 치료가 정리되어 있다. 이소성 췌장은 초음파 내시경으로 확인하고 증상이 없으면 경과관찰하며, 고래회충은 내시경 소견으로 확인해 내시경적 제거를 시행한다. 식도 칸디다증은 식도 white patch 소견과 Fluconazole 치료를 연결해 기억한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "대장 용종 절제 후 추적 주기는 용종 개수만으로 정할 수 없고 조직형, 크기, 완전 절제 여부, 장정결 상태를 함께 확인해야 한다. 국내 2022년 개정 지침에서는 양질의 대장내시경에서 10 mm 미만 선종 3개를 완전 절제하고 다른 고위험 소견이 없으면 3~5년 뒤 추적을 권고한다. 10 mm 이상 선종이나 융모 성분, 고도이형성이 있으면 3년 추적을 권고하므로 개별 위험도에 따라 주기를 결정한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only",

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "제공된 참고교재에는 음성 예측도와 검사 후 질병 확률을 계산하는 내용이 없습니다. 교재는 NNT와 NNH 계산, PICO 구조, 환자-대조군·코호트 연구, 이중맹검, ANOVA·Paired-T·카이제곱 검정 등 근거중심의학 연구방법을 다룹니다. 따라서 제시된 예측도 수치만으로 사후확률을 설명하기에는 참고 내용이 부족합니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "음성예측도는 검사 결과가 음성인 사람 중 실제로 질환이 없는 비율이다. 따라서 음성예측도가 96%이면 음성 판정을 받은 100명 중 실제 질환이 있는 사람은 4명, 즉 4%이다. 이는 실제 질환자 중 검사가 음성일 확률인 위음성률(1-민감도)과 분모가 다르며, 검사 대상 집단의 유병률과 검사 전 확률에 따라 달라질 수 있다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only",

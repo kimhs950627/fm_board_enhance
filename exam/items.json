@@ -31641,10 +31641,10 @@
   "kind": "전문의시험",
   "part": "문제복원",
   "qnum": "복원 96",
-  "src_page": null,
+  "src_page": 63,
   "has_answer": false,
   "has_explanation": true,
-  "images": 0,
+  "images": 2,
   "flags": [
    "concept_only",
    "summary_only"
@@ -32278,7 +32278,7 @@
   "kind": "전문의시험",
   "part": "문제복원",
   "qnum": null,
-  "src_page": null,
+  "src_page": 35,
   "has_answer": false,
   "has_explanation": true,
   "images": 0,

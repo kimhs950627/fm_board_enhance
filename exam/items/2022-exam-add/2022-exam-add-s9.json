@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "이소성 췌장은 정상 췌장과 연결되지 않은 췌장 조직으로 위 전정부에 중심 함몰이 있는 상피하병변이 전형적이다. 무증상이고 진단이 명확하면 절제하지 않으며, 이때 경과관찰은 정기 추적 내시경을 반드시 시행한다는 의미가 아니다. 진단이 불확실하면 국내 상피하병변 지침에 따라 내시경초음파로 평가하고 필요 시 조직을 채취하며, 출혈·궤양 또는 병변에 기인한 증상이 있으면 절제를 고려한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only",

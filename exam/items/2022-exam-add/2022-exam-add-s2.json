@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "제공된 참고교재에는 항갑상선제 복용 중 인후통·발열·편도 부음과 무과립구증에 대한 내용이 없습니다. 따라서 해당 상황의 구체적 판단은 교재만으로 요약할 수 없습니다. 교재에는 갑상선 기능항진증의 가장 흔한 원인으로 그레이브스병을 우선 고려하고, TSH 저하와 Free T4/T3 상승, TSH 수용체 항체 양성, RAIU 증가로 진단하는 내용만 있습니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "항갑상선제 복용 중 발열과 인후통이 생기면 편도 부음이 있어도 단순 편도염으로 판단하기 전에 무과립구증을 의심하여 즉시 약을 중단하고 백혈구 감별계산을 포함한 CBC로 절대호중구수를 확인한다. 절대호중구수가 500/µL 미만이면 무과립구증이며, 발열을 동반하면 즉시 입원하여 경험적 광범위 항생제를 시작한다. 확진 후에는 호중구 회복을 추적하고 다른 항갑상선제로 임의 교체하지 않으며, 국내 지침상 중대한 부작용 후에는 방사성요오드 치료 등 근치 치료를 고려한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only",

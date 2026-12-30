@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "제공된 참고교재에는 중성지방이 높은 경우의 치료나 피브레이트 계열 약물에 대한 내용이 없습니다. 교재는 스타틴 복용 후 근육 증상이 생기면 CK와 TSH를 확인하고, 횡문근융해가 아니면 원인을 평가한 뒤 재시도하는 원칙과 ALT 상승 시 중단 기준을 다룹니다. 따라서 지질 검사 수치만으로 약물 선택을 요약하기에는 참고 내용이 부족합니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "중성지방 600 mg/dL 초과는 급성 췌장염 위험을 높이는 고중성지방혈증으로, 국내 지침은 췌장염 예방을 위한 약물치료 고려 기준을 500 mg/dL 이상으로 제시한다. 비공복 검사라면 공복 중성지방을 재확인하고 음주, 혈당 조절 불량, 갑상선기능저하증, 약물 등 이차 원인을 평가한다. 저지방식과 금주를 시행하며 이차 원인 교정 후에도 500 mg/dL 이상이면 피브레이트계나 처방용 오메가-3 지방산 등 약물치료를 고려한다. 지속적인 심한 복통이나 구토가 있으면 급성 췌장염을 신속히 평가해야 한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only",

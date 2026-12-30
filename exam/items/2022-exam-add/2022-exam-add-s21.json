@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "제공된 참고교재에는 소아가 감기 후 보행 이상이나 고관절 통증을 보이는 일과성 활액막염에 대한 내용이 없습니다. 교재에는 소아 영양, 신생아 황달·빈호흡·배꼽질환, 결핵 접촉자 관리, 성홍열 등만 제시되어 있습니다. 따라서 해당 골격계 증상의 감별과 처치는 교재만으로 특정할 수 없습니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "감기 뒤 전신 상태가 양호한 소아에서 갑자기 절뚝거림이나 고관절·서혜부 통증이 생기면 일과성 고관절 활막염을 의심할 수 있다. 초음파에서 관절 삼출이 보여도 화농성 관절염과 구분되지 않으므로, 발열이나 체중부하 불능, 염증수치 상승이 있으면 화농성 관절염을 우선 감별하고 신속히 관절액 평가를 고려한다. 감염 가능성이 낮으면 휴식과 진통소염제 등 보존적 치료로 경과를 관찰한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only",

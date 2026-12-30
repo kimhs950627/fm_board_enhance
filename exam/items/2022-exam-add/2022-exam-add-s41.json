@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "위 수술 후 빈혈은 수술 범위와 시점, 출혈 가능성 및 영양소 흡수 장애를 함께 고려해 평가한다. 국내 위암 진료지침의 추적 항목에는 혈색소, 혈청 철, 페리틴, 비타민 B12, 엽산이 포함되므로 엽산과 코발라민만으로 한정하지 않고 철결핍도 확인한다. 위전절제 후에는 내인자 소실로 B12 흡수가 저하될 수 있어 정기적으로 확인하고 보충하며, 근육주사 외 고용량 경구 투여도 대안이 될 수 있다. B12 결핍을 배제하지 않은 채 엽산만 투여하면 신경 손상을 가릴 수 있어 주의한다.\n\n※ Perplexity(OpenEvidence 대체)·Vera Health와 한국 지침을 바탕으로 deepseek-v4.1-flash가 개념만 정리했습니다.",
+ "explanation_source": "ai+pplx+vera",
  "images_hint": [],
  "flags": [
   "concept_only",

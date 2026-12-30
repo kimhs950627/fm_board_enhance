@@ -1,5 +1,5 @@
 {
- "src_page": null,
+ "src_page": 63,
  "qnum": "복원 96",
  "stem": "요양병원 사면발이 -> 퍼메트린",
  "options": [],
@@ -22,5 +22,9 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-96"
+ "orig_id": "2022-exam-96",
+ "images": [
+  "exam/images/2022-exam-add/p0063-m1.webp",
+  "exam/images/2022-exam-add/p0063-m2.webp"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "src_page": null,
+ "src_page": 35,
  "qnum": null,
  "stem": "보고 진단명?",
  "options": [],
@@ -21,5 +21,6 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-hc3b3f3f4"
+ "orig_id": "2022-exam-hc3b3f3f4",
+ "images": []
 }
