@@ -1,5 +1,5 @@
 {
- "src_page": 189,
+ "src_page": 79,
  "qnum": "2교시 78",
  "stem": "술을 먹으면 심해짐. 매운거 먹으면 얼굴이 따끔. 치료약은? 주사.",
  "options": [
@@ -37,5 +37,8 @@
   "prednisolone"
  ],
  "rewrite": "raw",
- "answer_restored": "1"
+ "answer_restored": "1",
+ "images": [
+  "exam/images/2024-exam-2/p0079-m1.webp"
+ ]
 }

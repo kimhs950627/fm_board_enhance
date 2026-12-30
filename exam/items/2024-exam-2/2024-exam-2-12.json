@@ -1,5 +1,5 @@
 {
- "src_page": 123,
+ "src_page": 13,
  "qnum": "2교시 12",
  "stem": "32세 남자가 목뒤 피부 병변을 주소로 내원하였다. 접히는 부위가 처음에는 화끈거리고 가렵다가 시간이 지나면서 짓무르고 진물이 흘렀다. 사진이 다음과 같다면 치료는",
  "options": [
@@ -43,5 +43,8 @@
  ],
  "rewrite": "raw",
  "answer_restored": "4",
- "image_note": "원문 그림 메모: 목뒤 피부 병변 사진"
+ "image_note": "원문 그림 메모: 목뒤 피부 병변 사진",
+ "images": [
+  "exam/images/2024-exam-2/p0013-m1.webp"
+ ]
 }

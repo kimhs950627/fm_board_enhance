@@ -1,5 +1,5 @@
 {
- "src_page": 190,
+ "src_page": 80,
  "qnum": "2교시 79",
  "stem": "65세 여성 1년전부터 양 손 및 손목 통증으로 내원. 일어난 후 2시간 동안 통증 지속되었으며 RF 음 ACCP 약간양성, 점수가 4점인가 6개월되고 작은관절있고 CRP high / HBs Ag+ IgM HBC+ / ALT 10 AST 15",
  "options": [
@@ -39,5 +39,8 @@
   "Hydroxychloroquine"
  ],
  "rewrite": "raw",
- "answer_restored": "5"
+ "answer_restored": "5",
+ "images": [
+  "exam/images/2024-exam-2/p0080-m1.webp"
+ ]
 }

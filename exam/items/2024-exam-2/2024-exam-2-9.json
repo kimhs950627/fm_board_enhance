@@ -1,5 +1,5 @@
 {
- "src_page": 120,
+ "src_page": 10,
  "qnum": "2교시 9",
  "stem": "인도네시아에서 이주해온 7세 남아가 2주 전부터 머리카락이 빠지고 두피에 인설이 발생하여 내원하였다. 머리사진은 다음과 같다면 치료는?",
  "options": [
@@ -40,5 +40,8 @@
  ],
  "rewrite": "raw",
  "answer_restored": "3",
- "image_note": "원문 그림 메모: 두피/머리 사진"
+ "image_note": "원문 그림 메모: 두피/머리 사진",
+ "images": [
+  "exam/images/2024-exam-2/p0010-m1.webp"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "src_page": 165,
+ "src_page": 55,
  "qnum": "2교시 54",
  "stem": "심근경색 치료 후 흉통 있고 앞으로 숙이면 호전됨. Xray 상 심비대나 물병모양 심장은 보이지 않았음. 심전도는 다음과 같다면 치료는?",
  "options": [
@@ -37,5 +37,8 @@
  ],
  "rewrite": "raw",
  "answer_restored": "1",
- "image_note": "원문 그림 메모: 심전도"
+ "image_note": "원문 그림 메모: 심전도",
+ "images": [
+  "exam/images/2024-exam-2/p0055-m1.webp"
+ ]
 }

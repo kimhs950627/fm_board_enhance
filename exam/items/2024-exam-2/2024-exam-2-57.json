@@ -1,5 +1,5 @@
 {
- "src_page": 168,
+ "src_page": 58,
  "qnum": "2교시 57",
  "stem": "우상복부 통증으로 내원. 몇년전 같은 증상으로 담낭절제술 받음. lab 모두 정상 UA_proteinuria (+), RBC_5–10 WBC 5?10",
  "options": [
@@ -39,5 +39,8 @@
   "급성 신우신염"
  ],
  "rewrite": "raw",
- "answer_restored": "1"
+ "answer_restored": "1",
+ "images": [
+  "exam/images/2024-exam-2/p0058-m1.webp"
+ ]
 }

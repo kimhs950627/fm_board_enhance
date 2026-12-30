@@ -1,5 +1,5 @@
 {
- "src_page": 175,
+ "src_page": 65,
  "qnum": "2교시 64",
  "stem": "60세 남성 이전에 서맥이 있다는 말을 들은 적 있음, HR 30회 측정되어 시행한 심전도가 다음과 같다.",
  "options": [
@@ -39,5 +39,8 @@
  ],
  "rewrite": "raw",
  "answer_restored": "3",
- "image_note": "원문 그림 메모: 심전도"
+ "image_note": "원문 그림 메모: 심전도",
+ "images": [
+  "exam/images/2024-exam-2/p0065-m1.webp"
+ ]
 }

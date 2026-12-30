@@ -28314,10 +28314,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 1",
-  "src_page": 112,
+  "src_page": 2,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "제작문제"
   ]
@@ -28392,10 +28392,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 6",
-  "src_page": 117,
+  "src_page": 7,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": []
  },
  {
@@ -28420,10 +28420,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 8",
-  "src_page": 119,
+  "src_page": 9,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "제작문제"
   ]
@@ -28435,10 +28435,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 9",
-  "src_page": 120,
+  "src_page": 10,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": []
  },
  {
@@ -28464,10 +28464,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 11",
-  "src_page": 122,
+  "src_page": 12,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": []
  },
  {
@@ -28477,10 +28477,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 12",
-  "src_page": 123,
+  "src_page": 13,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "가배정",
    "제작문제"
@@ -28556,10 +28556,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 17",
-  "src_page": 128,
+  "src_page": 18,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": []
  },
  {
@@ -28805,10 +28805,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 35",
-  "src_page": 146,
+  "src_page": 36,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": []
  },
  {
@@ -29004,10 +29004,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 49",
-  "src_page": 160,
+  "src_page": 50,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": []
  },
  {
@@ -29059,10 +29059,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 53",
-  "src_page": 164,
+  "src_page": 54,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "concept_only"
   ]
@@ -29074,10 +29074,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 54",
-  "src_page": 165,
+  "src_page": 55,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": []
  },
  {
@@ -29117,10 +29117,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 57",
-  "src_page": 168,
+  "src_page": 58,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "가배정"
   ]
@@ -29132,10 +29132,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 58",
-  "src_page": 169,
+  "src_page": 59,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": []
  },
  {
@@ -29160,10 +29160,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 60",
-  "src_page": 171,
+  "src_page": 61,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": []
  },
  {
@@ -29173,10 +29173,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 61",
-  "src_page": 172,
+  "src_page": 62,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "가배정",
    "제작문제"
@@ -29204,10 +29204,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 63",
-  "src_page": 174,
+  "src_page": 64,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 2,
   "flags": [
    "가배정"
   ]
@@ -29219,10 +29219,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 64",
-  "src_page": 175,
+  "src_page": 65,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "가배정"
   ]
@@ -29321,10 +29321,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 71",
-  "src_page": 182,
+  "src_page": 72,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "answer_supplemented",
    "가배정"
@@ -29350,10 +29350,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 73",
-  "src_page": 184,
+  "src_page": 74,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": []
  },
  {
@@ -29363,10 +29363,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 74",
-  "src_page": 185,
+  "src_page": 75,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "가배정"
   ]
@@ -29393,10 +29393,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 76",
-  "src_page": 187,
+  "src_page": 77,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": []
  },
  {
@@ -29419,10 +29419,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 78",
-  "src_page": 189,
+  "src_page": 79,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": []
  },
  {
@@ -29432,10 +29432,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 79",
-  "src_page": 190,
+  "src_page": 80,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "가배정"
   ]
@@ -29479,10 +29479,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 82",
-  "src_page": 193,
+  "src_page": 83,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "가배정"
   ]
@@ -29494,10 +29494,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 83",
-  "src_page": 194,
+  "src_page": 84,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "가배정"
   ]
@@ -29705,10 +29705,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 97",
-  "src_page": 208,
+  "src_page": 98,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": []
  },
  {
@@ -29794,10 +29794,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 103",
-  "src_page": 214,
+  "src_page": 104,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": []
  },
  {
@@ -29854,10 +29854,10 @@
   "kind": "전문의시험",
   "part": "2교시",
   "qnum": "2교시 107",
-  "src_page": 218,
+  "src_page": 108,
   "has_answer": true,
   "has_explanation": true,
-  "images": 0,
+  "images": 1,
   "flags": [
    "가배정",
    "제작문제"

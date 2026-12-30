@@ -1,5 +1,5 @@
 {
- "src_page": 128,
+ "src_page": 18,
  "qnum": "2교시 17",
  "stem": "48세 남자가 6개월 전부터 피곤하다며 내원하였다. 특이 병력은 없으며 결막이 창백하였고, 혈압 120/80mmHg, 맥박수 분당 90회, 호흡수 분당 20회, 체온 36.8도이다. 진단은?",
  "options": [
@@ -40,5 +40,8 @@
  ],
  "rewrite": "raw",
  "answer_restored": "5",
- "image_note": "원문 그림 메모: 혈액도말검사 결과 사진: Hypersegmented neutrophil"
+ "image_note": "원문 그림 메모: 혈액도말검사 결과 사진: Hypersegmented neutrophil",
+ "images": [
+  "exam/images/2024-exam-2/p0018-m1.webp"
+ ]
 }

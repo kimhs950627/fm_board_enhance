@@ -1,5 +1,5 @@
 {
- "src_page": 214,
+ "src_page": 104,
  "qnum": "2교시 103",
  "stem": "23세 여자가 질분비물로 내원하였다. 분비물에서는 생선비린내가 난다고 한다. 질경검사를 한 결과 병변은 사진과 같다. 적절한 조치는?",
  "options": [
@@ -40,5 +40,8 @@
  ],
  "rewrite": "raw",
  "answer_restored": "1",
- "image_note": "원문 그림 메모: 질경검사 병변 사진"
+ "image_note": "원문 그림 메모: 질경검사 병변 사진",
+ "images": [
+  "exam/images/2024-exam-2/p0104-m1.webp"
+ ]
 }

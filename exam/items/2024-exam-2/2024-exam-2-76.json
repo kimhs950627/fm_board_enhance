@@ -1,5 +1,5 @@
 {
- "src_page": 187,
+ "src_page": 77,
  "qnum": "2교시 76",
  "stem": "45세 여자 5개월전부터 온몸이 아프다 밤엔 아파서 잘 못자고 낮에는 피곤한 증상 CBC: Normal, ESR 7.5 CRP 1.0 후면 전면 (압점은 위사진에서 4-5개정도 빠진듯, 목 골반에만 있음) 알맞은 치료는?",
  "options": [
@@ -40,5 +40,8 @@
  ],
  "rewrite": "raw",
  "answer_restored": "1",
- "image_note": "원문 그림 메모: 후면/전면 사진, 압통점 표시"
+ "image_note": "원문 그림 메모: 후면/전면 사진, 압통점 표시",
+ "images": [
+  "exam/images/2024-exam-2/p0077-m1.webp"
+ ]
 }

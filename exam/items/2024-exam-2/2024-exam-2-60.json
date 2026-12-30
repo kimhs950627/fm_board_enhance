@@ -1,5 +1,5 @@
 {
- "src_page": 171,
+ "src_page": 61,
  "qnum": "2교시 60",
  "stem": "등쪽에 흉통으로 내원한 72세 남성 CT는 다음과 같다 진단은?",
  "options": [
@@ -40,5 +40,8 @@
  ],
  "rewrite": "raw",
  "answer_restored": "2",
- "image_note": "원문 그림 메모: CT 사진 (a)(b)(c) 언급"
+ "image_note": "원문 그림 메모: CT 사진 (a)(b)(c) 언급",
+ "images": [
+  "exam/images/2024-exam-2/p0061-m1.webp"
+ ]
 }

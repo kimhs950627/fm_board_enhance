@@ -1,5 +1,5 @@
 {
- "src_page": 218,
+ "src_page": 108,
  "qnum": "2교시 107",
  "stem": "70세 남자가 2시간 전 시작된 우측 옆구리 통증과 미열로 내원하였다. 심방세동으로 와파린을 복용 중이며, 혈액검사에서 WBC 14,500/mm3, CRP 8.2 mg/dL로 염증 소견이 있으나 소변검사에서는 특별한 이상이 없었다. 가장 가능성이 높은 진단은?",
  "options": [
@@ -43,5 +43,8 @@
  ],
  "rewrite": "raw",
  "answer_restored": "2",
- "image_note": "원문 그림 메모: 신경색 CT (Wedge-shaped renal infarct)"
+ "image_note": "원문 그림 메모: 신경색 CT (Wedge-shaped renal infarct)",
+ "images": [
+  "exam/images/2024-exam-2/p0108-m1.webp"
+ ]
 }

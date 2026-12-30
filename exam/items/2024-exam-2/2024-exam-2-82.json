@@ -1,5 +1,5 @@
 {
- "src_page": 193,
+ "src_page": 83,
  "qnum": "2교시 82",
  "stem": "섬진강에서 민물회를 먹은 48세 남자가 복통 오심 구토를 주소로 내원하였다. 간초음파사진은 다음과 같다. 치료제는?",
  "options": [
@@ -42,5 +42,8 @@
  ],
  "rewrite": "raw",
  "answer_restored": "1",
- "image_note": "원문 그림 메모: 간초음파 사진(A,B)"
+ "image_note": "원문 그림 메모: 간초음파 사진(A,B)",
+ "images": [
+  "exam/images/2024-exam-2/p0083-m1.webp"
+ ]
 }
