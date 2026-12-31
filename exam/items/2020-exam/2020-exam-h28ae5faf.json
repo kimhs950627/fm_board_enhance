@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "장기간 리튬을 복용한 양극성장애 환자에서 우울 증상이 나타나면 리튬 관련 갑상선기능저하나 갑상선종 가능성을 감별해야 한다. 리튬은 갑상선기능저하와 갑상선종을 유발할 수 있어 갑상선기능검사(TFT)를 확인하는 것이 핵심이다. 우울 증상이 기분장애 자체인지 리튬 부작용인지 구분하는 것이 치료 방향을 결정한다. Valproic acid는 간손상에 주의한다는 점도 함께 기억한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "장기간 리튬을 복용한 양극성장애 환자에서 우울 증상이 나타나면 리튬 관련 갑상선기능저하나 갑상선종 가능성을 감별해야 한다. 리튬은 갑상선기능저하와 갑상선종을 유발할 수 있어 갑상선기능검사(TFT)를 확인하는 것이 핵심이다. 우울 증상이 기분장애 자체인지 리튬 부작용인지 구분하는 것이 치료 방향을 결정한다. Valproic acid는 간손상에 주의한다는 점도 함께 기억한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없으므로 판정할 수 없다. 정답은 **갑상선기능검사, 특히 TSH와 free T4 측정**이다. 장기 리튬 복용 중 우울 증상이 새로 발생하면 리튬 유발 갑상선기능저하증을 우선 배제한다.  \n[보강] 리튬은 갑상선호르몬 합성·분비를 억제하여 갑상선종과 갑상선기능저하증을 유발하고, 이는 우울 증상을 악화시킬 수 있다. 동시에 장기 복용자는 혈청 lithium 농도, creatinine/eGFR, calcium도 확인하는 것이 타당하다. 갑상선기능저하가 확인되어도 양극성장애가 안정적으로 조절된다면 리튬 중단보다 levothyroxine 보충을 우선 고려한다.[39][40]  \n[참고지침] 2018 CANMAT/ISBD Bipolar Disorder Guideline; 2009 ISBD Safety Monitoring Consensus Guideline.[40][39]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "12년간 리튬을 복용한 양극성 장애 환자의 우울 증상에서 필요한 검사는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:39.763Z",
+   "chars": 453
+  }
+ ]
 }

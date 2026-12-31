@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문",
- "explanation": "[내분비내과]\nTSH 낮음, free T4 높음 -> Thyrotoxicosis (갑상샘 중독증)\n- 증상: 체중감소, 더위 못참음, 빈맥, 심방세동, 희발월경/무월경\n-> thyroid scan : RAIU 증가 (Graves' disease), 감소 (subacute granulomatous thyroiditis (통증o), subacute lymphocytic thyroiditis (통증x))\n- Graves' disease : 미만성 갑상샘 비후, 갑상샘 안구병증 -> anti TPO antibody, anti TSH receptor antibody",
- "explanation_source": "원문",
+ "explanation": "[내분비내과]\nTSH 낮음, free T4 높음 -> Thyrotoxicosis (갑상샘 중독증)\n- 증상: 체중감소, 더위 못참음, 빈맥, 심방세동, 희발월경/무월경\n-> thyroid scan : RAIU 증가 (Graves' disease), 감소 (subacute granulomatous thyroiditis (통증o), subacute lymphocytic thyroiditis (통증x))\n- Graves' disease : 미만성 갑상샘 비후, 갑상샘 안구병증 -> anti TPO antibody, anti TSH receptor antibody\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 2) Thyroid scan**이다. 억제된 TSH와 상승한 free T4로 명백한 갑상샘중독증이 확인되며, 이 문항의 “확진”은 원인 감별을 의미한다. 갑상샘 스캔 및 방사성요오드 섭취율은 그레이브스병·독성결절에서는 높고, 무통성 또는 아급성 갑상샘염에서는 거의 소실된다.[5]  \n[보강] 실제 진료에서는 임신 가능성을 먼저 확인하며, 임신·대부분의 수유 기간에는 방사성 검사를 피한다. 임상적으로 그레이브스병이 의심되면 TSH 수용체항체(TRAb)가 비침습적 우선검사일 수 있으나 보기에는 없다. 경부 초음파는 결절·혈류 평가에는 유용하지만 갑상샘중독증의 기능적 원인을 확진하지 못한다. 상승한 free T4가 이미 제시된 상황에서 free T3는 중증도나 T3 우세형 평가에 보조적이다.[4]  \n[참고지침] American Thyroid Association 갑상샘중독증 진료지침 2016; European Association of Nuclear Medicine 지침 2023.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "Liver function test",
   "Sella CT scan"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:05:29.948Z",
+   "chars": 524
+  }
+ ]
 }

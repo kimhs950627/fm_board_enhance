@@ -5,8 +5,8 @@
  "options": [],
  "answer": "콕사키",
  "answer_source": "원문",
- "explanation": "급성 바이러스성 심낭염은 Coxsackievirus B와 enterovirus 등이 흔한 원인이며, 흉통은 흡기와 기침에 악화되고 앉거나 앞으로 기울면 완화되는 양상을 보인다. 심전도에서는 초기 ST 상승과 PR 하강이 관찰될 수 있고, 심낭삼출이 많으면 심장압전을 감별해야 한다. 치료는 원인 평가와 함께 NSAIDs를 사용하고 colchicine을 병용할 수 있다. 심근경색 후 흉통이 재발하면 Dressler 증후군도 고려하며, 이때 심근효소는 정상일 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "급성 바이러스성 심낭염은 Coxsackievirus B와 enterovirus 등이 흔한 원인이며, 흉통은 흡기와 기침에 악화되고 앉거나 앞으로 기울면 완화되는 양상을 보인다. 심전도에서는 초기 ST 상승과 PR 하강이 관찰될 수 있고, 심낭삼출이 많으면 심장압전을 감별해야 한다. 치료는 원인 평가와 함께 NSAIDs를 사용하고 colchicine을 병용할 수 있다. 심근경색 후 흉통이 재발하면 Dressler 증후군도 고려하며, 이때 심근효소는 정상일 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 ‘콕사키’는 원인 바이러스라는 의미에서는 대체로 맞지만, 보기 없이 단일 정답으로 확정하기는 어렵다. 새 정답은 **급성 심낭염의 가장 흔한 원인은 특발성 또는 추정 바이러스성**이며, 콕사키바이러스는 가능한 원인 중 하나라는 개념이다.  \n[보강] 심낭염은 전형적 흉통, 심낭 마찰음, 심전도 변화, 심낭삼출 중 2가지 이상으로 진단하며, 특정 바이러스 검사는 일반적으로 필요하지 않다. 심전도는 미만성 오목한 ST 상승과 PR 하강이 가능하지만 필수 소견은 아니다. 트로포닌 상승 시 심근심낭염과 급성관상동맥증후군을 감별하고, 심장압전 의심 시 심초음파가 우선이다. 치료는 아스피린 또는 비스테로이드성 소염제와 콜히친 병용이 기본이다.[3][4]  \n[참고지침] 2024 International Position Statement on Multimodality Cardiac Imaging; 2025 ACC Expert Consensus Statement on Pericarditis.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "pericarditis",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['pericarditis'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['pericarditis'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:13.657Z",
+   "chars": 513
+  }
+ ]
 }

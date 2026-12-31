@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[소아청소년과 / 피부과]\n농가진 (Impetigo) : 주로 여름철에 비위생적인 환경에서 세균감염으로 인해 소아나 영유아의 피부에 잘 발병, S. aureus\n포도알균열상증후군 (4S, Staphylococcal scalded skin syndrome) : 신생아, 소아 - 결막염, 중이염, 코인두염 등 선행\n얼굴, 굴곡부, 체간에 홍반이 발병, 통증 -> 약 34~48시간 후 물집, 피부가 종이처럼 벗겨짐\n치료 : 2도 화상에 준하여 수분, 전해질 투여, Nafcillin, Cloxacillin, Erythromycin 전신 투여\n답. 5) 포도알균화상피부증후군\n\n성홍열 (Scarlet fever) : 목의 통증, 고열, 전신 발진 - 용혈성 연쇄상구균 - 1주일 잠복기, 오한, 고열, 식욕부진, 얼굴 홍조, 입 주위는 발진x, '딸기혀 (white strawberry tongue -> red)' - 임상 병력으로 진단 - Penicillin, Erythromycin\n천포창 (Pemphigus) : 피부, 점막에 수포 형성; 자가면역질환 - 딱지, 물집, 미란 - 심상성 / 증식성 / 낙엽상 / 포고-셀바젠 / 약물 유발성 / 가족성 - 조직 검사, 면역형광 검사, 정크 검사 (Tzanck test, 수포 터뜨려 균음)\n치료 - 전신 스테로이드, 면역억제제 (cyclophosphamide, azathioprine), 혈장 분리법, IVIG\n스티브존슨증후군 / 독성표피괴사용해증 : 대부분 약물 문제 - Nikolski 징후 (큐으면 균힘) - 약제 중단, 스테로이드",
- "explanation_source": "원문",
+ "explanation": "[소아청소년과 / 피부과]\n농가진 (Impetigo) : 주로 여름철에 비위생적인 환경에서 세균감염으로 인해 소아나 영유아의 피부에 잘 발병, S. aureus\n포도알균열상증후군 (4S, Staphylococcal scalded skin syndrome) : 신생아, 소아 - 결막염, 중이염, 코인두염 등 선행\n얼굴, 굴곡부, 체간에 홍반이 발병, 통증 -> 약 34~48시간 후 물집, 피부가 종이처럼 벗겨짐\n치료 : 2도 화상에 준하여 수분, 전해질 투여, Nafcillin, Cloxacillin, Erythromycin 전신 투여\n답. 5) 포도알균화상피부증후군\n\n성홍열 (Scarlet fever) : 목의 통증, 고열, 전신 발진 - 용혈성 연쇄상구균 - 1주일 잠복기, 오한, 고열, 식욕부진, 얼굴 홍조, 입 주위는 발진x, '딸기혀 (white strawberry tongue -> red)' - 임상 병력으로 진단 - Penicillin, Erythromycin\n천포창 (Pemphigus) : 피부, 점막에 수포 형성; 자가면역질환 - 딱지, 물집, 미란 - 심상성 / 증식성 / 낙엽상 / 포고-셀바젠 / 약물 유발성 / 가족성 - 조직 검사, 면역형광 검사, 정크 검사 (Tzanck test, 수포 터뜨려 균음)\n치료 - 전신 스테로이드, 면역억제제 (cyclophosphamide, azathioprine), 혈장 분리법, IVIG\n스티브존슨증후군 / 독성표피괴사용해증 : 대부분 약물 문제 - Nikolski 징후 (큐으면 균힘) - 약제 중단, 스테로이드\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 5번은 틀렸다. 사진과 지문은 말단부에 대칭적으로 발생한 3중 동심성 표적병변으로 **다형홍반(erythema multiforme)**에 합당하다. 보기 중 현재 기준의 정확한 정답은 **없음**이다. 개념상 관련성이 높은 것은 단순포진바이러스(HSV)와 *Mycoplasma pneumoniae*이다. 4번 독성표피괴사용해증(TEN)은 원인질환이 아니라 감별해야 할 별개의 질환이다.[16][7]\n\n[보강] 다형홍반의 전형적 병변은 융기된 3개의 동심성 고리이며 손발 등 말단과 신전부에 대칭적으로 나타난다. 반면 SJS/TEN은 편평하고 비정형적인 표적반, 피부통증, 빠르게 진행하는 수포·표피박리와 점막 침범이 특징이다. 따라서 기존 해설의 포도알균화상피부증후군(SSSS) 진단 및 관련성 설명은 틀렸다. SSSS는 주로 소아에서 발열·압통성 홍반 뒤 굴곡부와 구강주위의 표재성 박리가 발생하며, 전형적 표적병변은 아니다.[16][5]\n\n[참고지침] European Academy of Dermatology and Venereology 관련 다형홍반·SJS/TEN 분류 자료(2024); EAACI 약물과민반응 피부증상 분류 지침(2018); 독일피부과학회 S3 표피괴사 지침(2024).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "피부 병변 사진",
   "홍반과 각질이 있는 피부 병변 사진"
@@ -45,5 +45,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2020-training/p0137-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:34.083Z",
+   "chars": 626
+  }
  ]
 }

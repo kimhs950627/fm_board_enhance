@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "전 범위의 능동·수동 운동범위 저하와 외회전·내회전 제한이 두드러지면 유착성 관절낭염을 고려한다. 진단 방법으로 Apley Scratch Test와 관절가동범위 측정을 시행한다. 어깨 통증에서는 Neer 및 Hawkins 검사로 충돌증후군이나 회전근개 문제를 함께 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "전 범위의 능동·수동 운동범위 저하와 외회전·내회전 제한이 두드러지면 유착성 관절낭염을 고려한다. 진단 방법으로 Apley Scratch Test와 관절가동범위 측정을 시행한다. 어깨 통증에서는 Neer 및 Hawkins 검사로 충돌증후군이나 회전근개 문제를 함께 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없으며, 보기 중 정답은 **없음**이다. 전 방향의 능동·수동 운동범위 감소, 특히 외회전 제한이 뚜렷하면 **유착성 관절낭염(오십견)**이 가장 타당하다. 진단은 관절가동범위 측정과 임상진찰로 하며, 제시된 Neer·Speed·Lift-off·Apprehension 검사는 각각 충돌, 상완이두근, 견갑하근, 불안정성 평가에 해당한다.  \n[보강] 기존 해설의 유착성 관절낭염 판단은 타당하지만, Apley scratch test는 보조적 기능검사일 뿐 대표적인 확진법은 아니다. 능동·수동 운동범위를 모두 측정하고, 단순 방사선촬영으로 관절염·골절 등 다른 원인을 배제한다. 정상적인 근력과 전반적 수동 제한이 핵심이며, 회전근개 질환처럼 능동운동만 제한되는 경우와 구별한다.[4][10][31]  \n[참고지침] 성인 어깨통증 임상진료지침, 2025; 미국 가정의학회 어깨통증 평가 리뷰, 2024.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -38,5 +38,14 @@
   "Apprehension test",
   "costoclavicular compression test"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:03:40.395Z",
+   "chars": 471
+  }
+ ]
 }

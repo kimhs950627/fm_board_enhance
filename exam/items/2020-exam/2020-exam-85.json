@@ -5,8 +5,8 @@
  "options": [],
  "answer": "기계적 장폐쇄",
  "answer_source": "원문",
- "explanation": "step-ladder pattern은 높이가 다른 다수의 공기-액체 level로 기계적 장폐색을 시사할 수 있다. 다만 X-ray 특이도가 제한적이어서 복부 CT로 폐색 위치와 원인, 허혈·천공 여부를 확인한다. 기계적 장폐색은 수액공급, 비위관 감압, 원인 교정이 기본이며 종양 등 원인에 따라 stent나 수술을 고려한다. 마비성 장폐색은 level 높이가 비슷하고 소장·대장 gas가 동반되는 양상으로 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "step-ladder pattern은 높이가 다른 다수의 공기-액체 level로 기계적 장폐색을 시사할 수 있다. 다만 X-ray 특이도가 제한적이어서 복부 CT로 폐색 위치와 원인, 허혈·천공 여부를 확인한다. 기계적 장폐색은 수액공급, 비위관 감압, 원인 교정이 기본이며 종양 등 원인에 따라 stent나 수술을 고려한다. 마비성 장폐색은 level 높이가 비슷하고 소장·대장 gas가 동반되는 양상으로 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **기계적 장폐쇄는 대체로 맞다**. 더 정확한 정답은 **기계적 소장폐쇄(소장폐색)**이다.  \n[보강] 단순복부 X선의 step-ladder pattern은 서로 다른 높이의 다발성 공기-액체층으로 기계적 소장폐쇄를 시사하지만 확진 소견은 아니다. 마비성 장폐색에서도 유사한 소견이 나타날 수 있어 복부 조영증강 CT로 폐쇄 부위·원인·완전성 및 허혈·천공을 평가한다. 복막자극, 지속적 심한 통증, 발열, 빈맥, 대사성 산증 또는 CT상 허혈 소견은 응급 수술 평가가 필요한 위험 신호다. 초기 처치는 금식, 정맥수액·전해질 교정, 필요 시 비위관 감압이다.  \n[참고지침] 한국의 특정 최신 장폐색 진료지침은 확인되지 않음; 국제 응급외과의 기계적 소장폐쇄 진단·처치 원칙(연도 특정 불가).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "45세 남자 복통. X-ray : step ladder pattern.",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['pattern', 'x-ray'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['pattern', 'x-ray'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:09:36.554Z",
+   "chars": 405
+  }
+ ]
 }

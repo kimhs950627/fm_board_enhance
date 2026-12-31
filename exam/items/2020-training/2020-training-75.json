@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "정답(2023/01/25 변경)",
- "explanation": "[순환기내과]\nEKG : Tall T -> Hyperkalemia, Hyperacute MI\n심장막염 pericarditis\n- 호흡기 감염 선행: 콕사키바이러스 A, B, 인플루엔자, 에코, 볼거리 등등\n- sx. : pericarditic pain - \"앉거나 앞으로 기울이면 완화, 누우면 악화되는 통통\"\n심낭마찰음 pericardial friction rub\n- dx. : CXR water bottle / EKG 에서 ST elevation (U shape) / echo (두꺼운 벽) \"물병모양 심비대\"\n- tx. : NSAIDs, colchicine, steroid, pericardiocentesis - aspirin [2020 인터]\n=> EKG 상 Tall T 로 hyperkalemia, hyperacute MI 모두 가능한 상황이나, 환자의 증상이 MI 에 부합하지 않음. EKG 는 ST elevation 으로 평가 할 수도? 콕콕 씨르는 양상으로 심장막염에 부합한 소견이라면 답 4\n답: 3) 경구 aspirin 투여 [2023/01/25 변경]\ncf. ACS 에 준하는 소견이라고 보기는 어렵고 marker 같은 것도 있어야 할 것 같은데... 결국은 문제가 별로임...",
- "explanation_source": "KMC",
+ "explanation": "[순환기내과]\nEKG : Tall T -> Hyperkalemia, Hyperacute MI\n심장막염 pericarditis\n- 호흡기 감염 선행: 콕사키바이러스 A, B, 인플루엔자, 에코, 볼거리 등등\n- sx. : pericarditic pain - \"앉거나 앞으로 기울이면 완화, 누우면 악화되는 통통\"\n심낭마찰음 pericardial friction rub\n- dx. : CXR water bottle / EKG 에서 ST elevation (U shape) / echo (두꺼운 벽) \"물병모양 심비대\"\n- tx. : NSAIDs, colchicine, steroid, pericardiocentesis - aspirin [2020 인터]\n=> EKG 상 Tall T 로 hyperkalemia, hyperacute MI 모두 가능한 상황이나, 환자의 증상이 MI 에 부합하지 않음. EKG 는 ST elevation 으로 평가 할 수도? 콕콕 씨르는 양상으로 심장막염에 부합한 소견이라면 답 4\n답: 3) 경구 aspirin 투여 [2023/01/25 변경]\ncf. ACS 에 준하는 소견이라고 보기는 어렵고 marker 같은 것도 있어야 할 것 같은데... 결국은 문제가 별로임...\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 ③은 근거가 부족하여 **틀린 답으로 판단**한다. 출제 의도상 정답은 **① 안심시킨다**가 가장 타당하다. 다만 사진의 해상도와 주어진 정보만으로 확정할 수는 없다.\n\n[보강] 사진에서는 전흉부 유도의 오목한 ST 상승과 높은 T파가 보여 **조기 재분극** 가능성이 있다. 뚜렷한 광범위 ST 상승이나 PR 하강은 확인하기 어렵다. 찌르는 통증과 ST 모양만으로 심낭염을 진단해 아스피린을 투여한 기존 해설은 비약이다.[5][23] 실제 진료에서는 저위험 평가 후 안심시키며, 허혈이 의심되면 이전·반복 심전도와 고감도 심장 트로포닌 검사가 필요하다.[8][9]\n\n[참고지침] 검색된 직접 관련 한국 지침은 없었다. 미국심장협회·미국심장학회 흉통 평가 지침 2021; 미국심장학회 심낭염 전문가 합의 2025.[9][4]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "12유도 심전도 기록지"
  ],
@@ -42,5 +42,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2020-training/p0091-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:08:02.767Z",
+   "chars": 420
+  }
  ]
 }

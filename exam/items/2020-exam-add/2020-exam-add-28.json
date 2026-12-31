@@ -8,8 +8,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "담낭용종은 벽비후, 무경성, 유의한 성장을 concerning feature로 보고, hyperechoic, 다발성, comet tail artifact는 양성 가능성을 시사한다. 참고교재는 1cm 이상 용종에서 담낭절제술을 권장하는 기준과 6~9mm에서 concerning feature와 연령을 함께 보는 기준을 제시한다. 담석 동반이나 고령, 다발성은 그 자체로 일률적인 악성화 인자는 아니라고 정리한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "담낭용종은 벽비후, 무경성, 유의한 성장을 concerning feature로 보고, hyperechoic, 다발성, comet tail artifact는 양성 가능성을 시사한다. 참고교재는 1cm 이상 용종에서 담낭절제술을 권장하는 기준과 6~9mm에서 concerning feature와 연령을 함께 보는 기준을 제시한다. 담석 동반이나 고령, 다발성은 그 자체로 일률적인 악성화 인자는 아니라고 정리한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 정오 판정은 불가능하다. 제시된 두 보기 중 정답은 **1) 담낭 절제술**이다. 다만 현재 국내 지침상 12 mm라는 크기만으로 반드시 수술해야 하는 것은 아니다.\n\n[보강] 2025년 대한복부영상의학회 지침은 수술 가능한 환자의 10~14 mm 용종에 인접 담낭벽 비후, 무경성 또는 유의한 성장이 있으면 절제술을 권고한다. 이런 소견이 없으면 수술과 초음파 추적 모두 가능하므로, 기존 해설의 **1 cm 이상 일률적 절제 기준은 최신 국내 지침과 다르다**. 추적을 택하면 첫 1년은 6개월마다, 이후 매년 초음파를 시행한다. 원본 영상과 수술 적합성이 없어 실제 환자의 단일 처치는 확정할 수 없다.[3] 유럽 공동지침은 수술에 적합하고 동의하는 환자에서 10 mm 이상이면 절제술을 권고하므로 보기 중 1번이 적절하다.[5]\n\n[참고지침] 대한복부영상의학회 담낭용종 권고안(2025); 유럽 담낭용종 공동지침(2022).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -29,5 +29,14 @@
   "담낭 절제술",
   "간기능 개선제"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:10:19.131Z",
+   "chars": 487
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[순환기내과]\nEKG : 2, 3, aVF ST elevation -> inf. wall MI\n급성 심근경색 (Acute myocardial infarction) : 30분 이상 안정 상태에서 흉통, EKG 상 ST elevation, CK-MB, Troponin I 증가 소견 - 혈전 용해 CAG - 관상동맥 확장 성형술 (stent), 관동맥 우회로술 (CABG)\n- 흉연, 당뇨병, 고콜레스테롤혈증, 비만, 가족력 - 철저하게 관리 해야 함\n- 증상 : 흉통 - 구역/구토, 어지럼증, 호흡곤란, 불안 - 저혈압, 서맥도 올 수 있다\n- inf. wall MI : 2, 3, aVF ST elevation (아래 예시 사진)\n답: 5) 급성 하벽부 심근경색 cf. 전벽부는 V3, V4\n\n급성 심근염 (Acute myocarditis) - 감염, 고혈압, 음주 등 - 쇼크~가벼운 심부전 증상 - lab, ech, CAG, CT, MR 등 - 바이러스성일 경우 금연/금주, 휴식, 부정맥/심부전 유발할 경우 치료 (이뇨제, 심근수축제, ACEI)\n급성 심내막염 (Acute pericarditis) - 감염으로 인한 심내막의 염증성 변화, Streptococcus, Staphylococcus\n발열, 나머지는 비특이적 증상 - 혈액배양검사, 심장초음파 검사 - 규 칙고 항생제 (4-6주), 필요하면 수술\n흉부 대동맥 박리 (Aortic dissection) - 등뒤로 찢어지는 듯한 통증, 고혈압 - CT\n수술\n흉부 대동맥 박리 (Aortic dissection) - 등뒤로 찢어지는 듯한 통증, 고혈압 - CT",
- "explanation_source": "순환기내과",
+ "explanation": "[순환기내과]\nEKG : 2, 3, aVF ST elevation -> inf. wall MI\n급성 심근경색 (Acute myocardial infarction) : 30분 이상 안정 상태에서 흉통, EKG 상 ST elevation, CK-MB, Troponin I 증가 소견 - 혈전 용해 CAG - 관상동맥 확장 성형술 (stent), 관동맥 우회로술 (CABG)\n- 흉연, 당뇨병, 고콜레스테롤혈증, 비만, 가족력 - 철저하게 관리 해야 함\n- 증상 : 흉통 - 구역/구토, 어지럼증, 호흡곤란, 불안 - 저혈압, 서맥도 올 수 있다\n- inf. wall MI : 2, 3, aVF ST elevation (아래 예시 사진)\n답: 5) 급성 하벽부 심근경색 cf. 전벽부는 V3, V4\n\n급성 심근염 (Acute myocarditis) - 감염, 고혈압, 음주 등 - 쇼크~가벼운 심부전 증상 - lab, ech, CAG, CT, MR 등 - 바이러스성일 경우 금연/금주, 휴식, 부정맥/심부전 유발할 경우 치료 (이뇨제, 심근수축제, ACEI)\n급성 심내막염 (Acute pericarditis) - 감염으로 인한 심내막의 염증성 변화, Streptococcus, Staphylococcus\n발열, 나머지는 비특이적 증상 - 혈액배양검사, 심장초음파 검사 - 규 칙고 항생제 (4-6주), 필요하면 수술\n흉부 대동맥 박리 (Aortic dissection) - 등뒤로 찢어지는 듯한 통증, 고혈압 - CT\n수술\n흉부 대동맥 박리 (Aortic dissection) - 등뒤로 찢어지는 듯한 통증, 고혈압 - CT\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) 급성 하벽부 심근경색**이다. 사진에서 II, III, aVF에 ST분절 상승이 보이고, I 및 aVL에는 상호 ST분절 하강이 의심되어 하벽 ST분절상승 심근경색(STEMI)에 합당하다. 저혈압과 경정맥 확장은 우심실 경색 동반을 시사한다.\n\n[보강] 우심실 경색은 대개 근위 우관상동맥 폐색에 의한 하벽경색과 동반되며, 저혈압·경정맥 확장·폐울혈이 뚜렷하지 않은 소견이 특징이다. 우측 유도, 특히 V4R을 추가해 확인하고, 저혈압 환자에서 질산염과 과도한 이뇨제는 전부하를 낮춰 악화시킬 수 있다. 심전도상 지속적 ST상승은 심근효소 결과를 기다리지 않고 즉시 재관류 평가 대상이다.[5] [6] 대동맥박리는 맥박 차이·종격동 확장 등이 단서이며, 심근염은 이 사례의 국소적 하벽 ST상승과 전형적 허혈성 증상을 설명하기 어렵다.\n\n[참고지침] 2025 ACC/AHA/ACEP/NAEMSP/SCAI 급성관상동맥증후군 지침; 2021 ACC/AHA/SCAI 관상동맥 재관류 지침; 2024 JACC 우심실 심근경색 리뷰.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "순환기내과+vera",
  "images_hint": [
   "4개의 리드가 나란히 기록된 심전도. 각 리드에서 QRS 군이 규칙적으로 나타나며, 일부 리드에서 ST 분절 상승이 관찰됨."
  ],
@@ -44,5 +44,14 @@
   "급성 전벽부 심근경색",
   "급성 하벽부 심근경색"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:08:07.027Z",
+   "chars": 545
+  }
+ ]
 }

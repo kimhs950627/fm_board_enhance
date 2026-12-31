@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "[소화기내과, 감염내과]\n설사(Diarrhea) : 수양성(Norovirus, Rotavirus / S. aureus, ETEC, vibrio cholerae), 혈성/점액성(Shigella, Salmonella, EHEC, vibrio parahaemolyticus, C. difficile)\n(1) 수양성 : Rota (소아; 겨울/봄, 미얀마 이후 물 같은 설사), Noro (성인에서 잠단 발병, 증상은 1-3일 only)\n(2) 혈성/점액성 : Shigella, Salmonella (Tenesmus, 직장 점혈), Campylobacter (닭고기)\ncf. 설사의 대증요법 : Bismuth, Smecta, Loperamide - 항생제 ciprofloxacin\n답: 5) Staphylococcus aureus ; 3번보단 5번이 맞는듯\n=> 2) Salmonella spp. 로 변경 (발열에 조점) [2023/02/04 답 변경]",
- "explanation_source": "원문",
+ "explanation": "[소화기내과, 감염내과]\n설사(Diarrhea) : 수양성(Norovirus, Rotavirus / S. aureus, ETEC, vibrio cholerae), 혈성/점액성(Shigella, Salmonella, EHEC, vibrio parahaemolyticus, C. difficile)\n(1) 수양성 : Rota (소아; 겨울/봄, 미얀마 이후 물 같은 설사), Noro (성인에서 잠단 발병, 증상은 1-3일 only)\n(2) 혈성/점액성 : Shigella, Salmonella (Tenesmus, 직장 점혈), Campylobacter (닭고기)\ncf. 설사의 대증요법 : Bismuth, Smecta, Loperamide - 항생제 ciprofloxacin\n답: 5) Staphylococcus aureus ; 3번보단 5번이 맞는듯\n=> 2) Salmonella spp. 로 변경 (발열에 조점) [2023/02/04 답 변경]\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **틀리다. 정답은 5) Staphylococcus aureus**이다. 섭취 후 약 5시간 내 구역·구토가 시작되고, 같은 음식을 먹은 가족이 집단으로 발병한 점은 황색포도알균 장독소 식중독에 전형적이다.  \n[보강] 황색포도알균 식중독은 오염 음식 섭취 후 보통 2~7시간 내 구토, 복통, 설사가 발생하며, 발열은 흔하지 않다. Salmonella는 일반적으로 잠복기가 더 길고 발열·설사가 두드러진다. Clostridium perfringens는 8~24시간 후 수양성 설사와 복통이 주로 발생하고 구토는 드물다. 다만 66세 환자는 탈수 위험이 높으므로 활력징후, 전해질 및 신기능 평가가 중요하다.[39][44][54]  \n[참고지침] Infectious Diseases Society of America 감염성 설사 진단·관리 지침(2017); IDSA·American Society for Microbiology 검사실 진단 지침(2018).[39][43]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "Clostridium perfringens",
   "Staphylococcus aureus"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:08:47.427Z",
+   "chars": 504
+  }
+ ]
 }

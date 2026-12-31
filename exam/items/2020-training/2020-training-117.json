@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[비뇨의학과] => 배꼽 우측 통증, WBC 증가, UA blood+, WBC+, CVAT 명확치 않음, Td 명확치 않음 요로결석 ureter stone - sx. : flank pain, CAVT+ - 복통 호소 환자 체크 - '대동맥류' 반드시 감별 cf. 사슴뿔 결석 staghorn calculi - 혈뇨, 감염으로 인한 증상으로 발견 - dx. : non-contrast helical CT, UA - KUB, IVP - tx. : pain control (NSAIDs, codeine), ESWL (2cm 미만, 하극 요배는 1cm), 요관 내시경, 경피적 신절석술 (사슴뿔 결석) cf. 4mm 미만 결석은 80% 자연 배출 / 8mm 이상 결석은 자연 배출 낮아짐",
- "explanation_source": "2022 FM Board Review",
+ "explanation": "[비뇨의학과] => 배꼽 우측 통증, WBC 증가, UA blood+, WBC+, CVAT 명확치 않음, Td 명확치 않음 요로결석 ureter stone - sx. : flank pain, CAVT+ - 복통 호소 환자 체크 - '대동맥류' 반드시 감별 cf. 사슴뿔 결석 staghorn calculi - 혈뇨, 감염으로 인한 증상으로 발견 - dx. : non-contrast helical CT, UA - KUB, IVP - tx. : pain control (NSAIDs, codeine), ESWL (2cm 미만, 하극 요배는 1cm), 요관 내시경, 경피적 신절석술 (사슴뿔 결석) cf. 4mm 미만 결석은 80% 자연 배출 / 8mm 이상 결석은 자연 배출 낮아짐\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **맞음: 1) 요관결석**. 보기 중 급성 우측 복통과 현미경적 혈뇨를 가장 잘 설명한다. 다만 임상 정보만으로 확진할 수는 없다.\n\n[보강] 제공된 복부 X선은 해상도가 낮아 결석으로 단정할 만한 음영과 정확한 위치를 확인하기 어렵다. 혈뇨는 결석에 특이적이지 않다. 기존 해설의 ‘요잠혈 양성·백혈구 양성’은 제시된 현미경 소견을 그렇게 단정한 표현이다. 발열과 뚜렷한 농뇨가 없어 신우신염은 상대적으로 가능성이 낮다. 충수염 등 다른 급성 복증도 감별해야 한다. 성인에서 결석이 의심되면 저선량 비조영 복부·골반 전산화단층촬영(CT)으로 결석과 대체 원인을 평가한다.[8]\n\n[참고지침] 미국영상의학회 급성 옆구리 통증·요로결석 영상검사 적정성 지침, 2023.[8]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "2022 FM Board Review+vera",
  "images_hint": [
   "복부 X-선 사진"
  ],
@@ -45,5 +45,14 @@
  "image_note": "그림(원문 참조)",
  "images": [
   "exam/images/2020-training/p0147-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:58.310Z",
+   "chars": 391
+  }
  ]
 }

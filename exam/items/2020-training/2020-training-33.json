@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[호흡기내과]\n★ 호흡곤란 감별 진단: 호흡기 (천식, COPD, 기흉, 기관지확장증, 폐색전증, 폐렴, ILD), 순환기 (울혈성 심부전, 빈혈), 내분비 (갑상선 항진증), 정신 (공황장애, 과다호기증후군)\n호흡곤란: 폐기종, 천명음-> COPD\n만성폐쇄성폐질환 (COPD) : 폐기종, 만성 기관지염, small airway disease - 흡연, 기도 과민성\n증상: 기침, 객담, exertional dyspnea, 흡연자 - Barrel chest\n진단: PFT (확장제 흡입 후 FEV1/FVC < 70% 이면 비가역적 기도폐쇄), CXR 에서 increased lung volume\n치료: 금연, 기관지확장제, 흡입형 스테로이드, 산소, 폐렴구균백신\nFEV<50% or 금연약화 2번 이상: ICS+LABA FEV>50% and 금연약화 1번 평가: SAMA or LAMA\n급성 악화에서: O2 (sat>90 유지), 속효성 기관지 확장제, 항생제, 경구 스테로이드",
- "explanation_source": "원문",
+ "explanation": "[호흡기내과]\n★ 호흡곤란 감별 진단: 호흡기 (천식, COPD, 기흉, 기관지확장증, 폐색전증, 폐렴, ILD), 순환기 (울혈성 심부전, 빈혈), 내분비 (갑상선 항진증), 정신 (공황장애, 과다호기증후군)\n호흡곤란: 폐기종, 천명음-> COPD\n만성폐쇄성폐질환 (COPD) : 폐기종, 만성 기관지염, small airway disease - 흡연, 기도 과민성\n증상: 기침, 객담, exertional dyspnea, 흡연자 - Barrel chest\n진단: PFT (확장제 흡입 후 FEV1/FVC < 70% 이면 비가역적 기도폐쇄), CXR 에서 increased lung volume\n치료: 금연, 기관지확장제, 흡입형 스테로이드, 산소, 폐렴구균백신\nFEV<50% or 금연약화 2번 이상: ICS+LABA FEV>50% and 금연약화 1번 평가: SAMA or LAMA\n급성 악화에서: O2 (sat>90 유지), 속효성 기관지 확장제, 항생제, 경구 스테로이드\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **대체로 맞다. 정답은 5) FEV1 예측치**이다. 폐용적축소술의 적합성은 중증 폐기능저하 여부를 평가하는 FEV1 예측치가 핵심이다. 다만 실제 수술 결정은 FEV1 하나로 확정하지 않는다.  \n[보강] 흉부 CT로 상엽 우세·이질성 폐기종을 확인하고, 폐기능검사에서 기관지확장제 후 FEV1과 확산능, 동맥혈가스, 운동능력 및 폐관류 분포를 종합한다. FEV1이 극도로 낮거나 확산능이 매우 낮으면 수술 위험이 커질 수 있으며, 균질성 폐기종에서는 이득이 제한적이다. 반대로 상엽 우세 폐기종과 운동능력 저하가 있는 환자는 수술 이득 가능성이 커진다. 폐관류스캔은 분포와 수술 부위를 보조하지만, 보기 중 기본 선별 지표는 FEV1 예측치이다.  \n[참고지침] Global Initiative for Chronic Obstructive Lung Disease(GOLD) 보고서, 2025; National Emphysema Treatment Trial(NETT) 수술 적응증 근거; 미국흉부학회 폐용적축소술 권고.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "FVC 예측치",
   "FEV1 예측치"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:06:16.489Z",
+   "chars": 530
+  }
+ ]
 }

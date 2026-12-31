@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "정답",
- "explanation": "[소화기내과]\n간농양(Liver abscess) : K. pneumoniae m/c - 발열, RUQ pain, guarding tenderness, ALP 증가\n- 치료 : 경피적 배액, 항생제 치료; cephalosporin + metronidazole cf. 아메바성은 metronidazole\n답: 5) 경피적 배액",
- "explanation_source": "소화기내과",
+ "explanation": "[소화기내과]\n간농양(Liver abscess) : K. pneumoniae m/c - 발열, RUQ pain, guarding tenderness, ALP 증가\n- 치료 : 경피적 배액, 항생제 치료; cephalosporin + metronidazole cf. 아메바성은 metronidazole\n답: 5) 경피적 배액\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 5) 경피적 배액**이다.\n\n[보강] 사진에서 간 우엽에 다방성 저음영 병변이 보이며, 발열·백혈구 증가와 함께 **화농성 간농양**이 의심된다. 영상 유도 경피적 배액과 정맥 항생제 치료를 병행한다. 가능하면 항생제 투여 전 혈액과 농양액 배양을 시행하되 치료가 지연되어서는 안 된다.[6][12] 폐렴막대균이 유력하지만 균종은 배양으로 확인한다. 다방성 병변은 배액이 불충분할 수 있어 반응을 추적하고, 실패하면 수술적 배액을 고려한다.[17] 내시경역행담췌관조영술은 담도 폐쇄나 담도와의 교통이 확인된 경우 등에 고려한다.[17]\n\n[참고지침] 한국의 화농성 간농양 전용 지침은 검색 결과에서 확인되지 않았다. 미국영상의학회 *감염성 액체 저류의 영상의학적 관리 적정성 기준*(2020), 미국감염학회·미국미생물학회 *감염병 진단을 위한 미생물검사실 활용 지침*(2018).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "소화기내과+vera",
  "images_hint": [
   "복부 CT 이미지 2장"
  ],
@@ -43,5 +43,14 @@
  "images": [
   "exam/images/2020-training/p0008-m1.webp",
   "exam/images/2020-training/p0008-m2.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:03.139Z",
+   "chars": 457
+  }
  ]
 }

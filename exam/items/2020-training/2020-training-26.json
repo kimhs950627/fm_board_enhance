@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "[호흡기내과]\nCOPD 의 급성 악화: 감염 (m/i), 부정맥, 기흉 - SABA, antibiotics, oral glucocorticoid, O2 (sat 90 이상), NIPPV (생존률입증, 적응증은 PaCO2 45 이상, pH 7.35 이하), invasive mechanical ventilation",
- "explanation_source": "원문",
+ "explanation": "[호흡기내과]\nCOPD 의 급성 악화: 감염 (m/i), 부정맥, 기흉 - SABA, antibiotics, oral glucocorticoid, O2 (sat 90 이상), NIPPV (생존률입증, 적응증은 PaCO2 45 이상, pH 7.35 이하), invasive mechanical ventilation\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4) 비침습적 양압환기 시행**이다. COPD 급성 악화로 인한 급성 또는 만성 악화성 고탄산혈증성 호흡부전이며, PaCO₂ 53 mmHg, pH 7.35, 호흡수 24회/분으로 비침습환기 적응증에 해당한다.  \n[보강] PaO₂ 54 mmHg이므로 산소를 함께 투여하되 목표 산소포화도는 대개 88~92%로 조절하여 산소 유발 고탄산혈증을 피한다. 의식이 명료하고 혈역학적으로 안정되어 즉시 기관삽관할 상황은 아니다. 항생제는 화농성 객담 등 세 가지 주요 증상 중 기준을 충족하거나 비침습·침습적 환기가 필요한 경우 권고되며, 전신 스테로이드와 기관지확장제도 병행한다. NIV 실패, 의식저하, 기도보호 불능, 악화되는 산증이면 기관삽관을 고려한다.[6] [7]  \n[참고지침] GOLD 2017; ERS/ATS COPD 급성 악화 지침 2017; ERS/ATS 급성 호흡부전 NIV 지침 2017.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -31,5 +31,14 @@
   "기관 삽관 시행"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['30', '53', '54', '7.35', 'hco3'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['30', '53', '54', '7.35', 'hco3'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:06:13.109Z",
+   "chars": 476
+  }
+ ]
 }

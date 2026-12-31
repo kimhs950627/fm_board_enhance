@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "정답",
- "explanation": "다낭난소증후군 (Polycystic ovarian syndrome, PCOS) : 무배란; 희발월경~무월경, 다모증, 여드름 비만\n진단: US 상 microcyst 5개 이상, LH 과분비-> androgen, testosterone, estron, LH, LH/FSH >2 ; FSH, E2 는 그대로\n치료: 배란 유도, Progesterone, oral contraceptive (E+P) - 배란 유도는 체중 감소, clomiphen citrate, metformin, gonadotropin\n* 합병증 OHSS (ovarian hyperstimulation syndrome)",
- "explanation_source": "산부인과",
+ "explanation": "다낭난소증후군 (Polycystic ovarian syndrome, PCOS) : 무배란; 희발월경~무월경, 다모증, 여드름 비만\n진단: US 상 microcyst 5개 이상, LH 과분비-> androgen, testosterone, estron, LH, LH/FSH >2 ; FSH, E2 는 그대로\n치료: 배란 유도, Progesterone, oral contraceptive (E+P) - 배란 유도는 체중 감소, clomiphen citrate, metformin, gonadotropin\n* 합병증 OHSS (ovarian hyperstimulation syndrome)\n\n【Vera Health 재추론 보강】\n[정답확인] **기존 가답안이 가장 타당하다. ① FSH/LH(난포자극호르몬/황체형성호르몬)**. 다만 이는 무월경의 다른 원인을 감별하는 검사이지, 다낭난소증후군을 단독 확진하는 검사는 아니다.[8]\n\n[보강] 영상에는 작은 난포들이 보이지만, 한 장의 사진만으로 난포 수와 난소 용적을 정확히 판정하기는 어렵다. 희발월경과 피부 소견은 다낭난소증후군을 시사하나, 피부 병변이 반드시 여드름인지는 확인이 필요하다. 기존 해설의 **‘미세낭종 5개 이상’과 ‘LH/FSH >2’는 현행 확진 기준이 아니다.** 갑상선자극호르몬, 프로락틴, 17-하이드록시프로게스테론 등도 함께 평가한다.[4][24] 소변 임신검사 음성만으로 임신이 완전히 배제되지 않는 상황에서는 ④ 혈청 β-hCG도 고려할 수 있다.\n\n[참고지침] 국제 다낭난소증후군 근거기반 지침 2023; 미국생식의학회 무월경 평가 위원회 의견 2024.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "산부인과+vera",
  "images_hint": [
   "골반 초음파 사진"
  ],
@@ -42,5 +42,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2020-training/p0061-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:06:49.874Z",
+   "chars": 454
+  }
  ]
 }

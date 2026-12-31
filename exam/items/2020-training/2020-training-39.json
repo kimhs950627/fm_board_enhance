@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "원문",
- "explanation": "[소화기내과] 식도정맥류(Esophageal varix) : 간경화, Portal hypertension, 정맥류 클 수록, 간기능 저하 될 수록 - 무통성 출혈 치료: (출혈 있으면) 기도 확보, 정맥로 확보, NG tube, 위세척 - EGD, Ligation 약물 치료 - Somatostatin/Octreotide, Terlipressin, ceftriaxone, 식도정맥류 결찰요법(EVL), 경화법(EVS) 출혈 예방 - beta blocker(propranolol), EVL",
- "explanation_source": "원문",
+ "explanation": "[소화기내과] 식도정맥류(Esophageal varix) : 간경화, Portal hypertension, 정맥류 클 수록, 간기능 저하 될 수록 - 무통성 출혈 치료: (출혈 있으면) 기도 확보, 정맥로 확보, NG tube, 위세척 - EGD, Ligation 약물 치료 - Somatostatin/Octreotide, Terlipressin, ceftriaxone, 식도정맥류 결찰요법(EVL), 경화법(EVS) 출혈 예방 - beta blocker(propranolol), EVL\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **맞음. 1) Varix ligation(내시경 정맥류 결찰술)**. 사진에서 식도 내강으로 돌출한 굵고 구불구불한 정맥류가 의심되며, 명백한 활동성 출혈은 보이지 않는다.\n\n[보강] 토혈·흑색변이 없고 활력징후가 안정적이므로 급성 출혈 처치가 아닌 **첫 출혈 예방** 상황이다. 대한간학회 지침은 큰 식도정맥류의 예방에 결찰술 또는 비선택적 베타차단제를 권고한다.[8] 베타차단제는 보기에는 없으며 칼슘통로차단제와 다르다. 국제 지침은 적응증이 있고 금기가 없으면 비선택적 베타차단제, 특히 카르베딜롤을 선호하며, 이를 사용할 수 없는 고위험 정맥류에서 결찰술을 권고한다.[4] 따라서 결찰술은 이 보기 중 정답이지만 모든 환자에서 유일한 선택은 아니다.\n\n[참고지침] 대한간학회 간경변증 진료 가이드라인: 정맥류 등(2020); 유럽소화기내시경학회 식도·위정맥류 지침(2022).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "상부 위장관 내시경 사진"
  ],
@@ -42,5 +42,14 @@
   "Calcium channel blocker 투여",
   "Endoscopic cauterization"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:06:32.907Z",
+   "chars": 454
+  }
+ ]
 }

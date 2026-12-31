@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "해설",
- "explanation": "[내분비내과]\n★ 두근거림: 심장 (생리적, PSVT, 조기심실수축 / 판막), 빈혈, 내분비 (크롬세포친화종, 갑상선항진증, 저혈당, 폐경후증후군)\nTSH 낮고, free T4 높고 > 갑상선중독증 (갑상선항진증)\nanti-TPO positive, anti TSH R negative, RAIU 감소 -> Multinodular goiter, toxic adenoma\n무통갑상샘염 (Painless thyroiditis) : 산후갑상샘염 (출산 후 3-6개월 사이) - 통증 없음, ESR 정상, anti-TPO (+), RAIU 감소 - 경과 관찰, beta-blocker (가슴 너무 뛸 때)\n아급성갑상샘염 (Subacute thyroiditis) : 심한 경부 통증, 압통, ESR 증가, anti-TPO (-) - aspirin, NSAIDs\ncf. Riedel fibrosing thyroiditis is a rare disease characterized by chronic inflammation and fibrosis of the thyroid gland.",
- "explanation_source": "내분비내과",
+ "explanation": "[내분비내과]\n★ 두근거림: 심장 (생리적, PSVT, 조기심실수축 / 판막), 빈혈, 내분비 (크롬세포친화종, 갑상선항진증, 저혈당, 폐경후증후군)\nTSH 낮고, free T4 높고 > 갑상선중독증 (갑상선항진증)\nanti-TPO positive, anti TSH R negative, RAIU 감소 -> Multinodular goiter, toxic adenoma\n무통갑상샘염 (Painless thyroiditis) : 산후갑상샘염 (출산 후 3-6개월 사이) - 통증 없음, ESR 정상, anti-TPO (+), RAIU 감소 - 경과 관찰, beta-blocker (가슴 너무 뛸 때)\n아급성갑상샘염 (Subacute thyroiditis) : 심한 경부 통증, 압통, ESR 증가, anti-TPO (-) - aspirin, NSAIDs\ncf. Riedel fibrosing thyroiditis is a rare disease characterized by chronic inflammation and fibrosis of the thyroid gland.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4) 무통성 갑상샘염(silent thyroiditis), 즉 산후 갑상샘염**이다. 출산 3개월 후 발생한 무통성 갑상샘종, 갑상샘중독증, TSH 수용체 항체 음성, 항TPO 양성, 스캔 섭취 감소가 전형적이다.  \n[보강] 그레이브스병은 대개 TRAb 양성이고 미만성 섭취가 증가하므로 배제된다. 아급성 갑상샘염은 통증·압통과 높은 ESR이 특징이며, 이 환자에는 없다. 산후 갑상샘염은 저장 호르몬 방출에 의한 파괴성 갑상샘염이므로 항갑상샘약은 효과가 없고, 두근거림에는 베타차단제를 사용한다. 이후 갑상샘저하증으로 이행할 수 있어 TSH 추적이 필요하다.[3][9]  \n[참고지침] American Thyroid Association 갑상샘기능항진증 지침 2016; American Thyroid Association 임신·산후 갑상샘질환 지침 2017.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "내분비내과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -31,5 +31,14 @@
   "Thyroid cancer"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.01', '0.34', '0.70', '1.24', '135'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.01', '0.34', '0.70', '1.24', '135'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:42.049Z",
+   "chars": 453
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "Idiopathic thrombocytopenic purpura (ITP) : 어린 아이, 바이러스 감염 - 출혈, 자반, 신비대x, 림프비대x, PLT 만 감소 - 치료는 prednisolone, IVIG, splenectomy\n** Splenectomy 2주 전: S. pneumoniae, N. meningitidis, H. influenzae 백신",
- "explanation_source": "혈액내과",
+ "explanation": "Idiopathic thrombocytopenic purpura (ITP) : 어린 아이, 바이러스 감염 - 출혈, 자반, 신비대x, 림프비대x, PLT 만 감소 - 치료는 prednisolone, IVIG, splenectomy\n** Splenectomy 2주 전: S. pneumoniae, N. meningitidis, H. influenzae 백신\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **부분적으로 맞다. 정답은 2) 폐렴구균 예방접종**이다. 다만 최신 기준에서는 폐렴구균 백신만이 아니라 수막구균 및 *Haemophilus influenzae* type b 백신도 수술 전 접종해야 한다.  \n[보강] 비장절제 후 피막화 세균에 의한 치명적 패혈증 위험을 낮추기 위해 가능한 경우 수술 최소 2주 전에 예방접종을 완료한다. 선택지 중 폐렴구균 접종이 가장 적절하지만, 실제 진료에서는 환자의 기존 접종력에 따라 폐렴구균 접종과 MenACWY·MenB·Hib 접종을 함께 계획한다. 면역글로불린은 혈소판을 신속히 올려야 할 때 고려할 수 있으나 예방접종을 대체하지 않으며, 신선동결혈장이나 예방적 광범위 항생제는 routine 처치가 아니다.[40]  \n[참고지침] 미국혈액학회 면역성 혈소판감소증 지침, 2019 및 2026; 원발성 면역성 혈소판감소증 국제 합의보고서, 2019.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "혈액내과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "면역글로불린 투여",
   "광범위 항생제 투여"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:10:03.665Z",
+   "chars": 463
+  }
+ ]
 }

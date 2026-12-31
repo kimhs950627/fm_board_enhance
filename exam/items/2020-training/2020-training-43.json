@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "해설",
- "explanation": "[소화기내과]\n췌장 가성낭종(Pancreatic pseudocyst) : 췌장염 이후 췌장액 주변에 생겨서 생김\n원인: 췌장염 (90%), 외상 증상: 복통, 중피 진단: US, CT\n치료: 경과관찰 (음주 안할 경우), 증상/합병증/악성인 경우 내배액술 (낭종-빈창자연결술, cysto-jejunostomy)\n*배액술 기준 - 15%, 크기 상관 없이 크기 점점 커질 때, 감염성 가성낭, 출혈, 폐색 있을 때 배액술 (수술, 경피적, 내시경적) - 보통은 초음파 추적관찰\n=> 급성 췌장염 이후 물혹, 우연히 발견된 것, 지금 증상 없으므로 경과 관찰 (=초음파 추적 관찰)",
- "explanation_source": "소화기내과",
+ "explanation": "[소화기내과]\n췌장 가성낭종(Pancreatic pseudocyst) : 췌장염 이후 췌장액 주변에 생겨서 생김\n원인: 췌장염 (90%), 외상 증상: 복통, 중피 진단: US, CT\n치료: 경과관찰 (음주 안할 경우), 증상/합병증/악성인 경우 내배액술 (낭종-빈창자연결술, cysto-jejunostomy)\n*배액술 기준 - 15%, 크기 상관 없이 크기 점점 커질 때, 감염성 가성낭, 출혈, 폐색 있을 때 배액술 (수술, 경피적, 내시경적) - 보통은 초음파 추적관찰\n=> 급성 췌장염 이후 물혹, 우연히 발견된 것, 지금 증상 없으므로 경과 관찰 (=초음파 추적 관찰)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **대체로 맞다. 정답은 5) 초음파 추적검사**이다. 급성 췌장염 1개월 후 발견된 5 cm 무증상 낭성 병변은 우선 췌장 가성낭종으로 추정하며, 보기 중 관찰이 가장 적절하다.\n\n[보강] 가성낭종은 벽이 성숙하는 데 대개 약 4주가 필요하므로, 무증상이고 감염·출혈·담도 또는 위장관 폐색이 없으면 크기만으로 배액하지 않는다. 따라서 경피적 또는 내시경적 배액, 예방적 항생제는 적응증이 아니다. 다만 초음파만으로 가성낭종과 췌장 낭성 종양을 확정할 수 없으므로 조영증강 CT 또는 자기공명담췌관조영술로 형태와 췌관 연결성을 확인하고 추적한다. 통증, 감염, 출혈, 폐색, 지속적 확대가 생기면 내시경 배액을 우선 고려한다.\n\n[참고지침] American College of Gastroenterology Guideline: Management of Acute Pancreatitis, 2024; International Association of Pancreatology revised Atlanta classification, 2012.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "소화기내과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "예방적 항생제 투여",
   "초음파 추적검사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:06:41.793Z",
+   "chars": 543
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "벤조디아제핀 중독에서는 기도, 호흡, 순환을 우선 평가하고 필요 시 보조적 처치를 한다. 원인 미상 약물 중독의 coma cocktail에는 thiamine, naloxone, flumazenil 등이 포함될 수 있으며 flumazenil은 벤조디아제핀 길항제이다. 다만 혼합 중독, 삼환계 항우울제 중독, 경련 병력 등에서는 flumazenil이 경련을 유발할 수 있어 주의한다. 벤조디아제핀 단독 중독이 의심될 때 제한적으로 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "벤조디아제핀 중독에서는 기도, 호흡, 순환을 우선 평가하고 필요 시 보조적 처치를 한다. 원인 미상 약물 중독의 coma cocktail에는 thiamine, naloxone, flumazenil 등이 포함될 수 있으며 flumazenil은 벤조디아제핀 길항제이다. 다만 혼합 중독, 삼환계 항우울제 중독, 경련 병력 등에서는 flumazenil이 경련을 유발할 수 있어 주의한다. 벤조디아제핀 단독 중독이 의심될 때 제한적으로 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안이 없어 판정할 수 없다. 개념상 정답은 **벤조디아제핀 단독 중독에서 기도·호흡 보조 후 선택적으로 flumazenil을 고려**하는 것이다.  \n[보강] Flumazenil은 모든 벤조디아제핀 중독의 일상적 해독제가 아니다. 원인 불명 혼수, 혼합 약물중독, 삼환계 항우울제 또는 다른 경련유발 약물 동시복용, 만성 벤조디아제핀 의존, 간질 병력이면 경련·부정맥·금단을 유발할 수 있어 피하는 것이 원칙이다. 우선 기도 확보와 환기, 저산소증 교정이 핵심이며, 동반 오피오이드가 의심되면 naloxone을 우선 고려한다.[35][36][53][62]  \n[참고지침] 2025 American Heart Association 중독·소생술 지침; 2023 American Heart Association 중독 관련 지침; 대한중환자의학회 2021 진료지침(2022 발행).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "Bdz중독 flumazenil",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['flumazenil'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['flumazenil'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:00:46.725Z",
+   "chars": 447
+  }
+ ]
 }

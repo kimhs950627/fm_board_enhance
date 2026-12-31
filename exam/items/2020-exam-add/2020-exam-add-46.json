@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "감염성 심내막염은 발열, 새로운 심잡음, 색전 증상이 특징이며 Duke 기준으로 진단한다. 혈액배양 2회 이상과 심초음파에서 vegetation 확인이 major criteria이고, 기저 심질환, 발열, 혈관 및 면역학적 증상, 불일치 혈액배양이 minor criteria이다. 치료는 4~6주 정맥 항생제이며, 심부전 진행, 항생제 불응, 큰 vegetation, 반복 색전, 인공판막 감염은 수술 적응증이다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "감염성 심내막염은 발열, 새로운 심잡음, 색전 증상이 특징이며 Duke 기준으로 진단한다. 혈액배양 2회 이상과 심초음파에서 vegetation 확인이 major criteria이고, 기저 심질환, 발열, 혈관 및 면역학적 증상, 불일치 혈액배양이 minor criteria이다. 치료는 4~6주 정맥 항생제이며, 심부전 진행, 항생제 불응, 큰 vegetation, 반복 색전, 인공판막 감염은 수술 적응증이다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 정답은 **3) TTE(경흉부심초음파)**이다. 발열, 새로 발생한 중증 수축기 심잡음, 손톱밑 출혈은 감염성 심내막염 가능성이 높지만, 성인에서 초기 영상검사는 비침습적인 TTE가 원칙이다.[3]  \n[보강] 검사 전 적절한 혈액배양을 채취해야 하며, TTE가 음성이어도 임상 의심도가 높거나 영상이 불충분하면 TEE로 진행한다. 인공판막·심장 내 기기, 농양 등 합병증 의심이 있으면 처음부터 TEE가 우선될 수 있으나, 제시된 환자에게는 그러한 정보가 없다. 따라서 TEE를 처음부터 선택하는 기존 해설은 과도하다.[3][8][19]  \n[참고지침] 2020 ACC/AHA 판막심장병 지침; 2015 AHA 감염성 심내막염 지침.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -38,5 +38,14 @@
   "Nuclear sacn",
   "심도자술"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:02:52.690Z",
+   "chars": 389
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "KMC",
- "explanation": "[내분비내과] TSH normal, free T4 high -> TSH 분비 낮하수체 증양, 갑상샘 호르몬 내성 증후군\n답: 1) 추적 관찰 [답 정확치 않습니다]\nanti TPO ab (그레이브즈 80% 양성, 특히 소견은 아님), anti TSH rc. ab (TBII, TSI, 그레이브즈 검사, 무통갑상샘염+)",
- "explanation_source": "KMC",
+ "explanation": "[내분비내과] TSH normal, free T4 high -> TSH 분비 낮하수체 증양, 갑상샘 호르몬 내성 증후군\n답: 1) 추적 관찰 [답 정확치 않습니다]\nanti TPO ab (그레이브즈 80% 양성, 특히 소견은 아님), anti TSH rc. ab (TBII, TSI, 그레이브즈 검사, 무통갑상샘염+)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **맞음: 1) 추적관찰.** 다만 검사 결과가 불일치하므로 단순 방치가 아니라 재검을 포함한 추적이 적절하다.\n\n[보강] 정상 범위의 갑상샘자극호르몬(TSH)에 비해 유리 T4는 높고 T3는 낮다. 기존 해설에서 제시한 TSH 분비 뇌하수체종양과 갑상샘호르몬 저항성은 **가능한 감별진단이지 확진이 아니다.** 약물·비오틴 복용과 동반 질환을 확인하고, TSH와 유리 T4 등을 재검하며 필요하면 다른 측정법으로 검사 간섭을 배제한다. 불일치가 지속되면 내분비내과 평가가 적절하다.[3][7]\n\n[참고지침] 유럽갑상샘학회 갑상샘기능 면역검사 간섭 지침, 2026년; 갑상샘호르몬 작용·대사 관련 유전질환 지침, 2024년.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [
   "answer_uncertain"
@@ -33,5 +33,14 @@
   "TSH stimulating Ab"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.34', '0.70', '1.24', '1.6', '135'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.34', '0.70', '1.24', '1.6', '135'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:09:04.619Z",
+   "chars": 363
+  }
+ ]
 }

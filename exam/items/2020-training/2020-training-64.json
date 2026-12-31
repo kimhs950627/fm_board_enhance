@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[류마티스내과]\n통풍 (Gout) : 혈중 요산 농도 남자 7.0 초과, 여자 6.0 초과 - 급성 비대칭적, 1st metatarsophalangeal joint\nMonosodium urate 가 관절에 침착\n진단 : 관절 천자, 편광 현미경\n치료 : 급성 - NSAIDs, Colchicine, glucocorticoids *급성기에 요산저하치료 하지 않음\n만성 - Uricosuric agent (Probenecid, Benzbromarone), Xanthine oxidase inhibitor (Allopurinol, Febuxostat)\n** 고요산혈증 : loop diuretics, thiazide 복용 중인 환자에게서 흔함 -> Losartan 이나 CCB 로 변경\n답: 5) Thiazide 를 Losartan 으로 교체",
- "explanation_source": "류마티스내과",
+ "explanation": "[류마티스내과]\n통풍 (Gout) : 혈중 요산 농도 남자 7.0 초과, 여자 6.0 초과 - 급성 비대칭적, 1st metatarsophalangeal joint\nMonosodium urate 가 관절에 침착\n진단 : 관절 천자, 편광 현미경\n치료 : 급성 - NSAIDs, Colchicine, glucocorticoids *급성기에 요산저하치료 하지 않음\n만성 - Uricosuric agent (Probenecid, Benzbromarone), Xanthine oxidase inhibitor (Allopurinol, Febuxostat)\n** 고요산혈증 : loop diuretics, thiazide 복용 중인 환자에게서 흔함 -> Losartan 이나 CCB 로 변경\n답: 5) Thiazide 를 Losartan 으로 교체\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 답은 **보기 중 가장 적절함**. 정답은 **5) Thiazide를 Losartan으로 교체**이다.\n\n[보강] 무증상 고요산혈증만으로 요산저하제를 일상적으로 시작하지 않는다.[6] 티아지드는 요산을 높일 수 있고 로사르탄은 요산 배설 효과가 있어, 혈압 조절과 금기사항을 고려한 교체가 선택지 중 합리적이다. 다만 미국류마티스학회의 교체 권고는 **통풍 환자**를 대상으로 한 조건부 권고이므로, 이 무증상 환자에서 교체가 반드시 필요하다는 뜻은 아니다.[6] 기존 해설의 “급성기에 요산저하치료를 하지 않는다”는 단정은 틀렸다. 적응증이 있으면 급성 발작 중 시작할 수 있다.[17]\n\n로사르탄으로 교체할 때는 신기능과 칼륨을 확인하고 추적해야 한다.[3]\n\n[참고지침] 미국류마티스학회 통풍 관리 지침, 2020년; KDIGO 만성콩팥병 평가·관리 지침, 2024년.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "류마티스내과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -33,5 +33,14 @@
   "Thiazide 를 Losartan 으로 교체"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['losartan', 'thiazide'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['losartan', 'thiazide'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:07:40.857Z",
+   "chars": 445
+  }
+ ]
 }

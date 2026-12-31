@@ -10,8 +10,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "임신 중 갑상선 항진증은 항갑상선제로 치료하며 PTU가 선호되고 최소용량으로 유지한다. 임신이 확인되면 bromocriptine 복용은 중단한다. 산후 1년 이내 갑상선 항진 증상은 산후 갑상선염에서 나타날 수 있고, 두근거림 조절에는 propranolol을 사용할 수 있다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "임신 중 갑상선 항진증은 항갑상선제로 치료하며 PTU가 선호되고 최소용량으로 유지한다. 임신이 확인되면 bromocriptine 복용은 중단한다. 산후 1년 이내 갑상선 항진 증상은 산후 갑상선염에서 나타날 수 있고, 두근거림 조절에는 propranolol을 사용할 수 있다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 주어진 정보만으로는 **4) 현재용량 유지**가 가장 적절하다. 임신 초기의 TSH 0.3 mIU/L은 임신 생리와 치료 목표를 고려하면 단독으로 PTU 증량 또는 감량의 근거가 되지 않는다. 정상이라고 제시된 free T4가 임신 기준 상한 부근인지가 핵심이다.[35][41]  \n[보강] 임신 초기에는 PTU가 methimazole보다 선호되며, PTU 200 mg/day를 복용하면서 free T4가 목표 범위라면 유지하고 2~4주 간격으로 TSH와 free T4를 재평가한다. 과잉치료는 태아 갑상선기능저하와 갑상선종을 일으킬 수 있다. 임신 2분기부터는 PTU 간독성과 methimazole 전환에 따른 조절 불안정을 함께 고려하여 전환 여부를 결정한다.[35][40][48]  \n[참고지침] 2016 American Thyroid Association 갑상선기능항진증 지침; 2026 American Thyroid Association 임신·산후 갑상선질환 지침.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "blank_option",
@@ -36,5 +36,14 @@
   "메티마졸 변경",
   "현재용량 유지"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:02:52.682Z",
+   "chars": 523
+  }
+ ]
 }

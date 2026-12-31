@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "급성 심부전에서 혈압이 충분하면 이뇨제와 혈관확장제를 사용해 증상과 폐부종을 조절하고, 수축기혈압이 낮으면 혈압을 먼저 안정화하는 접근을 참고교재는 설명한다. 안정 후 HFrEF 장기 치료로 ACEi/ARB/ARNi, 베타차단제, MRA, SGLT2 억제제의 네 축을 고려한다. 급성기에는 혈압과 관류 상태를 기준으로 치료를 조정해야 한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "급성 심부전에서 혈압이 충분하면 이뇨제와 혈관확장제를 사용해 증상과 폐부종을 조절하고, 수축기혈압이 낮으면 혈압을 먼저 안정화하는 접근을 참고교재는 설명한다. 안정 후 HFrEF 장기 치료로 ACEi/ARB/ARNi, 베타차단제, MRA, SGLT2 억제제의 네 축을 고려한다. 급성기에는 혈압과 관류 상태를 기준으로 치료를 조정해야 한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 정답은 **1) 폐부종**이다. 2개월간 진행한 운동 시 호흡곤란이 최근 안정 시 호흡곤란으로 악화되고, 관상동맥우회술 병력과 수포음이 동반되어 급성 악화된 심부전성 폐울혈이 가장 타당하다.  \n[보강] 폐렴은 발열·기침·국소 침윤, COPD 악화는 천명과 기류폐쇄가 더 전형적이다. CXR에서 심비대, 양측 중심성 간질·폐포성 음영, Kerley B선, 양측 흉수가 보이면 폐부종을 지지한다. 다만 실제 CXR 영상이 제시되지 않아 영상 소견 자체의 확정 판독은 불가능하다. ECG, troponin, BNP/NT-proBNP, 신장기능 및 심초음파로 심부전 원인과 급성 관상동맥증후군을 평가한다.[4-1, 6-1, 9-1]  \n[참고지침] 2023 ACC Expert Consensus Decision Pathway on HFpEF; 2019 ESC Chronic Coronary Syndromes Guideline.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -38,5 +38,14 @@
   "폐암",
   "COPD"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:03:26.953Z",
+   "chars": 493
+  }
+ ]
 }

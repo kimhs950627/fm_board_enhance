@@ -5,8 +5,8 @@
  "options": [],
  "answer": "UBT",
  "answer_source": "원문",
- "explanation": "H. pylori 제균 후 치료효과 판정은 제균 치료 종료 후 일정 기간이 지난 뒤 시행한다. Rapid urease test는 침습적 내시경이 필요하고 위산억제제나 항생제에 영향받을 수 있어 제균 확인에는 부적합할 수 있다. 요소호기검사(UBT)는 비침습적이며 제균 확인에 유용해 추적검사로 선호된다. 검사 전 PPI 중단 등 위양성·위음성 요인을 확인하고, 궤양 치유 여부는 내시경으로 함께 평가할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "H. pylori 제균 후 치료효과 판정은 제균 치료 종료 후 일정 기간이 지난 뒤 시행한다. Rapid urease test는 침습적 내시경이 필요하고 위산억제제나 항생제에 영향받을 수 있어 제균 확인에는 부적합할 수 있다. 요소호기검사(UBT)는 비침습적이며 제균 확인에 유용해 추적검사로 선호된다. 검사 전 PPI 중단 등 위양성·위음성 요인을 확인하고, 궤양 치유 여부는 내시경으로 함께 평가할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **UBT는 맞다**. 제균치료 후 가장 효율적인 제균 확인검사는 **요소호기검사(UBT)**이다.  \n[보강] 치료 종료 후 최소 4주가 지나야 하며, 검사 전 양성자펌프억제제(PPI)는 2주, 항생제·비스무트는 4주 중단해야 위음성을 줄일 수 있다. 대변항원검사는 대안이다. 혈청항체검사는 항체가 오래 지속되어 제균 확인에 부적절하다. 십이지장궤양은 위궤양과 달리 치유 확인을 위한 추적 내시경이 일반적으로 필수는 아니다. [9][2][5]  \n[참고지침] 대한 *Helicobacter pylori* 근거기반 진료지침 2025 개정판; American College of Gastroenterology *H. pylori* Guideline 2024; European 13C-요소호기검사 합의문 2021.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "55세 남자 환자 duodenal bulb에 궤양(+) rapid urease test (+)양성 나와 pylori 제균 치료 후 가장 효율적인 진단방법은?",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['bulb', 'helicobacter']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['bulb', 'helicobacter']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:09:36.537Z",
+   "chars": 413
+  }
+ ]
 }

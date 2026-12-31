@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "해설",
- "explanation": "[이비인후과]\n돌발성 난청: 수시간 또는 2-3일 이내 급격히 발생하는 감각신경성 난청.\n순음 청력검사에서 3개 이상의 연속된 주파수에서 30dB 이상의 감각신경성 손실이 3일 이내 발생\n증상: 이명, 이충만감, 현기증 - 돌발성 난청에서도 이명 동반되기도 함 - 대인성, 대부분 원인 모름\n치료: 안정, 스테로이드, 혈관확장제; 빠른 시일 내 대부분 청력 회복되나, 난청/현기증 있으면 예후 나쁨\n답: 4) Prednisone\n\ncf. 메니에르병 (Meniere's disease) : 내림프액의 순환과 흡수 장애, 감각신경성 난청, 이명, 현기증, 이충만감, 30분~3시간- 일차적인 어지럼을 줄이는 치료, 그 밖에 diazepam, dimenhydrinate (항히스타민제)",
- "explanation_source": "이비인후과",
+ "explanation": "[이비인후과]\n돌발성 난청: 수시간 또는 2-3일 이내 급격히 발생하는 감각신경성 난청.\n순음 청력검사에서 3개 이상의 연속된 주파수에서 30dB 이상의 감각신경성 손실이 3일 이내 발생\n증상: 이명, 이충만감, 현기증 - 돌발성 난청에서도 이명 동반되기도 함 - 대인성, 대부분 원인 모름\n치료: 안정, 스테로이드, 혈관확장제; 빠른 시일 내 대부분 청력 회복되나, 난청/현기증 있으면 예후 나쁨\n답: 4) Prednisone\n\ncf. 메니에르병 (Meniere's disease) : 내림프액의 순환과 흡수 장애, 감각신경성 난청, 이명, 현기증, 이충만감, 30분~3시간- 일차적인 어지럼을 줄이는 치료, 그 밖에 diazepam, dimenhydrinate (항히스타민제)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4) Prednisone(프레드니손)**이다. 갑자기 발생한 일측성 감각신경성 난청과 이명을 보이는 전형적인 돌발성 감각신경성 난청이며, 제시된 선택지 중 초기 치료로 권고 가능한 것은 전신 스테로이드이다.[3]\n\n[보강] 돌발성 난청은 일반적으로 72시간 이내 발생하고, 순음청력검사에서 연속된 3개 주파수에 30 dB 이상 저하되면 진단한다. 스테로이드는 발병 2주 이내 초기 치료로 선택할 수 있으나 근거 수준은 제한적이다. 혈관확장제, 혈전용해제, 항바이러스제는 일상적으로 권고되지 않으며, 회복 불충분 시 2~6주 내 고실내 스테로이드를 고려한다.[3][10]\n\n[참고지침] American Academy of Otolaryngology–Head and Neck Surgery Foundation, **Clinical Practice Guideline: Sudden Hearing Loss (Update), 2019**.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "이비인후과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "Prednisone",
   "Ceftriaxone"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:08:23.907Z",
+   "chars": 491
+  }
+ ]
 }

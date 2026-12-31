@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "절박요실금은 과민성 방광과 관련되며 갑자기 참을 수 없는 요의가 나타나 소변을 참기 어려운 유형이다. 치료에는 방광 훈련과 시간조절 배뇨, 카페인과 알코올 제한, 전기 자극 요법 등이 포함된다. 약물치료로 항콜린제나 선택적 β3 아드레날린 수용체 작용제를 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "절박요실금은 과민성 방광과 관련되며 갑자기 참을 수 없는 요의가 나타나 소변을 참기 어려운 유형이다. 치료에는 방광 훈련과 시간조절 배뇨, 카페인과 알코올 제한, 전기 자극 요법 등이 포함된다. 약물치료로 항콜린제나 선택적 β3 아드레날린 수용체 작용제를 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없으며, 정답은 **4) tolterodine**이다. 절박요실금은 과민성방광의 저장증상으로 항무스카린제인 tolterodine이 적절하다.  \n[보강] 방광훈련, 배뇨일지, 카페인·알코올 조절을 먼저 병행하며, 약물 전 요로감염과 잔뇨를 확인하는 것이 바람직하다. 70세에서는 tolterodine의 구갈·변비·배뇨곤란뿐 아니라 인지기능 저하와 섬망 위험을 고려해야 하며, 고령·치매 위험이 크거나 항콜린제가 부적절하면 mirabegron 같은 β3작용제가 더 적합할 수 있다. Duloxetine은 주로 복압성요실금, tamsulosin은 남성 배뇨장애에 사용된다.[16]  \n[참고지침] AUA/SUFU 과민성방광 지침 개정판 2019; 유럽 신경비뇨기학 지침 2025.[10][11]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -38,5 +38,14 @@
   "tolterodine",
   "tamsulosin"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:03:37.875Z",
+   "chars": 407
+  }
+ ]
 }

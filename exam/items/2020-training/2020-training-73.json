@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "[가정의학과]\n- 일차 의료 (Primary care) : 인구집단에서 성별, 질병 유무 또는 중증, 신체 장기별 구분 없이 제공되며, 최초접촉 (first contact), 포괄성 (comprehensiveness), 지속성 (longitudinality), 조정기능 (coordination)을 핵심 속성으로 하는 의료.\n* 예방적 개념이 더 강함\n- 일차 진료 (Primary medical care) : 지역사회 기반의 진료 행위 자체를 의미\n답. 5) 팀활동\nhttps://www.peoplepower21.org/welfarennow/1673002?cat=301&paged=0",
- "explanation_source": "원문",
+ "explanation": "[가정의학과]\n- 일차 의료 (Primary care) : 인구집단에서 성별, 질병 유무 또는 중증, 신체 장기별 구분 없이 제공되며, 최초접촉 (first contact), 포괄성 (comprehensiveness), 지속성 (longitudinality), 조정기능 (coordination)을 핵심 속성으로 하는 의료.\n* 예방적 개념이 더 강함\n- 일차 진료 (Primary medical care) : 지역사회 기반의 진료 행위 자체를 의미\n답. 5) 팀활동\nhttps://www.peoplepower21.org/welfarennow/1673002?cat=301&paged=0\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) 팀활동**이다. 일차보건의료는 단순히 의사의 진료행위인 기존 일차진료보다 범위가 넓으며, 지역사회 참여와 형평성, 접근성, 예방·건강증진, 적절한 기술, 부문 간 협력 및 보건의료인 간 팀 접근을 포함한다.  \n[보강] 보기 1의 질병, 2의 치료, 4의 전문가 중심은 일차보건의료의 핵심 속성을 충분히 설명하지 못한다. 일차보건의료는 질병 치료만이 아니라 건강증진·질병예방·재활을 포괄하고, 전문가가 일방적으로 제공하는 방식보다 주민 참여와 지역사회 요구 반영을 중시한다. 따라서 기존 일차진료와 구별되는 보기로는 팀활동이 가장 적절하다.  \n[참고지침] WHO 알마아타 선언, 1978; WHO 일차보건의료에 관한 아스타나 선언, 2018; WHO·UNICEF 일차보건의료 운영체계 및 실행 지침, 2020.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "전문가 중심",
   "팀활동"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:07:49.325Z",
+   "chars": 426
+  }
+ ]
 }

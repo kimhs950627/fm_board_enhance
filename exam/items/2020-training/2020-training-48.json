@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[신경과] 파킨슨증후군 (Parkinsonism) : 운동 완만, 근경직, 안정 떨림 (resting tremor) - 파킨슨병, 정상압수두증 (NPH)\n파킨슨병 (Parkinson's disease) : Resting tremor, rigidity, bradykinesia, postural instability - 치료 Levodopa\ncf. 본태성 떨림 : 치료 beta-blocker (propranolol)\n정상압수두증 (NPH) : 보행장애, 요실금, 기억력 장애 - 뇌실 복강간 단락술\n이차성 파킨슨증 : 약물 유도성 - 도파민 수용체를 고갈 시키는 약물 - 항정신병약, Levosulpiride\n답. 5) Levosulpiride",
- "explanation_source": "KMC",
+ "explanation": "[신경과] 파킨슨증후군 (Parkinsonism) : 운동 완만, 근경직, 안정 떨림 (resting tremor) - 파킨슨병, 정상압수두증 (NPH)\n파킨슨병 (Parkinson's disease) : Resting tremor, rigidity, bradykinesia, postural instability - 치료 Levodopa\ncf. 본태성 떨림 : 치료 beta-blocker (propranolol)\n정상압수두증 (NPH) : 보행장애, 요실금, 기억력 장애 - 뇌실 복강간 단락술\n이차성 파킨슨증 : 약물 유도성 - 도파민 수용체를 고갈 시키는 약물 - 항정신병약, Levosulpiride\n답. 5) Levosulpiride\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 정답은 **5) Levosulpiride**이다. 고령자에서 서서히 진행하는 양측성 파킨슨증, 안정 시 떨림, 구음장애와 보행불안정은 레보설피리드에 의한 약물유발 파킨슨증에 합당하다.  \n[보강] 레보설피리드는 도파민 D2 수용체 길항 작용으로 파킨슨증을 유발할 수 있으며, 91명 중 85명(93.4%)이 파킨슨증으로 나타난 연구가 있다. 고령, 당뇨, 뇌졸중 병력은 위험을 높인다.[37-1] 메트포르민·아토르바스타틴·클로피도그렐·암로디핀보다 명확한 원인 약물이다. 원칙은 중단 또는 대체이며, 중단 후에도 지속되면 특발성 파킨슨병이 드러난 경우를 감별한다.[69-1]  \n[참고지침] 약물유발 파킨슨증 진단·치료 최신 종설(2024), 대한신경과학회 파킨슨병 진료지침(최신판 확인 필요).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "Atorvastatin",
   "Levosulpiride"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:06:58.439Z",
+   "chars": 409
+  }
+ ]
 }

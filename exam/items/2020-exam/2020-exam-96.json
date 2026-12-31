@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "통풍은 요산 결정에 의한 관절염으로, 제1중족지관절을 침범하는 심한 통증과 혈중 요산 상승이 전형적이다. 진단은 관절 천자에서 바늘모양 요산 결정을 확인하거나 이중에너지 CT를 이용할 수 있다. 급성 발작은 콜히친, NSAIDs, 스테로이드로 통증을 완화하고, 재발 예방은 allopurinol이나 febuxostat으로 요산을 낮춘다. 요산에 영향을 주는 병력 약물을 검토하고 동반질환과 신기능을 고려해 치료를 개별화한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "통풍은 요산 결정에 의한 관절염으로, 제1중족지관절을 침범하는 심한 통증과 혈중 요산 상승이 전형적이다. 진단은 관절 천자에서 바늘모양 요산 결정을 확인하거나 이중에너지 CT를 이용할 수 있다. 급성 발작은 콜히친, NSAIDs, 스테로이드로 통증을 완화하고, 재발 예방은 allopurinol이나 febuxostat으로 요산을 낮춘다. 요산에 영향을 주는 병력 약물을 검토하고 동반질환과 신기능을 고려해 치료를 개별화한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없으므로 판정할 수 없다. 정답 개념은 **고요산혈증 또는 통풍 환자에서 thiazide를 가능하면 중단·대체하고, 고혈압 치료제로 losartan을 고려하는 것**이다. 단, 혈압 조절과 심혈관·신기능상 이득이 우선이며, losartan은 요산저하제의 대체가 아니다.  \n[보강] Thiazide는 요산 배설을 감소시켜 고요산혈증과 통풍 위험을 높인다. 미국류마티스학회는 통풍 환자에서 hydrochlorothiazide를 가능한 경우 다른 약제로 바꾸고, losartan을 우선 선택하도록 조건부 권고한다. Losartan의 요산 저하 효과는 작으므로 증상성 통풍이면 혈청요산 목표에 따른 별도 요산강하치료가 필요하다.[3][5]  \n[참고지침] 2020 American College of Rheumatology Gout Guideline; 2016 EULAR Gout Recommendations.[4]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "ocr",
@@ -20,5 +20,14 @@
  "stem_clean": "고요산 혈압약 thiazid->losartan",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['losartan', 'thiazid'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['losartan', 'thiazid'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:39.753Z",
+   "chars": 474
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": "없음",
- "explanation": "오피오이드로 조절되던 암성 통증에서 칼로 베이는 듯한 통증이 새로 생기면 신경병증성 통증을 함께 평가한다. 신경병증성 통증의 1차 치료는 gabapentin 또는 pregabalin이고, 다음으로 duloxetine이나 amitriptyline 등을 고려한다. 기존 오피오이드는 유지하면서 돌파통증과 부작용을 확인하고, 필요하면 NSAIDs를 추가할 수 있다. Meperidine과 pentazocine은 만성 암성 통증에서 피하는 것이 원칙이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "오피오이드로 조절되던 암성 통증에서 칼로 베이는 듯한 통증이 새로 생기면 신경병증성 통증을 함께 평가한다. 신경병증성 통증의 1차 치료는 gabapentin 또는 pregabalin이고, 다음으로 duloxetine이나 amitriptyline 등을 고려한다. 기존 오피오이드는 유지하면서 돌파통증과 부작용을 확인하고, 필요하면 NSAIDs를 추가할 수 있다. Meperidine과 pentazocine은 만성 암성 통증에서 피하는 것이 원칙이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 해설은 **일부만 맞고, 시험의 우선 처치를 충분히 반영하지 못한다**. 정답은 **돌발성 암성 통증으로 판단하여 속효성 oxycodone을 구제용으로 투여하고, 칼로 베이는 양상의 신경병증성 요소를 평가하는 것**이다.  \n[보강] 기존의 서방형 oxycodone을 유지하는 것은 타당하지만, 갑자기 발생한 통증에는 우선 속효성 opioid rescue가 적절하다. 통증이 반복되면 원인(신경침범, 담도·췌관 폐쇄, 골·복막 병변, 장폐색)을 재평가하고 기저 opioid 조정 또는 방사선·신경차단 등 원인 치료를 검토한다. Gabapentin·pregabalin은 신경병증성 통증이 지속되거나 뚜렷할 때 추가할 수 있으나, 모든 새 통증에 대한 일차 처치는 아니다. NCCN은 oxycodone의 즉방형·서방형 사용을 인정하며, methadone은 전문 완화의료진과 상의하여 사용하도록 한다.[4]  \n[참고지침] NCCN Adult Cancer Pain, Version 2.2025; WHO Cancer Pain Guideline, 2018.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "췌장 말기 환자 옥시 코돈 2정으로 잘 조절 되는 환자가 최근 칼로 베이는 듯한 통증? 처치는(2013년 동일)",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['2013'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['2013'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:09:40.351Z",
+   "chars": 540
+  }
+ ]
 }

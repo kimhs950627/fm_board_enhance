@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "청소년기 특발성 척추측만증은 Cobb 각도와 성장 가능성에 따라 치료 방침을 정한다. Cobb 각도가 20도 미만이면 3-6개월 간격으로 X-ray를 시행하며 경과관찰하는 것이 원칙이다. 20-40도는 보조기 사용을 고려하고, 40도 이상은 수술적 치료를 고려한다. 각도뿐 아니라 성장 속도와 진행 여부를 함께 평가해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "청소년기 특발성 척추측만증은 Cobb 각도와 성장 가능성에 따라 치료 방침을 정한다. Cobb 각도가 20도 미만이면 3-6개월 간격으로 X-ray를 시행하며 경과관찰하는 것이 원칙이다. 20-40도는 보조기 사용을 고려하고, 40도 이상은 수술적 치료를 고려한다. 각도뿐 아니라 성장 속도와 진행 여부를 함께 평가해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없다. 정답은 **Cobb 각 18° 청소년 특발성 척추측만증은 성장 가능성과 진행 여부를 평가하면서 관찰하고 추적 방사선촬영을 시행하는 것**이다. 18° 자체로 보조기나 수술을 시행하지 않는다.\n\n[보강] Cobb 각 10° 이상이면 척추측만증으로 분류하며, 18°는 일반적으로 경도 범위이다. 성장 중인 환자는 임상평가와 기립 전척추 X선으로 진행 여부를 추적하고, 실제 간격은 성장속도·초경·Risser 또는 Sanders 골성숙도·성별에 따라 정한다. 보조기는 대개 25° 전후 이상이면서 성장 여지가 있고 진행 위험이 높을 때 고려하며, 수술은 일반적으로 45–50° 이상 또는 빠른 진행에서 검토한다. 따라서 “20° 미만은 추적관찰”이라는 기존 개념은 대체로 맞지만 3–6개월 간격을 일률적으로 적용할 근거는 제한적이다.[94][97][108][111]\n\n[참고지침] 2016 SOSORT 척추측만증 보존치료 지침; 2026 SRS·SOSORT 보조기 연구 합의문.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "콥스앵글18도 xray f.u",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['xray'] extra=['x-ray']"
+ "rewrite_reject": "token_mismatch missing=['xray'] extra=['x-ray']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:00:50.609Z",
+   "chars": 511
+  }
+ ]
 }

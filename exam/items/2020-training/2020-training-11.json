@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "[내분비내과 / 신경과]\n알코올성 말초신경병: 발가락, 하지 부터 감각 저하 나타나 수개월~수년 지속 - 감각 저하, 근육 위축, 자율신경증상 - 비타민 결핍, 알코올 대사 물질 등으로 인한 신경 물질 손상 - 금주, 비타민B 보충, 재활\n검사 - 다발성 신경병증에 준하여 - 신경전도검사, 근전도검사\n=> Metformin 복용 - vit.B12 def. 가능성\nVitamin deficiency**\n- UC 로 설파살라진 복용 환자 결핍: vit B9 (folate)\n- 채식주의자 결핍: vit B12 (cobalamin), Zn\n- 음주: vit B1 결핍(thiamine) - Wernicke encephalopathy\n- metformin : vit B12 결핍\n- 결핵약: Isoniazid induced B6 deficiency (Pyridoxine)\n=> 음주, 메트포민 관련하여 vitamin 제제가 답일듯",
- "explanation_source": "원문",
+ "explanation": "[내분비내과 / 신경과]\n알코올성 말초신경병: 발가락, 하지 부터 감각 저하 나타나 수개월~수년 지속 - 감각 저하, 근육 위축, 자율신경증상 - 비타민 결핍, 알코올 대사 물질 등으로 인한 신경 물질 손상 - 금주, 비타민B 보충, 재활\n검사 - 다발성 신경병증에 준하여 - 신경전도검사, 근전도검사\n=> Metformin 복용 - vit.B12 def. 가능성\nVitamin deficiency**\n- UC 로 설파살라진 복용 환자 결핍: vit B9 (folate)\n- 채식주의자 결핍: vit B12 (cobalamin), Zn\n- 음주: vit B1 결핍(thiamine) - Wernicke encephalopathy\n- metformin : vit B12 결핍\n- 결핵약: Isoniazid induced B6 deficiency (Pyridoxine)\n=> 음주, 메트포민 관련하여 vitamin 제제가 답일듯\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4) NCV(신경전도검사)**이다. 양측 발바닥의 대칭성 감각저하와 화끈거림은 말초다발신경병증에 합당하며, 신경전도검사는 큰 섬유 침범과 축삭성·탈수초성 병변을 객관화하는 검사다.  \n[보강] 다만 이 환자는 당뇨병성 신경병증만으로 단정할 수 없다. 과음과 식사감소는 티아민(B1) 결핍을, 메트포르민은 비타민 B12 결핍을 시사하므로 혈청 B1·B12(필요 시 methylmalonic acid)를 함께 검사해야 한다. 작은 섬유병증에서는 NCV가 정상일 수 있어 임상검사와 원인 평가가 중요하다.[6][8]  \n[참고지침] 미국당뇨병학회 당뇨병 표준진료지침 2024; 미국임상내분비학회 당뇨병 포괄관리지침 2022.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -39,5 +39,14 @@
   "NCV",
   "Vitamin B1, B12"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:42.028Z",
+   "chars": 373
+  }
+ ]
 }

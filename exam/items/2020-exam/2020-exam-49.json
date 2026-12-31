@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "다형홍반은 감염이나 약물에 대한 반응성 홍반으로, 둥근 홍반성 구진이 표적모양으로 나타나고 소양증과 구강 소수포가 동반될 수 있다. 원인으로 단순포진바이러스와 약물, HLA 항원을 확인하며 HSV 관련이면 acyclovir 또는 valacyclovir로 치료한다. 결절홍반은 하지 전면의 압통성 결절이 대칭적으로 생기고 연쇄상구균, 결핵, 사르코이드증, IBD, 경구 피임약 등과 연관된다. 콜린성 두드러기는 심부체온 상승이 유발 요인이며 항히스타민제로 조절한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "다형홍반은 감염이나 약물에 대한 반응성 홍반으로, 둥근 홍반성 구진이 표적모양으로 나타나고 소양증과 구강 소수포가 동반될 수 있다. 원인으로 단순포진바이러스와 약물, HLA 항원을 확인하며 HSV 관련이면 acyclovir 또는 valacyclovir로 치료한다. 결절홍반은 하지 전면의 압통성 결절이 대칭적으로 생기고 연쇄상구균, 결핵, 사르코이드증, IBD, 경구 피임약 등과 연관된다. 콜린성 두드러기는 심부체온 상승이 유발 요인이며 항히스타민제로 조절한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 해설은 조건부로 맞다. 단순포진바이러스(HSV) 감염이 유발한 **재발성 다형홍반**에서는 acyclovir 또는 valacyclovir를 사용할 수 있으므로, 보기의 “다형홍반 치료—valacyclovir”가 HSV 관련 재발성 병변을 의미하면 정답이다. 그러나 모든 급성 다형홍반에 valacyclovir를 일률적으로 투여하는 것은 틀리다.  \n[보강] HSV 병력, 구순포진 선행, 반복 발생 여부를 확인한다. 재발성 HSV 연관 다형홍반은 항바이러스제의 장기 예방요법을 고려할 수 있지만, 단발성·원인불명 다형홍반에는 유발 약물 중단과 대증치료가 중심이다. 점막 침범이 심하거나 탈수·안구 침범이 있으면 Stevens-Johnson 증후군과 감별하여 즉시 전문진료가 필요하다. 결절홍반과 콜린성 두드러기는 별개 질환이다.  \n[참고지침] British Association of Dermatologists 다형홍반 지침 2011; American Academy of Family Physicians 피부질환 임상검토 2019\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "다형홍반 치료 valacyclovir",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['valacyclovir'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['valacyclovir'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:32.080Z",
+   "chars": 531
+  }
+ ]
 }

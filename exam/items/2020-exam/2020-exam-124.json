@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "Neer impingement는 견봉하 공간에서 회전근개가 압박되어 어깨 통증과 운동 제한이 생기는 질환이다. Neer test와 Hawkins test로 충돌을 평가하고, 통증 호, 야간통, 팔 거상 시 통증을 확인한다. 초기에는 휴식, NSAIDs, 물리치료, 견봉하 주사 등 보존적 치료를 시행한다. 보존적 치료에 반응하지 않으면 수술적 감압을 고려할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "Neer impingement는 견봉하 공간에서 회전근개가 압박되어 어깨 통증과 운동 제한이 생기는 질환이다. Neer test와 Hawkins test로 충돌을 평가하고, 통증 호, 야간통, 팔 거상 시 통증을 확인한다. 초기에는 휴식, NSAIDs, 물리치료, 견봉하 주사 등 보존적 치료를 시행한다. 보존적 치료에 반응하지 않으면 수술적 감압을 고려할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안이 없어 판정할 수 없다. 보기가 없으므로 개념상 정답은 **Neer impingement는 현재 subacromial pain syndrome으로 부르는 임상적 진단이며, 단일 검사보다 여러 유발검사와 감별진찰을 조합한다**이다.  \n[보강] Neer 검사와 Hawkins 검사는 보조적이며, painful arc·empty-can·저항성 외회전 등을 함께 평가하고 경추질환, 유착성 관절낭염, 회전근개 파열, 석회성 건염, 이두근 병변을 감별한다. 초기 치료는 교육, 활동조절, 진통제와 능동적 운동치료이다. 견봉하 스테로이드 주사는 운동이 어려운 심한 통증에서 단기 보조요법으로 고려할 수 있으나, 견봉하 감압술은 위약수술이나 운동치료보다 임상적 이득이 없어 routine으로 권고되지 않는다.[5][15][19][16]  \n[참고지침] 네덜란드 정형외과학회 견봉하 통증증후군 지침 2014·2026; BMJ 견봉하 감압술 임상진료지침 2019; JOSPT 회전근개 건병증 지침 2025.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "Neer impingement",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['impingement'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['impingement'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:00:46.733Z",
+   "chars": 513
+  }
+ ]
 }

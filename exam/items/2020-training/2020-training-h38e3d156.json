@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "KMC",
- "explanation": "[순환기내과] 발작성 심실상성 빈맥(PSVT) : 두근거림, 저혈압 - EKG narrow QRS, regular interval - IV adenosine, IV BB or CCB, Vagal maneuver, v/s unstable 이면 DC cardioversion\n예방 - BB, CCB, digitalis",
- "explanation_source": "KMC",
+ "explanation": "[순환기내과] 발작성 심실상성 빈맥(PSVT) : 두근거림, 저혈압 - EKG narrow QRS, regular interval - IV adenosine, IV BB or CCB, Vagal maneuver, v/s unstable 이면 DC cardioversion\n예방 - BB, CCB, digitalis\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **4번은 타당하다.** 사진은 QRS가 좁고 RR 간격이 규칙적인 약 150회/분의 규칙성 좁은 QRS 빈맥으로, 발작성 상심실성 빈맥(AVNRT 또는 AVRT)에 합당하다. 따라서 보기 중 새 정답은 **4) Adenosine 정맥 주사**이다. 다만 실제로 의식저하·쇼크·허혈성 흉통 등 혈역학적 불안정이 명확하면 동기화 심율동전환이 우선이며, 이 선택지는 보기에 없다.[3]\n\n[보강] 급성 처치는 먼저 미주신경자극술을 시도한 뒤, 지속되는 안정적 규칙성 좁은 QRS 빈맥에 아데노신 정맥주사가 1차 약제이다. 아데노신은 AV결절 의존성 회귀성 빈맥을 종료시키며, 일시적 AV 차단으로 심방조동이나 심방빈맥을 드러낼 수도 있다. Digoxin은 급성 PSVT 종료의 1차 약제가 아니고, 경구 verapamil·metoprolol은 응급 종료에 부적절하다. 전극도자절제술은 재발 예방 치료이지 첫 발작의 즉시 처치가 아니다.[9]\n\n[참고지침] 2025 American Heart Association 성인 심폐소생술·응급심혈관치료 지침; 2025 European Resuscitation Council 성인 전문소생술 지침; 2025 EHRA/ESC 약리학적 유발검사 합의문.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "여러 리드의 심전도 파형이 인쇄된 사진"
  ],
@@ -42,5 +42,14 @@
   "Adenosine 정맥 주사",
   "Metoprolol 경구 투여"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:09:05.986Z",
+   "chars": 621
+  }
+ ]
 }

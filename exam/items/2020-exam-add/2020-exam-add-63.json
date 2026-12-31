@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "류마티스 관절염은 자가면역성 다발 관절염으로 아침 강직, 대칭성 소관절 침범, RF 및 anti-CCP 양성 소견이 특징이다. 참고교재는 질병 경과를 조절하는 기본 치료로 DMARDs를 중심에 두고 NSAIDs와 스테로이드는 단기간 사용한다고 정리한다. 메토트렉세이트 불충분 시 하이드록시클로로퀸, 설파살라진, 생물학적 제제 병합을 고려하며, 메토트렉세이트 사용 중 빈혈은 엽산 결핍을 주의한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "류마티스 관절염은 자가면역성 다발 관절염으로 아침 강직, 대칭성 소관절 침범, RF 및 anti-CCP 양성 소견이 특징이다. 참고교재는 질병 경과를 조절하는 기본 치료로 DMARDs를 중심에 두고 NSAIDs와 스테로이드는 단기간 사용한다고 정리한다. 메토트렉세이트 불충분 시 하이드록시클로로퀸, 설파살라진, 생물학적 제제 병합을 고려하며, 메토트렉세이트 사용 중 빈혈은 엽산 결핍을 주의한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 정답은 **4) methotrexate**이다. 양측 손가락·손목의 대칭성 통증과 부종은 류마티스관절염을 시사하며, 질병 진행과 관절 손상을 늦추는 1차 conventional synthetic DMARD는 methotrexate이다. Etanercept도 DMARD이지만 일반적으로 methotrexate 단독 또는 병용의 초기 치료 실패·불충분 반응에서 고려한다.  \n[보강] NSAID인 celecoxib는 통증을 줄일 뿐 방사선학적 진행을 억제하지 못한다. Azathioprine은 류마티스관절염의 표준 1차 약제가 아니며, allopurinol은 통풍 치료제다. Klareskog 등의 무작위시험에서 etanercept- methotrexate 병용은 각 단독요법보다 질병활성 및 관절 손상 억제가 우수했지만, 이는 methotrexate를 대체한다는 뜻이 아니다.[46-1] Donahue 등의 체계적 문헌고찰도 생물학적 DMARD는 대체로 methotrexate 불충분 반응 후 병용한다고 정리한다.[61-1]  \n[참고지침] 2021 ACR Guideline for the Treatment of Rheumatoid Arthritis; 2019 EULAR Recommendations for RA Management.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -38,5 +38,14 @@
   "methotrexate",
   "allopurinol"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:03:26.963Z",
+   "chars": 667
+  }
+ ]
 }

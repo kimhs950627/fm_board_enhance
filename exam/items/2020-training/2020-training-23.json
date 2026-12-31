@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문 답",
- "explanation": "주요우울장애 (Major depressive disorder) : 2주, 하루종일 우울, 삶 흥미 감소, 불면, 정신초조, 체중감소/증가, 피로, 자책, 자살사건 포함 하루 삶이자가 자다가 정신 차리려고 살 피려고 '피자 사목자' -\nGDS\n* 애도 반응도 주요우울장애에 포함 됨\n치료 - SSRI (fluoxetine, sertraline, paroxetine, 성기능장애시 bupropion), *양극성장애에서 항우울치료x\n순환성 장애 (cyclothymic disorder, cyclothymia) : 조증 삽화보다 가벼운 경조증 + 주요우울증 삽화보다 가벼운 경우울증, '2년 이상'\n양극성 장애 (bipolar disorder) : 1형 (조증 삽화가 1번이라도), 2형 (주요우울삽화 + '경조증삽화) -\n치료 Lithium, 항경련제 (carbamazepine, valproate, lamotrigine), quetiapine",
- "explanation_source": "정신건강의학과",
+ "explanation": "주요우울장애 (Major depressive disorder) : 2주, 하루종일 우울, 삶 흥미 감소, 불면, 정신초조, 체중감소/증가, 피로, 자책, 자살사건 포함 하루 삶이자가 자다가 정신 차리려고 살 피려고 '피자 사목자' -\nGDS\n* 애도 반응도 주요우울장애에 포함 됨\n치료 - SSRI (fluoxetine, sertraline, paroxetine, 성기능장애시 bupropion), *양극성장애에서 항우울치료x\n순환성 장애 (cyclothymic disorder, cyclothymia) : 조증 삽화보다 가벼운 경조증 + 주요우울증 삽화보다 가벼운 경우울증, '2년 이상'\n양극성 장애 (bipolar disorder) : 1형 (조증 삽화가 1번이라도), 2형 (주요우울삽화 + '경조증삽화) -\n치료 Lithium, 항경련제 (carbamazepine, valproate, lamotrigine), quetiapine\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 정답은 **2) 노인우울척도 평가**이다. 2주간의 우울감과 의욕·활력 저하는 애도와 동반된 우울 증상에 해당하므로, 우선 우울 증상 선별 및 중증도 평가가 적절하다.  \n\n[보강] 친구의 사망 후 우울감이 있다는 이유만으로 주요우울장애를 확진할 수 없다. 주요우울장애는 우울감 또는 흥미·즐거움 저하를 포함한 충분한 증상 수, 거의 매일의 지속, 기능 저하 및 자살사고 등을 종합해 진단한다. 애도는 정상 반응일 수 있으나, 심한 증상·기능 저하·자살사고가 있으면 우울장애를 평가해야 한다.[30-1] 이 환자는 인지기능, 감각기능, 체중·사회적 지지가 보존되어 있어 간이정신상태검사, 영양평가, 일상생활수행능력 평가보다 노인우울척도가 우선이다. 기존 해설의 애도 반응을 곧바로 주요우울장애로 간주한 부분과 즉시 항우울제를 제시한 부분은 부적절하다. 양성 선별은 임상면담과 자살위험 평가로 확인한다.[31-1, 33-1]\n\n[참고지침] 미국예방서비스위원회 성인 우울증 선별 권고 2023; 캐나다 기분·불안치료 네트워크 주요우울장애 지침 업데이트 2024.[31-1, 33-1]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "정신건강의학과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "연명의료계획서 작성",
   "일상생활수행능력 평가"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:05:50.329Z",
+   "chars": 567
+  }
+ ]
 }

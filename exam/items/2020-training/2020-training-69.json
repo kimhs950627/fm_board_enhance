@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문",
- "explanation": "★ 두통 감별진단 : 원발성 (편두통, 긴장성 두통, 삼차 신경통, 군발두통), 이차성 (SAH, 뇌내출혈/ 뇌수막염/ 뇌종양)\n편두통: 전조증상 (시각), 박동성, 반나절 이상 - NSAIDs, triptan\n긴장성 두통: 압축성, 조이는 듯한, 저녁에 심함, 빨근 - NSAIDs\n삼차 신경통: 강한 전기가 찌르는 듯한, 한쪽 - 항뇌전증제 (carbamazepine)\n군발두통: 대부분 남성, 눈물, 콧물, 안구통증 동반 - 항뇌전증제 (carbamazepine)",
- "explanation_source": "신경과",
+ "explanation": "★ 두통 감별진단 : 원발성 (편두통, 긴장성 두통, 삼차 신경통, 군발두통), 이차성 (SAH, 뇌내출혈/ 뇌수막염/ 뇌종양)\n편두통: 전조증상 (시각), 박동성, 반나절 이상 - NSAIDs, triptan\n긴장성 두통: 압축성, 조이는 듯한, 저녁에 심함, 빨근 - NSAIDs\n삼차 신경통: 강한 전기가 찌르는 듯한, 한쪽 - 항뇌전증제 (carbamazepine)\n군발두통: 대부분 남성, 눈물, 콧물, 안구통증 동반 - 항뇌전증제 (carbamazepine)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 3) 긴장형두통**이다. 양측성 또는 머리를 띠로 조이는 듯한 압박감, 신체활동으로 악화되지 않는 양상, 구역·구토 및 신경학적 이상이 없는 점이 전형적이다. 군발두통은 일측 안와·측두부의 극심한 통증과 눈물·콧물 등 자율신경 증상이 동반되며, 편두통과도 다르다.  \n[보강] 이 환자는 5개월간 반복되는 양상으로 만성 긴장형두통 가능성이 있으나, 진단 전 진통제 사용 빈도와 수면·스트레스·우울·턱관절 증상을 확인한다. 급성 악화, 발열, 암·면역저하, 국소신경징후, 유두부종, 운동 시 악화가 있으면 이차성 두통 평가가 우선이다. 기존 해설 중 군발두통에 carbamazepine을 사용하는 내용은 틀렸으며, 급성기에는 산소·triptan, 예방에는 verapamil이 주로 사용된다.  \n[참고지침] 국제두통질환분류 제3판(ICHD-3), 2018; 대한두통학회 두통 진료지침, 2019.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "신경과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -31,5 +31,14 @@
   "거대세포동맥염"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['mmhg'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['mmhg'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:07:49.297Z",
+   "chars": 471
+  }
+ ]
 }

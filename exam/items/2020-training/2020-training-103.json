@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "[피부과]\n접촉성 피부염 (Contact dermatitis) : 어떠한 물질이 피부에 닿아서 자극이나 알레르기 반응이 일어나는 일종의 피부의 염증\n국소 스테로이드 약가: 1단계는 매우 강한 제제, 2~3단계는 강한 제제, 4~5단계는 중등도, 6~7단계는 약한 제제\n- 유·소아에게는 강도가 6~7단계의 약한 제제를 단기간 사용해도 효과적이지만, 체중에 비해 체표면적이 넓고 투과율이 높기 때문에 주의해야 한다.\n- 반면 성인은 얼굴을 제외한 나머지 부위에는 4~5단계, 중증이거나 손·발바닥 및 태선화된 병변은 1~3단계를 사용한다.\n- 단, 성인도 피부가 얇은 얼굴 부위나 경증에는 6단계 이하를 사용한다.\n출처: 메디칼업저버(http://www.monews.co.kr)\n답: 2) 1% hydrocortisone cream\n0.05% clobetasol cream (5단계), 1% hydrocortisone cream (7단계), 0.05% fluocinonide cream (5단계), 0.1% triamcinolone ointment (4단계), 0.1% methylprednisolone lotion (4단계)",
- "explanation_source": "원문",
+ "explanation": "[피부과]\n접촉성 피부염 (Contact dermatitis) : 어떠한 물질이 피부에 닿아서 자극이나 알레르기 반응이 일어나는 일종의 피부의 염증\n국소 스테로이드 약가: 1단계는 매우 강한 제제, 2~3단계는 강한 제제, 4~5단계는 중등도, 6~7단계는 약한 제제\n- 유·소아에게는 강도가 6~7단계의 약한 제제를 단기간 사용해도 효과적이지만, 체중에 비해 체표면적이 넓고 투과율이 높기 때문에 주의해야 한다.\n- 반면 성인은 얼굴을 제외한 나머지 부위에는 4~5단계, 중증이거나 손·발바닥 및 태선화된 병변은 1~3단계를 사용한다.\n- 단, 성인도 피부가 얇은 얼굴 부위나 경증에는 6단계 이하를 사용한다.\n출처: 메디칼업저버(http://www.monews.co.kr)\n답: 2) 1% hydrocortisone cream\n0.05% clobetasol cream (5단계), 1% hydrocortisone cream (7단계), 0.05% fluocinonide cream (5단계), 0.1% triamcinolone ointment (4단계), 0.1% methylprednisolone lotion (4단계)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 새 정답은 **2) 1% hydrocortisone cream**이다. 새 화장품 사용 후 얼굴에 발생한 가려운 구진·홍반은 급성 접촉피부염에 합당하며, 얼굴에는 저강도 국소 스테로이드가 적절하다.  \n[보강] 얼굴 피부는 흡수율과 위축 위험이 높으므로 clobetasol(1등급), fluocinonide(고강도), triamcinolone 0.1%(중등도)는 일차 선택이 아니다. 기존 해설의 “clobetasol·fluocinonide가 5단계”라는 분류는 부정확하다. 원인 화장품 중단과 보습이 우선이며, 지속·재발하면 첩포검사를 고려한다.[102][104][103]  \n[참고지침] 일본 아토피피부염 진료지침 2020; 유럽 접촉피부염학회 첩포검사 지침 2026; 유럽 아토피피부염 치료지침 2018.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "0.1% triamcinolone ointment",
   "0.1% methylprednisolone lotion"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:22.988Z",
+   "chars": 418
+  }
+ ]
 }

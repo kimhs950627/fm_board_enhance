@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "레이노 증후군(Raynaud's phenomenon) : 추위, 스트레스에 의해 말초혈관이 수축, 혈액 순환 장애\n'창백>청색>홍반'\n전신경화증(Systemic sclerosis) : 결합조직이 축적되어 피부가 딱딱, 두꺼워짐\n레이노 있음, 경화는 항상 손가락, 손부터 시작, 폐/신장 질환\n진단: anti-topoisomerase\n치료 : 레이노 현상 치료 - 따뜻, CCB (Nifedipine, Amlodipine, Diltiazem), ARB\ncf. Ginkgo biloba extract : 은행잎 추출물 - '기억력 개선'과 '혈행 개선' 두 가지에 도움을 줄 수 있음을 인정받았다.",
- "explanation_source": "류마티스내과",
+ "explanation": "레이노 증후군(Raynaud's phenomenon) : 추위, 스트레스에 의해 말초혈관이 수축, 혈액 순환 장애\n'창백>청색>홍반'\n전신경화증(Systemic sclerosis) : 결합조직이 축적되어 피부가 딱딱, 두꺼워짐\n레이노 있음, 경화는 항상 손가락, 손부터 시작, 폐/신장 질환\n진단: anti-topoisomerase\n치료 : 레이노 현상 치료 - 따뜻, CCB (Nifedipine, Amlodipine, Diltiazem), ARB\ncf. Ginkgo biloba extract : 은행잎 추출물 - '기억력 개선'과 '혈행 개선' 두 가지에 도움을 줄 수 있음을 인정받았다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4번 Nifedipine SR**이다. 추위에 유발되는 반복적인 손가락 창백과 감각저하는 일차성 레이노 현상에 합당하며, 디히드로피리딘계 칼슘통로차단제가 약물치료의 1차 선택이다.  \n[보강] 우선 보온, 장갑 사용, 흡연·혈관수축 약물 회피가 필요하고, 증상이 지속되거나 일상생활을 방해하면 니페디핀 서방형 또는 암로디핀을 고려한다. Sildenafil은 칼슘통로차단제에 반응이 불충분한 중증 또는 이차성 레이노 현상에서 고려되는 후속 선택이다. 손가락 궤양, 괴사, 비대칭 증상, 비정상 모세혈관, 관절염·피부경화가 있으면 전신경화증 등 결합조직질환을 평가하며 항핵항체와 손톱주름 모세혈관검사가 유용하다.  \n[참고지침] EULAR 전신경화증 치료 권고안, 2017; 2024 British Society for Rheumatology 전신경화증 지침.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "류마티스내과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "Nifedipine SR",
   "Ginkgo biloba extract"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:07:12.713Z",
+   "chars": 450
+  }
+ ]
 }

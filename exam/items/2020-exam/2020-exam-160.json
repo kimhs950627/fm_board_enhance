@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "Pooled analysis는 여러 개별연구의 실제 데이터를 모아 분석하는 연구방법으로, 분석 단위가 개별연구의 실제 데이터라는 점이 핵심이다. 출판된 요약 결과만 합치는 것이 아니라 원자료 수준에서 통합해 분석한다. 임상 질문은 PICO로 대상, 중재, 비교, 결과를 구조화하면 분명해진다. 치료 효과는 NNT, 위해는 NNH로 절대 발생률 차이를 이용해 해석할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "Pooled analysis는 여러 개별연구의 실제 데이터를 모아 분석하는 연구방법으로, 분석 단위가 개별연구의 실제 데이터라는 점이 핵심이다. 출판된 요약 결과만 합치는 것이 아니라 원자료 수준에서 통합해 분석한다. 임상 질문은 PICO로 대상, 중재, 비교, 결과를 구조화하면 분명해진다. 치료 효과는 NNT, 위해는 NNH로 절대 발생률 차이를 이용해 해석할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 개념상 정답은 **pooled analysis는 여러 연구의 결과 또는 자료를 합쳐 분석하는 포괄적 표현**이며, 반드시 원자료를 통합한다는 뜻은 아니다. 개별 환자 원자료를 통합하면 **individual participant data meta-analysis**라고 구체적으로 표현한다.  \n[보강] 기존 해설의 “pooled analysis는 실제 데이터를 모은다”는 설명은 지나치게 좁아 틀릴 수 있다. 연구별 요약통계치를 합치는 aggregate-data meta-analysis와 환자별 원자료를 합치는 IPD meta-analysis를 구분해야 한다. 단순히 자료를 합치기 전에는 대상, 중재, 비교, 결과의 임상적 동질성과 연구 간 이질성을 확인하고, 효과척도와 분석모형을 사전 규정한다. 환자 수준 자료를 이용한 분석은 연구별 군집효과도 고려해야 한다.[8]  \n[참고지침] Cochrane Handbook for Systematic Reviews of Interventions, version 6.5(2024); PRISMA 2020 statement.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "Pooled analysis",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "empty"
+ "rewrite_reject": "empty",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:15.093Z",
+   "chars": 577
+  }
+ ]
 }

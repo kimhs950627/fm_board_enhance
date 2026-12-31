@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "IGRA를 절대표준으로 두면 특이도는 표준검사에서 음성인 사람 중 대상검사도 음성인 비율로 정의된다. 주어진 자료에서는 IGRA 음성군이 TST 양성 중 IGRA 음성인 경우와 TST 음성 중 IGRA 음성인 경우로 구성되므로, 분모는 IGRA 음성 전체이고 분자는 그중 TST 음성인 경우가 된다. 민감도는 IGRA 양성군 중 TST 양성의 비율로 계산하는 것과 구별된다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "IGRA를 절대표준으로 두면 특이도는 표준검사에서 음성인 사람 중 대상검사도 음성인 비율로 정의된다. 주어진 자료에서는 IGRA 음성군이 TST 양성 중 IGRA 음성인 경우와 TST 음성 중 IGRA 음성인 경우로 구성되므로, 분모는 IGRA 음성 전체이고 분자는 그중 TST 음성인 경우가 된다. 민감도는 IGRA 양성군 중 TST 양성의 비율로 계산하는 것과 구별된다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 없음. 정답은 **투베르쿨린 피부반응검사(TST)의 특이도**다. 사용할 수 있는 계산기가 이 검사항목을 지원하지 않아 수치는 확인하지 못했다.\n\n[보강] 기존 해설의 분모·분자 개념은 맞다. 기준검사를 인터페론감마 분비검사(IGRA)로 가정하면, IGRA 음성자 중 TST도 음성인 사람의 비율을 구한다. 다만 실제 임상에서 IGRA는 잠복결핵감염의 절대표준이 아니므로, 이 문제의 가정에 따른 결과를 실제 TST의 확정적 특이도로 해석해서는 안 된다.[8]\n\n[참고지침] 미국 예방서비스특별위원회 잠복결핵감염 선별 권고, 2023.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -21,5 +21,14 @@
  "stem_clean": "결핵노출 환자에 TST 실시, 양성 500명 중 IGRA 양성 300명, 음성 500명중 IGRA 양상 100명 이었다. IGRA가 절대표준이라고 할 때 특이도를 구하라",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:03:18.207Z",
+   "chars": 315
+  }
+ ]
 }

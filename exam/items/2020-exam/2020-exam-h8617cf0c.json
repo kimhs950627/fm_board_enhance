@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": "없음",
- "explanation": "좌측 편측무시는 우측 두정엽 병변에서 흔히 나타나는 시공간 주의 결함이다. MCA 경색에서는 상지>하지 약화, 좌실어증, 우측 시지각 결함과 좌측 무시가 동반될 수 있다. 무시는 단순 감각소실과 달리 자극을 인지하지 못하는 주의·표상 문제로 평가한다. 뇌졸중 의심 시 onset time과 위험인자를 확인하고 영상검사로 허혈과 출혈을 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "좌측 편측무시는 우측 두정엽 병변에서 흔히 나타나는 시공간 주의 결함이다. MCA 경색에서는 상지>하지 약화, 좌실어증, 우측 시지각 결함과 좌측 무시가 동반될 수 있다. 무시는 단순 감각소실과 달리 자극을 인지하지 못하는 주의·표상 문제로 평가한다. 뇌졸중 의심 시 onset time과 위험인자를 확인하고 영상검사로 허혈과 출혈을 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없으므로 판정할 수 없다. 정답 개념은 **우측 두정엽 병변에 의한 좌측 편측무시(left hemispatial neglect)**이다.  \n[보강] 좌측 편측무시는 우측 반구, 특히 두정엽·측두두정 접합부 병변에서 흔한 주의장애로, 단순 좌측 감각저하나 좌측 동명반맹과 구별한다. 병변이 우측 중대뇌동맥 영역이면 좌측 편마비, 좌측 감각장애, 좌측 시야결손이 동반될 수 있다. 기존 해설의 “좌실어증”은 부정확하며, 실어증은 대개 우성 좌측 반구 병변에서 발생한다.  \n[참고지침] 미국심장협회/미국뇌졸중협회 성인 뇌졸중 재활·회복 지침, 2016.[10]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "Lt hemineglect 발생, 병변 Rt parietal",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['parietal'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['parietal'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:09:39.751Z",
+   "chars": 333
+  }
+ ]
 }

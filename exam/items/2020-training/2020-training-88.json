@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "신체증상장애, 신체형 장애 (Somatic symptom disorder) : 다양한 신체 증상 호소하나 합당한 소견 없음 - 신체화 장애, 전환 장애, 건강염려증, 신체 이형 장애, 통증 장애\n- 전환장애 (conversion disorder) : 병리적 이유 없이 신체기능이 실실되거나 변화를 가져오는 장애. 증상이 갑자기 나타나며 심리, 사회적 스트레스원이 심함 때 나타남.\n- 인위성장애 (Factitious disorder) : 뚜렷한 외부적인 이유 없이 신체적인 증상이나 심리적인 증상이 있다고 가장하거나 그러한 증상을 나타내는 것.\n- 신체이형장애 (Body dysmorphic disorder) : 실제 외모에 결점이 없거나 사소한 것임에도, 자신의 외모에 심한 결점이 있다고 생각- 반복적 성형 수술, 우울증, 사회적 고립, 심하면 자살\ncf. 연관문제: 79번",
- "explanation_source": "정신건강의학과",
+ "explanation": "신체증상장애, 신체형 장애 (Somatic symptom disorder) : 다양한 신체 증상 호소하나 합당한 소견 없음 - 신체화 장애, 전환 장애, 건강염려증, 신체 이형 장애, 통증 장애\n- 전환장애 (conversion disorder) : 병리적 이유 없이 신체기능이 실실되거나 변화를 가져오는 장애. 증상이 갑자기 나타나며 심리, 사회적 스트레스원이 심함 때 나타남.\n- 인위성장애 (Factitious disorder) : 뚜렷한 외부적인 이유 없이 신체적인 증상이나 심리적인 증상이 있다고 가장하거나 그러한 증상을 나타내는 것.\n- 신체이형장애 (Body dysmorphic disorder) : 실제 외모에 결점이 없거나 사소한 것임에도, 자신의 외모에 심한 결점이 있다고 생각- 반복적 성형 수술, 우울증, 사회적 고립, 심하면 자살\ncf. 연관문제: 79번\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) 신체증상장애(somatic symptom disorder)**이다. 복통·설사·관절통·두통 등 여러 신체증상이 지속되고, 검사상 이상이 없어도 질병에 대한 과도한 생각과 확신이 지속되는 양상은 신체증상장애에 가장 부합한다.[37]\n\n[보강] 기존 해설의 “합당한 소견이 없다”는 설명만으로 진단하는 것은 현재 기준과 다르다. 신체증상장애는 증상이 의학적으로 설명되는지와 무관하게, 증상에 대한 불균형적인 사고·높은 건강불안·과도한 시간과 행동이 동반되는지가 핵심이다. 신체증상이 없거나 경미하고 질병에 대한 불안이 주된 경우에는 질병불안장애를 선택하지만, 이 문항처럼 다수의 신체증상이 있으면 신체증상장애가 우선이다.[34][35]\n\n[참고지침] American Psychiatric Association, **DSM-5-TR, 2022**; World Health Organization, **ICD-11, 2019**.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "정신건강의학과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "신체이형장애 (body dysmorphic disorder)",
   "신체증상장애 (somatic symptom disorder)"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:08:23.918Z",
+   "chars": 488
+  }
+ ]
 }

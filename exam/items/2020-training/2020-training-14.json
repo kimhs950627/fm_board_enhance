@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "해설",
- "explanation": "★ 피로 감별진단 : 정신과 (일과성 피로, 우울증, 수면장애, 만성 피로증후군), 내분비 (애디슨, 갑상선저하증), 중앙, 호흡기 (폐결핵), 순환기 (빈혈, 울혈성 심장질환), 소화기 (만성 간염)\n고칼륨혈증 (Hyperkalemia) : K > 5.5 - 소변 나오지 않는 신부전, 심전도 tall T\n증상 : 사지마비, 구음장애, 감각 이상, GI 증상 - ACEi, spironolactone 연관\n치료 : Calcium gluconate (응급), Insulin+glucose, albuterol, thiazide, kalimate, dialysis\n* 고칼륨혈증 유발 약물 : ACEi/ARB, Spironolactone, beta-blocker, NSAIDs",
- "explanation_source": "신장내과",
+ "explanation": "★ 피로 감별진단 : 정신과 (일과성 피로, 우울증, 수면장애, 만성 피로증후군), 내분비 (애디슨, 갑상선저하증), 중앙, 호흡기 (폐결핵), 순환기 (빈혈, 울혈성 심장질환), 소화기 (만성 간염)\n고칼륨혈증 (Hyperkalemia) : K > 5.5 - 소변 나오지 않는 신부전, 심전도 tall T\n증상 : 사지마비, 구음장애, 감각 이상, GI 증상 - ACEi, spironolactone 연관\n치료 : Calcium gluconate (응급), Insulin+glucose, albuterol, thiazide, kalimate, dialysis\n* 고칼륨혈증 유발 약물 : ACEi/ARB, Spironolactone, beta-blocker, NSAIDs\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 3) 칼륨**이다. 티아지드 복용 후 피로와 사지 근력저하가 발생했으므로 티아지드 유발 신장성 칼륨 소실에 의한 저칼륨혈증이 가장 먼저 의심된다. 기존 해설의 고칼륨혈증 설명은 이 증례의 핵심과 맞지 않으며, ACE 억제제의 칼륨 상승 가능성만으로 정답이 바뀌지는 않는다.[29]  \n[보강] 혈청 전해질을 우선 확인하면서 나트륨·마그네슘·중탄산염·크레아티닌과 심전도를 함께 평가한다. 티아지드는 저칼륨혈증뿐 아니라 저나트륨혈증을 일으킬 수 있으므로 나트륨도 감별검사에 포함되지만, 약물과 근력저하의 조합에서는 칼륨이 가장 적합하다. 중증 저칼륨혈증, 심전도 변화, 진행성 근력저하 또는 호흡근 침범이 있으면 즉시 교정과 모니터링이 필요하다.[30]  \n[참고지침] 2025 AHA/ACC 고혈압 진료지침; 2024 European Society of Cardiology 고혈압 지침.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "신장내과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -39,5 +39,14 @@
   "포도당",
   "나트륨"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:05:29.958Z",
+   "chars": 466
+  }
+ ]
 }

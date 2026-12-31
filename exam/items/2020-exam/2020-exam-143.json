@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "제시된 참고자료에는 신경인지장애의 정의·진단기준·치료와 donepezil의 적응·용량·부작용에 관한 임상 내용이 포함되어 있지 않다. 따라서 치매에서 donepezil을 언제 시작하고 어떻게 조절하는지를 자료만으로 단정할 수 없다. 보기 복원이 없으므로 특정 선택지를 정답으로 지목하지 않고, 콜린에스테라제 억제제는 인지증상 완화 목적으로 고려되며 원인과 동반질환, 이상반응을 함께 평가한다는 원칙만 정리한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "제시된 참고자료에는 신경인지장애의 정의·진단기준·치료와 donepezil의 적응·용량·부작용에 관한 임상 내용이 포함되어 있지 않다. 따라서 치매에서 donepezil을 언제 시작하고 어떻게 조절하는지를 자료만으로 단정할 수 없다. 보기 복원이 없으므로 특정 선택지를 정답으로 지목하지 않고, 콜린에스테라제 억제제는 인지증상 완화 목적으로 고려되며 원인과 동반질환, 이상반응을 함께 평가한다는 원칙만 정리한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 맞고 틀림을 판정할 수 없다. 보기가 없으므로 특정 번호는 결정할 수 없으며, 개념상 정답은 **알츠하이머병의 경도–중등도 치매에서 donepezil을 고려하고, 효과와 내약성을 재평가하며 지속하는 것**이다. 중등도 파킨슨병 치매에도 아세틸콜린에스터레이스 억제제를 권고할 수 있다.[6]  \n[보강] donepezil은 병의 진행을 멈추는 약이 아니라 인지·기능 증상을 완화하는 약이다. 위장관 증상, 서맥·실신, 체중감소, 수면장애와 약물상호작용을 확인해야 하며, 효과가 없다는 이유만으로 즉시 중단하기보다 부작용과 환자·보호자 목표를 함께 평가한다. 알츠하이머병인지 루이소체·파킨슨병 치매인지에 따라 근거와 허가가 다르므로 원인 진단이 선행된다.  \n[참고지침] 이탈리아 치매·경도인지장애 지침 2024; 파킨슨병 치매 근거기반 지침 2006.[6][10]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "치매 donezepil",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['donezepil'] extra=['donepezil']"
+ "rewrite_reject": "token_mismatch missing=['donezepil'] extra=['donepezil']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:09:23.130Z",
+   "chars": 450
+  }
+ ]
 }

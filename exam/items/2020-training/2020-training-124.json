@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문 답(변경)",
- "explanation": "[소화기내과]\nCRP 34.91, WBC 10k 이상, 발열, CT 상 RLQ area thickness -> Acute appendicitis\n급성 충수돌기염 (Acute appendicitis) : 복통 (내장성, 배꼽에서 시작, RLQ) - 압통, RLQ Td, rTd, Rovsing's sign - USG 7mm 이상 눌리지 않음, CT periappendiceal inflammation - 수술 (appendectomy)\n크론병 : Diarrhea, RLQ pain, 배변시 와화, Wt. loss - transmural, longitudinal, Rt. 에 호발, skipped lesion, Cobble stone appearance - sigmoidoscopy with Bx.\n치료 : 5ASA (mesalazine, sulfasalazine), steroid, Azathioprine, 6-Mercaptopurine, Methotrexate\ncf. 궤양성대장염 : mucosa, submucosa 국한, Lt 호발, lead-pipe, toxic megacolon\n감염성 창자염 : 소화관의 염증상태를 말하며, 소장의 염증 및 대장의 염증상태를 포함한다. 박테리아, 바이러스, 복수, 곰팡이균 등 다양한 원인에 의해 감염이 발생할 수 있습니다. 오심, 구토, 복부통증, 열감이 있을 수 있으며 잦은 설사를 동반한 것이 특징\n답: 5) 급성 충수돌기염*: 복통 위치가 안 맞는데, 나머지가 답이 될만한게... 크론은 보통 CT 안찍?\n=> 4) 감염성 창자염 [2023/01/25 답 변경]",
- "explanation_source": "소화기내과",
+ "explanation": "[소화기내과]\nCRP 34.91, WBC 10k 이상, 발열, CT 상 RLQ area thickness -> Acute appendicitis\n급성 충수돌기염 (Acute appendicitis) : 복통 (내장성, 배꼽에서 시작, RLQ) - 압통, RLQ Td, rTd, Rovsing's sign - USG 7mm 이상 눌리지 않음, CT periappendiceal inflammation - 수술 (appendectomy)\n크론병 : Diarrhea, RLQ pain, 배변시 와화, Wt. loss - transmural, longitudinal, Rt. 에 호발, skipped lesion, Cobble stone appearance - sigmoidoscopy with Bx.\n치료 : 5ASA (mesalazine, sulfasalazine), steroid, Azathioprine, 6-Mercaptopurine, Methotrexate\ncf. 궤양성대장염 : mucosa, submucosa 국한, Lt 호발, lead-pipe, toxic megacolon\n감염성 창자염 : 소화관의 염증상태를 말하며, 소장의 염증 및 대장의 염증상태를 포함한다. 박테리아, 바이러스, 복수, 곰팡이균 등 다양한 원인에 의해 감염이 발생할 수 있습니다. 오심, 구토, 복부통증, 열감이 있을 수 있으며 잦은 설사를 동반한 것이 특징\n답: 5) 급성 충수돌기염*: 복통 위치가 안 맞는데, 나머지가 답이 될만한게... 크론은 보통 CT 안찍?\n=> 4) 감염성 창자염 [2023/01/25 답 변경]\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **4번은 맞다. 새 정답은 4) 감염성 창자염**이다. CT에서 충수의 뚜렷한 확장이나 충수 주위 지방침윤보다는 맹장–상행결장 중심의 장벽 부종·비후가 보이며, 발열과 급성 수양성 설사가 동반되어 감염성 장염 또는 우측 결장염에 합당하다. 고령자는 충수염에서도 증상이 비전형적일 수 있으므로 CT 판독상 충수 소견이 핵심이다.\n\n[보강] 기존 해설의 “RLQ 장벽 비후이므로 급성 충수염”이라는 판단은 부정확하다. 충수염의 CT 기준은 충수 직경 증가(대개 >6 mm), 충수벽 비후, 충수 주위 지방침윤, 충수결석 또는 국소 액체저류이며, 인접 장벽 비후만으로 진단할 수 없다. 반대로 급성 발열·구토·수양성 설사와 압통·반발압통이 없는 임상상은 감염성 장염을 지지한다. 고령과 전신 염증반응을 고려해 탈수·신기능을 평가하고, 발열이 있는 설사에서는 *Salmonella*, *Shigella*, *Campylobacter*, *Yersinia*, *Clostridioides difficile*, STEC 검사를 임상·역학 위험도에 따라 고려한다.[7][8]\n\n[참고지침] 2017 IDSA 감염성 설사 진단·관리 지침; 2024 IDSA 복잡성 복강내 감염 영상 지침; 2020 고령자 급성 충수염 SIFIPAC/WSES/SICG/SIMEU 지침.[3][9]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "소화기내과+vera",
  "images_hint": [
   "복부 CT 이미지 2장"
  ],
@@ -37,5 +37,14 @@
  "rewrite_reject": "token_mismatch missing=['1.15', '1.73', '10360', '11.4', '11.7'] extra=[]",
  "images": [
   "exam/images/2020-training/p0155-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:05:13.817Z",
+   "chars": 666
+  }
  ]
 }

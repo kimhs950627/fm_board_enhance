@@ -5,8 +5,8 @@
  "options": [],
  "answer": "benzyl peroxide",
  "answer_source": "원문",
- "explanation": "여드름은 면포, 구진, 결절 등이 생기는 모낭피지선 질환으로 염증과 피지 분비, 세균 집락이 관여한다. 임신을 준비 중인 경우 국소 benzoyl peroxide나 azelaic acid처럼 비교적 안전하게 고려되는 약제를 우선 생각한다. 경구 tetracycline계, isotretinoin, 국소 retinoid는 임신과 관련해 주의가 필요하다. 염증 정도와 병변 범위를 평가해 국소 치료와 안전한 전신 치료를 단계적으로 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "여드름은 면포, 구진, 결절 등이 생기는 모낭피지선 질환으로 염증과 피지 분비, 세균 집락이 관여한다. 임신을 준비 중인 경우 국소 benzoyl peroxide나 azelaic acid처럼 비교적 안전하게 고려되는 약제를 우선 생각한다. 경구 tetracycline계, isotretinoin, 국소 retinoid는 임신과 관련해 주의가 필요하다. 염증 정도와 병변 범위를 평가해 국소 치료와 안전한 전신 치료를 단계적으로 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **benzoyl peroxide는 대체로 맞다.** 새 정답은 **임신을 준비 중인 중등도 이하 염증성 여드름에서 국소 benzoyl peroxide(또는 azelaic acid)**이다. 다만 구진·결절이 많아 중증이면 benzoyl peroxide 단독으로 충분하지 않을 수 있다.\n\n[보강] 임신을 계획하는 경우 국소 benzoyl peroxide와 azelaic acid는 전신 흡수가 적어 우선 고려할 수 있다. 국소·경구 retinoid와 tetracycline계 약제는 피하며, isotretinoin은 임신뿐 아니라 임신 시도 중에도 금기이다. 결절성 병변이 광범위하거나 흉터 위험이 높으면 피부과 협진과 임신 중 사용 가능한 전신 치료를 검토한다. 국소 항생제를 사용한다면 내성 예방을 위해 benzoyl peroxide와 병용하며 단독 장기 사용은 피한다.[61][62][66]\n\n[참고지침] 2024 American Academy of Dermatology 여드름 진료지침; 2026 EuroGuiDerm 여드름 지침.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "answer_uncertain",
@@ -23,5 +23,14 @@
  "stem_clean": "30세 여자 환자가 얼굴과 목의 붉은 병변을 주소로 내원하였다. 구진, 결절, 면포가 관찰된다. 임신을 준비 중이다. 치료는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:00:50.586Z",
+   "chars": 542
+  }
+ ]
 }

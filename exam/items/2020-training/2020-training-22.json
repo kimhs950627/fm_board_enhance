@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "원문 답",
- "explanation": "음낭 수종 (hydrocele) : tunica vaginalis 내에 장액성 액체가 고임, processus vaginalis 의 발생학적 폐쇄\n생후 1-2년 내에 사라짐\n검사: 투과조명검사 (transillumination) - 빛이 투과하는 무통성 종물\n1세 이전이고 탈장 없으면 지켜 볼 수 있으며, 1-2세 이후 보통 수술 (고위 결찰, high ligation)\n=> 무통, 빛 투과 -> 음낭 수종, 아직 2세 안되었으므로 관찰",
- "explanation_source": "비뇨의학과",
+ "explanation": "음낭 수종 (hydrocele) : tunica vaginalis 내에 장액성 액체가 고임, processus vaginalis 의 발생학적 폐쇄\n생후 1-2년 내에 사라짐\n검사: 투과조명검사 (transillumination) - 빛이 투과하는 무통성 종물\n1세 이전이고 탈장 없으면 지켜 볼 수 있으며, 1-2세 이후 보통 수술 (고위 결찰, high ligation)\n=> 무통, 빛 투과 -> 음낭 수종, 아직 2세 안되었으므로 관찰\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 정답은 **1) 2세까지 관찰**이다. 시간에 따라 크기가 변하고 무통성이며 투과조명 양성인 소견은 개방된 초상돌기(processus vaginalis)에 의한 **교통성 음낭수종**에 합당하다.  \n\n[보강] 영아 음낭수종은 대부분 자연 소실하므로, 탈장·감돈·고환 이상·긴장성 또는 급격한 확대가 없으면 관찰이 우선이다. 최근 유럽소아비뇨기과 지침도 수종의 초기 접근으로 관찰을 권고한다.[3-1] 흡인은 재발과 감염 위험 때문에 표준 치료가 아니며, 지속되거나 탈장이 동반되면 고위결찰술을 고려한다. 기존 해설의 “1–2세 이후 보통 수술”은 일반적 설명이나, 정확한 시점은 임상 경과에 따라 결정한다.  \n\n[참고지침] 유럽비뇨기과학회/유럽소아비뇨기과학회 소아비뇨기과 지침 2024; 소아 음낭수종 자연경과 연구.[3-1, 5-1]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "비뇨의학과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "고위결찰술",
   "고환고정술"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:05:50.320Z",
+   "chars": 434
+  }
+ ]
 }

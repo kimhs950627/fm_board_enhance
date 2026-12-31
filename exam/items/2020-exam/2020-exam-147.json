@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "뇌졸중 의심 환자에서는 발병 후 경과가 항혈소판제 선택을 좌우한다. 참고자료에 따르면 4.5시간 이내에는 tPA를 우선하고, 4.5시간 이후에는 aspirin을 사용하며, aspirin은 300mg loading 후 다음날부터 100mg/day로 유지한다. NIHSS 3점 이하이면서 24시간 이내 내원한 경우 DAPT를 21일간 유지한 뒤 단일 항혈소판제로 전환하고, NIHSS 4점 이상이거나 24시간 이상 경과한 경우 aspirin loading 단독을 사용한다. 심인성 원인이 확인되면 항응고 치료를 고려하며, 급성기 혈압·혈당·statin 치료 목표도 함께 관리한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "뇌졸중 의심 환자에서는 발병 후 경과가 항혈소판제 선택을 좌우한다. 참고자료에 따르면 4.5시간 이내에는 tPA를 우선하고, 4.5시간 이후에는 aspirin을 사용하며, aspirin은 300mg loading 후 다음날부터 100mg/day로 유지한다. NIHSS 3점 이하이면서 24시간 이내 내원한 경우 DAPT를 21일간 유지한 뒤 단일 항혈소판제로 전환하고, NIHSS 4점 이상이거나 24시간 이상 경과한 경우 aspirin loading 단독을 사용한다. 심인성 원인이 확인되면 항응고 치료를 고려하며, 급성기 혈압·혈당·statin 치료 목표도 함께 관리한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 해설은 **일부만 맞고, “4.5시간 이후 aspirin”이라는 표현은 틀리다.** 정답 개념은 급성 허혈뇌졸중에서 재관류치료 적응증을 먼저 평가하고, 정맥 혈전용해를 시행했다면 일반적으로 24시간 뒤 영상 확인 후 항혈소판제를 시작하는 것이다. 비혈전용해 환자는 aspirin을 발병 24~48시간 내 투여한다.  \n[보강] 경증 비심인성 뇌졸중 또는 고위험 일과성 허혈발작에서 NIHSS 3점 이하이고 24시간 이내라면 aspirin+clopidogrel을 21일간 사용 후 단독요법으로 전환한다. 24시간 이후 72시간까지의 DAPT 근거는 죽상경화성 병변을 가진 선택된 경증 환자에 국한되므로 일반화하면 안 된다. 심방세동이면 항혈소판제가 아니라 항응고 전략을 검토한다.[7] [10] [11]  \n[참고지침] 2022 대한뇌졸중학회 급성 허혈뇌졸중 항혈전치료 지침; 2026 AHA/ASA 경증 허혈뇌졸중 전문가 지침.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "ocr",
@@ -20,5 +20,14 @@
  "stem_clean": "Storke.. aspirin주기",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['storke'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['storke'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:14.102Z",
+   "chars": 475
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "성장기 척추측만증은 Cobb 각도와 성장 잔여량을 함께 고려해 치료 방향을 정한다. 20도 미만은 3~6개월마다 X-ray로 경과관찰하고, 20~40도는 보조기를 고려하며, 40도 이상은 수술적 치료를 고려한다. 정상 발육과 2차 성징이 확인된 경우에도 성장 중에는 각도 변화를 추적하는 것이 중요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "성장기 척추측만증은 Cobb 각도와 성장 잔여량을 함께 고려해 치료 방향을 정한다. 20도 미만은 3~6개월마다 X-ray로 경과관찰하고, 20~40도는 보조기를 고려하며, 40도 이상은 수술적 치료를 고려한다. 정상 발육과 2차 성징이 확인된 경우에도 성장 중에는 각도 변화를 추적하는 것이 중요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 정답은 **3) 6개월 후 추적 X-ray**이다. 15세이고 Cobb 각도 18도인 성장기 특발성 척추측만증은 즉시 보조기나 수술 대상이 아니며, 성장 잔여량을 고려한 주기적 영상 추적이 적절하다.  \n[보강] 10도 이상이면 방사선학적 측만증으로 분류하므로 단순히 안심시키는 1번은 부적절하다. 일반적으로 20도 미만은 관찰, 약 20~40도는 성장 정도와 진행에 따라 보조기를 고려하며, 수술은 대개 45~50도 이상에서 검토한다. 5년 후 추적은 성장기 진행을 놓칠 수 있다. 추적 시 Cobb 각도의 증가, 골격 성숙도, 초경 여부와 성장속도를 함께 확인하며, 각도가 빠르게 증가하거나 신경학적 이상·비전형적 통증이 있으면 정형외과 평가가 필요하다.  \n[참고지침] SOSORT Guidelines for Orthopaedic and Rehabilitation Treatment of Idiopathic Scoliosis During Growth, 2016; Scoliosis Research Society 관찰·보조기 치료 원칙.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -38,5 +38,14 @@
   "흉추 보조기",
   "수술"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:03:26.982Z",
+   "chars": 558
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "답",
- "explanation": "[순환기내과]\n★ 두근거림: 심장 (생리적, PSVT, 조기심실수축 / 판막), 빈혈, 내분비 (크롬세포친화종, 갑상선항진증, 저혈당, 폐경후증후군)\nEKG 가 irregular -> AF\n심방세동 (Atrial fibrillation) : 심방 내 여러 부위 빠르고 불규칙적 - 류마티스성 심질환, 퇴행성 승모판 질환\nEKG : P QRS 모두 불규칙 (Irregularly irregular) ; 심방내 혈전 (류마티스성 심질환)\n치료 : 급성 - 심실 박동수 조절 (BB, CCB (verapamil, diltiazem)), cardioversion, anticoagulation\n만성 - BB, CCB (diltiazem, verapamil, digoxin), anticoagulation (warfarin or Dabigatran, Rivaroxaban, Apixaban)\n* Indication : CHA2DS2-VASc score 2점 이상",
- "explanation_source": "순환기내과",
+ "explanation": "[순환기내과]\n★ 두근거림: 심장 (생리적, PSVT, 조기심실수축 / 판막), 빈혈, 내분비 (크롬세포친화종, 갑상선항진증, 저혈당, 폐경후증후군)\nEKG 가 irregular -> AF\n심방세동 (Atrial fibrillation) : 심방 내 여러 부위 빠르고 불규칙적 - 류마티스성 심질환, 퇴행성 승모판 질환\nEKG : P QRS 모두 불규칙 (Irregularly irregular) ; 심방내 혈전 (류마티스성 심질환)\n치료 : 급성 - 심실 박동수 조절 (BB, CCB (verapamil, diltiazem)), cardioversion, anticoagulation\n만성 - BB, CCB (diltiazem, verapamil, digoxin), anticoagulation (warfarin or Dabigatran, Rivaroxaban, Apixaban)\n* Indication : CHA2DS2-VASc score 2점 이상\n\n【Vera Health 재추론 보강】\n[정답확인] **기존 가답안은 맞다. 2) Warfarin(와파린)**이다. 사진은 R-R 간격이 불규칙하고 뚜렷한 P파가 보이지 않아 심방세동에 합당하다. 다만 사진 해상도가 낮아 원본 심전도로 확인하는 것이 좋다.\n\n[보강] 고혈압과 당뇨가 있어 뇌졸중 예방을 위한 경구 항응고가 권고된다. 심방세동의 핵심 소견은 **P파의 소실과 불규칙한 R-R 간격**이므로, 기존 해설의 “P와 QRS가 모두 불규칙”이라는 표현은 부정확하다. 아스피린이나 클로피도그렐은 항응고제를 대체하지 못하며, 아미오다론은 뇌졸중 예방제가 아니다.[8][9]\n\n\n\n와파린은 보기 중 적절한 선택이며, 사용 시 국제표준화비율(INR)을 추적해 출혈 위험을 관리한다.[33]\n\n[참고지침] 아시아태평양부정맥학회 심방세동 뇌졸중 예방 지침 2021, 유럽심장학회 심방세동 지침 2024. **핵심 요점:** 실제 진료에서는 기계판막이나 중등도 이상 승모판협착이 없다면 직접경구항응고제가 와파린보다 우선된다.[8][3]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "순환기내과+vera",
  "images_hint": [
   "심전도 파형이 표시된 모니터 화면",
   "4개의 리드가 나란히 기록된 심전도 스트립",
@@ -46,5 +46,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2020-training/p0042-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:06:24.074Z",
+   "chars": 499
+  }
  ]
 }

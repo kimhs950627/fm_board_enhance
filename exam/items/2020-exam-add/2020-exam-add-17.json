@@ -9,8 +9,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "강박장애는 반복되는 강박사고와 이를 중화하려는 강박행동이 과도해 일상 기능을 저해하는 상태로, 자아동질적인 강박성 인격장애와 감별한다. 치료는 노출 및 반응 방지 같은 행동치료와 약물치료를 병행하며 증상 심도와 기능장애에 따라 강도를 조정한다. 치료 반응까지 시간이 걸릴 수 있어 충분한 기간 유지와 재발 예방 계획이 중요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "강박장애는 반복되는 강박사고와 이를 중화하려는 강박행동이 과도해 일상 기능을 저해하는 상태로, 자아동질적인 강박성 인격장애와 감별한다. 치료는 노출 및 반응 방지 같은 행동치료와 약물치료를 병행하며 증상 심도와 기능장애에 따라 강도를 조정한다. 치료 반응까지 시간이 걸릴 수 있어 충분한 기간 유지와 재발 예방 계획이 중요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 확인할 수 없다. 새 정답은 **3번 보기의 paroxetine 또는 sertraline 같은 선택적 세로토닌 재흡수 억제제(SSRI)**이며, 행동치료로는 노출 및 반응방지(ERP)가 일차 치료이다. 보기에서 하나만 고르면 SSRI를 선택한다.\n\n[보강] 가스레인지와 문을 반복 확인하는 행동은 불안을 줄이기 위한 강박행동으로 강박장애에 합당하다. 클로나제팜은 일차 치료가 아니고 의존·진정 위험 때문에 장기 치료제로 적절하지 않다. 카바마제핀은 강박장애의 표준 치료가 아니다. SSRI는 충분한 용량과 기간이 필요하며, 반응이 불충분하면 진단·순응도를 재검토한 뒤 ERP 병합을 고려한다.[52] [43]\n\n[참고지침] Brazilian Research Consortium 성인 강박장애 치료지침, 2023; International Treatment-Refractory OCD 관련 국제 합의·치료 문헌, 2019.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -32,5 +32,14 @@
   "cabamazepin",
   "paroxetine? Sertraline?"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:02:17.949Z",
+   "chars": 483
+  }
+ ]
 }

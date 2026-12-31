@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "[호흡기내과]\n★ 가슴통증 감별진단 : 심혈관 (안정형 협심증, 불안정형 협심증, 심근경색 / 심장막염, 대동맥파열), 폐 (폐렴, 폐색전증, 기흉), 소화기 (역류성 식도염, 소화성 궤양), 기타 (대상포진, 갈비연골염, 불안/우울)\n긴장 기흉 (Tension pneumothorax) : chest 손상, pleural pr. 가 대기압보다 높아짐 - 호흡 곤란, shock (hypotension, 의식 저하), mediastinal deviation, LS 감소, 피부밑 공기층\n치료 : Large bore needle aspiration (2nd ICS, midclavicular line), O2, tube drainage\n외상성 기흉 (Traumatic pneumothorax) : penetrating trauma - 대부분 흉관 삽관\ncf. 이차성 기흉 (Secondary pneumothorax) : 대부분 COPD - 흉관삽입\n=> '오토바이에 부딪히면서' - 외상성 기흉으로 생각하라 했듯. 흉관 삽관",
- "explanation_source": "호흡기내과",
+ "explanation": "[호흡기내과]\n★ 가슴통증 감별진단 : 심혈관 (안정형 협심증, 불안정형 협심증, 심근경색 / 심장막염, 대동맥파열), 폐 (폐렴, 폐색전증, 기흉), 소화기 (역류성 식도염, 소화성 궤양), 기타 (대상포진, 갈비연골염, 불안/우울)\n긴장 기흉 (Tension pneumothorax) : chest 손상, pleural pr. 가 대기압보다 높아짐 - 호흡 곤란, shock (hypotension, 의식 저하), mediastinal deviation, LS 감소, 피부밑 공기층\n치료 : Large bore needle aspiration (2nd ICS, midclavicular line), O2, tube drainage\n외상성 기흉 (Traumatic pneumothorax) : penetrating trauma - 대부분 흉관 삽관\ncf. 이차성 기흉 (Secondary pneumothorax) : 대부분 COPD - 흉관삽입\n=> '오토바이에 부딪히면서' - 외상성 기흉으로 생각하라 했듯. 흉관 삽관\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. ⑤ 14–16 gauge 카테터를 흉막강에 삽입**한다. 외상 후 심한 호흡곤란과 왼쪽 호흡음 감소가 있어 긴장성 기흉을 의심한 응급 감압이 가장 적절하다.\n\n[보강] 혈압이 정상이어도 긴장성 기흉을 배제할 수 없다. 다만 제시된 소견만으로 확진되지는 않으며, 혈흉 등도 감별해야 한다. 긴장성 기흉이 강하게 의심되면 X선 촬영 때문에 감압을 지연하지 않고, 이후 흉관 배액과 반응 재평가가 필요하다. 임상적으로 안정적이고 긴장 소견이 불분명하면 신속한 침상 초음파나 X선 평가가 가능하다.[3][13]\n\n[참고지침] *Guidelines for Essential Trauma Care*, 제2판, 2026. 국내에서 직접 적용할 수 있는 지침은 검색 결과 확인되지 않았다.[3]\n\n**임상 핵심:** 이 문항은 중증 호흡곤란을 긴장성 기흉의 단서로 해석할 때 ⑤가 최선이며, 감압 후 흉관 배액을 이어가는 것이 권고된다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "호흡기내과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "O2 nasal prong 0.5L/min 공급",
   "14-16 gauge 카테터를 흉막강에 삽입"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:06:11.254Z",
+   "chars": 481
+  }
+ ]
 }

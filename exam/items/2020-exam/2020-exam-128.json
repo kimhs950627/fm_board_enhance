@@ -5,8 +5,8 @@
  "options": [],
  "answer": "기계장폐쇄",
  "answer_source": "원문",
- "explanation": "step-ladder sign은 서로 높이가 다른 다수의 공기-액체 level이 계단처럼 보이는 소견으로, 기계적 소장폐색을 시사한다. 다만 X-ray 특이도가 제한적이어서 복부 CT로 폐색 위치와 원인을 확인한다. 마비성 장폐색은 비교적 같은 높이의 level과 소장·대장 gas가 동반되는 양상으로 감별에 도움을 준다. 치료는 수액 공급과 비위관 감압을 우선하고, 종양 등 원인에 따라 stent나 수술적 치료를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "step-ladder sign은 서로 높이가 다른 다수의 공기-액체 level이 계단처럼 보이는 소견으로, 기계적 소장폐색을 시사한다. 다만 X-ray 특이도가 제한적이어서 복부 CT로 폐색 위치와 원인을 확인한다. 마비성 장폐색은 비교적 같은 높이의 level과 소장·대장 gas가 동반되는 양상으로 감별에 도움을 준다. 치료는 수액 공급과 비위관 감압을 우선하고, 종양 등 원인에 따라 stent나 수술적 치료를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **부분적으로 맞다.** 새 정답은 “기계적 소장폐색, 특히 다발성 소장 공기-액체층을 보이는 장폐색”이다. Step-ladder sign은 기계적 소장폐색을 시사하지만, 단순 복부 X선만으로 원인·중증도·교액 여부까지 확정할 수는 없다.  \n[보강] 마비성 장폐색에서도 공기-액체층이 나타날 수 있으므로, 소장 확장과 대장 가스의 분포, 임상 복막자극, 수술력 및 탈장 여부를 함께 평가한다. 현재는 조영증강 복부 CT가 전환점, 폐색 원인, 폐색고리, 허혈 및 천공을 평가하는 핵심 검사이며, CT에서 폐색·허혈 또는 천공 소견이 보이면 조기 외과 평가가 필요하다.[23] 초기 처치는 금식, 정맥 수액, 전해질 교정 및 선택적 비위관 감압이며, 복막염·교액·허혈·임상 악화가 있으면 보존적 관찰을 지속하지 않는다.  \n[참고지침] WSES 유착성 소장폐색 지침 2017/2023; ACR 장폐색 영상검사 기준 2023. 이번 검색에서 해당 X선 소견 자체를 직접 다룬 최신 한국 지침은 확인되지 않았다.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "Xray step ladder",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['ladder', 'step', 'xray'] extra=['x-ray']"
+ "rewrite_reject": "token_mismatch missing=['ladder', 'step', 'xray'] extra=['x-ray']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:09:21.537Z",
+   "chars": 525
+  }
+ ]
 }

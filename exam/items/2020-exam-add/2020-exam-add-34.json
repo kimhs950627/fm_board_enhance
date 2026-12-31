@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "노년기 떨림과 보행장애에서는 안정 시 떨림·경축·운동완만을 보이는 파킨슨병과 의도적 움직임 시 떨림을 보이는 본태떨림, 정상압 수두증 등을 감별하는 개념이 제시된다. 파킨슨병 치료에는 레보도파와 도파민 작용제가 사용되며 장기간 사용 시 이상운동증이나 운동기복, 졸림·환각·충동조절장애 등이 문제될 수 있다. 약물 유발 파킨슨증후군도 고령에서 흔하므로 약물력을 확인하는 것이 중요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "노년기 떨림과 보행장애에서는 안정 시 떨림·경축·운동완만을 보이는 파킨슨병과 의도적 움직임 시 떨림을 보이는 본태떨림, 정상압 수두증 등을 감별하는 개념이 제시된다. 파킨슨병 치료에는 레보도파와 도파민 작용제가 사용되며 장기간 사용 시 이상운동증이나 운동기복, 졸림·환각·충동조절장애 등이 문제될 수 있다. 약물 유발 파킨슨증후군도 고령에서 흔하므로 약물력을 확인하는 것이 중요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없으며, **정답은 1) levodopa**이다. 70세에서 서서히 진행하는 떨림과 보행장애, 심한 변비는 파킨슨병 가능성이 높고, 고령의 초기 파킨슨병에서는 레보도파가 가장 효과적인 증상 치료이다.  \n[보강] 안정 시 떨림, 운동완만, 경직, 자세불안정 여부를 확인하고, 항정신병약·위장운동억제제 등 약물유발 파킨슨증을 배제한다. 도파민 작용제는 고령에서 환각, 졸림, 기립저혈압 및 충동조절장애가 더 문제가 되므로 우선 선택이 아니다. Trihexyphenidyl은 인지저하·요폐·변비를 악화시켜 고령자에게 부적절하며, amantadine은 초기 단독 치료의 정답이 아니다. 레보도파는 운동기능과 삶의 질 개선을 위해 지연할 근거가 부족하다.[18]  \n[참고지침] Emirates Neurology Society Parkinson Disease Consensus Guideline, 2026; German Society of Neurology Parkinson Disease Guideline, 2025.[5]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -38,5 +38,14 @@
   "trihexyphenidyl",
   "amantadine"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:02:34.011Z",
+   "chars": 534
+  }
+ ]
 }

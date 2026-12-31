@@ -9,8 +9,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "달리기나 사이클링을 반복하는 선수에서 무릎 외측 통증이 있고 무릎 굴곡 시 악화되며 외측 상과 부위 압통이 있으면 장경대 마찰 증후군을 고려한다. 반복적인 활동이 위험요인으로 작용한다. 무릎 외측 구조물과 반월판, 측부인대 손상 등을 증상과 이학적 검사로 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "달리기나 사이클링을 반복하는 선수에서 무릎 외측 통증이 있고 무릎 굴곡 시 악화되며 외측 상과 부위 압통이 있으면 장경대 마찰 증후군을 고려한다. 반복적인 활동이 위험요인으로 작용한다. 무릎 외측 구조물과 반월판, 측부인대 손상 등을 증상과 이학적 검사로 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없으며, 정답은 **3) Iliotibial band friction syndrome(장경대 마찰 증후군)**이다. 사이클 선수에서 반복적인 무릎 굴곡·신전 후 발생한 외측 무릎 통증과 외측 대퇴상과 압통은 전형적이다.  \n[보강] 통증이 무릎 약 30도 굴곡에서 외측 대퇴상과를 압박할 때 재현되면 Noble compression test 양성으로 진단을 지지한다. 다만 이 검사는 양성·음성 우도비가 확립되지 않아 병력과 진찰을 함께 해석해야 한다. 외측 반월상연골 손상, 외측측부인대 손상, 슬개대퇴통증, 골 스트레스 손상 및 총비골신경 문제를 감별하며, 관절선 통증이나 비틀림 외상이 있으면 반월상연골 병변을 우선 고려한다.[35][36][43]  \n[참고지침] 무릎 및 장경대 증후군 관련 스포츠의학 임상 권고, 2019; 장경대 해부·평가 종설, 2022.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -33,5 +33,14 @@
   "Suprapatellar tendernitis",
   "Illiotibial band friction syndrome"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:03:40.404Z",
+   "chars": 450
+  }
+ ]
 }

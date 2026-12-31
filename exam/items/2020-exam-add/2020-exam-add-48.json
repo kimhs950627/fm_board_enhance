@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "PSVT는 규칙적이고 좁은 QRS의 발작성 상심실성 빈맥으로 나타난다. 급성기에는 발살바와 경동맥마사지 후 adenosine, 반응이 없으면 verapamil이나 베타차단제, cardioversion을 고려한다. 장기 예방에는 verapamil이나 베타차단제를 사용하고 반복 재발 시 catheter ablation을 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "PSVT는 규칙적이고 좁은 QRS의 발작성 상심실성 빈맥으로 나타난다. 급성기에는 발살바와 경동맥마사지 후 adenosine, 반응이 없으면 verapamil이나 베타차단제, cardioversion을 고려한다. 장기 예방에는 verapamil이나 베타차단제를 사용하고 반복 재발 시 catheter ablation을 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없으며, 제시된 보기 중 정답은 **1) metoprolol**이다. Adenosine은 급성 종료 약제이므로 장기 예방약으로 적절하지 않다. 반복·증상성 발작성 상심실성 빈맥에서는 카테터 절제가 가장 효과적인 근치 치료지만 보기에는 없다.  \n[보강] 안정적인 PSVT의 급성 치료는 미주신경 자극 후 정맥 adenosine이며, 장기 약물치료가 필요하면 β차단제 또는 verapamil/diltiazem을 고려한다. 따라서 기존 해설의 “장기 β차단제 또는 verapamil”은 타당하지만, 17세에서 재발하면 소아심장 전기생리 전문의와 카테터 절제를 우선 논의한다.[10][15]  \n[참고지침] JAMA PSVT review, 2024; EHRA/ESC 심방성 빈맥 합의문, 2025.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -38,5 +38,14 @@
   "adenosine",
   "lidocaine"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:03:00.448Z",
+   "chars": 408
+  }
+ ]
 }

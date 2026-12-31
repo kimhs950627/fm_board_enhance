@@ -7,8 +7,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "급성 간염이 의심되면 병력과 약물·독성 노출, 바이러스 표지자, 자가면역 등 원인 검사를 단계적으로 시행한다. B형 항체가 있다는 정보만으로 B형 간염을 배제하지 않고 HBsAg과 anti-HBc IgM 등 필요한 표지자를 해석하며 다른 바이러스 간염도 평가한다. AST/ALT 상승 정도와 빌리루빈, PT/INR, 의식 변화를 확인해 중증 간손상 여부를 판정하고 원인에 맞는 추가 검사를 선택한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "급성 간염이 의심되면 병력과 약물·독성 노출, 바이러스 표지자, 자가면역 등 원인 검사를 단계적으로 시행한다. B형 항체가 있다는 정보만으로 B형 간염을 배제하지 않고 HBsAg과 anti-HBc IgM 등 필요한 표지자를 해석하며 다른 바이러스 간염도 평가한다. AST/ALT 상승 정도와 빌리루빈, PT/INR, 의식 변화를 확인해 중증 간손상 여부를 판정하고 원인에 맞는 추가 검사를 선택한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 제시된 상황에서 가장 적절한 새 정답은 **1) HAV IgM**이다. 급성 간염에서 A형간염바이러스 급성 감염을 확인하는 검사로 적절하다.\n\n[보강] AST/ALT가 1,000 IU/L 이상으로 상승하고 구토와 황달이 있으면 급성 바이러스간염, 약물·아세트아미노펜 독성, 허혈성 간손상을 우선 감별한다. “B형 항체가 있다”는 표현은 anti-HBs 양성인지, anti-HBc 양성인지 불명확하므로 B형간염을 완전히 배제하지 못한다. HAV IgM과 함께 HBsAg, IgM anti-HBc, 필요 시 HCV 항체·RNA, 아세트아미노펜 복용력을 확인한다. PT/INR, 혈당, 의식 변화는 즉시 평가해야 하며 INR 연장 또는 의식저하는 급성 간부전으로 응급 간 전문의뢰가 필요하다.[4]\n\n[참고지침] ISPGHAN 소아 급성간부전 진단 권고, 2024; AASLD 급성 간부전 지침, 2011.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -28,5 +28,14 @@
  "options_clean": [
   "HAV IgM"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:02:04.050Z",
+   "chars": 482
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Mirtazapine",
  "answer_source": "원문",
- "explanation": "불면, 우울, 체중감소가 두드러지는 노인 우울증에서는 진정작용과 식욕·체중 증가 효과가 있는 항우울제가 도움이 될 수 있다. Mirtazapine은 NaSSA로 졸림과 체중증가가 흔해 이런 증상 조합에서 고려된다. SSRI나 SNRI는 소화기증상, 성기능장애, 불면 악화 가능성을 확인하고, 노인에서는 약물상호작용과 기립성저혈압 등 부작용을 함께 평가한다. 자살사고와 기분장애 감별도 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "불면, 우울, 체중감소가 두드러지는 노인 우울증에서는 진정작용과 식욕·체중 증가 효과가 있는 항우울제가 도움이 될 수 있다. Mirtazapine은 NaSSA로 졸림과 체중증가가 흔해 이런 증상 조합에서 고려된다. SSRI나 SNRI는 소화기증상, 성기능장애, 불면 악화 가능성을 확인하고, 노인에서는 약물상호작용과 기립성저혈압 등 부작용을 함께 평가한다. 자살사고와 기분장애 감별도 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n### [ITEM: 2020-exam-67]\n[정답확인] 기존 가답안은 임상적으로 타당하다. 보기가 복원되지 않아 개념 수준 정답은 미르타자핀이다. 불면과 체중감소가 동반된 우울증\n[ITEM: 문항 1 | id=2020-exam-67]\n[정답확인] 기존 가답안은 **맞다**. 정답은 개념적으로 **불면과 식욕·체중감소가 동반된 우울증에서 mirtazapine**이다.  \n[보강] Mirtazapine은 우울 증상과 함께 불면·식욕저하·체중감소가 두드러질 때 SSRI보다 임상적으로 유리하게 선택될 수 있다. 노인 우울증의 1차 약제로 SSRI도 적절하지만, 이 사례에서는 mirtazapine의 진정·식욕촉진 효과가 선택 근거가 된다. 다만 체중감소의 악성질환, 내분비질환, 치매, 자살위험을 먼저 평가하며, 졸림·낙상·체중증가를 추적한다. 최근 무작위시험에서도 노년 우울증에서 mirtazapine은 SSRI보다 불면과 식욕 개선이 컸다.[9]  \n[참고지침] 노인 우울증 약물치료 전문가 합의문, 2026; 한국형 노인 우울증 진료 권고안의 원칙.\n\n[ITEM: 문항 2 | id=2020-exam-81]\n[정답확인] 기존 가답안은 **맞다**. 정답은 **제균치료 후 요소호기검사(UBT)**이다.  \n[보강] 제균 성공 여부는 치료 종료 후 최소 4주 뒤 13C-UBT로 확인하는 것이 가장 효율적이다. PPI는 검사 2주 전, 항생제와 bismuth는 4주 전 중단해야 위음성을 줄일 수 있다. 단클론 항체를 이용한 대변항원검사도 대안이지만, 검사 편의성과 높은 정확도 때문에 UBT가 우선된다. 혈청항체검사는 항체가 장기간 남아 제균 확인에 부적절하다. 십이지장궤양은 H. pylori 감염 가능성이 높으므로 초기 양성 결과 자체는 신뢰할 수 있으나, 치료 후에는 별도의 제균 확인이 필요하다.[29] [28]  \n[참고지침] 대한상부위장관·헬리코박터학회 H. pylori 진료지침 개정판, 2025; 대한 H. pylori 진단·치료 근거기반 지침, 2026; ACG H. pylori 지침, 2024.\n\n[ITEM: 문항 3 | id=2020-exam-84]\n[정답확인] 기존 가답안은 **기록이 없어 판정할 수 없다**. 현재 정답은 **PCOS 난임에서 letrozole을 우선하여 배란유도하고, clomiphene citrate는 대안으로 사용**하는 것이다.  \n[보강] 임신을 원하는 PCOS 환자의 기본 치료는 배란유도이며, 최근 지침에서는 letrozole이 clomiphene보다 우선이다. Letrozole을 사용할 수 없거나 접근성이 낮은 경우 clomiphene이 적절한 대안이며, clomiphene은 다태임신과 난소과자극 위험을 설명하고 배란 반응을 모니터링한다. 치료 전 정액검사, 난관 평가의 필요성, 임신 여부와 기타 내분비 원인을 확인한다. Metformin은 대사 적응증이 있거나 배란유도제의 보조가 필요한 경우를 제외하면 단독 1차 배란유도제가 아니다.  \n[참고지침] 2023 International Evidence-based Guideline for the Assessment and Management of PCOS; ASRM 배란장애 난임 지침, 2023.\n\n[ITEM: 문항 4 | id=2020-exam-85]\n[정답확인] 기존 가답안은 **대체로 맞다**. 정답은 **기계적 장폐쇄, 특히 소장폐쇄**이다.  \n[보강] 단순복부 X선의 step-ladder pattern은 확장된 소장과 여러 높이의 공기-액체층을 보여 기계적 소장폐쇄를 시사한다. 그러나 X선만으로 폐쇄의 원인이나 장허혈을 확정할 수 없으므로 조영증강 복부 CT가 다음 검사이다. 지속적인 심한 통증, 반발통·근육경직, 발열, 빈맥, 백혈구증가, 대사성 산증은 strangulation·허혈·천공을 시사하여 응급 외과 평가가 필요하다. 초기 처치는 금식, 정맥수액, 전해질 교정과 필요 시 비위관 감압이며, 완전폐쇄·허혈·천공 또는 보존적 치료 실패에서는 수술을 고려한다.  \n[참고지침] Bologna Guidelines for Adhesive Small Bowel Obstruction, 2017; American College of Radiology Appropriateness Criteria: Suspected Small-Bowel Obstruction, 2023.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "60세 여성이 불면, 우울증, 체중감소를 보인다. 기타 특이소견은 없다. 사용할 약물은?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:39.822Z",
+   "chars": 2132
+  }
+ ]
 }

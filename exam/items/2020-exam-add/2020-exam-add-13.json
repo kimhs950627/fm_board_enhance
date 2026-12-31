@@ -10,8 +10,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "인슐린 부족과 감염·스트레스 등 유발요인으로 케톤 생성이 증가하면 당뇨병성 케톤산증이 발생한다. 다음·다뇨·탈수·구토·복통과 Kussmaul 호흡, 과일향 냄새가 특징이며 고혈당, 대사성 산증, 케톤혈증 또는 케톤뇨를 확인한다. 치료는 수액과 전해질 보충, 인슐린 투여, 유발요인 교정을 병행하며 칼륨과 산염기 상태를 면밀히 추적한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "인슐린 부족과 감염·스트레스 등 유발요인으로 케톤 생성이 증가하면 당뇨병성 케톤산증이 발생한다. 다음·다뇨·탈수·구토·복통과 Kussmaul 호흡, 과일향 냄새가 특징이며 고혈당, 대사성 산증, 케톤혈증 또는 케톤뇨를 확인한다. 치료는 수액과 전해질 보충, 인슐린 투여, 유발요인 교정을 병행하며 칼륨과 산염기 상태를 면밀히 추적한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 새 정답은 **1) normal saline(0.9% 생리식염수)**이다. 혈당 551 mg/dL, 중탄산염 9 mEq/L, 높은 음이온차와 과일 냄새는 당뇨병성 케톤산증에 합당하다.\n\n[보강] 초기 수액은 0.9% 생리식염수 또는 균형성 등장성 결정질액이며, 5% 포도당 수액은 초기 선택이 아니다. 혈청 칼륨 5.1 mEq/L라도 총 체내 칼륨은 감소했을 수 있으므로 정주 인슐린을 시작하면서 칼륨을 반복 측정한다. 혈당이 약 200~250 mg/dL로 내려가면 포도당을 포함한 수액을 추가해 케톤산증이 해소될 때까지 인슐린을 지속한다. 하프 생리식염수는 초기 소생 후 삼투압과 나트륨 상태에 따라 고려한다. 5% 포도당 반생리식염수는 초기 수액이 아니다.\n\n[참고지침] American Diabetes Association, *Standards of Care in Diabetes—2026*; Joint British Diabetes Societies, 성인 당뇨병성 케톤산증 관리 지침, 2023.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -35,5 +35,14 @@
   "5% dextrose water",
   "5% dextrose half saline"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:02:04.059Z",
+   "chars": 540
+  }
+ ]
 }

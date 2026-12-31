@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "★ 어지러움 : 말초성 (BPPV, 전정신경염 (감염), 메니에르병 (물찬), 중추성 (소뇌경색), 기질성 (기립성, 저혈당/빈혈)\n양성돌발체위현기증 (BPPV) : spinning, N/V, 아침 일어나고 30초 정도만, 재발 잘함 - Nystagmus, Dix-Hallpike - Epley maneuver\n메니에르병 (Meniere's disease) : 내림프액의 순환과 흡수 장애, 갑각신경성 난청, 이명, 현기증, 이충만감, 30분~3시간 - 일차적인 어지러움을 줄이는게 치료, 그 밖에 diazepam, dimenhydrinate (항히스타민제)",
- "explanation_source": "이비인후과",
+ "explanation": "★ 어지러움 : 말초성 (BPPV, 전정신경염 (감염), 메니에르병 (물찬), 중추성 (소뇌경색), 기질성 (기립성, 저혈당/빈혈)\n양성돌발체위현기증 (BPPV) : spinning, N/V, 아침 일어나고 30초 정도만, 재발 잘함 - Nystagmus, Dix-Hallpike - Epley maneuver\n메니에르병 (Meniere's disease) : 내림프액의 순환과 흡수 장애, 갑각신경성 난청, 이명, 현기증, 이충만감, 30분~3시간 - 일차적인 어지러움을 줄이는게 치료, 그 밖에 diazepam, dimenhydrinate (항히스타민제)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 정답은 **5) 양성돌발체위현기증**이다.  \n[보강] 침상에서 일어날 때 유발되고, 고개 회전에 의해 악화되며, 1분 이내 소실되는 반복성 회전성 어지럼은 전형적인 양성돌발체위현기증(BPPV)이다. 정상 청력과 신경학적 검사 소견은 메니에르병, 미로염, 전정신경염 및 중추성 병변을 덜 시사한다. 진단은 Dix-Hallpike 검사로 확인하며, 후반고리관 BPPV에는 Epley 이석정복술이 우선이다. 지속적인 자발성 어지럼, 보행실조, 복시·구음장애·새로운 두통이 있으면 뇌졸중 평가가 필요하다.  \n[참고지침] 미국이비인후과학회(AAO-HNS) 양성돌발체위현기증 임상진료지침, 2017.  \n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "이비인후과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "일과성 허혈발작",
   "양성돌발체위현기증"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:58.339Z",
+   "chars": 354
+  }
+ ]
 }

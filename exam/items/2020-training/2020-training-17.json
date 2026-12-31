@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "정답",
- "explanation": "[감염내과] Oral thrush, Oral candidiasis (칸디다성 구내염) : 칸디다 Candida albicans - 정상적으로 구강 내 있다가 감기, 전신 쇠약, 항생제 등으로 저항력 약해질 때 - 당뇨병 환자, 후천성 면역결핍증후군 환자 진단: 쉽게 떨어지지 않는 하얀 반점, 흰미경 관찰 치료: 1mL Nystatin 현탁액 (1일 4회 경구 투입) - 반응 안하면 ketoconazole, itraconazole, fluconazole 등 가능 답: 1) Nystatin",
- "explanation_source": "감염내과",
+ "explanation": "[감염내과] Oral thrush, Oral candidiasis (칸디다성 구내염) : 칸디다 Candida albicans - 정상적으로 구강 내 있다가 감기, 전신 쇠약, 항생제 등으로 저항력 약해질 때 - 당뇨병 환자, 후천성 면역결핍증후군 환자 진단: 쉽게 떨어지지 않는 하얀 반점, 흰미경 관찰 치료: 1mL Nystatin 현탁액 (1일 4회 경구 투입) - 반응 안하면 ketoconazole, itraconazole, fluconazole 등 가능 답: 1) Nystatin\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 1) Nystatin**이다. 사진은 홍반성 점막 위에 잘 제거되지 않는 백색 위막·반점이 넓게 보이는 위막성 구강 칸디다증에 합당하다. 고령, 장기간 당뇨병은 주요 위험요인이다.\n\n[보강] 경증 또는 국한된 구강 칸디다증의 1차 치료는 국소 nystatin이다. 일반적인 현탁액은 100,000 U/mL, 4–6 mL를 하루 4회 7–14일간 입안에 충분히 머금은 뒤 삼키는 방법이 권고된다. 기존 해설의 “1 mL”는 성인 표준 용량으로는 부족할 수 있다. 다만 삼킴곤란이 실제 식도 칸디다증을 의미하면 nystatin만으로는 부족하고 전신 fluconazole이 필요하지만, 제시된 보기에는 없다. 당뇨 조절, 의치 세척·야간 제거도 재발 예방에 중요하다.[7][5]\n\n[참고지침] Infectious Diseases Society of America Clinical Practice Guideline for the Management of Candidiasis: 2016 Update; American Gastroenterological Association Clinical Practice Update, 2024.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "감염내과+vera",
  "images_hint": [
   "입안 점막이 빨갛게 염증이 생기고 흰 반점이 보이는 구강 내시경 사진"
  ],
@@ -42,5 +42,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2020-training/p0019-m2.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:05:33.777Z",
+   "chars": 597
+  }
  ]
 }

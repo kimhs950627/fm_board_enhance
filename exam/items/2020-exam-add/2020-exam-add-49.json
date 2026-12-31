@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "급성 허혈뇌경색은 증상 발생 후 4.5시간 이내 tPA, 6시간까지 thrombectomy를 고려하지만 시간이 지난 경우 항혈소판제 치료를 시행한다. 급성기 혈압은 과도하게 정상화하지 않고 220/120을 넘지 않게 조절하며, 혈당은 140~180mg/dL로 유지한다. LDL 목표는 70 미만으로 statin을 즉시 시작하고, 심인성 원인이 확인되면 항응고를 우선 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "급성 허혈뇌경색은 증상 발생 후 4.5시간 이내 tPA, 6시간까지 thrombectomy를 고려하지만 시간이 지난 경우 항혈소판제 치료를 시행한다. 급성기 혈압은 과도하게 정상화하지 않고 220/120을 넘지 않게 조절하며, 혈당은 140~180mg/dL로 유지한다. LDL 목표는 70 미만으로 statin을 즉시 시작하고, 심인성 원인이 확인되면 항응고를 우선 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없으며, 가장 적절한 답은 **3) 혈당유지한다**이다. 12시간 경과와 CT 저음영은 정맥 alteplase의 표준 시간창을 벗어나므로 **5) rtPA iv**는 부적절하다.  \n[보강] BST 300 mg/dL에서는 저혈당·심한 고혈당을 교정하며 일반적으로 약 140–180 mg/dL 범위를 목표로 한다. 혈압 175/90 mmHg는 혈전용해를 시행하지 않는 급성 허혈뇌졸중에서 즉시 강하할 수준이 아니므로 과도한 저하는 피한다. 발열은 해열 및 감염 평가가 필요하고, diazepam은 경련이 없으면 적응증이 없다. 혈전제거술은 큰혈관폐색 여부와 영상·임상 기준을 별도로 평가한다.[29][34]  \n[참고지침] International Society of Hypertension guideline, 2020; AHA 급성 허혈뇌졸중 관리 성명, 2021.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -38,5 +38,14 @@
   "체온유지한다",
   "rtPA iv"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:03:00.461Z",
+   "chars": 449
+  }
+ ]
 }

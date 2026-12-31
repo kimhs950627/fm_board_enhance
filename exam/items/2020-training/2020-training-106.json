@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "[소화기내과]\n복부대동맥류 (Abdominal aortic aneurysm) : 대부분 증상 없음, 대동맥 직경 늘어나다가 파열 - 복\n부 통증, 엉우리 통증\n검사: 혈관 초음파, 컴퓨터 단층촬영 (CT)\n치료 : 5cm 미만이면 경과 관찰, 0.5cm/6개월, 증상 발현시 수술/시술 (인조혈관을 이용한 대동맥\n재건술, 대동맥 스텐트 그라프트 시술)\n=> 복부대동맥류 수술 이후, WBC elevation, LFT elevation, Amylase, LDH, CK 증가, 복통, 등 방\n사 - 수술 합병증 가능성, 대동맥 다시 체크 -> CT 혈관조영술",
- "explanation_source": "소화기내과",
+ "explanation": "[소화기내과]\n복부대동맥류 (Abdominal aortic aneurysm) : 대부분 증상 없음, 대동맥 직경 늘어나다가 파열 - 복\n부 통증, 엉우리 통증\n검사: 혈관 초음파, 컴퓨터 단층촬영 (CT)\n치료 : 5cm 미만이면 경과 관찰, 0.5cm/6개월, 증상 발현시 수술/시술 (인조혈관을 이용한 대동맥\n재건술, 대동맥 스텐트 그라프트 시술)\n=> 복부대동맥류 수술 이후, WBC elevation, LFT elevation, Amylase, LDH, CK 증가, 복통, 등 방\n사 - 수술 합병증 가능성, 대동맥 다시 체크 -> CT 혈관조영술\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 새 정답은 **5) CT 혈관조영술**이다. 심방세동, 최근 대동맥 수술, 혈변, 심한 복통과 신체진찰에 비해 뚜렷하지 않은 복막자극은 급성 장간막허혈을 강하게 시사한다.  \n[보강] 백혈구·젖산·LDH·CK 상승은 보조 소견일 뿐 확진검사가 아니며, 정상 젖산도 배제 근거가 되지 않는다. 급성 장간막허혈이 의심되면 지연 없이 정맥조영제를 사용한 복부 CT 혈관조영술을 시행한다. Duplex 스캔과 초음파는 급성 상황에서 원위 장간막혈관과 장허혈 평가가 불충분하다. 복막염이나 장괴사 소견이 확인되면 혈관·외과 협진과 즉각적 재관류 및 수술 평가가 필요하다.[38][39][40][53]  \n[참고지침] 2024 ESC 말초동맥·대동맥질환 지침; ACR 장간막허혈 영상 적정성 기준 2022; ESTES 급성 장간막허혈 지침 2016.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "소화기내과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -31,5 +31,14 @@
   "CT 혈관조영술"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['112', '115', '14.3', '15800', '20'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['112', '115', '14.3', '15800', '20'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:23.017Z",
+   "chars": 432
+  }
+ ]
 }

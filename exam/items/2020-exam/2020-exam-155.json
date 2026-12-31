@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "가을철 열성질환은 렙토스피라증, 쯔쯔가무시병, 신증후군 출혈열을 감별한다. 쯔쯔가무시병은 Orientia tsutsugamushi에 의해 발생하고 발열, 피부발진, 가피(eschar), 림프절 종대가 특징이다. 치료는 Doxycycline을 사용하며 Azithromycin 등도 고려할 수 있다. 렙토스피라증은 결막출혈·황달·신부전, 신증후군 출혈열은 발열 후 저혈압·핍뇨·이뇨 경과를 보일 수 있어 임상 경과와 노출력을 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "가을철 열성질환은 렙토스피라증, 쯔쯔가무시병, 신증후군 출혈열을 감별한다. 쯔쯔가무시병은 Orientia tsutsugamushi에 의해 발생하고 발열, 피부발진, 가피(eschar), 림프절 종대가 특징이다. 치료는 Doxycycline을 사용하며 Azithromycin 등도 고려할 수 있다. 렙토스피라증은 결막출혈·황달·신부전, 신증후군 출혈열은 발열 후 저혈압·핍뇨·이뇨 경과를 보일 수 있어 임상 경과와 노출력을 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 보기와 검사 결과가 없지만, **가피(eschar)를 동반한 가을철 발열의 대표적 정답은 쯔쯔가무시병이며 doxycycline이 적절한 치료**이다.  \n[보강] 쯔쯔가무시병은 진드기 유충 노출 후 발열, 두통, 발진, 림프절병증과 가피가 나타나며, 가피는 진단 단서이지만 항상 존재하지는 않는다. 렙토스피라증은 결막충혈·황달·급성신손상, 신증후군출혈열은 혈소판감소·신부전·저혈압 및 이뇨기를 감별한다. 중증도와 임신 여부를 확인하며, 임신·소아에서는 azithromycin을 대안으로 고려한다. 검사 결과를 기다리느라 경험적 치료를 지연하지 않는 것이 중요하다.  \n[참고지침] 질병관리청 쯔쯔가무시증·가을철 발열성질환 관리지침; CDC Scrub Typhus Clinical Care 지침(최근판). 국내 지침의 정확한 연도와 판본 확인이 필요하다.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "Eschar있는사진...doxycycline",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['doxycycline'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['doxycycline'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:10.574Z",
+   "chars": 430
+  }
+ ]
 }

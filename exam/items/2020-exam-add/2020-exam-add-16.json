@@ -8,8 +8,8 @@
  ],
  "answer": "1번",
  "answer_source": "원문",
- "explanation": "알코올 사용장애의 재발 예방은 금주 유지와 재발 위험요인 관리, 심리사회적 치료를 중심으로 하며 약물치료를 보조적으로 고려한다. 간질환 유무와 중증도, 복용 중인 약물, 금기와 부작용을 확인해 개별화한다. 퇴원 후에는 추적 면담과 재발 조기 징후 교육, 가족과 사회적 지지 체계를 함께 계획한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "알코올 사용장애의 재발 예방은 금주 유지와 재발 위험요인 관리, 심리사회적 치료를 중심으로 하며 약물치료를 보조적으로 고려한다. 간질환 유무와 중증도, 복용 중인 약물, 금기와 부작용을 확인해 개별화한다. 퇴원 후에는 추적 면담과 재발 조기 징후 교육, 가족과 사회적 지지 체계를 함께 계획한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **1번이 맞다: acamprosate**. 간경화가 있으므로 두 약 중 간대사가 없는 아캄프로세이트가 우선 고려된다. 다만 복수·정맥류가 없다는 사실만으로 보상성 간경변을 확정할 수 없으며, 신기능에 따라 사용 가능 여부를 확인해야 한다.\n\n[보강] 아캄프로세이트는 간대사가 없어 간독성 우려가 상대적으로 낮고, 중증 신기능저하에서는 금기이다. 날트렉손은 보상성 간경변 및 초기 알코올 관련 간질환에서 사용할 수 있지만, 급성간염·간부전·비대상성 간경변에서는 피한다. 따라서 시험 상황에서는 아캄프로세이트가 정답이나, 실제 선택은 신기능, 오피오이드 사용, 간기능과 환자 선호를 함께 반영한다.[28] [29]\n\n[참고지침] American Association for the Study of Liver Diseases 알코올 관련 간질환 지침, 2019; American College of Gastroenterology 알코올 관련 간질환 지침, 2023; Canadian AUD guideline, 2023.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -31,5 +31,14 @@
   "naltrexone"
  ],
  "rewrite": "raw",
- "answer_restored": "1번"
+ "answer_restored": "1번",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:02:17.941Z",
+   "chars": 528
+  }
+ ]
 }

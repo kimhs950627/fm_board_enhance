@@ -5,8 +5,8 @@
  "options": [],
  "answer": "1",
  "answer_source": "원문",
- "explanation": "만성 알코올 섭취, 영양결핍, 체중감소 환자에서 수평안구운동 제한과 운동실조가 나타나면 베르니케 뇌병증을 의심한다. 원인 결핍은 thiamine(B1)이며 알코올성 베르니케 뇌병증의 전형적인 영양소이다. 조기 thiamine 보충이 중요하고, 알코올 환자에서는 포도당 투여 전후로 thiamine을 고려한다. Cobalamin(B12) 결핍은 악성빈혈, 위절제, metformin 등과 진동감각소실·기억저하로 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "만성 알코올 섭취, 영양결핍, 체중감소 환자에서 수평안구운동 제한과 운동실조가 나타나면 베르니케 뇌병증을 의심한다. 원인 결핍은 thiamine(B1)이며 알코올성 베르니케 뇌병증의 전형적인 영양소이다. 조기 thiamine 보충이 중요하고, 알코올 환자에서는 포도당 투여 전후로 thiamine을 고려한다. Cobalamin(B12) 결핍은 악성빈혈, 위절제, metformin 등과 진동감각소실·기억저하로 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 번호만 제시되어 검증할 수 없습니다. 새 정답은 티아민(비타민 B1) 결핍입니다.\n[보강] 만성\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "40세 남자, 잘 걷지 못한다고 내원, 20년 동안 매일 막걸리 2병씩 먹었다. 몸이 심하게 마르고 기운 없었다. 수평 안구운동이 제한되고 운동실조가 있었다. 결핍영양소는?(2012년 동일)",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['2012'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['2012'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:54.983Z",
+   "chars": 69
+  }
+ ]
 }

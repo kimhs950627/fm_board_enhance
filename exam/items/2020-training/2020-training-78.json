@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "[정형외과]\n방아쇠 수지 (Trigger finger) : 손가락 내부에 손가락을 굽히는 데 사용되는 굴곡건 조직(힘줄)에 염증이 생긴 질환. 손가락을 펼 때 방아쇠를 당기는 듯한 저항감.\n- 증상 : 손가락을 펴거나 구부리려고 할 때 걸리는 듯한 느낌. 이후 방아쇠를 당기는 것처럼 손가락이 튕기듯 펴짐.\nA1 활차 (pulley) 에 걸리는 느낌\n- 진단 : 촉진, 초음파\n- 치료 : 비수술적 (스테로이드, 약물, 물리), 수술적 (힘줄 절개)\n답: 2) Trigger finger\n\ncf. de Quervain's disease : 젊은 여성, 엄지 부위 통증, Finkelstein test (엄지 구부려 넣은 상태에서, wrist 구부리면 증상)\nCarpal tunnel syndrome : median n. 가 수근관에 눌려서 생기는 신경 증상, 엄지, 2~4절반 까지 저린 증상 - Tinel sign, Phalen test\nIntersection syndrome (교차증후군) : 1구획(APL,EPB)와 2구획(ECRL, ECRB)사이의 힘줄이 교차하는 부분의 마찰\nMallet finger is an injury to the end of your finger that causes it to bend inwards towards your palm. You will not be able to straighten the end of your finger because the tendon connecting the muscle to the finger bone is stretched or torn",
- "explanation_source": "정형외과",
+ "explanation": "[정형외과]\n방아쇠 수지 (Trigger finger) : 손가락 내부에 손가락을 굽히는 데 사용되는 굴곡건 조직(힘줄)에 염증이 생긴 질환. 손가락을 펼 때 방아쇠를 당기는 듯한 저항감.\n- 증상 : 손가락을 펴거나 구부리려고 할 때 걸리는 듯한 느낌. 이후 방아쇠를 당기는 것처럼 손가락이 튕기듯 펴짐.\nA1 활차 (pulley) 에 걸리는 느낌\n- 진단 : 촉진, 초음파\n- 치료 : 비수술적 (스테로이드, 약물, 물리), 수술적 (힘줄 절개)\n답: 2) Trigger finger\n\ncf. de Quervain's disease : 젊은 여성, 엄지 부위 통증, Finkelstein test (엄지 구부려 넣은 상태에서, wrist 구부리면 증상)\nCarpal tunnel syndrome : median n. 가 수근관에 눌려서 생기는 신경 증상, 엄지, 2~4절반 까지 저린 증상 - Tinel sign, Phalen test\nIntersection syndrome (교차증후군) : 1구획(APL,EPB)와 2구획(ECRL, ECRB)사이의 힘줄이 교차하는 부분의 마찰\nMallet finger is an injury to the end of your finger that causes it to bend inwards towards your palm. You will not be able to straighten the end of your finger because the tendon connecting the muscle to the finger bone is stretched or torn\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 2) Trigger finger(방아쇠수지)**이다. 중지를 굽혔다 펼 때 걸림·마찰이 발생하다가 갑자기 풀리는 현상은 굴곡건과 A1 활차 사이의 협착으로 설명된다.[3]  \n[보강] 진단은 전형적인 병력과 A1 활차 부위 압통·결절 및 재현되는 탄발 현상으로 임상적으로 가능하다. 초음파는 진단이 불확실하거나 종괴·건초 병변을 감별할 때 보조적으로 사용한다. 반복적인 손 사용은 위험요인이지만, 운전 직업만으로 확진하지는 않는다. 초기 치료는 활동 조절, 보조기 또는 국소 스테로이드 주사이며, 지속되는 잠김이나 보존치료 실패 시 A1 활차 유리술을 고려한다. 기존 해설의 “힘줄 염증”만으로 설명한 것은 불충분하다.  \n[참고지침] 국제 성인 방아쇠수지 관리 문헌, 2020; 방아쇠수지 체계적 문헌고찰, 2018.[19]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "정형외과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "Intersection syndrome",
   "Carpal tunnel syndrome"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:08:20.093Z",
+   "chars": 433
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "해설",
- "explanation": "[소화기내과]\n길버트 증후군 (Gilbert's syndrome) : 보통 20대, bilirubin conjugation 장애 - 24h 금식 후 Serum bil. 증가, 격한 운동, 스트레스, 감염, 과음 등 - 대개 3mg/dL 이하의 total bilirubin, LFT, Bx. 정상 - 경과 관찰, 예후 양호\n윌슨병 (Wilson's disease) : 간, 구리가 배설되지 못하고 침착, ceruloplasmin, 신경 증상 나타나면 예후 안 좋음, ATP7B - 간 질환, 신경 증상, 정신과적 이상, 눈 구리 침착 - 진단은 Ceruloplasmin 증가, 24h 구리 배설량 증가, 간내 구리 증가량, 분자 유전학적 - 치료는 구리 섭취 조절, 아연, 배설 (d-penicillamine, Trientine)\n크리거나자르 증후군 : 신생아에서 선천성 비폐색성 용혈성 황달 - 황달, 고빌리루빈, 출생 2주 이내 경직, 경련\n=> 젊은 남성, 특이 증상 없이 황달만, bil 은 정상 -> 길버트\n답. 1) Gilbert's syndrome",
- "explanation_source": "소화기내과",
+ "explanation": "[소화기내과]\n길버트 증후군 (Gilbert's syndrome) : 보통 20대, bilirubin conjugation 장애 - 24h 금식 후 Serum bil. 증가, 격한 운동, 스트레스, 감염, 과음 등 - 대개 3mg/dL 이하의 total bilirubin, LFT, Bx. 정상 - 경과 관찰, 예후 양호\n윌슨병 (Wilson's disease) : 간, 구리가 배설되지 못하고 침착, ceruloplasmin, 신경 증상 나타나면 예후 안 좋음, ATP7B - 간 질환, 신경 증상, 정신과적 이상, 눈 구리 침착 - 진단은 Ceruloplasmin 증가, 24h 구리 배설량 증가, 간내 구리 증가량, 분자 유전학적 - 치료는 구리 섭취 조절, 아연, 배설 (d-penicillamine, Trientine)\n크리거나자르 증후군 : 신생아에서 선천성 비폐색성 용혈성 황달 - 황달, 고빌리루빈, 출생 2주 이내 경직, 경련\n=> 젊은 남성, 특이 증상 없이 황달만, bil 은 정상 -> 길버트\n답. 1) Gilbert's syndrome\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 정답은 **1) Gilbert syndrome**이다. 총빌리루빈 1.9 mg/dL 중 직접빌리루빈이 0.3 mg/dL로 비포합형이 우세하고, 간효소 및 망상적혈구가 정상이며 무증상이다.  \n[보강] 길버트증후군은 정상 간효소와 용혈이 없는 경도의 고립성 비포합 고빌리루빈혈증으로 진단한다. 금식 유발검사는 현재 권장되지 않는다. 크리글러-나자르 1형은 신생아기부터 매우 심한 황달과 핵황달 위험이 나타나므로 이 증례와 다르다. 윌슨병에서는 일반적으로 세룰로플라스민이 감소하며, 간효소 이상·신경학적 증상 등이 동반될 수 있다. 길버트증후군은 특별한 치료가 필요 없다.[5]  \n[참고지침] 영국 간기능검사 이상 평가 지침, 2017; Gilbert syndrome 최신 종설, 2023.  \n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "소화기내과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -31,5 +31,14 @@
   "Early liver cirrhosis"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.3', '1', '1.9', '23', '26'] extra=['crigler-najjar']"
+ "rewrite_reject": "token_mismatch missing=['0.3', '1', '1.9', '23', '26'] extra=['crigler-najjar']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:58.330Z",
+   "chars": 408
+  }
+ ]
 }

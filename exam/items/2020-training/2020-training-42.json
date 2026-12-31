@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "[정신건강의학과]\n섬망 (Delirium) : 단기간에 의식 혼탁 (지남력 저하) + 주의집중력 저하 - 약화, 호전 반복, 밤에 악화\n(1) Haloperidol (1st), risperidone, olanzapine, quetiapine\n(2) Lorazepam (알코올 금단 섬망에서만)",
- "explanation_source": "원문",
+ "explanation": "[정신건강의학과]\n섬망 (Delirium) : 단기간에 의식 혼탁 (지남력 저하) + 주의집중력 저하 - 약화, 호전 반복, 밤에 악화\n(1) Haloperidol (1st), risperidone, olanzapine, quetiapine\n(2) Lorazepam (알코올 금단 섬망에서만)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4) Haloperidol**이다. 수술 후 급성 발병, 주의력·지남력 저하와 초조·위험행동은 과활동성 섬망에 해당한다.\n\n[보강] 먼저 저산소혈증, 감염·패혈증, 통증, 요정체, 변비, 전해질 이상, 약물 및 금단을 교정하고 재지남력·수면·안경·보청기 등 비약물적 중재를 시행한다. 자신이나 의료기구를 손상할 정도의 심한 초조가 지속될 때만 저용량 haloperidol을 단기간 증상 중심으로 사용한다. 심전도와 QT 연장, 추체외로 증상 및 진정·흡인 위험을 확인해야 한다. Diazepam과 chlordiazepoxide는 알코올 금단이 아닌 수술 후 섬망을 악화시킬 수 있어 부적절하다.[36]\n\n[참고지침] European Society of Anaesthesiology and Intensive Care postoperative delirium guideline update, 2024; Society of Critical Care Medicine PADIS guideline, 2018.[36][37]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "Haloperidol",
   "Chlordiazepoxide"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:06:41.785Z",
+   "chars": 538
+  }
+ ]
 }

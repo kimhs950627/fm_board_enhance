@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "해설",
- "explanation": "[소화기내과] 자발성 세균 복막염 (Spontaneous bacterial peritonitis, SBP)\n- 간경변 환자에서 발열, 전체 복부의 통증 -> para 에서 PMN 1200x80 > 250 으로 항생제 적응증 -\n> cefotaxime\n답 5) Cefotaxime 주사",
- "explanation_source": "원문",
+ "explanation": "[소화기내과] 자발성 세균 복막염 (Spontaneous bacterial peritonitis, SBP)\n- 간경변 환자에서 발열, 전체 복부의 통증 -> para 에서 PMN 1200x80 > 250 으로 항생제 적응증 -\n> cefotaxime\n답 5) Cefotaxime 주사\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) Cefotaxime 주사**이다.  \n[보강] 복수의 다형핵호중구 수는 \\(1,200 \\times 0.80=960/mm^3\\)로 250/mm³를 초과하므로 자발성 세균성 복막염으로 진단하고 즉시 정맥 항생제를 시작한다. 지역사회 획득 감염에서는 세포탁심 또는 세프트리악손이 표준적 선택이다. 다만 병원획득 감염, 최근 입원, 중환자 상태 또는 다제내성균 위험이 있으면 지역 내성 자료에 따라 더 광범위한 항생제가 필요할 수 있다. 복수 배양은 항생제 투여 전에 시행하며, 신기능저하·쇼크가 동반되면 알부민 투여도 검토한다.[31][33][41]  \n[참고지침] 한국 지침이 확인되지 않아 국제 지침을 적용했다. AASLD Ascites·SBP·HRS Practice Guidance, 2021; AASLD 중환자 간경변 관리 지침, 2024.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "Vasopressin 주사",
   "Cefotaxime 주사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:03:47.796Z",
+   "chars": 443
+  }
+ ]
 }

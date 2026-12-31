@@ -5,8 +5,8 @@
  "options": [],
  "answer": "anti Ro",
  "answer_source": "원문",
- "explanation": "쇼그렌 증후군은 침샘과 눈물샘을 침범하는 자가면역 질환으로 구강건조증과 안구건조증이 나타난다. 참고교재는 자가항체 검사에서 Anti-Ro(SS-A), Anti-La(SS-B) 양성을 진단에 활용하고, 침샘 생검도 가능하다고 정리한다. 치료는 인공눈물과 구강 보습제 등 대증 치료를 기본으로 하며 심한 경우 면역억제제를 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "쇼그렌 증후군은 침샘과 눈물샘을 침범하는 자가면역 질환으로 구강건조증과 안구건조증이 나타난다. 참고교재는 자가항체 검사에서 Anti-Ro(SS-A), Anti-La(SS-B) 양성을 진단에 활용하고, 침샘 생검도 가능하다고 정리한다. 치료는 인공눈물과 구강 보습제 등 대증 치료를 기본으로 하며 심한 경우 면역억제제를 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **anti-Ro**는 맞다. 보기 복원은 없지만, 가장 적절한 검사는 **anti-SSA/Ro 항체**이다. 구강건조, 안구건조 및 음식 섭취 곤란은 쇼그렌병의 전형적 sicca 증상이다.  \n[보강] Anti-SSA/Ro는 2016 ACR/EULAR 원발성 쇼그렌병 분류기준에서 핵심 혈청학적 항목이며, anti-SSB/La 단독 양성은 진단적 가치가 낮아 단독으로 대체할 수 없다. 항체 음성이라도 쇼르머검사, 안구표면 염색, 무자극 타액분비량 및 하순 소타액선 생검으로 평가할 수 있다. 따라서 기존 해설의 “anti-Ro와 anti-La 양성”은 둘 다 필요하다는 의미라면 부정확하다. Pulmonary Sjögren consensus는 호흡기 증상이 있으면 폐기능검사와 고해상도 CT를 권고한다.[16-1]  \n[참고지침] 2016 ACR/EULAR Classification Criteria for Primary Sjögren’s Syndrome; 2020 Consensus Guidelines for Evaluation and Management of Pulmonary Disease in Sjögren’s.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -21,5 +21,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "anti Ro"
+ "answer_restored": "anti Ro",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:03:26.972Z",
+   "chars": 588
+  }
+ ]
 }

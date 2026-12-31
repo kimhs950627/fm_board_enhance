@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "[소화기내과 / 외과]\n급성 담낭염 (Acute cholecystitis) : 담석 (GB stone) - RUQ pain, N/V, bilirubin 증가, 오한, 발열\nUS 상에서 shadowing 확인됨, 체위에 따라 이동\n치료 : 무증상이면 경과 관찰, 증상/과거합병증, 3cm 이상, porcelain, wall thickening, APBDU 이면 수술\n약물 치료는 거의 안하긴 함 - UDCA\n=> 통증 심하게 있었고 벽도 두껍고, 수술",
- "explanation_source": "원문",
+ "explanation": "[소화기내과 / 외과]\n급성 담낭염 (Acute cholecystitis) : 담석 (GB stone) - RUQ pain, N/V, bilirubin 증가, 오한, 발열\nUS 상에서 shadowing 확인됨, 체위에 따라 이동\n치료 : 무증상이면 경과 관찰, 증상/과거합병증, 3cm 이상, porcelain, wall thickening, APBDU 이면 수술\n약물 치료는 거의 안하긴 함 - UDCA\n=> 통증 심하게 있었고 벽도 두껍고, 수술\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞음**. **4) 복강경 담낭절제술**. 증상이 있었던 담낭결석의 근본 치료로, 수술이 가능한 환자에서 권고된다.[6]\n\n[보강] 초음파에서 담낭 내 고에코 병변과 후방 음영이 보여 담석을 시사한다. 다만 이 정지영상만으로 담낭벽 비후나 결석의 체위별 이동을 확정할 수는 없다. 백혈구 증가로 급성 담낭염이 의심되지만, 확진에는 진찰과 전체 영상 소견을 함께 확인해야 한다. 담낭염이 확인되면 항생제와 수액 등 초기 치료도 필요하며, 수술이 가능하면 조기 절제를 고려한다.[20][12] 정상 빌리루빈이 담낭염을 배제하지는 않지만, 현재 자료만으로 즉시 내시경 역행 담췌관조영술을 시행할 고위험 근거도 없다.[5]\n\n[참고지침] 일본 담석증 진료지침 2016; 세계응급외과학회 급성 결석성 담낭염 지침 2020; 미국소화기내시경학회 총담관결석 지침 2019. 한국 지침은 이번 검색에서 확인되지 않았다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "복부 초음파 사진"
  ],
@@ -35,5 +35,14 @@
  "rewrite_reject": "token_mismatch missing=['0.27', '0.82', '13', '150000', '15900'] extra=[]",
  "images": [
   "exam/images/2020-training/p0028-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:05:53.677Z",
+   "chars": 467
+  }
  ]
 }

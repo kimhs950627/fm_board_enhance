@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "혈소판 및 혈관벽 질환에서는 출혈 양상과 혈소판 수, 응고검사를 함께 해석하며 면역성 혈소판 파괴, IgA 혈관염, 혈전성 미세혈관병증을 감별하는 개념이 제시된다. ITP는 자반과 점막출혈을 보이고, HSP는 자반·복통·관절통 및 신장침범을 동반할 수 있다. TTP는 발열·용혈·혈소판감소·신경·신장 증상을, HUS는 O157 감염 후 설사와 신부전 양상을 정리한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "혈소판 및 혈관벽 질환에서는 출혈 양상과 혈소판 수, 응고검사를 함께 해석하며 면역성 혈소판 파괴, IgA 혈관염, 혈전성 미세혈관병증을 감별하는 개념이 제시된다. ITP는 자반과 점막출혈을 보이고, HSP는 자반·복통·관절통 및 신장침범을 동반할 수 있다. TTP는 발열·용혈·혈소판감소·신경·신장 증상을, HUS는 O157 감염 후 설사와 신부전 양상을 정리한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없으나, **정답은 4) 응고인자 9번**이다. 정상 PT와 현저한 aPTT 연장, 반복되는 심부 혈종, 가족력은 선천성 혈우병을 시사하며, 보기 중 혈우병 B에 해당하는 치료는 제9응고인자(FIX) 농축제이다.  \n[보강] 우선 혼합검사로 인자결핍과 억제인자를 구분하고, 제VIII·IX인자 활성도 및 억제인자를 측정한다. 여성이라면 전형적 혈우병 B보다는 보인자의 인자 저하, 후천성 혈우병 A도 감별해야 한다. 혈소판 수혈과 동결침전제제는 적응증이 아니며, 비타민 K는 정상 PT인 상황에서 효과가 없다. ISTH는 혈우병 B 출혈에 정제 혈장유래 또는 재조합 FIX를 권고한다.[34]  \n[참고지침] International Society on Thrombosis and Haemostasis Hemophilia Guideline, 2024; Diagnosis and Management of Hemophilia A and B, 2026.[41]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -38,5 +38,14 @@
   "응고인자 9번",
   "동결침전제제"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:02:33.991Z",
+   "chars": 499
+  }
+ ]
 }

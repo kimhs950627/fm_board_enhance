@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[정형외과, 류마티스내과]\n골관절염(Osteoarthritis) : 가장 흔한 관절염 - 활동에 의해 악화, 조조강직 30분 미만, 힘이 가해지는 무위와 관련\n** 영상소견: joint narrowing, osteophytes, sclerosis, cyst\n치료: 비약물적 치료 (체중 감소, 부하 운동 회피), 약물 치료 (acetaminophen, NSAIDs, intraarticular injection (steroid))\nNSAIDs 속쓰림 빈번... 대안은 선택적 COX-2 억제제\n답: 1) Celecoxib or 2) Indomethacin -> 1) Celecoxib\ncf. 손에서 OA 는 위쪽 (DIP), RA 는 아래쪽 (PIP)",
- "explanation_source": "KMC",
+ "explanation": "[정형외과, 류마티스내과]\n골관절염(Osteoarthritis) : 가장 흔한 관절염 - 활동에 의해 악화, 조조강직 30분 미만, 힘이 가해지는 무위와 관련\n** 영상소견: joint narrowing, osteophytes, sclerosis, cyst\n치료: 비약물적 치료 (체중 감소, 부하 운동 회피), 약물 치료 (acetaminophen, NSAIDs, intraarticular injection (steroid))\nNSAIDs 속쓰림 빈번... 대안은 선택적 COX-2 억제제\n답: 1) Celecoxib or 2) Indomethacin -> 1) Celecoxib\ncf. 손에서 OA 는 위쪽 (DIP), RA 는 아래쪽 (PIP)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 1) Celecoxib(셀레콕시브)**.\n\n[보강] 활동 시 악화되고 휴식 시 호전되는 통증과 사진의 양측 내측 관절간격 감소는 무릎 골관절염에 합당하다. 기존 해설의 **‘부하 운동 회피’는 부정확**하며, 근력·유산소 운동과 체중 감량을 권고한다. 국소 비스테로이드항염증제도 우선 고려할 수 있다.[6] 관절강 내 스테로이드는 단기 통증 완화에 사용할 수 있지만, 보기 4는 투여 경로가 명시되지 않았다.[6]\n\n셀레콕시브는 속쓰림이 있는 이 환자에서 보기 2보다 합리적인 선택이지만, 위장관 출혈과 심혈관·신장 위험이 없어지는 것은 아니다. 투여 전 위험 평가와 최저 유효 용량 사용이 필요하다.[2]\n\n[참고지침] 검색된 관련 한국 지침은 확인되지 않았다. 미국류마티스학회·관절염재단 골관절염 진료지침, 2019년.[6]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "양측 무릎 전후방 X-선 사진"
  ],
@@ -42,5 +42,14 @@
   "Corticosteroid",
   "Hydroxychloroquine"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:08:46.923Z",
+   "chars": 428
+  }
+ ]
 }

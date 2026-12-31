@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "[신장내과] 급성 신우신염 (Acute pyelonephritis) : E. coli, 상행성 감염, 해부학적 이유로 여성 흔함\n증상: 고열, 오한, 측복부 통증, 방광염 증상, *전신 증상이 있다 cf. 급성 방광염 (acute cystitis) 는 전신 증상\n검사: 항생제 쓰기 전 배양 검사, 항생제 감수성 검사, KUB\n치료: Fluoroquinolone 1st, 2차 약제로는 TMP-SMX (Bactrim), oral beta-lactam\n임상분는 Nitrofurantoin, penicillin, cephalosporin 계열",
- "explanation_source": "원문",
+ "explanation": "[신장내과] 급성 신우신염 (Acute pyelonephritis) : E. coli, 상행성 감염, 해부학적 이유로 여성 흔함\n증상: 고열, 오한, 측복부 통증, 방광염 증상, *전신 증상이 있다 cf. 급성 방광염 (acute cystitis) 는 전신 증상\n검사: 항생제 쓰기 전 배양 검사, 항생제 감수성 검사, KUB\n치료: Fluoroquinolone 1st, 2차 약제로는 TMP-SMX (Bactrim), oral beta-lactam\n임상분는 Nitrofurantoin, penicillin, cephalosporin 계열\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **조건부로 맞다. 정답은 4) Ciprofloxacin**이다. 고열, 측복부 통증, 배뇨 증상과 농뇨는 급성 신우신염에 합당하다.\n\n[보강] 항생제 투여 전 소변배양 및 감수성 검사가 필요하며, 응급실 환자에서는 패혈증, 임신, 요로폐색 또는 복잡성 감염 여부를 먼저 평가해야 한다. 비임신 성인의 지역사회획득 비복잡성 신우신염에서는 감수성이 확인된 플루오로퀴놀론이 선택지이며, 지역 내 내성률이 높거나 알 수 없으면 초기 정맥 항생제를 추가하는 전략이 필요하다. TMP-SMX는 감수성 확인 없이 경험적으로 단독 사용하지 않으며, 아목시실린·경구 세팔로스포린은 효과가 낮거나 근거가 제한적이다. 따라서 보기 중 ciprofloxacin이 가장 적절하지만, 현재는 지역 내 내성률과 안전성 때문에 무조건적인 1차 처방으로 해석하면 안 된다.[13]\n\n[참고지침] IDSA/ESCMID 급성 단순 방광염 및 신우신염 지침 2010; American College of Physicians 항생제 적정사용 권고 2021.[13]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "Ciprofloxacin",
   "Metronidazole"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:08:26.412Z",
+   "chars": 536
+  }
+ ]
 }

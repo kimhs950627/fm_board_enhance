@@ -5,8 +5,8 @@
  "options": [],
  "answer": "nasids",
  "answer_source": "원문",
- "explanation": "Isosorbide dinitrate는 질산염 제제로 혈관확장을 통해 협심증의 급성 흉통 완화와 예방에 사용한다. 두통은 혈관확장과 관련되어 나타날 수 있는 부작용이므로 약물 유발 두통으로 감별한다. 안정형 협심증의 기본 약물은 ABCN과 스타틴이며, 급성 흉통에는 NTG를 사용한다. 질산염 사용 시 저혈압, 최근 PDE5 억제제 복용 등 금기와 상호작용을 확인해야 한다. 두통이 지속되면 임의 중단보다 원인 평가와 약물 조정을 의료진이 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "Isosorbide dinitrate는 질산염 제제로 혈관확장을 통해 협심증의 급성 흉통 완화와 예방에 사용한다. 두통은 혈관확장과 관련되어 나타날 수 있는 부작용이므로 약물 유발 두통으로 감별한다. 안정형 협심증의 기본 약물은 ABCN과 스타틴이며, 급성 흉통에는 NTG를 사용한다. 질산염 사용 시 저혈압, 최근 PDE5 억제제 복용 등 금기와 상호작용을 확인해야 한다. 두통이 지속되면 임의 중단보다 원인 평가와 약물 조정을 의료진이 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안의 **NSAIDs는 일부 상황에서 가능하지만 최선의 개념적 답으로 단정하기 어렵다.** 정답은 **isosorbide dinitrate에 의한 혈관확장성 두통이며, 중증도와 혈압을 평가하면서 acetaminophen 또는 필요 시 aspirin/NSAID를 고려하고, 심한 경우 질산염 조정 여부를 판단한다**이다.  \n[보강] 두통은 질산염의 예측 가능한 이상반응이므로 약물을 임의로 중단하기보다 저혈압·실신·시야장애·뇌출혈성 두통을 배제한다. NSAIDs는 위장관 출혈, 신기능 악화 및 심혈관 위험 때문에 고령·신질환·항혈전제 복용자에서는 불리할 수 있어 일률적 1차 답으로 보기 어렵다. 최근 sildenafil 등 PDE5 억제제 복용은 중증 저혈압 위험 때문에 금기이다.[62] [62] [62]  \n[참고지침] 2023 AHA/ACC 만성 관상동맥질환 지침; 2024 ESC 만성 관상동맥증후군 지침.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "Isosorbide dinitrate 두통",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:14.123Z",
+   "chars": 469
+  }
+ ]
 }

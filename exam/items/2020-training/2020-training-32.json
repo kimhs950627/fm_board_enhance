@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "[정형외과] 무릎 손상\nMCL injury (내측측부인대 손상): 앉았다 젖고 일어날 때, 안쪽으로 꺾이는 것이 느껴짐 - Valgus stress test (Valgus 하서 20-30도 넘게 움직이면 양성)\nACL injury (전방십자인대 손상): Lachman's test (힌손 femur, 힌손 tibia 잡고 돌림), Anterior drawer test (무릎 굽힌 상태에서 검사자 방향으로 당김)\nMeniscus injury (반월상연골 손상): 계단 견다가 갑자기 힘 풀림 - McMurray test (무릎 아래 돌리면서 click 이면 양성), Apley's compression test (환자 눕히고 무릎 굽힌다음 경골 회외전, 통증시 양성)",
- "explanation_source": "원문",
+ "explanation": "[정형외과] 무릎 손상\nMCL injury (내측측부인대 손상): 앉았다 젖고 일어날 때, 안쪽으로 꺾이는 것이 느껴짐 - Valgus stress test (Valgus 하서 20-30도 넘게 움직이면 양성)\nACL injury (전방십자인대 손상): Lachman's test (힌손 femur, 힌손 tibia 잡고 돌림), Anterior drawer test (무릎 굽힌 상태에서 검사자 방향으로 당김)\nMeniscus injury (반월상연골 손상): 계단 견다가 갑자기 힘 풀림 - McMurray test (무릎 아래 돌리면서 click 이면 양성), Apley's compression test (환자 눕히고 무릎 굽힌다음 경골 회외전, 통증시 양성)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 3) 전방십자인대**이다. 스키 손상 후 급성 관절혈종과 양성 Lachman 검사는 전방십자인대 파열의 전형적 조합이다.  \n[보강] Lachman 검사는 무릎을 약 20–30도 굴곡하고 경골을 전방으로 당겨 전방 이동과 끝느낌을 비교하는 검사이며, 전방서랍검사보다 급성 ACL 손상에서 민감도가 높다. 손상 직후 보행 불능은 골절, 슬개골 탈구, 다발성 인대손상도 감별해야 하므로 방사선 촬영이 필요할 수 있다. 이후 자기공명영상은 반월상연골·연골·동반 인대손상 평가에 유용하지만, 이 문항의 손상 구조를 결정하는 핵심 소견은 Lachman 양성이다.  \n[참고지침] AAOS Management of Anterior Cruciate Ligament Injuries, 2022; 국제 무릎 외상 평가 권고.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "Posterior cruciate ligament",
   "Patella"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:06:16.480Z",
+   "chars": 423
+  }
+ ]
 }

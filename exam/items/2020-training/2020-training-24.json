@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "[내분비내과]\n골다공증 (Osteoporosis) : type 1 postmenopausal, 알코올/칼슘 부족/비타민D 결핍/흡연/마륨\n진단: BMD T score < -2.5 (L1-L4, femoral neck, total hip) - calcium, phosphate, ALP, PTH 정상\n치료: 생활습관개선 (칼슘, vit.D), 골흡수억제제 (calcitonin, bisphosphonate, denosumab), 골형성촉진제 (fluoride, PTH)\n부갑상샘 호르몬 항진 : 증상, high Ca, low P, ALP 증가 - 치료는 수술이 우선됨 (parathyroidectomy)\n이차성/삼차성 - 보통 CKD\n=> Ca, P 수치 이상으로 이차성을 의심해야 -> 부갑상선 호르몬 항진\n답: 4) 부갑상선호르몬",
- "explanation_source": "KMC",
+ "explanation": "[내분비내과]\n골다공증 (Osteoporosis) : type 1 postmenopausal, 알코올/칼슘 부족/비타민D 결핍/흡연/마륨\n진단: BMD T score < -2.5 (L1-L4, femoral neck, total hip) - calcium, phosphate, ALP, PTH 정상\n치료: 생활습관개선 (칼슘, vit.D), 골흡수억제제 (calcitonin, bisphosphonate, denosumab), 골형성촉진제 (fluoride, PTH)\n부갑상샘 호르몬 항진 : 증상, high Ca, low P, ALP 증가 - 치료는 수술이 우선됨 (parathyroidectomy)\n이차성/삼차성 - 보통 CKD\n=> Ca, P 수치 이상으로 이차성을 의심해야 -> 부갑상선 호르몬 항진\n답: 4) 부갑상선호르몬\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞음**. 정답은 **4) 부갑상선호르몬**이다.\n\n[보강] 사진의 요추 골밀도 검사에서 T점수가 낮고, 고칼슘혈증과 저인혈증이 동반되어 **일차성 부갑상선기능항진증**을 의심한다. 혈중 칼슘을 재확인하면서 부갑상선호르몬을 측정한다. 고칼슘혈증인데 호르몬이 상승하거나 정상범위라도 억제되지 않았다면 일차성을 의심한다.[3][26] 기존 해설의 ‘만성콩팥병에 의한 이차성’ 추정은 근거가 부족하다. 폐경 전 여성이라면 T점수만으로 골다공증을 진단하지 않고 Z점수와 임상 소견을 평가한다.[3]\n\n[참고지침] 영국 골다공증 예방·치료 임상지침, 2024.[3]\n\n**임상 요점:** 다음 검사는 부갑상선호르몬이며, 결과가 억제되지 않았다면 일차성 여부를 추가 평가한다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "골밀도 검사 결과지와 요추 부위별 T-score 표",
   "골밀도 검사 결과지와 척추 X-ray 사진"
@@ -39,5 +39,14 @@
   "요추 자기공명영상촬영"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['10.5', '11.0', '2.7', '3', '4.0'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['10.5', '11.0', '2.7', '3', '4.0'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:05:53.973Z",
+   "chars": 389
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "하지불안증후군은 주로 밤에 다리 불편감과 움직이고 싶은 충동이 나타나고 움직이면 완화되는 것이 특징이다. 참고자료에서 pramipexole과 ropinirole은 1차 약물로 제시되며, 말초신경병증 동반 시 gabapentin·pregabalin, 수면장애 시 clonazepam 등을 고려한다. 비약물치료로 카페인·알코올·니코틴 제한과 적당한 운동이 중요하고, ferritin ≤50이면 철분보충을 고려한다. 항히스타민제·SSRI·SNRI·항정신병제 등 악화 요인은 중단 또는 교체를 검토한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "하지불안증후군은 주로 밤에 다리 불편감과 움직이고 싶은 충동이 나타나고 움직이면 완화되는 것이 특징이다. 참고자료에서 pramipexole과 ropinirole은 1차 약물로 제시되며, 말초신경병증 동반 시 gabapentin·pregabalin, 수면장애 시 clonazepam 등을 고려한다. 비약물치료로 카페인·알코올·니코틴 제한과 적당한 운동이 중요하고, ferritin ≤50이면 철분보충을 고려한다. 항히스타민제·SSRI·SNRI·항정신병제 등 악화 요인은 중단 또는 교체를 검토한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 보기가 없으므로 번호는 결정할 수 없다. 과거 시험식 정답은 “하지불안증후군에서 pramipexole을 사용할 수 있다”이지만, 현재 정답 개념은 **pramipexole을 표준적 1차제로 일률 사용하지 않고 철 결핍과 악화요인을 평가한 뒤 α2δ 리간드 또는 철분치료를 우선 고려하는 것**이다.[5]  \n[보강] 2025년 미국수면의학회 지침은 pramipexole을 단기 효과는 인정하되 장기 augmentation 때문에 표준 사용에 조건부 반대한다. ferritin 75 μg/L 미만 또는 transferrin saturation 20% 미만이면 철분치료를 고려하며, 증상이 치료 후 낮에 일찍 시작되거나 강해지고 팔로 퍼지면 augmentation을 의심해 증량하지 않는다. 기존 해설의 ferritin 기준 50은 최신 기준보다 낮다.  \n[참고지침] 미국수면의학회 하지불안증후군 치료 지침 2025; 국제 RLS 전문학회 연합 지침 2016.[5][3]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "RLS pramipexole",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['pramipexole'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['pramipexole'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:09:23.151Z",
+   "chars": 518
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "[감염내과, 소아청소년과]\n파상풍 : Clostridium tetani - 소독하지 않은 기구로 손상, 목/턱 근육 경직\n회복된 이후에도 면역 획득 되지 않으므로 능동 면역 필요\n** 예방주사: (1) 깨끗하고 작은 상처 - 3회 미만일 경우 TT or Td 만 주사, 3회 이상이면 필요x\n(2) 기타 다른 상처 - 3회 미만일 경우 TT or TD & TIG 접종, 3회 이상이면 필요x\n소아 - 2, 4, 6개월, 15개월, 만4-6세\n항생제: Metronidazole, Penicillin - tetanus 에 걸린 경우에만 사용\n=> 상처 비교적 깨끗, 8세면 다 맞은 상태 - 조치 필요 없음",
- "explanation_source": "원문",
+ "explanation": "[감염내과, 소아청소년과]\n파상풍 : Clostridium tetani - 소독하지 않은 기구로 손상, 목/턱 근육 경직\n회복된 이후에도 면역 획득 되지 않으므로 능동 면역 필요\n** 예방주사: (1) 깨끗하고 작은 상처 - 3회 미만일 경우 TT or Td 만 주사, 3회 이상이면 필요x\n(2) 기타 다른 상처 - 3회 미만일 경우 TT or TD & TIG 접종, 3회 이상이면 필요x\n소아 - 2, 4, 6개월, 15개월, 만4-6세\n항생제: Metronidazole, Penicillin - tetanus 에 걸린 경우에만 사용\n=> 상처 비교적 깨끗, 8세면 다 맞은 상태 - 조치 필요 없음\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) 깨끗이 씻고 상처 소독**이다. 단, 이는 파상풍 예방접종 기초 series가 완료되어 있고 마지막 파상풍 함유 백신이 2년 전이라는 전제에서다.\n\n[보강] 비교적 깨끗한 열상이고 3회 이상의 기초접종을 완료했다면 마지막 접종 후 5년 이내에는 추가 백신이나 파상풍 면역글로불린(TIG)이 필요하지 않다. 따라서 Td, DTaP, TIG를 추가하는 것은 불필요하다. 상처는 충분한 세척과 이물·괴사조직 제거가 핵심이다. 접종력이 불명확하거나 3회 미만이면 백신을 보완하고, 오염·천자·괴사조직을 동반한 상처에서는 접종력에 따라 TIG를 추가한다.[32]\n\n[참고지침] 질병관리청 예방접종도우미 성인·소아 예방접종 지침; ACIP Tetanus, Diphtheria, and Pertussis Vaccine Recommendations, 2018/2020.[32][33]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "DTaP 투여",
   "깨끗이 씻고 상처 소독"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:06:41.774Z",
+   "chars": 460
+  }
+ ]
 }

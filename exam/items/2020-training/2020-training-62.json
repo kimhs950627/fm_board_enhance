@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "[호흡기내과]\n★ 호흡곤란 감별 진단: 호흡기(천식, COPD, 기흉, 기관지확장증, 폐색전증, 폐렴, ILD), 순환기(울혈성 심부전, 빈혈), 내분비(갑상선 항진증), 정신(공황장애, 과다환기증후군)\n* 폐기능 검사의 해석\n(1) Obstructive pattern (FEV1/FVC < 70%) : 천식, COPD, 기관지확장증, Bronchiolitis\n(2) Restrictive pattern (FVC < 80) : Idiopathic Pulmonary Fibrosis, Sarcoidosis\n천식(Asthma) : 호흡곤란, 기침, 쌕쌕거림- 밤중/새벽 증상악화로 검사에 걸- 진단 PFT (Obstructive)\na) FEV1 정상 - 과민성을 증명 - Methacholine test, PC20 (FEV1 을 20% 감소시키는 농도 측정\nb) FEV1 비정상 - 가역성을 증명 - beta2-agonist 흡입 후 FEV1 이 12% 이상 and 200mL 증가\n치료 : ICS, SABA - 단계 높아질 수록 ICS 추가, LABA 로 변경\n=> 문제에서 FEV1 < 70, 현재 천식 증상, 수면에 한달 1번 이상 -> low dose ICS\n답: 2) 저용량 흡입 스테로이드제 *FEV1/FVC < 70 은 아닌데, 천식 정녕는 맞음.. 답지도 예시당초 선식",
- "explanation_source": "해설",
+ "explanation": "[호흡기내과]\n★ 호흡곤란 감별 진단: 호흡기(천식, COPD, 기흉, 기관지확장증, 폐색전증, 폐렴, ILD), 순환기(울혈성 심부전, 빈혈), 내분비(갑상선 항진증), 정신(공황장애, 과다환기증후군)\n* 폐기능 검사의 해석\n(1) Obstructive pattern (FEV1/FVC < 70%) : 천식, COPD, 기관지확장증, Bronchiolitis\n(2) Restrictive pattern (FVC < 80) : Idiopathic Pulmonary Fibrosis, Sarcoidosis\n천식(Asthma) : 호흡곤란, 기침, 쌕쌕거림- 밤중/새벽 증상악화로 검사에 걸- 진단 PFT (Obstructive)\na) FEV1 정상 - 과민성을 증명 - Methacholine test, PC20 (FEV1 을 20% 감소시키는 농도 측정\nb) FEV1 비정상 - 가역성을 증명 - beta2-agonist 흡입 후 FEV1 이 12% 이상 and 200mL 증가\n치료 : ICS, SABA - 단계 높아질 수록 ICS 추가, LABA 로 변경\n=> 문제에서 FEV1 < 70, 현재 천식 증상, 수면에 한달 1번 이상 -> low dose ICS\n답: 2) 저용량 흡입 스테로이드제 *FEV1/FVC < 70 은 아닌데, 천식 정녕는 맞음.. 답지도 예시당초 선식\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 답은 **대체로 맞다. ② 저용량 흡입 스테로이드제**가 보기 중 장기 천식 조절제로 가장 적절하다. 다만 급성 악화의 중증도가 제시되지 않아, 실제 초기 처치의 유일한 정답으로 단정할 수는 없다.\n\n[보강] 사진에서 1초간 강제호기량(FEV₁)은 2.17 L(예측치의 54%)에서 약 2.50 L로 15% 증가해 기관지확장제 반응 양성이며 천식을 뒷받침한다. 월 1회 야간 증상만으로 경증이라 단정할 수 없다. 현재 호흡곤란에는 산소포화도와 임상 중증도 평가, 속효성 흡입 기관지확장제가 필요하며 중등도 이상 악화라면 경구 스테로이드도 고려한다. [3] 낮은 폐기능을 고려해 안정 후 흡입 스테로이드·포르모테롤 유지 및 증상완화 요법을 검토한다. [7][9]\n\n[참고지침] 국내 지침은 검색 결과에서 해당 권고를 확인하지 못함. 세계천식기구 천식 전략보고서 2026; 영국흉부학회·국립보건임상연구원·스코틀랜드 임상지침네트워크 천식 지침 2024.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "해설+vera",
  "images_hint": [
   "Spirometry 검사 결과지 (FVC, FEV1, FEV1/FVC, FEF25-75%, FEF75-85%, PEF, FET100%, MVV 등의 PRE-BX, POST-BX 수치와 %CHG가 표로 정리됨)"
  ],
@@ -42,5 +42,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2020-training/p0075-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:07:16.153Z",
+   "chars": 484
+  }
  ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "PAP SMEAR 검사 : ASC-US -> 4-6개월마다 Pap, colposcopy, HPV test\n부인암 진료 권고안: ASC-US 로 나와도, HPV 양성 나오면 질확대경 검사 시행",
- "explanation_source": "원문",
+ "explanation": "PAP SMEAR 검사 : ASC-US -> 4-6개월마다 Pap, colposcopy, HPV test\n부인암 진료 권고안: ASC-US 로 나와도, HPV 양성 나오면 질확대경 검사 시행\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 3번 질확대경검사**이다. ASC-US이면서 고위험 HPV 16형 양성이면 즉시 질확대경검사로 평가한다. 3개월 후 세포검사 재검은 HPV 16형 양성 환자의 위험을 과소평가할 수 있어 적절하지 않다.  \n[보강] HPV 16형은 세포검사 결과가 정상이어도 자궁경부 전암 병변 위험이 높아 질확대경검사가 권고된다. 질확대경검사와 필요 시 표적 생검 후 병리 결과에 따라 추적관찰 또는 절제치료를 결정한다. 원뿔생검·원뿔절제술은 병리학적으로 고등급 병변, 선병변, 침윤암 의심 또는 병변 경계 확인이 필요한 경우에 시행하며, ASC-US/HPV 16 양성만으로 곧바로 시행하지 않는다.  \n[참고지침] 2019 ASCCP 자궁경부암 선별검사 이상 소견 위험기반 관리지침 및 2023 업데이트; 대한부인종양학회 자궁경부암 선별검사 및 이상 소견 관리지침, 2023.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "골반초음파검사",
   "3개월 뒤 자궁목세포떼비르론검사 재검"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:07:12.736Z",
+   "chars": 451
+  }
+ ]
 }

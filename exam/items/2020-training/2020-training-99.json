@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "급성 호흡곤란 증후군(ARDS) : 원인 'TAPS' - Trauma, Aspiration, Pneumonia, Sepsis\n증상: 호흡곤란, 비호흡, 청색증 - rale 들림\nChest x-ray : diffuse bilat. peripheral pul. infiltrate ; ABGA : PaO2 감소, PaCO2 감소\n치료 : Low tidal volume, PEEP\n답: 4) Arterial blood gas analysis (ABGA)",
- "explanation_source": "원문",
+ "explanation": "급성 호흡곤란 증후군(ARDS) : 원인 'TAPS' - Trauma, Aspiration, Pneumonia, Sepsis\n증상: 호흡곤란, 비호흡, 청색증 - rale 들림\nChest x-ray : diffuse bilat. peripheral pul. infiltrate ; ABGA : PaO2 감소, PaCO2 감소\n치료 : Low tidal volume, PEEP\n답: 4) Arterial blood gas analysis (ABGA)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 4) 동맥혈가스분석(ABGA)**이다.\n\n[보강] 사진에서 양쪽 폐의 광범위한 혼탁이 보여 화학폐렴 후 급성호흡곤란증후군(ARDS)이 의심된다. 동맥혈가스분석은 산소화와 환기 상태를 평가하고, 흡입산소농도와 함께 산소화 지표를 산출하는 데 중요하다. 다만 사진만으로 ARDS를 확진할 수 없으며 심인성 폐부종과 체액 과부하 등도 감별해야 한다.[15] 기존 해설의 “이산화탄소분압 감소”는 항상 나타나는 소견이 아니다. 저산소증 평가와 산소 공급을 지체하지 않으며, 호흡부전이 악화하면 중환자실 평가가 필요하다. 기계환기가 필요할 경우 폐보호환기가 권고된다.[3]\n\n[참고지침] 급성호흡곤란증후군 국제 정의, 2023년; 미국흉부학회 성인 ARDS 관리 지침, 2023년.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "흉부 X-선 사진"
  ],
@@ -44,5 +44,14 @@
   "Arterial blood gas analysis (ABGA)",
   "Chest CT"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:09:05.100Z",
+   "chars": 397
+  }
+ ]
 }

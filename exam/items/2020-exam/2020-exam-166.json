@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "발목 염좌는 농구나 점프 후 발생할 수 있고 통증, 발적, 부종을 보이며 anterior drawer test 양성이면 전거비인대 손상을 의심한다. 급성 연부조직 손상 초기에는 RICE(Rest, Ice, Compression, Elevation)를 적용하고 압박붕대로 부종과 염증을 줄인다. 압박붕대는 초기 관리 원칙의 일부로 사용하며 신경혈관 상태를 관찰한다. 통증과 부종이 지속되면 골절이나 인대 손상 여부를 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "발목 염좌는 농구나 점프 후 발생할 수 있고 통증, 발적, 부종을 보이며 anterior drawer test 양성이면 전거비인대 손상을 의심한다. 급성 연부조직 손상 초기에는 RICE(Rest, Ice, Compression, Elevation)를 적용하고 압박붕대로 부종과 염증을 줄인다. 압박붕대는 초기 관리 원칙의 일부로 사용하며 신경혈관 상태를 관찰한다. 통증과 부종이 지속되면 골절이나 인대 손상 여부를 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 보기 번호가 없으므로 개념적 정답은 **급성 발목염좌에서 초기 압박은 가능하지만, 수일간 압박붕대만 지속하기보다는 조기 기능적 지지와 점진적 운동이 우선**이다.  \n[보강] RICE를 기계적으로 장기간 적용하는 해설은 최신 지침과 다르다. 압박은 통증과 부종 완화에 단기간 활용할 수 있으나, 탄력붕대보다 lace-up 또는 반강성 발목보조기가 기능적 결과에 유리하며 기능적 지지는 보통 4~6주 권고된다. 통증이 허용하는 범위의 조기 체중부하와 고유수용성·근신경 운동은 회복을 빠르게 하고 재발성 염좌를 줄인다. 골절 가능성은 Ottawa ankle rules로 평가하고, 보행 불가·골성 압통·신경혈관 이상 또는 지속되는 불안정성이 있으면 영상검사와 재평가가 필요하다.[10]  \n[참고지침] Diagnosis, treatment and prevention of ankle sprains: evidence-based clinical guideline update(2018); Ottawa ankle rules 관련 국제 급성 발목손상 지침.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "발목염좌 수일간 압박붕대",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:15.118Z",
+   "chars": 561
+  }
+ ]
 }

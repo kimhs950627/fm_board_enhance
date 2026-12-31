@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문",
- "explanation": "[산부인과] Neisseria gonorrhoeae (임질균, 그람 음성 쌍구균) : 요도 불쾌감, 소변 볼 때 작열감, 요도 끝에서 크림색의 고름\n치료 : Penicillin, Ceftriaxone, Quinolone ** 성적 배우자 감염 여부 확인, 치료 해야 함\n임신부도 치료 해야 함 - Ceftriaxone, Spectinomycin\ncf. Chlamydia trachomatis (클라미디아) : 배뇨통, 질 주변 가려움 - 재발률 높음, erythromycin, doxycycline, 파트너도 치료 해야 함\nTreponema pallidum (매독) : 성접촉, 혈액, 태반 - FTA-ABS, VDRL - Penicillin, Erythromycin, Doxycycline",
- "explanation_source": "원문",
+ "explanation": "[산부인과] Neisseria gonorrhoeae (임질균, 그람 음성 쌍구균) : 요도 불쾌감, 소변 볼 때 작열감, 요도 끝에서 크림색의 고름\n치료 : Penicillin, Ceftriaxone, Quinolone ** 성적 배우자 감염 여부 확인, 치료 해야 함\n임신부도 치료 해야 함 - Ceftriaxone, Spectinomycin\ncf. Chlamydia trachomatis (클라미디아) : 배뇨통, 질 주변 가려움 - 재발률 높음, erythromycin, doxycycline, 파트너도 치료 해야 함\nTreponema pallidum (매독) : 성접촉, 혈액, 태반 - FTA-ABS, VDRL - Penicillin, Erythromycin, Doxycycline\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 2) Ceftriaxone 500 mg 1회 근주**이다. 증상이 없는 임신부라도 최근 임질 확진자와 성접촉한 파트너이므로 검사와 함께 경험적 치료 대상이다.  \n[보강] 임신 중 임질은 세프트리악손 500 mg 근육주사 1회가 권고된다. 클라미디아 감염이 배제되지 않았다면 임신 중 사용 가능한 약제로 추가 치료가 필요하다. 시프로플록사신은 임신 중 권고되지 않으며, 페니실린 내성 때문에 benzathine penicillin은 부적절하다. 최근 60일 성 파트너의 평가·치료와 성관계 중지가 필요하다.[3]  \n[참고지침] 미국 질병통제예방센터 성매개감염 치료지침, 2021; CDC 임질 치료 업데이트, 2020.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "Benzathine penicillin G 240만 단위 1회 근주",
   "Erythromycin estolate 500 mg 1일 4회 경구 투여"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:10:03.642Z",
+   "chars": 374
+  }
+ ]
 }

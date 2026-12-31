@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "해설",
- "explanation": "[혈액내과] 번혈\n★ 피로 감별진단 : 정신과 (일과성 피로, 우울증, 수면장애, 만성 피로증후군), 내분비 (예디슨, 갑상선저하증), 중앙, 호흡기 (폐결핵), 순환기 (빈혈, 울혈성 심장질환), 소화기 (만성 간염)\nHb 7.5, MCV 119 로 Macrocytic anemia\n거대적혈모구 빈혈 (Megaloblastic anemia) : folic acid (vit.B9), cobalamin (vit.B12) 부족\nfolic acid def. (섭취부족, 신경장, 신경학적 증상), cobalamin def. (채식주의자, 위절제술, 신경학적 증상)\n임상 양상: 설염 glossitis, sore tongue ; PBS - Hypersegmented neutrophil\n치료: cobalamin 먼저 투여, folate\n답: 5) 혈청 엽산과 코발라민",
- "explanation_source": "혈액내과",
+ "explanation": "[혈액내과] 번혈\n★ 피로 감별진단 : 정신과 (일과성 피로, 우울증, 수면장애, 만성 피로증후군), 내분비 (예디슨, 갑상선저하증), 중앙, 호흡기 (폐결핵), 순환기 (빈혈, 울혈성 심장질환), 소화기 (만성 간염)\nHb 7.5, MCV 119 로 Macrocytic anemia\n거대적혈모구 빈혈 (Megaloblastic anemia) : folic acid (vit.B9), cobalamin (vit.B12) 부족\nfolic acid def. (섭취부족, 신경장, 신경학적 증상), cobalamin def. (채식주의자, 위절제술, 신경학적 증상)\n임상 양상: 설염 glossitis, sore tongue ; PBS - Hypersegmented neutrophil\n치료: cobalamin 먼저 투여, folate\n답: 5) 혈청 엽산과 코발라민\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 정답은 **5) 혈청 엽산과 코발라민**이다.  \n[보강] 헤모글로빈 7.5 g/dL, 평균 적혈구 용적 119 fL, 망상적혈구 감소는 생산저하성 거대적혈모구 빈혈을 시사하며, 철결핍·납중독·만성 출혈보다 비타민 B12와 엽산 결핍 평가가 우선이다. 혈청 코발라민이 경계역이면 methylmalonic acid와 homocysteine을 추가할 수 있다. B12 결핍을 배제하지 않은 채 엽산만 투여하면 빈혈은 호전되어도 신경학적 손상이 진행할 수 있으므로 치료 시 B12를 먼저 고려한다. 두 영양소가 정상이거나 교정 후에도 지속되며 다른 혈구계 이상·이형성이 있으면 골수검사로 골수형성이상증후군을 평가한다.[6][14]  \n[참고지침] ESPEN practical short micronutrient guideline, 2024; British Obesity and Metabolic Surgery Society micronutrient guideline, 2020.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "혈액내과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -33,5 +33,14 @@
   "혈청 엽산과 코발라민"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.4', '0.8', '10', '119.0', '195000'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.4', '0.8', '10', '119.0', '195000'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:05:47.005Z",
+   "chars": 509
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "가습산소",
  "answer_source": "원문",
- "explanation": "급성 세기관지염은 주로 Respiratory syncytial virus 감염으로 발생하며 호흡곤란, 빈호흡, 천명음, 폐과팽이 나타난다. 열 없이 콧물·재채기 후 호흡곤란과 폐 잡음이 생길 수 있다. 치료는 cold humidified oxygen과 대증 치료가 중심이며 고위험군에는 Palivizumab을 사용한다. 원인 확인과 중증도 평가를 통해 호흡부전 위험을 관찰한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "급성 세기관지염은 주로 Respiratory syncytial virus 감염으로 발생하며 호흡곤란, 빈호흡, 천명음, 폐과팽이 나타난다. 열 없이 콧물·재채기 후 호흡곤란과 폐 잡음이 생길 수 있다. 치료는 cold humidified oxygen과 대증 치료가 중심이며 고위험군에는 Palivizumab을 사용한다. 원인 확인과 중증도 평가를 통해 호흡부전 위험을 관찰한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **“가습산소”는 저산소혈증이 있는 환자에서는 취지상 맞지만, 모든 급성 세기관지염에 일률적으로 적용하면 불완전하다.** 보기 번호는 복원되지 않았으며, 개념적 정답은 **지지요법과 지속적 저산소혈증에서의 산소 투여**이다.  \n[보강] 세기관지염은 주로 영아의 바이러스성 하기도 감염으로, 콧물 뒤 빈호흡·흉벽함몰·수유곤란·천명 또는 수포음이 나타난다. 산소는 정상 실내공기에서 지속적으로 SpO₂가 낮을 때 사용하며, 건강한 6주 이상 영아에서는 국제 지침상 대체로 90% 미만을 기준으로 한다. 생리식염수 비강흡인과 수분·수유 보충이 기본이고, 기관지확장제·스테로이드·항생제·고장성 식염수의 routine 사용과 palivizumab의 치료 목적 사용은 권장되지 않는다.[21][17]  \n[참고지침] American Academy of Pediatrics bronchiolitis guideline(2014); NICE bronchiolitis guideline(2015, 2021 update); Australasian Bronchiolitis Guideline(2025).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "급성 세기관지염(acute bronchiolitis)",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:15.106Z",
+   "chars": 566
+  }
+ ]
 }

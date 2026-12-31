@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "길랭-바레 증후군은 위장관이나 상기도 감염 후 발생하며 상하지 위약감과 이상감각이 하지에서 상지로 진행하는 양상을 보인다. 치료는 immunoglobulin 또는 plasmapheresis를 사용하되 두 치료를 병용하지 않는다. 호흡곤란과 연하곤란 등 호흡기 및 자율신경 침범을 주의 깊게 관찰해야 한다. 안면마비와 귀 수포가 동반되면 Ramsay Hunt 증후군을 감별하고 항바이러스제와 스테로이드를 병용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "길랭-바레 증후군은 위장관이나 상기도 감염 후 발생하며 상하지 위약감과 이상감각이 하지에서 상지로 진행하는 양상을 보인다. 치료는 immunoglobulin 또는 plasmapheresis를 사용하되 두 치료를 병용하지 않는다. 호흡곤란과 연하곤란 등 호흡기 및 자율신경 침범을 주의 깊게 관찰해야 한다. 안면마비와 귀 수포가 동반되면 Ramsay Hunt 증후군을 감별하고 항바이러스제와 스테로이드를 병용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 새 정답은 **보행 불가능하거나 빠르게 진행하는 길랭-바레증후군에서 정맥 면역글로불린 0.4 g/kg/day를 5일간 투여하거나 혈장교환을 시행하며, 두 치료를 연속 병용하지 않는 것**이다.  \n[보강] 정맥 면역글로불린은 근력저하 시작 2주 이내, 통상 2–4주 이내에도 고려할 수 있고, 혈장교환은 발병 4주 이내의 보행불능 환자에서 선택한다. 두 치료의 효과는 유사하며, 스테로이드는 고전적 길랭-바레증후군의 회복을 촉진하지 않는다. 호흡근·연수근·자율신경 침범에 대한 반복적인 호흡기능과 심혈관 감시가 중요하다. Ramsay Hunt 증후군은 별개의 안면신경병증으로, 이 문항의 핵심 치료가 아니다.[35]  \n[참고지침] European Academy of Neurology/Peripheral Nerve Society 길랭-바레증후군 진단·치료지침, 2023; American Academy of Neurology 면역치료 지침, 2003.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "GBS 치료 immunoglobulin",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['immunoglobulin'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['immunoglobulin'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:38.459Z",
+   "chars": 511
+  }
+ ]
 }

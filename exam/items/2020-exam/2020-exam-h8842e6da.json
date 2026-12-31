@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Topiramate",
  "answer_source": "원문",
- "explanation": "편두통 예방치료는 발작 빈도와 장애 정도를 고려해 propranolol, 항경련제, CCB, amitriptyline 등을 선택한다. 비만이나 체중 증가가 걱정되는 경우 topiramate가 고려될 수 있으며, 천식이 있는 경우에도 고려 대상으로 정리된다. 급성기에는 triptan, NSAIDs, AAP를 사용하지만 약물과용두통을 피하도록 교육한다. 예방약은 효과와 부작용, 동반질환을 함께 고려해 개별화한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "편두통 예방치료는 발작 빈도와 장애 정도를 고려해 propranolol, 항경련제, CCB, amitriptyline 등을 선택한다. 비만이나 체중 증가가 걱정되는 경우 topiramate가 고려될 수 있으며, 천식이 있는 경우에도 고려 대상으로 정리된다. 급성기에는 triptan, NSAIDs, AAP를 사용하지만 약물과용두통을 피하도록 교육한다. 예방약은 효과와 부작용, 동반질환을 함께 고려해 개별화한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **Topiramate는 맞다**. 새 정답은 보기 복원 전제로 **topiramate(토피라메이트)**이다. 비만하거나 체중 증가를 우려하는 편두통 환자에서는 체중 감소 경향 때문에 적절한 선택이다.[5]  \n[보강] 다만 현재 지침은 동반질환, 임신 가능성, 내약성에 따라 예방약을 개별화한다. 토피라메이트는 감각이상·인지저하·신장결석 등이 문제될 수 있고, 임신 중 또는 임신 계획이 있는 여성에서는 태아 위험 때문에 피하거나 전문의 상담이 필요하다. 최근 미국 지침은 topiramate를 삽화성·만성 편두통 예방에 약하게 권고하며, 효과만으로 일률적인 1차 약제라고 하지는 않는다.[6]  \n[참고지침] International Headache Society 편두통 예방 약물치료 국제 권고, 2024; 미국 재향군인부·국방부 두통 진료지침, 2024.[5][6]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "뚱뚱한 여자, 체중 증가 걱정, 편두통 예방약?(2012년 동일)",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['2012'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['2012'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:09:39.761Z",
+   "chars": 448
+  }
+ ]
 }

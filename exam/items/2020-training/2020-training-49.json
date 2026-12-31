@@ -14,8 +14,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[가정의학과]\n=> 35세 남성: Tdap, A, B, 수두, MMR\n- 만성 간 질환자 백신: Tetanus (모든 환자 10년마다 권장), Influenza (모든 환자 매년), Pneumococcal (진단시), Hepatitis A, B (면역 없으면 시행)\n=> 문제는 B형 간염으로 약먹는 상태, 제외하고 나머지 A, Td, 폐렴구균이 답\n답: 1) A형간염백신, 7) 파상풍디프테리아백신, 8) 폐렴사슬알균백신 [2023/01/22 답 변경]",
- "explanation_source": "KMC",
+ "explanation": "[가정의학과]\n=> 35세 남성: Tdap, A, B, 수두, MMR\n- 만성 간 질환자 백신: Tetanus (모든 환자 10년마다 권장), Influenza (모든 환자 매년), Pneumococcal (진단시), Hepatitis A, B (면역 없으면 시행)\n=> 문제는 B형 간염으로 약먹는 상태, 제외하고 나머지 A, Td, 폐렴구균이 답\n답: 1) A형간염백신, 7) 파상풍디프테리아백신, 8) 폐렴사슬알균백신 [2023/01/22 답 변경]\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **1개만 제시되어 불완전**하다. 출제 의도와 현재 위험기반 예방접종을 적용하면 **1) A형간염백신, 7) 파상풍-디프테리아백신, 8) 폐렴사슬알균백신**이 정답이다.  \n[보강] 만성 B형간염으로 치료 중인 사람은 만성 간질환군이므로 A형간염 예방접종이 권장된다.[7-1] B형간염백신은 이미 감염되어 entecavir를 복용 중이므로 추가 접종 대상이 아니다. 소아기 이후 Td/Tdap 추가접종이 없으므로 성인 추가접종이 필요하며, 만성 간질환은 폐렴구균 예방접종 대상에 포함된다.[17-1] 대상포진은 일반적으로 50세 이상, 수두백신은 면역·접종력 확인 후 별도 판단한다.  \n[참고지침] 대한감염학회 성인 예방접종 권고안 2023(2024 개정 보고), 미국 ACIP 성인 예방접종 일정 2020, 만성 간질환 예방접종 권고 업데이트 2021.[35-1][9-1]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [
   "answer_changed",
@@ -40,5 +40,14 @@
   "폐렴사슬알균백신"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['1', '49', '50', '8'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['1', '49', '50', '8'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:06:58.452Z",
+   "chars": 452
+  }
+ ]
 }

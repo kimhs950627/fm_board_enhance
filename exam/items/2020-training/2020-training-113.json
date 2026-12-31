@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "해설",
- "explanation": "[산부인과]\n산욕열 (puerperal fever) : 산욕기 나타나는 38도 이상 고열 - 생식기 감염, 산욕기 자궁내막염\n(endometritis) - Clindamycin + Gentamicin\n산욕기 유방염 (Puerperal mastitis) : 일측성, 발적 - S. aureus - 조기 항균 치료 (dicloxacillin,\nerythromycin), 모유 수유 지속",
- "explanation_source": "원문",
+ "explanation": "[산부인과]\n산욕열 (puerperal fever) : 산욕기 나타나는 38도 이상 고열 - 생식기 감염, 산욕기 자궁내막염\n(endometritis) - Clindamycin + Gentamicin\n산욕기 유방염 (Puerperal mastitis) : 일측성, 발적 - S. aureus - 조기 항균 치료 (dicloxacillin,\nerythromycin), 모유 수유 지속\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **3) 항생제 투여**는 출제 의도상 타당하다. 다만 증상만으로 세균성 유방염을 확진하거나 즉시 항생제가 반드시 필요하다고 단정할 수는 없다.\n\n[보강] 산후 수유 중 편측 유방 압통·열감과 몸살은 유방염을 시사한다. 초기 비감염성 염증은 냉찜질 등 보존적 치료로 호전될 수 있으며, 세균 감염이 의심되거나 악화·지속되면 항생제를 고려한다.[3] 수유는 대개 지속하고, 강한 마사지는 염증을 악화시킬 수 있어 피한다.[4][30] 종괴가 없으므로 즉시 절개배농할 근거는 부족하다.\n\n[참고지침] 미국유방외과학회 등 유방 감염·염증성 병변 지침(2025); 미국산부인과학회 모유수유 문제 지침(2021). 한국 지침은 이번 검색에서 확인되지 않았다.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -39,5 +39,14 @@
   "나선형 마사지",
   "모유 수유 중지"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:47.257Z",
+   "chars": 379
+  }
+ ]
 }

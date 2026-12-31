@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "PCOS에서 임신을 원하는 난임 환자는 배란유도가 중심이다. Letrozole 또는 clomiphene citrate를 사용할 수 있으며, clomiphene은 항에스트로겐 작용으로 배란을 유도한다. 치료 전 임신을 방해하는 다른 원인과 남성 요인을 평가하고, 배란 반응과 다태임신·난소과자극 위험을 관찰한다. 무월경 조절에는 복합 경구피임약이나 프로게스테론 주기요법을 쓰지만 임신 목표에서는 배란유도가 우선이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "PCOS에서 임신을 원하는 난임 환자는 배란유도가 중심이다. Letrozole 또는 clomiphene citrate를 사용할 수 있으며, clomiphene은 항에스트로겐 작용으로 배란을 유도한다. 치료 전 임신을 방해하는 다른 원인과 남성 요인을 평가하고, 배란 반응과 다태임신·난소과자극 위험을 관찰한다. 무월경 조절에는 복합 경구피임약이나 프로게스테론 주기요법을 쓰지만 임신 목표에서는 배란유도가 우선이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 현재 정답 개념은 **레트로졸(letrozole)을 1차 배란유도제로 선택**하는 것이다.  \n[보강] 무배란성 PCOS 불임에서 다른 불임요인이 없다면 클로미펜보다 레트로졸이 배란율·임상임신율·생아출산율을 개선하므로 우선 권고된다. Legro 등의 무작위시험에서도 생아출산율은 레트로졸 27.5%, 클로미펜 19.1%였다. 임신 가능성이 있으면 레트로졸을 투여하지 않으며, 치료 전 정액검사와 필요 시 난관 개통성 평가가 권장된다. 클로미펜은 레트로졸 사용이 불가능하거나 대안이 필요한 경우 고려한다. [38][39][48]  \n[참고지침] 2023 International Evidence-based Guideline for PCOS; WHO 불임 예방·진단·치료 지침 2025.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "Pcos 임신원함 클로미펜",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['pcos'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['pcos'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:09:36.546Z",
+   "chars": 416
+  }
+ ]
 }

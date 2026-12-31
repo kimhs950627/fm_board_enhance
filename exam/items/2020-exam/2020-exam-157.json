@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "급성 폐쇄각녹내장은 안통, 두통, 시력저하와 함께 빛 주위 달무리 같은 증상이 나타날 수 있는 응급 질환이다. 가족력, 원시안, 얕은 앞방 등 해부학적 위험인자를 확인한다. 진단은 앞방각경검사로 앞방각 폐쇄를 확인하고 안압검사를 함께 시행한다. 치료에는 Pilocarpine 등 약물이 포함되며 안압 조절과 신속한 안과 평가가 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "급성 폐쇄각녹내장은 안통, 두통, 시력저하와 함께 빛 주위 달무리 같은 증상이 나타날 수 있는 응급 질환이다. 가족력, 원시안, 얕은 앞방 등 해부학적 위험인자를 확인한다. 진단은 앞방각경검사로 앞방각 폐쇄를 확인하고 안압검사를 함께 시행한다. 치료에는 Pilocarpine 등 약물이 포함되며 안압 조절과 신속한 안과 평가가 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 제시된 문장 자체는 **맞다.** 안통과 달무리(무지개)가 동반되면 급성 폐쇄각녹내장을 고려해야 하며, 통증성 시력저하·두통·구역·구토·충혈이 있으면 안과 응급상황이다.  \n[보강] 원시, 고령, 여성, 가족력, 얕은 전방이 위험요인이다. 진단은 안압 측정, 세극등검사와 전방각경검사로 확인한다. 치료는 안압을 신속히 낮추는 국소·전신 약제가 우선이며, **필로카르핀은 매우 높은 안압에서 먼저 투여하면 효과가 제한될 수 있어 안압을 낮춘 뒤 사용**한다. definitive treatment는 레이저 주변홍채절개술이며 반대쪽 눈도 예방적 치료를 검토한다. 의심 즉시 응급 안과 의뢰가 정답의 핵심이다.  \n[참고지침] European Glaucoma Society Terminology and Guidelines(2020), American Academy of Ophthalmology Primary Angle Closure Disease 지침(2020).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "안통과 달무리가 있을 때 폐쇄각녹내장을 고려해야 한다.",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:10.585Z",
+   "chars": 488
+  }
+ ]
 }

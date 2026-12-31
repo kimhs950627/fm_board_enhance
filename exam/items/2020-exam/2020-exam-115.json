@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "임신 중 비염이나 알레르기 비염 치료는 태아와 산모 안전을 고려해 약제를 선택한다. 참고자료에서는 chlorpheniramine, cetirizine, loratadine을 임신 중 사용할 수 있는 항히스타민제로 제시한다. 천식이 동반되면 흡입 스테로이드인 budesonide, beclomethasone이 1차 치료로 정리된다. 비약물 요법과 회피 요법을 병행하며 증상 조절이 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "임신 중 비염이나 알레르기 비염 치료는 태아와 산모 안전을 고려해 약제를 선택한다. 참고자료에서는 chlorpheniramine, cetirizine, loratadine을 임신 중 사용할 수 있는 항히스타민제로 제시한다. 천식이 동반되면 흡입 스테로이드인 budesonide, beclomethasone이 1차 치료로 정리된다. 비약물 요법과 회피 요법을 병행하며 증상 조절이 필요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안이 없어 판정할 수 없다. 보기가 없으므로 개념상 정답은 **임신 중 알레르기비염에서 loratadine은 필요한 경우 사용할 수 있는 비교적 안전한 2세대 항히스타민제**이다.  \n[보강] 임신 중에는 생리식염수 세척·알레르겐 회피를 우선하고, 약물치료가 필요하면 비강 스테로이드가 효과적이며 budesonide의 근거가 가장 많다. Loratadine과 cetirizine은 기형 위험 증가가 관찰되지 않아 선호되는 경구 약제이다. 과거 해설의 “천식 동반 시 흡입 스테로이드”는 비염 문항의 핵심이 아니며, loratadine을 임신 금기로 보는 것은 틀리다.[72][97]  \n[참고지침] ARIA-EAACI 알레르기비염 지침 2024–2025 개정판; 일본 알레르기비염 지침 2020; 국제 두드러기 지침 2026.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "임산부 비염약 lorandtadine",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['lorandtadine'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['lorandtadine'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:00:46.706Z",
+   "chars": 420
+  }
+ ]
 }

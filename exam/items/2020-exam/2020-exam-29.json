@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "뇌하수체 선종으로 bromocriptine을 복용하던 환자가 임신을 확인하면 bromocriptine은 중단하는 것이 원칙이다. 임신 중 갑상선 항진증이 있으면 항갑상선제를 최소용량으로 사용하고, PTU가 선호된다. 임신 중 확인된 갑상선 유두암은 분만 후 수술을 고려한다. 산후 1년 이내 두근거림 등 항진증 증상은 산후 갑상선염과 감별하며 증상 조절에 propranolol을 사용할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "뇌하수체 선종으로 bromocriptine을 복용하던 환자가 임신을 확인하면 bromocriptine은 중단하는 것이 원칙이다. 임신 중 갑상선 항진증이 있으면 항갑상선제를 최소용량으로 사용하고, PTU가 선호된다. 임신 중 확인된 갑상선 유두암은 분만 후 수술을 고려한다. 산후 1년 이내 두근거림 등 항진증 증상은 산후 갑상선염과 감별하며 증상 조절에 propranolol을 사용할 수 있다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 해설의 핵심인 “임신 확인 후 bromocriptine 중단”은 **대부분의 미세선종 및 압박 소견 없는 거대선종에서는 맞다**. 다만 침습성 거대선종, 시신경교차에 인접한 종양, 두통·시야장애 등 종양 성장 의심 소견이 있으면 중단하지 않거나 재투여할 수 있으므로 예외 없는 중단을 정답으로 삼으면 틀리다. [34-1][35-2]  \n[보강] 임신 중 프로락틴 수치는 종양 성장 평가에 유용하지 않으며, 증상 발생 시 무조영 뇌하수체 자기공명영상과 시야검사가 우선이다. 항정신병약 등 다른 원인과의 감별도 필요하다. 제시된 갑상선항진증·유두암·산후갑상선염 내용은 bromocriptine 중단 문항의 직접 근거가 아니며, 산후 두근거림은 갑상선기능검사로 감별한다.  \n[참고지침] 2023 Pituitary Society 국제 합의문; 2021 European Society of Endocrinology 임신 중 뇌하수체선종 지침\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "임신 중 bromocriptine을 중단한 경우",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:32.045Z",
+   "chars": 478
+  }
+ ]
 }

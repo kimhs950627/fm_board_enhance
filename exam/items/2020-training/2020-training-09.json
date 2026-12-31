@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문",
- "explanation": "[감염내과/ 소아청소년과]\nHenoch-Schonlein purpura (헤노흐-쉔라인 자반병) : 전신성 혈관염, 상기도 감염 선행 - 피부 자반증, 복통, 관절증상, 신증상 - IgA 50% 정도 증가 - 치료는 대증치료, Prednisone (관절통, 복부 통증 완화)\n; Hematuria, Skin, Purpura, Pain (abdomen, joints)\ncf. Idiopathic thrombocytopenic purpura (ITP) : 어린 아이, 바이러스 감염 - 출혈, 자반, 신비대, 림프비대, PLT 만 감소 - 치료는 prednisolone, IVIG, splenectomy\nThrombotic thrombocytopenic purpura (TTP) : 혈소판 감소, 보라색 발진, 빈혈, 단백뇨, 혈뇨 ; AKI 동반되기도 - PLT 감소, PBS - 원인 질환 치료, 혈장 교환술, Prednisone, splenectomy\n피부근염 (Dermatomyositis) : 근력 저하에 앞서 매우 특정적인 피부 발진이 먼저 - 원인까끌의 붉은 기와 함께 자주색을 띠는 헬리오트로프 발진(heliotrope rash) 과, 얼굴이나 가슴의 붉은 발진, 주먹을 쥐었을 때 손등 부위의 홍반과 피부가 보랏빛이 되면서 벗겨지는 고트론 징후(Gottron sign)",
- "explanation_source": "감염내과/ 소아청소년과",
+ "explanation": "[감염내과/ 소아청소년과]\nHenoch-Schonlein purpura (헤노흐-쉔라인 자반병) : 전신성 혈관염, 상기도 감염 선행 - 피부 자반증, 복통, 관절증상, 신증상 - IgA 50% 정도 증가 - 치료는 대증치료, Prednisone (관절통, 복부 통증 완화)\n; Hematuria, Skin, Purpura, Pain (abdomen, joints)\ncf. Idiopathic thrombocytopenic purpura (ITP) : 어린 아이, 바이러스 감염 - 출혈, 자반, 신비대, 림프비대, PLT 만 감소 - 치료는 prednisolone, IVIG, splenectomy\nThrombotic thrombocytopenic purpura (TTP) : 혈소판 감소, 보라색 발진, 빈혈, 단백뇨, 혈뇨 ; AKI 동반되기도 - PLT 감소, PBS - 원인 질환 치료, 혈장 교환술, Prednisone, splenectomy\n피부근염 (Dermatomyositis) : 근력 저하에 앞서 매우 특정적인 피부 발진이 먼저 - 원인까끌의 붉은 기와 함께 자주색을 띠는 헬리오트로프 발진(heliotrope rash) 과, 얼굴이나 가슴의 붉은 발진, 주먹을 쥐었을 때 손등 부위의 홍반과 피부가 보랏빛이 되면서 벗겨지는 고트론 징후(Gottron sign)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **맞음. 2) Henoch-Schonlein purpura**, 현재 명칭으로 면역글로불린 A(IgA) 혈관염이다.\n\n[보강] 사진에서 양쪽 다리에 산재한 붉은 자반성 병변이 보이나, 촉지 여부와 압박 시 소실 여부는 사진만으로 판단할 수 없다. 복통·설사와 발목 통증이 함께 있어 IgA 혈관염에 합당하다. 정상 혈소판 수는 특발성 혈소판감소자반증과 혈전성 혈소판감소자반증의 가능성을 낮춘다.[6][8] 기존 해설의 특발성 혈소판감소자반증에서 **비장·림프절 비대가 특징이라는 설명은 부정확**하다. 크레아티닌 1.5 mg/dL은 신장 침범을 의심하게 하지만 확진하지는 못한다. 혈압·소변검사·단백뇨 정량과 신기능의 신속한 평가 및 소아신장 전문의 협의가 적절하며, 소변검사는 최소 6개월간 매달 추적한다.[3][8] 스테로이드는 증상에 따라 고려하되 신염 예방 목적으로 일률적으로 사용하지 않는다.[9]\n\n[참고지침] 국제소아신장학회 소아 IgA 신병증·IgA 혈관염 신염 권고 2024; KDIGO IgA 신병증·IgA 혈관염 진료지침 2025.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "감염내과/ 소아청소년과+vera",
  "images_hint": [
   "다리와 팔에 붉은 반점이 퍼진 피부 사진"
  ],
@@ -37,5 +37,14 @@
  "rewrite_reject": "token_mismatch missing=['1.5', '10000', '20.8', '200000', '3'] extra=[]",
  "images": [
   "exam/images/2020-training/p0010-m3.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:17.514Z",
+   "chars": 547
+  }
  ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "점진적 스트레칭",
  "answer_source": "원문",
- "explanation": "어깨 통증과 함께 능동·수동 운동범위가 모두 제한되고 특히 외회전 감소가 두드러지면 유착성 관절낭염을 고려한다. 진단 평가에는 Apley Scratch Test와 관절가동범위 검사를 함께 사용한다. 충돌증후군이나 회전근개 문제는 Neer, Hawkins, Drop Arm 검사로 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "어깨 통증과 함께 능동·수동 운동범위가 모두 제한되고 특히 외회전 감소가 두드러지면 유착성 관절낭염을 고려한다. 진단 평가에는 Apley Scratch Test와 관절가동범위 검사를 함께 사용한다. 충돌증후군이나 회전근개 문제는 Neer, Hawkins, Drop Arm 검사로 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **‘점진적 스트레칭’은 부분적으로 맞지만 불충분**하다. 새 정답은 복원된 보기 기준으로 **유착성 관절낭염의 통증 조절과 관절 내 스테로이드 주사 후 점진적 관절운동·자가 스트레칭**이다.  \n[보강] 능동·수동 운동이 모두 제한되고 특히 외회전이 감소하면 유착성 관절낭염이 가장 의심된다. 단순 스트레칭만 고집하기보다 초기 통증이 심한 경우 관절 내 스테로이드 주사와 가정운동을 병행하는 것이 단기 통증·기능 개선에 유리하다. 무리하게 통증 한계를 넘는 강한 도수운동은 피하며, 회전근개질환은 수동운동이 상대적으로 보존되는 점이 감별에 중요하다.[35][38]  \n[참고지침] UK FROST 무작위시험 및 관련 임상 근거(2020); 유착성 관절낭염 치료 네트워크 메타분석(2020).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -21,5 +21,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "점진적 스트레칭"
+ "answer_restored": "점진적 스트레칭",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:10:00.788Z",
+   "chars": 403
+  }
+ ]
 }

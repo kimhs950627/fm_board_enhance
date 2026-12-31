@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문",
- "explanation": "[피부과] 칸디다증 : Candida albican. 보통 구강 점막, 하얀색 백선증 (trichophytosis) : 머리, 얼굴, 손, 발 및 살고랑을 제외한 피부에 발생한 백선을 모두 몸백선 - 피부사상균 - Branched type 단순포진: 피부 또는 점막에 홍반과 함께 군집을 이루는 작은 물집, 주로 입 주위 어루러기: 곰팡이균의 일종인 말라세지아 푸르푸르(Malassezia furfur)라는 효모균이 피부 각질층에 과다 증식하여 나타나는 피부 질환 - 황갈색 피부 병변 - 항진균제 접촉피부염: 알레르겐, 물질에 노출되었을 때 생긴, 붉은 발진, 물집, 가려움",
- "explanation_source": "피부과",
+ "explanation": "[피부과] 칸디다증 : Candida albican. 보통 구강 점막, 하얀색 백선증 (trichophytosis) : 머리, 얼굴, 손, 발 및 살고랑을 제외한 피부에 발생한 백선을 모두 몸백선 - 피부사상균 - Branched type 단순포진: 피부 또는 점막에 홍반과 함께 군집을 이루는 작은 물집, 주로 입 주위 어루러기: 곰팡이균의 일종인 말라세지아 푸르푸르(Malassezia furfur)라는 효모균이 피부 각질층에 과다 증식하여 나타나는 피부 질환 - 황갈색 피부 병변 - 항진균제 접촉피부염: 알레르겐, 물질에 노출되었을 때 생긴, 붉은 발진, 물집, 가려움\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **2번은 맞다. 새 정답은 2) 몸백선증(tinea corporis)**이다. 사진은 팔에 경계가 비교적 뚜렷한 원형·환상 홍반성 판과 주변부 인설을 보이며, 전형적인 몸백선증의 형태에 합당하다. KOH에서 관찰된 분지성 균사는 피부사상균 감염을 지지한다.[3][19]\n\n[보강] 습진 연고, 특히 스테로이드 사용 뒤 일시적으로 호전되었다가 병터가 확대된 경과는 **스테로이드 변형 백선(tinea incognito)**에 해당한다. 칸디다증은 위성 농포를 동반한 선명한 홍반성 간찰진이 흔하고, 어루러기는 몸통의 미세한 인설을 동반한 색소반이며, 단순포진은 군집성 수포가 특징이다. 병터 주변 활성 가장자리에서 검체를 채취하는 것이 KOH 민감도를 높인다.[3]\n\n[참고지침] 몸백선증에 특화된 최신 한국 진료지침은 확인되지 않았다. 국제 참고: *Expert Panel Review of Skin and Hair Dermatophytoses in an Era of Antifungal Resistance* (2024); *Tinea corporis: an updated review* (2020).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "피부과+vera",
  "images_hint": [
   "팔에 생긴 붉은 고리 모양의 피부 병터"
  ],
@@ -35,5 +35,14 @@
  "rewrite_reject": "token_mismatch missing=['hyphae'] extra=[]",
  "images": [
   "exam/images/2020-training/p0144-m2.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:39.904Z",
+   "chars": 575
+  }
  ]
 }

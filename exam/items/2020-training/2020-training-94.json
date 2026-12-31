@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[정신건강의학과]\n섬망(Delirium): 단기간에 의식 혼탁(지남력 저하) + 주의집중력 저하 - 악화, 호전 반복, 밤에 악화\n(1) Haloperidol (1st), risperidone, olanzapine, quetiapine\n(2) Lorazepam (알코올 금단 섬망에서만)\ncf. 42번 문제 참고",
- "explanation_source": "정신건강의학과",
+ "explanation": "[정신건강의학과]\n섬망(Delirium): 단기간에 의식 혼탁(지남력 저하) + 주의집중력 저하 - 악화, 호전 반복, 밤에 악화\n(1) Haloperidol (1st), risperidone, olanzapine, quetiapine\n(2) Lorazepam (알코올 금단 섬망에서만)\ncf. 42번 문제 참고\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 1) Lorazepam**이다. 만성 과음 후 입원 3일째 발한, 불안, 환시, 심한 초조와 이탈 행동이 발생한 것은 알코올 금단섬망(delirium tremens)에 합당하다. 보기 중 우선 약제는 벤조디아제핀인 lorazepam이다.\n\n[보강] 기존 해설의 “일반 섬망에서 haloperidol이 1차”라는 설명은 이 문항에는 부적절하다. 알코올 금단섬망은 벤조디아제핀이 발작과 섬망을 함께 예방하므로 1차이며, haloperidol은 벤조디아제핀으로 조절되지 않는 정신병적 증상에 제한적으로 보조 사용한다. 간기능 저하가 없으면 diazepam 또는 chlordiazepoxide가 선호될 수 있으나 보기에는 없다. 중증 금단이므로 기도·활력징후 감시, thiamine 및 전해질 평가가 병행되어야 한다.[3] [5]\n\n[참고지침] British Association for Psychopharmacology 권고, 2026; American Society of Addiction Medicine 약물치료 지침, 1997; American College of Gastroenterology 알코올 관련 간질환 지침, 2023.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "정신건강의학과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "Propranolol",
   "Carbamazepine"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:08:47.727Z",
+   "chars": 604
+  }
+ ]
 }

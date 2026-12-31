@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "금연을 결심한 환자에서는 금연 날짜 설정, 주변 담배와 흡연 유발 요인 정리, 가족·동료의 지지체계 활용, 금연 상담과 약물치료 옵션 논의를 바로 준비할 수 있다. 니코틴 대체요법이나 bupropion, varenicline은 금단증상 완화에 고려하되 금기와 환자 선호를 확인한다. 5A(Ask, Advise, Assess, Assist, Arrange) 틀에 따라 준비도를 평가하고 실행계획을 세우며 재방문 계획을 정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "금연을 결심한 환자에서는 금연 날짜 설정, 주변 담배와 흡연 유발 요인 정리, 가족·동료의 지지체계 활용, 금연 상담과 약물치료 옵션 논의를 바로 준비할 수 있다. 니코틴 대체요법이나 bupropion, varenicline은 금단증상 완화에 고려하되 금기와 환자 선호를 확인한다. 5A(Ask, Advise, Assess, Assist, Arrange) 틀에 따라 준비도를 평가하고 실행계획을 세우며 재방문 계획을 정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 보기가 없으므로 개념상 새 정답은 **금연일을 정하고, 담배·라이터를 치우며, 흡연 유발 상황과 대처방법을 계획하는 것**이다. 단일 선택지였다면 대개 “금연 날짜를 정한다”가 가장 직접적인 정답이다.  \n[보강] 금연을 결심한 환자는 준비단계로, 30일 이내 금연일 설정과 흡연 유발요인 제거가 핵심이다. 니코틴 대체요법, 바레니클린, 부프로피온은 상담과 함께 효과적인 선택지지만 임신, 경련 병력, 정신과적 상태, 환자 선호와 보험·처방 가능성을 확인해야 한다. 기존 해설의 5A는 상담 틀로 적절하나, 질문의 “당장 준비할 수 있는 것”에 대한 단일 답으로는 지나치게 포괄적이다.  \n[참고지침] 보건복지부 국가금연지원서비스·금연길라잡이 지침, 최신판; American College of Cardiology/American Heart Association 금연치료 지침, 2019; 미국 예방서비스특별위원회 금연 중재 권고, 2021.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "금연을 결심한 환자가 당장이라도 준비할 수 있는 것은?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:38.482Z",
+   "chars": 503
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "마",
  "answer_source": "원문",
- "explanation": "PICO는 임상질문을 환자집단, 중재, 비교, 결과로 구조화하는 방법이다. 글루코사민 관련 질문에서는 정보를 얻고 싶은 집단을 P, 글루코사민을 I, 위약을 C, 무릎통증 호전을 O로 배치하는 구조가 제시된다. 이렇게 대상과 중재, 비교, 결과를 구체화하면 가설과 연구질문이 분명해진다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "PICO는 임상질문을 환자집단, 중재, 비교, 결과로 구조화하는 방법이다. 글루코사민 관련 질문에서는 정보를 얻고 싶은 집단을 P, 글루코사민을 I, 위약을 C, 무릎통증 호전을 O로 배치하는 구조가 제시된다. 이렇게 대상과 중재, 비교, 결과를 구체화하면 가설과 연구질문이 분명해진다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 보기와 기존 가답안의 ‘마’가 제시되지 않아 보기 번호의 정답 여부는 확인할 수 없다. 개념상 정답은 **“무릎 골관절염 성인에서 글루코사민을 위약과 비교하여 무릎 통증 또는 기능을 개선하는가?”**와 같이 PICO를 구성한 가설이다.  \n[보강] P는 환자군, I는 글루코사민, C는 위약 또는 표준치료, O는 통증·기능 변화이다. 따라서 “글루코사민이 관절염에 효과가 있다”만으로는 P와 C가 불명확해 불완전하다. 임상적으로는 지침 간 차이가 있으나, ACR/AF는 무릎·고관절 골관절염에서 글루코사민을 강하게 권고하지 않으며, OARSI도 적절성이 불확실한 치료로 분류한다.[38][51]  \n[참고지침] American College of Rheumatology/Arthritis Foundation 골관절염 지침, 2019; OARSI 무릎 골관절염 비수술 치료 지침, 2014.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "answer_in_text",
@@ -23,5 +23,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "마"
+ "answer_restored": "마",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:03:18.725Z",
+   "chars": 448
+  }
+ ]
 }

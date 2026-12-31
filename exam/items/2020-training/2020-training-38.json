@@ -20,8 +20,8 @@
  ],
  "answer": "1",
  "answer_source": "원문",
- "explanation": "[신경과, 이비인후과] 어지러움 - 감별진단은 위 문제 참고 소뇌경색: PICA (m/c), SCA, AICA 폐색 - 귀홍이상, 운동실조, 근긴장저하, 눈간장애 (수두증, 흔수, 어지럼) 일과성 허혈발작(TIA): 허혈로 인한 신경학적 결손이 24시간 이내 소실, 뇌졸중으로 진행할 수 있는 중요한 예고 증상 혈압/혈당 관리, 고지혈증 예방, 무조건 금연, 적절한 체중 유지 등 cf. 뇌졸중의 치료: 혈전용해제(tIA 는 6시간 이내 urokinase, IV 는 3시간 내 tPA), 항혈소판제 aspirin 24-48 시간 이내 항응고제는 급성 치료로 쓰지 않음 cf. 결신발작(Absence seizure): 잠자기 하던 행동을 중단하고 멍하니 바라보거나 고개를 떨며또리는 증세가 5-10초 정도 지속되는 발작. 의식소실이 2~10초 동안 지속되고 이후 다시 정상으로 돌아와 하던 행동을 다시 계속. 미로누공(abryrinthine fistula): 만성 진주종성 중이염(chronic otitis media with cholesteatom) 의 가정 흔한 합병증",
- "explanation_source": "원문",
+ "explanation": "[신경과, 이비인후과] 어지러움 - 감별진단은 위 문제 참고 소뇌경색: PICA (m/c), SCA, AICA 폐색 - 귀홍이상, 운동실조, 근긴장저하, 눈간장애 (수두증, 흔수, 어지럼) 일과성 허혈발작(TIA): 허혈로 인한 신경학적 결손이 24시간 이내 소실, 뇌졸중으로 진행할 수 있는 중요한 예고 증상 혈압/혈당 관리, 고지혈증 예방, 무조건 금연, 적절한 체중 유지 등 cf. 뇌졸중의 치료: 혈전용해제(tIA 는 6시간 이내 urokinase, IV 는 3시간 내 tPA), 항혈소판제 aspirin 24-48 시간 이내 항응고제는 급성 치료로 쓰지 않음 cf. 결신발작(Absence seizure): 잠자기 하던 행동을 중단하고 멍하니 바라보거나 고개를 떨며또리는 증세가 5-10초 정도 지속되는 발작. 의식소실이 2~10초 동안 지속되고 이후 다시 정상으로 돌아와 하던 행동을 다시 계속. 미로누공(abryrinthine fistula): 만성 진주종성 중이염(chronic otitis media with cholesteatom) 의 가정 흔한 합병증\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **틀리다. 새 정답은 12) 일과성허혈발작(TIA)**이다. 반복적으로 약 10분간 지속된 우측 편마비와 구음장애는 공황장애가 아니라 국소 뇌허혈에 의한 혈관성 신경학적 증상이다.  \n[보강] 고령, 50갑년 흡연력, 반복되는 편측 운동장애와 말 어눌함은 경동맥 또는 척추기저동맥계 TIA를 강하게 시사한다. 현재 신경학적 결손이 지속된다면 정답은 급성 뇌졸중으로 바뀌며 즉시 뇌졸중 평가가 필요하다. 증상이 소실되었더라도 고위험 TIA이므로 응급 뇌영상, 뇌혈관영상, 심전도 및 심장성 색전 평가를 지체하지 않아야 한다. 일과성 어지럼만으로는 메니에르병과 혼동될 수 있으나, 반복되는 편마비·구음장애는 중추성 허혈을 우선한다.[6]  \n[참고지침] American Heart Association/American Stroke Association TIA 및 급성 허혈성 뇌졸중 지침, 2019; European Stroke Organisation TIA 관리 지침, 2021.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "options_unusual"
@@ -67,5 +67,14 @@
   "전정신경염",
   "편두통"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:06:29.796Z",
+   "chars": 507
+  }
+ ]
 }

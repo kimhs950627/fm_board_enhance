@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문",
- "explanation": "항생제 감수성 결과 : 감수성 (susceptible, S) 은 추정하는 용법으로 투여했을 때 그 세균에 의한 감염증이 치료된다는 의미, 내성(resistant, R) 은 흔히 도달하는 항생제의 농도가 세균의 증식을 억제하지 못한다는 의미\nEnterococcus faecalis : Streptococcus 계열 - 치료는 Ampicillin 이 가장 선호, 기타 daptomycin, gentamicin, linezolid, nitrofurantoin, streptomycin, tigecycline, vancomycin 가능 - Penicillin 1차, vancomycin 2차, cephalosporin 안됨\n급성 신우신염 (Acute pyelonephritis) : E. coli, 장내성 감염, 해부학적 이유로 여성 흔함\n증상 : 고열, 오한, 측복부 통증, 방광염 증상, *전신 증상이 있다 cf. 급성 방광염 (acute cystitis) 는 전신 증상\n검사 : 항생제 쓰기 전 배양 검사, 항생제 감수성 검사, KUB\n치료 : Fluoroquinolone 1st, 2차 막제로는 TMP-SMX (Bactrim), oral beta-lactam\n입원분은 Nitrofurantoin, penicillin, cephalosporin 계열\n=> 문제에선 APN 으로 cipro 사용했으나, 균은 E. faecalis 나와서 변경, 항생제 내성 결과에서 Linezolid, Imipenem, Vancomycin 모두 가능 -> imipenem 으로 변경\ncf. 소변배양검사 - 10^5 CFU/mL 넘어야 유의미함",
- "explanation_source": "원문",
+ "explanation": "항생제 감수성 결과 : 감수성 (susceptible, S) 은 추정하는 용법으로 투여했을 때 그 세균에 의한 감염증이 치료된다는 의미, 내성(resistant, R) 은 흔히 도달하는 항생제의 농도가 세균의 증식을 억제하지 못한다는 의미\nEnterococcus faecalis : Streptococcus 계열 - 치료는 Ampicillin 이 가장 선호, 기타 daptomycin, gentamicin, linezolid, nitrofurantoin, streptomycin, tigecycline, vancomycin 가능 - Penicillin 1차, vancomycin 2차, cephalosporin 안됨\n급성 신우신염 (Acute pyelonephritis) : E. coli, 장내성 감염, 해부학적 이유로 여성 흔함\n증상 : 고열, 오한, 측복부 통증, 방광염 증상, *전신 증상이 있다 cf. 급성 방광염 (acute cystitis) 는 전신 증상\n검사 : 항생제 쓰기 전 배양 검사, 항생제 감수성 검사, KUB\n치료 : Fluoroquinolone 1st, 2차 막제로는 TMP-SMX (Bactrim), oral beta-lactam\n입원분은 Nitrofurantoin, penicillin, cephalosporin 계열\n=> 문제에선 APN 으로 cipro 사용했으나, 균은 E. faecalis 나와서 변경, 항생제 내성 결과에서 Linezolid, Imipenem, Vancomycin 모두 가능 -> imipenem 으로 변경\ncf. 소변배양검사 - 10^5 CFU/mL 넘어야 유의미함\n\n【Vera Health 재추론 보강】\n[정답확인] **기존 ②를 틀렸다고 단정할 수 없다.** 다만 ③ **Vancomycin IV로 변경**이 분리균을 표적화하는 합리적인 선택이다. 제시된 감수성 결과만으로 ②와 ③ 중 하나를 유일한 정답으로 확정하기는 어렵다.\n\n[보강] Ciprofloxacin은 내성이므로 지속하지 않는다. Ampicillin도 내성이며 gentamicin 고도내성으로 병합 상승효과를 기대하기 어려워 ⑤는 부적절하다. 반면 ② imipenem도 감수성으로 보고되어 있으므로 무효라고 볼 수 없다.[38][41] Penicillin 감수성과 ampicillin 내성이 상충하므로 균종 동정과 감수성 결과의 검사실 재확인이 필요하다. 지속 발열에는 폐색·농양 평가와 감염내과 협진이 권고된다.\n\nVancomycin 선택 시에는 신기능과 혈중농도를 확인해 용량을 조정한다.[2]\n\n[참고지침] 성인·소아 요로감염 예방·진단·관리 지침(2024); 미국 심장협회 감염심내막염 지침(2015).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -31,5 +31,14 @@
   "Ampicillin+Gentamicin IV 병합요법"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.5', '1', '16', '2', '4'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.5', '1', '16', '2', '4'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:07:17.827Z",
+   "chars": 488
+  }
+ ]
 }

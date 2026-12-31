@@ -19,8 +19,8 @@
  ],
  "answer": "1",
  "answer_source": "해설",
- "explanation": "[혈액내과]\nHb 7.5 -> anemia ; MCV 120 -> Macrocytic\n거대적혈모구 빈혈 (Megaloblastic anemia) : folic acid (vit.B9), cobalamin (vit.B12) 부족\nfolic acid def. (섭취부족, 신앙척, 신경학적 증상), cobalamin def. (채식주의자, 위절제술, 신경학적 증상)\n임상 양상: 설염 glossitis, sore tongue ; PBS - Hypersegmented neutrophil\n치료 : cobalamin 먼저 투여, folate\n답: 1) 거대적아구성빈혈",
- "explanation_source": "혈액내과",
+ "explanation": "[혈액내과]\nHb 7.5 -> anemia ; MCV 120 -> Macrocytic\n거대적혈모구 빈혈 (Megaloblastic anemia) : folic acid (vit.B9), cobalamin (vit.B12) 부족\nfolic acid def. (섭취부족, 신앙척, 신경학적 증상), cobalamin def. (채식주의자, 위절제술, 신경학적 증상)\n임상 양상: 설염 glossitis, sore tongue ; PBS - Hypersegmented neutrophil\n치료 : cobalamin 먼저 투여, folate\n답: 1) 거대적아구성빈혈\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **시험 의도상 맞음: 1) 거대적아구성빈혈**. 다만 제시 자료만으로 확진할 수는 없다.\n\n[보강] 큰적혈구성 빈혈과 낮은 망상적혈구, 혈소판 감소는 비타민 B12 또는 엽산 결핍에 의한 조혈장애를 시사한다. 그러나 골수이형성증후군도 비슷하게 나타날 수 있으므로 말초혈액도말과 비타민 B12·엽산 검사가 필요하다. 원인이 설명되지 않으면 골수검사를 고려한다. 엽산 결핍 자체는 일반적으로 B12 결핍의 신경학적 증상을 일으키지 않으므로 기존 해설은 수정해야 한다. B12 결핍 가능성이 있으면 엽산 단독 투여를 피한다. 또한 제시된 적혈구 수·적혈구용적률과 평균적혈구용적은 서로 일치하지 않아 원자료 확인이 필요하다.[63][64]\n\n[참고지침] 한국의 직접 관련 지침은 검색에서 확인되지 않았다. 유럽종양학회 골수이형성증후군 진단·치료 지침, 2020.[63]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "혈액내과+vera",
  "images_hint": [],
  "flags": [
   "options_unusual"
@@ -64,5 +64,14 @@
   "철결핍빈혈",
   "철적모구성빈혈"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:07:14.462Z",
+   "chars": 443
+  }
+ ]
 }

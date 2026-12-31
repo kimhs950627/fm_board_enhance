@@ -11,8 +11,8 @@
  ],
  "answer": "대동맥박리",
  "answer_source": "가답안",
- "explanation": "★ 가슴통증 감별진단 : CV (ACS, pericarditis, AD), PLM (Pn, PTx), GI (GERD), 기타 (대상포진, 갈비연골염)\n대동맥박리 (Aortic dissection) : 고혈압 환자가 갑자기 흉통, 매우 심함, 찢어지는 양상, 가슴 앞쪽/뒤쪽 모두 가능\n진단 : CXR (widening of superior mediastinum, pleural effusion), echo, CT\n치료 : beta blocker + nitroprusside 또는 Labetalol 단독 사용, type A 면 수술\n담. 5) 대동맥박리",
- "explanation_source": "원문",
+ "explanation": "★ 가슴통증 감별진단 : CV (ACS, pericarditis, AD), PLM (Pn, PTx), GI (GERD), 기타 (대상포진, 갈비연골염)\n대동맥박리 (Aortic dissection) : 고혈압 환자가 갑자기 흉통, 매우 심함, 찢어지는 양상, 가슴 앞쪽/뒤쪽 모두 가능\n진단 : CXR (widening of superior mediastinum, pleural effusion), echo, CT\n치료 : beta blocker + nitroprusside 또는 Labetalol 단독 사용, type A 면 수술\n담. 5) 대동맥박리\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) 대동맥박리**이다. 고혈압 환자에서 갑작스럽고 지속되는 찢어지는 흉통이 복부로 방사되면 급성 대동맥증후군을 우선 의심한다.  \n[보강] 통증이 “찢어지는 양상”이라는 표현이 없더라도 갑작스럽고 시작 시 가장 심한 흉부·등·복부 통증이면 배제해야 한다. 흉부 X선의 종격동 확장은 보조 소견일 뿐 진단검사가 아니며, 안정된 환자에서는 조영증강 CT 혈관조영술이 일반적으로 우선되는 확진검사이다. CT가 어려운 불안정 환자에서는 경식도심초음파 또는 자기공명영상이 대안이다. 진단 전까지 급성관상동맥증후군으로만 접근하거나 항응고제를 먼저 투여하면 위험할 수 있다.[36]  \n[참고지침] 2022 ACC/AHA 대동맥질환 진단·관리 지침.[36]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "대상포진",
   "대동맥박리"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:08:20.116Z",
+   "chars": 388
+  }
+ ]
 }

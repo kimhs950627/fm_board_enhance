@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "해설",
- "explanation": "[호흡기내과]\n고립성 폐결절 (Solitary pulmonary nodule, SPN) : 우연히 발견된 1-6cm 결절, 크기 변화 없거나 양성 석회화\n*양성을 시사하는 소견 : 2년 동안 크기 증가 없으며, 특정 양상 패턴 (diffuse, laminate, central, Popcorn ball (hamartoma)\n2년 유지면 경과 관찰이나, 과거 자료가 없으므로 CT 확인해야 함\n답. 4) 흉부 컴퓨터단층촬영",
- "explanation_source": "호흡기내과",
+ "explanation": "[호흡기내과]\n고립성 폐결절 (Solitary pulmonary nodule, SPN) : 우연히 발견된 1-6cm 결절, 크기 변화 없거나 양성 석회화\n*양성을 시사하는 소견 : 2년 동안 크기 증가 없으며, 특정 양상 패턴 (diffuse, laminate, central, Popcorn ball (hamartoma)\n2년 유지면 경과 관찰이나, 과거 자료가 없으므로 CT 확인해야 함\n답. 4) 흉부 컴퓨터단층촬영\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **맞음: 4) 흉부 컴퓨터단층촬영**.\n\n[보강] 흉부 X선에서 발견된 비석회화 결절은 경계가 비교적 명확하더라도 악성을 배제할 수 없다. 이전 영상이 없어 안정성을 확인할 수 없으므로 먼저 흉부 컴퓨터단층촬영으로 크기·밀도·형태 등을 평가한다. 이후 악성 위험도에 따라 양전자방출단층촬영이나 조직검사를 고려한다. 기존 해설의 폐결절 정의인 ‘1~6 cm’는 틀렸으며, 폐결절은 통상 직경 **3 cm 이하**이다. 2년 안정성 기준도 주로 고형 결절에 적용한다.[12][17][20]\n\n[참고지침] 미국영상의학회 *Incidentally Detected Indeterminate Pulmonary Nodule*, 2023; 대한흉부영상의학회 경피적 폐생검 지침, 2020.[12][29]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "호흡기내과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "흉부 컴퓨터단층촬영",
   "양전자방출단층촬영"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:07:14.473Z",
+   "chars": 402
+  }
+ ]
 }

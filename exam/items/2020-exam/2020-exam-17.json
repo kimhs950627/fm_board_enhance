@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "치매 평가는 병력과 인지기능 검사뿐 아니라 기본 및 도구적 일상생활 수행능력을 함께 확인하는 것이 중요하다. ADL에서는 목욕하기가 가장 먼저 소실되는 기능으로 언급되고, IADL에는 금전 관리와 약 챙겨 먹기 등 복합 기능이 포함된다. 실행력과 시공간 능력은 시계 그리기로 평가할 수 있고, 이동과 균형은 Timed get up and go test로 확인한다. 구조적 영상검사는 혈관성 병변과 위축 등 원인 감별에 활용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "치매 평가는 병력과 인지기능 검사뿐 아니라 기본 및 도구적 일상생활 수행능력을 함께 확인하는 것이 중요하다. ADL에서는 목욕하기가 가장 먼저 소실되는 기능으로 언급되고, IADL에는 금전 관리와 약 챙겨 먹기 등 복합 기능이 포함된다. 실행력과 시공간 능력은 시계 그리기로 평가할 수 있고, 이동과 균형은 Timed get up and go test로 확인한다. 구조적 영상검사는 혈관성 병변과 위축 등 원인 감별에 활용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없으므로 비교할 수 없다. 새 정답은 **치매 의심 환자에서 구조적 뇌영상검사로 뇌 MRI를 시행한다**이다. 다만 MRI만으로 치매를 진단하는 것은 아니며, 병력·보호자 정보·인지검사·일상생활 기능·검사실 평가를 함께 시행한다.  \n[보강] 최신 지침은 거의 모든 치매 평가에서 구조적 뇌영상검사를 권고하고, MRI가 가능하면 비조영 뇌 MRI를 우선한다. MRI는 뇌혈관질환, 종양, 정상압수두증, 만성 경막하혈종 등 가역적 원인과 위축 양상을 평가하는 데 유용하다. ADL과 IADL은 진단과 중증도 판정에 중요하지만, ‘목욕하기가 가장 먼저 소실된다’는 식의 고정된 순서는 근거가 부족하다. MRI가 불가능하면 뇌 CT를 대안으로 고려한다.[21][22]  \n[참고지침] Alzheimer’s Association DETeCD-ADRD 임상진료지침, 2025; ACR Appropriateness Criteria Dementia, 2024 update.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "치매 진단검사: MRI",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:13.666Z",
+   "chars": 502
+  }
+ ]
 }

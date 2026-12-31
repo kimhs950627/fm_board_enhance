@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문",
- "explanation": "만성폐쇄성폐질환 (COPD) : 폐기종, 만성 기관지염, small airway disease - 흡연, 기도 과민성\n증상 : 기침, 객담, exertional dyspnea, 흡연자 - Barrel chest\n진단 : PFT (확장제 흡입 후 FEV1/FVC < 70% 이면 비가역적 기도폐쇄), CXR 에서 increased lung volume\n치료 : 금연, 기관지확장제, 흡입형 스테로이드, 산소, 폐렴구균백신\nFEV<50% or 급성악화 2번 이상 : ICS+LABA FEV>50% and 급성악화 1번 평가 : SAMA or LAMA\n급성 악화에서 : O2 (sat>90 유지), 속효성 기관지 확장제, 항생제, 경구 스테로이드\n=> 사진이 COPD 라고 하고, 증상이 COPD 급성 악화라고 하다면 답 2)",
- "explanation_source": "호흡기내과",
+ "explanation": "만성폐쇄성폐질환 (COPD) : 폐기종, 만성 기관지염, small airway disease - 흡연, 기도 과민성\n증상 : 기침, 객담, exertional dyspnea, 흡연자 - Barrel chest\n진단 : PFT (확장제 흡입 후 FEV1/FVC < 70% 이면 비가역적 기도폐쇄), CXR 에서 increased lung volume\n치료 : 금연, 기관지확장제, 흡입형 스테로이드, 산소, 폐렴구균백신\nFEV<50% or 급성악화 2번 이상 : ICS+LABA FEV>50% and 급성악화 1번 평가 : SAMA or LAMA\n급성 악화에서 : O2 (sat>90 유지), 속효성 기관지 확장제, 항생제, 경구 스테로이드\n=> 사진이 COPD 라고 하고, 증상이 COPD 급성 악화라고 하다면 답 2)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 답 **맞음: 2) 흡입 속효성 베타-2 작용제 투여**. 급성 악화의 초기 기관지확장제로 가장 적절하다.[3]\n\n[보강] 사진에서 양측 폐 과팽창과 횡격막 편평화가 보여 폐기종을 시사하나, 사진만으로 만성폐쇄성폐질환을 확진할 수는 없다. 폐렴 등 다른 원인도 평가해야 한다. **4번 경구 스테로이드도 악화 치료에 적절할 수 있으므로**, 2번만 치료한다는 뜻은 아니다.[7] 호흡곤란과 객담 화농성의 증가가 확인되면 항생제도 고려한다.[14] 기존 해설의 폐기능 수치만을 기준으로 한 흡입 스테로이드 선택은 현재 기준으로 부정확하다.[16]\n\n[참고지침] GOLD 만성폐쇄성폐질환 보고서 2017; 유럽호흡기학회·미국흉부학회 급성 악화 지침 2017.[3][7]\n\n**임상 요점:** 급성기에는 속효성 기관지확장제가 우선이며, 빈호흡과 산소포화도를 고려한 중증도 평가가 필요하다. 92%라는 단일 수치만으로 재택 산소치료를 결정하지 않는다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "호흡기내과+vera",
  "images_hint": [
   "흉부 X-선 사진"
  ],
@@ -44,5 +44,14 @@
   "경구 스테로이드제 투여",
   "재택 산소 치료"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:07:44.166Z",
+   "chars": 482
+  }
+ ]
 }

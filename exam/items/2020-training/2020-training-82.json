@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "원문",
- "explanation": "[류마티스내과]\n허리, 발바닥 통증, HLA-B27 (+) > 강직성 척추염\ncf. HLA-B27 : AS, 소아 류마티스 관절염, 반응성 관절염, 단독 급성 앞포도막염\n강직성 척추염 (Ankylosing spondylitis, AS) : 10-20대 젊은 남성 호발, HLA-B27(+), x-ray 에서 sacroiliitis, bamboo spine\nSchober test (+), Chest expansion test\n증상 양상 : 40세 이전, 서서히, 운동에 의해 호전, 휴식에 의해 호전되지 않음, 급성 앞포도막염\n치료 : 자세, 운동법위 유지하는 운동치료가 기본, NSAIDs (Ibuprofen, Indomethacin, Naproxen, Piroxicam), Anti-TNF-a therapy (Infliximab, Etanercept, Adalimumab), Sulfasalazine (말초관절염 있는 경우, DMARDS - MTX)\nSulfasalazine 은 말초관절염이 있는 경우에만 효과적인 것으로 알려져 있음.",
- "explanation_source": "원문",
+ "explanation": "[류마티스내과]\n허리, 발바닥 통증, HLA-B27 (+) > 강직성 척추염\ncf. HLA-B27 : AS, 소아 류마티스 관절염, 반응성 관절염, 단독 급성 앞포도막염\n강직성 척추염 (Ankylosing spondylitis, AS) : 10-20대 젊은 남성 호발, HLA-B27(+), x-ray 에서 sacroiliitis, bamboo spine\nSchober test (+), Chest expansion test\n증상 양상 : 40세 이전, 서서히, 운동에 의해 호전, 휴식에 의해 호전되지 않음, 급성 앞포도막염\n치료 : 자세, 운동법위 유지하는 운동치료가 기본, NSAIDs (Ibuprofen, Indomethacin, Naproxen, Piroxicam), Anti-TNF-a therapy (Infliximab, Etanercept, Adalimumab), Sulfasalazine (말초관절염 있는 경우, DMARDS - MTX)\nSulfasalazine 은 말초관절염이 있는 경우에만 효과적인 것으로 알려져 있음.\n\n【Vera Health 재추론 보강】\n[정답확인] **기존 가답안은 맞다. 1) Aceclofenac(아세클로페낙)**. 비스테로이드항염제에 대한 금기나 이전 치료 실패가 제시되지 않아 초기 치료로 적절하다.\n\n[보강] 염증성 허리통증과 HLA-B27 양성은 **축성 척추관절염**을 시사하며, 발바닥 통증은 부착부염 가능성이 있다. 사진에서는 양측 천장관절의 불규칙성과 경화가 의심되나, 화질이 제한되어 엑스선상 천장관절염의 등급을 확정하기 어렵다. 필요하면 판독과 자기공명영상으로 확인한다. 운동치료를 병행하고 약제의 위장관·신장·심혈관 위험을 고려한다.[5]\n\n아달리무맙은 비스테로이드항염제에 반응이 불충분한 활동성 질환에서 고려한다. 설파살라진은 말초 **관절염**이 동반될 때 고려하며, 발바닥 통증만으로 말초관절염을 단정하지 않는다. 메토트렉세이트와 장기 전신 스테로이드는 주된 축성 증상에 권장되지 않는다.[3]\n\n[참고지침] ASAS–EULAR 축성 척추관절염 치료 권고 2016; 범미주류마티스학회연맹 축성 척추관절염 치료 권고 2023.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "골반 전후방 X-선 사진"
  ],
@@ -42,5 +42,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2020-training/p0102-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:08:25.352Z",
+   "chars": 513
+  }
  ]
 }

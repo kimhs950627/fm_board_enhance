@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "해설",
- "explanation": "[혈액내과]\n만성질환에서의 빈혈 (ACD) : IDA 와 감별 주의, 저장철 (ferritin) 충분 - CKD 에서는 보통 serum\niron, TIBC, ferritin 정상 - 기저질환 치료\n철결핍빈혈 (IDA) : 위장관 실혈 의심, 결막 창백, 운동시 호흡 곤란, 피로, 스푼형 손톱 (koilonychia)\nMicrocytic hypochromic anemia, MCV 낮음 - central pallor\nserum iron < 30, TIBC > 360, transferrin sat. < 10, ferritin < 15 cf. 만성질환에서의 빈혈 (ACD)\n는 TIBC 감소\n치료 : ferrous sulfate - 공복시에 흡수가 잘 되고, 제산제 쓰면 흡수 감소 - 6개월 가량 치료\n- 비타민은 철분이 몸에 잘 흡수되게 도와준다. 이때 비타민 C는 200mg 이상 복용해야 철분 흡수\n율이 높아진다",
- "explanation_source": "원문",
+ "explanation": "[혈액내과]\n만성질환에서의 빈혈 (ACD) : IDA 와 감별 주의, 저장철 (ferritin) 충분 - CKD 에서는 보통 serum\niron, TIBC, ferritin 정상 - 기저질환 치료\n철결핍빈혈 (IDA) : 위장관 실혈 의심, 결막 창백, 운동시 호흡 곤란, 피로, 스푼형 손톱 (koilonychia)\nMicrocytic hypochromic anemia, MCV 낮음 - central pallor\nserum iron < 30, TIBC > 360, transferrin sat. < 10, ferritin < 15 cf. 만성질환에서의 빈혈 (ACD)\n는 TIBC 감소\n치료 : ferrous sulfate - 공복시에 흡수가 잘 되고, 제산제 쓰면 흡수 감소 - 6개월 가량 치료\n- 비타민은 철분이 몸에 잘 흡수되게 도와준다. 이때 비타민 C는 200mg 이상 복용해야 철분 흡수\n율이 높아진다\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **4) 만성질환에 의한 빈혈**이 보기 중 가장 타당하다.\n\n[보강] 혈청 철 감소, 낮은 정상 범위의 총철결합능, 정상 범위의 페리틴 및 빈혈에 비해 낮은 망상적혈구 반응은 염증성·저생성 빈혈에 부합한다. 다만 고혈압·당뇨병만으로 만성콩팥병을 확진할 수 없어 크레아티닌, 추정 사구체여과율과 염증표지자 확인이 필요하다. 기존 해설의 “만성콩팥병에서는 철 지표가 대개 정상”이라는 설명은 부정확하다. 페리틴이 정상이어도 철 이용 제한이나 철결핍이 동반될 수 있다.[39][49]\n\n[참고지침] 미국혈액학회 철결핍 진단 지침(2026); 국제 신장질환 개선기구 만성콩팥병 빈혈 지침(2026). 한국 지침은 이번 검색에서 확인되지 않았다.[37][39]\n\n**임상적 핵심:** 두 문항 모두 기존 답이 시험상 타당하지만, 실제 진료에서는 유방염의 세균 감염 여부와 빈혈의 신기능·염증 상태를 추가 평가해야 한다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -33,5 +33,14 @@
   "거대적혈모구 빈혈"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.8', '165', '180', '2.0', '240'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.8', '165', '180', '2.0', '240'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:47.269Z",
+   "chars": 468
+  }
+ ]
 }

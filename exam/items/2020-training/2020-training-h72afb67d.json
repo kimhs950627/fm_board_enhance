@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "KMC",
- "explanation": "[마취통증의학과] 통증 유발점: 유아나 근막 속에 국소적인 손상이나 염증발생으로 통증을 유발하는 아주 작은 압통점\n압통점주사요법 (Trigger Point Injection) : 아픈 부위 속 통증유발점에 주사하는 요법으로 흔히 담이나 만성 근육통 치료에 사용\n답: 2) Trapezius (기타 의견 5) Levator scapulae)",
- "explanation_source": "KMC",
+ "explanation": "[마취통증의학과] 통증 유발점: 유아나 근막 속에 국소적인 손상이나 염증발생으로 통증을 유발하는 아주 작은 압통점\n압통점주사요법 (Trigger Point Injection) : 아픈 부위 속 통증유발점에 주사하는 요법으로 흔히 담이나 만성 근육통 치료에 사용\n답: 2) Trapezius (기타 의견 5) Levator scapulae)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **② Trapezius(승모근)가 가장 타당**하다. 다만 사진만으로 확정할 수 없어 ⑤ Levator scapulae(견갑거근)도 감별해야 한다.\n\n[보강] 사진의 표시는 목 뒤가쪽에서 어깨 윗부분에 걸쳐 상부 승모근 영역과 겹치지만, 그 아래 견갑거근도 지나므로 표시만으로 주사 근육을 특정할 수 없다.[8] 기존 해설처럼 유발점을 단순히 염증 부위로 단정해서는 안 된다. 긴장된 근육 띠의 압통점에서 평소 통증이 재현되는지 진찰한 뒤 주사 여부를 판단한다.[7] 팔 통증이 지속되므로 경추와 신경학적 진찰도 필요하며, 운동과 작업 자세 교정을 함께 고려한다.[21][34]\n\n[참고지침] 확인된 직접적인 한국 지침은 없다. 국제 OPTIMa 어깨 연부조직 질환 비침습 치료 지침(2021), 국제 어깨 통증의 척추 선별 전문가 합의(2025)를 참고했다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "목과 어깨 부위에 통증 유발점 표시가 있는 사진"
  ],
@@ -44,5 +44,14 @@
   "Rhomboid minor",
   "Levator scapulae"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:09:22.410Z",
+   "chars": 440
+  }
+ ]
 }

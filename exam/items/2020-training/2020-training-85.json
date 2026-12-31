@@ -19,8 +19,8 @@
  ],
  "answer": "8",
  "answer_source": "원문",
- "explanation": "[호흡기내과] ★ 만성 기침 감별: (1) 흡연자인 경우 COPD, 폐암\n(2) 비흡연자인 경우 ACEi, Asthma, PND, NAEB (Non-asthmatic eosinophilic bronchitis), GERD\n나머지는 다 감별이 되고, 유도 객담에서 호산구 분율 5% -> NAEB\n* NAEB (Non-asthmatic eosinophilic bronchitis) : 객담에 호산구 2.5% 이상면서 기도 과민성이 없음 (천식과의 차이점) - 객담 내 호산구 2.5% 이상, 기도 과민성 없음, 만성 기침, 스테로이드에 좋은 반응\n치료: 흡입용 스테로이드, 효과 없으면 경구용 스테로이드\ncf. 기관지 과민성: 메타콜린 유발검사에서 PC20 < 16 또는 PC20 < 8 이면 양성\ncf. PND : 점막의 Cobblestone appearance",
- "explanation_source": "원문",
+ "explanation": "[호흡기내과] ★ 만성 기침 감별: (1) 흡연자인 경우 COPD, 폐암\n(2) 비흡연자인 경우 ACEi, Asthma, PND, NAEB (Non-asthmatic eosinophilic bronchitis), GERD\n나머지는 다 감별이 되고, 유도 객담에서 호산구 분율 5% -> NAEB\n* NAEB (Non-asthmatic eosinophilic bronchitis) : 객담에 호산구 2.5% 이상면서 기도 과민성이 없음 (천식과의 차이점) - 객담 내 호산구 2.5% 이상, 기도 과민성 없음, 만성 기침, 스테로이드에 좋은 반응\n치료: 흡입용 스테로이드, 효과 없으면 경구용 스테로이드\ncf. 기관지 과민성: 메타콜린 유발검사에서 PC20 < 16 또는 PC20 < 8 이면 양성\ncf. PND : 점막의 Cobblestone appearance\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 8) 흡입 스테로이드제**이다. 유도객담 호산구 5%, 정상 폐기능 및 음성 메타콜린 유발검사는 비천식성 호산구성 기관지염을 시사한다.\n\n[보강] 비천식성 호산구성 기관지염은 만성 기침과 기도 호산구 염증이 있으나 가변적 기류제한이나 기도과민성이 없는 질환이다. 유도객담 호산구가 대개 3% 초과이면 진단을 지지하며, 천식과 달리 메타콜린 검사 양성은 필수적이지 않다. CHEST 지침은 흡입 스테로이드를 1차 치료로 제시하지만 근거 수준은 제한적이다. 반응이 불충분하면 진단 재평가 후 흡입 스테로이드 증량 또는 류코트리엔 길항제를 고려하며, 속효성·지속성 β2 항진제 단독요법이나 항-IgE 치료는 적절하지 않다.[34]\n\n[참고지침] CHEST 비천식성 호산구성 기관지염 지침 2020; ERS 만성기침 진료지침 2020.[47]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "options_unusual",
@@ -65,5 +65,14 @@
   "항면역글로불린 E",
   "테오필린"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:08:26.420Z",
+   "chars": 438
+  }
+ ]
 }

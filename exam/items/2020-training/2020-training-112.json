@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "해설",
- "explanation": "[신경과 / 정신건강의학과]\n가만히 있을 때 떨림이 덜함 - resting tremor 가 아니다\n본태성 떨림 (Essential tremor) : 가정 흔함, 가족력, 양쪽 발생, 상지/목, 알코올을 섭취하시 감소하기도\n- Beta-blocker (propranolol), clonazepam, gabapentin ; resting 은 괜찮고, 직업 특이적 떨림\n(글씨 쓸 때, 컵 들 때)",
- "explanation_source": "신경과 / 정신건강의학과",
+ "explanation": "[신경과 / 정신건강의학과]\n가만히 있을 때 떨림이 덜함 - resting tremor 가 아니다\n본태성 떨림 (Essential tremor) : 가정 흔함, 가족력, 양쪽 발생, 상지/목, 알코올을 섭취하시 감소하기도\n- Beta-blocker (propranolol), clonazepam, gabapentin ; resting 은 괜찮고, 직업 특이적 떨림\n(글씨 쓸 때, 컵 들 때)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **대체로 맞다. 정답은 3) 베타차단제**이다. 안정 시보다 자세·행동 시 심하고 스트레스로 악화되는 양측 상지 떨림은 본태성 떨림에 부합하며, 프로프라놀롤이 우선 선택 약제다.  \n[보강] 다만 23세에서 혈압 160/110 mmHg가 반복되면 본태성 떨림과 별도로 이차성 고혈압 평가가 필요하다. 두근거림, 발한, 두통을 동반하는 발작성 고혈압이나 갈색세포종이 의심되면 베타차단제를 단독으로 먼저 투여하면 안 되고 알파차단이 우선이다. 천식, 서맥, 방실차단, 저혈당 위험도 확인한다. 칼슘통로차단제·안지오텐신수용체차단제는 떨림 치료 효과가 없다.[36][37][46]  \n[참고지침] American Academy of Neurology 본태성 떨림 치료지침 2011; International Parkinson and Movement Disorder Society 근거기반 검토 2019; 미국 고혈압 지침 2025.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "신경과 / 정신건강의학과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -38,5 +38,14 @@
   "칼슘통로차단제",
   "안지오텐신수용체차단제"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:42.057Z",
+   "chars": 477
+  }
+ ]
 }

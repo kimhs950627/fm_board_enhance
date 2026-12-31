@@ -5,8 +5,8 @@
  "options": [],
  "answer": "AS",
  "answer_source": "원문",
- "explanation": "대동맥판 협착증은 우측 제2늑간에서 박출성 수축기 심잡음이 들리고 양측 경동맥으로 방사된다. 운동 시 흉통과 실신이 나타날 수 있으며, 좌심실비대와 맥박의 지연이 동반될 수 있다. 청진 위치와 방사 양상, 증상을 함께 평가해 다른 판막질환과 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "대동맥판 협착증은 우측 제2늑간에서 박출성 수축기 심잡음이 들리고 양측 경동맥으로 방사된다. 운동 시 흉통과 실신이 나타날 수 있으며, 좌심실비대와 맥박의 지연이 동반될 수 있다. 청진 위치와 방사 양상, 증상을 함께 평가해 다른 판막질환과 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **AS(대동맥판협착증)**는 맞다. 운동 시 흉통과 실신, 우측 상흉골연의 박출성 수축기 잡음 및 경동맥 방사, 좌심실비대는 중증 대동맥판협착증을 강하게 시사한다. 맥박의 상승 지연과 작은 경동맥 맥박도 전형적 소견이다.[5]  \n[보강] 증상성 중증 AS에서 실신은 돌연사와 혈역학적 악화 위험을 시사하므로 단순 추적보다 신속한 심장초음파와 심장판막 전문 평가가 필요하다. 진단과 중증도 평가는 TTE가 1차이며, 임상소견과 초음파가 불일치할 때 TEE, 컴퓨터단층촬영 또는 심도자술을 보완적으로 사용한다.[5][6][20]  \n[참고지침] 2020 ACC/AHA 판막심장병 지침; 2025 British Heart Valve Society 심초음파 의뢰 합의문.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -21,5 +21,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "AS"
+ "answer_restored": "AS",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:02:52.700Z",
+   "chars": 387
+  }
+ ]
 }

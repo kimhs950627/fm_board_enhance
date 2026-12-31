@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "매독 치료는 병기와 잠복기간에 따라 Benzathine Penicillin G 용법이 달라진다. 조기매독은 1회 근주로 치료하지만, 후기잠복매독이나 지속기간을 모르는 잠복매독은 1주 간격으로 3회 근주하여 충분한 치료기간을 확보한다. 치료효과는 비트레포네마검사(RPR/VDRL) 역가의 4배 감소 여부로 판정하며 동일기관·동일방법으로 추적한다. 역가가 충분히 감소하지 않으면 치료 실패로 보고 CSF 검사를 시행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "매독 치료는 병기와 잠복기간에 따라 Benzathine Penicillin G 용법이 달라진다. 조기매독은 1회 근주로 치료하지만, 후기잠복매독이나 지속기간을 모르는 잠복매독은 1주 간격으로 3회 근주하여 충분한 치료기간을 확보한다. 치료효과는 비트레포네마검사(RPR/VDRL) 역가의 4배 감소 여부로 판정하며 동일기관·동일방법으로 추적한다. 역가가 충분히 감소하지 않으면 치료 실패로 보고 CSF 검사를 시행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 제시된 문구의 새 정답은 “후기 잠복매독 또는 감염 시기를 모르는 잠복매독이면 벤자틴 페니실린 G 240만 단위 근육주사를 1주 간격으로 총 3회”이다. 따라서 “1주 간격으로 2회 더”는 첫 투여 후 추가 2회를 의미한다.[10]  \n[보강] 조기매독은 원칙적으로 1회 투여이므로 병기와 감염 시기 확인이 핵심이다. 야리시-헤르크스하이머 반응은 치료 후 수시간 내 발열·오한·근육통 등이 발생하는 급성 반응이며, 이를 이유로 페니실린을 추가 투여하는 것은 아니다. 일반적으로 해열·관찰로 대처하고, 임신·신경매독·안구 또는 심혈관 침범에서는 중증 반응과 합병증에 주의한다. RPR/VDRL 추적은 치료반응 평가에 필요하지만, 역가 감소가 불충분하다고 즉시 치료실패로 단정하지 말고 재감염·치료순응도·병기를 재평가한다.[10]  \n[참고지침] 2020 European guideline on the management of syphilis; CDC Sexually Transmitted Infections Treatment Guidelines 2021.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "ocr",
@@ -21,5 +21,14 @@
  "stem_clean": "매독 야르히... 1주 간격으로 2회 더",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:09:21.546Z",
+   "chars": 565
+  }
+ ]
 }

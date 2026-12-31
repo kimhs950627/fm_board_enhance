@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "발작성 심실상성 빈맥(PSVT) : 두근거림, 저혈압 - EKG narrow QRS, regular interval - IV adenosine, IV BB or CCB, Vagal maneuver, v/s unstable 이면 DC cardioversion\n예방 - BB, CCB, digitalis",
- "explanation_source": "순환기내과",
+ "explanation": "발작성 심실상성 빈맥(PSVT) : 두근거림, 저혈압 - EKG narrow QRS, regular interval - IV adenosine, IV BB or CCB, Vagal maneuver, v/s unstable 이면 DC cardioversion\n예방 - BB, CCB, digitalis\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4) Adenosine 정맥 주사**이다. 사진은 P파가 뚜렷하지 않은 **규칙적 협폭 빈맥**으로 발작성 상심실성 빈맥(PSVT)에 합당하다. 수축기혈압 96 mmHg는 낮지만 쇼크나 의식저하가 명시되지 않아 우선 아데노신이 적절하다. [2-2]\n\n[보강] 먼저 미주신경 자극을 시도할 수 있으나, 보기 중 최선은 신속한 정맥 아데노신이다. 아데노신은 방실결절 의존성 회귀회로를 일시적으로 차단해 진단과 치료를 동시에 한다. 실제로 저혈압이 진행하거나 의식 변화, 쇼크, 허혈성 흉통 등 **혈역학적 불안정성**이 있으면 아데노신보다 즉시 동기화 심율동전환이 우선이다. 전극도자절제술은 급성 처치가 아니라 재발성 PSVT의 근치적 예방 치료이며, 경구 verapamil·metoprolol은 급성 1차 처치로 부적절하다. [7-1] [10-1]\n\n[참고지침] 한국 심폐소생술 지침 성인판에서 해당 세부 권고를 확인하지 못해, **2025 American Heart Association 성인 전문소생술 지침**, **2025 European Resuscitation Council 성인 전문소생술 지침**, **2024 JAMA PSVT 종설**을 참고했다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "순환기내과+vera",
  "images_hint": [
   "여러 리드의 심전도 파형이 인쇄된 사진"
  ],
@@ -44,5 +44,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2020-training/p0151-m2.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:05:04.309Z",
+   "chars": 618
+  }
  ]
 }

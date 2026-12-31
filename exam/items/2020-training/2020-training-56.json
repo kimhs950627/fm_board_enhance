@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "[정신건강의학과]\n과수면장애 (Hypersomnolence disorder) : 원인 없이 1개월 이상 과다 수면 - 수면다원검사 - methylphenidate, modafinil\n기면증 (발작수면) : 수면발작, 졸도발작, 입면환각 - methylphenidate, modafinil\n특발성 수면과다증 (Idiopathic hypersomnia) : 야간 수면이 긴 경우가 흔함, 환각은 거의 없고, 야간 수면 유지는 잘됨\n클라인-레빈 증후군(Kleine-Levin syndrome) : 하루에 20시간 까지 잠을 자는 과잉수면(hypersomnolence), 충동적으로 지나치게 음식을 먹는 이상식욕항진증 (compulsive hyperphagia), 비정상적으로 성적욕구를 보이는 행동변화\n불충분한 수면 증후군 : 적절한 수면 시간을 취하지 못해 주간 졸림, 피로, 집중력 저하 등 유발\n일주기리듬 수면각성장애 : 수면, 각성 주기가 하루 일정과 맞지 않아 발생\n답: 3) 클라인-레빈 증후군",
- "explanation_source": "KMC",
+ "explanation": "[정신건강의학과]\n과수면장애 (Hypersomnolence disorder) : 원인 없이 1개월 이상 과다 수면 - 수면다원검사 - methylphenidate, modafinil\n기면증 (발작수면) : 수면발작, 졸도발작, 입면환각 - methylphenidate, modafinil\n특발성 수면과다증 (Idiopathic hypersomnia) : 야간 수면이 긴 경우가 흔함, 환각은 거의 없고, 야간 수면 유지는 잘됨\n클라인-레빈 증후군(Kleine-Levin syndrome) : 하루에 20시간 까지 잠을 자는 과잉수면(hypersomnolence), 충동적으로 지나치게 음식을 먹는 이상식욕항진증 (compulsive hyperphagia), 비정상적으로 성적욕구를 보이는 행동변화\n불충분한 수면 증후군 : 적절한 수면 시간을 취하지 못해 주간 졸림, 피로, 집중력 저하 등 유발\n일주기리듬 수면각성장애 : 수면, 각성 주기가 하루 일정과 맞지 않아 발생\n답: 3) 클라인-레빈 증후군\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 3번 클라인-레빈 증후군**이다. 반복적으로 수일간 하루 15~20시간 이상 수면하고, 삽화 중 과식·과도한 성욕·인지 또는 행동 변화가 나타나며 삽화 사이에는 정상으로 회복되는 양상이 특징이다. 성인 여성 발병은 전형적이지 않지만 진단에서 배제되지는 않는다.[3][14]  \n[보강] 기면증은 주간 수면발작, 탈력발작, 입면 시 환각 또는 수면마비가 중심이고, 특발성 수면과다증은 반복 삽화가 아니라 지속적인 주간 졸림과 긴 수면이 주로 나타난다. 클라인-레빈 증후군은 최소 2회의 2일~5주 삽화와 삽화 사이 정상 회복이 필요하다. 성인 발병에서는 우울·양극성장애, 약물, 간질, 뇌염 등 감별이 중요하며 수면전문의 평가가 권장된다.  \n[참고지침] ICSD-3-TR(International Classification of Sleep Disorders, 3rd edition, text revision, 2023); American Academy of Sleep Medicine 중추성 과수면장애 진료지침, 2021.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "불충분한 수면 증후군",
   "일주기리듬 수면각성장애"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:07:12.704Z",
+   "chars": 543
+  }
+ ]
 }

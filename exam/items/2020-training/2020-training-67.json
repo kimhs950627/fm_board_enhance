@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "해설",
- "explanation": "[소화기내과] H. pylori 검사 - 내시경 할 때 신속 요소분해효소 검사 (CLO test)\n제균치료 확인 - 요소호기검사\n답. 3) 요소호기 검사",
- "explanation_source": "원문",
+ "explanation": "[소화기내과] H. pylori 검사 - 내시경 할 때 신속 요소분해효소 검사 (CLO test)\n제균치료 확인 - 요소호기검사\n답. 3) 요소호기 검사\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 정답은 3) 요소호기 검사이다.\n[보강] 제균 성공 여부는 치료 종료 후 최소 4주가 지난 뒤\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "신속 요소분해효소 검사",
   "중합효소 연쇄반응"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:07:30.605Z",
+   "chars": 72
+  }
+ ]
 }

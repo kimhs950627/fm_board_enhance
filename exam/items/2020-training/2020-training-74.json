@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문",
- "explanation": "[이비인후과]\n급성 부비동염 (Acute sinusitis) : 부비동에 염증이 발생하여 콧물이 배출되지 않고 고여 있음\n- 증상: 권태감, 두통, 미열, 코막힘, 콧물, 안면 통증 등\n- 진단: x-ray, CT\n- 치료: 내과적 치료 (경구용 항생제, 혈관수축제, 스테로이드, 비강 세척), 수술적 치료 (부비동 내시경 수술, 풍선카테터 부비동 수술)\n* 항생제 10~14일, Amoxicillin 또는 Amoxicillin/Clavulanate\n*** 페니실린 알레르기: doxycycline or 3세대 cephalosporin or quinolone\n답. 3) Levofloxacin ; cefadroxil 은 1세대, clarithromycin 은 macrolide",
- "explanation_source": "원문",
+ "explanation": "[이비인후과]\n급성 부비동염 (Acute sinusitis) : 부비동에 염증이 발생하여 콧물이 배출되지 않고 고여 있음\n- 증상: 권태감, 두통, 미열, 코막힘, 콧물, 안면 통증 등\n- 진단: x-ray, CT\n- 치료: 내과적 치료 (경구용 항생제, 혈관수축제, 스테로이드, 비강 세척), 수술적 치료 (부비동 내시경 수술, 풍선카테터 부비동 수술)\n* 항생제 10~14일, Amoxicillin 또는 Amoxicillin/Clavulanate\n*** 페니실린 알레르기: doxycycline or 3세대 cephalosporin or quinolone\n답. 3) Levofloxacin ; cefadroxil 은 1세대, clarithromycin 은 macrolide\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **맞음: 3) Levofloxacin**. 제시된 보기 중 페니실린 알레르기가 있는 성인의 급성 세균성 부비동염에 가장 적절하다.[4]\n\n[보강] 사진에서 **오른쪽 상악동의 액체-공기층**이 보이며, 2주간 호전 없는 증상과 고열·안면 압통은 세균성 부비동염을 시사한다. 다만 사진만으로 세균 감염을 확진할 수 없고, 합병증이 없는 경우 영상검사는 통상 필요하지 않다.[6] 기존 해설의 ‘항생제 10~14일’은 모든 성인에게 적용되지 않는다. 실제 진료에서는 알레르기 양상을 확인하고 보기 밖 대안인 독시사이클린도 고려한다. 2025년 미국 지침은 페니실린 알레르기 시 권고약에서 퀴놀론을 삭제했다.[4][6]\n\n[참고지침] 미국이비인후과학회 성인 부비동염 진료지침 2015, 2025년 개정판.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "부비동 X-선 사진"
  ],
@@ -44,5 +44,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2020-training/p0089-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:07:57.315Z",
+   "chars": 406
+  }
  ]
 }

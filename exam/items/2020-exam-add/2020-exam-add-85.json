@@ -5,8 +5,8 @@
  "options": [],
  "answer": "HSP",
  "answer_source": "원문",
- "explanation": "혈관염 증후군은 혈관 염증으로 다양한 장기를 침범하며 발열, 체중 감소, 혈관 폐색에 따른 허혈 증상이 나타날 수 있다. 진단에는 ANCA 항체, 조직생검, 혈관조영술을 사용해 혈관 침범을 평가한다. 치료에는 스테로이드와 cyclophosphamide, rituximab 등 면역억제제를 사용한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "혈관염 증후군은 혈관 염증으로 다양한 장기를 침범하며 발열, 체중 감소, 혈관 폐색에 따른 허혈 증상이 나타날 수 있다. 진단에는 ANCA 항체, 조직생검, 혈관조영술을 사용해 혈관 침범을 평가한다. 치료에는 스테로이드와 cyclophosphamide, rituximab 등 면역억제제를 사용한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **HSP는 맞으며**, 현재 용어로는 **IgA 혈관염(IgA vasculitis, Henoch–Schönlein purpura)**이다. 7세 소아의 급성 자반에 복통과 관절통이 동반되면 전형적 임상상이며, 자반은 대개 혈소판감소가 없는 촉지성 자반이다. 진단을 위해 ANCA나 혈관조영술이 필수는 아니다.[21]  \n[보강] 혈소판·혈액검사, 혈압, 요검사와 소변 단백/크레아티닌비를 평가하여 혈소판감소성 자반, 감염, 전신혈관염 및 신염을 감별한다. 신장 침범은 초기 무증상일 수 있어 발병 후 최소 6개월간 정기적인 소변·혈압 추적이 필요하다. 단순 피부·관절·복부 증상에 cyclophosphamide나 rituximab을 일률적으로 사용하지 않으며, 중증 신염 또는 장기위협 합병증에서 전문의 치료를 고려한다.[4]  \n[참고지침] IPNA 소아 IgA신병증·IgA혈관염 신염 권고 2024; KDIGO 사구체질환 지침 2021 및 IgAN/IgAV 지침 2025.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "R-type",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "HSP"
+ "answer_restored": "HSP",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:03:43.555Z",
+   "chars": 505
+  }
+ ]
 }

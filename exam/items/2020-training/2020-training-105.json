@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "[류마티스내과 / 정형외과]\n관절 통증, RF(+), 항CCP항체(+) -> 류마티스 관절염 / 골관절염 의심\n류마티스성 관절염 (Rheumatoid arthritis) : 손목, MCP, PIP, swan-neck deformity (*홍추, 요추 침범x) - 말초건경 대칭적 침범, 윤활막의 염증 및 증식 - HLA-DRB1 - 6주 기간: joint 침범 개수, serology (RF, anti-CCP Ab), CRP/ESR - NSAIDs, 스테로이드, DMARDs (Methotrexate, Leflunomide, Hydroxychloroquine), anti-TNF agents (infliximab, adalimumab, etarnercept)\n=> MTX 가 B형 간염 재활성화에 영향, 답은 hydroxychloroquine\n답: 5) Hydroxychloroquine [2023/01/25 답 변경]",
- "explanation_source": "원문",
+ "explanation": "[류마티스내과 / 정형외과]\n관절 통증, RF(+), 항CCP항체(+) -> 류마티스 관절염 / 골관절염 의심\n류마티스성 관절염 (Rheumatoid arthritis) : 손목, MCP, PIP, swan-neck deformity (*홍추, 요추 침범x) - 말초건경 대칭적 침범, 윤활막의 염증 및 증식 - HLA-DRB1 - 6주 기간: joint 침범 개수, serology (RF, anti-CCP Ab), CRP/ESR - NSAIDs, 스테로이드, DMARDs (Methotrexate, Leflunomide, Hydroxychloroquine), anti-TNF agents (infliximab, adalimumab, etarnercept)\n=> MTX 가 B형 간염 재활성화에 영향, 답은 hydroxychloroquine\n답: 5) Hydroxychloroquine [2023/01/25 답 변경]\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **5번은 시험의 단일 정답으로는 타당**하다. 새 정답은 **5) Hydroxychloroquine**이다. 다만 기존 해설처럼 methotrexate가 B형간염 때문에 절대 금기라는 설명은 현재 기준으로는 부정확하다.  \n[보강] 미란, 높은 류마티스인자와 항CCP항체, 염증수치는 고위험 류마티스관절염이며 원칙적으로 methotrexate가 우선이다. 그러나 HBsAg 양성은 만성 B형간염이므로 먼저 HBV DNA·간기능 평가와 간 전문의 협진, 항바이러스 예방·치료가 필요하다. 항바이러스 관리가 확보되면 methotrexate를 반드시 배제할 필요는 없지만, 이 보기에서는 상대적으로 간독성·재활성화 위험이 낮은 hydroxychloroquine이 안전한 선택이다. Rituximab은 특히 피한다.[69][70]  \n[참고지침] 대한간학회 만성 B형간염 진료 가이드라인 2022; EASL B형간염 지침 2025; ACR 류마티스관절염 지침 2021.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "duplicate"
@@ -33,5 +33,14 @@
   "Hydroxychloroquine"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['1.2', '10.3', '12.8', '125000', '15'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['1.2', '10.3', '12.8', '125000', '15'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:23.007Z",
+   "chars": 499
+  }
+ ]
 }

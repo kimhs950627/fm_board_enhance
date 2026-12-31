@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "해설",
- "explanation": "[순환기내과 / 신장내과]\nEKG 상 tall T -> Hyperkalemia, Hyperacute MI\n\n* 고칼륨혈증(Hyperkalemia) : K > 5.5 - 소변 나오지 않는 신부전, 심전도 tall T\n증상: 사지마비, 구음장애, 감각 이상, GI 증상 - ACEi, spironolactone 연관\n치료: Calcium gluconate (응급), Insulin+glucose, albuterol, thiazide, kalimate, dialysis\n답: 2) 고칼륨혈증\n\ncf. 연관문제: 75번\n저칼륨혈증(Hypokalemia) : K < 3.5, 인슐린, 대사성 알칼리증, 중탄산염 - urine K, MAC/MAIK, HTN 유무, EKG U wave\n증상: 근무력감, 피로, 근경련, 변비; 치료: oral KCl\n저나트륨혈증(Hyponatremia) : Na < 135 - hypovolemia (renal loss), euvolemia (hypothyroidism, glucocorticoid def., SIADH), hypervolemia ; 치료: 증상 심하면 hypertonic saline (3%), hypovolemic 이면 N/S, euvolemic 이면 기저질환 치료, hypervolemic 이면 수분 제한\n* 부작용: Osmotic demyelination syndrome (ODS) - 급속한 저나트륨혈증 교정의 부작용 - 이완성 마비, 구음장애\n고나트륨혈증(Hypernatremia) : Na > 145 - 항이뇨호르몬(AVP) 분비 증가 - 열, loop diuretics ; 신경학적증상(의식 혼탁, 경련, 혼수, 다뇨, 구갈 - 처리는 수분 보충 (경구, 5%):",
- "explanation_source": "순환기내과 / 신장내과",
+ "explanation": "[순환기내과 / 신장내과]\nEKG 상 tall T -> Hyperkalemia, Hyperacute MI\n\n* 고칼륨혈증(Hyperkalemia) : K > 5.5 - 소변 나오지 않는 신부전, 심전도 tall T\n증상: 사지마비, 구음장애, 감각 이상, GI 증상 - ACEi, spironolactone 연관\n치료: Calcium gluconate (응급), Insulin+glucose, albuterol, thiazide, kalimate, dialysis\n답: 2) 고칼륨혈증\n\ncf. 연관문제: 75번\n저칼륨혈증(Hypokalemia) : K < 3.5, 인슐린, 대사성 알칼리증, 중탄산염 - urine K, MAC/MAIK, HTN 유무, EKG U wave\n증상: 근무력감, 피로, 근경련, 변비; 치료: oral KCl\n저나트륨혈증(Hyponatremia) : Na < 135 - hypovolemia (renal loss), euvolemia (hypothyroidism, glucocorticoid def., SIADH), hypervolemia ; 치료: 증상 심하면 hypertonic saline (3%), hypovolemic 이면 N/S, euvolemic 이면 기저질환 치료, hypervolemic 이면 수분 제한\n* 부작용: Osmotic demyelination syndrome (ODS) - 급속한 저나트륨혈증 교정의 부작용 - 이완성 마비, 구음장애\n고나트륨혈증(Hypernatremia) : Na > 145 - 항이뇨호르몬(AVP) 분비 증가 - 열, loop diuretics ; 신경학적증상(의식 혼탁, 경련, 혼수, 다뇨, 구갈 - 처리는 수분 보충 (경구, 5%):\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 2) 고칼륨혈증**이다.\n\n[보강] 사진의 여러 흉부유도에서 높고 뾰족한 T파가 관찰되어 고칼륨혈증을 시사한다. 안지오텐신 수용체 차단제와 과일 섭취도 단서이지만, 이뇨제의 종류와 신기능은 제시되지 않았다. 심전도만으로 확진할 수 없으므로 혈중 칼륨과 크레아티닌을 신속히 확인한다. 급성 심근경색의 초급성 T파도 감별해야 한다.[5] 기존 해설의 ‘칼륨 >5.5’는 유일한 진단 기준이 아니다. 미국심장협회의 2025년 지침은 성인에서 >5.0 mEq/L로 정의한다.[6]\n\n[참고지침] 유럽소생술협회 특수상황 소생술 지침, 2025; 미국심장협회 특수상황 소생술 지침, 2025.[3][6]\n\n**임상적 핵심:** 실제 환자에서는 심전도 감시와 응급 평가가 필요하며, 심한 고칼륨혈증이 강하게 의심되면 검사 결과를 기다리느라 심장 안정화 및 칼륨 저하 치료를 지연하지 않는다.[3][6]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "순환기내과 / 신장내과+vera",
  "images_hint": [
   "12유도 심전도. tall T wave가 관찰됨"
  ],
@@ -42,5 +42,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2020-training/p0112-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:08:46.449Z",
+   "chars": 462
+  }
  ]
 }

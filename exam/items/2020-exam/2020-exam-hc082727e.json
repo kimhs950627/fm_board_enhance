@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": "없음",
- "explanation": "갑작스러운 국소 신경학적 결손이 있으면 먼저 뇌졸중을 의심하고 발병 시각을 확인한다. 뇌경색과 출혈은 CT로 감별하되 초기 허혈성 병변은 CT에서 잘 보이지 않을 수 있어 확산강조 MRI가 도움이 된다. 치료는 발병 후 경과에 따라 정해지며 4.5시간 이내에는 tPA, 이후에는 항혈소판제를 고려한다. 혈압·혈당 관리와 심방세동 등 심인성 원인 확인도 치료 결정에 중요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "갑작스러운 국소 신경학적 결손이 있으면 먼저 뇌졸중을 의심하고 발병 시각을 확인한다. 뇌경색과 출혈은 CT로 감별하되 초기 허혈성 병변은 CT에서 잘 보이지 않을 수 있어 확산강조 MRI가 도움이 된다. 치료는 발병 후 경과에 따라 정해지며 4.5시간 이내에는 tPA, 이후에는 항혈소판제를 고려한다. 혈압·혈당 관리와 심방세동 등 심인성 원인 확인도 치료 결정에 중요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **틀린 방향일 가능성이 높다**. 제시된 “계단식 의식변화와 국소신경 증상”의 진단은 **혈관성 치매, 특히 다발성 뇌경색 치매**이다. 급성 편측마비나 언어장애의 응급진단을 묻는 문항이라면 뇌졸중이지만, ‘계단식’ 인지저하가 핵심 단서이다.  \n[보강] 혈관성 치매는 반복되는 뇌혈관 사건 뒤 인지기능이 계단식으로 악화되고, 국소 신경학적 징후, 보행장애, 병변성 뇌영상 소견이 동반될 수 있다. 급성 발병 상황이라면 뇌졸중으로 우선 평가하지만, 주어진 문구만으로 tPA 투여시간이나 항혈소판제 치료를 논하는 기존 해설은 진단 단서를 놓친 것이다. 뇌 MRI 또는 CT에서 다발성 경색·백질병변과 임상 경과의 연관성을 확인한다.  \n[참고지침] VASCOG 진단기준, 2014; American Heart Association/American Stroke Association 혈관성 인지장애 과학성명, 2011.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "계단식 의식변화, 국소신경 증상, 진단은?(2017년 동일)",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['2017'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['2017'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:09:40.340Z",
+   "chars": 474
+  }
+ ]
 }

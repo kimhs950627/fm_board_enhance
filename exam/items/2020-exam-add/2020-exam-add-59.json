@@ -5,8 +5,8 @@
  "options": [],
  "answer": "LABA",
  "answer_source": "원문",
- "explanation": "COPD 급성 악화는 14일 이내 호흡곤란, 기침, 객담 증가가 일상 변동을 넘어 악화된 상태로 정의된다. 참고교재는 급성 악화 시 기관지확장제 증량, 전신 스테로이드, 필요 시 항생제와 산소 치료를 언급하며, 저산소혈증이나 고탄산혈증, 산증 여부로 중증도를 평가한다. 입원 여부는 중증도와 동반질환, 초기 치료 반응을 함께 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "COPD 급성 악화는 14일 이내 호흡곤란, 기침, 객담 증가가 일상 변동을 넘어 악화된 상태로 정의된다. 참고교재는 급성 악화 시 기관지확장제 증량, 전신 스테로이드, 필요 시 항생제와 산소 치료를 언급하며, 저산소혈증이나 고탄산혈증, 산증 여부로 중증도를 평가한다. 입원 여부는 중증도와 동반질환, 초기 치료 반응을 함께 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **LABA는 불충분하며, 급성 악화 상황의 정답으로는 부적절하다.** 보기가 없다면 새 정답은 **SABA 또는 SABA/SAMA 단기 기관지확장제, 전신 스테로이드, 화농성 객담에 대한 항생제 검토**이다.  \n[보강] 3일간 호흡곤란과 진한 노란 객담은 COPD 급성 악화에 해당할 가능성이 높다. 안정된 활력징후라도 급성기에는 속효성 기관지확장제가 우선이며, 중등도 이상 악화에는 단기간 전신 스테로이드가 권장된다. 화농성 객담은 항생제 고려 근거가 되지만 폐렴 여부와 산소포화도 확인이 필요하다. 악화가 반복되면 급성기 회복 후 LAMA 단독에서 LABA/LAMA 병용으로 단계상향을 검토하며, 빈번한 악화에서는 호산구 수와 천식 특성을 확인해 흡입 스테로이드 포함 여부를 결정한다.[6][8]  \n[참고지침] GOLD COPD 전략보고서, 2026; GOLD 집행요약, 2017; Canadian Thoracic Society COPD 지침, 2023.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -21,5 +21,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "LABA"
+ "answer_restored": "LABA",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:03:18.713Z",
+   "chars": 499
+  }
+ ]
 }

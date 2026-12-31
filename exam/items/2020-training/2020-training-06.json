@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[호흡기내과]\n★ 객혈 감별진단: 감염 (기관지염), 폐결핵, 기관지확장증, 폐흡충증, 폐농양, 폐암\n폐결핵: M. tuberculosis, 면역 저하 환자, Ghon complex (hilar, paratracheal lymphadenopathy)\n고열, 기침, 객담/ 객혈, 체중감소, 쇠약 등등 - CXR 상염 공동 (cavitary), AFB, sputum culture, PCR\n2HERZ + 4HER (INH, RFP, PZA, EMB), 잠복결핵 9INH\n* 2차 약제: 퀴놀론, aminoglycoside (kanamycin), PAS, ETH, CS\ncf. 부작용: INH (말초신경병), RFP (간기능 이상), PZA (간독성), EMB (시신경염)\n약제내성결핵: 다제내성결핵 (MDR-TB) - INH, RFP 모두\n=> 약제 감수성 검사 결과에서 복용 중인 모든 결핵약에 내성이 없으면 약제를 그대로 유지하고, 내성이 있으면 내성을 보이는 약제를 제외하고 내성이 없는 약제로 처방을 변경\n답: 5) INH 제외, 2차 약제인 퀴놀론 추가",
- "explanation_source": "호흡기내과",
+ "explanation": "[호흡기내과]\n★ 객혈 감별진단: 감염 (기관지염), 폐결핵, 기관지확장증, 폐흡충증, 폐농양, 폐암\n폐결핵: M. tuberculosis, 면역 저하 환자, Ghon complex (hilar, paratracheal lymphadenopathy)\n고열, 기침, 객담/ 객혈, 체중감소, 쇠약 등등 - CXR 상염 공동 (cavitary), AFB, sputum culture, PCR\n2HERZ + 4HER (INH, RFP, PZA, EMB), 잠복결핵 9INH\n* 2차 약제: 퀴놀론, aminoglycoside (kanamycin), PAS, ETH, CS\ncf. 부작용: INH (말초신경병), RFP (간기능 이상), PZA (간독성), EMB (시신경염)\n약제내성결핵: 다제내성결핵 (MDR-TB) - INH, RFP 모두\n=> 약제 감수성 검사 결과에서 복용 중인 모든 결핵약에 내성이 없으면 약제를 그대로 유지하고, 내성이 있으면 내성을 보이는 약제를 제외하고 내성이 없는 약제로 처방을 변경\n답: 5) INH 제외, 2차 약제인 퀴놀론 추가\n\n【Vera Health 재추론 보강】\n[정답확인] **기존 가답안은 맞다. ⑤ isoniazid 대신 levofloxacin을 추가하여 나머지 약제와 함께 6개월간 치료**가 가장 적절하다.\n\n[보강] 리팜핀 감수성·이소니아지드 내성 결핵으로, 다제내성결핵은 아니다. 리팜핀·에탐부톨·피라진아미드에 레보플록사신을 더하는 처방이 권고된다.[3] 이미 2개월 치료했더라도 레보플록사신 **추가 후 6개월**을 기준으로 하므로 총 치료기간은 더 길어진다.[11] Fregonese 등의 메타분석에서 퀴놀론 추가는 치료 성공 증가와 연관됐으나 근거 확실성은 매우 낮았다.[13] 기존 해설의 감수성 결핵 표준 유지기 ‘4HER’은 부정확하며, 양대 핵심약 감수성이 확인되면 통상 ‘4HR’이다.[23]\n\n[참고지침] ATS/CDC/ERS/IDSA 약제내성 결핵 치료지침(2019), 세계보건기구 이소니아지드 내성 결핵 지침(2018). 이번 검색에서는 해당 한국 지침 원문을 확인하지 못했다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "호흡기내과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -33,5 +33,14 @@
   "isoniazid 대신 levofloxacin 추가하여 나머지 약제와 함께 6개월간 치료"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['levofloxacin', 'pyrazinamide'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['levofloxacin', 'pyrazinamide'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:00.137Z",
+   "chars": 474
+  }
+ ]
 }

@@ -19,8 +19,8 @@
  ],
  "answer": "8",
  "answer_source": "가답안",
- "explanation": "[혈액내과]\n★ 어지러움: 발초성(BPPV, 전정신경염(감염), 메니에르병(물찬), 중추성(소뇌경색), 기질성(기립성, 저혈당/빈혈)\n빈혈의 초기 접근: MCV, reticulocyte count\nHb 7.5 -> anemia ; MCV normal range ; reticulocyte 18.75 > 2.5 -> 용혈 또는 실혈 ; direct Coombs test (+) -> 혼자 RBC 에 IgG 나 보체 부착되어 있으면 응집 발생\n용혈성 빈혈(Hemolytic anemia) : RPI > 2.5\n자가면역 용혈성 빈혈(Autoimmune hemolytic anemia, AIHA) : RBC Ag 에 대한 자가 항체, 약물 등으로 RBC 파괴 - Coomb's test 양성 - 치료는 Prednisone (+Rituximab), 약물 안되면 splenectomy",
- "explanation_source": "혈액내과",
+ "explanation": "[혈액내과]\n★ 어지러움: 발초성(BPPV, 전정신경염(감염), 메니에르병(물찬), 중추성(소뇌경색), 기질성(기립성, 저혈당/빈혈)\n빈혈의 초기 접근: MCV, reticulocyte count\nHb 7.5 -> anemia ; MCV normal range ; reticulocyte 18.75 > 2.5 -> 용혈 또는 실혈 ; direct Coombs test (+) -> 혼자 RBC 에 IgG 나 보체 부착되어 있으면 응집 발생\n용혈성 빈혈(Hemolytic anemia) : RPI > 2.5\n자가면역 용혈성 빈혈(Autoimmune hemolytic anemia, AIHA) : RBC Ag 에 대한 자가 항체, 약물 등으로 RBC 파괴 - Coomb's test 양성 - 치료는 Prednisone (+Rituximab), 약물 안되면 splenectomy\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **맞음: 8) 자가면역성용혈성빈혈**.\n\n[보강] 정구성 빈혈에 망상적혈구 증가와 젖산탈수소효소 상승이 동반되고 직접 항글로불린검사가 양성이므로 면역성 용혈이 가장 의심된다. 다만 검사 양성만으로 병형은 확정할 수 없다. 직접 항글로불린검사의 면역글로불린 G·보체 성분과 간접 빌리루빈, 합토글로빈을 확인하고 약물·기저질환을 평가한다. 온난형에서는 스테로이드가 일차 치료이나, 기존 해설처럼 모든 자가면역성 용혈에 같은 치료를 적용할 수는 없다.[105][116]\n\n[참고지침] 한국의 직접 관련 지침은 검색에서 확인되지 않았다. 미국혈액학회 교육자료, *Management of autoimmune hemolytic anemia*, 2025는 지침이 아닌 종설이다.[123]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "혈액내과+vera",
  "images_hint": [],
  "flags": [
   "duplicate_page_63",
@@ -50,5 +50,14 @@
   "철적모구성빈혈"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['1', '10', '18.7', '200', '22'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['1', '10', '18.7', '200', '22'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:07:14.451Z",
+   "chars": 395
+  }
+ ]
 }

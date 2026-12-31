@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "[류마티스내과]\n통풍 (Gout) : 주로 남성, 1st MTP joint, 고요산혈증 - 요산 낮춤 (Allopurinol, Benzbromarone), 진통 (NSAIDs)\n베체트 (Behcet's) : 구강, 생식기, 눈 (앞포도막염), 피부, Pathergy test - 원인 모름 - 점막 침범 (topical glucocorticoid), 혈전 정맥염 (aspirin), 눈, CNS 는 systemic corticosteroid, azathioprine)\n류마티스성 관절염 (Rheumatoid arthritis) : 손목, MCP, PIP, swan-neck deformity (*홍추, 요추 침범x) - 말초건염 대칭적 침범, 윤활막의 염증 및 증식 - HLA-DRB1 - 6주 기간, joint 침범 개수, serology (RF, anti-CCP Ab), CRP/ESR - NSAIDs, 스테로이드, DMARDs (Methotrexate, Leflunomide, Hydroxychloroquine), anti-TNF agents (infliximab, adalimumab, etanercept)\n류마티스성 다발근통 (Polymyalgia rheumatica) : 주로 50세 이상 여성, 목, 어깨, 엉덩이, 대퇴부에 근육통 및 근육 뻣뻣함을 일으키는 염증성 자가면역질환. 원인 모름 - 목, 어깨, 팔, 등, 엉덩이, 대퇴부의 통증 '손발다리사지부 영향x' - ESR, CRP 증가, RF 는 증가하지 않음 - 스테로이드\n전신홍반루푸스 (Systemic lupus erythematosus) : 조직과 결합하는 자가면역항체, 면역복합체 의해 발생, 가임 여성 (에스트로겐 연관), 'DOPAMIN RASH' (Discoid rash, Oral ulcer, Photosensitivity, Arthritis, Mala rash, Immunologic, Neurologic, RENal, Antinuclear antibodies, Serositis, Hematologic disorder) - ANA, Anti-dsDNA, anti-Sm, antiphospholipid - 관절통, 나비 모양 발진 - NSAIDs, antimalarials (hydroxychloroquine, chloroquine) / 심하면 high-dose steroid, cyclophosphamide, mycophenolate mofetil",
- "explanation_source": "류마티스내과",
+ "explanation": "[류마티스내과]\n통풍 (Gout) : 주로 남성, 1st MTP joint, 고요산혈증 - 요산 낮춤 (Allopurinol, Benzbromarone), 진통 (NSAIDs)\n베체트 (Behcet's) : 구강, 생식기, 눈 (앞포도막염), 피부, Pathergy test - 원인 모름 - 점막 침범 (topical glucocorticoid), 혈전 정맥염 (aspirin), 눈, CNS 는 systemic corticosteroid, azathioprine)\n류마티스성 관절염 (Rheumatoid arthritis) : 손목, MCP, PIP, swan-neck deformity (*홍추, 요추 침범x) - 말초건염 대칭적 침범, 윤활막의 염증 및 증식 - HLA-DRB1 - 6주 기간, joint 침범 개수, serology (RF, anti-CCP Ab), CRP/ESR - NSAIDs, 스테로이드, DMARDs (Methotrexate, Leflunomide, Hydroxychloroquine), anti-TNF agents (infliximab, adalimumab, etanercept)\n류마티스성 다발근통 (Polymyalgia rheumatica) : 주로 50세 이상 여성, 목, 어깨, 엉덩이, 대퇴부에 근육통 및 근육 뻣뻣함을 일으키는 염증성 자가면역질환. 원인 모름 - 목, 어깨, 팔, 등, 엉덩이, 대퇴부의 통증 '손발다리사지부 영향x' - ESR, CRP 증가, RF 는 증가하지 않음 - 스테로이드\n전신홍반루푸스 (Systemic lupus erythematosus) : 조직과 결합하는 자가면역항체, 면역복합체 의해 발생, 가임 여성 (에스트로겐 연관), 'DOPAMIN RASH' (Discoid rash, Oral ulcer, Photosensitivity, Arthritis, Mala rash, Immunologic, Neurologic, RENal, Antinuclear antibodies, Serositis, Hematologic disorder) - ANA, Anti-dsDNA, anti-Sm, antiphospholipid - 관절통, 나비 모양 발진 - NSAIDs, antimalarials (hydroxychloroquine, chloroquine) / 심하면 high-dose steroid, cyclophosphamide, mycophenolate mofetil\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4) Polymyalgia rheumatica**이다. 50세 이상에서 새로 발생한 목·양측 어깨·엉덩이의 근위부 통증과 아침 강직, 높은 ESR, 빈혈·혈소판증가, 정상 단순 X선은 PMR에 전형적이다. RF 음성은 류마티스관절염을 배제하지 않지만, 말초 소관절 활막염이 없어 RA보다 PMR이 우선이다.[3][13]  \n[보강] 기존 해설은 문항의 핵심인 PMR보다 통풍·베체트·RA 설명에 치우쳤다. PMR에는 특이 혈액검사가 없으므로 anti-CCP, CRP, CK, TSH 등을 통해 RA·근염·갑상선질환을 감별한다. 새 두통, 턱 파행, 시각증상이 있으면 거대세포동맥염을 즉시 평가해야 한다.  \n[참고지침] 2015 EULAR/ACR PMR 권고안; 2024 국제 PMR 조기 의뢰 권고; 2026 British Society for Rheumatology PMR 지침.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "류마티스내과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2020,
@@ -31,5 +31,14 @@
   "Systemic lupus erythematosus"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['5500', '6.0', '60', '600000', '9.8'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['5500', '6.0', '60', '600000', '9.8'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:04:22.780Z",
+   "chars": 465
+  }
+ ]
 }

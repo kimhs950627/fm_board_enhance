@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "망상장애는 비현실적이지만 일관된 망상이 1개월 이상 지속되면서 환각이나 와해된 언어가 없는 경우를 말한다. 조현병은 증상이 6개월 이상 지속될 때 진단하고, 1~6개월은 조현병형 장애, 1개월 미만은 단기 정신병적 장애로 구분한다. 망상장애 치료에는 Risperidone, Aripiprazole, Haloperidol을 저용량으로 시작해 점진적으로 증량한다. 항정신병 약물 장기 복용 시 지연성 운동장애와 정좌불능증 같은 부작용을 관찰한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "망상장애는 비현실적이지만 일관된 망상이 1개월 이상 지속되면서 환각이나 와해된 언어가 없는 경우를 말한다. 조현병은 증상이 6개월 이상 지속될 때 진단하고, 1~6개월은 조현병형 장애, 1개월 미만은 단기 정신병적 장애로 구분한다. 망상장애 치료에는 Risperidone, Aripiprazole, Haloperidol을 저용량으로 시작해 점진적으로 증량한다. 항정신병 약물 장기 복용 시 지연성 운동장애와 정좌불능증 같은 부작용을 관찰한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 일치 여부를 판정할 수 없다. 개념상 정답은 **망상장애: 하나 이상의 망상이 1개월 이상 지속되며 조현병의 진단기준을 충족하지 않는 상태**이다. 환각이 전혀 없어야 하는 것은 아니며, 있더라도 두드러지지 않고 망상 주제와 연관되는 정도이다.  \n[보강] 기존 해설은 대체로 맞지만 “비현실적 망상”과 “환각이 없다”는 표현은 부정확하다. 조현병은 전체 장애기간이 6개월 이상이고, 그중 활성기 증상이 1개월 이상이어야 한다. 망상장애의 약물치료는 근거가 제한적이며, 항정신병약을 사용할 때 추체외로 증상, 정좌불능, 대사 이상 및 지연성 운동장애를 추적한다.[3]  \n[참고지침] DSM-5-TR(2022); ICD-11(2022); British Association of Dermatologists delusional infestation guideline(2022).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "정신과 친구가 망상장애라고 합니다.",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:15.083Z",
+   "chars": 458
+  }
+ ]
 }

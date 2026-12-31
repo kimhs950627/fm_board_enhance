@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "스타틴 복용 후 근육 증상이 생기면 먼저 CK와 갑상선기능을 확인하고, 횡문근융해 여부를 평가한다. 갈색뇨나 급성 신손상, CK의 현저한 상승이 없으면 대부분 nocebo나 갑상선기능저하, 비타민 D 결핍, 운동 등 다른 원인을 살핀 뒤 재시도하는 것이 원칙이다. 기저 CK가 없으면 정상 범위라고 단정하지 말고 비교 기준을 고려해야 한다. 간독성은 ALT 상승 정도와 증상에 따라 중단 여부를 별도로 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "스타틴 복용 후 근육 증상이 생기면 먼저 CK와 갑상선기능을 확인하고, 횡문근융해 여부를 평가한다. 갈색뇨나 급성 신손상, CK의 현저한 상승이 없으면 대부분 nocebo나 갑상선기능저하, 비타민 D 결핍, 운동 등 다른 원인을 살핀 뒤 재시도하는 것이 원칙이다. 기저 CK가 없으면 정상 범위라고 단정하지 말고 비교 기준을 고려해야 한다. 간독성은 ALT 상승 정도와 증상에 따라 중단 여부를 별도로 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 복원된 보기와 기존 가답안이 없어 단일 보기 번호는 확정할 수 없다. 개념상 단순 근육통이고 중증 근력저하나 크레아틴키나아제(CK) 현저한 상승이 없으면 atorvastatin을 무조건 중단하기보다 원인 평가 후 유지 또는 감량·교체·재투여가 맞다. CK가 정상 상한의 10배 이상이거나 횡문근융해증·급성 신손상이 의심되면 즉시 중단이 정답이다.  \n[보강] 기존 해설의 “근육 증상이 생기면 먼저 CK를 확인”은 모든 경증 증상에 일률적으로 적용하면 부정확하다. 중증 증상, 객관적 근력저하, 설명되지 않는 심한 증상에서 CK를 측정하며, 갑상선기능저하증·격한 운동·약물상호작용을 감별한다. 비타민 D 결핍은 선택적 평가 대상이며, routine CK·CoQ10은 권장되지 않는다. [3-1][7-1]  \n[참고지침] 2026 ACC/AHA 다학회 이상지질혈증 지침; 2018 AHA/ACC 혈중 콜레스테롤 지침; 2023 대한당뇨병학회 당뇨병 진료지침\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "ocr",
@@ -20,5 +20,14 @@
  "stem_clean": "Atrovastatin 유지",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['atrovastatin'] extra=['atorvastatin']"
+ "rewrite_reject": "token_mismatch missing=['atrovastatin'] extra=['atorvastatin']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T17:01:32.031Z",
+   "chars": 487
+  }
+ ]
 }
