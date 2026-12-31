@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "산후갑상샘염 문제인듯 보입니다.\nBB는 임산부에게서 Labetalol 말곤 쓰기쉽지않아서....\n무튼 출산 3-6개월에 주로 발생하는 산후 무통성갑상샘염입니다.\n보통 자가면역 (Anti TPO Ab+)때문에 갑상샘조직이 일시적으로 파괴되면서 호르몬이 빠져나오는\n과정에서 초기 갑상샘 항진증 증상을 보입니다. 따라서 PTU같은 제제 보다는 증상(Palpitation)에\n대한 치료로 BB를 사용합니다. 대부분은 자연회복되므로 경과관찰하면서 증상에대한 조절로 BB를\n사용합니다.\n1) Naproxen : 무통성이라 필요없음\n3) Levothyroxine: T4... 지금 T4 많습니다.\n4) Methimazole : 갑상선 조직파괴로 인한 일시적 유출이라 효과없음\n5) PTU : 갑상선 조직파괴로 인한 일시적 유출이라 효과없음",
- "explanation_source": "KMC",
+ "explanation": "산후갑상샘염 문제인듯 보입니다.\nBB는 임산부에게서 Labetalol 말곤 쓰기쉽지않아서....\n무튼 출산 3-6개월에 주로 발생하는 산후 무통성갑상샘염입니다.\n보통 자가면역 (Anti TPO Ab+)때문에 갑상샘조직이 일시적으로 파괴되면서 호르몬이 빠져나오는\n과정에서 초기 갑상샘 항진증 증상을 보입니다. 따라서 PTU같은 제제 보다는 증상(Palpitation)에\n대한 치료로 BB를 사용합니다. 대부분은 자연회복되므로 경과관찰하면서 증상에대한 조절로 BB를\n사용합니다.\n1) Naproxen : 무통성이라 필요없음\n3) Levothyroxine: T4... 지금 T4 많습니다.\n4) Methimazole : 갑상선 조직파괴로 인한 일시적 유출이라 효과없음\n5) PTU : 갑상선 조직파괴로 인한 일시적 유출이라 효과없음\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 2번은 맞음. 새 정답은 2) Propranolol임.\n[보강] 분만 3개월 뒤 발생한 무통성 중독증에 TPO 항체 양성이므로 산후 갑상선염의 갑상선중독 단계임. 파괴성 갑상선염이라 항갑상선제(4, 5번)는 적응증이 아님. 증상이 있으면 β차단제(propranolol 등)를 쓰고, 증상이 가벼우면 치료 없이 경과관찰도 가능함. 이 문항은 모유수유를 하지 않아 약물 선택 제약이 적음. 기존 해설의 \"BB는 임산부에서 labetalol 외에는 쓰기 어렵다\"는 산후·비수유 상황과 무관함. 이후 갑상선기능저하 단계가 올 수 있으므로 추적이 필요함. 이때 증상이 있거나 임신 계획이 있으면 levothyroxine을 씀. 3)번은 중독 단계에서 틀림. 1)번 NSAID는 통증이 없어서 틀림.[3][4]\n[참고지침] 2016 ATA 갑상선기능항진증 지침. AFP 2021 Thyroiditis.[3][4]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정"
@@ -39,5 +39,14 @@
   "PTU"
  ],
  "rewrite": "raw",
- "answer_restored": "2"
+ "answer_restored": "2",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:59:53.340Z",
+   "chars": 464
+  }
+ ]
 }

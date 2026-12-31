@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "어루러기 입니다. Malassezia 균감염으로 생기므로 항진균제가 치료입니다. 보기중에서는 itrconazole을 골라야겠습니다.\n4] 오답선지 해설 By KMC:\n1. Burrow 용액, 습진에서 사용\n2. 경구 terbinafine : tinea에 효과있습니다만 Malassezia에 효과 없음\n3. 경구 itraconazole: 국소 항진균제(케토코나졸크림등)써보고 안나으면 PO 로 가는게 맞다고 생각하나 항진균제가 3번밖에 없어 3을 답으로 합니다.\n4. fucidic acid 도포 : 항생제라 답이 아닙니다.\n5. steroid(성분명) 도포 : 진균감염악회시킬수 있습니다.",
- "explanation_source": "KMC",
+ "explanation": "어루러기 입니다. Malassezia 균감염으로 생기므로 항진균제가 치료입니다. 보기중에서는 itrconazole을 골라야겠습니다.\n4] 오답선지 해설 By KMC:\n1. Burrow 용액, 습진에서 사용\n2. 경구 terbinafine : tinea에 효과있습니다만 Malassezia에 효과 없음\n3. 경구 itraconazole: 국소 항진균제(케토코나졸크림등)써보고 안나으면 PO 로 가는게 맞다고 생각하나 항진균제가 3번밖에 없어 3을 답으로 합니다.\n4. fucidic acid 도포 : 항생제라 답이 아닙니다.\n5. steroid(성분명) 도포 : 진균감염악회시킬수 있습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 3번(경구 itraconazole)이 맞음. 다만 이유는 보강이 필요함. 사진은 흉부에 크기와 모양이 다양한 갈색 반이 흩어져 있고, 배경 피부는 약간 탈색되어 있음. 어루러기(pityriasis versicolor)에 합당한 소견임.\n\n[보강]\n- 감별은 다음과 같음. 지루피부염은 홍반과 기름진 인설이 있음. 백반증은 완전한 탈색임. 지루각화증은 융기되어 있음. 안면이나 구순의 점상 색소반이 없어 Peutz-Jeghers 증후군 가능성은 낮음.\n- 진단은 KOH 도말에서 \"spaghetti and meatballs\" 소견(균사와 효모형 포자)이 보이면 확정함. Wood등 검사에서는 황녹색 형광이 나올 수 있음.\n- 기존 해설에서 terbinafine이 Malassezia에 효과 없다는 설명은 정확함. 경구 terbinafine은 피부 사상균에는 효과가 좋지만 어루러기에는 효과가 떨어지고, 국소 terbinafine만 일부 효과가 있음.\n- 기존 해설에서 국소제를 먼저 쓰고 안 되면 경구제로 간다는 설명은 일반 원칙임. 범위가 넓거나 재발이 잦으면 경구제도 적절함. 흉부와 체간에 다발성으로 퍼진 경우가 이에 해당함.\n- 치료는 국소 azole, selenium sulfide, ciclopirox를 쓰거나, 경구 itraconazole 200 mg/일을 5~7일 쓰거나, fluconazole 300 mg을 주 1회 2주 씀. 경구 ketoconazole은 간독성 때문에 권고되지 않음.\n- 위궤양 과거력은 함정 가능성이 있음. itraconazole 캡슐은 위산이 있어야 흡수되므로, PPI나 H2 차단제를 쓰는 중이면 흡수가 떨어짐. 이 경우 용액 제형이나 식후 복용이 필요함. 보기 중 대안이 없으므로 답은 3번임.\n- steroid 도포는 진균 감염을 악화시킬 수 있음. fucidic acid는 항생제라 부적절함. Burrow 용액은 습진이나 삼출성 병변에 쓰는 수렴제임.\n- 치료 후에도 색소 변화는 수주에서 수개월 남을 수 있어 환자 교육이 필요함.\n\n[참고지침] 대한피부과학회 교과서 및 진료지침(피부진균증, 어루러기 항목)을 참고함. 국제 지침은 AAD와 British Association of Dermatologists의 Malassezia 감염 관리 권고를 참고함. 두 국제 지침의 발행 연도는 이번에 검색해 확인하지 못했음.\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "남자 가슴에 갈색반이 여러개 있는 사진"
  ],
@@ -43,5 +43,14 @@
  "image_note": "원문 그림 메모: 남자 가슴에 갈색반이 여러개 있는 사진",
  "images": [
   "exam/images/2024-exam-2/p0012-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:55:41.941Z",
+   "chars": 1168
+  }
  ]
 }

@@ -10,8 +10,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "문제풀이에 참고하시길 바랍니다. 이라 안뜬거라 생각하고 트로포닌이 더 중요하죠 + 흉통30분, ACS중 UA보다는 AMI 그중에서도 NSTEMI로 생각되어집니다. 4번을 골라야겠습니다. 오답선지 해설 By KMC: 1. 안정형협심증 : 운동시유발, 휴식시호전을 키워드로 줍니다. troponin안뜸 2. 이형협심증 : 젊은환자 새벽에 흉통, troponin 안뜸 3. 불안정형협심증 : troponin 안뜸",
- "explanation_source": "KMC",
+ "explanation": "문제풀이에 참고하시길 바랍니다. 이라 안뜬거라 생각하고 트로포닌이 더 중요하죠 + 흉통30분, ACS중 UA보다는 AMI 그중에서도 NSTEMI로 생각되어집니다. 4번을 골라야겠습니다. 오답선지 해설 By KMC: 1. 안정형협심증 : 운동시유발, 휴식시호전을 키워드로 줍니다. troponin안뜸 2. 이형협심증 : 젊은환자 새벽에 흉통, troponin 안뜸 3. 불안정형협심증 : troponin 안뜸\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 4번이 맞음. 새 정답은 4) 급성심근경색(NSTEMI)임. 한계는 troponin 한 번 측정만으로는 상승·하강 양상이 확인되지 않는다는 점임. 그래도 보기 중에서는 4번이 가장 적절함.\n[보강] MI 진단은 troponin 상승 또는 하강(99백분위수 초과)에 허혈 증상, 새 허혈성 ECG 변화, 병적 Q파, 영상 소견, 관상동맥 혈전 중 하나 이상이 더해질 때 성립함. 이 환자는 30분 지속되는 쥐어짜는 흉통이 있고 troponin T가 70대로 높음. ST 상승이 없으므로 NSTEMI로 분류됨. 불안정형협심증(UA)은 안정 시 또는 최소 운동 시 허혈이 있되 심근세포 손상·괴사가 없는 경우로 정의됨. 따라서 troponin이 상승하면 UA가 아님. 고감도 troponin이 보급되면서 UA 진단은 줄고 NSTEMI 진단은 늘었음. 기존 해설의 \"트로포닌이 더 중요함\"은 방향이 맞음. 다만 \"CK-MB 정상이라 안 뜬 것\"이라는 서술은 부정확함. 현재는 CK-MB가 아니라 troponin 기반으로 진단함. 오답 해설 중 \"UA는 troponin 안 뜸\"은 맞음. 안정형협심증은 운동 유발·휴식 호전, 이형(vasospastic)협심증은 안정 시·새벽 발생, 일과성 ST 상승이 특징임. 둘 다 troponin은 보통 정상임. troponin 상승이 모두 MI는 아님. 심부전, 심근염, 신부전, 패혈증 등 비허혈성 심근손상도 있음. 이 문항은 허혈성 흉통이 동반되어 MI로 판단함.[1][2][3][4][5]\n[참고지침] 2023 ESC ACS 가이드라인, Fourth Universal Definition of MI 2018. 한국 전용 지침은 찾지 못했고, 국내 교과서와 학회 기준도 위 정의를 따름.[2][3][4][5]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정"
@@ -36,5 +36,14 @@
   "급성심근경색"
  ],
  "rewrite": "raw",
- "answer_restored": "4"
+ "answer_restored": "4",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:58:16.878Z",
+   "chars": 877
+  }
+ ]
 }

@@ -10,8 +10,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "수축기 단독 고혈압입니다, 고령층에서 흔합니다. 65세이상, 140이상이라 약물치료 필요합니다. 목표혈압은 140/90 으로 약물치료 필요하며 1차적으로는 CCB를 사용합니다 (혈관확장효과가 좋아서 노인에게서 효과적임)",
- "explanation_source": "KMC",
+ "explanation": "수축기 단독 고혈압입니다, 고령층에서 흔합니다. 65세이상, 140이상이라 약물치료 필요합니다. 목표혈압은 140/90 으로 약물치료 필요하며 1차적으로는 CCB를 사용합니다 (혈관확장효과가 좋아서 노인에게서 효과적임)\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답: 3) amlodipine\n[보강] 75세 남성의 166/66 mmHg은 노인에게 흔한 수축기 단독 고혈압(ISH)이자 2기 고혈압임. 65세 이상 건강한 노인은 수축기혈압 ≥140 mmHg에서 생활요법과 함께 약물치료를 시작하며, 목표혈압은 <140/90 mmHg임. ISH에서는 혈관확장 효과가 우수한 장시간형 DHP-CCB(amlodipine)나 이뇨제가 1차로 선호됨. Verapamil(비DHP-CCB)은 서맥·방실차단 위험으로 노인 ISH에 부적절하며, 2기 고혈압에서 저염식 단독은 불충분함. 기존 해설에 빠진 점으로, 검진 1회 측정이므로 실제 진료에서는 재측정·가정혈압으로 백의고혈압을 배제하고, 낮은 이완기혈압(66 mmHg)으로 인한 관상동맥 관류 저하 및 기립저혈압에 주의해야 함.[3][4][5][6][7]\n[참고지침] 대한고혈압학회 고혈압 진료지침 제6판(2026), 제5판(2022)\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정",
@@ -37,5 +37,14 @@
   "verapamil"
  ],
  "rewrite": "raw",
- "answer_restored": "3"
+ "answer_restored": "3",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T15:58:48.385Z",
+   "chars": 476
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "안정시 떨림을 주네요, 점진적인 운동저하, 무표정 등에서 파킨슨병을 생각해봐야겠습니다. (Bardykinesia, Rigidity, resting Tremor, 보행불안) 원인으로는 도파민 분비감소 및 경로이상으로 알려져있으며 1차적으로는 도파민전구체인 Levodopa를 씁니다만 파킨슨초기에 Levodopa 사용을 늦추기위헤 Dopamine agonist인 Pramipixole을 사용하기도 합니다. 항콜린제(Benztropine)은 Tremor에 쓰기도하는데 근본치료는 우선 2번",
- "explanation_source": "KMC",
+ "explanation": "안정시 떨림을 주네요, 점진적인 운동저하, 무표정 등에서 파킨슨병을 생각해봐야겠습니다. (Bardykinesia, Rigidity, resting Tremor, 보행불안) 원인으로는 도파민 분비감소 및 경로이상으로 알려져있으며 1차적으로는 도파민전구체인 Levodopa를 씁니다만 파킨슨초기에 Levodopa 사용을 늦추기위헤 Dopamine agonist인 Pramipixole을 사용하기도 합니다. 항콜린제(Benztropine)은 Tremor에 쓰기도하는데 근본치료는 우선 2번\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 정답은 2) Levodopa(레보도파).  \n[보강] 한쪽에서 시작해 진행한 운동완만, 안정떨림, 종종걸음, 얼굴 표정 감소는 파킨슨병에 합당함. 일상 기능을 떨어뜨리는 운동증상에는 레보도파를 우선하며, 보통 카비도파 또는 벤세라지드와 병용함. 기존 해설의 ‘레보도파를 늦추기 위해 프라미펙솔을 먼저 쓴다’는 접근은 이 환자에게 부적절함. 미국신경학회는 70세 초과 환자에서 도파민 작용제의 초기 사용을 피하도록 권고함. 벤즈트로핀도 고령에서 인지 부작용 때문에 우선하지 않으며, 레보도파는 근본치료가 아닌 증상치료임.[9][10][11][12]\n[참고지침] 미국신경학회 초기 파킨슨병 운동증상의 도파민성 치료 지침(2021), 영국 NICE 성인 파킨슨병 지침 NG71(2017).[9][11]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "Risperidone"
  ],
  "rewrite": "raw",
- "answer_restored": "2"
+ "answer_restored": "2",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T15:56:16.927Z",
+   "chars": 408
+  }
+ ]
 }

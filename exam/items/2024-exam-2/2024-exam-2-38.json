@@ -10,8 +10,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다. 물설사+복통+대변 WBC 및 발열은 염증성설사를 고려해야겠습니다. 특히 발열(38도이상)이 있는 염증성 설사에서는 Ciprofloxacin 이 1차치료제입니다. 1. 경과관찰 : 고열, wbc+라서 세균성감염가능성있어서 경과관찰은 아닙니다. 3. Loperamide : 지사제, 세균성감염의심때 금기입니다. (장운동억제로 독소및균배출 지연) 4. Metronidazole : 원충감염에 씁니다",
- "explanation_source": "KMC",
+ "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다. 물설사+복통+대변 WBC 및 발열은 염증성설사를 고려해야겠습니다. 특히 발열(38도이상)이 있는 염증성 설사에서는 Ciprofloxacin 이 1차치료제입니다. 1. 경과관찰 : 고열, wbc+라서 세균성감염가능성있어서 경과관찰은 아닙니다. 3. Loperamide : 지사제, 세균성감염의심때 금기입니다. (장운동억제로 독소및균배출 지연) 4. Metronidazole : 원충감염에 씁니다\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 2번은 **현재 지침 기준으로는 부정확하다**. 새 정답은 **1) 경과관찰**이며, 정확히는 경구 수분·전해질 보충과 원인검사를 포함한 보존적 치료이다.  \n[보강] 급성 물설사에서 발열과 대변 백혈구는 염증성 장염 가능성을 높이지만, 혈변이 없고 면역저하·패혈증·중증 탈수가 제시되지 않은 성인에게 경험적 시프로플록사신을 일률적으로 권하지 않는다. 대변 배양 또는 다중 병원체 검사를 시행하고 결과에 따라 치료한다. 시프로플록사신은 확인된 침습성 세균성 설사 등에서 지역 내 내성률을 고려해 선택할 수 있다. 로페라마이드는 발열을 동반한 염증성 설사에서 피하며, 메트로니다졸은 일반 세균성 급성 장염의 경험적 약제가 아니다.[40][42][39]  \n[참고지침] IDSA Clinical Practice Guidelines for Infectious Diarrhea 2017; WHO AWaRe Antibiotic Recommendations 2024.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [
   "가배정",
@@ -37,5 +37,14 @@
   "Metronidazole"
  ],
  "rewrite": "raw",
- "answer_restored": "2"
+ "answer_restored": "2",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T15:56:45.917Z",
+   "chars": 495
+  }
+ ]
 }

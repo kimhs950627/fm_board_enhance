@@ -11,8 +11,8 @@
  ],
  "answer": "Acamprosate",
  "answer_source": "해설",
- "explanation": "정답이 아캄프로세이트로 살아있는 문제라서 족보에서 비슷한 문항을 가져왔습니다.\nAcamprosate는 단주생활을 유지하는동안 부정강화 (좋지않은느낌)를 차단합니다.\n또한 간에서 대사되지 않고 신장으로 배설되므로 간기능이상환자에게 적절합니다.\n4] 오답선지 해설 By KMC :\n1) Lorazepam : 금단증상이 있을때 사용\n2) Naltrexone : 긍정보상 차단\n3) Haloperidol : 금단도 없죠...\n4) Acamprosate : 감정적불편 및 부정강화 차단, 신장대사므로 간기능이상환자에게서 사용\n5) chlordiazepoxide : BDZ",
- "explanation_source": "KMC",
+ "explanation": "정답이 아캄프로세이트로 살아있는 문제라서 족보에서 비슷한 문항을 가져왔습니다.\nAcamprosate는 단주생활을 유지하는동안 부정강화 (좋지않은느낌)를 차단합니다.\n또한 간에서 대사되지 않고 신장으로 배설되므로 간기능이상환자에게 적절합니다.\n4] 오답선지 해설 By KMC :\n1) Lorazepam : 금단증상이 있을때 사용\n2) Naltrexone : 긍정보상 차단\n3) Haloperidol : 금단도 없죠...\n4) Acamprosate : 감정적불편 및 부정강화 차단, 신장대사므로 간기능이상환자에게서 사용\n5) chlordiazepoxide : BDZ\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4) Acamprosate**이다. 금단 증상이 이미 소실되고 단주 중 느끼는 불쾌감과 재음주 충동을 줄이는 목적에는 아캄프로세이트가 가장 적합하다.  \n[보강] 아캄프로세이트는 간 대사가 거의 없고 단주 유지, 즉 재음주 예방에 유리하므로 간기능 이상 환자에서 고려된다. McPheeters et al의 118개 무작위시험 체계적 문헌고찰·메타분석에서 아캄프로세이트는 재음주 예방의 number needed to treat가 11이었다.[34] 반면 naltrexone은 음주의 보상감과 과음 감소에 더 적합하지만 급성 간염·간부전 또는 비대상성 간경변에서는 피한다. 아캄프로세이트도 중증 신기능저하에서는 금기이고 신기능에 따른 감량이 필요하다.[26]  \n[참고지침] American College of Gastroenterology Alcohol-Associated Liver Disease Guideline, 2023; British Association for Psychopharmacology 지침, 2026.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -30,5 +30,14 @@
   "chlordiazepoxide"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['2021'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['2021'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T15:55:20.082Z",
+   "chars": 542
+  }
+ ]
 }

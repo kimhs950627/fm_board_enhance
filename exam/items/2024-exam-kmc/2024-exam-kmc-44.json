@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "SZ로 30년동안 약을 복용하고있습니다.\n볼을 부풀리고 혀를 내밀고 턱을 움직이는건 지연성 운동장애의 전형적인 증상입니다.\n특히 신경학적검사상 다른이상이 없다는점에서 지연성운동장애를 골라야겠습니다.\n치료는 우선적으로 (30년전이니까) 쓰고있던 1세대 제제를 2세대 제제(Clozapine) 으로\n증상조절제제로 VMAT2i (Valbenazine, Deutetrabenazine)이며 보조적으로 BDZ나 항콜린제 를 사용할수 있겠습니다.\n\n4] 오답선지 해설 By KMC :\n1. 강직(rigidity) : 근육의 경직이죠 EPS에서 나타날수있지만 이 문제의 답은 아닙니다\n2. 정좌불능증(akathisia) : 끊임없이 움직이고 싶은충동, 주로 다리를 떱니다\n3. 근긴장이상증(dystonia) : 급성반응 (눈돌림발작)등으로 나타나는 지속적인 근육수축입니다.\n5. 신경이완제악성증후군(neuroleptic malignant syndrome) : 응급상황입니다, 발열 강직 자율신경계이상등의 증상을 포함합니다.",
- "explanation_source": "KMC",
+ "explanation": "SZ로 30년동안 약을 복용하고있습니다.\n볼을 부풀리고 혀를 내밀고 턱을 움직이는건 지연성 운동장애의 전형적인 증상입니다.\n특히 신경학적검사상 다른이상이 없다는점에서 지연성운동장애를 골라야겠습니다.\n치료는 우선적으로 (30년전이니까) 쓰고있던 1세대 제제를 2세대 제제(Clozapine) 으로\n증상조절제제로 VMAT2i (Valbenazine, Deutetrabenazine)이며 보조적으로 BDZ나 항콜린제 를 사용할수 있겠습니다.\n\n4] 오답선지 해설 By KMC :\n1. 강직(rigidity) : 근육의 경직이죠 EPS에서 나타날수있지만 이 문제의 답은 아닙니다\n2. 정좌불능증(akathisia) : 끊임없이 움직이고 싶은충동, 주로 다리를 떱니다\n3. 근긴장이상증(dystonia) : 급성반응 (눈돌림발작)등으로 나타나는 지속적인 근육수축입니다.\n5. 신경이완제악성증후군(neuroleptic malignant syndrome) : 응급상황입니다, 발열 강직 자율신경계이상등의 증상을 포함합니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안(4) 맞음. 정답은 4) 지연성운동장애(tardive dyskinesia)임.\n[보강] 장기간 항정신병약물 복용 후 볼 부풀리기, 혀 내밀기, 턱 움직임 같은 구강-안면 불수의적 운동이 나타나며 다른 신경학적 이상이 없는 전형적 지연성운동장애임. 기존 해설에서 보조적으로 항콜린제를 사용할 수 있다고 기술한 부분은 틀렸음. 항콜린제는 급성 근긴장이상증이나 파킨슨증에는 사용하지만 지연성운동장애를 오히려 악화시키므로, 복용 중이라면 점진적으로 중단해야 함. 치료는 원인 약물의 최소 용량 조절, 비정형 약물(특히 clozapine)로 교체, 증상이 뚜렷한 경우 VMAT2 억제제(valbenazine, deutetrabenazine, tetrabenazine) 투여가 권고됨.[1][2][3][4]\n[참고지침] 한국형 조현병 약물치료 지침서(KMAP-SCZ, 2019), 건강보험심사평가원 항정신병약물 사용 지침서(2021), APA 조현병 진료지침(2020).[2][3][4]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "지연성운동장애(tardive dyskinesia)",
   "신경이완제악성증후군(neuroleptic malignant syndrome)"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:02:38.785Z",
+   "chars": 506
+  }
+ ]
 }

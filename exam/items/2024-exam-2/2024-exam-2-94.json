@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. 고령의 환자가 임종단계에 들어갈 때 들리는 Death Rattle을 표현한 문제라고 생각되어집니다. 호흡기 분비물이 기도로 넘어오면서 나는 소리로, 항콜린제인 Scopolamin을 투여하여 기관지분비물을 줄여 death rattle을 줄여줍니다.",
- "explanation_source": "KMC",
+ "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. 고령의 환자가 임종단계에 들어갈 때 들리는 Death Rattle을 표현한 문제라고 생각되어집니다. 호흡기 분비물이 기도로 넘어오면서 나는 소리로, 항콜린제인 Scopolamin을 투여하여 기관지분비물을 줄여 death rattle을 줄여줍니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 정답은 **5) Scopolamine**이다. 임종 직전 의식저하와 급격한 소변량 감소 뒤 발생한 목의 ‘꾸르륵’ 소리는 기도 내 분비물에 의한 death rattle로 해석한다. 항콜린제인 scopolamine은 분비물을 감소시키는 선택지이다.  \n[보강] death rattle은 대개 환자보다 가족에게 더 크게 들리며, 흡인기를 반복적으로 사용하는 것보다 체위 변경과 불필요한 수액·경관영양 감소가 우선 고려된다. Scopolamine은 구강건조, 요폐, 섬망을 악화할 수 있고, 무작위시험에서는 scopolamine butylbromide가 발생률을 낮췄지만 완전한 소실을 보장하지 않았다.[39] Morphine은 통증·호흡곤란, lorazepam은 불안·초조에 사용된다.  \n[참고지침] NCCN Palliative Care Guideline 2016; Pharmacological Treatment of Symptoms in the Last Days of Life Systematic Review 2024.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [
   "가배정",
@@ -40,5 +40,14 @@
   "Scopolamine"
  ],
  "rewrite": "raw",
- "answer_restored": "5"
+ "answer_restored": "5",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:00:12.856Z",
+   "chars": 535
+  }
+ ]
 }

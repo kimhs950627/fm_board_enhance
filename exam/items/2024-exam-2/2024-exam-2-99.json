@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "2 임신중 ARB 금기입니다. Labetarol이 좋겠습니다. 따라서 BB(Labetarol)나 CCB(nifedipin)로 교체해야 합니다. 오답선지 해설: 1. Termisartan 유지: 금기. 3. Diltiazem으로 교체: CCB는 nifedipine을 우선적으로 쓰며 Diltiazem은 안정성 확립 안되어 있음. 4. Ramipril로 교체: ACEi 또한 태아신기능영향 고려하여 금기. 5. Termisartan 증량: ARB 금기.",
- "explanation_source": "KMC",
+ "explanation": "2 임신중 ARB 금기입니다. Labetarol이 좋겠습니다. 따라서 BB(Labetarol)나 CCB(nifedipin)로 교체해야 합니다. 오답선지 해설: 1. Termisartan 유지: 금기. 3. Diltiazem으로 교체: CCB는 nifedipine을 우선적으로 쓰며 Diltiazem은 안정성 확립 안되어 있음. 4. Ramipril로 교체: ACEi 또한 태아신기능영향 고려하여 금기. 5. Termisartan 증량: ARB 금기.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 2 타당함. 새 정답 2) Labetalol로 교체. 단 한국 지침상 nifedipine 서방형도 정답 후보임. 보기에 nifedipine이 없어 2)가 최선임.\n[보강] ARB와 ACEi는 임신 계획 중인 가임기 여성에게도 피해야 함. 임신 확인 즉시 중단 후 대체 약제로 바꿈. 태아 신장 형성 부전, 양수과소증, 폐 형성 부전 위험이 있음. 따라서 1), 4), 5)는 오답임. 4) Ramipril은 같은 RAS 차단제라 오답임. 3) Diltiazem은 임신 중 1차 약제가 아니며 대표 약제는 labetalol, nifedipine, methyldopa임. 기존 해설의 오답 논리는 대체로 맞음. 최신 한국 지침(2026 제6판)은 SBP ≥140 또는 DBP ≥90부터 약물치료를 권고하고, 대표 약제로 nifedipine 서방형, amlodipine, labetalol, methyldopa, hydralazine을 제시함. 국내에서 경구 labetalol은 공급이 제한적이라는 점은 시험과 별개의 임상 현실임.[6][7][8][9]\n[참고지침] 대한고혈압학회 고혈압 진료지침(2018, 2026 제6판), ESC/ACOG 임신 중 고혈압 지침[6][9][10]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정",
@@ -40,5 +40,14 @@
   "Termisartan 증량"
  ],
  "rewrite": "raw",
- "answer_restored": "2"
+ "answer_restored": "2",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:00:30.493Z",
+   "chars": 618
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제: 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 2\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\nAlprazolma = BDZ로 과다복용시 중추신경억제 (졸음, 의식저하, 호흡억제, 혼수)등이 나타납니다\n아마 해당하는 증상을 젤을것 같구요\n호흡억제시 기도확보, 산소공급 필요합니다\nBDZ 해독제는 GABA-A Rc경쟁적 차단하는 Flumazenil 입니다.\n\n4] 오답선지 해설 By KMC :\n1. Thiamine - 알코올중독환자 베르니케뇌병증예방용이죠\n2. Flumazenil - BDZ 과다복용 해독제\n3. Naloxone : Opioid 과다복용 해독제\n4. N AcetylCystein : AAP 과다복용 해독제\n5 Physotigmine : 항콜린성(항히스타민, TCA등) 과다복용 해독제\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제: 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 2\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\nAlprazolma = BDZ로 과다복용시 중추신경억제 (졸음, 의식저하, 호흡억제, 혼수)등이 나타납니다\n아마 해당하는 증상을 젤을것 같구요\n호흡억제시 기도확보, 산소공급 필요합니다\nBDZ 해독제는 GABA-A Rc경쟁적 차단하는 Flumazenil 입니다.\n\n4] 오답선지 해설 By KMC :\n1. Thiamine - 알코올중독환자 베르니케뇌병증예방용이죠\n2. Flumazenil - BDZ 과다복용 해독제\n3. Naloxone : Opioid 과다복용 해독제\n4. N AcetylCystein : AAP 과다복용 해독제\n5 Physotigmine : 항콜린성(항히스타민, TCA등) 과다복용 해독제\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안은 특이 해독제를 묻는 시험 답으로 맞음. 새 정답: 2) Flumazenil(플루마제닐). 단, 실제 응급실 초기 처치는 플루마제닐 일괄 투여가 아니라 기도 확보와 환기 보조임.[11][12]\n\n[보강] 플루마제닐은 단독 벤조디아제핀 중독에 의한 호흡억제가 있고 경련 위험이 낮은 일부 환자에서만 고려함. 의도적 음독에서 혼합 복용을 배제할 수 없거나, 벤조디아제핀 의존 또는 삼환계 항우울제 동시 복용이 의심되면 경련·부정맥 위험 때문에 피함. 오피오이드 동시 복용이 의심되는 호흡억제라면 환기 보조와 함께 날록손을 우선 고려함. 심정지에서는 플루마제닐을 사용하지 않음.[11][12]\n\n[참고지침] 질병관리청·대한심폐소생협회 「2025년 한국 심폐소생술 가이드라인」 전문소생술, 미국심장협회(AHA) 심폐소생술·응급심혈관치료 특수상황 지침(2025).[11][12][13]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -30,5 +30,14 @@
   "Physotigmine"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['n-acetylcystein', 'physotigmine'] extra=['n-acetylcysteine', 'physostigmine']"
+ "rewrite_reject": "token_mismatch missing=['n-acetylcystein', 'physotigmine'] extra=['n-acetylcysteine', 'physostigmine']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:01:59.564Z",
+   "chars": 448
+  }
+ ]
 }

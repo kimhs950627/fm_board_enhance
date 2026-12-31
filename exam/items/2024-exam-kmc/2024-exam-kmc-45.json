@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n전형적인 조증상화 사례입니다. + 과거우울증상이 있었으나 양극성장애로 봐야겠습니다.\n급성조증상화의 1차치료제인 Risperidone을 골라야겠습니다. (특히 망상 과대 사고 등에 효과적)\n\n4] 오답선지 해설 By KMC :\n1. Benzoptropine : Anti Cholinergic, EPS치료에 사용\n2. carbamazepine : 항경련제, 양극성장애 조증치료에 쓰나, 급성조증에서는 선호도 떨어짐\n3. clonazepam : BDZ는 불안 및 경련완화, 급성 조증의 보조치료는 가능하나 1차치료제가 아님\n4. risperidone : 비정형 항정신병약물, 급성조증치료에 효과적\n5. clozapine : 급성조증치료에 쓰지 않음\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n(2,3,4 보기는 확실하고 1,5는 기억안납니다만 lithium, valprate는 없었고 거의 비정형 항정신병약물 위주였음)\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n전형적인 조증상화 사례입니다. + 과거우울증상이 있었으나 양극성장애로 봐야겠습니다.\n급성조증상화의 1차치료제인 Risperidone을 골라야겠습니다. (특히 망상 과대 사고 등에 효과적)\n\n4] 오답선지 해설 By KMC :\n1. Benzoptropine : Anti Cholinergic, EPS치료에 사용\n2. carbamazepine : 항경련제, 양극성장애 조증치료에 쓰나, 급성조증에서는 선호도 떨어짐\n3. clonazepam : BDZ는 불안 및 경련완화, 급성 조증의 보조치료는 가능하나 1차치료제가 아님\n4. risperidone : 비정형 항정신병약물, 급성조증치료에 효과적\n5. clozapine : 급성조증치료에 쓰지 않음\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n(2,3,4 보기는 확실하고 1,5는 기억안납니다만 lithium, valprate는 없었고 거의 비정형 항정신병약물 위주였음)\n\n6] 참고개념 : -\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안(4) 맞음. 정답은 4) risperidone임.\n[보강] 과대망상, 수면욕구 감소, 활동성 증가 및 과거 우울 삽화 병력으로 보아 정신병적 양상을 동반한 양극성 I형 장애의 급성 조증 삽화임. KMAP-BP 2022에서 정신병적 양상이 동반된 급성 조증의 최우선 전략은 기분조절제와 비정형 항정신병약물 병합이며, 비정형 항정신병약물(risperidone 등) 단독치료도 1차 치료로 권고됨. 반면 carbamazepine은 2차 약물이며, clozapine은 치료저항성 증례에 제한되고, clonazepam은 단기 보조요법, benztropine은 추체외로증상 치료제임. 갑상선기능저하증 병력은 lithium의 갑상선 기능 저하 유발 위험과도 맞물려 비정형 항정신병약물 선택을 지지하는 임상적 단서가 됨.[5][6]\n[참고지침] 한국형 양극성 장애 약물치료 알고리듬(KMAP-BP, 2022).[6][5]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정"
@@ -39,5 +39,14 @@
   "risperidone",
   "clozapine"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:02:38.796Z",
+   "chars": 467
+  }
+ ]
 }

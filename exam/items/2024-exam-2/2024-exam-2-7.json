@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "전형적인 과민성 폐렴 양상입니다. CXR은 정상 (미만성 침윤있을지도)+호산구 증가가 없는 제한성 pft 따라서 치료는 항원회피(격리) 입니다.",
- "explanation_source": "KMC",
+ "explanation": "전형적인 과민성 폐렴 양상입니다. CXR은 정상 (미만성 침윤있을지도)+호산구 증가가 없는 제한성 pft 따라서 치료는 항원회피(격리) 입니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 새 정답: 5) Antigen avoidance(원인 항원 회피).[3]\n\n[보강] 버섯 재배 중 유기항원 노출과 기침·호흡곤란, 총폐용량(TLC) 감소는 과민성폐렴을 시사함. 정상 흉부 X선으로 배제할 수 없고, ESR 상승이나 호산구 증가가 없다는 소견만으로 확진할 수도 없음. 노출력을 구체화하고 고해상도 CT로 평가함. 기존 해설의 ‘격리’는 환자 격리가 아니라 원인 작업환경에서의 노출 중단·제거를 뜻함. 국내 지침은 모든 환자에게 항원 회피를 권고하며, 스테로이드는 질환이 진행할 때 고려함.[3][4]\n\n[참고지침] 대한결핵및호흡기학회 한국 간질성폐질환 진단·관리 지침: 과민성폐렴(2025).[3]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정"
@@ -39,5 +39,14 @@
   "Antigen avoidance"
  ],
  "rewrite": "raw",
- "answer_restored": "5"
+ "answer_restored": "5",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T15:59:11.500Z",
+   "chars": 362
+  }
+ ]
 }

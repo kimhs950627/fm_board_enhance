@@ -10,8 +10,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 ㄴ의에게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n사진은 Punched out lesion이 잘 보이던 사진으로 첫습니다. (첨부사진은 구글에서 찾음) Multiple Myeloma를 골라야겠습니다\nMM에서는 CRAB증상을 기억하시면됩니다\nC : HyperCalcemia\nR : Renal Dystunciton\nA : Anemia\nB : Bone lesion\n\nX-ray에서 보이는 punched-out lesions 및 고칼슘혈증, 빈혈은 다발골수종을 강하게 시사합니다\n\n4] 오답선지 해설 By KMC :\nLymphoma (림프종) : 림프절 비대와 전신 증상(발열, 체중 감소, 야간 발한)이 주로 나타납니다.\nHodgkin's Lymphoma (호지킨 림프종) : 림프절 비대와 B 증상(발열, 체중 감소, 야간 발한)이 주요 증상. 골격 손상 및 고칼슘혈증은 없음.\nLiver Cirrhosis (간경변) : 간경화는 빈혈을 유발할 수 있으나, 고칼슘혈증이나 골 병변과는 관련이 없습니다\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 ㄴ의에게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n사진은 Punched out lesion이 잘 보이던 사진으로 첫습니다. (첨부사진은 구글에서 찾음) Multiple Myeloma를 골라야겠습니다\nMM에서는 CRAB증상을 기억하시면됩니다\nC : HyperCalcemia\nR : Renal Dystunciton\nA : Anemia\nB : Bone lesion\n\nX-ray에서 보이는 punched-out lesions 및 고칼슘혈증, 빈혈은 다발골수종을 강하게 시사합니다\n\n4] 오답선지 해설 By KMC :\nLymphoma (림프종) : 림프절 비대와 전신 증상(발열, 체중 감소, 야간 발한)이 주로 나타납니다.\nHodgkin's Lymphoma (호지킨 림프종) : 림프절 비대와 B 증상(발열, 체중 감소, 야간 발한)이 주요 증상. 골격 손상 및 고칼슘혈증은 없음.\nLiver Cirrhosis (간경변) : 간경화는 빈혈을 유발할 수 있으나, 고칼슘혈증이나 골 병변과는 관련이 없습니다\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답: 1) Multiple Myeloma\n[보강] 두개골 X선의 경계 명확한 다발성 골융해 병변(punched-out lesion)과 골반·근위 대퇴골의 광범위한 골융해 소견, 빈혈·고칼슘혈증은 다발골수종의 전형적 CRAB 소견임. 기존 해설은 타당하나, 현행 IMWG 기준은 골수 클론 형질세포 ≥10%(또는 형질세포종)와 함께 CRAB 또는 SLiM 지표(형질세포 ≥60%, 유리경쇄비 ≥100, MRI 국소병변 >1개) 충족을 요구함. 최신 영상 지침은 단순 X선보다 민감도가 높은 저선량 전신 CT(LDWBCT)를 1차 검사로 권고하며, 예후 평가에 FDG PET/CT나 MRI를 활용함. 림프종은 림프절 비대·B증상이 주되고, 간경변증은 다발성 골융해 병변을 일으키지 않음.[1][2][3][4][5]\n[참고지침] 대한혈액학회 다발골수종 근거기반 진료지침(2025), IMWG 진단기준(2014) 및 영상 권고안(2019)[1][4][5]\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "왼쪽은 머리뼈(skull) X-ray, 오른쪽은 골반뼈(pelvic) X-ray 사진"
  ],
@@ -33,5 +33,14 @@
   "LiverCirrhosis"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['livercirrhosis', 'pelvic', 'skull', 'slymphoma', 'x-ray'] extra=['cirrhosis', 'liver']"
+ "rewrite_reject": "token_mismatch missing=['livercirrhosis', 'pelvic', 'skull', 'slymphoma', 'x-ray'] extra=['cirrhosis', 'liver']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:01:34.101Z",
+   "chars": 493
+  }
+ ]
 }

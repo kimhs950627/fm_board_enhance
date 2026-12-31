@@ -10,8 +10,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "무월경+B-HCG상승 했으니 임신가능성이 높습니다\n자궁내 G-SAC은 확인되지 않으니 자궁외임신을 생각해봐야겠고\n난소옆 박동성덩이라는 표현은 난관쪽으로 자궁외임신을 했다고 생각되어집니다.\n안정적이면 MTX(비수술적치료), 난소파열위험있으면 수술적치료 (난관절개술) 입니다.\n오답선지 해설:\n1. 다낭성 난소 증후군 : PCOS는 hcg가오르지 않습니다.\n3. 난소낭종 : 마찬가지로 hcg가 오르지 않습니다\n4. 난소기형종 : 초음파에서 혼합에코로 보이고, 박동성도 아니죠",
- "explanation_source": "KMC",
+ "explanation": "무월경+B-HCG상승 했으니 임신가능성이 높습니다\n자궁내 G-SAC은 확인되지 않으니 자궁외임신을 생각해봐야겠고\n난소옆 박동성덩이라는 표현은 난관쪽으로 자궁외임신을 했다고 생각되어집니다.\n안정적이면 MTX(비수술적치료), 난소파열위험있으면 수술적치료 (난관절개술) 입니다.\n오답선지 해설:\n1. 다낭성 난소 증후군 : PCOS는 hcg가오르지 않습니다.\n3. 난소낭종 : 마찬가지로 hcg가 오르지 않습니다\n4. 난소기형종 : 초음파에서 혼합에코로 보이고, 박동성도 아니죠\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 정답은 **2) 자궁외임신**이다. 양성 β-hCG와 빈 자궁만으로는 임신 위치 미상(PUL)일 수 있지만, 자궁 부속기에서 임신낭 또는 배아와 심장활동이 확인된 경우 자궁외임신으로 진단한다. 다만 단순한 ‘ring of fire’ 또는 박동성 혈류만으로는 황체와 감별할 수 없다.[3]  \n[보강] 혈역학적 불안정, 복강내 출혈, 심한 통증이면 응급 수술이 우선이다. 안정적이어도 배아 심장활동, 큰 종괴, 높은 hCG 등은 메토트렉세이트보다 수술을 선호하게 하는 요인이다. 따라서 기존 해설의 “안정적이면 MTX”는 지나치게 단순하며, 무조건 난관절개술을 시행하는 것도 부적절하다.  \n[참고지침] ACR First Trimester Vaginal Bleeding Appropriateness Criteria 2025; SRU First-Trimester Ultrasound Consensus 2024/2025; ACEP Clinical Policy 2017.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -34,5 +34,14 @@
   "난소기형종"
  ],
  "rewrite": "raw",
- "answer_restored": "2"
+ "answer_restored": "2",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:00:12.836Z",
+   "chars": 504
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 3\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n고령환자의 수술이후 발생한 섬망에 관한 문제입니다.\n지남력저하나 과다행동 등을 겪을듯 합니다.\n약물치료는 비정형 항정신병제인 리스페리돈 입니다.\n\n4] 오답선지 해설 By KMC :\n1. diazepam : BDZ긴한데 알코올금단섬망에만쓰입니다.\n2. midazolam : BDZ,,,, 진정이나 마취에 쓰죠.\n3. risperidone : 고령환자에서 낮은용량으로 시작합니다\n4. rivastigmin : 파킨슨병치료제\n5. methylohenidate : 중추신경자극제, ADHD치료제\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n섬망-리스페리돈\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 3\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n고령환자의 수술이후 발생한 섬망에 관한 문제입니다.\n지남력저하나 과다행동 등을 겪을듯 합니다.\n약물치료는 비정형 항정신병제인 리스페리돈 입니다.\n\n4] 오답선지 해설 By KMC :\n1. diazepam : BDZ긴한데 알코올금단섬망에만쓰입니다.\n2. midazolam : BDZ,,,, 진정이나 마취에 쓰죠.\n3. risperidone : 고령환자에서 낮은용량으로 시작합니다\n4. rivastigmin : 파킨슨병치료제\n5. methylohenidate : 중추신경자극제, ADHD치료제\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n섬망-리스페리돈\n\n6] 참고개념 : -\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 3) risperidone(리스페리돈)은 약물 선택을 묻는 출제 의도상 가장 타당함. 다만 섬망 자체에 바로 투여하는 조치로는 틀림. 현 문항에서 임상적 1차 조치인 원인 교정과 비약물 중재는 보기에 없음.[7][8][9]\n\n[보강] 저산소증·감염·통증·요정체·약물 등 가역 원인을 찾아 교정하고, 재지남력 제공과 수면·감각 보조를 우선함. 이런 중재에도 심한 고통이나 자·타해 위험이 지속되면 저용량 항정신병제를 단기간 고려함. 유럽 지침은 저용량 할로페리돌을 약하게 권고하며, 리스페리돈은 보기 중 대안임. 디아제팜·미다졸람은 알코올·벤조디아제핀 금단 등 별도 적응증이 없으면 일상적으로 쓰지 않음.[8][9]\n\n[참고지침] 국내 「노인 고관절 골절 수술 후 재활 임상진료지침」(2021), 유럽마취중환자의학회(ESAIC) 성인 수술 후 섬망 지침(2024).[7][10]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -30,5 +30,14 @@
   "methylohenidate"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['methylohenidate', 'rivastigmin'] extra=['methylphenidate', 'rivastigmine']"
+ "rewrite_reject": "token_mismatch missing=['methylohenidate', 'rivastigmin'] extra=['methylphenidate', 'rivastigmine']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:01:59.556Z",
+   "chars": 446
+  }
+ ]
 }

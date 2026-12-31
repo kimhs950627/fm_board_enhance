@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "3] 해설 By KMC :\n내과전문의 시험문제 가져와서 수정을 좀 해보았습니다.\n진단명은 결핵늑막염 입니다\n흉수를 보면 림프구우세, LDH가 혈청대비 2배 (Light's criteria)\n그리고 ADA>40 입니다, 결핵성 흉수죠\nGram stain, AFB stain, TB-PCR 모두 음성입니다만 결핵성늑막염 초기에 가능한소견입니다\n\nCf. Light's Criteria\n흉수Protein/혈청Protein >0.5\n흉수LDH/혈청LDH >0.6\n흉수LDH>혈청LDH Normal x2/3\n\n3개중 1개이상 만족시 Exudate (= 감염이나 결핵 악성질환 가능성이 높음)\n\n4] 오답선지 해설 By KMC :\n2. 스테로이드 : 오히려 균 증식할수도있습니다 주면안됩니다.\n3. 항진균제 : 결핵이니까 아니죠\n4. Urokinase : Empyema에서 사용가능합니다만 여기선...\n5. 흉관삽입 : 흉수가 많을경우 고려하겠습니다만 문제의 요지는 TB치료인 항결핵제겠습니다.",
- "explanation_source": "KMC",
+ "explanation": "3] 해설 By KMC :\n내과전문의 시험문제 가져와서 수정을 좀 해보았습니다.\n진단명은 결핵늑막염 입니다\n흉수를 보면 림프구우세, LDH가 혈청대비 2배 (Light's criteria)\n그리고 ADA>40 입니다, 결핵성 흉수죠\nGram stain, AFB stain, TB-PCR 모두 음성입니다만 결핵성늑막염 초기에 가능한소견입니다\n\nCf. Light's Criteria\n흉수Protein/혈청Protein >0.5\n흉수LDH/혈청LDH >0.6\n흉수LDH>혈청LDH Normal x2/3\n\n3개중 1개이상 만족시 Exudate (= 감염이나 결핵 악성질환 가능성이 높음)\n\n4] 오답선지 해설 By KMC :\n2. 스테로이드 : 오히려 균 증식할수도있습니다 주면안됩니다.\n3. 항진균제 : 결핵이니까 아니죠\n4. Urokinase : Empyema에서 사용가능합니다만 여기선...\n5. 흉관삽입 : 흉수가 많을경우 고려하겠습니다만 문제의 요지는 TB치료인 항결핵제겠습니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답: 1) 항결핵제.\n[보강] 흉수/혈청 단백비 0.65(>0.5), LDH비 4.07(>0.6)로 Light 기준 삼출액이며 림프구 우세(78%)와 ADA 105 IU/L를 보임. 국내 지침상 림프구 우세 삼출성 흉수에서 ADA >40 IU/L이고 타 원인이 없으면 결핵성 흉막염 가능성이 크며(IIA), >70 IU/L은 이를 강력 시사함. 기존 해설은 AFB·TB-PCR 음성을 초기 소견이라 했으나, 시기보다 흉수 내 균량이 적어 검사 민감도 자체가 낮기 때문임. 치료는 폐결핵과 동일한 6개월 표준 항결핵요법(2HREZ/4HR)을 권고함(IIA). 스테로이드는 기존 해설의 균 증식 우려보다 흉막 비후·폐기능 저하 감소 이점이 입증되지 않아 권고하지 않음. pH 7.37, 포도당 64 mg/dL로 농흉 소견이 아니므로 흉관삽입·유로키나아제 적응증이 아님.[1][2][3]\n[참고지침] 질병관리청·대한결핵및호흡기학회 결핵 진료지침 (5판, 2024)[4][5]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -30,5 +30,14 @@
   "흉관삽입"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['105', '1324', '325', '48', '5'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['105', '1324', '325', '48', '5'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:04:56.057Z",
+   "chars": 507
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "본태성 떨림을 주고있습니다. 의도시 손떨림 + 알코올섭취시 증상호전, 소뇌기능검사 정상은 소뇌성이 아니란 소리입니다. 본태성 떨림 Essential tremor의 1차 치료제는 BB입니다. BB에 금기있을 때 Primidone을 사용합니다. 보기중에서는 BB가 없어서 Primidone이 맞겠습니다.",
- "explanation_source": "KMC",
+ "explanation": "본태성 떨림을 주고있습니다. 의도시 손떨림 + 알코올섭취시 증상호전, 소뇌기능검사 정상은 소뇌성이 아니란 소리입니다. 본태성 떨림 Essential tremor의 1차 치료제는 BB입니다. BB에 금기있을 때 Primidone을 사용합니다. 보기중에서는 BB가 없어서 Primidone이 맞겠습니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 정답은 3) 프리미돈.  \n[보강] 술잔을 들거나 목표를 향해 움직일 때 나타나는 손떨림과 동반된 머리떨림은 본태떨림을 시사함. 음주 후 호전은 보조 단서이지 진단 기준은 아님. 기존 해설과 달리 프리미돈은 베타차단제에 금기가 있을 때만 쓰는 대체제가 아니라, 프로프라놀롤과 함께 손떨림의 1차 치료제임. 이 환자는 천식으로 기관지수축 위험이 있는 프로프라놀롤을 피하고, 고령에서 졸림·어지럼을 줄이도록 프리미돈을 저용량부터 증량함. 머리떨림에 대한 효과 근거는 손떨림보다 제한적임.[6][7][8]\n[참고지침] 미국신경학회 본태떨림 치료 지침(2011), 국제파킨슨·이상운동질환학회 본태떨림 치료 근거평가(2019).[7][8]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "카르바마제핀"
  ],
  "rewrite": "raw",
- "answer_restored": "3"
+ "answer_restored": "3",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T15:56:16.918Z",
+   "chars": 373
+  }
+ ]
 }

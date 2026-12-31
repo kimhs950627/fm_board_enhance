@@ -10,8 +10,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "원본족보 : 심전도상 st elevation 아닌 스마일 모양으로 전형적인 pericarditis ekg 주어짐. 치료는?\n앞으로 숙이면 호전되는건 심막염의 전형적인 특징이죠 심비대없으니 심낭삼출이 없다보구요\nEKG pericarditis C (Concave ST Elevation)\n아마 Dresseler 증후군 아닌가 싶습니다 (MI후 Post심막염)\n1차치료는 NSAIDs+Colchicine 이며,\n스테로이드는 재발위험이 있어 사용하지 않습니다.",
- "explanation_source": "KMC",
+ "explanation": "원본족보 : 심전도상 st elevation 아닌 스마일 모양으로 전형적인 pericarditis ekg 주어짐. 치료는?\n앞으로 숙이면 호전되는건 심막염의 전형적인 특징이죠 심비대없으니 심낭삼출이 없다보구요\nEKG pericarditis C (Concave ST Elevation)\n아마 Dresseler 증후군 아닌가 싶습니다 (MI후 Post심막염)\n1차치료는 NSAIDs+Colchicine 이며,\n스테로이드는 재발위험이 있어 사용하지 않습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 1(cefuroxime)은 틀림. 새 정답은 2) NSAID임. 아스피린이나 고용량 NSAID를 콜히친과 함께 쓰는 것이 1차 치료임.\n[보강] 앞으로 숙이면 흉통이 호전되는 양상과 광범위한 오목한(concave) ST 상승이 있고 PR 하강이 동반될 수 있음. 이는 급성 심낭염에 전형적임. 심비대나 물병모양 심장이 없으니 큰 심낭삼출은 가능성이 낮음. MI 후라서 Dressler 증후군(심근손상 후 증후군)이 가장 의심됨. 세균성이 아니므로 항생제(cefuroxime)는 해당하지 않음. 바이러스성 심낭염이 아니므로 acyclovir도 맞지 않음. prednisolone은 2차 약제임. 1차 치료에 실패했거나 NSAID 금기, 자가면역 원인일 때만 저~중용량으로 쓰고 서서히 감량함. 1차 치료로 쓰면 재발 위험이 커짐. 기존 해설의 \"NSAID+콜히친, 스테로이드 비선호\"는 맞음. 다만 보기에 콜히친이 없어 NSAID를 고르면 됨. 허혈성 심질환이 동반되면 아스피린이 우선이고, 급성기 MI 직후에는 비아스피린 NSAID가 경색 치유를 방해할 수 있어 주의함. 이미지(심전도)에서는 여러 유도에 걸친 광범위한 ST 상승이 보여 심낭염에 합당하다고 판단함. 다만 해상도가 낮아 PR 하강은 확실치 않음. 콜히친은 급성기 3개월, 재발 시 6개월 쓰며 PPI를 병용함.[1][2][3][4]\n[참고지침] 2025 ACC Expert Consensus (Concise Clinical Guidance) on Pericarditis. 2015 ESC Pericardial Diseases Guideline. 2025 ESC Myocarditis and Pericarditis Guideline는 에서 간접 확인함.[1][2][5][6]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "심전도"
  ],
@@ -40,5 +40,14 @@
  "image_note": "원문 그림 메모: 심전도",
  "images": [
   "exam/images/2024-exam-2/p0055-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:57:47.366Z",
+   "chars": 875
+  }
  ]
 }

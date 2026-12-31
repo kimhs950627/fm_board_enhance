@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다. 박동성두통으로 Migraine을 생각해봐야겠습니다. 다들 아시다시피 Migraine의 급성기치료는 Triptan 계열 NSAIDs 입니다.. 허나 Triptan은 혈관수축작용이 있어 허혈성심질환에서 금기입니다. 이러한 경우 예방적제제(주기적으로 발생)로 Topiratmte를 사용해야겠습니다. 4] 오답선지 해설 By KMC: 1. Zolmitriptan : ~tan, 허혈성금기 2. Ergotavine : 혈관수축작용이있어 똑같이 금기 4. Naproxen : 급성기에 물론 답이 될 수 있겠으나 \"주기적\"발생이라는점에서 예방약제를 고르는 게 문제의 의도로 생각되어집니다. 5 Propanolol: 물론 편두통예방제제로 쓸 수 있습니다만. 심혈관질환에서 생각하고 써야할 것이고 우선은 Topiramate(허혈성심질환에서 써도 ok)를 고르는 것이 문제의 의도로 생각되어집니다.",
- "explanation_source": "KMC",
+ "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다. 박동성두통으로 Migraine을 생각해봐야겠습니다. 다들 아시다시피 Migraine의 급성기치료는 Triptan 계열 NSAIDs 입니다.. 허나 Triptan은 혈관수축작용이 있어 허혈성심질환에서 금기입니다. 이러한 경우 예방적제제(주기적으로 발생)로 Topiratmte를 사용해야겠습니다. 4] 오답선지 해설 By KMC: 1. Zolmitriptan : ~tan, 허혈성금기 2. Ergotavine : 혈관수축작용이있어 똑같이 금기 4. Naproxen : 급성기에 물론 답이 될 수 있겠으나 \"주기적\"발생이라는점에서 예방약제를 고르는 게 문제의 의도로 생각되어집니다. 5 Propanolol: 물론 편두통예방제제로 쓸 수 있습니다만. 심혈관질환에서 생각하고 써야할 것이고 우선은 Topiramate(허혈성심질환에서 써도 ok)를 고르는 것이 문제의 의도로 생각되어집니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 3(Topiramate)은 지침 기준으로 최선이 아님. 새 정답은 5) Propranolol로 판단함. 단, 출제 의도가 Topiramate일 가능성은 있음.\n[보강] 월 여러 회의 반복성 박동성 두통은 편두통 예방치료 대상임. Zolmitriptan과 ergot 제제는 허혈성 심질환에서 금기임[w​eb:10]. Naproxen은 급성기 약이며 심혈관 위험도 있음. Propranolol은 SIGN에서 에피소드성·만성 편두통 예방의 1차 약제로 권고됨. 일본 두통 진료지침도 고혈압, 관상동맥질환, 빈맥성 부정맥 동반 시 propranolol을 1차 예방약으로 권고함. Topiramate도 근거 수준이 높은 예방약으로 쓸 수 있으나, 55세 여성에서 CAD 치료까지 겸하는 장점은 β-차단제가 큼. 기존 해설의 \"β-차단제는 심혈관 질환에서 조심\" 논리는 CAD에서는 오히려 이점이므로 부적절함. 단, 서맥, 천식, 급성 심부전이 있으면 제외해야 함.[1][2]\n[참고지침] SIGN Pharmacological Management of Migraine(최신판). 일본 만성두통 진료지침 2013. 대한두통학회 편두통 진료지침도 함께 참고함.[1][2]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정",
@@ -40,5 +40,14 @@
   "Propanolol"
  ],
  "rewrite": "raw",
- "answer_restored": "3"
+ "answer_restored": "3",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:56:13.213Z",
+   "chars": 607
+  }
+ ]
 }

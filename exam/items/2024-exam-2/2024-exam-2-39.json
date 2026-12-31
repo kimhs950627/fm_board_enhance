@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 자료에는 문제와 보기가 모두 복원되지 않아 **정답의 일치 여부와 새 보기 번호를 판정할 수 없다**.  \n[보강] 원문 문제, 선택지, 기존 가답안 또는 최소한 핵심 단서가 없으므로 특정 질환이나 임상 상황을 추론해 답을 제시하면 근거 없는 판단이 된다. 현재 기록만으로는 진단·검사·치료 중 어느 영역의 문항인지도 확인할 수 없다. 문제 본문과 보기 전체가 복원되어야 최신 지침에 따라 독립적인 정답 검토가 가능하다.  \n[참고지침] 원문 및 보기가 없어 적용 가능한 한국 또는 국제 가이드라인을 특정할 수 없음.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [
   "피부 병변 사진 언급"
  ],
@@ -24,5 +24,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "image_note": "원문 그림 메모: 피부 병변 사진 언급"
+ "image_note": "원문 그림 메모: 피부 병변 사진 언급",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T15:56:45.930Z",
+   "chars": 299
+  }
+ ]
 }

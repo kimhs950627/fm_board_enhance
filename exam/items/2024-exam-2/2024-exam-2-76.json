@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "만성 전신통증+수면장애+ 염증수치전상+\"압통점\" 이 존재하므로 섬유근육통을 생각해봐야겠습니다. 섬유근육통의 치료는 TCA(Amitriptylin), SNRI (Duloxetine), Pregabalin 등이 가능합니다 답은 3번 4] 오답선지 해설 By KMC: 1. infliximab : bDMARDs, RA제제죠 2. propranolol: BB... 섬유근육통과 무관 4. MTX : RA치료제죠 5. glucocorticoid : 염증성질환에 효과있죠, 섬유근육통은 염증성질환이 아닙니다. 가답안 by KMC",
- "explanation_source": "KMC",
+ "explanation": "만성 전신통증+수면장애+ 염증수치전상+\"압통점\" 이 존재하므로 섬유근육통을 생각해봐야겠습니다. 섬유근육통의 치료는 TCA(Amitriptylin), SNRI (Duloxetine), Pregabalin 등이 가능합니다 답은 3번 4] 오답선지 해설 By KMC: 1. infliximab : bDMARDs, RA제제죠 2. propranolol: BB... 섬유근육통과 무관 4. MTX : RA치료제죠 5. glucocorticoid : 염증성질환에 효과있죠, 섬유근육통은 염증성질환이 아닙니다. 가답안 by KMC\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **1번은 틀렸고, 정답은 3번 amitriptyline(아미트립틸린)**이다. 기존 해설에서 3번을 답으로 제시한 내용은 맞다.\n\n[보강] 5개월간의 전신통증, 수면장애와 피로는 **섬유근육통**을 시사한다. 그림의 붉은 점은 대표적인 압통점 위치를 나타내며, 실제 환자의 양성 압통점 수를 확정할 수 없다. 그림의 ‘전면·후면’ 표기는 신체 그림과 반대로 보인다. 현재 진단에는 정해진 압통점 개수가 필수는 아니며, 통증 범위와 증상 정도를 평가하고 갑상선기능저하증 등 감별이 필요하다.[15] 치료는 교육과 유산소·근력운동을 우선하고, 수면장애가 동반되면 저용량 아미트립틸린을 고려할 수 있다. 인플릭시맙은 섬유근육통의 표준 치료가 아니다.[5]\n\n[참고지침] 검색된 자료에서 해당 국내 진료지침은 확인되지 않았다. 유럽류마티스학회(EULAR) 섬유근육통 관리 권고 2017년; 미국 질병통제예방센터(CDC) 통증 치료 지침 2022년.[5][3]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "후면/전면 사진, 압통점 표시"
  ],
@@ -43,5 +43,14 @@
  "image_note": "원문 그림 메모: 후면/전면 사진, 압통점 표시",
  "images": [
   "exam/images/2024-exam-2/p0077-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T15:59:27.935Z",
+   "chars": 491
+  }
  ]
 }

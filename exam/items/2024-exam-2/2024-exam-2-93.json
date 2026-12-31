@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "가임기여성에서 생리지연과 구토가 있다면 임신가능성을 배제해야합니다. 게다가 배가 점점 나오는 느낌이라고 힌트를 줬네요! 따라서 Urine HCG가 답이 되겠습니다.",
- "explanation_source": "KMC",
+ "explanation": "가임기여성에서 생리지연과 구토가 있다면 임신가능성을 배제해야합니다. 게다가 배가 점점 나오는 느낌이라고 힌트를 줬네요! 따라서 Urine HCG가 답이 되겠습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 정답은 **1) urine hCG**이다. 가임기 청소년에서 2개월 무월경과 아침 구역·구토가 동반되면 다른 위장관 검사보다 먼저 임신을 확인해야 한다. 무월경 평가의 첫 단계는 임신 배제이며, 소변 또는 혈청 β-hCG 검사가 권고된다.[35]  \n[보강] 복부 팽만감은 임신 자체뿐 아니라 다태임신, 포상기태 또는 난소 종괴에서도 나타날 수 있으므로 hCG 양성이면 골반 초음파로 임신 위치와 임신 주수를 확인한다. 심한 구토, 탈수, 체중감소, 전해질 이상이 있으면 임신오조를 평가하며, hCG가 매우 높거나 자궁 크기가 주수보다 크면 포상기태도 감별한다. AFP는 이 상황의 초기 검사가 아니다.  \n[참고지침] ASRM Current Evaluation of Amenorrhea 2024; Endocrine Society Functional Hypothalamic Amenorrhea Guideline 2017; SEOM Gestational Trophoblastic Disease Guideline 2017.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "alpha fetoprotein"
  ],
  "rewrite": "raw",
- "answer_restored": "1"
+ "answer_restored": "1",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:00:12.845Z",
+   "chars": 535
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "복기기반-KMC제작문제\n[ *제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n성인은 10년주기로 Td(or Tdap)를 접종해야합니다.\n다만 성인안이어서 Tdap를 최소 1회이상 맞는걸 권고합니다. 이후로는 Td를 맞추\nDTap 이후 맞은적이 없으므로 Tdap 접종 그리고 10년마다 Td맞으면 되겠습니다\nClean wound라도 세척만으로는 불충분합니다.\n\n4] 오답선지 해설 By KMC :\n2. Td : 보다는 Tdap가 더 낫습니다.\n3. 상처부위 세척 : 세척만으로는 부족합니다.\n4. DTP : 이제는 DTaP 맞죠. 소아용\n5. DTaP : 소아용\n5] 체팅방 복기내용\n소아 때 이후로 파상풍 백신 안맞은 25세 남자, 깨끗하고 작은 상처.\n한번은 Tdap 해야함\n\n6] 참고게념 : -",
- "explanation_source": "KMC",
+ "explanation": "복기기반-KMC제작문제\n[ *제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n성인은 10년주기로 Td(or Tdap)를 접종해야합니다.\n다만 성인안이어서 Tdap를 최소 1회이상 맞는걸 권고합니다. 이후로는 Td를 맞추\nDTap 이후 맞은적이 없으므로 Tdap 접종 그리고 10년마다 Td맞으면 되겠습니다\nClean wound라도 세척만으로는 불충분합니다.\n\n4] 오답선지 해설 By KMC :\n2. Td : 보다는 Tdap가 더 낫습니다.\n3. 상처부위 세척 : 세척만으로는 부족합니다.\n4. DTP : 이제는 DTaP 맞죠. 소아용\n5. DTaP : 소아용\n5] 체팅방 복기내용\n소아 때 이후로 파상풍 백신 안맞은 25세 남자, 깨끗하고 작은 상처.\n한번은 Tdap 해야함\n\n6] 참고게념 : -\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 정답은 1) Tdap임. 소아기 DTaP가 마지막 접종이라면 25세에는 10년 이상 경과했고, Tdap 미접종자라면 이번에 Tdap을 우선함.[4][5]\n[보강] 기초접종 3회 이상을 완료했다면 깨끗하고 작은 상처는 마지막 접종 후 10년 이상일 때 추가 접종함. 3회 미만이거나 접종력이 불명이면 지금 접종하고 누락된 기초접종을 완료함. 두 경우 모두 상처 세척은 병행하되, 이 상처에는 파상풍 면역글로불린(TIG)이 필요하지 않음. 기존 해설과 달리 이후 10년마다 Td뿐 아니라 Tdap도 사용 가능함.[4][5][6]\n[참고지침] 질병관리청 예방접종도우미 「파상풍 예방접종 실시 기준 및 방법」(2025), 미국 CDC 「파상풍 예방을 위한 상처 관리 지침」(2026).\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "DTP",
   "DTaP"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:01:00.942Z",
+   "chars": 400
+  }
+ ]
 }

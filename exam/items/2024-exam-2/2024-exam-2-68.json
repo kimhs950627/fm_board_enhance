@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "소아에게서 팔을 잡아당길때 팔이 빠지는 Pulled Elbow입니다 팔이빠지면 소아는 팔을 사용하지 않고, 만지면 통증을 호소하며 fx가 없는게 특징입니다 정복은 Supination-Flexion 빠진팔을 외회전 하면서 굴곡시키면서 \"딸깍\" 정복시키면 성공",
- "explanation_source": "KMC",
+ "explanation": "소아에게서 팔을 잡아당길때 팔이 빠지는 Pulled Elbow입니다 팔이빠지면 소아는 팔을 사용하지 않고, 만지면 통증을 호소하며 fx가 없는게 특징입니다 정복은 Supination-Flexion 빠진팔을 외회전 하면서 굴곡시키면서 \"딸깍\" 정복시키면 성공\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **틀리다. 새 정답은 4번 아래팔 회내전 후 굴곡하여 팔걸이**이다. 이 상황은 골절이 없는 전형적인 소아 요골두 아탈구(pulled elbow)이며, 현재는 회외-굴곡법보다 회내법(hyperpronation)이 첫 정복술로 더 선호된다.\n\n[보강] 기존 해설의 회외-굴곡법도 사용 가능한 정복법이지만, 회내법보다 성공률이 낮거나 통증이 더 많을 수 있어 이를 일률적인 정답으로 보는 것은 최신 관점과 맞지 않는다. 정복 후 즉시 팔을 사용하면 추가 고정은 대개 필요하지 않다. 정복 실패, 국소 압통·부종, 변형, 비전형적 손상기전 또는 반복 재발이 있으면 occult fracture와 다른 손상을 재평가한다. 제시된 4번의 “팔걸이”는 정복 후 관찰 또는 통증 완화 조치로 이해한다.\n\n[참고지침] 한국 공식 지침은 확인되지 않음; 국제 소아응급의학의 요골두 아탈구(nursemaid’s elbow) 정복 표준 및 최신 소아응급 진료 권고.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "아래팔 회외전 굴곡 후 팔걸이"
  ],
  "rewrite": "raw",
- "answer_restored": "5"
+ "answer_restored": "5",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T15:59:03.632Z",
+   "chars": 489
+  }
+ ]
 }

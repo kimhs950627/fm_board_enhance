@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "상승, 및 용혈소견 (LDH상승 Reti 15%) 를 보이며\n황달, palpitation HB, 간수치 WBC소폭 감소\n이는 결국 적혈구가 파괴되는 용혈성 빈혈을 생각해봐야겠습니다.\n답이 PBS와 Coombs test중에 무엇이 되어야하는지는 항상 논란입니다.\nPBS를 시행하면 RBC형태는 알 수 있으나 그 요인을 알 수 없지요.\n따라서 coombs test를 통하여 자가면역성용혈성빈혈을 배제하기 위한 3번이 답이겠습니다.\n오답선지 해설 By KMC:\n1. Iron 철결핍 등에서 고려\n2. PBS : 물론 유용합니다만 용혈성빈혈 중 면역학적 요인에 의한지 판별이 불가합니다.\n3. coombs : 따라서 면역학적 요인을 배제하기 위한 coombs를 먼저 해야 한다고 생각합니다.\n4. ham's test : PNH 감별용인데...... 이거보다는 용혈성에서 흔한 자가면역성 rule out 하는 게 낫겠네요\n5. bone marrow: 이미 망상적혈구 15%로 골수기능저하 가능성은 낮습니다.",
- "explanation_source": "KMC",
+ "explanation": "상승, 및 용혈소견 (LDH상승 Reti 15%) 를 보이며\n황달, palpitation HB, 간수치 WBC소폭 감소\n이는 결국 적혈구가 파괴되는 용혈성 빈혈을 생각해봐야겠습니다.\n답이 PBS와 Coombs test중에 무엇이 되어야하는지는 항상 논란입니다.\nPBS를 시행하면 RBC형태는 알 수 있으나 그 요인을 알 수 없지요.\n따라서 coombs test를 통하여 자가면역성용혈성빈혈을 배제하기 위한 3번이 답이겠습니다.\n오답선지 해설 By KMC:\n1. Iron 철결핍 등에서 고려\n2. PBS : 물론 유용합니다만 용혈성빈혈 중 면역학적 요인에 의한지 판별이 불가합니다.\n3. coombs : 따라서 면역학적 요인을 배제하기 위한 coombs를 먼저 해야 한다고 생각합니다.\n4. ham's test : PNH 감별용인데...... 이거보다는 용혈성에서 흔한 자가면역성 rule out 하는 게 낫겠네요\n5. bone marrow: 이미 망상적혈구 15%로 골수기능저하 가능성은 낮습니다.\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 가답안 3번 Coombs test 맞음. Hb 6.2, 망상적혈구 15%, 총빌리루빈 4.5, LDH 488 상승 → 용혈은 이미 입증되었으므로, 다음 단계는 면역성 여부를 가르는 직접 항글로불린검사(DAT, direct Coombs)임.\n[보강] 기존 해설의 방향은 맞으나 근거를 보강함. 국제 컨센서스와 BSH 지침은 \"용혈 존재 → 자가면역성인가 → subtype은?\"이라는 3단계 접근을 명시하고, 단특이(anti-IgG, anti-C3d 등) DAT를 진단의 필수(mandatory) 검사로 규정함. PBS는 bite cell, spherocyte 등 형태 정보로 원인 감별에 유용하나 \"면역성 vs 비면역성\"이라는 분기 결정 자체는 못 하므로 시험 논리상 DAT가 우선임. 참고로 DAT 음성이라도 AIHA의 약 10%는 DAT(-)일 수 있고, haptoglobin 감소가 용혈의 추가 근거로 쓰임. Ham test는 구식이며 PNH는 현재 flow cytometry로 진단함(문항 4 참조).[2][3][4][5][6]\n[참고지침] Blood Reviews AIHA 국제 컨센서스(2019/2020), BSH Primary AIHA 지침(2017)\n\n\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "제작문제"
@@ -39,5 +39,14 @@
   "bone marrow"
  ],
  "rewrite": "raw",
- "answer_restored": "3"
+ "answer_restored": "3",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "label": "Perplexity kimik3thinking",
+   "at": "2026-12-31T15:56:39.403Z",
+   "chars": 606
+  }
+ ]
 }

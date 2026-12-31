@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "Hypersegmented neutrophil입니다. Megaloblastic anemia를 먼저 생각해봐야겠습니다. 따라서 이를 유발할 수 있는 B12 결핍, 5번 검사를 해봐야겠습니다. 오답선지 해설: 1) Iron deficiency anemia: IDA는 microcytic이죠. 2) Sickle cell anemia: Sickled, 낫형, 겸상 적혈구가 보여야 합니다. 3) Aplastic anemia: 범혈구감소증이면 Aplastic marrow 소견이겠지요. 4) Anemia of chronic disease: PBS는 정상입니다.",
- "explanation_source": "KMC",
+ "explanation": "Hypersegmented neutrophil입니다. Megaloblastic anemia를 먼저 생각해봐야겠습니다. 따라서 이를 유발할 수 있는 B12 결핍, 5번 검사를 해봐야겠습니다. 오답선지 해설: 1) Iron deficiency anemia: IDA는 microcytic이죠. 2) Sickle cell anemia: Sickled, 낫형, 겸상 적혈구가 보여야 합니다. 3) Aplastic anemia: 범혈구감소증이면 Aplastic marrow 소견이겠지요. 4) Anemia of chronic disease: PBS는 정상입니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **5번은 선택지 중에서는 맞다.** 사진에서는 적혈구의 대적혈구·난형대적혈구와 함께 **호중구 핵의 과분엽(hypersegmentation)**이 관찰되어 거대적아구성 빈혈이 가장 의심된다. 다만 이 소견만으로 비타민 B12 결핍과 엽산 결핍을 구분할 수 없으므로, 엄밀한 진단은 **거대적아구성 빈혈**이며 보기 중 최선의 답은 **5) Vitamin B12 deficiency**이다.[9][14]\n\n[보강] 기존 해설의 “hypersegmented neutrophil” 판단은 타당하지만, 제시된 임상정보만으로 B12 결핍을 확정한 것은 부정확하다. B12와 엽산 결핍 모두 DNA 합성 장애로 거대적아구성 빈혈과 과분엽 호중구를 일으킨다. 우선 전혈구검사, 평균적혈구용적(MCV), 혈청 B12와 엽산을 확인하고, B12가 경계치이면 methylmalonic acid와 homocysteine을 추가한다. 철결핍은 대개 소구성이나 혼합 결핍에서는 MCV가 정상화될 수 있다. 재생불량빈혈은 범혈구감소와 저세포성 골수, 만성질환빈혈은 대개 정상 또는 소구성 빈혈이 핵심이다.[12][20][23]\n\n[참고지침] NICE 「Vitamin B12 deficiency」 guideline summary, 2024; ESPEN practical short micronutrient guideline, 2024; British Society for Haematology 성인 골수이형성증 진단 가이드라인, 2021.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "혈액도말검사 결과 사진: Hypersegmented neutrophil"
  ],
@@ -43,5 +43,14 @@
  "image_note": "원문 그림 메모: 혈액도말검사 결과 사진: Hypersegmented neutrophil",
  "images": [
   "exam/images/2024-exam-2/p0018-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T15:55:55.639Z",
+   "chars": 749
+  }
  ]
 }

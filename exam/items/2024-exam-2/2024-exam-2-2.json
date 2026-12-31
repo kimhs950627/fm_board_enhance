@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "가을철 열성질환은 렙토스피라증, 쯔쯔가무시병, 신증후군 출혈열 등을 포함한다. 렙토스피라증은 Leptospira spp.에 의해 발생하며 잠복기는 1~2주이고 농부가 위험인자이다. 발열, 근육통, 두통과 결막출혈, 객혈, 황달, 신부전이 나타날 수 있으며 Doxycycline을 기본으로 치료한다. 쯔쯔가무시병은 Orientia tsutsugamushi에 의한 질환으로 발열, 피부발진, 가피, 림프절 종대를 보이고 Doxycycline 등으로 치료한다. 신증후군 출혈열은 한탄바이러스나 Seoul virus에 의해 발생하며 잠복기는 2~4주이고 대증치료와 필요 시 신대체요법을 시행한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "가을철 열성질환은 렙토스피라증, 쯔쯔가무시병, 신증후군 출혈열 등을 포함한다. 렙토스피라증은 Leptospira spp.에 의해 발생하며 잠복기는 1~2주이고 농부가 위험인자이다. 발열, 근육통, 두통과 결막출혈, 객혈, 황달, 신부전이 나타날 수 있으며 Doxycycline을 기본으로 치료한다. 쯔쯔가무시병은 Orientia tsutsugamushi에 의한 질환으로 발열, 피부발진, 가피, 림프절 종대를 보이고 Doxycycline 등으로 치료한다. 신증후군 출혈열은 한탄바이러스나 Seoul virus에 의해 발생하며 잠복기는 2~4주이고 대증치료와 필요 시 신대체요법을 시행한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 원문 미복원으로 정답 확정 불가함. 기존 해설에 가답안 기록이 없고 보기도 없으므로 채점 대상이 아님(0점 처리). 개념 수준에서는 기존 해설의 정리(렙토스피라증·쯔쯔가무시병·신증후군출혈열 비교)가 대체로 정확함.\n[보강] 기존 해설은 바람직한 요약이나, 실제 시험 대비 시 보완할 포인트를 적음. 3질환 모두 doxycycline이 아니라 — 신증후군출혈열은 항바이러스제가 없어 대증치료·필요시 투석이 원칙이고 ribavirin은 초기 제한적 사용임. 쯔쯔가무시병은 가피(eschar)가 진단적 소견이며 치료는 doxycycline 또는 azithromycin임. 렙토스피라증은 결막충혈·종아리 근육통·Weil병(황달+신부전)이 특징임. 가을철 벌초·야외활동력 + 발열 + eschar/점상출혈 유무, 혈소판 감소, 단백뇨가 출제 감별축임. 문항 원문 복원 시 정답 재검토 권함.\n[참고지침] 질병관리청 진드기·설치류 매개 감염병 관리지침, 대한감염학회 발열성 질환 진료지침\n\n\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -21,5 +21,14 @@
  "stem_clean": "미복원 [0점] 미복원으로 점수없음, 열성질환 추정",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "label": "Perplexity kimik3thinking",
+   "at": "2026-12-31T15:56:39.419Z",
+   "chars": 499
+  }
+ ]
 }

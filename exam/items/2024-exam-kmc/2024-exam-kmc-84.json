@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "1] 가답안 By KMC : 5\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/inboardman/13268\n3] 해설 By KMC :\nOral Candidiasis입니다, 사진은 PseudoMembrane (거짓막) 소견 입니다.\n삼키기 힘들다 = 식도칸디다가능성 (or 진행형적 식도칸디다사진을 줬으면) 니스타틴은 경증에서 현\n탁액으로 주로 쓰기에 전신항진균제인 플루코나졸을 쓰는게 조금더 합당하겠습니다.\n\n4] 오답선지 해설 By KMC :\n1 .Nystatin : 구강내국한된 국소칸디다에서 1차치료, 식도침범은 플루코나졸입니다.\n2. Acyclovir : HSV..\n3. Amoxicillin : 항생제,,진균은 항진균제써야죠.\n4. Minocycline : 항생제,,진균은 항진균제써야죠.",
- "explanation_source": "KMC",
+ "explanation": "1] 가답안 By KMC : 5\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/inboardman/13268\n3] 해설 By KMC :\nOral Candidiasis입니다, 사진은 PseudoMembrane (거짓막) 소견 입니다.\n삼키기 힘들다 = 식도칸디다가능성 (or 진행형적 식도칸디다사진을 줬으면) 니스타틴은 경증에서 현\n탁액으로 주로 쓰기에 전신항진균제인 플루코나졸을 쓰는게 조금더 합당하겠습니다.\n\n4] 오답선지 해설 By KMC :\n1 .Nystatin : 구강내국한된 국소칸디다에서 1차치료, 식도침범은 플루코나졸입니다.\n2. Acyclovir : HSV..\n3. Amoxicillin : 항생제,,진균은 항진균제써야죠.\n4. Minocycline : 항생제,,진균은 항진균제써야죠.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 5번 Chlorhexidin은 틀림. 보기 중 정답은 1번 Nystatin임. 다만 경증 구강인두 칸디다증에 해당할 때의 답이며, 식도 침범이 의심되면 보기 중 적절한 약제가 없음.[1]\n\n[보강] 사진에서 혀 등쪽에 융합된 흰색 반점과 사이사이 붉은 점막이 보여 위막성 구강 칸디다증이 의심됨. 닦아낼 때 홍반성 바닥이 드러나는지 확인하면 단순 설태와 감별에 도움 됨. 기존 해설에서 식도 침범을 고려한 점은 타당하나, 클로르헥시딘은 표준 치료제가 아님. 경증 구강인두 감염에는 니스타틴 현탁액을 7–14일 사용 가능함. 연하곤란만으로 식도 침범을 확진할 수는 없으나, 식도 칸디다증이 의심되면 니스타틴 단독이 아닌 전신 플루코나졸(경구 200–400 mg/일, 14–21일)이 권고됨.[1][2]\n\n[참고지침] 대한감염학회가 안내하는 미국감염학회(IDSA) 칸디다증 관리 임상진료지침(2016).[1][3]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "입을 벌린 혀 사진. 혀에 흰색 막이 두껍게 끼어 있음"
  ],
@@ -35,5 +35,14 @@
   "Chlorhexidin"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['chlorhexidin'] extra=['chlorhexidine']"
+ "rewrite_reject": "token_mismatch missing=['chlorhexidin'] extra=['chlorhexidine']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:04:13.078Z",
+   "chars": 467
+  }
+ ]
 }

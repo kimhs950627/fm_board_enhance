@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다. 1번하고 5번선지는 만든 선지입니다. 이게 저는 비강진으로 보였거든요 족보사진이랑 다른사진이였고 크리스마스트리모양이었습니다. 전구병변(목)을 시작으로 1-2주내로 유사한 작은병변들이 몸통전면을 따라 확산되는 장미색비강진 Pityriasis rosea (Acne rosea) 로 생각되어집니다.",
- "explanation_source": "KMC",
+ "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다. 1번하고 5번선지는 만든 선지입니다. 이게 저는 비강진으로 보였거든요 족보사진이랑 다른사진이였고 크리스마스트리모양이었습니다. 전구병변(목)을 시작으로 1-2주내로 유사한 작은병변들이 몸통전면을 따라 확산되는 장미색비강진 Pityriasis rosea (Acne rosea) 로 생각되어집니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 3은 내용상 맞음. 다만 보기 표기가 \"Acne rosea\"로 오타임. 새 정답은 3) 장미색비강진(Pityriasis rosea)임. 보기 2 \"Vallicella\"는 Varicella(수두)를 뜻하는 오타로 보임.\n\n[보강] 사진은 등에 타원형 홍반성 인설 반점이 다발성으로 퍼져 있음. 병변 장축이 늑골(피부 할선, Langer line)을 따라 배열되어 \"크리스마스트리(역전나무)\" 모양임. 이 소견이 진단의 핵심임. 병력도 일치함. 큰 전구병변(herald patch)이 먼저 생기고, 이후 작은 이차 병변이 몸통에 퍼짐. 미열·두통 같은 전구증상과 약한 소양감도 흔함. 호발 연령도 10~35세임. 전구병변은 약 2주 뒤 전신 발진으로 이어지며, 전구증상은 약 69%에서 나타남. 감별 진단은 다음과 같음.[1][2]\n- 홍역: 고열, 기침, 결막염, Koplik 반점이 있고 발진이 얼굴에서 아래로 퍼짐.\n- 수두: 수포 병변이 여러 단계로 섞여 나타남.\n- 심상성 여드름: 면포가 있고 얼굴·몸통의 모낭 병변임.\n- 백선: 중심 치유를 보이는 환상 병변이며 KOH 검사 양성임. 전구병변과 시차를 두고 다발성 병변이 퍼지는 양상은 아님.\n- 이차 매독, 물방울(guttate) 건선, 약물 유발 비강진양 발진: 위험 요인이 있으면 RPR/VDRL을 검사함. 의심되면 KOH 검사나 조직검사를 고려함.[3]\n\n진단은 임상 소견으로 하며 자연 치유됨(대개 6~8주). 소양감이 있으면 보습제, 항히스타민제, 국소 스테로이드를 쓰고, 중증이면 acyclovir나 NB-UVB를 고려할 수 있음. Macrolide는 효과가 없음. 기존 해설은 큰 틀에서 맞음. 다만 \"몸통 전면을 따라 확산\"은 부정확함. 등의 피부 할선을 따라 퍼지는 것이 특징임.[2][4]\n\n[참고지침] 한국 전문 지침은 확인되지 않아 국제 자료를 참고함. 근거는 AAFP Pityriasis Rosea: Diagnosis and Treatment(2018), BMJ Best Practice Pityriasis rosea(2026 개정), DermNet Pityriasis rosea(2021), Cochrane Interventions for pityriasis rosea(2019), Chuh 진단기준임.\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "피부 병변 사진 3장"
  ],
@@ -45,5 +45,14 @@
  "image_note": "원문 그림 메모: 피부 병변 사진 3장",
  "images": [
   "exam/images/2024-exam-2/p0009-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:59:32.971Z",
+   "chars": 1127
+  }
  ]
 }

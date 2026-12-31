@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "이거 Duloxetine입니다. 보기 복원이 안됐네요\n문제의 49세 여자가 호소하는 증상은 항암치료후 말초신경병증 Chemotherapy-induced peripheral neuropathy, CIPN 이며 치료원칙은 항암제 중단/용량 조절 및 신경병증성 통증치료제 Duloxetine, GBP 입니다.\n살리신분이 SSRI 해놓으셨는데 SNRI인 Duloxetine이 답입니다.",
- "explanation_source": "KMC",
+ "explanation": "이거 Duloxetine입니다. 보기 복원이 안됐네요\n문제의 49세 여자가 호소하는 증상은 항암치료후 말초신경병증 Chemotherapy-induced peripheral neuropathy, CIPN 이며 치료원칙은 항암제 중단/용량 조절 및 신경병증성 통증치료제 Duloxetine, GBP 입니다.\n살리신분이 SSRI 해놓으셨는데 SNRI인 Duloxetine이 답입니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안(4번 Duloxetine)이 맞음.\n[보강] 항암 후 지속되는 통증성 CIPN에서 근거가 있는 약제는 duloxetine뿐임. ASCO 권고는 \"may offer\", 중등도 권고, 근거 수준 intermediate임. 효과 크기는 제한적임. 3번 fluoxetine은 SSRI라 근거가 없음. Duloxetine은 SNRI임. 1·2번 NSAID는 신경병증성 통증에 효과가 없음. Tramadol은 근거가 제한적이라 duloxetine 이후에 고려함. 통증이 참을 수 없거나 기능 장애가 있으면 항암제의 용량 조절·중단·대체를 논의해야 함. 이 환자는 항암치료가 이미 실패해 끝난 상태라 약물치료만 남음. Gabapentinoid는 CIPN 치료 권고가 없음.[3]\n[참고지침]\n- ASCO CIPN 지침 2020 (Loprinzi 등)\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정"
@@ -39,5 +39,14 @@
   "Tramadol"
  ],
  "rewrite": "raw",
- "answer_restored": "4"
+ "answer_restored": "4",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:56:58.392Z",
+   "chars": 428
+  }
+ ]
 }

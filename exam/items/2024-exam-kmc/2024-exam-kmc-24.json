@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC :\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC : 2\n비슷한 족보문제가져옵니다\n갑상선 결절 -> TSH검사, TSH가 정상보다 낮으면 열결절,냉결절인지를 알아보기위한 갑상선 스캔을 시행합니다.\n\n4] 오답선지 해설 By KMC :\n\n5] 참고할만한 카페 / 채팅방 논의 내용 :-\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC :\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC : 2\n비슷한 족보문제가져옵니다\n갑상선 결절 -> TSH검사, TSH가 정상보다 낮으면 열결절,냉결절인지를 알아보기위한 갑상선 스캔을 시행합니다.\n\n4] 오답선지 해설 By KMC :\n\n5] 참고할만한 카페 / 채팅방 논의 내용 :-\n\n6] 참고개념 : -\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 2) 갑상선스캔검사. 결절이 있고 TSH가 0.05로 낮으므로, 주어진 보기 중 다음 검사는 세침흡인보다 갑상선스캔임.[11]\n\n[보강] 스캔의 목적은 해당 결절이 자율적으로 호르몬을 만드는 과기능 결절(열결절)인지 확인하는 것임. 초음파 결절과 스캔의 열결절이 일치하면 악성 의심 소견이 뚜렷하지 않은 한 통상 세침흡인을 하지 않음. 반대로 냉결절이라고 모두 생검하는 것은 아니며, 초음파의 K-TIRADS 위험도와 크기에 따라 결정함. 유리 T4를 함께 측정하고 정상이면 T3도 확인해 잠재성 항진과 T3 단독 상승을 구분함.[11][12]\n\n[참고지침] 대한갑상선학회 갑상선결절 진료 권고안(2023), 유럽갑상선학회 갑상선결절 관리 진료지침(2023).[12][13]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "similar_question_included"
@@ -32,5 +32,14 @@
   "갑상선 전 절제술"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.05', '0.8', '1.5', '2021', '40'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.05', '0.8', '1.5', '2021', '40'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:01:32.059Z",
+   "chars": 396
+  }
+ ]
 }

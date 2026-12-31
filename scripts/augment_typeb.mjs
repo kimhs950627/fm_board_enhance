@@ -110,8 +110,9 @@ function optionsOf(data) {
 
 /* ---------- 엔진 자산 ---------- */
 
+const VERA_WORKERS = Math.max(1, Number(flag("vera-workers", "3")) || 3);
 const ASSETS = [
-  { provider: "vera", model: "vera", label: "Vera Health" },
+  ...Array.from({ length: VERA_WORKERS }, () => ({ provider: "vera", model: "vera", label: "Vera Health" })),
   { provider: "pplx", model: "gpt6_2_sol_thinking", label: "Perplexity gpt6_2_sol_thinking" },
   { provider: "pplx", model: "geminineonthinking", label: "Perplexity geminineonthinking" },
   { provider: "pplx", model: "grok47thinking", label: "Perplexity grok47thinking" },
@@ -119,6 +120,11 @@ const ASSETS = [
   { provider: "pplx", model: "kimik3thinking", label: "Perplexity kimik3thinking" },
 ];
 if (WITH_OE) ASSETS.push({ provider: "oe", model: "openevidence", label: "OpenEvidence" });
+
+const PPLX_IMAGES = has("pplx-images"); // Perplexity 첨부 업로드 한도가 차면 Vera 로만 사진을 보낸다
+function canAttach(asset) {
+  return asset.provider === "vera" || asset.provider === "oe" || PPLX_IMAGES;
+}
 
 const onlyAsset = String(flag("asset", "")).trim();
 const ACTIVE_ASSETS = onlyAsset
@@ -271,6 +277,13 @@ function parseBlocks(text, items) {
     if (!ok) continue;
     out.set(id, body); // 같은 id가 두 번 나오면 나중(전체) 것을 쓴다
   }
+  if (!out.size) {
+    // 형식 표지가 없어도 정답확인·보강이 있으면 단일 문항은 그 본문을 쓴다.
+    const whole = cleanBlock(text);
+    if (whole.length >= 60 && /(정답\s*확인|정답확인)/.test(whole) && /(보강)/.test(whole)) {
+      out.set(String(items[0].data.id), whole);
+    }
+  }
   return out;
 }
 
@@ -352,6 +365,13 @@ async function main() {
   let calls = 0;
   let inflight = 0;
 
+  function pickTask(asset) {
+    if (canAttach(asset)) return queue.shift();
+    const idx = queue.findIndex((task) => !task.items.some((it) => it.images.length));
+    if (idx === -1) return null;
+    return queue.splice(idx, 1)[0];
+  }
+
   async function worker(asset, workerIdx) {
     while (true) {
       if (!queue.length) {
@@ -359,7 +379,12 @@ async function main() {
         await new Promise((r) => setTimeout(r, 500));
         continue;
       }
-      const task = queue.shift();
+      const task = pickTask(asset);
+      if (!task) {
+        if (inflight === 0) break; // 첨부 가능한 작업자가 처리 중이거나 남은 작업이 없음
+        await new Promise((r) => setTimeout(r, 500));
+        continue;
+      }
       const pending = task.items.filter((it) => !doneIds.has(it.data.id) && !isAugmented(it.data));
       if (!pending.length) continue;
       inflight += 1;

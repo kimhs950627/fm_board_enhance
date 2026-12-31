@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 2\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n3] 해설 By KMC :\nTSH가 낮고 fT4는 정상입니다 fT4는 성한에 가깝긴합니다만\n역시나 T3 Toxicosis 감별해야죠 바로 freeT3 검사해야합니다.\n작년족보의 목 중대는 그레이브스병때문이겠습니다.\n4] 오답선지 해설 By KMC :\n1. ESR : 목때문에 아급성 갑상선염 감별하려는건가? 이경우 ESR체크하긴하는데 T3 Toxicosis 의심될땐 T3부터입니다\n2. Free T3 : TSH억제 fT4 정상시 가감만져해야죠\n3. 갑상선 스캔 : 이또한 초기검사는 아님\n4. 갑상선 초음파 : 초기검사가아님\n5. 갑상선 자가항체 : 실제족보에서는 목종대를 찾는데 그레이브스니까 자가항체? 뭐 틀린건 아닌데 T3 기능항진부터 보는게 먼저입니다\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n목 종대로 왔음. fT4 정상, TSH 0.01 둘다 정상 범위 주어짐. 다음 검사는?\n보기는 T3, 갑상선 스캔, ...\n-TSH 저하, fT4 정상 환자T3 그트는 족보문제\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 2\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n3] 해설 By KMC :\nTSH가 낮고 fT4는 정상입니다 fT4는 성한에 가깝긴합니다만\n역시나 T3 Toxicosis 감별해야죠 바로 freeT3 검사해야합니다.\n작년족보의 목 중대는 그레이브스병때문이겠습니다.\n4] 오답선지 해설 By KMC :\n1. ESR : 목때문에 아급성 갑상선염 감별하려는건가? 이경우 ESR체크하긴하는데 T3 Toxicosis 의심될땐 T3부터입니다\n2. Free T3 : TSH억제 fT4 정상시 가감만져해야죠\n3. 갑상선 스캔 : 이또한 초기검사는 아님\n4. 갑상선 초음파 : 초기검사가아님\n5. 갑상선 자가항체 : 실제족보에서는 목종대를 찾는데 그레이브스니까 자가항체? 뭐 틀린건 아닌데 T3 기능항진부터 보는게 먼저입니다\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n목 종대로 왔음. fT4 정상, TSH 0.01 둘다 정상 범위 주어짐. 다음 검사는?\n보기는 T3, 갑상선 스캔, ...\n-TSH 저하, fT4 정상 환자T3 그트는 족보문제\n6] 참고개념 : -\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 2번(free T3)은 맞음. 새 정답도 2) free T3임.\n[보강] TSH 0.01로 억제되고 fT4가 정상이면 T3 toxicosis와 subclinical hyperthyroidism을 먼저 구분해야 함. 이때 T3만 상승하는 경우가 있고, Graves병이나 자율기능 결절의 초기 단계일 수 있음. ATA 지침은 T3 측정에 total T3를 선호하는 편이나, 보기에는 total T3가 없으므로 free T3가 가장 적절함. 확진 후에는 초음파, 스캔, 자가항체로 원인을 감별함. 해설의 \"초음파는 초기검사 아님\"은 타당하나, 스캔과 자가항체도 호르몬 상태를 확인한 뒤에 시행하는 2차 검사임. ESR은 아급성 갑상선염 감별용이며 통증과 fT4 상승이 있을 때 고려함.[1]\n[참고지침] 2016 ATA Hyperthyroidism 지침, Approach to the Suppressed TSH (JCEM 2022)[1][2]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "갑상선 초음파",
   "갑상선 자가항체"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:01:23.386Z",
+   "chars": 484
+  }
+ ]
 }

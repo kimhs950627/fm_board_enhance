@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n최근 체중감소 그리고 복부CT에서 관찰되는 동맥기 조영증강+ 문맥기 Washed out 소견은 전형적인 HCC 소견입니다. 2번을 고르시면 되겠습니다. (사진은 내과전문의족보사진입니다)\n\n4] 오답선지 해설 By KMC :\n1. CholangioCarcinoma : Washout이 없죠 배제합니다.\n3. Liver Cirrhosis : 간기능수치 (Albumin, INR)비교적 양호합니다. 또한 비장비대를 즐듭합니다.\n4. Hepatic Hemangioma : 말초부터 조영증강이 퍼지겠습니다 Washout도 보통 없습니다 HCC배제하고 고를이유는 없어보입니다.\n5. Focal Nodular Hyperplasia : 균일한 조영증강을 보여주겠습니다.\n\n5] 채팅방 복기내용\n체중감소 있는 환자였고 LFT AFP 상승있었던 것 같습니다. Liver CT Phase 2개주고 liver mass 감별하는 문제였습니다. 보기는 HCC Hemangioma등이 있었습니다.\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n최근 체중감소 그리고 복부CT에서 관찰되는 동맥기 조영증강+ 문맥기 Washed out 소견은 전형적인 HCC 소견입니다. 2번을 고르시면 되겠습니다. (사진은 내과전문의족보사진입니다)\n\n4] 오답선지 해설 By KMC :\n1. CholangioCarcinoma : Washout이 없죠 배제합니다.\n3. Liver Cirrhosis : 간기능수치 (Albumin, INR)비교적 양호합니다. 또한 비장비대를 즐듭합니다.\n4. Hepatic Hemangioma : 말초부터 조영증강이 퍼지겠습니다 Washout도 보통 없습니다 HCC배제하고 고를이유는 없어보입니다.\n5. Focal Nodular Hyperplasia : 균일한 조영증강을 보여주겠습니다.\n\n5] 채팅방 복기내용\n체중감소 있는 환자였고 LFT AFP 상승있었던 것 같습니다. Liver CT Phase 2개주고 liver mass 감별하는 문제였습니다. 보기는 HCC Hemangioma등이 있었습니다.\n6] 참고개념 : -\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안은 맞음. **2) Hepatocellular carcinoma**(간세포암종)가 가장 의심됨. 좌측 CT의 화살표 부위는 동맥기 과조영증강을, 우측의 같은 부위는 문맥기 추정 영상에서 주변 간보다 낮은 조영을 보여 씻김(washout)을 시사함.[1]\n\n[보강] 2026년 한국 지침은 만성 B형간염 등 고위험군의 1 cm 이상 결절에서 동맥기 과조영증강과 문맥기·지연기 씻김 또는 조영증강 피막이 있으면, 표적형 소견이 없는 경우 영상으로 확진할 수 있다고 봄. 다만 첨부 두 컷만으로 촬영 시기·병변 크기·표적형 여부를 확정하기 어려움. 기존 해설의 ‘담관암에는 씻김이 없다’는 설명은 틀림. 간내 담관암도 주변부 씻김을 보일 수 있으며, 정상에 가까운 알부민·INR만으로 간경변을 배제할 수도 없음.[2][3]\n\n[참고지침] 대한간암학회·국립암센터 간세포암종 진료 가이드라인(2026).[2]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "간 부위 CT 영상"
  ],
@@ -35,5 +35,14 @@
   "Focal Nodular Hyperplasia"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.7', '0.9', '1.08', '1.2', '12.6'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.7', '0.9', '1.08', '1.2', '12.6'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:03:52.795Z",
+   "chars": 460
+  }
+ ]
 }

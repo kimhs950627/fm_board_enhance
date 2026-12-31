@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n3] 해설 By KMC :\n30년간 건설업을 했네요 석면(Asbestos) 노출위험이 있습니다\nBAL 시행상 Asbestos가 확인이 되는군요 (사진은 구글에서 찾음)\n건설업, 조선소, 단열재 작업자 등으로 주어지며 서서히 진행하는 호흡곤란과, 수포음(건조한) 동반하는케이스로 줍니다.\n4] 오답선지 해설 By KMC :\n2. 폐암 : 물론 가능성 높습니다 근데 석면소체 주변 일단 석면폐증부터 골라야죠\n3. Silicosis : \"채석장, 유리공장, 광산노동자\"로 줍니다.\n4. 탄광부 진폐증 CWP : 석탄가루노출로 대규모 섬유화를 줍니다\n5 HyperSensitivity Pneumonitis : BAL에서 림프구증가를 줬때 고르시면됩니다.\n5] 채팅방 복기내용\n30년간 건설업,BAL : asbestos body (사진) -건설업 남성. 석면소체 보임. 석면폐증\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n3] 해설 By KMC :\n30년간 건설업을 했네요 석면(Asbestos) 노출위험이 있습니다\nBAL 시행상 Asbestos가 확인이 되는군요 (사진은 구글에서 찾음)\n건설업, 조선소, 단열재 작업자 등으로 주어지며 서서히 진행하는 호흡곤란과, 수포음(건조한) 동반하는케이스로 줍니다.\n4] 오답선지 해설 By KMC :\n2. 폐암 : 물론 가능성 높습니다 근데 석면소체 주변 일단 석면폐증부터 골라야죠\n3. Silicosis : \"채석장, 유리공장, 광산노동자\"로 줍니다.\n4. 탄광부 진폐증 CWP : 석탄가루노출로 대규모 섬유화를 줍니다\n5 HyperSensitivity Pneumonitis : BAL에서 림프구증가를 줬때 고르시면됩니다.\n5] 채팅방 복기내용\n30년간 건설업,BAL : asbestos body (사진) -건설업 남성. 석면소체 보임. 석면폐증\n6] 참고개념 : -\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 1) Asbestosis(석면폐)**이다. 사진은 BAL 대식세포 또는 세포외에 관찰되는 갈색의 철 피복 섬유인 **석면소체(asbestos body, ferruginous body)**에 합당하다. 다만 BAL에서 석면소체가 보인다는 사실은 석면 노출을 강하게 시사할 뿐, 석면폐 확진에는 노출력과 하부엽 우세 간질섬유화, 흉막판 등의 임상·영상 소견을 함께 확인해야 한다.[5][18][25]\n\n[보강] 30년 건설업력은 단열재·지붕·시멘트·철거 작업을 통한 석면 노출 가능성을 높인다. Silicosis는 상엽 소결절, 달걀껍질 림프절 석회화 및 규산 결정이 핵심이며, CWP는 탄분진을 포함한 색소성 대식세포와 상엽 소결절 또는 진행성 대량섬유화가 특징이다. 과민성 폐렴은 BAL 림프구증가와 특징적 HRCT·항원 노출력이 중요하므로, 이 사진의 석면소체와는 다르다. 폐암은 이 BAL 소견만으로 진단할 수 없다. 확진·중증도 평가는 HRCT, 폐기능검사(DLCO 포함), 흉막 변화 및 종양 의심 병변 평가가 필요하다.[11][6][8]\n\n[참고지침] 국내 특이 지침은 확인되지 않았다. *Occupational Interstitial Lung Diseases* (2023); *Pathology of Asbestosis—An Update of the Diagnostic Criteria* (College of American Pathologists/Pulmonary Pathology Society, 2010); ATS/JRS/ALAT *Diagnosis of Hypersensitivity Pneumonitis in Adults* (2020).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "현미경 사진 4장 - 폐 조직 검체에서 갈색 막대 모양의 섬유질 구조물이 관찰됨"
  ],
@@ -42,5 +42,14 @@
   "탄광부 진폐증(CWP)",
   "Hypersensitivity Pneumonitis"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:02:58.208Z",
+   "chars": 840
+  }
+ ]
 }

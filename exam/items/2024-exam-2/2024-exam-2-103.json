@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "생선비린내 세균성질염을 고려합니다. 딸기 자궁경부를 준 것을 보면 트리코모나스 질염을 시사하겠습니다. (분비물을 준다면 황록색을 줄겁니다) 치료는 메트로디나졸 2g 단회 or 500mg bid *7days 입니다. 오답선지 해설: 2) azithromycin 경구 투여: 클라미디아감염에 씁니다. 3) estrogen 질크림: 폐경-위축성질염 치료. 4) clotrimazole 질정: 칸디다 질염 치료. 5) fluconazole 경구 투여: 칸디다질염 치료.",
- "explanation_source": "KMC",
+ "explanation": "생선비린내 세균성질염을 고려합니다. 딸기 자궁경부를 준 것을 보면 트리코모나스 질염을 시사하겠습니다. (분비물을 준다면 황록색을 줄겁니다) 치료는 메트로디나졸 2g 단회 or 500mg bid *7days 입니다. 오답선지 해설: 2) azithromycin 경구 투여: 클라미디아감염에 씁니다. 3) estrogen 질크림: 폐경-위축성질염 치료. 4) clotrimazole 질정: 칸디다 질염 치료. 5) fluconazole 경구 투여: 칸디다질염 치료.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 1번은 맞음. 새 정답도 1) metronidazole 경구 투여임. 사진은 자궁경부 표면에 붉은 점상 출혈반이 퍼져 있는 딸기 자궁경부(colpitis macularis)로 판단함. 이 소견은 트리코모나스 질염에 매우 특이적임.[1][2]\n\n[보강] 기존 해설의 \"메트로니다졸 2g 단회 or 500mg bid 7일\"은 현재 기준으로 틀림. 여성은 500 mg 하루 2회 7일이 권고 치료임. 2 g 단회 요법은 7일 요법보다 치료 실패가 많아 여성에게 더 이상 권고되지 않음. 단회 요법은 남성 치료에만 쓰임. 생선비린내는 세균성질염(BV)의 특징임. 다만 BV에서는 자궁경부가 정상이고 딸기 자궁경부는 나타나지 않음. 트리코모나스에서도 BV 동반이나 아민취(whiff test 양성)가 있을 수 있어서, 이 문항은 사진 소견이 결정적 단서임. 딸기 자궁경부는 특이도는 높지만 민감도가 낮음. 확진에는 NAAT나 배양을 사용하고, 클라미디아와 임질 등 다른 STI도 같이 검사함. 성 파트너도 동시에 치료하고, 치료 중과 치료 후 알코올을 피하게 함 (metronidazole 후 24시간, tinidazole 후 72시간). 대체약은 tinidazole 2 g 단회임. 오답 해설에서 2)는 클라미디아, 3)은 위축성질염, 4)와 5)는 칸디다질염 치료제로 본 내용이 맞음. 칸디다는 치즈 같은 분비물과 소양증이 특징이고, 항진균제는 트리코모나스에 효과가 없음.[3][4][5][6][7]\n\n[참고지침] CDC STI Treatment Guidelines 2021 (트리코모나스증 metronidazole 500 mg bid 7일). ACOG 권고도 동일함. 한국 전용 지침은 확인하지 못했음. 국내 의학정보(서울대병원)에는 2 g 단회 또는 7일 분복으로 적혀 있어 갱신이 필요함.[4][5][7][8]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "질경검사 병변 사진"
  ],
@@ -43,5 +43,14 @@
  "image_note": "원문 그림 메모: 질경검사 병변 사진",
  "images": [
   "exam/images/2024-exam-2/p0104-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:55:08.271Z",
+   "chars": 915
+  }
  ]
 }

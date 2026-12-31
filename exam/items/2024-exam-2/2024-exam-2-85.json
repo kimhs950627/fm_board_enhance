@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "전형적인 아급성 갑상샘염입니다.\n통증 + ESR상승, 일시적 갑상샘기능항진 등....\n무통성갑상샘염과 달리 뚜렷한 통증, 높은 ESR을 보여줍니다\n따라서 경도~중등도에서는 NSAIDS를 사용하여 염증을 완화하는것이 1차선택입니다\n만일 ESR이 높거나 NSAIDS로 불충분한경우 Steroid를 고려해볼수 있겠네요\n2. Prednisolone NSAIDS호전없을시 고려\n3. Propranolol Palpitation증상 심할때\n4. Methimazole 조직파괴되면서 TSH가 오르는거라 TSH생성억제가 의미없음\n5. Propylthiouracil 조직파괴되면서 TSH가 오르는거라 TSH생성억제가 의미없음",
- "explanation_source": "KMC",
+ "explanation": "전형적인 아급성 갑상샘염입니다.\n통증 + ESR상승, 일시적 갑상샘기능항진 등....\n무통성갑상샘염과 달리 뚜렷한 통증, 높은 ESR을 보여줍니다\n따라서 경도~중등도에서는 NSAIDS를 사용하여 염증을 완화하는것이 1차선택입니다\n만일 ESR이 높거나 NSAIDS로 불충분한경우 Steroid를 고려해볼수 있겠네요\n2. Prednisolone NSAIDS호전없을시 고려\n3. Propranolol Palpitation증상 심할때\n4. Methimazole 조직파괴되면서 TSH가 오르는거라 TSH생성억제가 의미없음\n5. Propylthiouracil 조직파괴되면서 TSH가 오르는거라 TSH생성억제가 의미없음\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 1번은 맞음. 새 정답은 1) Naproxen임.\n[보강] 앞 목 통증, 압통성 갑상선종, ESR 상승, TSH 억제와 fT4 상승이면 아급성(de Quervain) 갑상선염임. NSAID가 1차 치료임. NSAID 4일 정도에 반응이 없거나 통증이 심하면 스테로이드(prednisone 약 40mg/일, 이후 서서히 감량)로 전환함. 증상이 있으면 β차단제를 병용함. 항갑상선제는 효과가 없어서 쓰지 않음. 기존 해설의 \"조직 파괴되면서 TSH가 오른다\"는 틀림. 파괴된 여포에서 저장 호르몬이 새어 나와 TSH가 억제되는 것임(TSH 0.03). ATA 2016은 경증이면 β차단제+NSAID를 초기에 쓰고, 중등도 이상이면 스테로이드를 쓰라고 권고함.[3][4]\n[참고지침] 2016 ATA 갑상선기능항진증 지침. AFP 2021 Thyroiditis.[3][4]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정",
@@ -40,5 +40,14 @@
   "Propylthiouracil"
  ],
  "rewrite": "raw",
- "answer_restored": "1"
+ "answer_restored": "1",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:59:53.331Z",
+   "chars": 446
+  }
+ ]
 }

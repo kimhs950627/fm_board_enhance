@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 3\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n2cm 이상입다 K-Triad 3으로 간주합니다.\n저 뿐만 아니라 다른사람들도 US소견은 악성이 아닌것으로 간주했습니다.\n따라서 추가적인 병리학적 평가가 우선이겠지요 FNA가 답입니다.\n\n4] 오답선지 해설 By KMC :\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\nk-tirad 3이상으로 생각하고2cm보다 커서FNA로 찍었습니다.\n답 FNA인 듯\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 3\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n2cm 이상입다 K-Triad 3으로 간주합니다.\n저 뿐만 아니라 다른사람들도 US소견은 악성이 아닌것으로 간주했습니다.\n따라서 추가적인 병리학적 평가가 우선이겠지요 FNA가 답입니다.\n\n4] 오답선지 해설 By KMC :\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\nk-tirad 3이상으로 생각하고2cm보다 커서FNA로 찍었습니다.\n답 FNA인 듯\n\n6] 참고개념 : -\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 답 **③ 갑상선세침흡인검사**가 복원된 소견을 전제로 타당하다. 다만 초음파 원본이 없어 확정은 어렵다.\n\n[보강] 실제로 의심 소견이 없는 부분 낭성·등에코 결절이라면 한국 갑상선 영상보고 및 자료체계(K-TIRADS) 3을 고려할 수 있으며, 2.5 cm 결절은 세침흡인 대상이 될 수 있다. 한국 지침은 크기만이 아니라 초음파 위험분류를 함께 적용한다.[10] 미국갑상선학회도 저위험 결절은 1.5 cm 이상에서 검사를 권고한다.[5] 그러나 순수 낭종이나 전형적 해면상 결절이면 경과관찰이 가능하므로, “2 cm 이상이면 무조건 검사”라는 해설은 부정확하다.[5]\n\n[참고지침] 대한갑상선학회 갑상선결절 진료지침 2023; 미국갑상선학회 갑상선결절 지침 2015.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "초음파 (사진) : partially cystic? 이며 Isoechghenic한 악성화 소견은 안보이는느낌"
  ],
@@ -34,5 +34,14 @@
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['cystic', 'nodule', 'partially', 'tft', 'thyroid'] extra=[]",
  "images": [],
- "image_note": "그림(원문 참조): 초음파 (사진) : partially cystic? 이며 Isoechghenic한 악성화 소견은 안보이는느낌"
+ "image_note": "그림(원문 참조): 초음파 (사진) : partially cystic? 이며 Isoechghenic한 악성화 소견은 안보이는느낌",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:01:23.967Z",
+   "chars": 388
+  }
+ ]
 }

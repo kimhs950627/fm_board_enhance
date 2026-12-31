@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 by KMC : 4\n2] 2024 전문의시험 논의시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 by KMC :\n사진에서 Free air가 보이네요 Gastric 혹은 Duodenal Perforation을 생각해야겠습니다.\n천공은 즉시 수술적치료 (탐색적개복술) 입니다.\n\n4] 오답선지 해설 by KMC :\n1. PPI : 천공이 발생한상태에서는 수술을해야죠\n2. Morphine : 근본적인 치료가 아닙니다...\n3. 흉관삽입 : 폐문제 아님\n5. 바륨조영술 : 바륨조영술 진행하면 복막염 리스크 있습니다. 탐색적개복술이 원칙\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 by KMC : 4\n2] 2024 전문의시험 논의시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 by KMC :\n사진에서 Free air가 보이네요 Gastric 혹은 Duodenal Perforation을 생각해야겠습니다.\n천공은 즉시 수술적치료 (탐색적개복술) 입니다.\n\n4] 오답선지 해설 by KMC :\n1. PPI : 천공이 발생한상태에서는 수술을해야죠\n2. Morphine : 근본적인 치료가 아닙니다...\n3. 흉관삽입 : 폐문제 아님\n5. 바륨조영술 : 바륨조영술 진행하면 복막염 리스크 있습니다. 탐색적개복술이 원칙\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 4가 맞음. 새 정답도 4) 탐색적 개복술임. 사진은 입위 흉부 X-ray임. 양측 횡격막 아래에 초승달 모양 free air가 보임. 좌측에는 위 공기음영이 같이 보임. 십이지장궤양 병력, 과음, 지속되는 심한 상복부 통증과 합치함. 천공성 소화성궤양(기복증)으로 판단함.\n\n[보강] 기존 해설의 큰 방향은 맞음. 다만 \"탐색적 개복술이 원칙\"이라는 표현은 낡았음. 현재는 혈역학적으로 안정적이면 복강경 봉합(대망 패치)을 제안하고, 복강경 술기나 장비가 없거나 불안정하면 개복술을 권고함. 유의한 기복증, 조영제 유출, 복막염이 있으면 수술을 권고함. 특히 늦게 내원했거나 70세 초과면 가능한 빨리 수술해야 함. 비수술 치료는 일상적으로 쓰지 않음. 수용성 조영제 검사로 천공이 막힌 것이 확인된 극히 선택된 환자에만 고려함. 오답 해설 보강: 1) PPI는 보조 치료이고 수술을 대체하지 못함. 2) Morphine은 증상 조절일 뿐 원인 치료가 아님. 3) 흉관삽입은 기흉이 아니라 복강 내 free air이므로 부적절함. 5) 바륨은 복강 내 누출 시 바륨 복막염 위험이 있어 금기임. 영상이 필요하면 수용성 조영제나 CT를 씀. 수술 후에는 항생제를 3~5일 단기로 쓰고, H. pylori 검사와 제균을 시행함. 국내 문헌도 소화성궤양 천공은 대부분 수술 적응이라고 정리함.[1][2][3][4][5]\n\n[참고지침] WSES Perforated and bleeding peptic ulcer guidelines 2020(Tarasconi 등, World J Emerg Surg). 대한외상중환자외과학회지(J Acute Care Surg) 소화성 궤양 천공 리뷰 2015. 천공에 한정한 한국 임상진료지침은 확인하지 못했음.\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "흉부 및 상복부 X-ray 사진. 왼쪽 상단에 'L' 표시가 있고, 왼쪽 하단에 'W2310 L 2500' 텍스트가 있음"
  ],
@@ -42,5 +42,14 @@
   "탐색적 개복술",
   "바륨조영술"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:04:28.208Z",
+   "chars": 874
+  }
+ ]
 }

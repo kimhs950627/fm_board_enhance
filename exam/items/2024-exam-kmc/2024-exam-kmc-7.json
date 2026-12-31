@@ -10,8 +10,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "1] 가답안 By KMC : 20\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\nNNT를 구하는 문제입니다. Number to Treat\n한명의 긍정적인 결과를 얻기위해 할당자수로 ARR절대위험감소의 역수입니다.\n\nARR = 대조군risk-치료군risk = 0.10(10%)-0.05(5%) = 0.05\nNNT = 1/0.05 = 20\n\n즉, 골다공증 치료제를 사용하여 한 명의 추가적인 척추 골절을 예방하려면 20명의 환자를 치료해야합니다.\n\n4] 오답선지 해설 By KMC :\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n원본족보 : NNT문제, 답이같음\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "1] 가답안 By KMC : 20\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\nNNT를 구하는 문제입니다. Number to Treat\n한명의 긍정적인 결과를 얻기위해 할당자수로 ARR절대위험감소의 역수입니다.\n\nARR = 대조군risk-치료군risk = 0.10(10%)-0.05(5%) = 0.05\nNNT = 1/0.05 = 20\n\n즉, 골다공증 치료제를 사용하여 한 명의 추가적인 척추 골절을 예방하려면 20명의 환자를 치료해야합니다.\n\n4] 오답선지 해설 By KMC :\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n원본족보 : NNT문제, 답이같음\n\n6] 참고개념 : -\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 4번이 맞음. 정답은 4) 20임.\n[보강] ARR은 대조군 10%에서 치료군 5%를 뺀 5%p(0.05)임. NNT는 1/ARR이라 1/0.05=20임. 즉 20명을 치료해야 척추 골절 1건을 예방함. 기존 해설은 정확함. 이때 RRR=50%이지만 NNT 계산에는 쓰지 않음. 상대위험(RR)은 0.5임. NNT는 추적기간에 의존하므로 기간을 함께 해석해야 함. NNT는 항상 반올림하되, 소수일 때는 올림해서 표기함. 반대로 유해 효과에는 NNH(1/ARI)를 사용함. 시험에서는 RRR로 착각해 2나 5를 고르는 오류를 주의해야 함.\n[참고지침] 근거중심의학(EBM) 표준 교재의 NNT 정의(CONSORT 보고 권고와 일치). 한국 골다공증 가이드라인에는 NNT 계산 지침이 따로 없음.\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -28,5 +28,14 @@
   "20"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['nnt'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['nnt'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:02:56.501Z",
+   "chars": 402
+  }
+ ]
 }

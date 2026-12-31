@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 3\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n2-3rd에서 1st (첫째 중족지)로 넣어가는 급성통풍발작의 치료를 묻는문제입니다.\n단 LFT 100대로 간기능이상(간독성) 및 eGFR 30대 신기능저하 (stage 3)을 고려해서 약제를 선택해야겠습니다.\n간독성 신독성없는 Steroid\n\n4] 오답선지 해설 By KMC :\n1.allopurinol : 급성통풍발작에 쓰는거 아닙니다., 간독성도있음\n2.naproxen : 가능은 합니다만 NSAIDs는 신기능저하때 따져보고 써야합니다\n3.prednisone : 스테로이드 써야죠\n4.prebecinoid : 요산배설을 촉진합니다 eGFR 낮으면 효과 감소 30미만금기\n5.pregabalin : 신경병증치료\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 3\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n2-3rd에서 1st (첫째 중족지)로 넣어가는 급성통풍발작의 치료를 묻는문제입니다.\n단 LFT 100대로 간기능이상(간독성) 및 eGFR 30대 신기능저하 (stage 3)을 고려해서 약제를 선택해야겠습니다.\n간독성 신독성없는 Steroid\n\n4] 오답선지 해설 By KMC :\n1.allopurinol : 급성통풍발작에 쓰는거 아닙니다., 간독성도있음\n2.naproxen : 가능은 합니다만 NSAIDs는 신기능저하때 따져보고 써야합니다\n3.prednisone : 스테로이드 써야죠\n4.prebecinoid : 요산배설을 촉진합니다 eGFR 낮으면 효과 감소 30미만금기\n5.pregabalin : 신경병증치료\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답은 3) prednisone임.\n[보강] 증상은 전형적인 급성 통풍 발작임. 급성 발작 치료제는 콜히친, NSAIDs, 글루코코르티코이드이며, 신기능 저하로 콜히친·NSAIDs를 쓸 수 없으면 글루코코르티코이드를 씀. CKD 3단계 이상이면 저용량 스테로이드(prednisolone 환산 약 20 mg/일)를 고려함. Naproxen은 GFR 30에서 신독성 위험이 커서 부적절함. Allopurinol은 발작 치료제가 아니라 요산저하제임. 해설의 \"prebecinoid\"는 probenecid 오타로 보임. Probenecid는 요산 배설 촉진제라 신기능 저하 시 효과가 떨어지고 급성기 치료제도 아님. Pregabalin은 신경병증성 통증 약제임. 요산저하제는 염증이 가라앉은 뒤 신기능에 맞춰 시작하거나 조절함.[3][4]\n[참고지침] 대한의사협회지 통풍의 약물치료(2021), 2016 EULAR·2020 ACR 통풍 지침\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -30,5 +30,14 @@
   "pregabalin"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['gout'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['gout'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:05:10.058Z",
+   "chars": 486
+  }
+ ]
 }

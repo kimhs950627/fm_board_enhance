@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "사회적으로 부적절한 행동 (공공장소에서 손으로 음식먹기), 충동조절장애 및 무감정(감정둔화)를 주로 하는 전두측두치매를 고르라는게 문제의 요지입니다.",
- "explanation_source": "KMC",
+ "explanation": "사회적으로 부적절한 행동 (공공장소에서 손으로 음식먹기), 충동조절장애 및 무감정(감정둔화)를 주로 하는 전두측두치매를 고르라는게 문제의 요지입니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) 전두측두 치매**이다. 특히 행동형 전두측두 치매는 기억장애보다 먼저 사회적 억제 상실, 충동성, 부적절한 행동, 식습관 변화와 과구강증이 두드러진다.[33]\n\n[보강] 공공장소에서 손으로 음식을 먹는 행동은 사회적 규범을 무시하는 탈억제이고, 제지 시 분노하는 것은 충동조절 저하에 해당한다. 다만 확진에는 점진적 경과와 기능 저하가 필요하며, 전두·전측두 위축 또는 기능영상 소견이 진단을 보강한다. 급성 발생이면 섬망, 우울증, 약물·대사질환을 먼저 배제해야 한다. 행동형 전두측두 치매에서는 알츠하이머병 치료제인 콜린에스터라제 억제제가 효과가 없거나 행동증상을 악화시킬 수 있다.[5]\n\n[참고지침] Alzheimer’s Association DETeCD-ADRD 진료지침, 2025; International Frontotemporal Dementia Consortium 행동형 전두측두 치매 기준, 2011.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "전두측두 치매"
  ],
  "rewrite": "raw",
- "answer_restored": "5"
+ "answer_restored": "5",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T15:56:22.882Z",
+   "chars": 488
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "1] 가답안 By KMC : 2\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/inboardman/13268\n\n3] 해설 By KMC :\n기면증 사례입니다. 수면마비, 탈력발작(감정변화후 기운빠짐), 충분한수면후에도 졸림이 있습니다.\n치료는 1차적으로 중추신경계 각성제인 모다피닐입니다.\n\n4] 오답선지 해설 By KMC :\n1. Pemolin : 현재는 간독성으로 사용하지 않습니다\n3. Valproic acid : 뇌전증 치료제\n4. Gabapentin : GBP...\n5. Imipramine : TCA제제인데 Cataplexy에는 도움이 되겠지만 주간졸음은 Modafinil을 골라야겠습니다.\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n원본족보 : 기면증 - 모다피닐\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "1] 가답안 By KMC : 2\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/inboardman/13268\n\n3] 해설 By KMC :\n기면증 사례입니다. 수면마비, 탈력발작(감정변화후 기운빠짐), 충분한수면후에도 졸림이 있습니다.\n치료는 1차적으로 중추신경계 각성제인 모다피닐입니다.\n\n4] 오답선지 해설 By KMC :\n1. Pemolin : 현재는 간독성으로 사용하지 않습니다\n3. Valproic acid : 뇌전증 치료제\n4. Gabapentin : GBP...\n5. Imipramine : TCA제제인데 Cataplexy에는 도움이 되겠지만 주간졸음은 Modafinil을 골라야겠습니다.\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n원본족보 : 기면증 - 모다피닐\n6] 참고개념 : -\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 2는 맞다. 새 정답은 **2) Modafinil**이다. 충분한 수면에도 주간 과다졸림과 반복적 수면마비가 있으면 기면증이 의심되며, 보기 중 주간 각성 유지에 적절한 약제는 modafinil이다. 단, 운전자는 진단 확정 전까지 운전을 제한해야 한다.  \n[보강] 수면마비는 탈력발작과 다르다. 탈력발작은 웃음·분노 등 감정으로 유발되는 일시적 근긴장 소실이며, 제시문에는 명확하지 않다. 따라서 문항만으로 기면증 1형을 확정할 수 없지만, modafinil은 주간졸림 치료의 강한 권고 약제이다. 기면증 진단에는 야간수면다원검사와 다중수면잠복기검사가 필요하다.[9]  \n[참고지침] American Academy of Sleep Medicine, *Treatment of Central Disorders of Hypersomnolence*, 2021; European narcolepsy management recommendations, 2021.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -30,5 +30,14 @@
   "Imipramine"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['2016', '2021'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['2016', '2021'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:00:40.354Z",
+   "chars": 493
+  }
+ ]
 }

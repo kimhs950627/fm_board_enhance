@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 판정 불가(문항·보기·기존 가답안 모두 미복원). 원문과 선택지가 전혀 없어 기존 가답안의 정오 확인이나 새 정답 도출이 불가능함.\n[보강] 기존 해설의 \"원문 복원이 부족하여 해당 주제를 특정할 수 없음\" 판단은 타당함. 2024년 가정의학과 전문의시험(총 250문항)은 태블릿 기반 비공개 시험으로 원문이 공개되지 않음. 줄거리나 핵심 키워드 없이 기본 교재 개념을 임의로 추정해 채우면 오개념이 섞일 위험이 크므로, 본 문항은 학습·검수 대상에서 제외하거나 추후 복원 키워드 확보 시 재평가해야 함.[1]\n[참고지침] 해당 없음(문항 미복원으로 적용할 한국·국제 임상 가이드라인 특정 불가).\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -21,5 +21,14 @@
  "stem_clean": "미복원",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:00:07.505Z",
+   "chars": 343
+  }
+ ]
 }

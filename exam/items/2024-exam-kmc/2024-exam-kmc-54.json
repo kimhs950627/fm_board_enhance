@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 4\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/finboardman/13268\n\n3] 해설 By KMC :\n조증+우울증이니까 Bipolar 생각해야겠지요\n애매한 AST, ALT 상승소견 과 함께 갑상선기능저하소견 (TSH상승 ft4저하) 있으니까 갑독성이 있\n는 리튬을 피하고 Valproic acid 써야겠습니다.\n\n4] 오답선지 해설 By KMC :\n1) lithium, 신장, 갑상선 기능에 영향을 미칠수있습니다. 갑독성도있습니다.\n2) clozapine : 항정신신약품,, SZ,\n3) amitryptyline : TCA, 양극성장애에서 항우울제 단독투여는 조증리스크 있습니다.\n5) carbamazepine : 갑독성 있어서 패스\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n원본족보 : 양극성장애 갑상선기능저하있어서 발프로메이트가 답\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 4\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/finboardman/13268\n\n3] 해설 By KMC :\n조증+우울증이니까 Bipolar 생각해야겠지요\n애매한 AST, ALT 상승소견 과 함께 갑상선기능저하소견 (TSH상승 ft4저하) 있으니까 갑독성이 있\n는 리튬을 피하고 Valproic acid 써야겠습니다.\n\n4] 오답선지 해설 By KMC :\n1) lithium, 신장, 갑상선 기능에 영향을 미칠수있습니다. 갑독성도있습니다.\n2) clozapine : 항정신신약품,, SZ,\n3) amitryptyline : TCA, 양극성장애에서 항우울제 단독투여는 조증리스크 있습니다.\n5) carbamazepine : 갑독성 있어서 패스\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n원본족보 : 양극성장애 갑상선기능저하있어서 발프로메이트가 답\n\n6] 참고개념 : -\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 4번은 부적절하다. 새 정답은 **1번 lithium**이다. 양극성장애의 우울삽화에서 제시된 선택지 중 리튬이 가장 타당하다. 갑상선기능저하증은 리튬의 절대적 금기가 아니며, 레보티록신으로 교정하면서 리튬을 유지할 수 있다. 반면 발프로산은 가임기 여성에서 태아기형·신경관결손 위험이 크고, 간효소 상승이 있어 불리하다.[4][12]\n\n[보강] TSH 상승과 free T4 감소는 명백한 갑상선기능저하증으로, 리튬 시작 전 내분비 평가와 갑상선호르몬 보충이 필요하다. WBC 2,900/mm³에서는 골수억제 위험이 있는 carbamazepine과 clozapine을 피하는 것이 합리적이다. 리튬 선택 시 신기능, 칼슘, TSH/free T4, 임신 가능성 및 혈중농도 추적이 필요하다. 실제 급성 양극성 우울증의 표준 선택지에는 quetiapine, lurasidone, lamotrigine 등이 포함되지만 보기에는 없다. 리튬은 갑상선기능저하증을 악화시킬 수 있으나, 발생 시 대개 약제 중단보다 호르몬 보충을 우선한다.[4][1]\n\n[참고지침] CANMAT/ISBD 양극성장애 지침 2018; CANMAT/ISBD 양극성장애 2023 업데이트; BMJ 양극성장애 치료 리뷰 2023.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -30,5 +30,14 @@
   "carbamazepine"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.62', '0.8', '12.6', '140', '18.0'] extra=['amitriptyline']"
+ "rewrite_reject": "token_mismatch missing=['0.62', '0.8', '12.6', '140', '18.0'] extra=['amitriptyline']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:02:27.761Z",
+   "chars": 627
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "4\n이또한 PMR입니다 50세 이상, 대칭적인 통증 및 아침강직 그리고 “ESR (+CRP)상승”\nGCA(거대세포동맥염)이 동반되면 고용량 스테로이드\n아니면 스테로이드 치료가 답입니다.",
- "explanation_source": "KMC",
+ "explanation": "4\n이또한 PMR입니다 50세 이상, 대칭적인 통증 및 아침강직 그리고 “ESR (+CRP)상승”\nGCA(거대세포동맥염)이 동반되면 고용량 스테로이드\n아니면 스테로이드 치료가 답입니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 새 정답: 4) 프레드니솔론.[2]\n\n[보강] 67세에서 양측 어깨·고관절 주변 통증, 1–2시간의 아침 강직, ESR 상승은 PMR에 합당함. 단독 PMR의 관해 유도에는 프레드니손 등가 15–25 mg/일로 시작해 반응에 따라 감량하며, 나프록센은 이를 대체하지 못함. 기존 해설처럼 거대세포동맥염이 동반되면 치료 강도가 달라지지만, 확진을 기다릴 필요는 없음. 새 두통·턱 파행·시각 증상으로 강하게 의심되면 고용량 스테로이드를 지체 없이 시작하고 긴급 평가하며, 시력 소실이 임박한 경우 정주 펄스 요법을 고려함.[2][8][9]\n\n[참고지침] EULAR PMR·원발성 대혈관염 관리 권고(2025년 개정, 2026년 출판), ACR/Vasculitis Foundation 거대세포동맥염 관리 지침(2021).[2][9]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "설파살라진"
  ],
  "rewrite": "raw",
- "answer_restored": "4"
+ "answer_restored": "4",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T15:59:11.521Z",
+   "chars": 425
+  }
+ ]
 }

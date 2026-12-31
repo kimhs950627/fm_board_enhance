@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "직접 제작한 문제라 실무문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n마른기침 + 고 LDH, CT에서 GGO를 보이는 양상, 특히 면역저하자(HIV)에서 CD4 Tcell <200 이하이면 PCP고위험군입니다. Pneumocystis Pneumonia를 골라야겠습니다.\n치료는 TMP-SMX... 인데, 여기까진 안넘겨갔습니다.\n\n오답선지 해설 By KMC :\n1. Sarcoidosis : 가능성은있지않습니다만 CD4를 낮게주는 기회감염환자는 PCP를 우선의심해야합니다.\n2. Pneumothorax : 폐허탈이 CT에서 보이겠죠?\n3. Bronchiectasis : 기관지확장소견을 보일거고, 주로 만성기침 다량의 가래, 반복적 감염을 줍니다. 백일해는 사실 흔동용으로 집어넣은느낌이에요\n4. Pleural Effusion : CT에서 흉강내 액체저류를 찾을 듯 합니다.",
- "explanation_source": "KMC",
+ "explanation": "직접 제작한 문제라 실무문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n마른기침 + 고 LDH, CT에서 GGO를 보이는 양상, 특히 면역저하자(HIV)에서 CD4 Tcell <200 이하이면 PCP고위험군입니다. Pneumocystis Pneumonia를 골라야겠습니다.\n치료는 TMP-SMX... 인데, 여기까진 안넘겨갔습니다.\n\n오답선지 해설 By KMC :\n1. Sarcoidosis : 가능성은있지않습니다만 CD4를 낮게주는 기회감염환자는 PCP를 우선의심해야합니다.\n2. Pneumothorax : 폐허탈이 CT에서 보이겠죠?\n3. Bronchiectasis : 기관지확장소견을 보일거고, 주로 만성기침 다량의 가래, 반복적 감염을 줍니다. 백일해는 사실 흔동용으로 집어넣은느낌이에요\n4. Pleural Effusion : CT에서 흉강내 액체저류를 찾을 듯 합니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 5번 일치함. 정답: 5) Pneumocystis Pneumonia\n[보강] HIV 감염인에서 CD4+ T세포 <200/mm³는 폐포자충 폐렴(PCP/PJP)의 대표적 위험인자이며, 아급성 마른기침·진행성 호흡곤란·LDH 상승·흉부 CT 양측 미만성 간유리음영(GGO)이 전형적임. 확진은 유도객담이나 기관지폐포세척액(BAL)의 균체 검출 또는 PCR로 시행함. 1차 치료제는 TMP-SMX이며, 중등도~중증 저산소혈증 동반 시 초기 스테로이드 병용과 조기 항레트로바이러스요법(ART) 개시를 권고함. 기존 해설의 진단 및 감별 내용은 타당함.[1][2][3][4]\n[참고지침] 질병관리청 2026년 HIV/AIDS 관리지침 (2026), 대한에이즈학회 국내 HIV 감염인의 기회감염증 치료와 예방에 관한 임상진료지침 권고안 (2015), 미국 DHHS/NIH/CDC/IDSA HIV 기회감염 예방·치료 지침 (2025).[1][2][4]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "Chest CT"
  ],
@@ -41,5 +41,14 @@
  ],
  "rewrite": "ok",
  "images": [],
- "image_note": "그림(원문 참조): Chest CT"
+ "image_note": "그림(원문 참조): Chest CT",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:00:55.629Z",
+   "chars": 485
+  }
+ ]
 }

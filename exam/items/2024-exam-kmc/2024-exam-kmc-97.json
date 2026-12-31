@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "1] 가답안 By KMC : 2\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n사진은 귀저기피부염입니다. KOH에서 가는균사(Hypae)없이 Yeastform 만 관찰된다는 점을 생각하\n면 귀저기피부염-Candidiasis 를 진단하라는 문제로 보입니다. 따라서 답은 2번\n\n4] 오답선지 해설 By KMC :\n1. impetigo : 농가진은 KOH에서 Yeat가 보이지 않습니다.. 그리고 딱지를 주겠죠?\n3. dermatophytosis : 피부사상균, Tinea,,, Hypae가 주로 관찰됩니다\n4. tinea vesicolor : 어루러기: Spaghetti&meatballs 처럼 짧은균사+포자 섞여있습니다.\n5. exfoliative dermatitis : 박탈성피부염...광범위하게 전신으로오죠? KOH전균소견도 없습니다.\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n답: 2번 찍었습니다. (피부과학 교과서에 비albican candida는 KOH에서 균사가 잘 보이지 않는다\n함)\n(2020 전문의 시험과 같은 문제인듯. 교재 7권 p90)\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "1] 가답안 By KMC : 2\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n사진은 귀저기피부염입니다. KOH에서 가는균사(Hypae)없이 Yeastform 만 관찰된다는 점을 생각하\n면 귀저기피부염-Candidiasis 를 진단하라는 문제로 보입니다. 따라서 답은 2번\n\n4] 오답선지 해설 By KMC :\n1. impetigo : 농가진은 KOH에서 Yeat가 보이지 않습니다.. 그리고 딱지를 주겠죠?\n3. dermatophytosis : 피부사상균, Tinea,,, Hypae가 주로 관찰됩니다\n4. tinea vesicolor : 어루러기: Spaghetti&meatballs 처럼 짧은균사+포자 섞여있습니다.\n5. exfoliative dermatitis : 박탈성피부염...광범위하게 전신으로오죠? KOH전균소견도 없습니다.\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n답: 2번 찍었습니다. (피부과학 교과서에 비albican candida는 KOH에서 균사가 잘 보이지 않는다\n함)\n(2020 전문의 시험과 같은 문제인듯. 교재 7권 p90)\n\n6] 참고개념 : -\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 2번 candidiasis(칸디다증)**이다. 사진은 기저귀 착용 부위의 선명한 홍반과 짓무름을 보이며, 주변의 작은 위성 구진·농포가 동반된 칸디다성 기저귀피부염에 합당하다. KOH 검사에서 둥근 출아성 효모형이 관찰되고 뚜렷한 격벽성 균사가 없어 피부사상균증보다는 칸디다증을 지지한다. 단, 임상적으로는 ‘기저귀피부염’이라는 증후군 중 칸디다 감염이 동반된 형태로 표현하는 것이 정확하다.[4][26]\n\n[보강] 단순 자극성 기저귀피부염은 대개 오목한 피부주름을 상대적으로 보존하지만, 칸디다성 병변은 주름까지 침범하고 위성 구진·농포가 특징적이다. 고령자의 기저귀피부염에서는 칸디다증이 가장 흔한 원인으로 보고되지만, 자극성 피부염·접촉피부염·역건선·농가진·홍색음선도 감별해야 한다. KOH에서 효모 또는 위균사 확인은 진단을 지지하며, 애매하거나 치료 반응이 없으면 배양을 고려한다. 기존 해설의 ‘효모형만 보이면 진단’은 다소 단정적이지만, 이 사진의 임상 소견과 함께 보면 2번이 타당하다.[5][10][15]\n\n[참고지침] 국내 특이적 공식 지침은 확인되지 않아 국제 근거를 적용하였다. **Cutaneous candidiasis evidence-based review, 2019; Superficial Mycoses Associated with Diaper Dermatitis, 2016; Prospective aetiological study of diaper dermatitis in the elderly, 2006.**\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "항문 주위의 붉고 좁쌀 같은 발진이 있는 피부 사진",
   "KOH 검사에서 다수의 둥근 포자가 관찰되는 현미경 사진"
@@ -36,5 +36,14 @@
   "exfoliative dermatitis"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['vesicolor'] extra=['versicolor']"
+ "rewrite_reject": "token_mismatch missing=['vesicolor'] extra=['versicolor']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:05:22.420Z",
+   "chars": 774
+  }
+ ]
 }

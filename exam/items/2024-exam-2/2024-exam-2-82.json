@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "간 흡충증입니다. 초음파 출처는 Endo Tdoay입니다. US에서 Clonorchis sinensis 소견이 확인됩니다. 감염경로를 통해 십이지장에서 유충이 나와 담관내 기생을 해서 초음파처럼 보입니다. 1차치료는 프라지콴텔 (Tid x2days)\n오답선지 해설: 1. Ceftriaxone : 기생충에 효과없음\n3. Albendazol : 간흡충에 효과없음, 산모충증,회충.조충에 사용\n4. Ciprofloxacin : 기생충에 효과없음\n5. Piperacillin-tazo: 간흡충증 치료제로 부적절함",
- "explanation_source": "KMC",
+ "explanation": "간 흡충증입니다. 초음파 출처는 Endo Tdoay입니다. US에서 Clonorchis sinensis 소견이 확인됩니다. 감염경로를 통해 십이지장에서 유충이 나와 담관내 기생을 해서 초음파처럼 보입니다. 1차치료는 프라지콴텔 (Tid x2days)\n오답선지 해설: 1. Ceftriaxone : 기생충에 효과없음\n3. Albendazol : 간흡충에 효과없음, 산모충증,회충.조충에 사용\n4. Ciprofloxacin : 기생충에 효과없음\n5. Piperacillin-tazo: 간흡충증 치료제로 부적절함\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 1번(Ceftriaxone)은 틀림. 정답은 2번 Praziquantel(프라지콴텔)임.[1][2]\n\n[보강] 섬진강 민물회 생식력과 초음파 A·B의 간내 담관 주위 고에코, C의 담낭 내 부유 고에코 초점은 간흡충증을 시사함. 사진은 Korean J Parasitol(2007)의 그림 2이며, D는 간내 담관 확장만으로 활동성 감염을 진단할 수 없음을 보여주는 대조 예임. 실제 진료에서는 대변 충란검사로 확인함. 프라지콴텔은 1회 25 mg/kg을 하루 3회, 국내 권고는 1–2일, 미국 CDC는 2일 경구 투여임. 기존 해설의 ‘알벤다졸은 효과 없음’은 틀림. CDC는 대체약으로 인정하나 1차약은 아님.[1][2][3]\n\n[참고지침] 질병관리청 「2026년도 기생충감염병 관리지침」(2026), 미국 CDC 「Clinical Overview of Clonorchis」(2024).[2][4]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "간초음파 사진(A,B)"
  ],
@@ -45,5 +45,14 @@
  "image_note": "원문 그림 메모: 간초음파 사진(A,B)",
  "images": [
   "exam/images/2024-exam-2/p0083-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T15:59:42.325Z",
+   "chars": 462
+  }
  ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC :\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n A1C 9.x 당뇨조절 잘 안되고 있네요, 알부민뇨도 있으니 당뇨병성 신장질환도 있다고 볼 수 있겠습니다.\n따라서 통증조절+신기능고려를 해야겠습니다.\n해당 보기중에서는 1차치료제인 GBP를 고르는게 맞겠습니다.\n\n4] 오답선지 해설 By KMC :\n1. 트라마돌 = 중등도이상에서 사용가능하고 신기능에서도 안전하지만 신경병성통증의 1차치료제가 아님\n2. nsaids = 신기능악화유발가능 금기\n3. SSRI = 1차약제아님\n4. GBP : 특히 당뇨병성 신경병증통증치료의 1차약제조, 신기능악화동반되어도 용량조절하여 사용가능합니다.\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC :\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n A1C 9.x 당뇨조절 잘 안되고 있네요, 알부민뇨도 있으니 당뇨병성 신장질환도 있다고 볼 수 있겠습니다.\n따라서 통증조절+신기능고려를 해야겠습니다.\n해당 보기중에서는 1차치료제인 GBP를 고르는게 맞겠습니다.\n\n4] 오답선지 해설 By KMC :\n1. 트라마돌 = 중등도이상에서 사용가능하고 신기능에서도 안전하지만 신경병성통증의 1차치료제가 아님\n2. nsaids = 신기능악화유발가능 금기\n3. SSRI = 1차약제아님\n4. GBP : 특히 당뇨병성 신경병증통증치료의 1차약제조, 신기능악화동반되어도 용량조절하여 사용가능합니다.\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 4번은 임상적으로 타당하다. 새 정답은 **4번 pregabalin**이다. 제시된 발 저림과 통증은 당뇨병성 말초신경병증성 통증에 해당하며, pregabalin은 권고되는 1차 약제 중 하나다. 다만 알부민뇨만으로 신기능 정도를 판단할 수 없으므로, 실제 처방 전 추정사구체여과율에 따른 용량 조절이 필요하다.[7]  \n[보강] Tramadol은 의존성과 부작용 때문에 우선 선택이 아니며, naproxen은 신장기능 악화 위험 때문에 알부민뇨·만성콩팥병 가능성이 있는 환자에서 부적절하다. Fluoxetine은 당뇨병성 신경병증성 통증의 표준 1차 약제가 아니다. HbA1c 9.x%는 통증약과 별도로 혈당강화치료 및 신장보호 전략을 재평가해야 함을 의미한다. 기존 해설의 “GBP”는 pregabalin이 아니라 gabapentin과 혼동한 표현이다.  \n[참고지침] American Association of Clinical Endocrinology 당뇨병 종합관리 지침, 2022; American Diabetes Association Standards of Care, 2020.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -30,5 +30,14 @@
   "??"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['albuminuria'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['albuminuria'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:04:30.627Z",
+   "chars": 567
+  }
+ ]
 }

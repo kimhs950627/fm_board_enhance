@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "By KMC: 람블편모충 항원충제인 ... 수양성 설사(혈변X) + 편모원충입니다. 기생충감염을 생각해봐야겠습니다. 아마 Giardia lamblia. 사례인듯 하네요, 검사는 항원 ELSIA를 시행하고 치료는 Metronidazole 5-7일 입니다. 오답선지 해설 By KMC: 1 fluconazole : 항진균제 2 Ciprofloxacin : FQ.. E.coli등 세균감염 여행자설사에 사용하는데 얘는 편모(원충)감염입니다. 3 Levofloxacin : 마찬가지로 원충감염에 효과 없음 4. Ampicilin : 마찬가지로 원충감염에 효과 없음",
- "explanation_source": "KMC",
+ "explanation": "By KMC: 람블편모충 항원충제인 ... 수양성 설사(혈변X) + 편모원충입니다. 기생충감염을 생각해봐야겠습니다. 아마 Giardia lamblia. 사례인듯 하네요, 검사는 항원 ELSIA를 시행하고 치료는 Metronidazole 5-7일 입니다. 오답선지 해설 By KMC: 1 fluconazole : 항진균제 2 Ciprofloxacin : FQ.. E.coli등 세균감염 여행자설사에 사용하는데 얘는 편모(원충)감염입니다. 3 Levofloxacin : 마찬가지로 원충감염에 효과 없음 4. Ampicilin : 마찬가지로 원충감염에 효과 없음\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안은 출제 의도상 맞음. 보기 중 정답은 5) Metronidazole임. 단, 람블편모충 감염을 전제로 한 답이며, 첨부 사진만으로는 확진할 수 없음.[1][2]\n\n[보강] 사진에서는 뚜렷한 전방 핵이 하나만 보이고, 여러 전방 편모와 후방으로 돌출된 축삭처럼 보이는 구조가 관찰됨. 전형적인 람블편모충 영양형은 큰 핵 2개가 보여, 이 사진은 오히려 트리코모나스류에 가까움. 대변에서 장트리코모나스(P. hominis)만 확인되면 일반적으로 비병원성이므로 치료하지 않음. 따라서 ‘편모가 있으니 람블편모충’이라는 기존 해설은 부정확함. 실제로는 대변 Giardia 항원검사 또는 PCR로 확인하고, 발열이 뚜렷하면 세균성 장염도 감별함.[2][3][4][5]\n\n[참고지침] 질병관리청 「수인성 및 식품매개감염병 관리지침」(2025), CDC Yellow Book 「Post-Travel Diarrhea」(2026년판).[1][4]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "대변 속 미생물 사진(편모 있음)"
  ],
@@ -43,5 +43,14 @@
  "image_note": "원문 그림 메모: 대변 속 미생물 사진(편모 있음)",
  "images": [
   "exam/images/2024-exam-2/p0036-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T15:56:41.568Z",
+   "chars": 478
+  }
  ]
 }

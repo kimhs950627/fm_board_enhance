@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "동의합니다. 단일 약제로 혈압 조절이 안 되면 이중 병용 요법 (CCB+ARB) 사용하고 여기서도 혈압 조절 불량 시, 3제 요법 고려하는데 이뇨제(Thiazide or Thiazide-like) 추가가 가장 일반적인 선택입니다.\n오답선지 해설: 1) amlodipine 증량 : CCB증가보다는 3제로 추가하는게 낫습니다 2) valsartan 증량: ARB증가보다는 3제로 추가하는게 낫습니다 3) minoxidil 추가 : 강력한 혈관확장제로 저항성고혈압에씁니다, 추가3제용으로 부적절 4) metoprolol 추가 : BB는 심부전 협심증 등이 있을때 씁니다, 추가3제용으로 부적절",
- "explanation_source": "KMC",
+ "explanation": "동의합니다. 단일 약제로 혈압 조절이 안 되면 이중 병용 요법 (CCB+ARB) 사용하고 여기서도 혈압 조절 불량 시, 3제 요법 고려하는데 이뇨제(Thiazide or Thiazide-like) 추가가 가장 일반적인 선택입니다.\n오답선지 해설: 1) amlodipine 증량 : CCB증가보다는 3제로 추가하는게 낫습니다 2) valsartan 증량: ARB증가보다는 3제로 추가하는게 낫습니다 3) minoxidil 추가 : 강력한 혈관확장제로 저항성고혈압에씁니다, 추가3제용으로 부적절 4) metoprolol 추가 : BB는 심부전 협심증 등이 있을때 씁니다, 추가3제용으로 부적절\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답: 5) chlorthalidone 추가\n[보강] Amlodipine 5mg과 valsartan 80mg 2제 병용에도 혈압이 160/100 mmHg로 목표혈압(<140/90 mmHg)에 크게 미달함. 국내외 최신 지침은 기존 약제 증량보다 서로 다른 기전의 약제를 저용량 병용하는 것이 강압 효과와 순응도를 높이고 부작용(CCB 증량 시 말초부종 등)을 줄인다고 권고함. 따라서 RAS 억제제+CCB 2제 미조절 시 티아지드 또는 티아지드 유사 이뇨제(chlorthalidone)를 추가한 3제 병용이 표준임. Metoprolol은 강제적 적응증이 없고 맥박(60회/분)이 낮아 부적절하며, minoxidil은 부작용이 커 저항성 고혈압 후속 단계에만 제한 고려함. 기존 해설은 타당하며 서맥 감별점과 저용량 3제 우선 원칙을 보강함.[4][5][8][9]\n[참고지침] 대한고혈압학회 고혈압 진료지침 제6판(2026), 제5판(2022), ESC 고혈압 진료지침(2024)\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "그림 8 혈압의 정도와 심뇌혈관 위험도에 따른 단일 또는 병용약의 선택"
  ],
@@ -44,5 +44,14 @@
  "images": [],
  "explanation_images": [
   "exam/images/2024-exam-2/p0050-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T15:58:48.395Z",
+   "chars": 511
+  }
  ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "복기기반-KMC제작문제\n[*제: 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 2\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n비흡연자와 가족력이 없으므로 COPD가능성은 낮습니다\nFEV1/FVC 65% (폐쇄성)인데 기관지확장제 검사후에 15% 증가했으므로 천식으로 볼 수 있겠습니다.\n경증 천식의 치료는 예전에는 SABA였지만 GINA가이드라인에서 As Needed Lowdose\nICS+Formoterol 로 바뀌었습니다. 따라서 답은 2번\n\n4] 오답선지 해설 By KMC :\n1. 고용량 ICS(흡입 스테로이드) 단독 : 폐렴에서 쓰죠\n3. 필요 시 단독 SABA : 이제는 단독치료는 금기입니다\n4. Montelukast 등 류코트리엔 수용체 길항제 : 추가로 Add하기 좋습니다만 1차치료제 아님\n5. 경구 스테로이드 단독 : Step 5...\n\n5] 채팅방 복기내용\n젊은여자 천식치료 ICS-SABA\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "복기기반-KMC제작문제\n[*제: 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 2\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n비흡연자와 가족력이 없으므로 COPD가능성은 낮습니다\nFEV1/FVC 65% (폐쇄성)인데 기관지확장제 검사후에 15% 증가했으므로 천식으로 볼 수 있겠습니다.\n경증 천식의 치료는 예전에는 SABA였지만 GINA가이드라인에서 As Needed Lowdose\nICS+Formoterol 로 바뀌었습니다. 따라서 답은 2번\n\n4] 오답선지 해설 By KMC :\n1. 고용량 ICS(흡입 스테로이드) 단독 : 폐렴에서 쓰죠\n3. 필요 시 단독 SABA : 이제는 단독치료는 금기입니다\n4. Montelukast 등 류코트리엔 수용체 길항제 : 추가로 Add하기 좋습니다만 1차치료제 아님\n5. 경구 스테로이드 단독 : Step 5...\n\n5] 채팅방 복기내용\n젊은여자 천식치료 ICS-SABA\n\n6] 참고개념 : -\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답: 2) 저용량 ICS + Formoterol.\n[보강] 주 2~3회 증상을 보이는 성인 경증 천식(Step 1~2)에서 최신 지침은 Track 1 선호 전략으로 필요 시 저용량 ICS-formoterol을 권고함. 속효성 기관지확장제인 formoterol과 ICS가 동시 투여되어 염증 억제와 중증 악화 예방 효과가 우수함. 기존 해설은 \"고용량 ICS 단독은 폐렴에서 쓴다\"고 했으나 명백한 오류임. ICS는 폐렴 치료제가 아니며 오히려 폐렴 위험을 높일 수 있음. SABA 단독(3번)은 악화 위험 증가로 금지되며, LTRA(4번)는 ICS 대비 효능이 열등하고 경구 스테로이드(5번)는 초기 유지요법으로 부적절함.[1]\n[참고지침] 대한결핵 및 호흡기학회 천식 진료지침(2026), 대한천식알레르기학회 한국 천식 진료지침(2022), GINA(2025).[1][2][3]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "Montelukast 등 류코트리엔 수용체 길항제",
   "경구 스테로이드 단독"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:03:53.083Z",
+   "chars": 457
+  }
+ ]
 }

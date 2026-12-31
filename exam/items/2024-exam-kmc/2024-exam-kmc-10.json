@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 4\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n원본족보는 베르니케를 묻는 거여서 보기를 살짝 변형해보았습니다.\n베르니케 병증은 응급으로 티아민을 투여해야 하며, 3개월에서 1 년에 걸쳐 서서히 회복됩니다.\n\n4] 오답선지 해설 By KMC :\n1 .Naltrexone : 알코올 의존증 치료제(금주 보조제)로, 음주 욕구를 줄이는 데 사용\n2. Haloperidol : 신경학적 증상을 보이고 있으므로 비적절\n3. Acamprosate : 만성 음주로 인한 급성 신경학적 문제에는 효과가 없음\n5. Chlordiazepoxide: BDZ, 알코올 금단 증상(예: 불안, 진전, 발작)을 완화하기 위해 사용\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n원본족보 : 술 마시고 베르니케 증상. 티아민\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 4\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n원본족보는 베르니케를 묻는 거여서 보기를 살짝 변형해보았습니다.\n베르니케 병증은 응급으로 티아민을 투여해야 하며, 3개월에서 1 년에 걸쳐 서서히 회복됩니다.\n\n4] 오답선지 해설 By KMC :\n1 .Naltrexone : 알코올 의존증 치료제(금주 보조제)로, 음주 욕구를 줄이는 데 사용\n2. Haloperidol : 신경학적 증상을 보이고 있으므로 비적절\n3. Acamprosate : 만성 음주로 인한 급성 신경학적 문제에는 효과가 없음\n5. Chlordiazepoxide: BDZ, 알코올 금단 증상(예: 불안, 진전, 발작)을 완화하기 위해 사용\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n원본족보 : 술 마시고 베르니케 증상. 티아민\n\n6] 참고개념 : -\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 4 맞음. 새 정답 4) Thiamine.\n[보강] 만성 음주, 영양실조, 안구운동 이상(복시), 보행 실조, 기억력 장애가 있어 Wernicke 뇌병증의 삼징(안구, 운동실조, 정신상태 변화)에 해당함. CT와 혈액검사가 정상이어도 진단은 임상적으로 하며 배제하지 않음. 치료는 포도당 투여 전에 정맥 thiamine을 먼저, 충분 용량으로 투여해야 함. 포도당을 먼저 주면 악화될 수 있음. 오답은 다음과 같음. 1) Naltrexone과 3) Acamprosate는 금주 유지 약물임. 2) Haloperidol은 불필요하고 경련역치를 낮춤. 5) Chlordiazepoxide는 금단증상용인데 이 환자는 금단 소견이 없음. 기존 해설의 \"3개월~1년에 걸쳐 회복\"은 정확한 근거 없는 서술이라 시험 포인트로 삼지 않는 것이 좋음. 방치하면 Korsakoff 증후군으로 진행함. 이 항목은 이번 검색으로 별도 근거를 확보하지 못했고 표준 교과서 지식에 근거함.\n[참고지침] EFNS 및 영국 RCP 알코올 관련 Wernicke 뇌병증 치료 권고(교과서적 표준), 국내 별도 지침 없음\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정",
@@ -34,5 +34,14 @@
   "chlordiazepoxide"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['naltrexon', 'thiamin'] extra=['naltrexone', 'thiamine']"
+ "rewrite_reject": "token_mismatch missing=['naltrexon', 'thiamin'] extra=['naltrexone', 'thiamine']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:00:30.506Z",
+   "chars": 569
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "복기기반-KMC제작문제\n[*제 답안과 해설이 정답은 아닙니다. 문제들에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 4\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n환자의 경우 대상포진은 이미 호전되었습니다. 항바이러스는 대상포진 급성기 치료에 사용하며 현 재 환자가 호소하는 통증은 대상포진후 신경병성 통증입니다. 따라서 1차적으로 GBP를 사용합니 다.\n\n4] 오답선지 해설 By KMC :\n1. Acyclovir : 항바이러스 치료는 필요하지 않습니다 (1달전에 대상포진...)_\n2. Amoxicillin : 신경병성통증에 효과 없음\n3. Minocycline : 신경병성통증에 효과 없음\n5. Acetaminophen : GBP가 1차치료제입니다. AAP는 효과 떨어짐...\n5] 채팅방 복기내용\n1개월 전 대상포진 할아버지, dermatome 따라서 왼쪽 등, 가슴에 수포 사진 주어짐\n지금은 피부는 증상 없는데 통증이 남아있다, 대상포진후 신경통이라 gbp\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "복기기반-KMC제작문제\n[*제 답안과 해설이 정답은 아닙니다. 문제들에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 4\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n환자의 경우 대상포진은 이미 호전되었습니다. 항바이러스는 대상포진 급성기 치료에 사용하며 현 재 환자가 호소하는 통증은 대상포진후 신경병성 통증입니다. 따라서 1차적으로 GBP를 사용합니 다.\n\n4] 오답선지 해설 By KMC :\n1. Acyclovir : 항바이러스 치료는 필요하지 않습니다 (1달전에 대상포진...)_\n2. Amoxicillin : 신경병성통증에 효과 없음\n3. Minocycline : 신경병성통증에 효과 없음\n5. Acetaminophen : GBP가 1차치료제입니다. AAP는 효과 떨어짐...\n5] 채팅방 복기내용\n1개월 전 대상포진 할아버지, dermatome 따라서 왼쪽 등, 가슴에 수포 사진 주어짐\n지금은 피부는 증상 없는데 통증이 남아있다, 대상포진후 신경통이라 gbp\n6] 참고개념 : -\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **4번은 타당하다. 새 정답: 4) Gabapentin**. 사진은 편측 흉부 피부절을 따라 분포한 대상포진 병변으로 보이며, 피부 병변이 호전된 뒤 지속되는 통증은 대상포진 관련 신경병성 통증에 합당하다. 엄밀히는 대상포진후신경통을 발진 후 3개월 이상으로 정의하기도 하나, 시험의 1개월 기준에서는 조기 대상포진후신경통으로 판단한다.\n\n[보강] Gabapentin과 pregabalin은 대상포진후신경통의 대표적 1차 약제이다. Acyclovir는 급성 대상포진의 항바이러스 치료제로, 이미 피부 병변이 호전된 뒤 지속되는 통증에는 효과적인 선택이 아니다. Acetaminophen은 일반적인 통증에는 사용할 수 있으나 신경병성 통증에는 효과가 제한적이다. 75세에서는 gabapentin의 어지럼, 졸림, 보행장애 및 낙상 위험을 고려하여 저용량으로 시작하고 신기능에 따라 감량한다.[5][7][13]\n\n[참고지침] European consensus-based S2k Guideline on the Management of Herpes Zoster, 2016; S2k Guidelines for the Diagnosis and Treatment of Herpes Zoster and Postherpetic Neuralgia, 2020; NeuPSIG neuropathic pain recommendations.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "옆구리 부위에 띠 모양으로 붉은 발진과 물집이 생긴 피부 병변 사진"
  ],
@@ -42,5 +42,14 @@
   "Gabapentin",
   "Acetaminophen"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:07:16.538Z",
+   "chars": 695
+  }
+ ]
 }

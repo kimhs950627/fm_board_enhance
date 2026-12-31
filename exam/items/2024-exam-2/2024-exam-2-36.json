@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n전형적인 TIA입니다. 24시간이내에 회복되었으니 임상적으로 TIA라고 볼 수 있고 이미 증상이 사라져서 tPA는 필요치 않습니다.\nTIA후에는 뇌졸중 위험이있어서 항혈소판치료(아스피린)을 통한 뇌졸중 2차예방을 시작하는 것이 좋겠습니다. Aspirin 단독 or DAPT를 고려해볼만 하겠습니다만 보통은 아스피린씁니다.\n4] 오답 선지 해설 By KMC:\n1. observation : stroke risk있어서 적극적 예방조치 시행해야합니다.\n3. wafarin: AF를 문제에서 줬으면 와파린입니다만 그렇지 않다면 아스피린부터\n4. tPA : 증상이 회복되면 적응증이 아닙니다.\n5.lowe molecular heparin : 마찬가지로....\n \nTIA상황에서 쓰진 않습니다.\n5] 채팅방 복기내용\n12시간이라 아스피린임\n6] 참고개념 :\n해설",
- "explanation_source": "KMC",
+ "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n전형적인 TIA입니다. 24시간이내에 회복되었으니 임상적으로 TIA라고 볼 수 있고 이미 증상이 사라져서 tPA는 필요치 않습니다.\nTIA후에는 뇌졸중 위험이있어서 항혈소판치료(아스피린)을 통한 뇌졸중 2차예방을 시작하는 것이 좋겠습니다. Aspirin 단독 or DAPT를 고려해볼만 하겠습니다만 보통은 아스피린씁니다.\n4] 오답 선지 해설 By KMC:\n1. observation : stroke risk있어서 적극적 예방조치 시행해야합니다.\n3. wafarin: AF를 문제에서 줬으면 와파린입니다만 그렇지 않다면 아스피린부터\n4. tPA : 증상이 회복되면 적응증이 아닙니다.\n5.lowe molecular heparin : 마찬가지로....\n \nTIA상황에서 쓰진 않습니다.\n5] 채팅방 복기내용\n12시간이라 아스피린임\n6] 참고개념 :\n해설\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 2번은 **대체로 맞다**. 새 정답은 **2) aspirin**이다. 다만 현재는 24시간 이내 회복만으로 TIA를 확정하지 않고, 확산강조 MRI에서 급성 경색이 없음을 확인하는 조직 기반 정의를 우선한다. 보기 중에서는 급성 항혈소판치료가 가장 적절하다.  \n[보강] 일측 감각·운동장애가 갑자기 발생 후 완전히 회복된 고위험 TIA로, 단순 관찰이나 혈전용해제·저분자량 헤파린은 적절하지 않다. 증상 소실 후 12시간이므로 tPA 적응증은 아니다. 응급 뇌영상, 경동맥·뇌혈관 영상, 심전도 및 심방세동 평가가 필요하다. ABCD2 점수가 4 이상이고 출혈 및 심방세동이 배제되면 단기간 아스피린-클로피도그렐 병용을 고려할 수 있으나, 제시된 정보만으로는 아스피린 단독이 정답이다.[9][7]  \n[참고지침] Japan Stroke Society Guideline 2021(2022); American Heart Association TIA Scientific Statement 2023.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [
   "제작문제"
@@ -39,5 +39,14 @@
   "low molecular heparin"
  ],
  "rewrite": "raw",
- "answer_restored": "2"
+ "answer_restored": "2",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T15:56:45.893Z",
+   "chars": 517
+  }
+ ]
 }

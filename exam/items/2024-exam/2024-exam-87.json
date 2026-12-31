@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "족보문제 가져왔습니다 High-Grade Dysplasia는 적극적인 처치인 내시경적 절제가 답이 되겠습니다.\n오답선지 해설: 1) 경과관찰, High-Grade는 제거해야합니다 2) 5년후 대장내시경, 마찬가지로 우선 제거후에 1년내 추적검사 4) 좌결장반절제술, diffuse일때 고려 5) 전결장절제술 : 가족성용종일때 고려",
- "explanation_source": "KMC",
+ "explanation": "족보문제 가져왔습니다 High-Grade Dysplasia는 적극적인 처치인 내시경적 절제가 답이 되겠습니다.\n오답선지 해설: 1) 경과관찰, High-Grade는 제거해야합니다 2) 5년후 대장내시경, 마찬가지로 우선 제거후에 1년내 추적검사 4) 좌결장반절제술, diffuse일때 고려 5) 전결장절제술 : 가족성용종일때 고려\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 정답은 3) 내시경적 제거임. 두 용종 모두 생검에서 국소 고도이형성을 보였으므로, 깊은 점막하 침윤이 의심되는 소견이 없다면 내시경으로 완전히 절제하고 절제 표본을 평가함.[10]\n\n[보강] 생검은 병변 일부만 평가하므로, 절제 표본에서 침윤암 유무와 절제연을 확인해야 함. 고도이형성 자체는 결장절제술의 적응증이 아님. 양질의 대장내시경에서 두 병변을 완전히 절제했다면 국내 지침상 추적 대장내시경은 3년 후임. 두 병변의 고도이형성과 S상결장 선종의 크기 15 mm는 각각 고위험 소견임. 기존 해설의 ‘1년 내 추적’은 완전 절제 후의 표준 권고가 아님.[10][11]\n\n[참고지침] 국내 폴립 절제 후 추적대장내시경검사 진료지침 개정안(2022), 유럽소화기내시경학회(ESGE) 대장 폴립절제·내시경 점막절제 지침(2024).[10][12]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -31,5 +31,14 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['colon', 'dysplasia', 'polyp', 'sig'] extra=['sigmoid', 'transverse']",
- "image_note": "그림(원문 참조)"
+ "image_note": "그림(원문 참조)",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T15:55:23.451Z",
+   "chars": 440
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "2. 아픽사반",
  "answer_source": "가답안",
- "explanation": "현재 증상 없으므로 발작성 AF에 대해서 뇌졸중예방을위한 항응고제치료가 필요 1차 치료는 와파린에 비해 용량조절이 쉽고 bleeding risk가 낮은 DOAC/NOAC을 사용합니다.",
- "explanation_source": "KMC",
+ "explanation": "현재 증상 없으므로 발작성 AF에 대해서 뇌졸중예방을위한 항응고제치료가 필요 1차 치료는 와파린에 비해 용량조절이 쉽고 bleeding risk가 낮은 DOAC/NOAC을 사용합니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답은 2) 아픽사반임.\n[보강] 사진1은 P파가 없고 R-R 간격이 불규칙한 협폭 QRS 빈맥(심실반응 약 130회/분)이며 기저선이 잔물결치듯 떨림. 심방세동(AF) 빠른 심실반응에 해당함. 사진2는 증상이 사라진 뒤 P파가 보이고 R-R이 규칙적인 정상 동리듬임. 따라서 자연 회복되는 발작성 AF로 판단함. CHA2DS2-VASc 점수는 연령 65~74세 1점, 고혈압 1점, 당뇨 1점으로 3점임. 남자는 2점 이상이면 경구 항응고제가 권고됨. 리듬이 정상으로 돌아왔어도 AF 부담과 무관하게 뇌졸중 위험에 따라 항응고함. 비판막성 AF에서는 와파린보다 DOAC이 우선이고, 아픽사반은 출혈 위험이 낮은 편임. 오답 보기는 다음과 같음. 아스피린과 클로피도그렐은 AF 뇌졸중 예방에 효과가 부족하고 출혈 위험은 비슷함. 실로스타졸은 항혈소판제로 AF 예방에 쓰지 않음. 저분자량헤파린은 급성기 단기 가교용이고 장기 치료제가 아님. 혈압 96/74는 경계 수준이나, 현재 증상이 없고 동리듬이므로 응급 전기충격은 필요 없음. 해설의 \"발작성 AF에 항응고 필요\"는 맞지만, 사진 소견(AF→동리듬)과 CHA2DS2-VASc 점수를 함께 적어야 함.\n[참고지침] 2023 ACC/AHA/ACCP/HRS 심방세동 진료지침, 2024 ESC 심방세동 진료지침, 대한부정맥학회 심방세동 진료지침(국내 DOAC 우선 권고 포함).\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "심전도 <사진1>",
   "심전도 <사진2>"
@@ -47,5 +47,14 @@
  "images": [
   "exam/images/2024-exam-2/p0064-m1.webp",
   "exam/images/2024-exam-2/p0064-m2.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:58:49.037Z",
+   "chars": 705
+  }
  ]
 }

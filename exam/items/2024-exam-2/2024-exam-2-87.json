@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "비정형 자궁내막 증식증입니다. 자궁내막암으로 진행할위험이 높으므로\n보존적치료(자궁적출술X)를 원한다면 에스트로겐의 과도한 자궁내막증식을 억제하는 프로게스테론\n이 답이 되겠습니다.\n2. 에스트로겐 : 금기\n3. GnRH 작용제(GnRH agonist) : 자궁내막증 치료에 쓰긴하는데 1차선택은 아닙니다.\n4. 타목시펜(Tamoxifen) : 타목시펜이 자궁내막증식 부작용을 일으킵니다.\n5. Prednisolone: 효과 없습니다 (자궁내막증식과 무관)",
- "explanation_source": "KMC",
+ "explanation": "비정형 자궁내막 증식증입니다. 자궁내막암으로 진행할위험이 높으므로\n보존적치료(자궁적출술X)를 원한다면 에스트로겐의 과도한 자궁내막증식을 억제하는 프로게스테론\n이 답이 되겠습니다.\n2. 에스트로겐 : 금기\n3. GnRH 작용제(GnRH agonist) : 자궁내막증 치료에 쓰긴하는데 1차선택은 아닙니다.\n4. 타목시펜(Tamoxifen) : 타목시펜이 자궁내막증식 부작용을 일으킵니다.\n5. Prednisolone: 효과 없습니다 (자궁내막증식과 무관)\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 1번은 맞음. 새 정답은 1) 프로게스테론(프로게스틴)임.\n[보강] 비정형 증식증(EIN)은 자궁적출술이 근치 치료임. 수술을 원하지 않거나 어려우면 프로게스틴(경구나 LNG-IUD)과 면밀한 추적을 시행함. 자궁내막 암이 동반되지 않았는지 먼저 배제해야 함. 기존 해설대로 2)번 에스트로겐은 금기이고, 4)번 타목시펜은 증식증의 원인 약물임. 타목시펜은 자궁내막 증식·암 위험을 높이며, 증식증이 생기면 타목시펜 사용을 재평가해야 함. 5)번은 무관함. 3)번 GnRH 작용제는 2차 옵션 정도임. 유방암 병력이 있으면 LNG-IUS의 장기 효과가 불확실해 RCOG는 권장하지 않고, 경구 프로게스틴을 우선 고려함. 12개월간 반응이 없거나 병변이 지속되면 자궁적출술을 권고함.[5][6][7][8][9]\n[참고지침] ACOG Clinical Consensus 2023(EIN/AEH). RCOG Green-top 67(2016). ACOG Committee Opinion 601(2014, 2024 재확인). 가이드라인 비교 리뷰(2025).[5][7][8][9]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정",
@@ -40,5 +40,14 @@
   "Prednisolone"
  ],
  "rewrite": "raw",
- "answer_restored": "1"
+ "answer_restored": "1",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:59:53.350Z",
+   "chars": 556
+  }
+ ]
 }

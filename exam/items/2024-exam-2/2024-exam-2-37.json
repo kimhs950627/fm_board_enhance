@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "기저질환 복원이 안되긴했는데 와파린 복용중입니다. 이 상태에서 신경학적(발음어눌)+심한두통과 고혈압을 줬다면, 두개내출혈 (ICH)가능성을 고려하고 빠르게 Brain CT를 찍어봐야겠습니다. 1) brain MRI : MRI는 급성출혈여부를 신속히 확인하는 용도가 아닙니다. 2) 척수천자 : SAH가 의심되는데 CT에서는 음성이나 임상양상으로 의심될때 2차적으로 시행합니다. 3) MRA : 혈관구조파악... 급성출혈여부아님 4) Carotid CT: 상관없는선지",
- "explanation_source": "KMC",
+ "explanation": "기저질환 복원이 안되긴했는데 와파린 복용중입니다. 이 상태에서 신경학적(발음어눌)+심한두통과 고혈압을 줬다면, 두개내출혈 (ICH)가능성을 고려하고 빠르게 Brain CT를 찍어봐야겠습니다. 1) brain MRI : MRI는 급성출혈여부를 신속히 확인하는 용도가 아닙니다. 2) 척수천자 : SAH가 의심되는데 CT에서는 음성이나 임상양상으로 의심될때 2차적으로 시행합니다. 3) MRA : 혈관구조파악... 급성출혈여부아님 4) Carotid CT: 상관없는선지\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 5번은 **맞다**. 정답은 **5) brain CT**, 정확히는 조영제를 사용하지 않는 응급 뇌 CT이다.  \n[보강] 와파린 복용 중 갑작스러운 구음장애, 심한 두통, 혈압 180/110 mmHg는 뇌내출혈 또는 지주막하출혈을 우선 배제해야 하는 상황이다. 따라서 가장 먼저 비조영 뇌 CT를 시행하며, 동시에 INR을 확인한다. CT에서 출혈이 확인되면 와파린 중단과 신속한 역전치료를 검토한다. CT가 음성이어도 임상적으로 지주막하출혈 의심이 높으면 추가 혈관영상 또는 요추천자를 고려할 수 있지만, MRI·MRA는 초기 우선 검사가 아니다.  \n[참고지침] 2022 AHA/ASA Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage; 2023 AHA TIA Scientific Statement.[7][12]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "brain CT"
  ],
  "rewrite": "raw",
- "answer_restored": "5"
+ "answer_restored": "5",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T15:56:45.906Z",
+   "chars": 472
+  }
+ ]
 }

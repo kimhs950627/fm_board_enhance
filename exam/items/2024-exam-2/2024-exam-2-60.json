@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "사실 완전 같은케이스는 아닙니다만 이러한 느낌이였습니다 2교시-Q60. 첨부된 사진은 Thoracic Aortic Aneurysm with Rupture 입니다. 하행 흉부 대동맥류가 파열되어 하부 기관과 두 주 기관지를 압박한 케이스입니다. 이러한 케이스도 있다는것을 참고하시면 되겠습니다. 오답선지 해설 By KMC : 해설참고",
- "explanation_source": "KMC",
+ "explanation": "사실 완전 같은케이스는 아닙니다만 이러한 느낌이였습니다 2교시-Q60. 첨부된 사진은 Thoracic Aortic Aneurysm with Rupture 입니다. 하행 흉부 대동맥류가 파열되어 하부 기관과 두 주 기관지를 압박한 케이스입니다. 이러한 케이스도 있다는것을 참고하시면 되겠습니다. 오답선지 해설 By KMC : 해설참고\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 2번은 맞음. 새 정답도 2) 대동맥 파열임.\n\n[보강] 사진 소견은 3칸으로 나뉨. (a) 흉부 X-ray는 종격동이 넓고 좌측 흉곽이 뿌옇게 보이며, 흉관과 라인이 삽입되어 있음. (b) 조영 CT 축상면에는 하행 흉부대동맥이 크게 확장되어 있음. 대동맥 주변에 혈종이 있고, 좌측 흉강에 고음영 액체(혈흉)가 차 있으며 폐가 눌려 있음. (c) 관상면에서도 대동맥류가 보이고, 그 옆 좌측 흉강에 액체가 있으며 흉관이 들어가 있음. 즉 흉부대동맥류가 파열되어 혈흉이 생긴 소견임. 2022 ACC/AHA는 파열을 자유 파열 또는 피포 파열로 구분하며, 혈흉이나 대동맥 주위 혈종이 늘어나는 소견을 파열 징후로 봄. 기존 해설은 기관과 주기관지 압박을 언급했는데, 이 사진에서는 혈흉과 폐 압박이 핵심이므로 부정확함. 오답 선지는 다음과 같음. 1) 박리는 내막 편(intimal flap)과 진강·위강이 보여야 하는데 그런 소견이 없음. 3) 폐색과 4) 협착은 관강이 좁아지거나 막히는 병변이라 확장된 동맥류와 맞지 않음. 5) 폐색전증은 폐동맥 내 충만결손이 있어야 하는데 이 사진에는 없음. 치료는 혈역학이 안정적이고 해부학적으로 적합하면 개흉 수술보다 TEVAR를 권고함.[1][2]\n\n[참고지침] 2022 ACC/AHA 대동맥질환 진단·관리 지침(Circulation 2022). 한국 지침은 이 항목에 대해 확인하지 못했음.[1][2]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "CT 사진 (a)(b)(c) 언급"
  ],
@@ -43,5 +43,14 @@
  "image_note": "원문 그림 메모: CT 사진 (a)(b)(c) 언급",
  "images": [
   "exam/images/2024-exam-2/p0061-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:58:32.231Z",
+   "chars": 714
+  }
  ]
 }

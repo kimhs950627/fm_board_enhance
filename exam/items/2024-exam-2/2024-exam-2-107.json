@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. CT는 신경색 CT 가져왔습니다. Wedge-Shaped renal infarct 전형적인 신경색 CT입니다. 치료는 항응고치료 강화(와파린 복용 중이므로 DPAT로 변경) 정도 생각해 볼 수 있겠습니다.",
- "explanation_source": "KMC",
+ "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. CT는 신경색 CT 가져왔습니다. Wedge-Shaped renal infarct 전형적인 신경색 CT입니다. 치료는 항응고치료 강화(와파린 복용 중이므로 DPAT로 변경) 정도 생각해 볼 수 있겠습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 2번은 맞음. 새 정답도 2) 신경색(renal infarction)임. 이미지는 CT 소견이며, 우측 신장 쪽 병변에 표시가 있음. 임상 양상과 일치함.\n\n[보강] 70세 남자, 심방세동, 와파린 복용 중, 갑작스러운 옆구리 통증, 백혈구 증가와 CRP 상승, 소변검사 정상이 단서임. 신경색은 65세 이상, 남성, 심방세동에서 위험이 높음. 소변 잠혈이 없어도 배제되지 않음. 구조적 손상이 생기기까지 수 시간이 걸려 초기 소변검사에서 혈뇨가 안 보일 수 있음. LDH 상승과 정상 AST/ALT 소견이 진단을 시사함. 신장결석, 신우신염, 신농양도 옆구리 통증과 염증 소견을 보일 수 있음. 다만 소변 이상이 없고 심방세동이 있으면 신경색이 우선임. CT 진단 기준은 쐐기 모양 관류 결손이며, 피질 테두리 징후(cortical rim sign)는 있을 수도 있고 없을 수도 있음. 종괴 효과나 심한 신주위 지방 침윤은 없음. 기존 해설의 \"DPAT\"는 오타로 보이며, DOAC을 의도한 것으로 보임. 와파린 복용 중 발생했으므로 INR 확인과 순응도 점검이 필요함. 치료는 항응고요법이 중심이고, 늦게 내원하면 재관류 치료의 이득이 적음. DOAC 전환은 가능한 선택지로 볼 수 있음. 심방세동 환자에서 DOAC이 와파린보다 안전하고 효과적이라는 근거가 있음. 다만 이는 신경색 자체에 대한 직접 근거가 아니라 심방세동 항응고 일반 근거임. 신경색 치료에 DOAC과 와파린을 직접 비교한 지침은 확인하지 못함.[1][2][3]\n\n[참고지침] 한국 전문 지침은 찾지 못함. StatPearls Renal Infarction(2024), 신경색 응급실 예측인자 연구(2021), COMBINE AF 메타분석(Circulation 2023)을 참고함. 이 중 지침은 없고 리뷰와 연구 논문임.[1][2][3]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "신경색 CT (Wedge-shaped renal infarct)"
  ],
@@ -46,5 +46,14 @@
  "image_note": "원문 그림 메모: 신경색 CT (Wedge-shaped renal infarct)",
  "images": [
   "exam/images/2024-exam-2/p0108-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:55:23.402Z",
+   "chars": 915
+  }
  ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안 by KMC",
- "explanation": "복기기반-KMC제작문제\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 4\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n불안장애의 일종인 수행불안입니다. 당연히 답은 즉각적인 완화를 제공하는 BB겠지요?\n\n4] 오답선지 해설 By KMC :\n1. Clonazepam : BDZ, 졸림 및 인지기능저하 유발가능, 특히 공연직전에 쓰면 집중력저하유발가능\n2. Alprazolam : BDZ, 졸림 및 인지기능저하 유발가능, 특히 공연직전에 쓰면 집중력저하유발가능\n3. Sertraline : SSRI, 효과올라오는데 2-3주 걸립니다\n5. Buspirone : GAD에 쓰긴하는데 SSRI처럼 효과발현까지 오래걸립니다.\n\n5] 채팅방 복기내용\n#. 30대 피아니스트. 무대 설 때 너무 떨림. 무대 전 투여할 약물?\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "복기기반-KMC제작문제\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 4\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n불안장애의 일종인 수행불안입니다. 당연히 답은 즉각적인 완화를 제공하는 BB겠지요?\n\n4] 오답선지 해설 By KMC :\n1. Clonazepam : BDZ, 졸림 및 인지기능저하 유발가능, 특히 공연직전에 쓰면 집중력저하유발가능\n2. Alprazolam : BDZ, 졸림 및 인지기능저하 유발가능, 특히 공연직전에 쓰면 집중력저하유발가능\n3. Sertraline : SSRI, 효과올라오는데 2-3주 걸립니다\n5. Buspirone : GAD에 쓰긴하는데 SSRI처럼 효과발현까지 오래걸립니다.\n\n5] 채팅방 복기내용\n#. 30대 피아니스트. 무대 설 때 너무 떨림. 무대 전 투여할 약물?\n\n6] 참고개념 : -\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 4번 맞음. 새 정답은 4) Propranolol.\n[보강] 공연 전 수행불안(performance anxiety, 사회불안장애의 수행형)임. 이 경우 공연 30~60분 전에 propranolol 10~40 mg을 필요시 1회 투여하는 것이 표준임. 교감신경 증상(두근거림, 떨림)을 차단하고 인지 기능에는 영향이 적음. 오답 근거는 다음과 같음. 벤조디아제핀(clonazepam, alprazolam)은 진정·정신운동 저하가 있어 연주에 불리하고 의존 위험도 있음. sertraline과 buspirone은 효과가 나오기까지 수 주가 걸려 일회성 상황에 맞지 않음. 이 약들은 만성 범불안·전반적 사회불안에 쓰는 약임. 금기는 천식, 심한 서맥, 방실차단이며, 당뇨 환자에서는 저혈당 증상이 가려질 수 있음. 이번 근거는 일반 임상 지식에 기반하며, 이번 검색으로 별도 지침 인용은 확인하지 않음.\n[참고지침] 대한불안의학회/대한신경정신의학회 불안장애 치료 권고안, APA 사회불안장애 약물치료 문헌(연도 특정 곤란)\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "Propranolol",
   "Buspirone"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:01:49.923Z",
+   "chars": 530
+  }
+ ]
 }

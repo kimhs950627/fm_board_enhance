@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n수일전부터 다리의 홍반 열감 통증 부종등을 보여줍니다\n사진은 홍반이 뚜렷한데 경계가 명확하지 않네요\n피부 및 피하조직의 세균감염인 Cellulitis 연조직염이 답으로 생각되어집니다\n주 원인균은 Streptococcus, Staphylococcus\n경증은 PO Cephalexin (현실에선 광범위 아목시...)\n\n4] 오답선지 해설 By KMC :\n2) erysipelas : 단독, 경계가 매우 명확한 홍반을 줍니다. Group A 감염\n3) erysipeloid : 유사단독..돼지등이 매개체입니다\n4) acute gout : MTP를 꼈겠죠? 관절이 붓습니다.\n5) erythema nodosum : 하지전면에 압통결절이 보입니다. 배쳇이나 TB 기왕력을 줄거같네요\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n- 이거 셀룰라이트였죠?\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n수일전부터 다리의 홍반 열감 통증 부종등을 보여줍니다\n사진은 홍반이 뚜렷한데 경계가 명확하지 않네요\n피부 및 피하조직의 세균감염인 Cellulitis 연조직염이 답으로 생각되어집니다\n주 원인균은 Streptococcus, Staphylococcus\n경증은 PO Cephalexin (현실에선 광범위 아목시...)\n\n4] 오답선지 해설 By KMC :\n2) erysipelas : 단독, 경계가 매우 명확한 홍반을 줍니다. Group A 감염\n3) erysipeloid : 유사단독..돼지등이 매개체입니다\n4) acute gout : MTP를 꼈겠죠? 관절이 붓습니다.\n5) erythema nodosum : 하지전면에 압통결절이 보입니다. 배쳇이나 TB 기왕력을 줄거같네요\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n- 이거 셀룰라이트였죠?\n\n6] 참고개념 : -\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 1번이 맞음. 정답은 1) cellulitis(연조직염)임.\n\n[보강] 사진을 보면 정강이 부위에 홍반이 있음. 가장자리는 서서히 옅어지고 경계가 불분명함. 일부는 자색조의 반상 병변임. 융기되거나 선명한 경계는 없음. 이 소견이 erysipelas와 가장 크게 다른 점임. cellulitis는 진피 깊은 층과 피하조직을 침범하고 경계가 불분명함. erysipelas는 상부 진피와 림프관의 감염이고 융기되며 경계가 뚜렷함. 다만 임상적으로 둘을 구분하기 어려운 경우가 많고, 치료 원칙은 같음. 발톱무좀(족부 백선)은 피부 장벽을 손상시켜 연조직염의 위험인자로 작용함. 족지간 균열과 백선 여부를 확인하고 치료해야 함. 원인균은 주로 연쇄상구균과 황색포도알균임. 경증이고 전신 징후가 없으면 연쇄상구균을 표적으로 한 항생제를 5일 투여함. 호전이 없으면 연장함. 통증이 소견에 비해 과도하거나 빠르게 진행하면 괴사성 감염을 감별해야 함.[1][2][3][4][5][6]\n\n오답 해설은 다음과 같음.\n- 2) erysipelas: 경계가 뚜렷하고 융기되어야 하는데 사진과 맞지 않음. 기존 해설의 \"Group A 감염\"은 주원인이긴 하나 단독만의 특징은 아님.\n- 3) erysipeloid: Erysipelothrix 감염임. 돼지고기나 생선을 다루는 사람의 손에 생김. 기존 해설의 \"유사단독\"이라는 설명은 맞음.\n- 4) acute gout: 관절 중심의 염증임. 발톱무좀과 관련이 없음.\n- 5) erythema nodosum: 정강이 전면의 압통성 피하 결절임. 이 사진처럼 경계가 불분명한 홍반이 아님. 열감과 부종이 있는 일측성 병변이므로 감염이 우선임.\n\n[참고지침] IDSA 2014 Skin and Soft Tissue Infections 진료지침, BMJ Best Practice 연조직염·단독 2026, StatPearls Cellulitis 2025, UpToDate 성인 연조직염·단독 치료. 한국 지침은 검색에서 확인하지 못해 국제 지침을 근거로 함.[1][2][3][5][6][7]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "다리 피부에 붉은 반점과 부종이 있는 사진"
  ],
@@ -42,5 +42,14 @@
   "acute gout",
   "erythema nodosum"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:04:46.204Z",
+   "chars": 1028
+  }
+ ]
 }

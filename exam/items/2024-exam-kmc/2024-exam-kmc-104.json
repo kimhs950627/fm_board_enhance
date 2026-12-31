@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "복기기반-KMC제작문제\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n두 개의 독립된그룹(A,B)간에 입원기간(연속변수)의 차이를 비교하는 연구입니다.\n두 개 독립그룹평균비교는 Student T Test입니다.\n4] 오답선지 해설 By KMC :\n2. ANOVA test : 3개그룹 (신약,기존약,위약) 비교시 사용\n3. Chi-square test : 범주형변수일 때 사용합니다 (효과 유무 / 남.여 에 따른 차이 등)\n4. Paired t-test : 같은환자를 대상으로 치료 전/후 비교에 사용\n5. Multiple logistic analysis : 다중로지스틱회귀분석,,, 종속변수가 이분법(치료성공.실패 사망.생존) 등 일때사용\n5] 채팅방 복기\n스튜던트t-test이 / FM 통계문제 a,b질환 100명씩 입원기간 차이\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "복기기반-KMC제작문제\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n두 개의 독립된그룹(A,B)간에 입원기간(연속변수)의 차이를 비교하는 연구입니다.\n두 개 독립그룹평균비교는 Student T Test입니다.\n4] 오답선지 해설 By KMC :\n2. ANOVA test : 3개그룹 (신약,기존약,위약) 비교시 사용\n3. Chi-square test : 범주형변수일 때 사용합니다 (효과 유무 / 남.여 에 따른 차이 등)\n4. Paired t-test : 같은환자를 대상으로 치료 전/후 비교에 사용\n5. Multiple logistic analysis : 다중로지스틱회귀분석,,, 종속변수가 이분법(치료성공.실패 사망.생존) 등 일때사용\n5] 채팅방 복기\n스튜던트t-test이 / FM 통계문제 a,b질환 100명씩 입원기간 차이\n6] 참고개념 : -\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 1번 일치함. 정답: 1) Student t-test\n[보강] 무작위 배정된 두 독립군(A·B군 각 100명) 간 연속형 변수(입원 기간)의 평균 비교에 해당하는 기본 모수 검정은 독립표본 Student t-test임. ANOVA는 3군 이상 비교, Chi-square는 범주형 변수, Paired t-test는 대응표본, 다중 로지스틱 회귀는 이분형 종속변수에 사용함. 다만 실제 임상연구에서 입원 기간은 우측 치우침 분포가 흔하므로 정규성·등분산성 가정을 검증해 위배 시 Welch t-test나 비모수 검정인 Mann-Whitney U test 적용을 고려해야 함. 기존 해설은 검정 선택은 맞으나 분포 가정 검증과 대안 검정 설명이 보강되어야 함.[14][15][16]\n[참고지침] SAMPL 의학통계 보고 지침 (Lang & Altman, 2013/2015), CONSORT 2025 무작위배정 임상시험 보고 지침 (2025).[14][16][17][18]\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "Paired t-test",
   "Multiple logistic analysis"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:00:55.657Z",
+   "chars": 498
+  }
+ ]
 }

@@ -10,8 +10,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "편두통 치료를 묻는 문제입니다. 5년전부터 지속되는 느낌이라 예방치료를 골라야겠습니다. 특별한 금기가 없다면 예방약은 1차로 BB입니다. (이외에 항경련제, TCA, CCB등이 가능)",
- "explanation_source": "KMC",
+ "explanation": "편두통 치료를 묻는 문제입니다. 5년전부터 지속되는 느낌이라 예방치료를 골라야겠습니다. 특별한 금기가 없다면 예방약은 1차로 BB입니다. (이외에 항경련제, TCA, CCB등이 가능)\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 정답은 4) 프로프라놀롤.  \n[보강] 반복되는 박동성 두통에 빛·소리 과민과 일상 기능 저하가 동반돼 편두통에 합당함. 대한두통학회는 성인의 삽화성 편두통 예방에 프로프라놀롤을 강하게 권고함. 수마트립탄과 이부프로펜은 급성 발작 치료제이며, 코데인은 예방약이 아님. 기존 해설처럼 ‘5년 지속’만으로 예방치료를 결정하지는 않음. 실제로는 월 두통일수, 장애 정도, 생활습관 조정과 급성기 치료에도 남는 부담을 평가함. 발작 빈도가 제시되지 않아 삽화성과 만성은 구분할 수 없음.[4][5]\n[참고지침] 대한두통학회 성인 편두통 예방 약물치료 임상진료지침(2025).[4]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -34,5 +34,14 @@
   "프로프라놀롤"
  ],
  "rewrite": "raw",
- "answer_restored": "4"
+ "answer_restored": "4",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T15:56:16.908Z",
+   "chars": 341
+  }
+ ]
 }

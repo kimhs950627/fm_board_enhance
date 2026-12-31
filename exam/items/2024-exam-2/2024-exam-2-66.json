@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "4\n아마 류마섹션에 빗질힘들다=어깨아프다로 생각합니다\n비슷한 PMR 다발근육통 증후군 족보를 들고왔습니다.\nWBC, ESR 상승 염증반응\nRF- Anti CCP -: RA가능성낮고 HLA-B27 음성으로 AS가능성도 적습니다\n따라서 근력자체는 정상이나 근육통과 뻣뻣함을 호소하는 (그래서 24국시에서는 빗질이 힘든)다발근육통증후군을 의심해볼수있겠습니다. (다발근육통증증후군의경우 GCA거대세포동맥염을 동반하는경우가 흔하며, 치료는 Steroid 입니다. steroid치료후 1-2일내에 급격히 호전됩니다. GCA동반시 고용량 스테로이드가 답이되겠습니다.\n가답안 by KMC\n1) ibuprofen: NSAIDs는 증상완화만\n2) sulfasaslazine : RA치료제죠 PMR에 효과없음\n3) methotrexate : RA치료제죠 PMR 1차치료제가이님\n4) prednisolone : PMR 1차치료제\n5) colchicine : 통풍치료제",
- "explanation_source": "KMC",
+ "explanation": "4\n아마 류마섹션에 빗질힘들다=어깨아프다로 생각합니다\n비슷한 PMR 다발근육통 증후군 족보를 들고왔습니다.\nWBC, ESR 상승 염증반응\nRF- Anti CCP -: RA가능성낮고 HLA-B27 음성으로 AS가능성도 적습니다\n따라서 근력자체는 정상이나 근육통과 뻣뻣함을 호소하는 (그래서 24국시에서는 빗질이 힘든)다발근육통증후군을 의심해볼수있겠습니다. (다발근육통증증후군의경우 GCA거대세포동맥염을 동반하는경우가 흔하며, 치료는 Steroid 입니다. steroid치료후 1-2일내에 급격히 호전됩니다. GCA동반시 고용량 스테로이드가 답이되겠습니다.\n가답안 by KMC\n1) ibuprofen: NSAIDs는 증상완화만\n2) sulfasaslazine : RA치료제죠 PMR에 효과없음\n3) methotrexate : RA치료제죠 PMR 1차치료제가이님\n4) prednisolone : PMR 1차치료제\n5) colchicine : 통풍치료제\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4번 prednisolone**이다. 50세 이상에서 양측 어깨·골반대 통증과 조조강직, 매우 높은 ESR, 정상 단순촬영은 다발근육통류마티스(PMR)에 합당하다. NSAID는 1차 치료가 아니며 methotrexate는 초기 glucocorticoid 대체제가 아니다.\n\n[보강] 기존 해설의 “근력 자체는 정상”이라는 설명은 제시된 검사만으로 확인된 사실은 아니므로 부정확하다. PMR에서는 통증 때문에 운동이 제한되지만 실제 근력저하는 없어야 하며, CK를 포함해 근염을 감별한다. Prednisolone은 보통 12.5–25 mg/day로 시작하며, 1주 이내 뚜렷한 호전이 없으면 감염·악성종양·근염·류마티스관절염을 재평가한다. 새 두통, 턱 파행, 시각증상이 있으면 거대세포동맥염으로 즉시 평가해야 한다.[11][29]\n\n[참고지침] 2015 EULAR/ACR 다발근육통류마티스 관리 권고안; 2026 영국 류마티스학회 PMR 지침; 2026 독일·오스트리아·스위스 PMR 권고안.[11][9][5]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [
   "가배정"
@@ -39,5 +39,14 @@
   "colchicine"
  ],
  "rewrite": "raw",
- "answer_restored": "4"
+ "answer_restored": "4",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T15:59:03.615Z",
+   "chars": 536
+  }
+ ]
 }

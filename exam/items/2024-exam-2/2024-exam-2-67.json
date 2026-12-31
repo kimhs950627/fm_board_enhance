@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "Anti-SM양성 : 루푸스에 특이적이죠 Anti ds-DNA+, ANA+ 거기에 광괴민성까지 줬네요 SLE가 맞을겁니다 따져보면 광과민성+구강궤양+관절염+신질환+ 면역학적장애, 이미 (11개중) 4개이상 만족합니다. 따라서 답은 SLE",
- "explanation_source": "KMC",
+ "explanation": "Anti-SM양성 : 루푸스에 특이적이죠 Anti ds-DNA+, ANA+ 거기에 광괴민성까지 줬네요 SLE가 맞을겁니다 따져보면 광과민성+구강궤양+관절염+신질환+ 면역학적장애, 이미 (11개중) 4개이상 만족합니다. 따라서 답은 SLE\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 3번 systemic lupus erythematosus(SLE)**이다. 발열, 비미란성 관절염, 광선 노출 후 피부증상, 구강궤양, 백혈구감소, 단백뇨, ANA·항Sm·항dsDNA 양성은 SLE를 강하게 시사한다. 항Sm과 항dsDNA는 특히 특이도가 높은 항체이다.\n\n[보강] 기존 해설의 “11개 중 4개 이상”은 과거 ACR 분류기준에 근거한 설명이다. 현재 2019 EULAR/ACR 분류기준은 ANA 양성을 필수 진입기준으로 하고, 여러 영역의 점수를 합산해 10점 이상이면 분류한다. 이 사례는 관절 침범, 백혈구감소, 단백뇨, 항Sm 또는 항dsDNA로 10점을 넘을 가능성이 높다. 다만 분류기준은 진단기준이 아니므로 단백뇨 정량, 요침사, 보체, 신기능을 확인하고 루푸스신염을 평가해야 한다.[34][38]\n\n[참고지침] 2019 EULAR/ACR SLE 분류기준; 2019 EULAR SLE 관리 권고안; 2025 ACR SLE 치료지침.[34][39][43]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [
   "가배정"
@@ -39,5 +39,14 @@
   "gout"
  ],
  "rewrite": "raw",
- "answer_restored": "3"
+ "answer_restored": "3",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T15:59:03.624Z",
+   "chars": 520
+  }
+ ]
 }

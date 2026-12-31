@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "3개월전부터 우울증증상이 있고 이전에도 치료hx도 있습니다. MDD로 봐도 되겠는데, 체중감소 부작용경험이 있어서 피해야겠습니다. 체중증가 가능성이 있는 약물은 선택 SSRI SNRI NaSSA중 체중증가 가능성이 있는 NaSSA인 mirtazapine이 좋겠습니다.",
- "explanation_source": "KMC",
+ "explanation": "3개월전부터 우울증증상이 있고 이전에도 치료hx도 있습니다. MDD로 봐도 되겠는데, 체중감소 부작용경험이 있어서 피해야겠습니다. 체중증가 가능성이 있는 약물은 선택 SSRI SNRI NaSSA중 체중증가 가능성이 있는 NaSSA인 mirtazapine이 좋겠습니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답: 3) mirtazapine\n[보강] 주요우울장애(MDD)에서 식욕 저하·체중 감소가 동반되거나 과거 항우울제 복용 시 체중 감소로 중단한 병력이 있으면, 식욕 자극과 체중 증가 효과가 뚜렷한 NaSSA 계열 mirtazapine이 1차 약제로 적합함. Fluoxetine(SSRI)과 duloxetine(SNRI)은 초기 식욕 부진·체중 감소 위험이 높아 부적절하며, escitalopram도 체중 회복 효과가 제한적임. Valproic acid는 기분안정제로 단극성 MDD 1차 치료제가 아님. 기존 해설은 타당하나, 투약 시 진정·과도한 체중 증가·대사 이상 모니터링 필요성과 타 보기 감별 근거를 보강함.[1][2]\n[참고지침] 대한우울조울병학회·대한정신약물학회 한국형 우울장애 약물치료 알고리듬(KMAP-DD 2025), 대한의학회·질병관리청 우울증 임상진료지침(2022)\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "escitalopram"
  ],
  "rewrite": "raw",
- "answer_restored": "3"
+ "answer_restored": "3",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T15:58:48.376Z",
+   "chars": 460
+  }
+ ]
 }

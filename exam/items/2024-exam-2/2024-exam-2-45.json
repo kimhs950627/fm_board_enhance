@@ -11,8 +11,8 @@
  ],
  "answer": "pramipexole",
  "answer_source": "가답안",
- "explanation": "다리에 불쾌한 감각(저림, 벌레느낌 등)과 함께 야간증상악화로 수면장애를 유발하는 하지불안 증후군입니다. 1차치료제는 도파민효능제인 Pramipexole입니다. (Ropinirole, Rotigotine등도 가능)",
- "explanation_source": "KMC",
+ "explanation": "다리에 불쾌한 감각(저림, 벌레느낌 등)과 함께 야간증상악화로 수면장애를 유발하는 하지불안 증후군입니다. 1차치료제는 도파민효능제인 Pramipexole입니다. (Ropinirole, Rotigotine등도 가능)\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안은 보기 중 맞음. 5) pramipexole. 다만 하지불안증후군을 전제로 한 시험 답이며, 현행 지침의 표준 1차 약제는 보기에 없음.[7]\n\n[보강] 야간 다리 불편감만으로는 부족함. 다리를 움직이고 싶은 충동이 있고, 휴식 시 악화되며 움직이면 완화되는지 확인함. 정상 Hb로 철 부족을 배제할 수 없어 ferritin과 트랜스페린 포화도를 측정하고, 각각 ≤75 ng/mL 또는 <20%면 철 보충을 고려함. 기존 해설의 ‘pramipexole이 1차’는 현행 지침과 다름. 장기 복용 시 증상이 더 일찍 시작되거나 심해지는 증강현상 때문에 일상적 사용은 조건부 비권고이며, gabapentin·pregabalin 등이 우선 권고됨.[7][8][9]\n\n[참고지침] 미국수면의학회(AASM) 하지불안증후군·주기성 사지운동장애 치료 지침(2025).[7]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정"
@@ -39,5 +39,14 @@
   "pramipexole"
  ],
  "rewrite": "raw",
- "answer_restored": "pramipexole"
+ "answer_restored": "pramipexole",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T15:58:00.802Z",
+   "chars": 440
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "전형적인 기억력 저하 사례입니다. MRI상에서 대뇌피질위축이 있으니 이와같이 점진적으로 (4-5년전)부터 MMSE 23은 경도인지장애 or 조기치매를 줍니다 AD라고 봐야겠지요 기억력저하를 주는게 AD입니다. 치료는 Donepezil, Rivestigmine, Galantamine으로 시작 중등도부터 Memantine을 고려합니다.\n오답선지 해설: 1. 기넥신 : 인지기능 개선제제,,, 치료제아닙니다. 2. 메만틴 : 중등(MMSE<10)에서 고려 4. 로라제팜 : bdz 노인에서 쓰면 인지기능저하로 낙상리스크 있는건 다들 아실테고, 치매치료는 아니죠 5. 파록세틴 : SSRI",
- "explanation_source": "KMC",
+ "explanation": "전형적인 기억력 저하 사례입니다. MRI상에서 대뇌피질위축이 있으니 이와같이 점진적으로 (4-5년전)부터 MMSE 23은 경도인지장애 or 조기치매를 줍니다 AD라고 봐야겠지요 기억력저하를 주는게 AD입니다. 치료는 Donepezil, Rivestigmine, Galantamine으로 시작 중등도부터 Memantine을 고려합니다.\n오답선지 해설: 1. 기넥신 : 인지기능 개선제제,,, 치료제아닙니다. 2. 메만틴 : 중등(MMSE<10)에서 고려 4. 로라제팜 : bdz 노인에서 쓰면 인지기능저하로 낙상리스크 있는건 다들 아실테고, 치매치료는 아니죠 5. 파록세틴 : SSRI\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **대체로 맞다. 정답은 3) 도네페질**이다. 다만 제시된 GDS 3점은 통상 경도인지장애에 가까우며, 가스불을 반복적으로 방치한 기능 저하가 실제로 치매 수준인지 확인해야 한다. 단순한 대뇌 피질 위축만으로 알츠하이머병을 확정할 수는 없다.\n\n[보강] 점진적 4–5년의 기억력 저하와 일상생활 안전 문제는 알츠하이머병에 의한 경도 치매를 시사한다. 경도 알츠하이머병 치매에는 도네페질·리바스티그민·갈란타민 같은 콜린에스터라제 억제제를 고려하며, 메만틴은 일반적으로 중등도 또는 중증에서 고려한다.[40] 따라서 기존 해설의 “MMSE 23점이면 조기치매”라는 단정은 부정확하고, 기능평가와 교육수준을 함께 해석해야 한다.[3]\n\n[참고지침] Alzheimer’s Association DETeCD-ADRD 진료지침, 2025; Italian Dementia and Mild Cognitive Impairment Guideline, 2024.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "brain MRI 사진 없이 지문으로만 서술"
  ],
@@ -40,5 +40,14 @@
  ],
  "rewrite": "raw",
  "answer_restored": "3",
- "image_note": "원문 그림 메모: brain MRI 사진 없이 지문으로만 서술"
+ "image_note": "원문 그림 메모: brain MRI 사진 없이 지문으로만 서술",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T15:56:22.900Z",
+   "chars": 489
+  }
+ ]
 }

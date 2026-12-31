@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다. Opioid 길항제인 Naloxone을 고르는 문제라고 생각하고 복원했습니다 호흡저하, 의식저하, 동공축소, 모두 마약중독 소견입니다 (중추신경이 억제됨) 따라서 바로 Naloxone부터 투여해야겠습니다. 오답선지 해설: 2) fentanyl patch : 더주면 안됩니다... 3) meperidine : 마약성 진통제입니다.. 마찬가지로 중추신경억제상태 개선이 불가 4) Pentazocine : 부분작용제입니다. 1차약물은 날록손입니다. 5) hydromorphine : 마약성 진통제입니다. 더주면 안됩니다...",
- "explanation_source": "KMC",
+ "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다. Opioid 길항제인 Naloxone을 고르는 문제라고 생각하고 복원했습니다 호흡저하, 의식저하, 동공축소, 모두 마약중독 소견입니다 (중추신경이 억제됨) 따라서 바로 Naloxone부터 투여해야겠습니다. 오답선지 해설: 2) fentanyl patch : 더주면 안됩니다... 3) meperidine : 마약성 진통제입니다.. 마찬가지로 중추신경억제상태 개선이 불가 4) Pentazocine : 부분작용제입니다. 1차약물은 날록손입니다. 5) hydromorphine : 마약성 진통제입니다. 더주면 안됩니다...\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 1은 맞다. 새 정답은 **1) Naloxone**이다. 호흡수 8회/분, 의식저하, 축동은 심한 opioid 중독에 합당하다. 다만 실제 처치 순서는 기도 확보와 보조환기를 즉시 병행하면서 naloxone을 투여하는 것이다.  \n[보강] Naloxone은 의식을 완전히 회복시키는 것이 아니라 자발호흡과 기도보호반사의 회복을 목표로 최소 유효량을 반복 투여한다. 장시간 작용 opioid나 fentanyl이면 재호흡억제가 가능하므로 반복 투여·지속주입과 충분한 관찰이 필요하다. 심정지라면 naloxone보다 고품질 심폐소생술과 환기가 우선이며, naloxone이 이를 지연시켜서는 안 된다.[37]  \n[참고지침] American Heart Association CPR and ECC Guidelines, 2025; AHA Focused Update on Poisoning, 2023.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -30,5 +30,14 @@
   "hydromorphine?"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['hydromorphine'] extra=['hydromorphone']"
+ "rewrite_reject": "token_mismatch missing=['hydromorphine'] extra=['hydromorphone']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:00:40.371Z",
+   "chars": 457
+  }
+ ]
 }

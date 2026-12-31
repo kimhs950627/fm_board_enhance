@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "호흡시 달달한향 = 케톤호흡입니다.\n551로 고혈당이구요 Keton 4+이니까025\n케톤뇨네요\nDKA를 생각해봐야겠습니다.\nDKA의 치료는 우선 수액치료(탈수보충) 이후 인슐린투여(Short-acting)으로 이루어집니다\n또한 인슐린 투여서 K+가 감소하므로 K도 인슐린투여시 같이 보충해줘야겠습니다.\n4번",
- "explanation_source": "KMC",
+ "explanation": "호흡시 달달한향 = 케톤호흡입니다.\n551로 고혈당이구요 Keton 4+이니까025\n케톤뇨네요\nDKA를 생각해봐야겠습니다.\nDKA의 치료는 우선 수액치료(탈수보충) 이후 인슐린투여(Short-acting)으로 이루어집니다\n또한 인슐린 투여서 K+가 감소하므로 K도 인슐린투여시 같이 보충해줘야겠습니다.\n4번\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답은 4) 0.9% Normal saline(보기의 '9% Normal saline'은 0.9%의 복원 오기로 판단됨)임.[1][2]\n[보강] 고혈당(551 mg/dL), 케톤뇨(4+), 케톤호흡, 의식소실로 당뇨병성 케톤산증(DKA)에 해당함. DKA 초기 최우선 처치는 등장성 수액(0.9% 생리식염수 또는 균형정질액) 정주(초기 2~4시간 500~1,000 mL/h)로 혈장량과 조직관류를 회복시키는 것임. 이후 속효성 인슐린 정주 및 칼륨 모니터링·보충(K+ 3.3 mEq/L 미만 시 인슐린 보류 후 선교정)을 시행함. 1) 지속형 인슐린은 급성기 초기 단독 처치가 아니며, 2) HCO3는 pH 6.9 미만 중증 산증에서만 고려함. 5) 포도당 수액은 혈당이 200~250 mg/dL 이하로 떨어진 뒤 저혈당 예방을 위해 추가함.[1][2][3][4][5]\n[참고지침] 대한당뇨병학회(KDA) 당뇨병 진료지침(2023/2025), ADA/EASD/JBDS/AACE/DTS 성인 고혈당 위기 합의보고서(2024).\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정"
@@ -39,5 +39,14 @@
   "5% Dextrose half saline"
  ],
  "rewrite": "raw",
- "answer_restored": "4"
+ "answer_restored": "4",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T15:56:44.784Z",
+   "chars": 537
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 5\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC : 5\n  응급의학과 틴터널리 19판을 참고했습니다.\n435페이지 알고리즘에 따르면, Massive Hemoptysis 가 있을때\nVital이 Stable하지 않으면 인터벤션(IR)과 카디오 (CT Surgery)팀에 연락을 넣어놓고\nBronchoscopy를 시행하여 Stable하면 MDCT를 촬영 후 병변확인되면 BAE\nStable하지않으면 Surgery라는 알고리즘이 나와있습니다.\n\n따라서 답은 보기가 확실하다면 기관지내시경이 맞고\n(기관지내시경에서도 epi뿌리기나 balloon지혈술등이가능)\n기관지 내시경이 없다면 Chest CT일 것이라 생각합니다\n불론 출혈이 극심한경우 CT없이 BAE를 할 수 있습니다. 그러나 이런경우는 Unstable V/S을 줄거같은데\n살아있는 족보에는 V/S가 적혀있지 않아 알 수 없습니다.\n 참고로 v/s unstable한경우도 기관지내시경으로 형성 출혈부위는 확인하고 바로 인터벤션(BAE)하니까\n이러나 저러나 답은 기관지내시경이 맞았습니다.\n\n4] 오답선지 해설 By KMC :\n5] 참고할만한 카페 / 채팅방 논의 내용 :\n기관지동맥색전술, / bleeding focus 가 안두인지 원지 몰라서 Chest CT했는데 비슷한게있음\n하지만 대량이라 BAE 1st일 듯. CT보다 우선\n\n6] 참고개념 :\nBronchial artery embolization followed by bronchoscopy, if necessary, is considered the initial and\nmost effective treatment of massive and recurrent hemoptysis 라는 문구도 틴터널리에 있었으며\nBAE도 가이드라인상 Chest CT응급으로 찍고 들어가서 확인하면서합니다.",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 5\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC : 5\n  응급의학과 틴터널리 19판을 참고했습니다.\n435페이지 알고리즘에 따르면, Massive Hemoptysis 가 있을때\nVital이 Stable하지 않으면 인터벤션(IR)과 카디오 (CT Surgery)팀에 연락을 넣어놓고\nBronchoscopy를 시행하여 Stable하면 MDCT를 촬영 후 병변확인되면 BAE\nStable하지않으면 Surgery라는 알고리즘이 나와있습니다.\n\n따라서 답은 보기가 확실하다면 기관지내시경이 맞고\n(기관지내시경에서도 epi뿌리기나 balloon지혈술등이가능)\n기관지 내시경이 없다면 Chest CT일 것이라 생각합니다\n불론 출혈이 극심한경우 CT없이 BAE를 할 수 있습니다. 그러나 이런경우는 Unstable V/S을 줄거같은데\n살아있는 족보에는 V/S가 적혀있지 않아 알 수 없습니다.\n 참고로 v/s unstable한경우도 기관지내시경으로 형성 출혈부위는 확인하고 바로 인터벤션(BAE)하니까\n이러나 저러나 답은 기관지내시경이 맞았습니다.\n\n4] 오답선지 해설 By KMC :\n5] 참고할만한 카페 / 채팅방 논의 내용 :\n기관지동맥색전술, / bleeding focus 가 안두인지 원지 몰라서 Chest CT했는데 비슷한게있음\n하지만 대량이라 BAE 1st일 듯. CT보다 우선\n\n6] 참고개념 :\nBronchial artery embolization followed by bronchoscopy, if necessary, is considered the initial and\nmost effective treatment of massive and recurrent hemoptysis 라는 문구도 틴터널리에 있었으며\nBAE도 가이드라인상 Chest CT응급으로 찍고 들어가서 확인하면서합니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답: 5) 기관지내시경.\n[보강] 시간당 100mL 이상(200mL/hr)은 치명적 대량 객혈임. 기도 확보 후에도 출혈이 지속되는 불안정 상태에서는 CT실 이동이 위험하므로 즉시 기관지내시경을 시행해 혈전 흡인, 출혈 부위 국소화, 냉생리식염수·에피네프린 주입 및 풍선 압박 등으로 응급 지혈해야 함. 기존 해설에서 놓친 핵심 함정은 4번이 '기관지동맥색전술(BAE)'이 아닌 '폐동맥색전술'이라는 점임. 대량 객혈의 주원인은 기관지동맥이므로 일차 색전술 대상은 기관지동맥임. 조영증강 흉부 CT(3번)는 혈역학적 안정화 후 원인 혈관 확인을 위해 시행함.[9][10][11][12][13][14]\n[참고지침] 대한영상의학회 객혈 영상진단 한국형 권고안(2018), 대한내과학회 호흡기분과 진료지침, CHEST/UpToDate 대량 객혈 권고안(2020/2025).[9][13][14][15]\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "Massive Hemoptysis에서 시작하여 Stable 여부에 따라 No, Emergent IR and CT surgery consult, Bronchoscopy, Unstable, Surgery, Stable, MDCT, Positive, IR for BAE, Negative, Admit to ICU로 이어지는 대량 객혈 알고리즘 순서도",
   "FIGURE 63-2. Algorithm for massive hemoptysis."
@@ -42,5 +42,14 @@
   "기관지내시경"
  ],
  "rewrite": "ok",
- "image_note": "그림(원문 참조): Massive Hemoptysis에서 시작하여 Stable 여부에 따라 No, Emergent IR and CT surgery consult, Bronchoscopy, Unstable, Surgery, Stable, MDCT, Positive, IR for BAE, Negative, Admit to ICU로 이어지는 대량 객혈 알고리즘 순서도; FIGURE 63-2. Algorithm for massive hemoptysis."
+ "image_note": "그림(원문 참조): Massive Hemoptysis에서 시작하여 Stable 여부에 따라 No, Emergent IR and CT surgery consult, Bronchoscopy, Unstable, Surgery, Stable, MDCT, Positive, IR for BAE, Negative, Admit to ICU로 이어지는 대량 객혈 알고리즘 순서도; FIGURE 63-2. Algorithm for massive hemoptysis.",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:03:53.096Z",
+   "chars": 463
+  }
+ ]
 }

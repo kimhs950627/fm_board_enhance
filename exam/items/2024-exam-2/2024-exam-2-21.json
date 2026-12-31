@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "족보가 살아있는게 별로긴합니다. 우선 pancytopenia 느낌이있고 MCV는 정상인데 RDW증가한거보면 골수기능이상을 의심해봅니다. MDS 혹은 AA 의심하 Bone marrow Bx가 정답이되겠습니다.\n오답선지 해설 By KMC :\n1. TIBC: IDA 감별용.. MCV정상입니다\n2. Serum Vit B 12: -MCV증가해야죠\n3. Reticulocyte Count : 골수기능저하는 체크되나 확진이아님\n4. EPO : 신부전 hx도 안줬습니다.",
- "explanation_source": "KMC",
+ "explanation": "족보가 살아있는게 별로긴합니다. 우선 pancytopenia 느낌이있고 MCV는 정상인데 RDW증가한거보면 골수기능이상을 의심해봅니다. MDS 혹은 AA 의심하 Bone marrow Bx가 정답이되겠습니다.\n오답선지 해설 By KMC :\n1. TIBC: IDA 감별용.. MCV정상입니다\n2. Serum Vit B 12: -MCV증가해야죠\n3. Reticulocyte Count : 골수기능저하는 체크되나 확진이아님\n4. EPO : 신부전 hx도 안줬습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 5 맞음. 새 정답은 5) Bone marrow biopsy임.\n[보강] 70대의 pancytopenia(Hb 7.5, WBC 1500, PLT 8.5만)와 정상 MCV, RDW 약간 증가 소견임. 골수 이형성증후군(MDS), 재생불량빈혈, 백혈병, 골수침윤 등을 감별해야 하고, 확진은 골수 검사(형태, 핵형)로 함. 선행으로 말초혈액도말과 B12/엽산 확인은 현실적으로 필요함. 다만 B12 결핍은 보통 MCV 증가 소견이 나오므로 이 문항의 확진검사로는 부적절함. Reticulocyte는 골수 생성 저하 여부만 보여 주고 확진이 아님. TIBC는 철결핍 감별용이고, EPO는 신질환 병력이 없어 우선순위가 낮음. 기존 해설은 대체로 타당함.\n[참고지침] 이 문항에는 별도로 검색한 지침이 없음. 일반 혈액학 표준 접근(pancytopenia 평가, MDS 진단 기준 WHO 2022/ICC 2022)에 근거함.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "Bone marrow biopsy"
  ],
  "rewrite": "raw",
- "answer_restored": "5"
+ "answer_restored": "5",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:56:13.203Z",
+   "chars": 473
+  }
+ ]
 }

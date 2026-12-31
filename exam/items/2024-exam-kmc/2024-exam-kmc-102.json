@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n유방암 치료후 타목시펜 복용중인환자에게서 갱년기증상(안면홍조, 발한, 불면등)이 있어서내원하였습니다. 타목시펜은 SERM(선택적에스트로겐수용체조절제)이므로 폐경기 여성에서 사용하는 HRT요법은 사용할수 없으며, 일부 SSRI(Fluoxetin)은 타목시펜 대사에 영향을 주어 사용할수 없습니다. 따라서 SNRI인 Venlafaxine을 골라야겠습니다.\n\n오답선지 해설 By KMC :\n1. Tibolone : 합성스테로이드, 유방암금기\n2. Buspirone : 항불안제, 갱년기증상완화는 없습니다.\n3. Fluoxetine : SSRI...라서 타목시펜 대사중에 CYP2D6억제 작용하므로 사용금기입니다.\n4. Venlafaxine : 폐경기 유방암환자에서 잘쓰는 SNRI입니다 그냥 외워야할듯합니다.\n5. Conjugated Estrogen : 마찬가지로 HRT는 사용할 수 없습니다.",
- "explanation_source": "KMC",
+ "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n유방암 치료후 타목시펜 복용중인환자에게서 갱년기증상(안면홍조, 발한, 불면등)이 있어서내원하였습니다. 타목시펜은 SERM(선택적에스트로겐수용체조절제)이므로 폐경기 여성에서 사용하는 HRT요법은 사용할수 없으며, 일부 SSRI(Fluoxetin)은 타목시펜 대사에 영향을 주어 사용할수 없습니다. 따라서 SNRI인 Venlafaxine을 골라야겠습니다.\n\n오답선지 해설 By KMC :\n1. Tibolone : 합성스테로이드, 유방암금기\n2. Buspirone : 항불안제, 갱년기증상완화는 없습니다.\n3. Fluoxetine : SSRI...라서 타목시펜 대사중에 CYP2D6억제 작용하므로 사용금기입니다.\n4. Venlafaxine : 폐경기 유방암환자에서 잘쓰는 SNRI입니다 그냥 외워야할듯합니다.\n5. Conjugated Estrogen : 마찬가지로 HRT는 사용할 수 없습니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 4번 일치함. 정답: 4) Venlafaxine\n[보강] 유방암 병력 여성은 재발 위험 때문에 전신 호르몬요법(Conjugated Estrogen)과 Tibolone이 금기임. 타목시펜은 CYP2D6로 활성 대사체로 전환되므로 강한 CYP2D6 억제제인 fluoxetine·paroxetine 병용을 피해야 함. SNRI인 venlafaxine은 CYP2D6 억제가 미미하면서 혈관운동증상 완화 근거가 확립된 1차 비호르몬 약제임. 기존 해설에서 SSRI 전체를 금기처럼 서술한 부분은 부정확하며, CYP2D6 억제력이 약한 escitalopram·citalopram이나 gabapentin, NK 수용체 길항제도 대안이 됨.[5][6][7]\n[참고지침] 대한폐경학회 폐경호르몬치료 지침 (2025), 북미폐경학회(NAMS) 비호르몬요법 입장문 (2023), 미국내과학회(ACP) 폐경 혈관운동증상 약물치료 지침 (2026).[5][6]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "Venlafaxine",
   "Conjugated Estrogen"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:00:55.636Z",
+   "chars": 484
+  }
+ ]
 }

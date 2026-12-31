@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "FM 정식답안",
- "explanation": "100% 산 문제인 이유는 FM 추계학회에서 공개해서 그렇습니다...\n췌장 MRI하는이유는 불분명한경우 CT에서 보조적인 수단이라서 하는거고\n이 케이스는는 체중감소, CT상 종괴, CA19-9 CEA 다올랐으니까 췌장암을 강력하게 시사해서\nBx해서 병리검사 하는게 맞습니다\n보기를보면 4는 EUS-Core Needle Bx , 5는 EUS-FNA 입니다\nEUS-FNA보다는 EUS-FNBx를 한국췌장암 진료가이드라인에서 강력권고합니다.\n문제는 4가 보기대로라면 중심침 = EUS-CoreNeedle Bx라는 건데요...\nCore Needle의 경우 Fine Needle보다 상대적으로 커서 조직은 더 잘보여서 invasion이나 Diffuse 판단에 더 좋습니다만 Bleeding risk가 있고 술기 난이도가 증가합니다.\n이문제는 Core Needle Bx를 고르는게 맞겠습니다.\n1) 복부초음파 [1.2%] : 췌장은 잘 안보이기도 하고 CT도 있어서 ㄴ..\n2) 췌장 MRI [67.7%] : 추가적검사로 유용합니다. 다만 CT에서 종괴가 확인되었고 LAB수치도 떠있어서 확진이 필요한 상황이죠, Bx가 낫겠습니다.\n3) ERCP [9.9%]: 관련없는선지\n4) EUS-Core Needle Bx [12.4%]: FNBx가 아니게 아쉽긴한데 Core needle \"Bx\"가 더 맞겠습니다.\n5) EUS-FNA [8.7%]: FNA보다는 FNBx가 우선합니다.",
- "explanation_source": "KMC",
+ "explanation": "100% 산 문제인 이유는 FM 추계학회에서 공개해서 그렇습니다...\n췌장 MRI하는이유는 불분명한경우 CT에서 보조적인 수단이라서 하는거고\n이 케이스는는 체중감소, CT상 종괴, CA19-9 CEA 다올랐으니까 췌장암을 강력하게 시사해서\nBx해서 병리검사 하는게 맞습니다\n보기를보면 4는 EUS-Core Needle Bx , 5는 EUS-FNA 입니다\nEUS-FNA보다는 EUS-FNBx를 한국췌장암 진료가이드라인에서 강력권고합니다.\n문제는 4가 보기대로라면 중심침 = EUS-CoreNeedle Bx라는 건데요...\nCore Needle의 경우 Fine Needle보다 상대적으로 커서 조직은 더 잘보여서 invasion이나 Diffuse 판단에 더 좋습니다만 Bleeding risk가 있고 술기 난이도가 증가합니다.\n이문제는 Core Needle Bx를 고르는게 맞겠습니다.\n1) 복부초음파 [1.2%] : 췌장은 잘 안보이기도 하고 CT도 있어서 ㄴ..\n2) 췌장 MRI [67.7%] : 추가적검사로 유용합니다. 다만 CT에서 종괴가 확인되었고 LAB수치도 떠있어서 확진이 필요한 상황이죠, Bx가 낫겠습니다.\n3) ERCP [9.9%]: 관련없는선지\n4) EUS-Core Needle Bx [12.4%]: FNBx가 아니게 아쉽긴한데 Core needle \"Bx\"가 더 맞겠습니다.\n5) EUS-FNA [8.7%]: FNA보다는 FNBx가 우선합니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 병리 확인을 위한 검사 중 최선은 4) 내시경 가이드 중심침 조직검사(EUS-FNB)임. 체중 감소와 CT상 췌장 체·미부 종괴는 췌장암을 강하게 시사하지만, 종양표지자만으로 확진할 수 없음.[7][8]\n[보강] 국내 지침이 FNB를 일률적으로 강력 권고한다는 기존 해설은 틀림. 국내 내시경 지침은 일반적으로 FNA와 FNB를 동등하게 권고하며, 조직 구조 보존이 필요할 때 FNB를 권고함. 반면 미국 ASGE는 검체 채취 시 FNB를 우선함. 선행항암 전에는 병리 확진이 필요하지만, 영상상 전형적이고 즉시 절제할 경우 수술 전 생검이 필수는 아님. MRI는 CT가 불명확하거나 영상 감별이 더 필요할 때 보완함.[7][8][9]\n[참고지침] 한국 췌장암 진료 가이드라인(2021), 대한소화기내시경학회 췌장고형종양 조직검사 지침(2021), 미국 ASGE 췌장고형종괴 내시경 지침(2024).\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "복부컴퓨터단층촬영 <사진>"
  ],
@@ -34,5 +34,14 @@
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['0.3', '1.2', '11.2', '130', '144'] extra=[]",
  "images": [],
- "image_note": "그림(원문 참조): 복부컴퓨터단층촬영 <사진>"
+ "image_note": "그림(원문 참조): 복부컴퓨터단층촬영 <사진>",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:01:00.954Z",
+   "chars": 468
+  }
+ ]
 }

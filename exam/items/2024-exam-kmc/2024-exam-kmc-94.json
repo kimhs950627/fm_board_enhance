@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 2\n2] 2024 전문의시험 노의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n갑자기 회곤거리는 통증과 함께 발생한 구강궤양입니다\n전신증상이 없고 제시된 사진을 보면 구강내 점막에서 주로발생하는\nAphthous Ulcers, 아프타성궤양을 골라야겠습니다.\n대증치료, 통증은 nsaids 로 조절할수있겠습니다.\n\n4] 오답선지 해설 By KMC :\n1. 편평태선 : 보통 선모양의 태선화된결 줍니다.\n3. 구강암 : 만성궤양이 2주이상 지속되면 Bx해서 고려할수 있겠습니다.\n4. 헤르페스 궤양 : 다들 아시듯 Vesicle을 주로 줍니다.\n5. 칸디다 : Pseudomembrane (이전문제에 있었죠?)이 보이겠습니다 (혹은 식도내시경하면 특정적인 plaque)\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 2\n2] 2024 전문의시험 노의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n갑자기 회곤거리는 통증과 함께 발생한 구강궤양입니다\n전신증상이 없고 제시된 사진을 보면 구강내 점막에서 주로발생하는\nAphthous Ulcers, 아프타성궤양을 골라야겠습니다.\n대증치료, 통증은 nsaids 로 조절할수있겠습니다.\n\n4] 오답선지 해설 By KMC :\n1. 편평태선 : 보통 선모양의 태선화된결 줍니다.\n3. 구강암 : 만성궤양이 2주이상 지속되면 Bx해서 고려할수 있겠습니다.\n4. 헤르페스 궤양 : 다들 아시듯 Vesicle을 주로 줍니다.\n5. 칸디다 : Pseudomembrane (이전문제에 있었죠?)이 보이겠습니다 (혹은 식도내시경하면 특정적인 plaque)\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답 2) 아프타궤양**이다. 사진은 홍반성 테두리와 회백색의 얕은 궤양저를 가진 원형·타원형 궤양이 여러 개 보이며, 급성 통증과 비각화 점막 병변이 아프타성 궤양에 합당하다. 단, 단 한 번의 발생만으로는 ‘재발성 아프타성 구내염’까지 확정할 수 없다.\n\n[보강] 일차 헤르페스성 치은구내염은 보통 발열, 권태감, 경부 림프절병증, 치은염과 선행 수포가 동반되며, 현재 소견과 다르다. 재발성 헤르페스는 주로 경구개·부착치은 등 각화 점막에 발생한다. 편평태선은 만성 백색 망상선, 칸디다증은 문지르면 제거되는 백색 위막이 특징이다. 반복·중증이면 베체트병, 염증성 장질환, 철·비타민 B12·엽산 결핍을 감별한다. 초기에는 자극 회피와 국소 치료가 우선이며, 10~14일 이상 지속·진행하거나 비전형적이면 구강내과 의뢰 및 생검을 고려한다.[7][18][27][34]\n\n[참고지침] 국내 구강궤양 단독 진료지침은 확인되지 않았다. MASCC/ISOO Expert Opinion on Oral Problems in Advanced Cancer, 2022; Living Evidence-Informed Guideline on Early Detection of Oral Squamous Cell Carcinoma, 2026.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "입안 점막에 흰색 궤양 여러 개가 보이는 구강 내 사진"
  ],
@@ -35,5 +35,14 @@
   "칸디다"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['rr18'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['rr18'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:04:49.039Z",
+   "chars": 650
+  }
+ ]
 }

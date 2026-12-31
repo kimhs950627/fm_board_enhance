@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[ *제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다 ]\n1] 가답안 By KMC : 5\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardmar/13268\n\n3] 해설 By KMC :\n 현재 h.Pylori로 3제 치료중인 환자입니다\n 보통 제균치료후 효과평가는 UBT로 합니다\n 제균치료후 최소 4주이후에 시행하며\n PPI 중단하고 하는게 검사에 더 도움됩니다\n\n4] 오답선지 해설 By KMC :\n 1. 대변항원검사 : UBT랑 같이 1차로 가능하긴한데 보통 UBT를 하죠, UBT못하면 고르시면됩니다.\n 2. 혈청검사 : 항체는 치료후에도 남아있습니다, 감염여부만 확인가능\n 3. 조직배양검사 : 항생제감수성검사할때 합니다\n 4. 신속요소분해효소검사 : RUT 위내시경 Bx때 합니다, 굳이 침습적인걸 먼저 할필요가없죠\n 5. 요소호기검사 : 이게 UBT입니다.\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[ *제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다 ]\n1] 가답안 By KMC : 5\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardmar/13268\n\n3] 해설 By KMC :\n 현재 h.Pylori로 3제 치료중인 환자입니다\n 보통 제균치료후 효과평가는 UBT로 합니다\n 제균치료후 최소 4주이후에 시행하며\n PPI 중단하고 하는게 검사에 더 도움됩니다\n\n4] 오답선지 해설 By KMC :\n 1. 대변항원검사 : UBT랑 같이 1차로 가능하긴한데 보통 UBT를 하죠, UBT못하면 고르시면됩니다.\n 2. 혈청검사 : 항체는 치료후에도 남아있습니다, 감염여부만 확인가능\n 3. 조직배양검사 : 항생제감수성검사할때 합니다\n 4. 신속요소분해효소검사 : RUT 위내시경 Bx때 합니다, 굳이 침습적인걸 먼저 할필요가없죠\n 5. 요소호기검사 : 이게 UBT입니다.\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) 요소호기검사(UBT)**이다. 다만 대변항원검사도 제균 확인에 사용할 수 있으므로 1번 역시 원칙상 가능한 검사이나, 단일 최선 답으로는 요소호기검사가 적절하다.\n\n[보강] 제균치료 종료 후 **최소 4주** 뒤 검사하며, 위양성보다 위음성 방지를 위해 PPI는 검사 2주 전, 항생제와 비스무트는 4주 전 중단한다. 혈청항체는 제균 후에도 장기간 지속되어 치료 성공 확인에 부적절하다. 대변항원검사는 유효한 대안이며, 무합병증 십이지장궤양에서는 제균 확인만을 위한 재내시경·신속요소분해효소검사·배양검사는 일반적으로 필요하지 않다.[4][3]\n\n[참고지침] 대한소화기학회·대한상부위장관헬리코박터학회 「Evidence-Based Guidelines for the Diagnosis and Treatment of *Helicobacter pylori* Infection in Korea: 2025 Revised Edition」(2026); American College of Gastroenterology(ACG) 지침(2024).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -38,5 +38,14 @@
   "요소호기검사"
  ],
  "rewrite": "ok",
- "images": []
+ "images": [],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:03:30.128Z",
+   "chars": 547
+  }
+ ]
 }

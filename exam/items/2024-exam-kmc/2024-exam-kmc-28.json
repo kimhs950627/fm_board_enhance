@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안 by KMC",
- "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC :\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :3\n췌장염 Hx 있으나 Dulaglutide(GLP-1)과 DPP4i (Linagliptin)은 우선순위를 좀 빼앗겼습니다.\nCr 1.2로 괜찮으나 SGLT2i 사용가능합등하네요\n\n1. Voglibose : 식후혈당낮춤 + 혈당강하효과가 약함\n2. Dulaglutide : GLP-1이죠? 췌장염에서 주의\n3. Empagliflozin : SGLT2i 라서 적합할듯 보입니다. CV risk도 낮춰주죠\n4. Glimepiride : SU, 체중증가리스크,,, 과체중이니까 보류\n5. Lobeglitazone : 체중증가리스크, 마찬가지로 보류\n\n4] 오답선지 해설 By KMC :\n위 해설 참고\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC :\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :3\n췌장염 Hx 있으나 Dulaglutide(GLP-1)과 DPP4i (Linagliptin)은 우선순위를 좀 빼앗겼습니다.\nCr 1.2로 괜찮으나 SGLT2i 사용가능합등하네요\n\n1. Voglibose : 식후혈당낮춤 + 혈당강하효과가 약함\n2. Dulaglutide : GLP-1이죠? 췌장염에서 주의\n3. Empagliflozin : SGLT2i 라서 적합할듯 보입니다. CV risk도 낮춰주죠\n4. Glimepiride : SU, 체중증가리스크,,, 과체중이니까 보류\n5. Lobeglitazone : 체중증가리스크, 마찬가지로 보류\n\n4] 오답선지 해설 By KMC :\n위 해설 참고\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 3번(Empagliflozin)은 맞음. 새 정답은 3) Empagliflozin임.\n[보강] 이 환자는 BMI 약 28.4이고 췌장염 병력이 있음. 따라서 체중 증가나 저혈당 위험이 있는 4) glimepiride와 5) lobeglitazone은 부적절함. 1) voglibose는 HbA1c 8.6%를 낮추기에 효과가 약함. 2) Dulaglutide는 체중과 CV 면에서 유리하나, 췌장염 병력이 있으면 GLP-1 RA는 피하는 것이 원칙임. 따라서 SGLT2i가 가장 적절함. Cr 1.2는 문제가 없음. 한국 지침도 비만 환자의 체중 조절에는 SGLT2i나 GLP-1 RA를 권고함. 해설의 \"췌장염에서 주의\"는 사실상 \"병력 시 회피\"로 고쳐 쓰는 편이 정확함.[3]\n[참고지침] 2023 대한당뇨병학회 진료지침, 2025 대한당뇨병학회 진료지침[3][4]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "Glimepiride",
   "Lobeglitazone"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:01:23.406Z",
+   "chars": 446
+  }
+ ]
 }

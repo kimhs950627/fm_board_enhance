@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n원본족보는 손바닥 다형홍반 재발 논하거로 봐서 HSV로 인한 단순포진 인듯합니다.\n재발성 다형홍반은 둥근 홍반성병변(표적,TargetSign)을 손바닥, 발바닥 등 발단부위에 생기며\n점막손상 (EM Major, 입안의 소수포)를 동반할수 있습니다.\n원인은 HSV가 가장흔합니다.\n따라서 재발성 다형홍반인경우 HSV를 염두해 두고 항바이러스 치료를 해야겠습니다.\n\n4] 오답선지 해설 By KMC :\nMoxifloxacin: FQ. 아닙니다\nPrednisone: HSV에서 심한점막손상이 있으면 고려할수도있긴한데 치료는 항바이러스제죠?\nErythromycin: Macrolide. 아닙니다..\nCyclophosphamide: 면역억제제,, 아니죠?\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n원본족보는 손바닥 다형홍반 재발 논하거로 봐서 HSV로 인한 단순포진 인듯합니다.\n재발성 다형홍반은 둥근 홍반성병변(표적,TargetSign)을 손바닥, 발바닥 등 발단부위에 생기며\n점막손상 (EM Major, 입안의 소수포)를 동반할수 있습니다.\n원인은 HSV가 가장흔합니다.\n따라서 재발성 다형홍반인경우 HSV를 염두해 두고 항바이러스 치료를 해야겠습니다.\n\n4] 오답선지 해설 By KMC :\nMoxifloxacin: FQ. 아닙니다\nPrednisone: HSV에서 심한점막손상이 있으면 고려할수도있긴한데 치료는 항바이러스제죠?\nErythromycin: Macrolide. 아닙니다..\nCyclophosphamide: 면역억제제,, 아니죠?\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : -\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답은 1) valacyclovir임.\n[보강] 둥근 표적 모양 홍반성 구진, 구강 점막 침범, 1년 내 잦은 재발은 재발성 다형홍반(HSV 연관)에 해당함. 재발성 다형홍반은 원인이 HSV로 확인되지 않아도 항바이러스제 예방요법이 1차 치료임. 용량은 acyclovir 400 mg bid, valacyclovir 500 mg bid 또는 famciclovir 250 mg bid이고 최소 6개월 이상 지속함. 반응이 있으면 1~2년 유지 후 중단을 시도함. 항바이러스제에 반응이 없을 때만 azathioprine, dapsone 등 전신 면역조절제를 고려함. prednisone은 반복 치료에 적합하지 않음. erythromycin은 Mycoplasma 연관 다형홍반일 때 고려하지만 재발성에서는 HSV가 가장 흔함. cyclophosphamide는 과함.[1][2]\n[참고지침] Recent Updates in the Treatment of Erythema Multiforme(2021 리뷰), DermNet 다형홍반(2023), AAFP Erythema Multiforme(2006).\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "손바닥 다형홍반 사진",
   "손에 둥근 홍반성 구진 사진"
@@ -42,5 +42,14 @@
  ],
  "rewrite": "ok",
  "images": [],
- "image_note": "그림(원문 참조): 손바닥 다형홍반 사진; 손에 둥근 홍반성 구진 사진"
+ "image_note": "그림(원문 참조): 손바닥 다형홍반 사진; 손에 둥근 홍반성 구진 사진",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:01:02.995Z",
+   "chars": 575
+  }
+ ]
 }

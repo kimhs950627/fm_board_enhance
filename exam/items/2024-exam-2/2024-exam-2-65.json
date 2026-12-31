@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "RF음성이지만 항 CCP 항체 상승되어있습니다. 조조강직, 염증수치 상승등 많은 수치들이 RA를 시사하고 있습니다.\nRA의 초치료는 바뀐 가이드라인에 따르면 금기가 없는 이상 MTX입니다. 따라서 답은 5번",
- "explanation_source": "KMC",
+ "explanation": "RF음성이지만 항 CCP 항체 상승되어있습니다. 조조강직, 염증수치 상승등 많은 수치들이 RA를 시사하고 있습니다.\nRA의 초치료는 바뀐 가이드라인에 따르면 금기가 없는 이상 MTX입니다. 따라서 답은 5번\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5번 methotrexate**이다. 대칭성 소관절 통증과 조조강직, 염증수치 상승, 항CCP 양성은 류마티스관절염 가능성을 높인다. 다만 실제 류마티스관절염 분류에는 객관적인 관절 종창 확인이 필요하며, 항CCP 8은 검사 기준상 저역가 양성이다.\n\n[보강] 항CCP 양성은 류마티스인자 음성보다도 류마티스관절염 예측에 유용할 수 있다. 진단이 확정되거나 지속성 염증성 관절염 위험이 높다면 생물학적 제제인 adalimumab보다 먼저 methotrexate를 포함한 질병수식항류마티스약을 시작한다. Adalimumab은 methotrexate 불충분 반응 또는 불내약성 이후 고려한다. 6개월 치료 후에도 목표에 도달하지 못하면 단계적 증량 또는 생물학적 제제를 검토한다.[6]\n\n[참고지침] 2025 EULAR 류마티스관절염 치료 권고안; 2021 ACR 류마티스관절염 치료지침; 2024 APLAR 류마티스관절염 권고안.[7][8][26]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "methotrexate"
  ],
  "rewrite": "raw",
- "answer_restored": "5"
+ "answer_restored": "5",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T15:59:03.605Z",
+   "chars": 500
+  }
+ ]
 }

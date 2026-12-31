@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "양손 손목통증 및 조조강직+ RF는 음성이지만 Anti CCP 양성인 점을 미루어보면 RA로 의심해볼 수 있습니다. RA의 치료는 DMARDs이나 이 환자의 경우 HBs Ag+ IgM HBC+ 급성 혹은 최근 HBV감염을 시사합니다. MTX의 중요도가 높아졌다고 하나 급성간염에서의 사용은 금기이기 때문에 MTX, SSZ는 사용할 수 없고 HCQ가 가장 낫겠습니다. 오답선지: 1. MTX 급성간염 금기, 2. Sulfasalazin 급성간염 금기, 3. Celecoxib 근본치료 아님, 4. leflunomide 급성간염 금기, 5. Hydroxychloroquine 상대적으로 고를 수 있는 제제",
- "explanation_source": "KMC",
+ "explanation": "양손 손목통증 및 조조강직+ RF는 음성이지만 Anti CCP 양성인 점을 미루어보면 RA로 의심해볼 수 있습니다. RA의 치료는 DMARDs이나 이 환자의 경우 HBs Ag+ IgM HBC+ 급성 혹은 최근 HBV감염을 시사합니다. MTX의 중요도가 높아졌다고 하나 급성간염에서의 사용은 금기이기 때문에 MTX, SSZ는 사용할 수 없고 HCQ가 가장 낫겠습니다. 오답선지: 1. MTX 급성간염 금기, 2. Sulfasalazin 급성간염 금기, 3. Celecoxib 근본치료 아님, 4. leflunomide 급성간염 금기, 5. Hydroxychloroquine 상대적으로 고를 수 있는 제제\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 맞음(시험 선택지 기준). 정답은 5) Hydroxychloroquine임. 다만 복원 문항만으로 류마티스관절염(RA)이나 낮은 질병활성도를 확정할 수는 없음.[1][2]\n\n[보강] 임상적 활막염이 있고 다른 원인이 더 적절하지 않다면, 소관절 1–3개(2점)·저역가 anti-CCP(2점)·CRP 상승(1점)·6주 이상(1점)으로 6점임. 이는 분류점수이지 활성도 점수가 아님. 미치료 저활성 RA에서는 HCQ를 조건부 우선 권고하며, celecoxib은 증상 완화제임. HBsAg·IgM anti-HBc 양성은 최근 감염을 시사하지만 만성 HBV 악화에서도 가능함. 정상 AST/ALT만으로 감염 상태를 확정할 수 없으므로, 급성간염으로 단정해 SSZ까지 일률적으로 금기 처리한 기존 해설은 부정확함. HBV DNA와 과거 HBsAg를 확인하고, 재활성화 위험에 따라 모니터링 또는 항바이러스 예방요법을 결정함.[1][2][3][4]\n\n[참고지침] 대한간학회 만성 B형간염 진료 가이드라인(2026), ACR 류마티스관절염 치료지침(2021), ACR/EULAR 류마티스관절염 분류기준(2010).[1][2][4]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정"
@@ -43,5 +43,14 @@
  "images": [],
  "explanation_images": [
   "exam/images/2024-exam-2/p0080-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T15:59:24.334Z",
+   "chars": 583
+  }
  ]
 }

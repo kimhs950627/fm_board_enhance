@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "주로 상기도 감염 이후의 목통증과 함께 오는 일시적 갑상선중독(TSH 감소, fT4 상승)을 주는 아급성 갑상선염입니다. ESR 오른 것을 볼 수 있습니다. 1차 치료는 대증치료, 선지 중에는 NSAIDS가 답입니다. 오답선지 해설: 2) Propranolol: 심계항진을 주로 주면 고려해볼 만합니다. 3) Levothyroxine: 갑상선기능저하에 주지요. 4) Methimazole: 항갑상선제 - 자가면역 음성이라 안 씁니다. 5) Propylthiouracil: 항갑상선제 - 자가면역 음성이라 안 씁니다.",
- "explanation_source": "KMC",
+ "explanation": "주로 상기도 감염 이후의 목통증과 함께 오는 일시적 갑상선중독(TSH 감소, fT4 상승)을 주는 아급성 갑상선염입니다. ESR 오른 것을 볼 수 있습니다. 1차 치료는 대증치료, 선지 중에는 NSAIDS가 답입니다. 오답선지 해설: 2) Propranolol: 심계항진을 주로 주면 고려해볼 만합니다. 3) Levothyroxine: 갑상선기능저하에 주지요. 4) Methimazole: 항갑상선제 - 자가면역 음성이라 안 씁니다. 5) Propylthiouracil: 항갑상선제 - 자가면역 음성이라 안 씁니다.\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 가답안 1번 Naproxen 맞음. 상기도 감염(COVID-19) 2주 후 목통증·미열·ESR 상승·일과성 갑상선중독 소견(TSH↓, fT4↑), TSHR Ab 음성 → 아급성(De Quervain) 갑상선염이며, 경~중등도 경부통에서 1차 치료는 NSAIDs임.\n[보강] TPO Ab 양성이 존재하나 이는 아급성 갑상선염에서도 일시적으로 나올 수 있고 Hashimoto 병존 인구가 많아 진단을 배제하지 않음. 결정적 감별은 TSHR Ab 음성함임 — 항갑상선제(methimazole, PTU)는 합성과다가 아닌 저장호르몬 유출이 기전이므로 효과 없음. NSAIDs 2~3일 내 반응 없으면 prednisolone 40 mg/일이 다음 단계이고, 심계항진 심하면 propranolol 병용함. 이 환자는 HR 88로 느리지 않으나 베타차단제 단독은 통증 조절이 안 되므로 2번이 아님. 갑상선기능 저하상태로 이행 시에만 levothyroxine 고려함.[1]\n[참고지침] 대한갑상선학회 갑상선기능항진증 진료권고안(2023), ATA Thyrotoxicosis 지침(2016), ATA COVID-19 관련 갑상선염 성명(2022)\n\n\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정"
@@ -39,5 +39,14 @@
   "Propylthiouracil"
  ],
  "rewrite": "raw",
- "answer_restored": "1"
+ "answer_restored": "1",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "label": "Perplexity kimik3thinking",
+   "at": "2026-12-31T15:56:39.377Z",
+   "chars": 589
+  }
+ ]
 }

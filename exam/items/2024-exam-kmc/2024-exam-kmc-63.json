@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안 by KMC",
- "explanation": "복기기반-KMC제작문제\n[제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 문제의식기 링크 : https://cafe.naver.com/fmboardman/13268\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n보통의 기관지 확장증은 잦은 감염으로 생기나, 이문제에서는 반복적인감염(백일해)가 없었음에도 발생한 무증상 기관지확장증을 시사하는 문제라고 볼 수 있겠습니다. (선천적일수도...?)\n특히 X-ray에서 Cystic Shadow 와 CT에서 signet ring sign이 보였다면 기관지확장증이라고 진단할 수 있겠습니다.\nPS. signet ring은 기관지 확장증에서 매우 특징적인 병변입니다, CT는 전형적인 signet ring sign을 찾아 넣었습니다.\n4] 오답선지 해설 By KMC :\n2. Sarcoidosis : 양측 hilar 림프절 비대\n3. Emphysema : 폐 과팽창 및 폐포벽파괴가 특징적\n4. Asthma : 가역적인 기도협착이조 임상양상을 첫을겁니다. 무증상이라서 폐스\n5. Lung Abscess - 두꺼운 공동이 있어야하는데 그렇진 않은듯하네요\n5] 채팅방 복기내용\n-백일해 앓은 적 없는(!) 여성. 무증상. Xray상cystic shadow, ct상signet ring sign.\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "복기기반-KMC제작문제\n[제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 1\n2] 2024 전문의시험 문제의식기 링크 : https://cafe.naver.com/fmboardman/13268\n3] 해설 By KMC :\n직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n보통의 기관지 확장증은 잦은 감염으로 생기나, 이문제에서는 반복적인감염(백일해)가 없었음에도 발생한 무증상 기관지확장증을 시사하는 문제라고 볼 수 있겠습니다. (선천적일수도...?)\n특히 X-ray에서 Cystic Shadow 와 CT에서 signet ring sign이 보였다면 기관지확장증이라고 진단할 수 있겠습니다.\nPS. signet ring은 기관지 확장증에서 매우 특징적인 병변입니다, CT는 전형적인 signet ring sign을 찾아 넣었습니다.\n4] 오답선지 해설 By KMC :\n2. Sarcoidosis : 양측 hilar 림프절 비대\n3. Emphysema : 폐 과팽창 및 폐포벽파괴가 특징적\n4. Asthma : 가역적인 기도협착이조 임상양상을 첫을겁니다. 무증상이라서 폐스\n5. Lung Abscess - 두꺼운 공동이 있어야하는데 그렇진 않은듯하네요\n5] 채팅방 복기내용\n-백일해 앓은 적 없는(!) 여성. 무증상. Xray상cystic shadow, ct상signet ring sign.\n6] 참고개념 : -\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안은 맞음. 정답은 1) Bronchiectasis(기관지확장증)임.\n\n[보강] 축상 CT에서 양측에 확장된 기관지가 보이며, 사진 오른쪽 짧은 화살표 부위에서는 기관지 내경이 인접 폐동맥보다 큰 인장반지 징후(signet ring sign)가 관찰됨. 단순 X선의 낭성 음영보다 이 CT 소견이 진단의 핵심임. 무증상이어도 영상학적 기관지확장증은 가능하며, 백일해 병력이 없다는 이유로 진단을 배제하거나 선천성으로 추정할 수 없음. 영상 소견만 있는 경우와 증상을 동반한 임상적으로 유의한 기관지확장증은 구분함.[1][2][3]\n\n[참고지침] 대한결핵 및 호흡기학회 「2020 개정 기침진료지침」(2020), 유럽호흡기학회(ERS) 성인 기관지확장증 관리 지침(2025).[1][4]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "흉부 CT 이미지. 양측 폐야에 다발성 낭성 병변이 화살표로 표시되어 있음"
  ],
@@ -42,5 +42,14 @@
   "Asthma",
   "Lung Abscess"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:02:45.626Z",
+   "chars": 395
+  }
+ ]
 }

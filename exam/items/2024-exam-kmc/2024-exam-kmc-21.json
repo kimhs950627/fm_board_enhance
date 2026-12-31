@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1) 가답안 By KMC :\n2) 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n3) 해설 By KMC : 탈줄했던 문제입니다 ㅎ...\n\n대장 폴립 절제 후 추적검사 지침, 2022 에 따르면\n대장내시경추적검사기준\n고위험군 (10 Adenoma)에서 1년주기\n중등도위험군 (Adenoma>=10mm or 5-9 Adenomas or Adenoma with Villous/Tubulovillous/High-grade Dysplasia or Traditional serrated adenoma or Sessile serrated lesion with dysplasia or Serrated polyp>=10mm or Sessile Serrated lesions>=5개이상 에서 3년주기\n3-4 Adenomas or 3-4 Sessile serrated lesions 에서 5년주기\n저위험군 (1-2개의 low grade tubula)에서 5-10년 입니다.\n\n4) 오답선지 해설 By KMC :\n\n5) 참고할만한 카페 / 채팅방 논의 내용 :\n전3년이라고 했는데10개 이상이면1년이란이야기... / 헛공부한듯...3년or 5년만 외웠는데../ 탈줄함 ㅎㅂ\n\n6) 참고개념 :",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1) 가답안 By KMC :\n2) 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n3) 해설 By KMC : 탈줄했던 문제입니다 ㅎ...\n\n대장 폴립 절제 후 추적검사 지침, 2022 에 따르면\n대장내시경추적검사기준\n고위험군 (10 Adenoma)에서 1년주기\n중등도위험군 (Adenoma>=10mm or 5-9 Adenomas or Adenoma with Villous/Tubulovillous/High-grade Dysplasia or Traditional serrated adenoma or Sessile serrated lesion with dysplasia or Serrated polyp>=10mm or Sessile Serrated lesions>=5개이상 에서 3년주기\n3-4 Adenomas or 3-4 Sessile serrated lesions 에서 5년주기\n저위험군 (1-2개의 low grade tubula)에서 5-10년 입니다.\n\n4) 오답선지 해설 By KMC :\n\n5) 참고할만한 카페 / 채팅방 논의 내용 :\n전3년이라고 했는데10개 이상이면1년이란이야기... / 헛공부한듯...3년or 5년만 외웠는데../ 탈줄함 ㅎㅂ\n\n6) 참고개념 :\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 1) 1년 뒤 대장내시경 확인. 장정결이 적절한 대장내시경에서 선종 12개를 모두 완전히 절제했다는 전제임.[1]\n\n[보강] 국내 지침의 정확한 기준은 선종 ‘10개 초과’는 1년, ‘5–10개’는 3년임. 따라서 모두 저도이형성 관상선종이어도 12개라는 개수만으로 1년 추적에 해당함. 분변잠혈 양성은 최초 내시경의 계기이지, 절제 후 추적 간격을 정한 근거가 아님. 또한 60세 미만에서 선종이 10개 이상이면 누적 선종 수와 대장암·용종증 가족력을 확인하고 유전성 용종증 평가를 고려함.[1][2]\n\n[참고지침] 국내 대장 폴립 절제 후 추적대장내시경 진료지침(2022 개정판).[1]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "High quality baseline colonoscopy 상자에서 여러 폴립 소견이 화살표로 Recommendations for post-polypectomy surveillance 상자로 이어지는 추적 검사 주기 도표. >10 Adenomas는 1 year, Adenoma ≥10 mm·5-10 Adenomas·Adenoma with villous or tubulovillous·Adenoma with high-grade dysplasia·Traditional serrated adenoma·Sessile serrated lesion with dysplasia·Serrated polyp ≥10 mm·≥5 Sessile serrated lesions은 3 years, 3-4 Adenomas·3-4 Sessile serrated lesions은 5-5 years, Colonoscopy without high-risk findings은 5-10 years로 표시됨"
  ],
@@ -36,5 +36,14 @@
  "rewrite_reject": "token_mismatch missing=['dysplasia'] extra=[]",
  "explanation_images": [
   "exam/images/2024-exam-kmc/p0022-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:01:32.028Z",
+   "chars": 351
+  }
  ]
 }

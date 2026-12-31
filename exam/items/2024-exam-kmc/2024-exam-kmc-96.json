@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[^제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 3\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n젊은남성에서 흔하고 특히 피부가 겹치는 부위에서 잘 발생합니다.\n우드등검사에서 산호색 나오는게 특징적인 홍색음선입니다.\n\n치료는 국소항생제인 Erythromycin PO 혹은 Clindamycin PO로 시작합니다.\n\n4] 오답선지 해설 By KMC :\n1. 클로르페니라민 경구 : 항히스타민제... 감염성병변에 효과없조\n2. 레보플록사신 경구 : FQ는 홍색음선 치료제가 아닙니다\n4. 케토코나졸 도포 : 진균치료제... 홍색음선은 세균감염\n5. 5% 벤조일 도포 : 여드름치료제...\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n-홍색음선 치료, 우드등검사 산호색 치료?\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[^제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 3\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n젊은남성에서 흔하고 특히 피부가 겹치는 부위에서 잘 발생합니다.\n우드등검사에서 산호색 나오는게 특징적인 홍색음선입니다.\n\n치료는 국소항생제인 Erythromycin PO 혹은 Clindamycin PO로 시작합니다.\n\n4] 오답선지 해설 By KMC :\n1. 클로르페니라민 경구 : 항히스타민제... 감염성병변에 효과없조\n2. 레보플록사신 경구 : FQ는 홍색음선 치료제가 아닙니다\n4. 케토코나졸 도포 : 진균치료제... 홍색음선은 세균감염\n5. 5% 벤조일 도포 : 여드름치료제...\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n-홍색음선 치료, 우드등검사 산호색 치료?\n6] 참고개념 : -\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **3번은 보기 중 정답으로 타당**하다. 사진의 겨드랑이 경계가 뚜렷한 갈색-홍반성 미세 인설과 우드등의 산호홍색 형광은 *Corynebacterium minutissimum*에 의한 **홍색음선(erythrasma)**에 합당하다. 따라서 제시된 선택지에서는 **3) 에리스로마이신 경구**가 정답이다. 다만 현재 임상에서는 국소 항균제가 우선 고려되며, 경구 에리스로마이신은 광범위하거나 국소치료에 반응하지 않는 경우의 선택이다.[3][4]\n\n[보강] 우드등의 산호홍색은 세균이 생성하는 coproporphyrin III에 의한 소견이며, 칸디다증·역류성 건선은 대개 이런 형광이 없다. 케토코나졸은 진균감염 치료제이므로 단독 정답이 아니며, 5% 벤조일퍼옥사이드도 표준 치료가 아니다. 최근 체계적 문헌고찰에서는 국소 fusidic acid, clindamycin, erythromycin 등이 유효하고, 국소치료가 전신치료보다 안전성이 좋다고 정리했다.[4][11][14]\n\n[참고지침] 홍색음선에 대한 별도의 최신 한국 국가 지침은 확인되지 않았다. 국제 근거: *Erythrasma: a systematic review of interventions* (2025); *Management of cutaneous erythrasma* (2002).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "겨드랑이 부위의 홍반과 비늘을 촬영한 임상 사진 두 장"
  ],
@@ -35,5 +35,14 @@
   "5% 벤조일 도포"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['2018'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['2018'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:07:33.147Z",
+   "chars": 662
+  }
+ ]
 }

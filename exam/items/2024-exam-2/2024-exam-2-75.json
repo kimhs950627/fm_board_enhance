@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "검사는 족보, Neer impingment test. 작업으로 인해 발생하는 어깨충돌증후군 입니다. 이 발생하여 운동범위가 제한됩니다. test : 병증 검사 문제의심시 시행 병증 의심시 시행 4. 근전도검사 : 말초 신경 5. Drop-Arm 검사: 회전근개파열에서 시행",
- "explanation_source": "KMC",
+ "explanation": "검사는 족보, Neer impingment test. 작업으로 인해 발생하는 어깨충돌증후군 입니다. 이 발생하여 운동범위가 제한됩니다. test : 병증 검사 문제의심시 시행 병증 의심시 시행 4. 근전도검사 : 말초 신경 5. Drop-Arm 검사: 회전근개파열에서 시행\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 2번이 맞음. 새 정답은 2) Neer impingement test임.\n[보강] 머리 위 작업을 반복하는 사람의 어깨 통증과 ROM 제한은 견봉하 충돌증후군(견봉하 통증증후군)을 먼저 의심함. 이때 시행할 이학적 검사는 Neer, Hawkins-Kennedy, painful arc임. Neer 검사의 민감도는 약 73%, 특이도는 약 52%임. 단일 검사로는 진단이 불충분해 복합 시행이 권고됨. 네덜란드 지침은 Hawkins-Kennedy, painful arc, 극하근 근력검사의 조합을 권고함. 오답 1: Spurling 검사는 경추 신경근병증 검사임. 오답 3: 소뇌기능검사는 신경학적 검사라 무관함. 오답 4: 근전도는 신경병증이 의심될 때 시행함. 오답 5: Drop-arm 검사는 회전근개 파열 검사임. 이 검사는 특이도 96%, 민감도 24%라 선별검사로는 부적절함. 따라서 이 문항에서 1차로 시행할 검사는 아님. 기존 해설은 \"족보\" 식 설명이라 근거를 보강하는 것이 좋음. 오답 선지 해설은 위 내용을 그대로 쓰면 됨.[3][4][5][6][7]\n[참고지침] Dutch Orthopaedic Association 견봉하 통증증후군 가이드라인 2014, 어깨 이학적 검사 체계적 문헌고찰·메타분석 2024 (한국 전용 지침은 확인되지 않음)[5][6]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정"
@@ -39,5 +39,14 @@
   "Drop-Arm 검사"
  ],
  "rewrite": "raw",
- "answer_restored": "2"
+ "answer_restored": "2",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:59:03.760Z",
+   "chars": 670
+  }
+ ]
 }

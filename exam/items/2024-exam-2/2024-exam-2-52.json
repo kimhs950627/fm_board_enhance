@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 판정 불가. 문제 원문과 보기가 복원되지 않았고 기존 가답안도 없어, 보기 번호나 개념 수준의 새 정답을 정할 수 없음.\n[보강] 기존 해설이 기본 교재로 개념만 정리했다는 기록은 이 문항의 정답 근거가 아님. 줄기, 검사 수치, 보기가 없으면 어떤 지침을 적용할지 임상 상황이 정의되지 않음. 주제를 추정해 답을 만들면 오답이 되므로 미복원·0점으로 두는 것이 맞음. 원문이 확보된 뒤에만 한국 지침을 우선해 다시 판정함.\n[참고지침] 적용할 한국·국제 지침 없음. 문항 미복원.\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -21,5 +21,14 @@
  "stem_clean": "미복원 [0점]",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T15:59:07.262Z",
+   "chars": 276
+  }
+ ]
 }

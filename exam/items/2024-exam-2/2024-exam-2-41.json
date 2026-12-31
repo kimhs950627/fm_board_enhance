@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "Meralgia Paresthetica 대퇴감각이상증입니다\nLFCN Lateral femoral cutaneous nerve 압박으로 발생하며\n허벅지 바깥쪽 & 앞쪽의 감각 이상 및 통증을 호소합니다 (운동 기능은 정상), 야간악화\n정답은 초음파 물리치료로 신경압박완화해주는게 좋겠습니다.",
- "explanation_source": "KMC",
+ "explanation": "Meralgia Paresthetica 대퇴감각이상증입니다\nLFCN Lateral femoral cutaneous nerve 압박으로 발생하며\n허벅지 바깥쪽 & 앞쪽의 감각 이상 및 통증을 호소합니다 (운동 기능은 정상), 야간악화\n정답은 초음파 물리치료로 신경압박완화해주는게 좋겠습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안(3번 초음파 물리치료)은 근거가 약해 틀린 것으로 판단함. 새 정답은 5번 steroid injection(초음파 유도 LFCN 주사)이 가장 타당함. 다만 문제 출제 의도가 불확실한 문항임.\n[보강] 진단(감각 이상만, 운동·DTR 정상, 야간 악화인 LFCN 포착)은 맞음. 치료는 \"보존 치료 → 스테로이드 주사 → 수술\" 순서임. 증식치료·충격파·TPI는 표준 근거가 없음. 초음파 물리치료도 RCT 근거가 없음. Cochrane은 RCT가 없고 관찰연구상 국소마취제와 스테로이드 주사의 호전율이 83%라고 보고함. 메타분석에서 스테로이드는 15일째 통증을 유의하게 줄였지만 1개월째는 차이가 없었음. 원칙적으로 허리띠·체중·압박 요인 교정이 1차임. 보기에 보존 치료가 없으므로 주사가 최선임. 국소마취제 단독도 효과가 있음.[4][5][6][7][8]\n[참고지침]\n- Cochrane review 2012 (meralgia paraesthetica)\n- Pain Ther 2025 narrative review\n- Pak J Med Sci 2024 메타분석\n- 한국 공식 지침은 확인되지 않음\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [
   "통증차트(그림)"
  ],
@@ -40,5 +40,14 @@
  ],
  "rewrite": "raw",
  "answer_restored": "3",
- "image_note": "원문 그림 메모: 통증차트(그림)"
+ "image_note": "원문 그림 메모: 통증차트(그림)",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:56:58.401Z",
+   "chars": 577
+  }
+ ]
 }

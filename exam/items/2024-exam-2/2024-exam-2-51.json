@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "두통 발한 두근거림, 혈압변동심함... 갈색세포종 의심해야겠죠? 1차검사는 24시간 소변 메타네프린을 시행후 추가적으로CT를 시행합니다. 치료는 수술적제거...\n오답선지 해설: 1. TSH : 갑상선항진증 보고 고르라는건데 갑상선 항진증은 혈압변동이 없습니다. 2. Renal Doppler Test : 신장고혈압있을때... 3. 24hr urine cortisol : 쿠싱감별이죠? 쿠싱은 지속적인 고혈압으로 줍니다. 5. 1mg dexamethasone suppression test : 마찬가지로 쿠싱선별검사",
- "explanation_source": "KMC",
+ "explanation": "두통 발한 두근거림, 혈압변동심함... 갈색세포종 의심해야겠죠? 1차검사는 24시간 소변 메타네프린을 시행후 추가적으로CT를 시행합니다. 치료는 수술적제거...\n오답선지 해설: 1. TSH : 갑상선항진증 보고 고르라는건데 갑상선 항진증은 혈압변동이 없습니다. 2. Renal Doppler Test : 신장고혈압있을때... 3. 24hr urine cortisol : 쿠싱감별이죠? 쿠싱은 지속적인 고혈압으로 줍니다. 5. 1mg dexamethasone suppression test : 마찬가지로 쿠싱선별검사\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 4번은 맞음. 정답은 4) 24시간 소변 메타네프린(분획 메타네프린)임.\n[보강] 발작 두통·발한·두근거림과 진료실 정상, 가정 혈압 변동은 갈색세포종·부신경절종의 고전 증상임. 1차 검사는 영상이 아니라 혈장 유리 메타네프린 또는 24시간 소변 분획 메타네프린이며, 상한의 2–3배를 넘으면 가능성이 높아 그때 CT·MRI로 위치를 찾음. 카테콜아민 단독 측정은 이제 1차 선별이 아님. “갑상선항진증은 혈압 변동이 없다”는 기존 해설은 과함. 항진증도 수축기 상승과 맥압 확대가 있으나 이 발작 증후의 첫 검사는 아님. 신동맥 도플러와 쿠싱 검사(소변 코르티솔, 1 mg 덱사메타손)는 지속 고혈압용이라 우선순위가 낮음.[5][6][7]\n[참고지침] Endocrine Society 갈색세포종·부신경절종 지침(2014), 대한내과학회지 갈색세포종 선별(2012), Endocrine Reviews 생화학 평가(2023).\n\n\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "1mg dexamethasone suppression test"
  ],
  "rewrite": "raw",
- "answer_restored": "4"
+ "answer_restored": "4",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T15:59:07.253Z",
+   "chars": 473
+  }
+ ]
 }

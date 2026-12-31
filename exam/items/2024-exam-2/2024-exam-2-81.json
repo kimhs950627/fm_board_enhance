@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "RA 진단을 할 수 없습니다. RA는 최소 6주 이상 지속되고, 초기 단기증상으로 보고 RA로 확진할 수 없으니 NSAIDs가 적절합니다. RF가 약간 높다고 해서 바로 ESR도 높아야 하는 것은 아니므로, 현재 환자는 같은 소염진통제로 초치료하는 게 좋겠습니다. DMARDs는 바로 쓰는 것이 아닙니다.",
- "explanation_source": "KMC",
+ "explanation": "RA 진단을 할 수 없습니다. RA는 최소 6주 이상 지속되고, 초기 단기증상으로 보고 RA로 확진할 수 없으니 NSAIDs가 적절합니다. RF가 약간 높다고 해서 바로 ESR도 높아야 하는 것은 아니므로, 현재 환자는 같은 소염진통제로 초치료하는 게 좋겠습니다. DMARDs는 바로 쓰는 것이 아닙니다.\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 가답안 3) Celecoxib은 맞음. 새 정답도 3) Celecoxib으로 유지함. 나머지 DMARD는 지금 우선약이 아님.\n[보강] 결론은 맞으나 ‘RA는 최소 6주’는 1987년식 설명이라 2010 ACR/EULAR에는 맞지 않음. 6주 이상은 1점일 뿐 필수가 아님. 이 환자는 5일간의 갑작스런 손가락 통증, 조조강직 거의 없음, ESR·CRP 정상으로, 다른 질환이 배제된 활막염성 RA가 아님. 경한 RF만으로는 부족하고 비특이 양성도 있음. EULAR는 임상적 관절 부종이 있어 RA로 진단될 때 DMARD를 바로 시작하라 하고, 의심 단계에서는 추적 후 시작하라고 함. 따라서 단기 증상 치료로 celecoxib이 우선임. ‘DMARD는 바로 쓰지 않는다’는 일반화는 틀림. 확진 전에는 맞고, 확진 후에는 MTX를 지체하지 않음.[5][6][7][8]\n[참고지침] 2010 ACR/EULAR RA 분류기준, EULAR RA 관리 권고 2022 및 2025 갱신, 국내 RA 치료의 진단 후 MTX 우선 원칙.\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정",
@@ -40,5 +40,14 @@
   "Hydroxychloroquine"
  ],
  "rewrite": "raw",
- "answer_restored": "3"
+ "answer_restored": "3",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T16:02:14.006Z",
+   "chars": 528
+  }
+ ]
 }

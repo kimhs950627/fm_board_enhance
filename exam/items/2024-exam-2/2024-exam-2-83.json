@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "고열 오한 복통, 상대적서맥과 함께 장미진 소견을 보이는 환자입니다\n장티푸스를 의심해야겠습니다\n대변배양검사에서는 salmonella가 검출되었네요\n1차치료는 FQ 항생제 또는 Azithromycin 입니다.\n오답선지 해설: 1. Fluconazole : 항진균제\n2. Ciprofloxacin: fQ 1차선택 -> Azithromycin\n3. Amoxicillin : 내성으로 쓰지않음\n4. Ampicillin : 내성으로 쓰지않음\n5. Metronidazole : 살모넬라에 효과없음",
- "explanation_source": "KMC",
+ "explanation": "고열 오한 복통, 상대적서맥과 함께 장미진 소견을 보이는 환자입니다\n장티푸스를 의심해야겠습니다\n대변배양검사에서는 salmonella가 검출되었네요\n1차치료는 FQ 항생제 또는 Azithromycin 입니다.\n오답선지 해설: 1. Fluconazole : 항진균제\n2. Ciprofloxacin: fQ 1차선택 -> Azithromycin\n3. Amoxicillin : 내성으로 쓰지않음\n4. Ampicillin : 내성으로 쓰지않음\n5. Metronidazole : 살모넬라에 효과없음\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **② Ciprofloxacin은 출제 의도상 가능**하나, 감수성 결과가 없어 현재 기준의 정답으로 확정할 수 없다. 인도 여행 후 경험적 치료로 권장되는 약제는 보기에 없다.\n\n[보강] 고열, 상대서맥, 변비와 장미진은 장티푸스를 시사한다. 사진의 검은 집락은 살모넬라에 합당하지만, 사진만으로 장티푸스균을 확정할 수는 없다. 인도에서는 플루오로퀴놀론 비감수성이 흔하므로 감수성 확인 전 시프로플록사신을 일률적 1차 약제로 쓰는 기존 해설은 부정확하다. 경증에는 아지스로마이신, 중증에는 세프트리악손을 고려하고 혈액배양·균 동정 및 감수성 검사로 조정한다.[9][18] 암피실린·아목시실린도 감수성이 확인되면 대안이 될 수 있다.[5]\n\n[참고지침] 세계보건기구 장티푸스 치료 권고(2003), 세계보건기구 필수의약품 항생제 권고(2024).[5]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [
   "가배정"
@@ -42,5 +42,14 @@
  "answer_restored": "2",
  "images": [
   "exam/images/2024-exam-2/p0084-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T15:59:49.044Z",
+   "chars": 434
+  }
  ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "GBS가 2번나왔습니다. 선행감염(GI) 이 있었고 점진적으로 시작된 위약감과 이상감각을 주소로하는 점에서 GBS를 의심해봐야겠습니다. (예접후 상행성 GBS가 가장 흔한케이스임)\n일단 준게 감염hx + 5일정도후 진행되는 감각저하+ 위약감이라... 치료는 고용량 IVIG입니다.",
- "explanation_source": "KMC",
+ "explanation": "GBS가 2번나왔습니다. 선행감염(GI) 이 있었고 점진적으로 시작된 위약감과 이상감각을 주소로하는 점에서 GBS를 의심해봐야겠습니다. (예접후 상행성 GBS가 가장 흔한케이스임)\n일단 준게 감염hx + 5일정도후 진행되는 감각저하+ 위약감이라... 치료는 고용량 IVIG입니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안(2번 IVIG)은 맞음. 3번 plasma exchange도 동등하게 효과적이라, 두 보기가 함께 있으면 복수정답 논란이 있을 수 있음.\n[보강] 선행 위장관 감염 5일 뒤 상·하지 위약과 이상감각이 나타나면 GBS(캄필로박터 연관 가능)를 의심함. 보행이 안 되면 발병 2주(가능하면 4주) 이내에 IVIg 0.4 g/kg/일 5일을 쓰거나, 4주 이내에 PE(12~15 L, 4~5회)를 시행함. 두 방법의 효과는 동등함. 선택은 가용성과 금기에 따르며, IVIg는 투여가 간편하고 합병증이 적음. 병합이나 PE 후 IVIg 순차 투여는 권고하지 않음. 경구·정맥 스테로이드는 권고하지 않음(1번 오답). Amantadine과 NSAID는 근거가 없음. 통증에는 gabapentinoid, TCA, carbamazepine을 쓸 수 있음.[9][10][11][12]\n[참고지침]\n- EAN/PNS GBS 지침 2023\n- AAN 실무지침 2003\n- 한국 GBS 전용 지침은 확인되지 않음\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "NSAIDs"
  ],
  "rewrite": "raw",
- "answer_restored": "2"
+ "answer_restored": "2",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:56:58.410Z",
+   "chars": 513
+  }
+ ]
 }

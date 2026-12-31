@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n우선 1교시 29랑 비슷한문제 아닌가 싶은데 새로 만들어보았습니다.\n간기능수치가 UNL 3배이상이므로 Metformin도 쓰면안될거같고 TZD금기입니다 TZD답아님\nDPP4i도 간기능 이상이고 미국에서 우선순위 떨어지는중입니다\nSGLT2i는 추가하면 좋은약입니다. (혈당조절은 효과없으나 CV Risk 감소)\n따라서 간기능저하&신기능저하 환자에게서 그나마 괜찮은 Repaglinide를 고르는게 문제의 의도라고 생각되어집니다.",
- "explanation_source": "KMC",
+ "explanation": "직접 제작한 문제라 실문제는 다를 수 있습니다. *표시 및 기울임체는 제가 추가한 내용입니다.\n우선 1교시 29랑 비슷한문제 아닌가 싶은데 새로 만들어보았습니다.\n간기능수치가 UNL 3배이상이므로 Metformin도 쓰면안될거같고 TZD금기입니다 TZD답아님\nDPP4i도 간기능 이상이고 미국에서 우선순위 떨어지는중입니다\nSGLT2i는 추가하면 좋은약입니다. (혈당조절은 효과없으나 CV Risk 감소)\n따라서 간기능저하&신기능저하 환자에게서 그나마 괜찮은 Repaglinide를 고르는게 문제의 의도라고 생각되어집니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 틀림. 정답은 5) Dapagliflozin임.[1][6]\n[보강] 기존 해설은 레파글리니드가 간·신기능 저하에 무난하다고 보았으나 틀림. 레파글리니드는 주로 간(CYP2C8/3A4) 대사 후 담즙으로 배설되어 간기능장애 시 청소율 감소·저혈당 및 간독성 위험이 있으므로 중증 간장애에 금기임. 또한 3) 메트포르민은 eGFR 30~44에서 신규 시작 비권고 및 간장애 시 유산산증 위험, 2) 피오글리타존과 4) 빌다글립틴은 AST/ALT가 정상상한 2.5~3배 초과 시 투여 비권고·금기임. 반면 5) 다파글리플로진은 eGFR 25 이상에서 만성신장병 진행 억제와 심혈관 보호를 위해 우선 권고되며, 경·중등도 간장애에서 용량조절 없이 사용 가능함(중증 시 5 mg 시작).[1][6][7][8][9][10][11][12][13]\n[참고지침] 대한당뇨병학회(KDA) 당뇨병 진료지침(2023/2025), 대한당뇨병학회-대한신장학회 메트포르민 합의문(2019), 식약처 허가사항.\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정",
@@ -40,5 +40,14 @@
   "Dapagliflozin X"
  ],
  "rewrite": "raw",
- "answer_restored": "1"
+ "answer_restored": "1",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T15:56:44.794Z",
+   "chars": 509
+  }
+ ]
 }

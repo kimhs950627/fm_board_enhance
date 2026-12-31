@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 5\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n 2023 가을 인트레이닝에 나오고 변형해서 2024.02 국시에 나온문제입니다.\n고위험군이고 밀접접촉자에도 해당하네요, 고위험군은 치료권장인데\n고위험군+밀접접촉/2일이내/백신미접종자 면 예방적 치료기준 만족합니다\n따라서 PO Oseltamivir 부터 시도해보는게 좋겠습니다.\n\n4] 오답선지 해설 By KMC :\n1) ribavirin : RSV 치료제...\n2) amantadine : influenza 내성률이 높아서 이제는 안씁니다\n3) rimantadine : influenza 내성률이 높아서 이제는 안씁니다\n4) peramivir : IV는 주로 예방적 치료로 쓰지 않습니다, 급성기치료용\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : 인플루엔자 예방적 치료 권장되는 고위험군\n1. 만성질환 및 면역저하자\n 65세이상, 5세미만영유(24개월미만 특히), 임산부, BMI>30, 만성질환자\n2. 집단생활자\n 요양병원, 요양원, 병원입원 등\n3. 의료기관 및 필수업무 종사자\n 의사 간호사 등, 및 공공서비스인력(경찰, 소방관, 군인 등)",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n1] 가답안 By KMC : 5\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n 2023 가을 인트레이닝에 나오고 변형해서 2024.02 국시에 나온문제입니다.\n고위험군이고 밀접접촉자에도 해당하네요, 고위험군은 치료권장인데\n고위험군+밀접접촉/2일이내/백신미접종자 면 예방적 치료기준 만족합니다\n따라서 PO Oseltamivir 부터 시도해보는게 좋겠습니다.\n\n4] 오답선지 해설 By KMC :\n1) ribavirin : RSV 치료제...\n2) amantadine : influenza 내성률이 높아서 이제는 안씁니다\n3) rimantadine : influenza 내성률이 높아서 이제는 안씁니다\n4) peramivir : IV는 주로 예방적 치료로 쓰지 않습니다, 급성기치료용\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n\n6] 참고개념 : 인플루엔자 예방적 치료 권장되는 고위험군\n1. 만성질환 및 면역저하자\n 65세이상, 5세미만영유(24개월미만 특히), 임산부, BMI>30, 만성질환자\n2. 집단생활자\n 요양병원, 요양원, 병원입원 등\n3. 의료기관 및 필수업무 종사자\n 의사 간호사 등, 및 공공서비스인력(경찰, 소방관, 군인 등)\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 가답안 5) oseltamivir는 맞음.\n[보강] 70대, 당뇨병, 심부전, 미접종, 치료 중인 손자와의 동거는 합병증 고위험 밀접접촉임. 계절 인플루엔자 노출 후 예방의 경구 표준은 oseltamivir 1일 1회이며, 가능하면 첫 노출 48시간 이내 시작하고 마지막 노출 후 7일간 유지함. 동거 노출이 계속되면 마지막 접촉 기준으로 봄. amantadine·rimantadine은 순환 A형 내성으로 치료·예방 모두 비권고임. peramivir는 정맥 치료제이고 예방 적응증과 근거가 없음. ribavirin은 인플루엔자 예방약이 아님. 예방약은 접종을 대체하지 않음. 문항이 약제를 묻므로 보기 중 정답은 oseltamivir임.[4][5]\n[참고지침] 질병관리청 인플루엔자 관리지침(예방적 oseltamivir). CDC Influenza Antiviral Summary(2026 갱신, peramivir 예방 비권고).\n\n\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -37,5 +37,14 @@
   "peramivir",
   "oseltamivir"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T16:05:52.476Z",
+   "chars": 477
+  }
+ ]
 }

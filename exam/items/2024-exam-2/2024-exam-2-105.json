@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "2012 출제된 문제로 논란이 정말 많았던 문제였습니다. 살아있는 족보에서는 direct bil이 14.2였는데 시험에서 실제로 보니까 indirect였습니다.... 간접빌리루빈이 뜨고 생후 2-4일에 시작 7일 내로 최고치를 찍는 전형적인 생리적 황달입니다. 활력징후 정상이므로 경과관찰하면 됩니다. 답은 1번. 오답선지 해설: 2) 모유황달: 생후 1-2주 내내 지속되면 모유황달을 의심할 수 있겠습니다. 3) undiagnosed septic condition: 신생아 패혈증은 현재 환아 활력징후가 정상이라 답이라 보기 힘들겠네요. 4) major antigen mismatch: Rh 부적합으로 24시간 내 심한 황달 및 용혈반응을 보입니다. 7일이니 아니죠. 5) minor antigen mismatch: ABO 부적합도 24-28시간 내 심한 황달 유발 가능합니다. 다만 7일이니 아니죠.",
- "explanation_source": "KMC",
+ "explanation": "2012 출제된 문제로 논란이 정말 많았던 문제였습니다. 살아있는 족보에서는 direct bil이 14.2였는데 시험에서 실제로 보니까 indirect였습니다.... 간접빌리루빈이 뜨고 생후 2-4일에 시작 7일 내로 최고치를 찍는 전형적인 생리적 황달입니다. 활력징후 정상이므로 경과관찰하면 됩니다. 답은 1번. 오답선지 해설: 2) 모유황달: 생후 1-2주 내내 지속되면 모유황달을 의심할 수 있겠습니다. 3) undiagnosed septic condition: 신생아 패혈증은 현재 환아 활력징후가 정상이라 답이라 보기 힘들겠네요. 4) major antigen mismatch: Rh 부적합으로 24시간 내 심한 황달 및 용혈반응을 보입니다. 7일이니 아니죠. 5) minor antigen mismatch: ABO 부적합도 24-28시간 내 심한 황달 유발 가능합니다. 다만 7일이니 아니죠.\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 가답안 1번은 **맞는 것으로 판단함**. 정답은 ① 생리적 황달임. 생후 3~5일 최고치, 간접형 우세(간접 7~15 mg/dL 범위), 만삭·건강·잘 먹는 아이의 전형적 양상에 부합함.[5]\n[보강] 기존 해설에서 보정할 점: 모유황달(breast milk jaundice, true type)을 배제하기엔 생후 7일이 애매하므로, 핵심 논거는 (1) 간접 우세 + 건강한 외형 + 잘 먹는 아이에서 병적 원인(패혈증, 동종면역 용혈) 소견 부재이고, (2) 용혈성 황달(Rh 부적합은 24시간 내, ABO 부적합은 수일 내 조기 발병) 시기와 빗나간다는 점임. 또한 AAP 2022 기준 만삭아 생후 72시간 이후 광선요법 역치가 약 19~21 mg/dL이므로 15.0은 처치 역치 미만이라 관찰이 적절함—실제 임상에서는 신경독성 위험인자 확인과 추적 관찰이 필요함.[5][6]\n[참고지침] 대한소아청소년과학회 신생아 황달 관련 지침, AAP 신생아 고빌리루빈혈증 지침(2022)[6][7]\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "가배정"
@@ -39,5 +39,14 @@
   "minor antigen mismatch"
  ],
  "rewrite": "raw",
- "answer_restored": "1"
+ "answer_restored": "1",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "label": "Perplexity kimik3thinking",
+   "at": "2026-12-31T15:55:39.345Z",
+   "chars": 511
+  }
+ ]
 }

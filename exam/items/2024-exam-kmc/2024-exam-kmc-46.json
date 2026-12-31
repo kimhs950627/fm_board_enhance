@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "정답 관련 의견\n[*제: 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n아마 SSRI 복용중에 나타난 성기능부작용으로 보입니다.\n이러한 약물복용중에 나타난 부작용이므로 다른약제로 교체해야합니다\nBupropion은 NDRI로 과수면증상완화에 효과적이며 성기능장애나 체중증가 부작용이 적습니다.\n\n4] 오답선지 해설 By KMC :\n1. Sertraline : SSRI계열, 성기능장애, 체중증가 부작용있을수있음\n2. bupropion : NDRI 답\n3. mirtazapin : NaSSA, 체중증가와 과수면악화 risk\n4. paroxetine : SSRI로 이또한 성기능장애, 체중증가 부작용 가능\n5. buspirone : 항불안제, 주로 불안장애에 사용\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n우울?증 환자 성기능장애. 부프로피온\n\n6] 참고개념 : -",
- "explanation_source": "KMC",
+ "explanation": "정답 관련 의견\n[*제: 답안과 해설이 정답은 아닙니다. 문제풀이에 참고하시길 바랍니다.]\n2] 2024 전문의시험 논의게시글 링크 : https://cafe.naver.com/fmboardman/13268\n\n3] 해설 By KMC :\n아마 SSRI 복용중에 나타난 성기능부작용으로 보입니다.\n이러한 약물복용중에 나타난 부작용이므로 다른약제로 교체해야합니다\nBupropion은 NDRI로 과수면증상완화에 효과적이며 성기능장애나 체중증가 부작용이 적습니다.\n\n4] 오답선지 해설 By KMC :\n1. Sertraline : SSRI계열, 성기능장애, 체중증가 부작용있을수있음\n2. bupropion : NDRI 답\n3. mirtazapin : NaSSA, 체중증가와 과수면악화 risk\n4. paroxetine : SSRI로 이또한 성기능장애, 체중증가 부작용 가능\n5. buspirone : 항불안제, 주로 불안장애에 사용\n\n5] 참고할만한 카페 / 채팅방 논의 내용 : -\n우울?증 환자 성기능장애. 부프로피온\n\n6] 참고개념 : -\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안(2) 맞음. 정답은 2) bupropion임.\n[보강] SSRI 복용 중 흔한 성기능 장애, 체중 증가, 과수면으로 약물을 중단한 사례임. KMAP-DD 2025와 CANMAT 2023 지침 모두 성기능 장애, 체중 증가, 진정(과수면) 부작용이 문제일 때 NDRI 계열인 bupropion을 1차 우선 약물로 권고함. 오답 감별상 sertraline과 paroxetine은 SSRI로 성기능 장애·체중 증가 위험이 이어지며, mirtazapine은 성기능 장애는 적으나 체중 증가와 진정·과수면을 악화시킴. buspirone은 항불안제로 주요우울장애 단독 1차 치료제가 아님. 단, bupropion 교체 시 발작 병력 등 금기 여부를 사전에 확인해야 함.[7][8][9][10]\n[참고지침] 한국형 우울장애 약물치료 알고리듬(KMAP-DD, 2025), CANMAT 성인 주요우울장애 진료지침(2023/2024).[9][10]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -30,5 +30,14 @@
   "buspirone"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['mirtazapin'] extra=['mirtazapine']"
+ "rewrite_reject": "token_mismatch missing=['mirtazapin'] extra=['mirtazapine']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:02:38.808Z",
+   "chars": 480
+  }
+ ]
 }

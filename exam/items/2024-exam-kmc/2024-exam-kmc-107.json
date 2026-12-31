@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "기립성 저혈압입니다. 기립 시 수축기 혈압이 ≥20mmHg 감소, 이완기 혈압이 ≥10mmHg 감소하면 기립성 저혈압으로 진단합니다. 치료는 Midodrine or Fludrocortisone(미네랄 코르티코이드). 오답선지 해설: 1. Diazepam : BDZ 치료제가 아닙니다 2. Scolporamine : 항콜린, 어지럼증치료제 3. Methylprednisone : 스테로이드, VN에 사용하겠지요? 5. Imipramine : 오히려 쓰면 악화시킬수도있겠습니다.",
- "explanation_source": "KMC",
+ "explanation": "기립성 저혈압입니다. 기립 시 수축기 혈압이 ≥20mmHg 감소, 이완기 혈압이 ≥10mmHg 감소하면 기립성 저혈압으로 진단합니다. 치료는 Midodrine or Fludrocortisone(미네랄 코르티코이드). 오답선지 해설: 1. Diazepam : BDZ 치료제가 아닙니다 2. Scolporamine : 항콜린, 어지럼증치료제 3. Methylprednisone : 스테로이드, VN에 사용하겠지요? 5. Imipramine : 오히려 쓰면 악화시킬수도있겠습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 4는 맞다. 새 정답은 **4) Fludrocortisone**이다. 다만 기립성 저혈압의 약물치료에서 일반적으로 midodrine이 우선 고려될 수 있으나 보기에는 없으므로 fludrocortisone이 가장 적절하다.  \n[보강] 치료는 원인 약물·탈수·빈혈 등을 교정하고 수분 섭취, 천천히 일어나기, 압박복 등 비약물요법을 먼저 적용한다. Fludrocortisone은 혈장량을 늘리지만 근거가 강하지 않고, 누운 자세 고혈압·부종·저칼륨혈증·심부전을 악화할 수 있어 혈압과 전해질 감시가 필요하다. Imipramine은 오히려 기립성 저혈압을 악화시킬 수 있다.[20]  \n[참고지침] American Heart Association Scientific Statement on Orthostatic Hypotension, 2024; Canadian Cardiovascular Society POTS Position Statement, 2020.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2024,
@@ -30,5 +30,14 @@
   "Imipramine"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['scolporamine'] extra=['scopolamine']"
+ "rewrite_reject": "token_mismatch missing=['scolporamine'] extra=['scopolamine']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:00:40.362Z",
+   "chars": 493
+  }
+ ]
 }

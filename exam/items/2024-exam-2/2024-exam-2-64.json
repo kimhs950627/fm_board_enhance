@@ -10,8 +10,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "AV conduction이 완전히 없습니다. 즉 P파와 QRS가 따로 뛰는 경우 3도방실차단입니다.\n치료는 영구 Pacemaker입니다.\n참고로 QRS는 방실의 escape rhythm인 Junctional escape rhythm (HR 40-60)입니다.",
- "explanation_source": "KMC",
+ "explanation": "AV conduction이 완전히 없습니다. 즉 P파와 QRS가 따로 뛰는 경우 3도방실차단입니다.\n치료는 영구 Pacemaker입니다.\n참고로 QRS는 방실의 escape rhythm인 Junctional escape rhythm (HR 40-60)입니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 3) Complete AV block(완전 방실차단)**이다. 심전도에서 심방의 P파와 심실 QRS가 서로 일정한 관계 없이 독립적으로 진행하며, 심실박동수는 약 30회/분으로 느린 escape rhythm이다. QRS가 비교적 좁아 보이므로 접합부 escape 가능성이 높지만, 이는 완전 방실차단이라는 진단을 바꾸지 않는다.\n\n[보강] 기존 해설의 진단은 타당하나, “방실 전도가 완전히 없다”는 표현은 심전도상 **심방-심실 해리**로 확인된다는 의미로 해석하는 것이 정확하다. 획득성 3도 방실차단은 약물, 허혈·심근경색, 전해질 이상 등 가역 원인을 확인하되, 가역 원인이 없으면 증상 유무와 관계없이 영구 심박동기 적응증이다. 심박수 30회/분이므로 실신, 저혈압, 흉통, 심부전이 있으면 응급 임시 pacing을 고려한다.[4][5]\n\n[참고지침] 2018 ACC/AHA/HRS 서맥 및 심장전도장애 평가·관리 지침; 2019 ACC/AHA/HRS 지침 집행요약.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "심전도"
  ],
@@ -42,5 +42,14 @@
  "image_note": "원문 그림 메모: 심전도",
  "images": [
   "exam/images/2024-exam-2/p0065-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:07:16.890Z",
+   "chars": 515
+  }
  ]
 }
