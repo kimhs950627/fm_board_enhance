@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "말라리아는 주기적 발열, 빈혈, 비장비대, 두통, 근육통, 황달을 보이며 말초혈액도말로 확진한다. 국내는 삼일열 말라리아가 흔하고 미얀마·태국 접경에서는 열대열 말라리아를 고려한다. 신경계 증상이 동반되면 중증 말라리아로 간주해 즉시 주사용 항말라리아 치료를 시작하고, 삼일열 치료 시 G6PD 결핍 여부를 확인한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "말라리아는 주기적 발열, 빈혈, 비장비대, 두통, 근육통, 황달을 보이며 말초혈액도말로 확진한다. 국내는 삼일열 말라리아가 흔하고 미얀마·태국 접경에서는 열대열 말라리아를 고려한다. 신경계 증상이 동반되면 중증 말라리아로 간주해 즉시 주사용 항말라리아 치료를 시작하고, 삼일열 치료 시 G6PD 결핍 여부를 확인한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 정오 판단은 불가하다. 개념상 정답은 **신경학적 증상을 동반한 중증 말라리아의 정맥주사 artesunate**이다. 의식저하, 경련 등 중증 기준이 있으면 원인 종과 기생충혈증 결과를 기다리느라 치료를 지연하지 않는다.[11][18]  \n[보강] Artesunate는 성인에서 2.4 mg/kg을 0·12·24시간에 투여한 뒤 매일 투여하며, 경구 투여가 가능해지면 완전한 ACT 치료로 전환한다. *P. vivax* 또는 *P. ovale*이면 급성기 치료 후 G6PD 확인을 거쳐 간내 휴면체 치료를 추가한다. Artesunate 후 지연성 용혈이 가능하므로 치료 후 혈색소 등 추적이 필요하다.[15][50]  \n[참고지침] WHO 중증 말라리아 치료지침, 2023; CDC 말라리아 진단·치료 권고, 2024; UK malaria treatment guidelines, 2016.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-122"
+ "orig_id": "2022-exam-122",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:30:14.593Z",
+   "chars": 465
+  }
+ ]
 }

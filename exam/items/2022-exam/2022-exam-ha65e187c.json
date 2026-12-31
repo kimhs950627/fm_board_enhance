@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "위전절제술 후에는 내인자 분비가 줄어 비타민 B12 흡수가 저하되어 대적혈구성 빈혈이 생길 수 있다. 말초혈액에서 MCV 증가, 과분엽 호중구, LDH 및 간접 빌리루빈 상승이 동반될 수 있고 신경학적 증상은 B12 결핍을 시사한다. 혈청 B12가 경계값이거나 증상이 있으면 methylmalonate(MMA)가 결핍 확인에 민감도가 높다. 치료는 비타민 B12 근육주사로 교정하며 유지 요법을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "위전절제술 후에는 내인자 분비가 줄어 비타민 B12 흡수가 저하되어 대적혈구성 빈혈이 생길 수 있다. 말초혈액에서 MCV 증가, 과분엽 호중구, LDH 및 간접 빌리루빈 상승이 동반될 수 있고 신경학적 증상은 B12 결핍을 시사한다. 혈청 B12가 경계값이거나 증상이 있으면 methylmalonate(MMA)가 결핍 확인에 민감도가 높다. 치료는 비타민 B12 근육주사로 교정하며 유지 요법을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없음. 정답은 위전절제술 후 내인자 소실에 따른 비타민 B12 결핍성 거대적아구성 빈혈임. 치료를 묻는 문항이라면 비타민 B12 근육주사임.[3][4]\n\n[보강] 증상이 있고 혈청 B12가 경계값이면 메틸말론산(MMA) 검사가 도움이 되나, 위전절제 환자에서 결핍이 의심되면 결과를 기다리며 치료를 미루지 않음. 기존 해설의 ‘유지 요법 고려’는 불충분함. 원인이 비가역적이므로 평생 보충이 필요함. 국내 지침은 근육주사를 우선하되 고용량 경구 1,500 µg/일을 대안으로 인정하며, NICE는 위전절제 후 평생 근육주사를 권고함.[3][4]\n\n[참고지침] 대한위암학회 「한국 위암 진료 가이드라인」(2024판), NICE 「16세 이상 비타민 B12 결핍: 진단과 관리」(NG239, 2024).[3][4]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "# 위전절제술 병력 있고 megloblastic anemia (vitb12)",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['megloblastic', 'vitb12'] extra=['b12', 'megaloblastic']"
+ "rewrite_reject": "token_mismatch missing=['megloblastic', 'vitb12'] extra=['b12', 'megaloblastic']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:29:24.655Z",
+   "chars": 427
+  }
+ ]
 }

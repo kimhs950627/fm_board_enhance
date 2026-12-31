@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "삼차신경통은 삼차신경 분포를 따라 짧고 전기충격 같은 통증이 발작적으로 반복되는 질환이다. 씹기, 세수, 바람 등 가벼운 자극이 유발점이 될 수 있고 통증 사이에는 대개 무증상이다. 진단은 임상 양상으로 하되 이차성 원인 배제를 위해 신경학적 검사와 필요 시 뇌 MRI를 고려한다. 치료는 carbamazepine이 대표적이며 반응이 없거나 부작용이 있으면 다른 약물이나 수술적 치료를 검토한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "삼차신경통은 삼차신경 분포를 따라 짧고 전기충격 같은 통증이 발작적으로 반복되는 질환이다. 씹기, 세수, 바람 등 가벼운 자극이 유발점이 될 수 있고 통증 사이에는 대개 무증상이다. 진단은 임상 양상으로 하되 이차성 원인 배제를 위해 신경학적 검사와 필요 시 뇌 MRI를 고려한다. 치료는 carbamazepine이 대표적이며 반응이 없거나 부작용이 있으면 다른 약물이나 수술적 치료를 검토한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 개념상 정답은 **전형적 삼차신경통은 발작성 전기충격 양상의 안면통으로 진단하며, 이차성 원인 배제를 위해 뇌 MRI를 시행하고 carbamazepine 또는 oxcarbazepine을 1차 약제로 사용한다**이다.\n\n[보강] 통증은 삼차신경 분포를 따라 수초에서 2분 이내 반복되며 씹기·세수·말하기·바람이 유발할 수 있다. 신경학적 이상이 없어도 임상 소견만으로 이차성 삼차신경통을 배제할 수 없으므로 고해상도 MRI가 권고된다. 약물 불충분 또는 불내약성이면 신경외과적 치료를 고려하며, 고전적 삼차신경통에서 혈관압박이 확인되면 미세혈관감압술이 우선 수술 선택이다.[5]\n\n[참고지침] European Academy of Neurology Guideline on Trigeminal Neuralgia 2019; International Headache Society 분류 2018.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "삼차신경통",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:29:23.440Z",
+   "chars": 474
+  }
+ ]
 }

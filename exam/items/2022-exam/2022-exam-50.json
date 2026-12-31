@@ -8,8 +8,8 @@
  ],
  "answer": "anchoring",
  "answer_source": "원문",
- "explanation": "진단 추론에서 고착은 초기 정보나 첫 인상에 고정되어 이후 정보를 충분히 통합하지 못하는 편향이다. 포함진단 선호는 자신의 가설을 지지하는 증거만 찾고 반대 증거를 무시하는 태도다. 대표성 휴리스틱은 환자가 특정 질병의 전형적 표본처럼 보일 때 그 진단을 과대평가하게 한다. 가용성 편향은 최근·인상적 사례가 진단 확률 판단에 과도하게 영향을 주는 경우다. 감별 진단을 넓히고 배제 증거를 확인하는 것이 교정 원칙이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "진단 추론에서 고착은 초기 정보나 첫 인상에 고정되어 이후 정보를 충분히 통합하지 못하는 편향이다. 포함진단 선호는 자신의 가설을 지지하는 증거만 찾고 반대 증거를 무시하는 태도다. 대표성 휴리스틱은 환자가 특정 질병의 전형적 표본처럼 보일 때 그 진단을 과대평가하게 한다. 가용성 편향은 최근·인상적 사례가 진단 확률 판단에 과도하게 영향을 주는 경우다. 감별 진단을 넓히고 배제 증거를 확인하는 것이 교정 원칙이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 복원된 두 보기 중 정답은 2) anchoring(고착 편향)임. 처음 떠올린 진단에 매여 다른 진단을 충분히 검토하지 못했다는 점이 핵심임.[1][2]\n\n[보강] 기존 해설의 구분은 대체로 타당함. 다만 학회 발표가 인상적이어서 해당 질환이 먼저 떠오른 것 자체는 가용성 편향에 해당함. 이후 첫 가설에서 벗어나지 못하면 고착이고, 그 가설을 지지하는 증거만 골라 찾거나 반대 증거를 무시하면 확증 편향으로, 보기 1)의 취지에 가까움.[2][3][4]\n\n[참고지침] 진단 편향 분류는 임상진료지침보다 진단추론 문헌을 적용함. UCSF 『The Role of Clinical Reasoning in Diagnostic Excellence』(2025).[2]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete",
@@ -31,5 +31,14 @@
   "Rule in favorism",
   "anchoring"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:28:33.802Z",
+   "chars": 389
+  }
+ ]
 }

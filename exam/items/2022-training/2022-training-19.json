@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문 정답",
- "explanation": "[신장내과 / 비뇨의학과]\n요로 감염 (Urinary tract infection, UTI) : E.coli 가 가장 많음\n증상 : 'FUND' Frequency, Urgency, Nocturia, Dysuria, hesitancy, gross hematuria\n+ 급성 깔때기콩팥염 (APN) 의 경우 고열, 오한, CVA tenderness\ncf. 무증상 세균뇨 (Asymptomatic bacteriuria) : 소변 검사 상 세균뇨 + 증상이 전혀 없는 환자, 주로 임산부, 노인 - 치료하지 않는 것이 원칙\n* 무증상 세균뇨의 치료 적응증 : 임신, Urologic intervention 받을 환자\n급성 깔때기콩팥염 (Acute pyelonephritis, APN, 급성 신우신염) : 원인 E.coli, 상행성 감염, 여성\n증상 : 고열, 오한, 측복부 동통, 방광염 증상\ncf. Acute cystitis 와 달리 발열, 오한 등 전신 증상이 있다\n검사 : 소변 배양 검사, Tc-DMSA\n합병증 : 기종성 신우신염 (Emphysematous pyelonephritis, DM 환자), 콩팥 농양\n치료 : 1차 약제 Fluoroquinolone (oral ciproVoxacin 7일, 내성 많아 요새 잘 안씀), 2차 약제 (TMP-SMX, Bactrim 14일, 내성 확인 안하고 쓰는 경우 ceftriaxone IV)",
- "explanation_source": "신장내과 / 비뇨의학과",
+ "explanation": "[신장내과 / 비뇨의학과]\n요로 감염 (Urinary tract infection, UTI) : E.coli 가 가장 많음\n증상 : 'FUND' Frequency, Urgency, Nocturia, Dysuria, hesitancy, gross hematuria\n+ 급성 깔때기콩팥염 (APN) 의 경우 고열, 오한, CVA tenderness\ncf. 무증상 세균뇨 (Asymptomatic bacteriuria) : 소변 검사 상 세균뇨 + 증상이 전혀 없는 환자, 주로 임산부, 노인 - 치료하지 않는 것이 원칙\n* 무증상 세균뇨의 치료 적응증 : 임신, Urologic intervention 받을 환자\n급성 깔때기콩팥염 (Acute pyelonephritis, APN, 급성 신우신염) : 원인 E.coli, 상행성 감염, 여성\n증상 : 고열, 오한, 측복부 동통, 방광염 증상\ncf. Acute cystitis 와 달리 발열, 오한 등 전신 증상이 있다\n검사 : 소변 배양 검사, Tc-DMSA\n합병증 : 기종성 신우신염 (Emphysematous pyelonephritis, DM 환자), 콩팥 농양\n치료 : 1차 약제 Fluoroquinolone (oral ciproVoxacin 7일, 내성 많아 요새 잘 안씀), 2차 약제 (TMP-SMX, Bactrim 14일, 내성 확인 안하고 쓰는 경우 ceftriaxone IV)\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 가답안 틀림. 정답은 2) ceftriaxone 정맥주사. 고열(39.5도)·심한 구토·CVA 압통·크레아티닌 상승(1.3)을 동반한 급성 신우신염으로, 경구약 복용이 불가능한 중증에 해당함.\n[보강] 경구 fluoroquinolone 단독 치료는 구토 없이 경구 섭취 가능하고 전신증상이 경미한 비중증 외래 환자에 제한됨. 2018 대한감염학회 지침은 입원 불필요 단순 신우신염도 초기에 정주용 ceftriaxone 1–2 g 또는 amikacin 투여 후 경구 FQ로 전환하도록 권고하고, 본 증례처럼 구토·고열이 있으면 정맥 항생제가 원칙임. 또한 국내 E. coli의 FQ 내성률이 높아 경험적 1차 경구 FQ 단독은 부적절함. 기존 해설은 진단 설명은 맞으나 치료 선택이 구형 허가 기준에 머물러 있음.[8][9][10]\n[참고지침] 대한감염학회 요로감염 항생제 사용지침(2018), 요로감염 항생제 적정사용 지침(2026)\n\n\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "신장내과 / 비뇨의학과+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "ciprofloxacin 경구투여"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.74', '1.23', '1.3', '11.9', '12400'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.74', '1.23', '1.3', '11.9', '12400'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "label": "Perplexity kimik3thinking",
+   "at": "2026-12-31T16:36:12.182Z",
+   "chars": 478
+  }
+ ]
 }

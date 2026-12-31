@@ -5,8 +5,8 @@
  "options": [],
  "answer": "바로수술",
  "answer_source": "복원",
- "explanation": "미하강 고환은 생후 6개월까지 자연 하강을 기대하며 경과관찰하고, 6~12개월 사이에도 하강하지 않으면 수술을 고려한다. 10개월 남아에서 잠복고환이 지속되면 불임과 고환암 예방을 위해 수술 시기를 평가한다. 음낭수종은 1세까지 경과관찰하고 지속되거나 교통성이면 수술한다. 잠복고환과 음낭수종은 자연 경과와 수술 적응이 다르므로 감별이 중요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "미하강 고환은 생후 6개월까지 자연 하강을 기대하며 경과관찰하고, 6~12개월 사이에도 하강하지 않으면 수술을 고려한다. 10개월 남아에서 잠복고환이 지속되면 불임과 고환암 예방을 위해 수술 시기를 평가한다. 음낭수종은 1세까지 경과관찰하고 지속되거나 교통성이면 수술한다. 잠복고환과 음낭수종은 자연 경과와 수술 적응이 다르므로 감별이 중요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **개념상 맞지만 표현이 부정확하다**. 10개월에도 지속되는 잠복고환의 정답은 **소아비뇨의학과에 의뢰하여 조기 고환고정술을 시행한다**는 것이다. 응급으로 당일 수술한다는 뜻은 아니며, 생후 6~12개월 또는 늦어도 18개월 이전 수술이 권고된다.[5][7]  \n[보강] 생후 6개월 이후 자연 하강 가능성은 낮아지므로 단순 관찰이나 호르몬 치료를 지속하지 않는다. 진단은 신체진찰이 우선이며, 만져지는 고환에서는 일반적으로 초음파가 수술 결정을 지연시킬 뿐 필수적이지 않다. 음낭수종은 별도 문제로, 잠복고환의 수술 시기를 늦추는 근거가 되지 않는다.  \n[참고지침] American Urological Association Cryptorchidism Guideline, 2018; European Association of Urology/European Society for Paediatric Urology Guidelines, 2016; Surgical treatment of cryptorchidism: current insights and future directions, 2024.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "10개월 남아의 잠복고환",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:36:57.288Z",
+   "chars": 575
+  }
+ ]
 }

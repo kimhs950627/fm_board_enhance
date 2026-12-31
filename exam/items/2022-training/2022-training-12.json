@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "[순환기내과] 말초 동맥 질환 PAD, peripheral arterial disease\n- sx. : 대다수는 증상 없음 - 걸을 때 통증 (간헐적 파행, intermittent claudication), ABI < 0.9, 흉연\ncf. 신경인성파행 - 걷지 않고 서있어도 통증, N/D+\n- dx. : ABI, duplex sonography (doppler sono, 확진)*, CT\n- tx. : aspirin, clopidogrel - cilostazol, pentoxifylline - 항혈소판 작용, 혈관 확장 작용, 말초동맥질환에서 보행거리 증가\n*Cilostazol (프레탈정) - '증상 호전에 도움이 됨' - 항혈소판 작용, 혈관 확장 작용, 말초동맥질환에서 보행거리 증가\ncf. claudication : PAD, spinal stenosis\n=> 간헐적 파행, 흉연 이력 등으로 SS 보다는 PAD",
- "explanation_source": "인트레이닝",
+ "explanation": "[순환기내과] 말초 동맥 질환 PAD, peripheral arterial disease\n- sx. : 대다수는 증상 없음 - 걸을 때 통증 (간헐적 파행, intermittent claudication), ABI < 0.9, 흉연\ncf. 신경인성파행 - 걷지 않고 서있어도 통증, N/D+\n- dx. : ABI, duplex sonography (doppler sono, 확진)*, CT\n- tx. : aspirin, clopidogrel - cilostazol, pentoxifylline - 항혈소판 작용, 혈관 확장 작용, 말초동맥질환에서 보행거리 증가\n*Cilostazol (프레탈정) - '증상 호전에 도움이 됨' - 항혈소판 작용, 혈관 확장 작용, 말초동맥질환에서 보행거리 증가\ncf. claudication : PAD, spinal stenosis\n=> 간헐적 파행, 흉연 이력 등으로 SS 보다는 PAD\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 3) 말초동맥질환**이다. 보행이나 빠른 보행으로 유발되고 휴식하면 호전되는 반복성 하지 통증은 간헐적 파행에 해당한다. 당뇨병, 고령, 흡연력, 피부 위축과 냉감도 죽상경화성 말초동맥질환을 강하게 뒷받침한다.  \n[보강] 척추협착증의 신경인성 파행은 앉거나 허리를 굽히면 호전되는 경우가 많고, 심부정맥혈전증은 급성 통증·부종이 주로 나타난다. 확진에는 안정 시 발목상완지수(ABI)가 우선이며, ABI ≤0.90이면 진단을 지지한다. 당뇨병에서 혈관 석회화로 ABI가 높게 나오면 발가락상완지수(TBI)를 고려한다. 기존 해설의 “듀플렉스 초음파가 확진검사”라는 표현은 부정확하며, ABI가 일차 검사이다.[3][5]  \n[참고지침] 2024 ACC/AHA 하지 말초동맥질환 관리 지침; 2024 ESC 말초동맥·대동맥 질환 지침.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "인트레이닝+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "하지불안증후군",
   "심부정맥혈전증"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:32:26.517Z",
+   "chars": 438
+  }
+ ]
 }

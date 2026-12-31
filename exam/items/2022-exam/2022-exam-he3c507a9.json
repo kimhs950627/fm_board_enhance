@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "비장절제 후에는 폐렴구균, 수막알균, b형 헤모필루스 인플루엔자 등 캡슐성 세균에 대한 예방접종이 핵심이며 인플루엔자 접종도 함께 고려한다. 접종 시기는 수술 전 가능하면 접종하고, 응급 수술로 못 했으면 회복 후 가능한 빨리 시행하는 원칙으로 정리한다. 생백신은 면역저하 상태에서 금기일 수 있으므로 접종력과 면역상태를 먼저 확인한다. 폐렴구균 접종은 PCV와 PPV 순서 및 간격을 참고자료 기준으로 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "비장절제 후에는 폐렴구균, 수막알균, b형 헤모필루스 인플루엔자 등 캡슐성 세균에 대한 예방접종이 핵심이며 인플루엔자 접종도 함께 고려한다. 접종 시기는 수술 전 가능하면 접종하고, 응급 수술로 못 했으면 회복 후 가능한 빨리 시행하는 원칙으로 정리한다. 생백신은 면역저하 상태에서 금기일 수 있으므로 접종력과 면역상태를 먼저 확인한다. 폐렴구균 접종은 PCV와 PPV 순서 및 간격을 참고자료 기준으로 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 개념상 정답은 **폐렴구균, 수막알균, 인플루엔자 백신**이다. 다만 소아기에 Hib 기본접종을 완료하지 않은 성인 또는 지역 지침이 권고하는 경우에는 **Hib 백신 1회**도 추가한다. 따라서 “폐렴구균·수막알균·Hib”는 전통적 시험 답으로는 타당하지만, 최신 일부 지침에서는 성인 Hib를 일률적으로 요구하지 않는다. [보강] 선택적 비장절제술은 가능하면 수술 14일 전 접종하고, 응급수술이면 환자 상태가 안정된 뒤 가능한 한 빨리, 통상 수술 후 약 14일에 시행한다. 폐렴구균은 현재 PCV20 단독 또는 PCV15 후 PPSV23 순서를 우선 고려한다. 수막알균은 MenACWY와 MenB를 포함한다.[4] [8] [9]  \n[참고지침] British Society for Haematology asplenia guideline, 2024; ACIP pneumococcal recommendations, 2023; ACIP meningococcal recommendations, 2020.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete",
@@ -21,5 +21,14 @@
  "stem_clean": "비장 절제술을 받은 후 받아야 하는 예방접종은?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:29:34.426Z",
+   "chars": 539
+  }
+ ]
 }

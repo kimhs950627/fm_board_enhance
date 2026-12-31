@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[소아청소년과 / 감염내과]\n장미진, 돌발진 Roseola infantum\n- HHV-6, 6-9개월 흔함\n- sx. : 갑자기 고열 3-5일 -> 내리면서 발진\n- tx. : 수분 공급, 해열제\n=> 고열 후 떨어지면서 발진 - 돌발진 - 경과 관찰\n답. 1) 경과 관찰*",
- "explanation_source": "원문",
+ "explanation": "[소아청소년과 / 감염내과]\n장미진, 돌발진 Roseola infantum\n- HHV-6, 6-9개월 흔함\n- sx. : 갑자기 고열 3-5일 -> 내리면서 발진\n- tx. : 수분 공급, 해열제\n=> 고열 후 떨어지면서 발진 - 돌발진 - 경과 관찰\n답. 1) 경과 관찰*\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답: 1) 경과 관찰.\n[보강] 3일간 원인 불명 고열 후 해열과 함께 몸통에 비소양성 반점구진 발진이 나타나고 전신 상태가 양호한 전형적 돌발진(roseola infantum, 주 원인균 HHV-6B)임. 정상 면역 소아의 비합병 돌발진은 자연 치유 질환으로 항생제·스테로이드·항바이러스제 모두 불필요하며 수분 보충과 해열제 등 대증치료 및 경과관찰이 원칙임. 발진 시 해열·양호한 활동성이 홍역·성홍열·가와사키병과의 핵심 감별점이며, 고열기 열성경련 발생 여부에 유의함.[9][10]\n[참고지침] AAP Red Book: 2024–2027 Report of the Committee on Infectious Diseases (33rd ed., 2024).\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "면역 요법",
   "광선 요법"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:32:51.672Z",
+   "chars": 389
+  }
+ ]
 }

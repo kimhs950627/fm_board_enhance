@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "임신 중 갑상선 질환은 항진증과 결절 평가를 함께 고려한다. 임신 중 항진증은 항갑상선제로 조절하며 PTU를 최소용량으로 사용한다. 임신 중 발견된 갑상선 결절·유두암은 초음파 추적과 분만 후 치료 시점을 고려한다. 산후 1년 이내 두근거림 등 항진 증상은 산후 갑상선염일 수 있고 propranolol로 증상을 조절한다. 뇌하수체 선종으로 bromocriptine을 쓰던 경우 임신 확인 후 중단한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "임신 중 갑상선 질환은 항진증과 결절 평가를 함께 고려한다. 임신 중 항진증은 항갑상선제로 조절하며 PTU를 최소용량으로 사용한다. 임신 중 발견된 갑상선 결절·유두암은 초음파 추적과 분만 후 치료 시점을 고려한다. 산후 1년 이내 두근거림 등 항진 증상은 산후 갑상선염일 수 있고 propranolol로 증상을 조절한다. 뇌하수체 선종으로 bromocriptine을 쓰던 경우 임신 확인 후 중단한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없음. 복원문의 ‘초음파 추적’은 임신 초기에 확진된 저위험 갑상선 유두암에서 타당함.[7][8]\n\n[보강] 임신 초기에 진단되면 경부 초음파로 종양과 림프절을 추적함. 임신 24–26주 이전에 뚜렷한 종양 성장이나 새 림프절 전이 등 진행 소견이 있으면 임신 중 수술을 고려함. 24–26주까지 진행이 없거나 20주 이후 진단된 저위험 유두암은 수술을 산후로 미룰 수 있음. 기존 해설의 항갑상선제·산후 갑상선염 설명은 이 문항의 수술 시점 판단과 무관함.[7][8][9]\n\n[참고지침] 대한갑상선학회 「갑상선분화암 진료권고안: 임신 중 갑상선암의 치료」(2024), 「저위험 갑상선 유두암 능동감시 진료지침」(2025).[7][8]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-106"
+ "orig_id": "2022-exam-106",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:29:53.268Z",
+   "chars": 385
+  }
+ ]
 }

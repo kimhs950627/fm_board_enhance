@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문",
- "explanation": "고혈압 (Hypertension) : 치료 - \"ABCD\" ACEi/ARB, BB, CCB, DIuretics\nDiuretics - Vasodilation\nACEi/ARB - 부작용 dry cough, angioedema, hyperkalemia\nAldosterone antagonist (Spironolactone, Eplerenone) - 부작용 gynecomastia, impotence\nBB - 부작용 diabetogenic potential ; 금기 - asthma, COPD, sick sinus syndrome\nCCB - 부작용 Vushing, headache, edema\n=> edema 주요 부작용인 약제는 amlodipine (CCB)",
- "explanation_source": "순환기내과",
+ "explanation": "고혈압 (Hypertension) : 치료 - \"ABCD\" ACEi/ARB, BB, CCB, DIuretics\nDiuretics - Vasodilation\nACEi/ARB - 부작용 dry cough, angioedema, hyperkalemia\nAldosterone antagonist (Spironolactone, Eplerenone) - 부작용 gynecomastia, impotence\nBB - 부작용 diabetogenic potential ; 금기 - asthma, COPD, sick sinus syndrome\nCCB - 부작용 Vushing, headache, edema\n=> edema 주요 부작용인 약제는 amlodipine (CCB)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **맞음: 2) amlodipine(암로디핀)**.\n\n[보강]\n사진에서 양쪽 종아리와 발목이 부어 보이며, 양말 자국이 관찰된다. 사진만으로 압흔성 부종을 확정할 수는 없다. 암로디핀 복용 후 발생한 중력 의존성 부종은 소동맥 확장으로 모세혈관 정수압이 증가해 생길 수 있다. Vukadinović et al의 메타분석에서 부종은 암로디핀군이 위약군보다 많았다(상대위험도 2.9).[29] 부종이 불편하면 처방의와 감량·교체를 검토하며, 이뇨제 추가보다 약제 재평가가 우선이다. 지속되면 정맥부전이나 심장·신장 질환도 감별한다.[8][11][1]\n\n[참고지침] 미국심장협회·미국심장학회 성인 고혈압 진료지침(2025): 암로디핀의 용량 관련 하지부종을 명시한다.[4]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "순환기내과+vera",
  "images_hint": [
   "의자에 앉아 다리를 벌린 채 붓기가 있는 양쪽 다리와 신발을 촬영한 사진"
  ],
@@ -42,5 +42,14 @@
   "atorvastatin",
   "hydrochlorothiazide"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:34:06.060Z",
+   "chars": 387
+  }
+ ]
 }

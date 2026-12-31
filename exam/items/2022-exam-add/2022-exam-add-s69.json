@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "금주 유지 약물은 재발 예방과 음주 갈망 조절을 목표로 하며, 시작 전 간기능과 신기능, 동반 질환을 평가한다. 간수치가 현저히 높은 경우 간독성 또는 간대사 의존 약물은 피하고, 간손상에서 비교적 안전한 약물을 선택한다. 또한 복약 순응도, 금단·정신과적 동반질환, 심리사회적 지지를 함께 고려하고 치료 중 간기능을 추적한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "금주 유지 약물은 재발 예방과 음주 갈망 조절을 목표로 하며, 시작 전 간기능과 신기능, 동반 질환을 평가한다. 간수치가 현저히 높은 경우 간독성 또는 간대사 의존 약물은 피하고, 간손상에서 비교적 안전한 약물을 선택한다. 또한 복약 순응도, 금단·정신과적 동반질환, 심리사회적 지지를 함께 고려하고 치료 중 간기능을 추적한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 기록 없음. 문제 요지(간수치 세 자리로 상승한 환자의 금주 유지 약물)에는 **acamprosate**가 맞음. 보기가 없어 개념 수준으로 판단함.\n[보강] acamprosate는 간대사에 의존하지 않고 신장으로 배설됨. 그래서 간손상 환자에 상대적으로 안전하고, 오히려 신기능(CrCl 저하)에 따라 용량 조절이나 회피가 필요함. 반대로 naltrexone은 APA 2018 지침이 간부전에서는 쓰지 말라고 권고함. 다만 SAMHSA 자료상 50 mg 용량에서는 간독성이 없다고 보고되어, 중등도 이상 간손상일 때만 선택지에서 빠짐. disulfiram은 간독성 때문에 이 상황에서 피함. acamprosate는 금단 해독 후 금주 유지에 효과적이고 심리사회치료와 병용 시 이득이 큼. 기존 해설은 약물명이 없어 모호하므로 \"신배설 → 간질환에서 선택\"을 명시해야 함.[1][2]\n[참고지침] APA Practice Guideline for Pharmacological Treatment of AUD 2018, SAMHSA TIP 49. 한국 지침은 확인하지 못함.[1][2]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-69"
+ "orig_id": "2022-exam-69",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:31:01.338Z",
+   "chars": 564
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "제공된 참고교재는 빈혈질환만 다루고 형질세포질환의 진단검사에 관한 내용은 없다. 철결핍 빈혈은 MCV와 페리틴 감소, TIBC 증가를 보이고, 만성질환 빈혈은 페리틴 정상 또는 증가와 TIBC 정상으로 구분한다. 65세 이상에서 철결핍 빈혈이 있으면 위·대장내시경으로 출혈 원인을 감별하는 것이 필수이다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "제공된 참고교재는 빈혈질환만 다루고 형질세포질환의 진단검사에 관한 내용은 없다. 철결핍 빈혈은 MCV와 페리틴 감소, TIBC 증가를 보이고, 만성질환 빈혈은 페리틴 정상 또는 증가와 TIBC 정상으로 구분한다. 65세 이상에서 철결핍 빈혈이 있으면 위·대장내시경으로 출혈 원인을 감별하는 것이 필수이다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 새 정답은 **다발골수종 의심 시 혈청 단백전기영동(SPEP)**이다. 다만 실제 임상에서는 SPEP 단독보다 혈청 면역고정전기영동과 serum free light chain 검사를 함께 시행한다.  \n[보강] 고칼슘혈증, 요통 또는 골병변, 신기능 저하는 다발골수종의 CRAB 소견을 시사한다. 따라서 SPEP로 M-protein을 확인하고, 면역고정 및 free light chain으로 민감도를 높인다. 이후 혈액검사, 소변 단백전기영동·면역고정, 저선량 전신 CT 또는 PET-CT/MRI, 골수검사로 확진과 병기평가를 진행한다. SPEP 음성만으로 light-chain myeloma를 배제할 수 없다.[3][12]  \n[참고지침] NCCN 다발골수종 지침(2020), 국제골수종연구그룹(IMWG) 진단기준(2014), 영국혈액학회/UK Myeloma Forum 지침(2021).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-54"
+ "orig_id": "2022-exam-54",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:30:43.574Z",
+   "chars": 475
+  }
+ ]
 }

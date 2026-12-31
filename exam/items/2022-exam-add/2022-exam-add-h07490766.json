@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "제공된 호흡기 총론 교재에는 월경 주기와 객혈의 연관성을 직접 다룬 내용이 없습니다. 교재는 폐기능검사에서 폐쇄성과 제한성 패턴을 구분하고 기관지 확장제 반응이나 메타콜린 유발 검사로 천식과 COPD를 감별하는 내용을 포함합니다. 만성 기침에서는 급성 기관지염 등 다른 원인을 감별하도록 제시하지만, 월경마다 객혈이라는 단서와 연결되는 개념은 확인되지 않습니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "제공된 호흡기 총론 교재에는 월경 주기와 객혈의 연관성을 직접 다룬 내용이 없습니다. 교재는 폐기능검사에서 폐쇄성과 제한성 패턴을 구분하고 기관지 확장제 반응이나 메타콜린 유발 검사로 천식과 COPD를 감별하는 내용을 포함합니다. 만성 기침에서는 급성 기관지염 등 다른 원인을 감별하도록 제시하지만, 월경마다 객혈이라는 단서와 연결되는 개념은 확인되지 않습니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 가답안 기록 없음. 보기가 없어 개념 수준으로 제시하며, 월경 주기와 동조된 객혈(월경성 객혈, catamenial hemoptysis)은 폐실질 자궁내막증(흉부 자궁내막증)이 정답으로 보임.\n[보강] 기존 해설이 호흡기 총론 교재만 보고 \"연관 개념 확인 불가\"라 한 것은 축소 해석임. 폐 자궁내막증은 드물지만 전형적으로 월경 시 객혈을 반복하고, 월경 중 시행한 흉부 CT로 폐실질 병변을 확인해 진단함. 치료는 절제술(쐐기절제)이 확립된 방법이고, danazol 등 호르몬요법은 재발이 흔함. 감별에는 월경성 기흉(흉부 자궁내막증의 다른 양상), 결핵, 기관지확장증 등 일반적 객혈 원인도 두되, 주기성이 핵심 단서임.[7][8][9]\n[참고지침] 별도 국내 표준 지침 없음. 대한심장혈관흉부외과학회지·Tuberculosis and Respiratory Diseases 국내 증례 문헌(정답 근거 수준).\n\n\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -21,5 +21,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-h07490766"
+ "orig_id": "2022-exam-h07490766",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "label": "Perplexity kimik3thinking",
+   "at": "2026-12-31T16:30:39.652Z",
+   "chars": 466
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[가정의학과] 비만\n- dx. : 체질량지수, 피부주름두께 측정법, 허리둘레 (남성 90, 여성 85)\n- tx. : 식사요법 (500kcal 줄이면 일주일 0.5kg 체중 감량, 저열량 800-1200, 초저열량 400-600)\n약물 요법 - phentermine, Saxenda (Liraglutide), Orlistat\n회식 많다 -> orlistat** \n- 삭센다 : 기능성위장장애, 췌장염의 병력이 있거나 과민성대장증후군, 염증성장질환이 있는 환자의 경우에는 초기 치료제로 삭센다를 권하지 않는다.\n- 펜터민 : 불면증을 유발할 수 있으므로 늦은 밤 복용은 피해야 한다. 의존성이나 내성을 유발할 수 있어 향정신성의약품으로 지정되어 있다.\n=> 불면증, IBS 로 약제 빼고 나면 남은건 orlistat...\n답. 1) orlistat*** [솔직히 맞는지 모르겠습니다]",
- "explanation_source": "원문",
+ "explanation": "[가정의학과] 비만\n- dx. : 체질량지수, 피부주름두께 측정법, 허리둘레 (남성 90, 여성 85)\n- tx. : 식사요법 (500kcal 줄이면 일주일 0.5kg 체중 감량, 저열량 800-1200, 초저열량 400-600)\n약물 요법 - phentermine, Saxenda (Liraglutide), Orlistat\n회식 많다 -> orlistat** \n- 삭센다 : 기능성위장장애, 췌장염의 병력이 있거나 과민성대장증후군, 염증성장질환이 있는 환자의 경우에는 초기 치료제로 삭센다를 권하지 않는다.\n- 펜터민 : 불면증을 유발할 수 있으므로 늦은 밤 복용은 피해야 한다. 의존성이나 내성을 유발할 수 있어 향정신성의약품으로 지정되어 있다.\n=> 불면증, IBS 로 약제 빼고 나면 남은건 orlistat...\n답. 1) orlistat*** [솔직히 맞는지 모르겠습니다]\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 가답안 1번(orlistat)은 틀렸을 가능성이 높음. 새 정답은 4) liraglutide임. 다만 출제 의도상 이견이 있을 수 있음.\n[보강] BMI 39.1로 고도비만이고, 대사증후군·인슐린저항성·지방간 소견이 있음. 약물치료의 적응이 됨. 기존 해설은 \"IBS면 삭센다 제외\"라고 했는데, 이는 근거가 약함. IBS는 liraglutide의 절대 금기가 아님. 다만 GI 부작용에는 주의해야 함. 반면 orlistat은 지방변과 설사를 일으켜 IBS-D에 맞지 않음. 이 환자는 저녁에 과일만 먹고 점심은 다이어트 도시락이라 고지방식 섭취가 적어 orlistat의 이점도 적음. phentermine은 불면증, 빈맥(맥박 100), 혈압 상승 때문에 부적절함. 단기 사용 약제이기도 함. bupropion은 단독으로는 비만 적응이 없음. fluoxetine도 비만 적응이 없음. 비만 약물은 BMI 25 이상에서 비약물요법이 실패했을 때 고려하며, 3개월 내 5% 이상 감량이 없으면 중단하거나 변경함. liraglutide 3.0mg은 체중 감량과 혈당 개선에 유리함. 국내 장기 사용 약제는 orlistat, naltrexone/bupropion, phentermine/topiramate, liraglutide임.[3][4][5]\n[참고지침] 대한비만학회 비만 진료지침 2022(8판)와 2024 비만 약물치료 진료지침. 국제 지침으로는 AGA 2022, Endocrine Society 2015를 참고함.\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "phentermine"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['1.0', '115', '117', '13.5', '130'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['1.0', '115', '117', '13.5', '130'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T16:32:43.309Z",
+   "chars": 748
+  }
+ ]
 }

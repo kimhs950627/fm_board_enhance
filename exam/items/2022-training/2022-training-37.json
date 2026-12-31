@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "해설",
- "explanation": "[순환기내과] 관상동맥 질환\n- sx. : left substernal pain, 운동할 때 (SA), 쉴 때 (UA)\nangina sx. : (1) 흉통, 흉부 불편감 (2) 신체활동 스트레스 악화 (3) 휴식 및 NTG 로 완화 / 흉부, 팔 불편감\nunstable angina : 안정시 협심증 (20분 이상), 새로 발생한 협심증, 심해지는 협심증\n- dx. : EKG, 운동부하검사, Coronary CT, CAG *무릎 OA 등 부하검사 안되면 Coronary CT 등\nEKG - ST depression, transient ST elevation, T wave inversion\ninf. infarct : 2, 3, aVF / ant. infarct (m/c) : V3, V4 (2, 3, aVF reciprocal STD)\ncardiac marker : troponin 7-10일 (MI, pericarditis 감별 어려움), CK-MB 4-8hr, 24hr 최대\n=> coronary CT 에서 stenosis 확인, CAG 필요, single vessel 이므로 PCI",
- "explanation_source": "원문",
+ "explanation": "[순환기내과] 관상동맥 질환\n- sx. : left substernal pain, 운동할 때 (SA), 쉴 때 (UA)\nangina sx. : (1) 흉통, 흉부 불편감 (2) 신체활동 스트레스 악화 (3) 휴식 및 NTG 로 완화 / 흉부, 팔 불편감\nunstable angina : 안정시 협심증 (20분 이상), 새로 발생한 협심증, 심해지는 협심증\n- dx. : EKG, 운동부하검사, Coronary CT, CAG *무릎 OA 등 부하검사 안되면 Coronary CT 등\nEKG - ST depression, transient ST elevation, T wave inversion\ninf. infarct : 2, 3, aVF / ant. infarct (m/c) : V3, V4 (2, 3, aVF reciprocal STD)\ncardiac marker : troponin 7-10일 (MI, pericarditis 감별 어려움), CK-MB 4-8hr, 24hr 최대\n=> coronary CT 에서 stenosis 확인, CAG 필요, single vessel 이므로 PCI\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 2번(PCI)은 부정확하다. 사진은 관상동맥의 광범위한 석회화와 다혈관 또는 좌주간부·근위부 병변을 시사하므로, 출제 의도에 따른 새 정답은 **1번 CABG**이다. 다만 관상동맥 CT만으로 PCI와 CABG를 최종 결정할 수는 없으며, 침습적 관상동맥조영술과 병변 복잡도 평가가 필요하다.\n\n[보강] 전형적인 운동성 흉통이므로 안정형 만성관상동맥질환에 해당한다. 단순히 antiplatelet therapy나 생활습관 교정만으로 끝낼 상황은 아니다. 좌주간부 유의 협착 또는 복잡한 다혈관질환이면 CABG가 PCI보다 생존 및 재관류 측면에서 우선되며, 중등도 병변은 FFR/iFR로 기능적 유의성을 확인한다. 병변이 단일하고 국소적이며 저복잡도라면 PCI가 가능하지만, 제시된 영상만으로 이를 확정할 수 없다.[3] [4]\n\n[참고지침] 2023 AHA/ACC 만성관상동맥질환 지침; 2024 ESC 만성관상동맥증후군 지침; 2021 ACC/AHA/SCAI 관상동맥 재관류술 지침.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "관상동맥 CT 사진"
  ],
@@ -37,5 +37,14 @@
  "rewrite_reject": "token_mismatch missing=['antiplatelet', 'change', 'counterpulation', 'enhanced', 'external'] extra=[]",
  "images": [
   "exam/images/2022-training/p0044-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:33:24.327Z",
+   "chars": 510
+  }
  ]
 }

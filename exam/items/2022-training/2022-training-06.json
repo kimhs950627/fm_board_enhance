@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "[순환기내과]\n심부정맥혈전증 DVT\n- 오랜 시간 누워 있거나 안움직이는 경우\n- sx. : 호흡곤란, 빈맥, 미열, 목정맥 확장\n- dx. : d-dimer, CT venography - lung scan - venous USG (DVT 진단, '병인 확인 위해')\n- tx. : (1) v/s stable 이면 LMWH, heparin -> warfarin / IVC hlter cf. LMWH : enoxaparin\n(Clexane)\n(2) unstable 이면 t-PA, embolectomy\n항응고제 이후 와파린, Dabigatran or Edoxaban(Lixiana), Rivaroxaban (Xarelto) or Apixaban\n(Prodaxa)\n=> 12일 입원 치료, \"일측 다리 부종\" 및 혈전, 감각 이상 -> DVT",
- "explanation_source": "원문",
+ "explanation": "[순환기내과]\n심부정맥혈전증 DVT\n- 오랜 시간 누워 있거나 안움직이는 경우\n- sx. : 호흡곤란, 빈맥, 미열, 목정맥 확장\n- dx. : d-dimer, CT venography - lung scan - venous USG (DVT 진단, '병인 확인 위해')\n- tx. : (1) v/s stable 이면 LMWH, heparin -> warfarin / IVC hlter cf. LMWH : enoxaparin\n(Clexane)\n(2) unstable 이면 t-PA, embolectomy\n항응고제 이후 와파린, Dabigatran or Edoxaban(Lixiana), Rivaroxaban (Xarelto) or Apixaban\n(Prodaxa)\n=> 12일 입원 치료, \"일측 다리 부종\" 및 혈전, 감각 이상 -> DVT\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 ④ 심부정맥혈전증은 **재검토가 필요하다**. 제시된 소견상 가장 우려되는 답은 **⑤ 말초동맥폐쇄**, 즉 급성 하지허혈이다. 다만 맥박과 피부 온도 등의 정보가 없어 확정할 수는 없다.\n\n[보강] 갑자기 생긴 발가락 감각 저하와 장딴지 통증은 급성 동맥폐쇄를 시사한다. 사진의 피부색 변화는 비특이적이어서 사진만으로 혈전의 위치나 종류를 판정할 수 없다. 장기 입원과 일측 부종은 심부정맥혈전증의 위험 단서이지만 확진 근거는 아니다. 족부 맥박·피부 온도·운동 및 감각과 도플러 혈류를 즉시 평가하고 혈관 전문의의 응급 진료가 권고된다.[5] 기존 해설처럼 불안정하면 일률적으로 혈전용해제를 사용하는 것은 부적절하며, 최근 위궤양 출혈 때문에 항응고·혈전용해 치료의 출혈 위험도 함께 판단해야 한다.[16]\n\n[참고지침] 미국심장학회·미국심장협회 하지 말초동맥질환 지침(2024), 미국혈액학회 정맥혈전색전증 치료 지침(2020).\n\n**핵심 요점:** 실제 환자에서는 동맥폐쇄를 우선 배제하되, 정맥 초음파가 필요한 심부정맥혈전증도 감별해야 한다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "하지 <사진>"
  ],
@@ -42,5 +42,14 @@
   "심부정맥혈전증",
   "말초동맥폐쇄"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:31:32.811Z",
+   "chars": 547
+  }
+ ]
 }

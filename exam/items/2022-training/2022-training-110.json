@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "[내분비내과] 일차성 알도스테론증 primary aldosteronism\n- sx. : 두통, 고혈압, 저칼륨, 젊은 나이 고혈압이나 심할 경우\n- dx. : renin/aldosterone ratio > 750 -> 확진 saline infusion test\n- tx. : laparscopic adrenalectomy, 수술 안될경우 spironolactone, eplenone, amiloride\n=> 고혈압, 저칼륨 - primary aldosteronism - spironolactone",
- "explanation_source": "원문",
+ "explanation": "[내분비내과] 일차성 알도스테론증 primary aldosteronism\n- sx. : 두통, 고혈압, 저칼륨, 젊은 나이 고혈압이나 심할 경우\n- dx. : renin/aldosterone ratio > 750 -> 확진 saline infusion test\n- tx. : laparscopic adrenalectomy, 수술 안될경우 spironolactone, eplenone, amiloride\n=> 고혈압, 저칼륨 - primary aldosteronism - spironolactone\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 5) spironolactone(스피로놀락톤)**. 억제된 레닌, 높은 알도스테론과 저칼륨혈증은 일차성 알도스테론증을 강하게 시사한다.\n\n[보강] CT에서 **우측 부신 결절이 의심**되나, 단일 영상만으로 기능성 선종이나 분비 측을 확정할 수 없다. 기존 해설의 ‘레닌/알도스테론 비 >750’은 비의 방향이 잘못되었고, 판정 기준은 검사 단위에 따라 다르다. 생리식염수 억제검사도 필수는 아니다. 저칼륨혈증이 자발성이라면 확진검사 생략을 고려할 수 있다.[4][13] 칼륨 2.4 mEq/L는 부정맥 위험이 있어 신속한 심전도 평가와 칼륨 보충이 필요하다. 수술을 원한다면 부신정맥채혈로 편측성을 평가하며, 편측 분비가 확인되면 부신절제술을 고려한다.[4] 약물치료 중에는 칼륨과 신기능을 추적한다.\n\n[참고지침] 미국내분비학회 일차성 알도스테론증 진료지침(2025).[4]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "복부 컴퓨터단층촬영 <사진>"
  ],
@@ -42,5 +42,14 @@
   "propranolol",
   "spironolactone"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:32:19.231Z",
+   "chars": 456
+  }
+ ]
 }

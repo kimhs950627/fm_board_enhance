@@ -5,8 +5,8 @@
  "options": [],
  "answer": "기면병",
  "answer_source": "가답안",
- "explanation": "낮 동안의 과도한 졸림과 함께 웃을 때 힘이 빠지는 탈력발작이 나타나면 기면병을 우선 고려한다. 기면병은 청소년기에서 20대 초반에 발병하는 경우가 많고, 주간졸림과 탈력발작 외에 수면마비나 입면환각이 동반될 수 있다. 감별로는 수면부족, 우울증, 수면무호흡증, 클라인-레빈 증후군 등을 확인한다. 주간졸림에는 modafinil을, 탈력발작에는 fluoxetine이나 venlafaxine 같은 항우울제를 증상에 따라 적용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "낮 동안의 과도한 졸림과 함께 웃을 때 힘이 빠지는 탈력발작이 나타나면 기면병을 우선 고려한다. 기면병은 청소년기에서 20대 초반에 발병하는 경우가 많고, 주간졸림과 탈력발작 외에 수면마비나 입면환각이 동반될 수 있다. 감별로는 수면부족, 우울증, 수면무호흡증, 클라인-레빈 증후군 등을 확인한다. 주간졸림에는 modafinil을, 탈력발작에는 fluoxetine이나 venlafaxine 같은 항우울제를 증상에 따라 적용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답은 기면병(1형 기면병). 주간 과다졸림에 웃을 때 근긴장 소실(탈력발작)이 동반되면 탈력발작이 기면병에 특징적(pathognomic) 소견이므로 임상적으로 기면병 진단이 가능함.[3]\n[보강] ICSD-3 기준으로 탈력발작이 있으면 1형, 없으면 2형 기면병이며, 수면마비·입면환각이 동반될 수 있음. 진단 금표준은 전야 수면다원검사 후 다중수면잠복기검사(평균 수면잠복기 8분 이하, 입면기 REM 수면 2회 이상) 또는 뇌척수액 하이포크레틴 결핍임. 감별질환에는 수면부족, 폐쇄성 수면무호흡, 비정형 우울증, 클레인-레빈 증후군 등이 있음. 치료는 주간졸림에 modafinil이 1차, 중등도 이상 탈력발작에는 venlafaxine이 1차(국내 미허가인 sodium oxybate는 국제 권고)이고 fluoxetine 등 SSRI도 사용됨. 기존 해설 오류 없음.[3][4][5][6]\n[참고지침] ICSD-3(2014). 한국 수면의학회 기면병·과다수면 종설 2012~2021. AASM 기면병 치료 가이드라인.\n\n\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "fragment",
@@ -23,5 +23,14 @@
  "stem_clean": "낮에 많이 자고 웃다가 탈력이 발생한다.",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "label": "Perplexity kimik3thinking",
+   "at": "2026-12-31T16:30:39.643Z",
+   "chars": 535
+  }
+ ]
 }

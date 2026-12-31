@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "소화성 궤양에서 H. pylori가 병존하면 제균치료의 주된 목적은 궤양 재발 방지입니다. H. pylori 음성이며 재발성 궤양이나 십이지장 다발성 궤양을 보이는 경우 가스트린종을 감별해야 하며, 가스트린 검사가 핵심 검사로 제시됩니다. 제균 후에는 UBT 또는 CLO로 완치와 재발을 평가하고, PPI/항생제 종료 후 2주 이상 지나 UBT를 시행합니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "소화성 궤양에서 H. pylori가 병존하면 제균치료의 주된 목적은 궤양 재발 방지입니다. H. pylori 음성이며 재발성 궤양이나 십이지장 다발성 궤양을 보이는 경우 가스트린종을 감별해야 하며, 가스트린 검사가 핵심 검사로 제시됩니다. 제균 후에는 UBT 또는 CLO로 완치와 재발을 평가하고, PPI/항생제 종료 후 2주 이상 지나 UBT를 시행합니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 해설의 핵심 답인 **공복 혈청 가스트린 측정**은 맞다. 반복·다발성 십이지장궤양에서 헬리코박터 파일로리와 비스테로이드성 소염진통제 원인을 배제한 뒤 가스트린종/Zollinger-Ellison 증후군을 의심한다.  \n[보강] 단순히 가스트린 수치만으로 확진하지 말고 위산도 또는 위액 pH를 함께 평가해야 한다. 프로톤펌프억제제는 고가스트린혈증을 유발하므로 중단 가능성을 전문의와 검토한 뒤 측정하며, 중단이 위험한 중증 궤양에서는 임의 중단을 피한다. 가스트린이 경계역이면 세크레틴 자극검사를 고려하고, 확진 후에는 다발성 내분비종양 1형을 위해 칼슘·부갑상샘호르몬도 평가한다.[26] 반복 또는 다발성 궤양에서는 가스트린종 배제가 권고된다.[31]  \n[참고지침] AGA Clinical Practice Update on P-CABs (2024); *Effective strategies for adequate control of hormonal secretion in functioning neuroendocrine neoplasms* (2023).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-11"
+ "orig_id": "2022-exam-11",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:29:54.753Z",
+   "chars": 547
+  }
+ ]
 }

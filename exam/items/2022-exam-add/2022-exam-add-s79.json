@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "고혈압이 동반된 운동선수에서는 베타차단제와 이뇨제가 금지 약물에 해당한다. ACEi와 ARB는 유산소 운동능력을 떨어뜨리지 않으면서 말초저항을 줄여 혈압을 낮추고 심박수 변화 없이 심박출량을 증가시킬 수 있어 유용하다. 운동선수에서 카페인, 몰핀, 베타차단제, 이뇨제는 금지되지만 항우울제는 허용된다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "고혈압이 동반된 운동선수에서는 베타차단제와 이뇨제가 금지 약물에 해당한다. ACEi와 ARB는 유산소 운동능력을 떨어뜨리지 않으면서 말초저항을 줄여 혈압을 낮추고 심박수 변화 없이 심박출량을 증가시킬 수 있어 유용하다. 운동선수에서 카페인, 몰핀, 베타차단제, 이뇨제는 금지되지만 항우울제는 허용된다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 가답안이 기록되어 있지 않고, 기존 해설은 문제(무용수의 경골 피질골 비후 → 피로골절)와 전혀 무관한 '운동선수 고혈압 약제' 내용이 붙어있어 **잘못 부착된 해설임**. 지문 자체에서 유추한 정답은 '피로골절(stress fracture)'로 타당함. 반복적 충격(발레·점프 포함)이 가해지는 하지, 특히 경골은 피로골절의 대표 호발 부위이며, X선상 피질골 비후와 골막반응이 특징 소견임.[1]\n\n[보강] 피로골절은 뼈의 변위 없이 반복적 과부하로 미세손상이 축적되어 발생하며, X선은 손상 후 10~14일 경과해야 골절선·피질골 비후가 보이므로 초기 음성이라도 의심되면 MRI가 진단에 가장 우수함. 경골은 전방 피질(장력측)과 후내측 피질(압박측)로 나뉘며, 전방 측은 불유합 위험이 큰 고위험군이어서 더 적극적 치료가 필요함. 치료는 원인 활동 중단(최소 3~6주), 통증 소실 후 점진적 비체중지지 운동 복귀이고, 보행 통증이 있으면 목발·공기압 보호대를 고려함. 여성 운동선수라면 상대적 에너지 결핍(RED-s, 과거 여성운동선수 3징후)도 평가해야 함.[1][2][3]\n\n[참고지침] AOSSM/ACSM Female Athlete Triad Coalition Consensus 2014 및 IOC RED-s2 consensus 2018; 서울아산병원 질환백과(피로골절).\n\n\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-79"
+ "orig_id": "2022-exam-79",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "label": "Perplexity kimik3thinking",
+   "at": "2026-12-31T16:32:19.518Z",
+   "chars": 676
+  }
+ ]
 }

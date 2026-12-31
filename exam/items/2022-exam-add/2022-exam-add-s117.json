@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "섬망은 급성으로 발생하는 의식 및 주의력 저하와 함께 지남력 장애, 환각, 초조, 수면-각성 주기 변화를 보이는 신경인지장애이다. 감염, 약물, 대사·전해질 이상, 금단 등 유발 원인을 찾아 교정하고 환경을 안정화하며 환자와 주변인의 안전을 확보한다. 초조나 정신증상이 심해 위험하거나 비약물적 조치로 조절되지 않을 때는 짧은 기간의 항정신병약물을 신중히 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "섬망은 급성으로 발생하는 의식 및 주의력 저하와 함께 지남력 장애, 환각, 초조, 수면-각성 주기 변화를 보이는 신경인지장애이다. 감염, 약물, 대사·전해질 이상, 금단 등 유발 원인을 찾아 교정하고 환경을 안정화하며 환자와 주변인의 안전을 확보한다. 초조나 정신증상이 심해 위험하거나 비약물적 조치로 조절되지 않을 때는 짧은 기간의 항정신병약물을 신중히 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 기록 없음. 보기가 없어 개념 수준으로 답함. 섬망에서 haloperidol은 일상적(routine) 투여가 아님. 비약물적 중재 후에도 환자나 타인이 위험할 정도로 고통스럽거나 초조할 때만 단기간(통상 1주 이하) 최저용량으로 씀. 문제가 \"섬망 치료=haloperidol\"이면 조건부로만 맞음.\n[보강] 1순위는 원인 교정(감염, 약물, 전해질, 금단)과 비약물 중재임. 2018 PADIS는 ICU 섬망에 haloperidol이나 비정형 항정신병약을 일상적으로 쓰지 말 것을 제안함(조건부, 근거 수준 낮음). 미국·유럽 지침 모두 일상적 사용에 반대하고, 중증 고통·환각·망상·안전 위협 시에만 쓰도록 제한함. NICE 2023도 de-escalation이 실패하거나 부적절한 경우에만 단기 haloperidol을 고려하라고 함. 알코올·벤조디아제핀 금단 섬망은 benzodiazepine이 우선이며, QT 연장·파킨슨병·Lewy body 치매에서는 haloperidol을 피함.[1][2]\n[참고지침] NICE Delirium Guideline 2023, SCCM PADIS 2018, 호주 Delirium Clinical Care Standard 2021[1][2]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-117"
+ "orig_id": "2022-exam-117",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:30:06.462Z",
+   "chars": 618
+  }
+ ]
 }

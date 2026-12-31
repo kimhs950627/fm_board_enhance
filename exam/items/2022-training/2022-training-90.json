@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "정답",
- "explanation": "[응급의학과]\n기본 생명 유지술 BLS\n- 현장 안전 확인 -> 반응 확인 -> 없으면 주변 도움 청하고 EMS activation -> \"호흡, 맥박 확인\" -> Chest compression -> Airway -> Breathing\n=> C-A-B 순서대로, CPR 이 1st (기도 유지가 1st 아님)",
- "explanation_source": "원문",
+ "explanation": "[응급의학과]\n기본 생명 유지술 BLS\n- 현장 안전 확인 -> 반응 확인 -> 없으면 주변 도움 청하고 EMS activation -> \"호흡, 맥박 확인\" -> Chest compression -> Airway -> Breathing\n=> C-A-B 순서대로, CPR 이 1st (기도 유지가 1st 아님)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 1번 가슴압박**이다. 무반응, 무호흡, 경동맥 맥박 소실은 심정지이므로 기도확보나 정맥로 확보보다 즉시 심폐소생술을 시작해야 한다.  \n[보강] 성인 기본생명소생술은 압박-기도-호흡(CAB) 순서가 원칙이다. 의료인은 가능하면 가슴압박과 인공호흡을 병행하지만, 첫 조치는 가슴압박이며 기도확보와 환기는 압박을 불필요하게 지연시키지 않는 범위에서 시행한다. 에피네프린은 심폐소생술과 리듬 평가 이후의 전문소생술 단계이다.[42][49][51]  \n[참고지침] 미국심장협회(AHA) 성인 기본생명소생술 지침 2025; 국제소생술연락위원회(ILCOR) 기본생명소생술 합의문 2025; 유럽소생협회(ERC) 성인 기본생명소생술 지침 2025.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "IV line 확보",
   "에피네프린 근주"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:38:25.711Z",
+   "chars": 383
+  }
+ ]
 }

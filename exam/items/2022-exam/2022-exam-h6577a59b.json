@@ -5,8 +5,8 @@
  "options": [],
  "answer": "강박장애",
  "answer_source": "가답안",
- "explanation": "반복적으로 청소를 해야 하는 행동이 과도하고 비현실적이며 본인이 억제하려 해도 어려우면 강박장애를 고려한다. 강박사고와 강박행동이 일상 기능을 저해하는지 확인하고, 자신의 완벽주의를 당연하게 여기는 강박성 인격장애와 감별한다. 치료는 SSRI 계열 약물과 노출 및 반응 방지 치료가 중심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "반복적으로 청소를 해야 하는 행동이 과도하고 비현실적이며 본인이 억제하려 해도 어려우면 강박장애를 고려한다. 강박사고와 강박행동이 일상 기능을 저해하는지 확인하고, 자신의 완벽주의를 당연하게 여기는 강박성 인격장애와 감별한다. 치료는 SSRI 계열 약물과 노출 및 반응 방지 치료가 중심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 \"강박장애\"는 맞음. 새 정답도 같음: 강박장애(OCD)임.\n[보강] 오염 강박사고(더럽다, 감염될 것 같다)와 청소·손씻기 강박행동은 OCD의 전형임. 환자는 이 행동이 과도하다는 것을 알고 불안해하며(자아이질적), 하루 1시간 넘게 쓰거나 기능에 지장이 있어야 진단함. 감별은 아래와 같음.\n- 강박성 인격장애: 완벽주의와 규칙을 자아동조적으로 받아들이고 강박사고가 없음.\n- 불안장애, 우울증: 반복행동이 주된 증상이 아님.\n- 정신병적 장애: 현실검증력 저하가 있음.\n치료의 1차는 SSRI(고용량, 반응까지 8~12주)와 노출 및 반응방지(ERP) 인지행동치료이고, 불응하면 clomipramine이나 항정신병약 증강을 고려함. 기존 해설은 적절함.\n[참고지침] DSM-5-TR(2022), APA OCD 치료지침, NICE CG31. 이 문항은 검색 없이 교과서 수준으로 정리했고 한국 전용 지침은 확인하지 못했음.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "fragment",
@@ -23,5 +23,14 @@
  "stem_clean": "계속 청소를 해야만 하는 사람은?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:29:17.649Z",
+   "chars": 478
+  }
+ ]
 }

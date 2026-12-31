@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "광장공포증은 넓은 장소, 급히 빠져나갈 수 없는 장소, 도움받기 어려운 장소를 두려워하는 상태이다. 지하철, 시장, 교회 등에서 불안을 느낄 수 있으며 공황장애의 급성발작과 예기불안이 동반될 수 있다. 공황장애 급성기에는 벤조디아제핀이 단기간 사용되고, 예방치료에는 SSRI가 사용된다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "광장공포증은 넓은 장소, 급히 빠져나갈 수 없는 장소, 도움받기 어려운 장소를 두려워하는 상태이다. 지하철, 시장, 교회 등에서 불안을 느낄 수 있으며 공황장애의 급성발작과 예기불안이 동반될 수 있다. 공황장애 급성기에는 벤조디아제핀이 단기간 사용되고, 예방치료에는 SSRI가 사용된다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 가답안 기록 없음. \"낯선 곳, 빠져나가기 어려운 곳에 대한 공포\"는 광장공포증(agoraphobia)이 정답으로 보임. DSM-5에서 광장공포증은 공황장애와 독립된 진단이므로 공황발작 유무와 관계없이 성립함.[10][11]\n[보강] DSM-5 진단기준은 대중교통·열린 공간·밀폐 공간·줄 서기/군중·혼자 외출 등 다섯 상황 중 2가지 이상에서 극심한 공포·불안이 6개월 이상 지속되어야 함. 치료의 축은 노출요법을 포함한 인지행동치료와 SSRI이며, 2018 한국형 공황장애 치료지침서에서는 광장공포증이 공존하면 초기에 항우울제+BZD계 항불안제 병용을 최우선, 항우울제로 escitalopram을 최우선(sertraline·paroxetine·venlafaxine은 1차)으로 합의했음. 기존 해설에서 \"급성발작\" 표현은 공황발작을 뜻하는 바로 이해하면 되나, 광장공포증 자체가 독립 진단명이라는 점을 보완할 것.[11][12][13][14]\n[참고지침] DSM-5/DSM-5-TR 광장공포증 진단기준. 대한불안의학회 한국형 공황장애 치료지침서 2018.\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -21,5 +21,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-h72fd0ffe"
+ "orig_id": "2022-exam-h72fd0ffe",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "label": "Perplexity kimik3thinking",
+   "at": "2026-12-31T16:30:39.663Z",
+   "chars": 546
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "혈관운동성 비염 vasomotor rhinitis\n- 자극적인 물질에 대한 코의 자율신경계 항진 - 코막힘, 후비루 - 재채기, 콧물, 가려움, 결막염 등은 거의 없음\n- 특이 IgE 항체 음성, 호산구 증가 없음\n- tx. : topical anticholinergics (ipratropium) - 주로 콧물 증상 개선에만 도움이 됨\ncf. FM Board review 2권 호흡기 p.16",
- "explanation_source": "원문",
+ "explanation": "혈관운동성 비염 vasomotor rhinitis\n- 자극적인 물질에 대한 코의 자율신경계 항진 - 코막힘, 후비루 - 재채기, 콧물, 가려움, 결막염 등은 거의 없음\n- 특이 IgE 항체 음성, 호산구 증가 없음\n- tx. : topical anticholinergics (ipratropium) - 주로 콧물 증상 개선에만 도움이 됨\ncf. FM Board review 2권 호흡기 p.16\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) ipratropium bromide 비강내 분무**이다. 뜨거운 음식과 온도 변화에 유발되는 맑은 콧물, 코막힘·가려움·눈물의 부재는 알레르기비염보다 비알레르기성, 특히 미각성·혈관운동성 비염에 합당하다.\n\n[보강] Ipratropium은 비강 분비샘의 콜린성 분비를 억제하므로 코막힘이나 재채기보다 수양성 콧물에 선택적으로 효과가 크다. 2023년 체계적 문헌고찰·메타분석에서도 비알레르기성 비염의 콧물 중증도와 지속시간을 위약보다 유의하게 줄였다.[35] 면역치료는 알레르기 원인이 확인된 경우에만 고려하며, 경구 azelastine·montelukast·pseudoephedrine은 이 환자의 주증상에 대한 우선 치료가 아니다. 비강 건조와 비출혈을 설명할 수 있다.[33]\n\n[참고지침] International Consensus Statement on Allergy and Rhinology: Allergic Rhinitis(2018); European Academy of Allergy and Clinical Immunology 비알레르기성 비염 입장문(2017).[39]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "pseudoephedrine 경구 투여",
   "ipratropium bromide 비강내 분무"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:37:47.541Z",
+   "chars": 581
+  }
+ ]
 }

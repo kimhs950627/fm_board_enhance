@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[신경과] 편두통 Migraine - sx. : 대부분 편측 두통, 박동성 (욱신욱신, 띵), 4시간 이상, 전조증상 aura (빛, 소리 공포증) - tx. : (1) 예방 BB, CCB (Vunarizine), TCA (amitriptyline) (2) 증상 sumatriptan, NSAIDs, ergotamine cf. 항경련제 - valproic acid, topiramate *비만+편두통인 경우 topiramate 고려** cf. 긴장성 두통 : 양측성, 조이는 듯한, 저녁에 심함, 뻐근 - NSAIDs 삼차 신경통 : 강한 전기가 찌르는 듯한, 한쪽 - 항뇌전증제 (carbamazepaine) 군발두통 : 대부분 남성, 눈물, 콧물, 안구통증 동반 - 항뇌전증제 (carbamazepine) => 편두통에 가깝다 (눈 증상으로 군발두통은 맞지 않음) - 간헐적 편두통에 대한 예방약으로 BB",
- "explanation_source": "원문",
+ "explanation": "[신경과] 편두통 Migraine - sx. : 대부분 편측 두통, 박동성 (욱신욱신, 띵), 4시간 이상, 전조증상 aura (빛, 소리 공포증) - tx. : (1) 예방 BB, CCB (Vunarizine), TCA (amitriptyline) (2) 증상 sumatriptan, NSAIDs, ergotamine cf. 항경련제 - valproic acid, topiramate *비만+편두통인 경우 topiramate 고려** cf. 긴장성 두통 : 양측성, 조이는 듯한, 저녁에 심함, 뻐근 - NSAIDs 삼차 신경통 : 강한 전기가 찌르는 듯한, 한쪽 - 항뇌전증제 (carbamazepaine) 군발두통 : 대부분 남성, 눈물, 콧물, 안구통증 동반 - 항뇌전증제 (carbamazepine) => 편두통에 가깝다 (눈 증상으로 군발두통은 맞지 않음) - 간헐적 편두통에 대한 예방약으로 BB\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안(1 propranolol)은 부적절함. 새 정답은 2) ergotamine으로 판단함.\n[보강] 20대 발병, 편측, 조짐(하품)과 구역, 하루 이상 지속, 자율신경 증상 없음이므로 편두통임. 군발두통, 삼차신경통(carbamazepine)은 아님. 발작이 월 1~2회라 예방요법(propranolol)의 적응이 약하고, 문제는 \"치료제\"를 묻는 급성기 치료임. 보기 중 급성기 편두통 특이 약제는 ergotamine뿐임. domperidone은 구역 보조제이고 melatonin은 예방 보조 수준임. 다만 최신 지침의 급성기 우선순위는 NSAIDs와 triptan이며, ergotamine은 혈관질환이 있거나 고령이면 주의해야 함. 예방요법은 월 4일 이상의 두통이나 심한 장애일 때 고려함. 이 문항은 보기 구성상 한계가 있음.\n[참고지침] 대한두통학회 편두통 진료지침 2021, AHS Consensus Statement 2021, EHF 2019.\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "melatonin",
   "domperidone"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:33:01.022Z",
+   "chars": 494
+  }
+ ]
 }

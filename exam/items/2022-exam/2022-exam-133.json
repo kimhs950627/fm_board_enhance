@@ -5,8 +5,8 @@
  "options": [],
  "answer": "repaglinide",
  "answer_source": "원문",
- "explanation": "설포닐우레아 계열은 식사 불규칙 시 저혈당 위험이 커서, 식사 시간에 맞춘 짧은 작용의 인슐린분비촉진제나 다른 기전 약제로 조정할 수 있다. 저혈당은 의식수준, 혈당, 신기능, 식사·활동량을 확인하고 원인 약제를 재평가한다. 신기능 저하 시 인슐린 배설 지연으로 저혈당이 악화될 수 있어 eGFR을 확인한다. 치료는 저혈당 즉시 포도당 보충과 재발 방지를 위한 약제·식사 계획 조정이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "설포닐우레아 계열은 식사 불규칙 시 저혈당 위험이 커서, 식사 시간에 맞춘 짧은 작용의 인슐린분비촉진제나 다른 기전 약제로 조정할 수 있다. 저혈당은 의식수준, 혈당, 신기능, 식사·활동량을 확인하고 원인 약제를 재평가한다. 신기능 저하 시 인슐린 배설 지연으로 저혈당이 악화될 수 있어 eGFR을 확인한다. 치료는 저혈당 즉시 포도당 보충과 재발 방지를 위한 약제·식사 계획 조정이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안(repaglinide)은 최신 지침 기준 부적절(틀림). 정답 개념은 저혈당 위험이 낮은 비-인슐린분비촉진제(DPP-4 억제제, SGLT2 억제제, GLP-1 수용체작용제, 메트포르민 등)로의 변경임.[16][17][18]\n[보강] 기존 해설·가답안은 결식 시 생략 가능한 repaglinide를 대안으로 제시했으나, 메글리티나이드계도 인슐린분비촉진제로 저혈당·체중증가 위험이 남고 심혈관·신장 이득이 없어 최신 지침에서 우선 권고되지 않음. 2025 KDA·2026 ADA 지침은 저혈당 발생 시 설폰요소제를 중단·감량하고 저혈당 위험이 낮은 약제로 전환하며, ASCVD·심부전·CKD 동반 시 SGLT2 억제제나 GLP-1 수용체작용제를 우선 권고함. 보기가 분비촉진제 위주였던 기출이라면 repaglinide가 차선 의도였을 여지는 있음.[16][17][19][20]\n[참고지침] 대한당뇨병학회 2025 당뇨병 진료지침(제9판), 2026 ADA Standards of Care in Diabetes[18][21]\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "당뇨약 glimepride 쓰다가 불규칙한 식사로 저혈당 와서 바꿔야 함",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['glimepride'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['glimepride'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:28:52.962Z",
+   "chars": 528
+  }
+ ]
 }

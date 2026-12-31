@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가정의학과 교과서 기준",
- "explanation": "[산부인과] 늘 나오지만 늘 논란이 되는 문제입니다\n임신 중 요로감염\n- 임산부 의미있는 세균뇨 : \"2회 연속\" 10^5 => 무증상 세균뇨면 재검\n**가정의학교과서 2회 연속 vs. 산부인과 교과서 1회 anti po (문제 진짜...)\ncf. 남녀 모두 도뇨 검체면 10^2\n- Nitrofurantoin, Amo/Clavu, Cephalexin, Fosfomycin\n=> 항상 논란의 그 문제입니다. 가정의학과 교과서 기준에 맞춰서 3번으로 하겠습니다 (본인 생각에 맞춰서 선택하세요)",
- "explanation_source": "산부인과",
+ "explanation": "[산부인과] 늘 나오지만 늘 논란이 되는 문제입니다\n임신 중 요로감염\n- 임산부 의미있는 세균뇨 : \"2회 연속\" 10^5 => 무증상 세균뇨면 재검\n**가정의학교과서 2회 연속 vs. 산부인과 교과서 1회 anti po (문제 진짜...)\ncf. 남녀 모두 도뇨 검체면 10^2\n- Nitrofurantoin, Amo/Clavu, Cephalexin, Fosfomycin\n=> 항상 논란의 그 문제입니다. 가정의학과 교과서 기준에 맞춰서 3번으로 하겠습니다 (본인 생각에 맞춰서 선택하세요)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **틀리다. 정답은 5) nitrofurantoin 경구 투여**이다. 무증상 임산부에서 단일 요로병원균이 10⁵ CFU/mL 이상 배양되면 무증상 세균뇨로 진단하며, 재검으로 확인될 때까지 기다리지 않고 치료한다. 이 환자의 5×10⁵ CFU/mL는 치료 기준을 충족한다. [21]\n\n[보강] 임신 중 무증상 세균뇨는 치료하지 않으면 신우신염 및 임신 합병증 위험이 증가할 수 있으므로 경과관찰이나 단순 재검은 부적절하다. 보기 중 ceftriaxone 정맥주사는 발열·옆구리 통증 등 신우신염이나 중증 감염에 해당할 때 고려할 치료이고, 무증상 세균뇨에는 과도하다. Nitrofurantoin은 임신 10주에도 임상 상황에 따라 사용할 수 있는 경구 선택지이며, 치료 후 추적 배양을 고려한다. [21]\n\n[참고지침] USPSTF 무증상 세균뇨 선별 권고, 2019; IDSA 무증상 세균뇨 임상진료지침, 2019.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "산부인과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "ceftriaxone 정맥 주사",
   "nitrofurantoin 경구 투여"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:38:00.349Z",
+   "chars": 475
+  }
+ ]
 }

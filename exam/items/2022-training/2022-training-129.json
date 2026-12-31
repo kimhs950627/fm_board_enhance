@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "[류마티스내과 / 정형외과]\n류마티스성 다발근통 Polymyalgia rheumatica, PMR\n- 목, 어깨, 고관절 통증 - Temporal arteritis\n- dx. : ESR, CRP 증가\n- tx. : Prednisone - NSAIDs 는 효과 없다\n=> PMR - steroid",
- "explanation_source": "원문",
+ "explanation": "[류마티스내과 / 정형외과]\n류마티스성 다발근통 Polymyalgia rheumatica, PMR\n- 목, 어깨, 고관절 통증 - Temporal arteritis\n- dx. : ESR, CRP 증가\n- tx. : Prednisone - NSAIDs 는 효과 없다\n=> PMR - steroid\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 정답은 4) prednisolone임. 50세 이상에서 양측 어깨·고관절 주변 통증과 ESR 111 mm/h는 류마티스성 다발근통(PMR)을 시사함.[6][7]\n\n[보강] 조조강직과 객관적 근력저하 여부를 확인하고, 미열·체중감소·현저한 ESR 상승이 있으므로 감염·악성종양 등 유사 질환을 감별함. 단독 PMR로 판단되면 영국류마티스학회는 프레드니솔론 12.5–15 mg/일로 시작해 증상이 2–4주간 조절된 뒤 감량하도록 권고함. 이부프로펜은 초기 스테로이드 치료를 대체하지 못하며, 메토트렉세이트는 일부 환자에서 보조제로 고려함. 새 두통·턱 파행·시각 증상으로 거대세포동맥염이 강하게 의심되면 확진을 기다리지 않고 고용량 스테로이드를 시작함.[6][7][8]\n\n[참고지침] 영국류마티스학회 PMR 치료지침(2026), 유럽류마티스학회 PMR·원발성 대혈관염 관리 권고(2025 개정, 2026 출판).[6][8]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "colchicine"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0', '111', '20', '56.2', '7910'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0', '111', '20', '56.2', '7910'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:32:33.293Z",
+   "chars": 477
+  }
+ ]
 }

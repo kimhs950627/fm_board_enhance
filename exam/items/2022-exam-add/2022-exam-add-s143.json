@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "양성전립샘비대증 환자에서는 배뇨장애를 유발하는 약물을 주의해야 한다. 감기약의 슈도에페드린이나 페닐에프린은 방광출구 수축을 증가시킬 수 있고, 항콜린제, NSAIDs, 칼슘차단제는 방광 수축을 억제할 수 있다. 진정제나 마약성 진통제도 방광 신경 조절을 억제하며, 소변이 나오지 않으면 도뇨관 삽입을 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "양성전립샘비대증 환자에서는 배뇨장애를 유발하는 약물을 주의해야 한다. 감기약의 슈도에페드린이나 페닐에프린은 방광출구 수축을 증가시킬 수 있고, 항콜린제, NSAIDs, 칼슘차단제는 방광 수축을 억제할 수 있다. 진정제나 마약성 진통제도 방광 신경 조절을 억제하며, 소변이 나오지 않으면 도뇨관 삽입을 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 기록 없으나 복원 답안인 '슈도에페드린(경구 비충혈제거제)'이 정답임. α-교감신경작용제로 전립선·방광경부 평활근을 수축시켜 방광출구폐색과 급성요폐를 유발할 수 있어 BPH 환자에서 회피해야 함.[8][9][10]\n[보강] 기존 해설의 방광출구 수축 기전과 도뇨관 삽입 설명은 타당함. 감기·기침약 처방 시 슈도에페드린·페닐에프린뿐 아니라 1세대 항히스타민제(항콜린 작용으로 배뇨근 수축 억제)도 급성요폐의 대표적 유발약물이므로 함께 주의해야 함. 급성요폐 발생 시 원인약 중단, 즉시 도뇨관 삽입, α-차단제 최소 3일 투여 후 도뇨관 제거 시도(TWOC)를 권고함.[9][10][11][12]\n[참고지침] 대한비뇨의학회 전립선비대증 진료지침(2016), AUA BPH Guideline(2023/2026).[9][12][13]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-143"
+ "orig_id": "2022-exam-143",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:31:00.247Z",
+   "chars": 424
+  }
+ ]
 }

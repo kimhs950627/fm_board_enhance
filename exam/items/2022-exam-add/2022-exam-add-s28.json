@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "일차성 알도스테론증은 저칼륨혈증과 고혈압, 전신쇠약감, 근무력감, 감각 이상, 야뇨 등을 보일 수 있다. 선별검사는 알도스테론 증가와 레닌 억제를 확인하는 알도스테론-레닌 비율이다. 확진검사로 생리식염수 부하 검사, 플루드로코르티손 억제 검사, 경구 나트륨 부하 검사를 사용한다. 복원 단서만으로 특정 검사를 확정할 수 없다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "일차성 알도스테론증은 저칼륨혈증과 고혈압, 전신쇠약감, 근무력감, 감각 이상, 야뇨 등을 보일 수 있다. 선별검사는 알도스테론 증가와 레닌 억제를 확인하는 알도스테론-레닌 비율이다. 확진검사로 생리식염수 부하 검사, 플루드로코르티손 억제 검사, 경구 나트륨 부하 검사를 사용한다. 복원 단서만으로 특정 검사를 확정할 수 없다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 없음. 새 정답은 \"혈장 알도스테론/레닌 비(ARR) 측정\"임. 이 문제 맥락에서는 기존 방향이 맞음.[8]\n[보강] 2025 Endocrine Society 지침은 고혈압 환자 전체에서 알도스테론, 레닌, ARR 선별을 제안함. 저칼륨혈증이 있으면 알도스테론이 가성 저하될 수 있음. 선별이 음성이어도 칼륨을 교정한 뒤 재검해야 함. 양성 기준은 ARR >20(알도스테론 ng/dL ÷ PRA)임. 레닌이 억제되고 알도스테론이 높으면 확진검사 없이 진단할 수 있어서, 기존 해설의 확진검사 나열은 2016년 방식임. 확진이 필요한 경우에는 식염수 부하나 captopril 검사 등을 쓰고, 이후 CT와 AVS로 진행함.[8][9][10]\n[참고지침] Endocrine Society 원발알도스테론증 지침 2025, 2016 지침(비교용).[8]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-28"
+ "orig_id": "2022-exam-28",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:30:35.115Z",
+   "chars": 433
+  }
+ ]
 }

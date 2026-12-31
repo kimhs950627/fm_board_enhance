@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "혈뇨가 있을 때는 요잠혈만 있고 현미경적 적혈구가 없는 경우도 있어 횡문근융해증이나 용혈질환을 감별해야 한다. 재검에서도 양성이면 CT와 방광경으로 방광암 등을 배제하고, 음성이면 3개월, 6개월, 1년 추적검사를 고려한다. 50세 이상, 흡연, 방사선 노출, 사이클로포스파미드 노출 등 위험인자가 있는 육안적 혈뇨에서는 방광암을 의심한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "혈뇨가 있을 때는 요잠혈만 있고 현미경적 적혈구가 없는 경우도 있어 횡문근융해증이나 용혈질환을 감별해야 한다. 재검에서도 양성이면 CT와 방광경으로 방광암 등을 배제하고, 음성이면 3개월, 6개월, 1년 추적검사를 고려한다. 50세 이상, 흡연, 방사선 노출, 사이클로포스파미드 노출 등 위험인자가 있는 육안적 혈뇨에서는 방광암을 의심한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 없음. 보기도 없어 개념 수준으로 답함. \"3일 전 혈뇨, C3 정상\"이면 IgA 신병증(Berger병)이 가장 유력함. PSGN이나 C3 사구체병증이 아님.\n[보강] IgA 신병증은 상기도 감염과 동시이거나 1~2일 뒤에 육안적 혈뇨가 생김(synpharyngitic). PSGN은 감염 1~2주 뒤 발생하고 C3가 낮으며 6~8주 내 회복함. 확진은 신생검(메산지움 IgA 침착)이며, 혈청·소변 표지자로는 진단할 수 없음. 기존 해설은 방광암 평가 위주라 이 문항과 맞지 않음. 다만 40~50세 이상, 흡연 등 위험인자가 있거나 사구체성이 아닌 혈뇨(균일 모양이 아닌 적혈구, 혈전, 단백뇨 없음)이면 AUA 위험도 분류에 따라 방광경과 영상검사를 시행함. 치료는 단백뇨가 0.5 g/일을 넘으면 ACEi/ARB를 씀.[1][2][3][4][5][6][7]\n[참고지침] KDIGO 2021 사구체질환 지침 및 KDIGO 2025 IgAN/IgAV 지침, AUA/SUFU 미세혈뇨 지침 2020(2025 개정). 한국 지침은 확인하지 못함.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -21,5 +21,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-habf94016"
+ "orig_id": "2022-exam-habf94016",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:29:35.819Z",
+   "chars": 545
+  }
+ ]
 }

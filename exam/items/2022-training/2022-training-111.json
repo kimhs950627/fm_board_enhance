@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "원문",
- "explanation": "[소아청소년과] 배꼽 탈장 umbilical hernia\n- 배꼽고리 umbilical ring 불완전 폐쇄, 미숙아, 여아, 흑인\n- tx. : 경과 관찰, 4-5세 이후 지속, 1-2세 이후 크기 커지거나 하면 수술\n=> 6개월 아이이므로 더 기다려봄",
- "explanation_source": "원문",
+ "explanation": "[소아청소년과] 배꼽 탈장 umbilical hernia\n- 배꼽고리 umbilical ring 불완전 폐쇄, 미숙아, 여아, 흑인\n- tx. : 경과 관찰, 4-5세 이후 지속, 1-2세 이후 크기 커지거나 하면 수술\n=> 6개월 아이이므로 더 기다려봄\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 새 정답: 1) 경과관찰.\n\n[보강] 울 때 돌출되고 평상시 저절로 들어가는 것은 합병증 없는 소아 제대탈장에 합당함. 대부분 성장하면서 자연 폐쇄되므로 6개월에는 도수정복이나 수술 없이 정기 진찰로 배꼽고리 결손을 확인함. 대개 4–5세까지 관찰하고, 이후에도 남으면 소아외과 의뢰를 고려함. 기존 해설과 달리 1–2세에 돌출이 커 보인다는 이유만으로 수술을 결정하지 않음. 돌출이 들어가지 않으면서 통증, 구토, 피부색 변화가 생기면 감돈·교액 가능성이 있어 즉시 평가함.[1][2][3]\n\n[참고지침] 미국소아과학회 소아외과 분과 Choosing Wisely 제대탈장 의뢰 권고(2019).[3]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "복강경수술",
   "동반기형 정밀검사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:32:06.469Z",
+   "chars": 357
+  }
+ ]
 }

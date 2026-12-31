@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "[감염내과]\nHIV\n- AIDS 정의 : CD4+ T cell < 200/uL ; 성접촉, 모유\n- sx. : 독감 비슷한 증상 -> 무증상기 (무증상기에도 HIV 증식 및 CD4+ 감소는 계속 나타남)\n- dx. : EIA, 입자응고법, Western blot, 간접형광항체\n*HIV 항체 검사가 가장 흔함 - EIA -> EIA -> WB (확진)\n- EIA 반복 검사 또는 western blot\n- tx. : 고강도 항레트로바이러스 치료 (HAART, 칵테일 치료)\n- 예방적 화학요법 : zidovudine + lamivudine + lopinavir/ritonavir 4주 - 노출 후 수시간, 고위험군, ELISA 검사 같이\n=> HIV 는 항체 2회, 확진은 WB (문제 정보보라면 ELISA 1회 더 해야 겠지만 없음...)",
- "explanation_source": "원문",
+ "explanation": "[감염내과]\nHIV\n- AIDS 정의 : CD4+ T cell < 200/uL ; 성접촉, 모유\n- sx. : 독감 비슷한 증상 -> 무증상기 (무증상기에도 HIV 증식 및 CD4+ 감소는 계속 나타남)\n- dx. : EIA, 입자응고법, Western blot, 간접형광항체\n*HIV 항체 검사가 가장 흔함 - EIA -> EIA -> WB (확진)\n- EIA 반복 검사 또는 western blot\n- tx. : 고강도 항레트로바이러스 치료 (HAART, 칵테일 치료)\n- 예방적 화학요법 : zidovudine + lamivudine + lopinavir/ritonavir 4주 - 노출 후 수시간, 고위험군, ELISA 검사 같이\n=> HIV 는 항체 2회, 확진은 WB (문제 정보보라면 ELISA 1회 더 해야 겠지만 없음...)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **3) HIV western blot 검사는 출제 당시의 확진 검사로 타당**하다. 다만 현재 국제 지침의 권장 확인검사는 **HIV-1/2 항체 감별 면역검사**로, 보기에는 없어 현재 기준의 정확한 단일 정답은 없다.\n\n[보강] 선별검사 양성만으로 감염을 확진하지 않는다. 미국 권고에서는 항원·항체 선별검사 양성 후 감별검사를 시행하고, 감별검사가 음성 또는 판정불가이면 HIV-1 핵산검사로 급성 감염 여부를 확인한다. 따라서 2번 정량검사를 모든 선별 양성자의 다음 단계로 단정할 수 없다. 기존 해설의 “반드시 항체 2회 후 웨스턴블롯”은 최신 미국 알고리즘과 다르다.[104] 현재 한국의 확진 절차는 검색된 자료만으로 확인되지 않아 해당 기관의 최신 절차를 확인해야 한다.\n\n[참고지침] 미국감염학회·미국미생물학회 감염병 미생물검사 지침, 2024; 유럽 HIV 검사 지침, 2021.[104][101]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "CD4+ T cell 검사",
   "HIV 감염 신고"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:38:48.614Z",
+   "chars": 474
+  }
+ ]
 }

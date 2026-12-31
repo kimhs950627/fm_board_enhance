@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "만성 경막하출혈은 노인에서 경미한 두부외상 후 수주에 걸쳐 서서히 두통, 인지변화, 국소신경학적 결손으로 나타날 수 있다. 항응고제나 항혈소판제 사용, 알코올 남용, 뇌위축이 위험인자이며 증상이 경미해도 외상 병력을 놓치지 않아야 한다. 진단은 CT 또는 MRI로 경막하 혈종을 확인하고, 신경학적 상태와 혈종 크기에 따라 보존적 관찰 또는 신경외과적 배액을 고려한다. 항응고제 사용 중이면 중단 여부와 재개 시점을 신경외과와 상의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "만성 경막하출혈은 노인에서 경미한 두부외상 후 수주에 걸쳐 서서히 두통, 인지변화, 국소신경학적 결손으로 나타날 수 있다. 항응고제나 항혈소판제 사용, 알코올 남용, 뇌위축이 위험인자이며 증상이 경미해도 외상 병력을 놓치지 않아야 한다. 진단은 CT 또는 MRI로 경막하 혈종을 확인하고, 신경학적 상태와 혈종 크기에 따라 보존적 관찰 또는 신경외과적 배액을 고려한다. 항응고제 사용 중이면 중단 여부와 재개 시점을 신경외과와 상의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 문제와 보기가 복원되지 않았고 기존 가답안도 없어 특정 보기 번호는 확정할 수 없다. 개념상 정답은 **증상성 또는 뇌압박을 동반한 만성경막하혈종은 천공배액술을 시행하고, 경증·무증상이며 mass effect가 작으면 면밀한 관찰**이다. [보강] 고령, 경미한 두부외상, 뇌위축, 항응고제·항혈소판제 사용은 위험요인이다. 진단은 비조영 두부 CT가 우선이며, 의식저하·편마비·진행성 두통·중선편위 등 mass effect가 있으면 신경외과적 감압을 지연하지 않는다. 2024년 합의문은 수술 시 burr-hole 또는 twist-drill craniostomy와 수술 후 배액관을 기본으로 제시한다. 덱사메타손 단독치료는 수술보다 기능 예후가 열등하고 합병증 및 추가수술이 많아 표준 대체요법이 아니다.[32] [36]  \n[참고지침] iCORIC/DACSUHS chronic subdural hematoma consensus, 2024 symposium; 2024 Copenhagen consensus statement, published 2026.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "# 만성경막하출혈 족보 그대로",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "empty"
+ "rewrite_reject": "empty",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:29:34.446Z",
+   "chars": 542
+  }
+ ]
 }

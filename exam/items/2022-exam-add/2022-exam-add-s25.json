@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "요로결석이 의심될 때 비조영 CT는 감별에 가장 적합한 검사로 신속한 진단과 치료 계획 수립에 필수이다. 결석 크기와 위치를 확인해 치료 방향을 정하며, 작은 결석은 수분 섭취·진통제·알파차단제 등을 고려한다. 중간 크기는 경과 관찰 후 필요 시 체외충격파쇄석술을, 큰 결석은 ESWL·요관내시경·경피적 신절석술 등을 고려한다. 합병증이 있으면 요관 스텐트나 신루술로 감압한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "요로결석이 의심될 때 비조영 CT는 감별에 가장 적합한 검사로 신속한 진단과 치료 계획 수립에 필수이다. 결석 크기와 위치를 확인해 치료 방향을 정하며, 작은 결석은 수분 섭취·진통제·알파차단제 등을 고려한다. 중간 크기는 경과 관찰 후 필요 시 체외충격파쇄석술을, 큰 결석은 ESWL·요관내시경·경피적 신절석술 등을 고려한다. 합병증이 있으면 요관 스텐트나 신루술로 감압한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록되지 않았으며, **방광 초음파에서 결석과 후방 음영이 보이면 방광결석이 맞다**. 따라서 개념적 정답은 ‘방광결석’이다. 기존 해설처럼 모든 경우에 비조영 컴퓨터단층촬영(CT)을 필수 검사로 설명한 부분은 부적절하다.  \n[보강] 초음파에서 강한 고에코 병변과 후방 음영 또는 체위 변화에 따른 이동은 방광결석에 합당하다. 전형적이면 추가 CT 없이 진단할 수 있으며, CT는 초음파가 불확실하거나 상부요로 결석·종양·합병증을 의심할 때 선택한다. 이후 혈뇨, 반복 요로감염, 배뇨통·요폐를 평가하고 소변검사와 신기능을 확인한다. 성인 방광결석은 방광출구 폐색, 잔뇨, 신경인성 방광, 이물 또는 감염이 원인일 수 있어 원인 교정이 중요하며, 큰 결석·증상성 결석은 비뇨의학과에서 내시경적 제거를 고려한다.  \n[참고지침] European Association of Urology Guidelines on Urolithiasis(2024); American Urological Association Medical Management of Kidney Stones 지침(2019, 개정판).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-25"
+ "orig_id": "2022-exam-25",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:30:24.484Z",
+   "chars": 571
+  }
+ ]
 }

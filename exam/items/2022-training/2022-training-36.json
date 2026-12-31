@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[정신건강의학과]\n공황장애 panic disorder\n- 이유 없이 갑자기 불안 극도로 심해짐 - 숨이 막히고, 심장 두근대고, 죽을것 같은 공포\n- tx. : SSRI (TOC, sertraline**), 무대공포 beta-blocker (propranolol)\n기타 - venlafaxine, TCA, MAOi, BZD (급성 발작, 예기 불안)\n- 광장공포증 - 공공장소에 혼자 있기 두려움 (지하철, 시장, 교회) - 공황발작 있을 때 빨리 탈출 어려움\n=> 공황장애, 문제 SSRI 2개, 입마름 있어 paroxetine 말고 escitalopram\ncf. paroxetine : 졸림, 어지러움, 불면, 진전, 신경과민, 두통, 오심, 입마름, 변비, 설사, 사정장애, 발한, 두통, 무력증\ncf. escitalopram : 다른 SSRI (Vuoxetine, paroxetine)에 비하면 약물상호작용이 적고 약물순응도가 우수한 편",
- "explanation_source": "KMC",
+ "explanation": "[정신건강의학과]\n공황장애 panic disorder\n- 이유 없이 갑자기 불안 극도로 심해짐 - 숨이 막히고, 심장 두근대고, 죽을것 같은 공포\n- tx. : SSRI (TOC, sertraline**), 무대공포 beta-blocker (propranolol)\n기타 - venlafaxine, TCA, MAOi, BZD (급성 발작, 예기 불안)\n- 광장공포증 - 공공장소에 혼자 있기 두려움 (지하철, 시장, 교회) - 공황발작 있을 때 빨리 탈출 어려움\n=> 공황장애, 문제 SSRI 2개, 입마름 있어 paroxetine 말고 escitalopram\ncf. paroxetine : 졸림, 어지러움, 불면, 진전, 신경과민, 두통, 오심, 입마름, 변비, 설사, 사정장애, 발한, 두통, 무력증\ncf. escitalopram : 다른 SSRI (Vuoxetine, paroxetine)에 비하면 약물상호작용이 적고 약물순응도가 우수한 편\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 가답안(5번 escitalopram)은 맞음. 다만 이 증상은 약물 부작용이 아니라 공황발작 자체에서 나온 입마름(자율신경 항진)임. 새 정답은 5) escitalopram이고, 3) paroxetine도 약리학적으로는 효과가 있는 선택지임. \n\n[보강] 예기치 못한 상태에서 갑자기 생기는 심계항진, 질식감, 통제력 상실 공포가 수분간 지속되는 것은 공황발작임. 6개월간 지속됐고 다른 병력과 약물이 없으므로 갑상선 기능항진증, 갈색세포종, 부정맥, 카페인·약물 문제는 배제하는 것이 우선임. 1차 치료는 SSRI/SNRI와 인지행동치료이고, 벤조디아제핀은 단기 보조로만 씀. 해설의 \"입마름 때문에 paroxetine 제외\"는 근거가 약함. 입마름은 증상이 원래 있던 것이고, paroxetine은 항콜린 작용이 커서 입마름·변비·체중증가·중단증후군이 더 흔하므로 상대적으로 기피하는 것이 맞음. 정답의 실질적 이유는 escitalopram이 내약성이 좋고 약물상호작용이 적다는 점임. 오답은 다음과 같음. buspirone은 범불안장애에 쓰고 공황에는 효과가 입증되지 않음. duloxetine은 SNRI이고, 공황에는 venlafaxine이 1차 근거를 가짐. propranolol은 공황 치료 근거가 부족하며, 무대공포 같은 수행불안의 신체 증상에 쓰는 약임. SSRI는 초기에 불안이 악화될 수 있으므로 저용량으로 시작함.\n\n[참고지침] 대한불안의학회/대한신경정신의학회 불안장애 치료 권고안, APA 공황장애 진료지침(2009), NICE CG113(2011, 불안장애 관리), WFSBP 불안장애 약물치료 지침(2014)\n\n이 답변은 기억 기반으로 작성했고 이번에 검색은 하지 않았음. 그래서 [n] 인용 표시는 붙이지 못했음. 위 은 근거 출처가 아니라 자리표시이니 무시해도 됨.\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "propranolol",
   "escitalopram"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T16:32:53.397Z",
+   "chars": 902
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "[내분비내과] 갑상선저하증 (Hypothyroidism) : 자가면역성 (하시모토), 의원성, 약물 - 피곤함, 위약감, 추위불내성, 변비, 체중증가 TSH, free T4 - 치료는 Levothyroxine",
- "explanation_source": "원문",
+ "explanation": "[내분비내과] 갑상선저하증 (Hypothyroidism) : 자가면역성 (하시모토), 의원성, 약물 - 피곤함, 위약감, 추위불내성, 변비, 체중증가 TSH, free T4 - 치료는 Levothyroxine\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 4) levothyroxine(레보티록신). TSH 상승과 유리 T4 저하가 함께 있어 현성 일차성 갑상선기능저하증이며, 무통성 갑상선종과 항갑상선항체 양성은 하시모토 갑상선염을 뒷받침함.[4][5]\n\n[보강] 기존 해설의 치료 선택은 맞음. 정상 T3는 진단을 배제하지 않으며, 유리 T4가 0.35 ng/dL로 낮으므로 TSH가 10 mIU/L 미만이어도 불현성 저하증의 치료 기준을 적용하지 않음. NICE는 심혈관질환 병력이 없는 65세 미만에서 1.6 μg/kg/일로 시작할 수 있다고 권고함(63 kg이면 약 100 μg/일). 이후 TSH가 참고범위에 들도록 용량을 조절함.[4][5][6]\n\n[참고지침] 대한갑상선학회 무증상갑상선기능저하증 진료 권고안(2023, 감별 기준), 영국 NICE 갑상선질환 평가 및 관리 NG145(2019, 2023 갱신, 현성 저하증 치료).[4][6]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "levothyroxine",
   "methimazole"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:31:27.247Z",
+   "chars": 466
+  }
+ ]
 }

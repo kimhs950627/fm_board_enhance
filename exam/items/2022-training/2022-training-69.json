@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[호흡기내과]\n폐렴 pneumonia\n- 폐실질의 염증 - 대엽성, 기관지, 간질성 / 지역사회획득, 병원내 (72hr)\n- 폐렴구균 (S. pneumoniae) 이 절반, 우리나라 결핵 감별 / 40세 이전은 '비정형 폐렴'\n- sx. : 기침, 열, 객담, 흉막성 흉통, 호흡곤란\n- 입원 기준 - CURB-65 - Confusion, blood Urea > 19, RR > 30, BP < 90/60, age >= 65\n- tx. : beta-lactam +- macrolide / respiratory quinolone 'BMQ' \n흡인성 폐렴 - metronidazole / pip/tazo / imipenem\ncf. beta-lactam : amo/clavu, amp/sul, cefotaxime, ceftriaxone, cefpodoxime, cefditoren\ncf. macrolide : azithromycin, clarithromycin, roxithromycin\ncf. quinolone : levoVoxacin, moxiVoxacin, gemiVoxacin, gatiVoxacin\n- 항생제 경구용 전환 : 임상 증상 기준 - 기침, 호흡곤란 감소, 체온 24hr < 37.8, 백혈구 정상, 식사 잘하는 경우\n- 열은 2-4일 내 회복, 백혈구 4일부터 감소 / 수포음, CXR 호전은 늦게 나타남\n- 치료 반응 평가에 있어 가장 중요 : 해열 (임상증상)\ncf. 인플루엔자 감염 이후 2차성 폐렴 : S. pneumoniae, S. aureus, H. inVuenza\n=> CXR 는 RML lesion (2, 4 r/o 가능) - RML consolidation 으로 생각됩니다다\n답. 1) 폐렴***",
- "explanation_source": "호흡기내과",
+ "explanation": "[호흡기내과]\n폐렴 pneumonia\n- 폐실질의 염증 - 대엽성, 기관지, 간질성 / 지역사회획득, 병원내 (72hr)\n- 폐렴구균 (S. pneumoniae) 이 절반, 우리나라 결핵 감별 / 40세 이전은 '비정형 폐렴'\n- sx. : 기침, 열, 객담, 흉막성 흉통, 호흡곤란\n- 입원 기준 - CURB-65 - Confusion, blood Urea > 19, RR > 30, BP < 90/60, age >= 65\n- tx. : beta-lactam +- macrolide / respiratory quinolone 'BMQ' \n흡인성 폐렴 - metronidazole / pip/tazo / imipenem\ncf. beta-lactam : amo/clavu, amp/sul, cefotaxime, ceftriaxone, cefpodoxime, cefditoren\ncf. macrolide : azithromycin, clarithromycin, roxithromycin\ncf. quinolone : levoVoxacin, moxiVoxacin, gemiVoxacin, gatiVoxacin\n- 항생제 경구용 전환 : 임상 증상 기준 - 기침, 호흡곤란 감소, 체온 24hr < 37.8, 백혈구 정상, 식사 잘하는 경우\n- 열은 2-4일 내 회복, 백혈구 4일부터 감소 / 수포음, CXR 호전은 늦게 나타남\n- 치료 반응 평가에 있어 가장 중요 : 해열 (임상증상)\ncf. 인플루엔자 감염 이후 2차성 폐렴 : S. pneumoniae, S. aureus, H. inVuenza\n=> CXR 는 RML lesion (2, 4 r/o 가능) - RML consolidation 으로 생각됩니다다\n답. 1) 폐렴***\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 1) 폐렴**이다. 아래 영상에서 6개월 전에는 없던 우측 하엽의 국소 음영 증가와 쐐기 모양 경화가 새로 보이며, 측면상 후방 하엽 침윤에 합당하다. 발열이 현재 37.0℃인 것은 고령과 약 복용으로 배제되지 않는다.\n\n[보강] 급성 기침·객담·오한·근육통, 호흡수 24회/분, 국소 호흡음 감소와 새 침윤의 조합은 지역사회획득폐렴에 부합한다. 심부전은 대개 심비대, 양측성 혈관울혈·간질성 부종 또는 양측 흉수를 보이므로 본 영상처럼 일측성 국소 경화와는 덜 맞는다. 간암·간농양은 흉부 X선 소견과 임상상으로 설명되지 않는다. 기존 해설의 “40세 이전은 비정형 폐렴”은 현재 근거가 없는 표현이며, CURB-65는 진단이 아니라 중증도 평가 도구이다.[15]\n\n[참고지침] 한국 성인 지역사회획득폐렴 지침은 이번 검색에서 확인되지 않았다. 2019 IDSA/ATS 성인 지역사회획득폐렴 지침, 2026 ATS 지역사회획득폐렴 임상진료지침.[3][5]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "호흡기내과+vera",
  "images_hint": [
   "가슴 X-선 사진 4장. 상단은 6개월 전 정면/측면, 하단은 오늘 촬영한 정면/측면 사진"
  ],
@@ -42,5 +42,14 @@
   "간암",
   "간농양"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:34:52.753Z",
+   "chars": 504
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "자궁경부 세포검사 이상은 결과별로 HPV 검사와 질확대경 검사 시점을 결정한다. ASC-US는 HPV 양성일 때 질확대경을 시행하고 ASC-H와 HSIL은 즉시 질확대경을 시행하며 CIN2 이상이면 치료한다. AGC는 질확대경과 내막검사를 함께 시행하고, 침윤암이 의심되면 생검 후 원추절제술이나 자궁절제술을 단계적으로 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "자궁경부 세포검사 이상은 결과별로 HPV 검사와 질확대경 검사 시점을 결정한다. ASC-US는 HPV 양성일 때 질확대경을 시행하고 ASC-H와 HSIL은 즉시 질확대경을 시행하며 CIN2 이상이면 치료한다. AGC는 질확대경과 내막검사를 함께 시행하고, 침윤암이 의심되면 생검 후 원추절제술이나 자궁절제술을 단계적으로 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **대체로 맞다**. 새 정답은 개념적으로 **HSIL이면 HPV 결과를 기다리지 않고 질확대경검사와 표적 생검을 시행**하는 것이다. 단, 비임신 성인에서 즉시 절제치료를 고려할 수 있는 고위험 상황에서는 질확대경검사와 절제진단의 선택이 위험도에 따라 달라진다.  \n[보강] HSIL은 고등급 편평상피내병변으로 CIN2/3 가능성이 높으므로 단순 반복 세포검사는 적절하지 않다. 질확대경검사에서 병변을 확인하고 생검하며, 변환대가 보이지 않거나 침윤암이 의심되면 원추절제 등 진단적 절제가 필요하다. 임신 중에는 즉시 절제치료를 피하고 침윤암 의심 때를 제외하면 질확대경 추적을 원칙으로 한다. 기존 해설의 “CIN2 이상이면 일률적으로 치료”는 연령, 임신, 생식계획 및 CIN2 관찰 가능성을 반영하지 않아 과도하게 단정적이다.  \n[참고지침] 2019 ASCCP Risk-Based Management Consensus Guidelines(2020); WHO 자궁경부암 선별검사 지침 2021; 국가 자궁경부암 검진 권고안.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-135"
+ "orig_id": "2022-exam-135",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:30:20.242Z",
+   "chars": 538
+  }
+ ]
 }

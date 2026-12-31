@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "피부절을 따라 한쪽으로 분포하는 통증성 수포성 발진은 잠복 바이러스가 신경절에서 재활성화되어 말초신경을 따라 피부로 이동하는 과정을 반영한다. 통증이 발진보다 먼저 나타날 수 있고, 수포는 군집성으로 발생하며 시간이 지나며 가피를 형성한다. 면역저하자나 고령에서는 합병증 위험이 커 조기 진단과 항바이러스 치료, 통증 조절, 병변 관리가 중요하다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "피부절을 따라 한쪽으로 분포하는 통증성 수포성 발진은 잠복 바이러스가 신경절에서 재활성화되어 말초신경을 따라 피부로 이동하는 과정을 반영한다. 통증이 발진보다 먼저 나타날 수 있고, 수포는 군집성으로 발생하며 시간이 지나며 가피를 형성한다. 면역저하자나 고령에서는 합병증 위험이 커 조기 진단과 항바이러스 치료, 통증 조절, 병변 관리가 중요하다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 비교할 수 없다. 통증에 뒤이어 몸통에 발생한 편측성 군집 수포성 발진이 피부절을 따라 분포했다면 정답은 **대상포진(herpes zoster)**이다.  \n[보강] 수두-대상포진바이러스의 재활성화로 발생하며, 발진 전 국소 통증·감각이상이 나타날 수 있다. 전형적인 경우 검사는 필요하지 않지만, 비전형적이거나 파종성·면역저하 환자에서는 병변 PCR을 고려한다. 항바이러스제는 발진 72시간 이내가 가장 효과적이며, 50세 이상, 중등도 이상 통증, 두경부·안구 침범, 다분절 또는 면역저하 환자는 적극적인 치료 대상이다. 새 수포가 계속 생기거나 안구·신경계 합병증이 있으면 72시간이 지나도 치료한다.[39][39]  \n[참고지침] European Dermatology Forum/European Academy of Dermatology and Venereology Herpes Zoster Guideline, 2016; German S2k Guideline for Herpes Zoster and Postherpetic Neuralgia, 2020.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-115"
+ "orig_id": "2022-exam-115",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:37:14.957Z",
+   "chars": 559
+  }
+ ]
 }

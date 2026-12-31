@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "산후·육아 등 반복적 엄지 사용은 손목건초염 위험을 높인다. 엄지쪽 손목 통증과 Finkelstein 검사 양성은 드퀘르벵 병을 시사하며, 보존적 치료로 NSAIDs·보호대를 쓰고 반응이 없으면 국소 스테로이드 주사를 고려한다. 방아쇠 수지는 굽힘 후 펴기 힘듦, 수근관 증후군은 엄지~중지 저림·야간통, 주상골 골절은 손 짚고 넘어진 뒤 anatomical snuff box 압통으로 구분한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "산후·육아 등 반복적 엄지 사용은 손목건초염 위험을 높인다. 엄지쪽 손목 통증과 Finkelstein 검사 양성은 드퀘르벵 병을 시사하며, 보존적 치료로 NSAIDs·보호대를 쓰고 반응이 없으면 국소 스테로이드 주사를 고려한다. 방아쇠 수지는 굽힘 후 펴기 힘듦, 수근관 증후군은 엄지~중지 저림·야간통, 주상골 골절은 손 짚고 넘어진 뒤 anatomical snuff box 압통으로 구분한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안의 **국소 스테로이드 주사**는 맞다. 산후 여성의 엄지 쪽 손목 통증과 양성 Finkelstein 검사는 드퀘르벵 건초염에 합당하며, 복원된 보기에서 국소 스테로이드가 제시되었다면 정답으로 볼 수 있다.  \n[보강] 최근 접근은 단순히 NSAID와 보호대에 실패한 뒤에만 주사하는 것이 아니라, 진단이 명확한 경우 **첫 치료로 국소 스테로이드 주사와 엄지 포함 손목 보조기**를 병행하는 것이다. 보존치료에도 지속되는 통증, 반복 재발 또는 건초 구획의 해부학적 변이가 있으면 수부외과 평가와 수술적 유리를 고려한다. 감염, 류마티스 관절염, 주상골 손상은 별도로 배제해야 하며, 수유 중 국소 주사는 대체로 가능하지만 일시적 유즙 감소를 설명할 수 있다.  \n[참고지침] American Academy of Orthopaedic Surgeons 「Management of De Quervain Tenosynovitis」(2024); *European HANDGUIDE Consensus on de Quervain disease* (2014).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-110"
+ "orig_id": "2022-exam-110",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:29:54.762Z",
+   "chars": 544
+  }
+ ]
 }

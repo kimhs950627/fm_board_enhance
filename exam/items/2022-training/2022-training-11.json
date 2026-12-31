@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[내분비내과] 부신피질 기능저하증\n- sx. : weakness, hypotension, weight loss, A/N/V, abdominal pain\n(1) 일차성 : 결핵 m/c, 자가면역 - renin 활성 증가, aldosterone 감소, ACTH 증가, hyperpigmentation\n(2) 이차성 : ACTH 결핍에 의한 부신 위축, 외부 스테로이드 투여시 - ACTH 감소 또는 정상, no pigmentation\nPrimary adrenal insufficency\n- sx. : 피로, 피부착색, 저혈압, 저나트륨혈증\n- dx. : Rapid ACTH stimulation test - High ACTH, high renin, low aldosterone\n- tx. : Glucocorticoid (+ Mineralocorticoid)\n=> ACTH, cortisol 이상이 있으며, 1차, 2차성 감별 위해 ACTH stimulation test\ncf. 전형적인 feature 를 보이지는 않습니다",
- "explanation_source": "인트레이닝",
+ "explanation": "[내분비내과] 부신피질 기능저하증\n- sx. : weakness, hypotension, weight loss, A/N/V, abdominal pain\n(1) 일차성 : 결핵 m/c, 자가면역 - renin 활성 증가, aldosterone 감소, ACTH 증가, hyperpigmentation\n(2) 이차성 : ACTH 결핍에 의한 부신 위축, 외부 스테로이드 투여시 - ACTH 감소 또는 정상, no pigmentation\nPrimary adrenal insufficency\n- sx. : 피로, 피부착색, 저혈압, 저나트륨혈증\n- dx. : Rapid ACTH stimulation test - High ACTH, high renin, low aldosterone\n- tx. : Glucocorticoid (+ Mineralocorticoid)\n=> ACTH, cortisol 이상이 있으며, 1차, 2차성 감별 위해 ACTH stimulation test\ncf. 전형적인 feature 를 보이지는 않습니다\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 1) ACTH 자극검사를 인정하되, 기존 해설은 틀림.\n[보강] ACTH <1.1 pmol/L(낮음)에 cortisol 0.5 µg/dL(매우 낮음)은 ACTH 증가를 보이는 일차성이 아니라 이차성(중추성) 부신기능저하증임. 따라서 기존 해설의 \"일차성, renin 상승, 색소침착\" 서술은 이 문항에 적용되지 않음. 아침 cortisol <3 µg/dL이면 이미 진단 가능하고, 확진·예비능 평가로 합성 ACTH(cosyntropin) 자극검사를 쓰며 보기 중 가장 적절함. 발병 초기의 이차성에서는 정상 반응이 나올 수 있어 해석에 주의해야 함. 4) 인슐린 유발 저혈당 검사는 표준검사지만 고령에 당뇨 환자이고 cortisol이 이미 극히 낮아 위험하고 불필요함. 3)과 5)는 쿠싱 평가용임. 2) anti-TPO는 TSH 경미 상승에만 해당하는 감별 분산지임. 이후 외인성 스테로이드 병력(한약, 진통제 포함)과 뇌하수체 MRI, 다른 축 평가를 진행함.\n[참고지침] Endocrine Society 부신기능저하증 진료지침 2016(일차성), 2024 ESE/ES 성인 부신기능저하증 지침, 대한내분비학회 교과서.\n\n위 답은 웹 검색 없이 기존 지식으로 작성했으므로 인용 [n]은 붙이지 않음. 3번 문항은 경계값이라 공식 정답이 4)가 아닐 수도 있음.\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "인트레이닝+pplx",
  "images_hint": [],
  "flags": [
   "split"
@@ -32,5 +32,14 @@
   "low dose dexamethasone suppression test"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.34', '0.5', '0.7', '1.1', '1.24'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.34', '0.5', '0.7', '1.1', '1.24'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:32:13.921Z",
+   "chars": 665
+  }
+ ]
 }

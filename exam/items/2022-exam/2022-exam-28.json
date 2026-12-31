@@ -5,8 +5,8 @@
  "options": [],
  "answer": "(일차성 알도스테론증 의심하고)레닌/알도 비",
  "answer_source": "복원",
- "explanation": "저칼륨혈증은 혈청 K < 3.5 mEq/L로 정의하며, 구토 등 소실 병력과 함께 원인을 평가한다. K가 2점대로 낮으면 일차성 알도스테론증을 감별하기 위해 renin/aldosterone 비를 확인할 수 있다. 이와 함께 혈청 전해질, 산-염기 상태, 소변 K, 마그네슘을 평가해 신장성·위장성 소실을 구분한다. 원인 교정과 함께 저칼륨혈증 치료 방향을 정하는 것이 원칙이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "저칼륨혈증은 혈청 K < 3.5 mEq/L로 정의하며, 구토 등 소실 병력과 함께 원인을 평가한다. K가 2점대로 낮으면 일차성 알도스테론증을 감별하기 위해 renin/aldosterone 비를 확인할 수 있다. 이와 함께 혈청 전해질, 산-염기 상태, 소변 K, 마그네슘을 평가해 신장성·위장성 소실을 구분한다. 원인 교정과 함께 저칼륨혈증 치료 방향을 정하는 것이 원칙이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **조건부로 맞다**. 단순히 혈청 칼륨이 2점대라는 사실만으로 레닌-알도스테론 비를 시행하는 것이 정답은 아니다. 고혈압, 특히 저항성 고혈압이 동반되면 **혈장 알도스테론과 레닌 및 알도스테론-레닌 비(ARR)**가 우선이다.  \n[보강] 먼저 재검으로 저칼륨혈증을 확인하고 혈청 마그네슘, 중탄산염, 요중 칼륨을 평가해 신장성 소실과 구토·설사 등을 구분한다. 저칼륨혈증은 알도스테론을 낮춰 ARR 위음성을 만들 수 있으므로 칼륨 교정 후 검사가 권장된다. ARR 양성만으로 확진하지 않고 확인검사가 필요하다.[3][7]  \n[참고지침] 한국 내 별도 최신 지침은 확인되지 않았다. Endocrine Society Primary Aldosteronism Guideline, 2025; 2024 ESC Hypertension Guideline; 2025 AHA/ACC 고혈압 지침.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "K 수치가 2점대로 낮은 경우 시행하는 검사는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:28:12.191Z",
+   "chars": 456
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "다낭신은 가족력과 다발성 신낭종을 특징으로 하며 고혈압이 동반될 수 있다. 뇌동맥류 확인을 위해 brain MRI를 시행하고, 고혈압 치료는 말기신장질환으로의 이행을 늦춘다. 급성 사구체신염이나 IgA 신병증 등 다른 콩팥 질환은 감염력, 혈뇨 양상, 보체 변화로 감별한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "다낭신은 가족력과 다발성 신낭종을 특징으로 하며 고혈압이 동반될 수 있다. 뇌동맥류 확인을 위해 brain MRI를 시행하고, 고혈압 치료는 말기신장질환으로의 이행을 늦춘다. 급성 사구체신염이나 IgA 신병증 등 다른 콩팥 질환은 감염력, 혈뇨 양상, 보체 변화로 감별한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안은 기록 없음. 복원문에 적힌 ‘다낭신’은 타당하며, 정답은 상염색체우성 다낭신장병(ADPKD)임. 어머니와 오빠의 같은 질환 병력, 고혈압, CT상 다발성 신낭종의 조합이 진단을 지지함.[4][5]\n\n[보강] 가족력이 있는 성인에서는 연령과 영상검사 종류에 맞춰 낭종 수를 해석함. 기존 해설의 ‘뇌 MRI를 시행’은 모든 환자에게 일률적으로 적용하는 권고가 아님. 본인의 지주막하출혈 병력이나 가족의 뇌동맥류·지주막하출혈·원인불명 돌연사가 있으면 치료 가능성 등을 고려해 선별검사를 권고함. 검사할 때는 일반 뇌 MRI가 아니라 비조영 비행시간 자기공명혈관조영술(TOF-MRA)을 우선함.[4][5]\n\n[참고지침] KDIGO 상염색체우성 다낭신장병 평가·관리·치료 임상진료지침(2025).[4]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-126"
+ "orig_id": "2022-exam-126",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:30:18.223Z",
+   "chars": 405
+  }
+ ]
 }

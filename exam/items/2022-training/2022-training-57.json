@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "[순환기내과]\n심부전 heart failure\n- 정의 : 심장기능 저하로 혈액을 공급하지 못하는 상태 / 심비대, 폐부종 - 다리 부종, 청색증\n- sx. : 호흡곤란 (좌위호흡 orthopnea, 발작성 야간호흡곤란) (Left) / edema, jaundice, 경정맥확장 등 (Right side) \"숨이 차거나, 피로감, 부종\"\n- dx. : BNP, echo \"응급이면 빨리 Echo\"\n- tx. : ACEi, ARB, BB + diuretics\n순서 - ACEi+BB -> ARB -> ARNI 대체, CRT, Ivabradine (프로코라란정)\n***사망률 감소 \"HISABA\" Hydralazine/isonitrite, spironolactone, ACEi, BB (carvedilol), ARB\n*Propranolol 아님 / ivabradine, ANRI 추가 됨 / 증상 호전 ABDD - ACEi, ARB, BB, digoxin, 이뇨제\n급성 심부전\n- m/c : 만성 심부전의 급성악화 - ADHF acute decompensated HF\n- tx. : SBP > 90 : nitrate + 이뇨제\nSBP < 90 : norpin + 이뇨제\n이뇨제 - loop diuretics (furosemide) - 이뇨제저항성 (ultrailtration)\n혈관확장제 - nitroglycerin, isosorbide dinitrate, nitroprusside\n강심제 - digoxin, dopamine, dobutamine, epinephrine...\n***BB는 급성신부전에서 금기! - 생존률 올려주는 BB propranolol, metoprolol, bisoprolol\n=> 급성 신부전, furosemide",
- "explanation_source": "원문",
+ "explanation": "[순환기내과]\n심부전 heart failure\n- 정의 : 심장기능 저하로 혈액을 공급하지 못하는 상태 / 심비대, 폐부종 - 다리 부종, 청색증\n- sx. : 호흡곤란 (좌위호흡 orthopnea, 발작성 야간호흡곤란) (Left) / edema, jaundice, 경정맥확장 등 (Right side) \"숨이 차거나, 피로감, 부종\"\n- dx. : BNP, echo \"응급이면 빨리 Echo\"\n- tx. : ACEi, ARB, BB + diuretics\n순서 - ACEi+BB -> ARB -> ARNI 대체, CRT, Ivabradine (프로코라란정)\n***사망률 감소 \"HISABA\" Hydralazine/isonitrite, spironolactone, ACEi, BB (carvedilol), ARB\n*Propranolol 아님 / ivabradine, ANRI 추가 됨 / 증상 호전 ABDD - ACEi, ARB, BB, digoxin, 이뇨제\n급성 심부전\n- m/c : 만성 심부전의 급성악화 - ADHF acute decompensated HF\n- tx. : SBP > 90 : nitrate + 이뇨제\nSBP < 90 : norpin + 이뇨제\n이뇨제 - loop diuretics (furosemide) - 이뇨제저항성 (ultrailtration)\n혈관확장제 - nitroglycerin, isosorbide dinitrate, nitroprusside\n강심제 - digoxin, dopamine, dobutamine, epinephrine...\n***BB는 급성신부전에서 금기! - 생존률 올려주는 BB propranolol, metoprolol, bisoprolol\n=> 급성 신부전, furosemide\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4) furosemide**이다. 경정맥 확장과 양측 폐수포음, 진행성 운동성 호흡곤란 및 좌위호흡은 울혈을 동반한 급성 심부전 소견이다. 혈압이 안정적이므로 dopamine은 적응증이 아니며, adenosine·diltiazem·propranolol은 특정 빈맥성 부정맥이 제시되지 않아 부적절하다.\n\n[보강] 급성 심부전에서 울혈이 확인되면 정맥 loop 이뇨제가 초기 증상 완화의 중심 치료이다. 실제 진료에서는 심전도, 흉부영상, BNP/NT-proBNP, 전해질·신기능으로 원인과 중증도를 평가하고, 저산소혈증이나 심한 호흡곤란이면 산소 또는 비침습환기를 고려한다. 고혈압성 폐부종이면 질산염을 추가할 수 있으나, 이 문항의 선택지에서는 furosemide가 가장 적절하다.[12]\n\n[참고지침] 2021 ESC 심부전 진단·치료 지침; 2024 ACC 급성 심부전 입원환자 전문가 합의문.[4]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "furosemide",
   "propranolol"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:37:47.525Z",
+   "chars": 477
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "흉곽탈출증후군",
  "answer_source": "복원",
- "explanation": "전완과 약지 저림에서 Tinel, Phalen 검사가 음성이면 말초신경 포착보다 흉곽출구증후군 등 다른 해부학적 압박을 감별한다. 흉곽출구증후군은 쇄골하 혈관과 신경총이 경부·흉곽 출구에서 압박되어 상지 통증, 저림, 색 변화를 일으킨다. Adson 검사, 상지 거상 유발 검사, 영상검사 등을 참고하되 혈관성과 신경성 감별을 함께 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "전완과 약지 저림에서 Tinel, Phalen 검사가 음성이면 말초신경 포착보다 흉곽출구증후군 등 다른 해부학적 압박을 감별한다. 흉곽출구증후군은 쇄골하 혈관과 신경총이 경부·흉곽 출구에서 압박되어 상지 통증, 저림, 색 변화를 일으킨다. Adson 검사, 상지 거상 유발 검사, 영상검사 등을 참고하되 혈관성과 신경성 감별을 함께 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 부분적으로 맞음. 새 정답은 신경인성 흉곽출구증후군(C8-T1, 하부신경줄기/내측신경다발 압박)임. 보기가 없어 개념 수준으로만 확정함. 스펄링 음성이면 경추 신경근병증 가능성이 낮아짐. 약지 저림에 틴넬(수근관·주관절) 음성이면 척골신경 포착도 가능성이 낮아짐.\n[보강] 신경인성 TOS는 팔 안쪽에서 약지·소지로 퍼지는 감각이상이 특징이고, 아드슨 검사나 과외전 검사로 유발될 수 있음. 전완 내측까지 감각 증상이 올라가면 척골신경 단독 병변보다 C8/T1 신경근이나 상완신경총 병변을 시사함. 기존 해설의 오류는 두 가지임. 문항은 Spurling 검사인데 해설에는 Phalen이 들어가 있음. 또 혈관성 TOS는 색 변화·맥박 이상이 주 증상이라 이 문항과 거리가 있음. 확진은 근전도/신경전도(내측전완피부신경 SNAP 감소 등)로 하고, Pancoast 종양과 C8 신경근병증을 감별해야 함.[1][2][3][4]\n[참고지침] 특정 임상지침은 없음. 근거는 AAPM&R 척골신경병증 리뷰(2017), Medscape 척골신경병증(2024), Cubital tunnel syndrome 리뷰(2018, 2024)임.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "전완과 약지가 저리고 스펄링 검사, 틴넬 검사 음성",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:28:51.106Z",
+   "chars": 588
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Tube thoracostomy",
  "answer_source": "원문",
- "explanation": "흉막액에서는 Light’s criteria로 삼출액과 여출액을 감별하고, 감별 결과에 따라 추가 검사와 치료를 정한다. 흉막액 pH ≤ 7.2, glucose < 60mg/dL, 육안상 pus, 그람염색 또는 배양 양성, loculated fluid는 흉관 삽입을 고려하는 적응증이다. 따라서 pH 6점대와 glucose 10처럼 염증성·감염성 소견이 강하면 흉강 내 배액이 필요할 수 있다. 흉막액 검사와 육안 소견을 함께 판단하는 것이 원칙이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "흉막액에서는 Light’s criteria로 삼출액과 여출액을 감별하고, 감별 결과에 따라 추가 검사와 치료를 정한다. 흉막액 pH ≤ 7.2, glucose < 60mg/dL, 육안상 pus, 그람염색 또는 배양 양성, loculated fluid는 흉관 삽입을 고려하는 적응증이다. 따라서 pH 6점대와 glucose 10처럼 염증성·감염성 소견이 강하면 흉강 내 배액이 필요할 수 있다. 흉막액 검사와 육안 소견을 함께 판단하는 것이 원칙이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 새 정답: 흉관삽입술(Tube thoracostomy), 즉 흉강 배액임.\n[보강] 흉수 pH < 7.2(여기서는 6점대), glucose < 60 mg/dL, LDH 상승은 복잡성 부폐렴성 흉수나 농흉을 시사함. 이 경우 항생제만으로는 부족하고 흉관 배액이 필요함. 이 판단은 ACCP·BTS 위험도 분류를 따른 것임. 같은 배액 적응증에는 농성 흉수, 그람염색·배양 양성, 소방화(loculated) 흉수도 있음. 배액이 불충분하거나 소방화가 심하면 흉강 내 tPA+DNase 주입이나 VATS를 고려함. glucose가 매우 낮으면(10 수준) 류마티스 흉막염과 식도 파열도 감별함. 다만 감염이 의심되면 배액을 우선함. 기존 해설의 Light's criteria는 삼출액 판별용이며 배액 적응증과는 구분됨.\n[참고지침] BTS Pleural Infection Guideline 2023, ACCP 부폐렴성 흉수 합의문(2000), 대한결핵 및 호흡기학회 흉막질환 자료\n\n위 항목 4의 근거는 검색된 자료가 아니라 제 지식에 기반함. 최신 개정판 문구는 원문으로 재확인하는 것이 좋음.\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "흉막 차는 사람 Fluid pH 6점대였고 glucose 10인 문제",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['fluid', 'glucose'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['fluid', 'glucose'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:27:55.843Z",
+   "chars": 572
+  }
+ ]
 }

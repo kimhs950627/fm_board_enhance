@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "[내분비내과] 당뇨병 - sx. : 다음, 다뇨, 다갈 - dx. : fasting glucose>126, HbA1c>6.5%, 75OGTT>200, random glucose>200 + sx. *재검 / 만약 2개 이상 높으면, 정상치보다 많이 높은걸 재검 \"다른날 동일한 검사\" *전형적 증상 있으면 -> 그냥 glucose 바로 측정해도 된다 *C-peptide : 0.2 nmol/L (0.6 ng/dL) 이면 1형, 0.33-0.4 (1.0-1.2) 이면 2형 cf. 당뇨전단계 : 109, 6.0% 은 매년 FG, 그 이상일 경우 75OGTT cf. 체중감소 ddx. : DM, hyperthyroidism => 전형적인 다음, 다뇨, 다갈 - 당뇨에 준해 Glucose",
- "explanation_source": "원문",
+ "explanation": "[내분비내과] 당뇨병 - sx. : 다음, 다뇨, 다갈 - dx. : fasting glucose>126, HbA1c>6.5%, 75OGTT>200, random glucose>200 + sx. *재검 / 만약 2개 이상 높으면, 정상치보다 많이 높은걸 재검 \"다른날 동일한 검사\" *전형적 증상 있으면 -> 그냥 glucose 바로 측정해도 된다 *C-peptide : 0.2 nmol/L (0.6 ng/dL) 이면 1형, 0.33-0.4 (1.0-1.2) 이면 2형 cf. 당뇨전단계 : 109, 6.0% 은 매년 FG, 그 이상일 경우 75OGTT cf. 체중감소 ddx. : DM, hyperthyroidism => 전형적인 다음, 다뇨, 다갈 - 당뇨에 준해 Glucose\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 3번 Glucose**이다. 다뇨·다갈·설명되지 않는 체중감소가 있으므로 우선 무작위 혈장포도당을 측정한다. 무작위 혈당이 200 mg/dL 이상이면 전형적 증상과 함께 당뇨병을 진단할 수 있다.[35]  \n[보강] 기존 해설의 당뇨병 의심은 타당하지만, 가족력과 더위 민감성 때문에 TSH를 먼저 선택하지 않는다. 갑상선기능항진증은 감별진단으로 TSH를 추가할 수 있으나, 현재 가장 긴급하고 직접적인 검사는 혈당이다. 고혈당이 확인되면 HbA1c, 전해질·케톤·혈액가스 등으로 케톤산증 또는 고삼투압 상태를 평가하고, 성인 제1형 당뇨병이 의심되면 자가항체와 C-peptide를 고려한다.[37]  \n[참고지침] 대한당뇨병학회 당뇨병 진료지침, 2023; American Diabetes Association Standards of Care in Diabetes, 2027.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "Cortisol",
   "Testosterone"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:38:01.875Z",
+   "chars": 462
+  }
+ ]
 }

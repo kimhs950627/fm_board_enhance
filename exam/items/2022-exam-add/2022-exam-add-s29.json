@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "고칼륨혈증은 경미한 경우 5.5~6.5 mEq/L, 중증은 6.5 mEq/L 이상 또는 심전도 이상 시로 나눈다. 중증에서는 칼슘으로 즉시 심장을 보호한 뒤 인슐린과 포도당, 베타2 작용제로 칼륨을 세포 내로 이동시키고 이뇨제·칼륨 제거제·투석으로 제거한다. 저칼륨혈증은 3.5 mEq/L 미만으로 제시되며 0.9% 생리식염수를 사용하고 KCl 복용은 보조치료로 본다. 복원 단서만으로 특정 처치를 확정할 수 없다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "고칼륨혈증은 경미한 경우 5.5~6.5 mEq/L, 중증은 6.5 mEq/L 이상 또는 심전도 이상 시로 나눈다. 중증에서는 칼슘으로 즉시 심장을 보호한 뒤 인슐린과 포도당, 베타2 작용제로 칼륨을 세포 내로 이동시키고 이뇨제·칼륨 제거제·투석으로 제거한다. 저칼륨혈증은 3.5 mEq/L 미만으로 제시되며 0.9% 생리식염수를 사용하고 KCl 복용은 보조치료로 본다. 복원 단서만으로 특정 처치를 확정할 수 없다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 없음. 새 정답은 \"칼슘 글루콘산염(10% calcium gluconate) 정주\"임. 심근막을 안정화하는 즉각 처치로 맞음.\n[보강] 칼륨 7점대는 심전도 변화가 의심되거나 확인되면 칼슘을 먼저 쓰며, 3분 이상 천천히 주고 필요하면 반복함. 칼슘은 칼륨을 낮추지 않으므로, 이어서 regular insulin과 포도당, 알부테롤 흡입으로 세포 내로 이동시킴. 그다음 loop 이뇨제, SZC·patiromer 같은 칼륨 결합제, 투석으로 제거함. 기존 해설에는 오류가 있음. 저칼륨혈증 치료에 0.9% 생리식염수를 쓴다고 했으나, 실제로는 KCl 보충(경구 우선)이 원칙임. 기존 해설이 말한 중증도 구분 수치는 기관마다 다름. 한국 전용 지침은 확인하지 못했고, 국제 합의에 근거한 서술임.\n[참고지침] UK Kidney Association 고칼륨혈증 지침 2020, KDIGO 칼륨 컨트롤버시 컨퍼런스 2020, ERC 소생술 지침 2021.\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-29"
+ "orig_id": "2022-exam-29",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:30:35.138Z",
+   "chars": 490
+  }
+ ]
 }

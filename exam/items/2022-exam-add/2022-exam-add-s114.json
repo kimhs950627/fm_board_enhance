@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "흉막액은 Light 기준으로 삼출액과 여출액을 감별한다. 흉막액/혈청 단백질 비가 0.5 초과, LDH 비가 0.6 초과, 흉막액 LDH가 혈청 LDH 상한의 2/3 이상 중 하나면 삼출액으로 판단한다. 치료에서는 국소화된 흉막액, pH 7.2 이하, 포도당 3.3mmol/L 미만, 그람염색 또는 배양 양성, 육안적 농양이 흉관 삽입 적응증이다. 검사 결과와 육안 소견을 함께 평가한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "흉막액은 Light 기준으로 삼출액과 여출액을 감별한다. 흉막액/혈청 단백질 비가 0.5 초과, LDH 비가 0.6 초과, 흉막액 LDH가 혈청 LDH 상한의 2/3 이상 중 하나면 삼출액으로 판단한다. 치료에서는 국소화된 흉막액, pH 7.2 이하, 포도당 3.3mmol/L 미만, 그람염색 또는 배양 양성, 육안적 농양이 흉관 삽입 적응증이다. 검사 결과와 육안 소견을 함께 평가한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 비교할 수 없다. 복원된 단서가 흉수 배액 직후 수시간 내 호흡곤란·저산소혈증과 폐침윤을 보인 상황이라면 정답은 **재팽창성 폐부종(re-expansion pulmonary edema)**이다. 단순히 흉수가 다시 차는 현상만으로는 재팽창성 폐부종이라 할 수 없다.  \n[보강] 장기간 압박되어 있던 폐를 급격히 재팽창시키거나 많은 양의 흉수를 빠르게 배액할 때 발생하는 드물지만 치명적인 합병증이다. 예방을 위해 배액 속도와 양을 제한하며, 악화 시 즉시 산소화·흉부영상 평가와 호흡 보조가 필요하다. 난소암 흉수에서는 악성 세포검사와 영상평가도 병행한다. BTS 지침은 악성 흉수의 첫 1시간 배액량을 약 1.5 L 이하로 제한하는 합의적 접근을 제시한다.[3]  \n[참고지침] British Thoracic Society Guideline for Pleural Disease, 2023; ESMO Clinical Practice Guideline: Management of Breathlessness in Cancer, 2020.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-114"
+ "orig_id": "2022-exam-114",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:37:14.949Z",
+   "chars": 547
+  }
+ ]
 }

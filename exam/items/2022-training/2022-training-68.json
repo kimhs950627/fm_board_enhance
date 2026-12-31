@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[소화기내과]\n간농양(Liver abscess) : 세균성 간농양(K. pneumoniae), 아메바성 간농양\n증상 - 발열, RUQ pain, guarding, tenderness, N/V 등 비특이적 증상; ALP elevation\n진단 - 영상학적 진단(US, CT)\n치료 - 경피적 또는 수술적 배농술이 가장 중요, 항생제 치료(Cephalosporine + Metronidazole, 2주\n경정맥)\n*2021 인트 124번, 2020 인트 07번 (2020년은 사진도 동일)",
- "explanation_source": "원문",
+ "explanation": "[소화기내과]\n간농양(Liver abscess) : 세균성 간농양(K. pneumoniae), 아메바성 간농양\n증상 - 발열, RUQ pain, guarding, tenderness, N/V 등 비특이적 증상; ALP elevation\n진단 - 영상학적 진단(US, CT)\n치료 - 경피적 또는 수술적 배농술이 가장 중요, 항생제 치료(Cephalosporine + Metronidazole, 2주\n경정맥)\n*2021 인트 124번, 2020 인트 07번 (2020년은 사진도 동일)\n\n【Vera Health 재추론 보강】\n[정답확인] **기존 가답안은 맞다. ⑤ 간농양**이다.\n\n[보강] 사진에서 간 우엽에 경계가 비교적 뚜렷한 불균질 저음영 병변이 보인다. 발열·백혈구 증가와 당뇨병을 함께 고려하면 **화농성 간농양**이 가장 가능성이 높다. 정상 빌리루빈은 간농양을 배제하지 않는다. 담관염은 담관 확장이나 폐쇄 원인 등 추가 영상 소견이 진단에 중요하다.[18][17] 혈액배양과 가능하면 농양 흡인배양 후 경험적 항생제와 배농을 고려한다. 기존 해설의 **정맥 항생제 2주를 일률적으로 적용하는 것은 부정확**하며, 경구 전환 시점과 총 치료기간은 배농 및 반응에 따라 결정한다.[3]\n\n[참고지침] 미국영상의학회(ACR) 감염성 액체저류 영상중재 적절성 기준, 2020.[19] 한국의 간농양 전용 지침은 이번 검색에서 확인되지 않았다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "복부 CT 두 장 - 간 우엽에 저음영 병변"
  ],
@@ -42,5 +42,14 @@
   "간암",
   "간농양"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:34:45.155Z",
+   "chars": 407
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "PSVT는 규칙적이고 좁은 QRS를 보이는 발작성 상심실성 빈맥이다. 치료는 발살바와 경동맥마사지 후 아데노신을 시도하고, 반응이 없으면 베라파밀을 고려한다. 아데노신 불응성에는 베라파밀, 베타차단제 정맥투여, 심율동전환을 사용할 수 있으며, 장기 예방으로 베라파밀·베타차단제를 쓰고 반복 재발 시 카테터 절제를 고려한다. 복원 단서만으로 특정 약제를 확정할 수 없다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "PSVT는 규칙적이고 좁은 QRS를 보이는 발작성 상심실성 빈맥이다. 치료는 발살바와 경동맥마사지 후 아데노신을 시도하고, 반응이 없으면 베라파밀을 고려한다. 아데노신 불응성에는 베라파밀, 베타차단제 정맥투여, 심율동전환을 사용할 수 있으며, 장기 예방으로 베라파밀·베타차단제를 쓰고 반복 재발 시 카테터 절제를 고려한다. 복원 단서만으로 특정 약제를 확정할 수 없다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기록된 가답은 없음. 복원 결론인 베라파밀은 안정된 규칙적 좁은 QRS에 한해 부분적으로 맞음. 유일한 다음 약은 아님.\n[보강] 기존 해설이 아데노신 실패를 곧 베라파밀로 단정한 점은 과함. 미주신경 수기 후 아데노신 6–18 mg이 우선이고, 불응 시 정주 베라파밀 또는 딜티아젬을 고려함(Class IIa). 불안정하거나 약제 실패면 동기화 심율동전환임. 넓은 QRS, 수축기 심부전, 저혈압, 조기흥분 심방세동에는 베라파밀을 쓰지 않음.[5][6][7]\n[참고지침] ESC SVT 지침(2019), ACC/AHA/HRS SVT 지침(2015).\n\n\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-32"
+ "orig_id": "2022-exam-32",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T16:32:24.035Z",
+   "chars": 317
+  }
+ ]
 }

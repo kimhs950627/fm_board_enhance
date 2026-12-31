@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "[소아청소년과 / 피부과] 접촉전염농가진 impetigo contagiosa\n- sx. : 2-4mm 홍반성 반점 -> 물집, 고름 물집 *미란이 생긴 부위 노란색 딱지\n- tx. : 병변 국한, 얼굴에만 있으면 국소 치료 - mupirocin (국소 항생제)\n합병증 동반 되는 경우 cephalexin, amo/clavu",
- "explanation_source": "원문",
+ "explanation": "[소아청소년과 / 피부과] 접촉전염농가진 impetigo contagiosa\n- sx. : 2-4mm 홍반성 반점 -> 물집, 고름 물집 *미란이 생긴 부위 노란색 딱지\n- tx. : 병변 국한, 얼굴에만 있으면 국소 치료 - mupirocin (국소 항생제)\n합병증 동반 되는 경우 cephalexin, amo/clavu\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 가답안 2번(항생제 국소도포)이 맞음. 새 정답도 2) 항생제 국소도포임.\n[보강] 증상은 전형적인 접촉전염농가진(비수포성/수포성)임. 노란 꿀색 가피, 얼굴 병변, 집단 발생이 근거임. 병변이 국한되면 mupirocin이나 fusidic acid 국소 도포가 1차 치료임. 범위가 넓거나 여러 명이 발생했거나 전신 증상이 있으면 경구 항생제(cephalexin, cloxacillin 등)를 씀. 소독만 하는 것(1번)은 불충분함. 항진균제·스테로이드·항바이러스제는 부적절하며, 스테로이드는 오히려 악화시킴. 전염성이 있으므로 병변이 나을 때까지 등원을 제한하고 손 위생을 지키게 함. 기존 해설에서 \"얼굴에만 있으면 국소 치료\"는 방향은 맞으나, 얼굴 여부보다 병변 범위가 기준임. 이 문항의 지침은 일반 임상 지식에 근거함. 이번 검색에서 한국 농가진 지침 원문은 확인하지 못했음.\n[참고지침] 대한피부과학회 교과서 및 일반 진료 권고, IDSA 피부·연조직 감염 지침 2014, AAP Red Book.\n\n\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "스테로이드제 국소도포",
   "항바이러스제 국소도포"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T16:32:43.297Z",
+   "chars": 521
+  }
+ ]
 }

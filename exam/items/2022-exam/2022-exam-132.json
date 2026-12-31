@@ -5,8 +5,8 @@
  "options": [],
  "answer": "관상동맥 조영술",
  "answer_source": "원문",
- "explanation": "운동부하시 ST분절 하강은 심근허혈을 시사하며, 하강 정도와 유발 부하, 증상, 혈압반응을 함께 해석한다. 안정형 협심증은 운동부하심전도, 관상동맥 CT, 조영술로 평가하나 고위험 소견이면 관상동맥 조영술로 해부학적 평가를 고려한다. 급성 흉통이 지속되거나 troponin 상승이 있으면 ACS로 접근한다. 치료는 항혈소판제, 베타차단제, CCB, 질산염, 스타틴 등과 재관류를 병행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "운동부하시 ST분절 하강은 심근허혈을 시사하며, 하강 정도와 유발 부하, 증상, 혈압반응을 함께 해석한다. 안정형 협심증은 운동부하심전도, 관상동맥 CT, 조영술로 평가하나 고위험 소견이면 관상동맥 조영술로 해부학적 평가를 고려한다. 급성 흉통이 지속되거나 troponin 상승이 있으면 ACS로 접근한다. 치료는 항혈소판제, 베타차단제, CCB, 질산염, 스타틴 등과 재관류를 병행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안(관상동맥 조영술) 맞음. 운동부하시 ST분절 3 mm 하강은 고위험 허혈 소견으로 침습적 관상동맥조영술(ICA) 적응증임.[10][11]\n[보강] 2024 ESC 및 2023 AHA/ACC 지침에서 고위험 사건 예측 소견이 있거나 약물치료 불응성 협심증, 저강도 운동 유발 허혈 시 ICA를 권고함. 단, 2024 ESC 지침은 초기 진단에서 운동부하심전도보다 관상동맥 CT(CCTA)나 기능적 영상검사를 우선시하며, ICA 시 중등도 협착에는 FFR·iFR 등 침습적 기능평가 병행을 권고함. 기존 해설은 대체로 타당하나 고위험 소견이 즉각적 PCI를 뜻하지 않으며, 최적 약물치료(GDMT) 하에 해부·기능적 평가로 재관류를 결정함을 명시해야 함.[10][11][12][13][14]\n[참고지침] 2024 ESC 만성관상동맥증후군(CCS) 지침, 2023 AHA/ACC 만성관상동맥질환(CCD) 지침[13][15]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "운동 부하시 ST depression 3mm",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['depression'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['depression'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:28:52.952Z",
+   "chars": 473
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[신경과]\n군발두통 Cluster headache\n- 안구, 눈 주위, episodic cluster HA - 한쪽에 국한하여 짧게, 구멍 뚫는, 쥐어 뜯는, 눈이 튀어나올 것 같은\n- tx. : 환자 교육, O2 100%** - 예방 steroid, verapamil [2022 인트]\n=> 안와부 통증, 중년 남성, 안구 증상 동반 - 군집성 두통 - 산소\n답. 5) 100% 산소 공급",
- "explanation_source": "원문",
+ "explanation": "[신경과]\n군발두통 Cluster headache\n- 안구, 눈 주위, episodic cluster HA - 한쪽에 국한하여 짧게, 구멍 뚫는, 쥐어 뜯는, 눈이 튀어나올 것 같은\n- tx. : 환자 교육, O2 100%** - 예방 steroid, verapamil [2022 인트]\n=> 안와부 통증, 중년 남성, 안구 증상 동반 - 군집성 두통 - 산소\n답. 5) 100% 산소 공급\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답: 5) 100% 산소 공급.\n[보강] 편측 안와부 극심한 통증(30~60분, 1일 3~5회)과 동측 자율신경증상(결막충혈·눈물·코막힘·콧물)이 동반된 전형적 군발두통임. 대한두통학회 2025 지침과 AHS 지침 모두 급성기 1차 치료로 비재호흡 마스크를 통한 100% 고유량 산소(6~15 L/min, 15분)를 강하게 권고함. 4번 경구 sumatriptan은 1차 근거기반 급성기 치료가 아니며, 트립탄 중 강한 권고는 피하·비강 sumatriptan 및 비강·경구 zolmitriptan임. 2번 verapamil은 경구 예방약제이며 정맥 투여는 부적절하고, 1·3번은 편두통 예방약제임.[11][12][13][14][15]\n[참고지침] 대한두통학회 군발두통 치료 진료지침 (2025), AHS Cluster Headache Treatment Guidelines (2016).\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "sumatriptan 경구 투여",
   "100% 산소 공급"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:32:51.682Z",
+   "chars": 458
+  }
+ ]
 }

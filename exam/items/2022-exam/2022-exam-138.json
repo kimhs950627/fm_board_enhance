@@ -5,8 +5,8 @@
  "options": [],
  "answer": "기관지 확장제 반응검사(천식 의심)",
  "answer_source": "원문",
- "explanation": "FEV1/FVC 감소는 폐쇄성 환기장애를 시사하며 COPD와 천식 감별이 필요하다. 기관지확장제 반응검사에서 FEV1이 유의하게 증가하면 가역적 기도폐쇄, 즉 천식 가능성을 시사한다. COPD는 흡연력, 만성 기침·가래·호흡곤란과 FEV1/FVC 70% 미만으로 진단하고 금연과 기관지확장제가 기본이다. 급성 악화 시 기관지확장제 증량, 스테로이드, 필요 시 항생제와 NIV를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "FEV1/FVC 감소는 폐쇄성 환기장애를 시사하며 COPD와 천식 감별이 필요하다. 기관지확장제 반응검사에서 FEV1이 유의하게 증가하면 가역적 기도폐쇄, 즉 천식 가능성을 시사한다. COPD는 흡연력, 만성 기침·가래·호흡곤란과 FEV1/FVC 70% 미만으로 진단하고 금연과 기관지확장제가 기본이다. 급성 악화 시 기관지확장제 증량, 스테로이드, 필요 시 항생제와 NIV를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 가답안 ‘기관지확장제 반응검사(천식 의심)’는 다음 검사로는 맞음. 이 수치만으로 천식 확진은 아님.\n[보강] FEV1/FVC 60%는 폐쇄성 환기장애이고 FVC 80%는 제한성을 시사하지 않음. 쌕쌕거림이 있어 가역성 확인이 우선임. 한국 천식지침·GINA는 성인에서 FEV1이 12% 이상이면서 200 mL 이상 증가하면 양성으로 봄. 양성이어도 COPD를 배제하지 못하고 음성이어도 천식을 배제하지 못함. COPD 확진은 확장제 후 FEV1/FVC 0.7 미만의 지속 폐쇄가 필요함. ATS/ERS 2022는 예측치 대비 10% 초과를 유의한 반응으로 보나 국내 시험 기준은 12%·200 mL임.[7][8][9][10]\n[참고지침] 대한결핵및호흡기학회 천식 진료지침(2020/2022), GINA(2024), GOLD(2025), ATS/ERS(2022).\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "FVC 80%, FEV1/FVC 60%로 감소되어 있고 쌕쌕거리는 환자",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T16:30:12.801Z",
+   "chars": 434
+  }
+ ]
 }

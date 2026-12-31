@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "[내분비내과]\n갑상선기능저하 Hypothyroidism\n- sx. : 피로, 호흡곤란, 변비, non-pitting edema\n- dx. : TFT (선별 검사로는 TSH 좋음) - TRH 자극 검사\n*TRH 자극 검사 : TSH 반응 없음 (뇌하수체 병변), 부분적, 지연 (뇌하수체 결핍 또는 시상하부 병변)\n- tx. : Levothyroxine - 60세 이상 50ug 시작, CVD 없고 60세 미만 1.6ug/kg/day, CVD 예상 환자 25-50ug 시작, 4-6주 증량\ncf. 복용 잊었다면 한꺼번에 먹지 말것! 주의\n- f/u : TSH (기준 아래쪽) - 12.5ug or 25ug 단위로 조절\n이상지질혈증 Dyslipidemia\n- LDL = total choles - (TG/5 + HDL)\n- 고중성지방 - 500 넘을 경우 : 초저지방식이, hbrate, omega3 (췌장염 예방)\n- tx. : statin, hbrate, ezetimibe\nstatin s/e : 간수치 증가 - 3배 이상 증가시 변경, 나중에 다시 원래대로\n**3배 이상 증가한 것이 아니면 그냥 약제 유지\ncf. CHD equivalent : DM, 경동맥질환, 말초동맥질환, 복부대동맥류, 2개 위험인자+20%\ncf. 주요 위험인자 : 흡연, 고혈압, HDL 낮, CHD 조기, 남45 여55\n*심혈관 있는 DM 환자 : LDL < 70 / 그냥 DM : LDL < 100\n=> TSH 는 괜찮아서 thyroid 는 observation, LDL 195로 약제 start, statin",
- "explanation_source": "원문",
+ "explanation": "[내분비내과]\n갑상선기능저하 Hypothyroidism\n- sx. : 피로, 호흡곤란, 변비, non-pitting edema\n- dx. : TFT (선별 검사로는 TSH 좋음) - TRH 자극 검사\n*TRH 자극 검사 : TSH 반응 없음 (뇌하수체 병변), 부분적, 지연 (뇌하수체 결핍 또는 시상하부 병변)\n- tx. : Levothyroxine - 60세 이상 50ug 시작, CVD 없고 60세 미만 1.6ug/kg/day, CVD 예상 환자 25-50ug 시작, 4-6주 증량\ncf. 복용 잊었다면 한꺼번에 먹지 말것! 주의\n- f/u : TSH (기준 아래쪽) - 12.5ug or 25ug 단위로 조절\n이상지질혈증 Dyslipidemia\n- LDL = total choles - (TG/5 + HDL)\n- 고중성지방 - 500 넘을 경우 : 초저지방식이, hbrate, omega3 (췌장염 예방)\n- tx. : statin, hbrate, ezetimibe\nstatin s/e : 간수치 증가 - 3배 이상 증가시 변경, 나중에 다시 원래대로\n**3배 이상 증가한 것이 아니면 그냥 약제 유지\ncf. CHD equivalent : DM, 경동맥질환, 말초동맥질환, 복부대동맥류, 2개 위험인자+20%\ncf. 주요 위험인자 : 흡연, 고혈압, HDL 낮, CHD 조기, 남45 여55\n*심혈관 있는 DM 환자 : LDL < 70 / 그냥 DM : LDL < 100\n=> TSH 는 괜찮아서 thyroid 는 observation, LDL 195로 약제 start, statin\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안(3번)은 틀림. 새 정답은 2) fenofibrate 추가.\n[보강] TSH 1.40, 유리 T4 0.98로 갑상선 기능은 정상이므로 레보티록신 증감(4, 5번)은 필요 없음. 중성지방이 450 mg/dL로 매우 높은 고중성지방혈증(500 미만)이며, LDL 195도 높음. LDL 계산(Friedewald)은 TG 400 초과에서 부정확하므로 직접 측정이 필요함. 이 점을 고려하면 61세 고LDL 환자에서는 스타틴이 1차 치료이므로 3번 rosuvastatin이 더 타당함. 중성지방 500 미만이면 우선 LDL을 낮추는 스타틴이 원칙이고, 피브레이트는 TG 500 이상일 때 췌장염 예방 목적으로 우선 고려함. 따라서 **최종 정답은 3) rosuvastatin 추가이며 기존 가답안이 맞음.** 앞서 쓴 2번은 철회함. 에제티미브는 스타틴 단독으로 목표에 미달할 때 추가함.\n[참고지침] 한국 이상지질혈증 진료지침(한국지질·동맥경화학회) 제5판 2022, 2018 ACC/AHA 콜레스테롤 지침.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "levothyroxine 75 ug로 증량"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.34', '0.7', '0.98', '1.24', '1.40'] extra=['fenofibrate']"
+ "rewrite_reject": "token_mismatch missing=['0.34', '0.7', '0.98', '1.24', '1.40'] extra=['fenofibrate']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:32:50.160Z",
+   "chars": 521
+  }
+ ]
 }

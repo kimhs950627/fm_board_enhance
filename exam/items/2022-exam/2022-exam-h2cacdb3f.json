@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "급성 심부전 증후군에 해당하는 증례이다. 류마티스 이논제의 경우 주사를 올혈 증상+ 심한 울혈 소견을 감소시키고 유지 과뇨를 해소하는 데 가진 역제 유용하게 사용된다. 4) 급성 심부전 초기에 환자가 졸증 및 심한 울혈 소견 보이는 경우에 morphine의 사용은 단기간 심부전 증상 조절에 도움을 줄 수 있다. Kang S-M. Medical Treatment of Acute Decompensated Heart Failure Syndrome. Korean Journal of Medicine 2015;88(2):121.",
- "explanation_source": "원문",
+ "explanation": "급성 심부전 증후군에 해당하는 증례이다. 류마티스 이논제의 경우 주사를 올혈 증상+ 심한 울혈 소견을 감소시키고 유지 과뇨를 해소하는 데 가진 역제 유용하게 사용된다. 4) 급성 심부전 초기에 환자가 졸증 및 심한 울혈 소견 보이는 경우에 morphine의 사용은 단기간 심부전 증상 조절에 도움을 줄 수 있다. Kang S-M. Medical Treatment of Acute Decompensated Heart Failure Syndrome. Korean Journal of Medicine 2015;88(2):121.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **5번 nitrate는 틀렸다**. 혈압 90/60 mmHg의 급성 폐부종에서는 nitrate가 전부하와 후부하를 더 낮춰 저혈압과 심인성 쇼크를 악화시킬 수 있으므로 금기이다. 현재 지침상 정답은 **보기 없음**이며, 보기 중 억지로 고르면 4번 morphine이 증상 완화에는 가장 가까우나 표준 치료 정답은 아니다.[39][46][51]  \n[보강] 우선 산소화와 호흡부전 평가, 정맥 루프이뇨제, 심전도·심근허혈 및 심인성 쇼크 평가가 필요하다. 저혈압과 말초저관류가 동반되면 혈관확장제가 아니라 혈압·장기 관류를 유지할 혈관수축제 또는 선택적 수축촉진제와 중환자 치료가 고려된다. Morphine은 일상적 사용 시 삽관, 중환자실 입실 및 사망 위험과 연관되어 현재 routine 치료로 권고되지 않는다.[37][51]  \n[참고지침] 2022 AHA/ACC/HFSA heart failure guideline; 2022 ACEP acute heart failure clinical policy; 2016 ESC acute heart failure practical guidance.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "nitrate"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['min'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['min'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:29:04.807Z",
+   "chars": 573
+  }
+ ]
 }

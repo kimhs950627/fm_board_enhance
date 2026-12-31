@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[순환기내과]\n실신 syncope\n- 일시적인 의식소실, 보통 넘어지고, 보통 특별한 치료 없이 완전 회복\n- 원인 : (1) cardiogenic (쓰러지기전 부정맥) -> Holter, cardiac echo \n(2) vasovagal (쓰러지기전 메스꺼움, 깜깜) -> tilt\n(3) 기타 : 기립실신, neurologic\n- 감별 : 실신과 혼동 - 현훈, 혼수, 넘어짐 발작, 뇌전증발작\n- dx. : 목동맥굴 마사지 (carotid sinus massage), 능동 기립 검사 (active standing), 기립경사테이블 검사 (tilt testing), Holter\n=> 실신, tilt, Holter (echo 를 먼저 하기에는 심혈관 증상이 없고, cardiogenic syncope 먼저 감별할 필요성 있어보임)",
- "explanation_source": "KMC",
+ "explanation": "[순환기내과]\n실신 syncope\n- 일시적인 의식소실, 보통 넘어지고, 보통 특별한 치료 없이 완전 회복\n- 원인 : (1) cardiogenic (쓰러지기전 부정맥) -> Holter, cardiac echo \n(2) vasovagal (쓰러지기전 메스꺼움, 깜깜) -> tilt\n(3) 기타 : 기립실신, neurologic\n- 감별 : 실신과 혼동 - 현훈, 혼수, 넘어짐 발작, 뇌전증발작\n- dx. : 목동맥굴 마사지 (carotid sinus massage), 능동 기립 검사 (active standing), 기립경사테이블 검사 (tilt testing), Holter\n=> 실신, tilt, Holter (echo 를 먼저 하기에는 심혈관 증상이 없고, cardiogenic syncope 먼저 감별할 필요성 있어보임)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **맞음: 5) 24시간 심전도 검사**. 제시된 보기 중 간헐적 부정맥을 확인하는 데 가장 적합하다.\n\n[보강] 앉아 있다 발생한 반복 실신과 느린 맥박은 부정맥 평가가 필요한 소견이다. 정상 안정시 심전도만으로 간헐적 부정맥을 배제할 수 없다. 다만 기존 해설과 달리, **10일 간격의 사건을 24시간 홀터로 포착할 가능성은 낮아** 실제 진료에서는 장시간 패치나 자동기록형 외부 사건기록계를 고려한다.[15][8] 앉은 자세의 실신은 고위험 특징이므로 신속한 심장 평가와 심전도 감시가 중요하다.[10]\n\n[참고지침] 미국심장학회·미국심장협회·심장리듬학회 서맥 및 전도장애 지침, 2018; 캐나다심혈관학회·캐나다심장리듬학회 심장삽입형 전자기기 지침, 2026.[15][8]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "뇌 자기 공명 영상",
   "24시간 심전도 검사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:38:48.602Z",
+   "chars": 397
+  }
+ ]
 }

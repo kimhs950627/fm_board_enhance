@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "[신장내과]\n저나트륨혈증 hyponatremia\n- Na < 135\n- tx. : normal saline, 의식 혼탁시 hypertonic saline\n급성 신손상\n- Creatinine 상승 0.3 mg/dl 또는 50% 또는 핍뇨 (요량 < 0.5ml/kg/h)\n- prerenal (탈수, 설사 등), intrinsic (acute tubular necrosis), postrenal (obstruction)\n- dx. : FENa, kidney US, DTPA 신 스캔\nkidney US : AKI 는 비슷, CKD 크기 감소 / hydronephrosis - 신후성 급성 신손상\nDoppler 로 신 혈류상태 평가 가능\ncf. AKI 3주 이후에도 이뇨 일어나지 않고 신기능 회복 안되면 - DTPA 신스캔\n- FENa = (U/PNa / U/PCr) x 100 ; <1 이면 prerenal\n- tx. : (1) prerenal - 저혈량증 0.9% NS (심하지 않으면 0.45%) \ncf. 간경변, 간신증후군에서는 수액 주의\n(2) intrarenal / (3) postrenal - foley / 치료 안되면 신대체요법\n=> 설사, low BP, high HR, Cr 증가, hyponatremia -> prerenal AKI 의심, 일단 NS\n답. 3) 0.9% Normal saline IV",
- "explanation_source": "신장내과",
+ "explanation": "[신장내과]\n저나트륨혈증 hyponatremia\n- Na < 135\n- tx. : normal saline, 의식 혼탁시 hypertonic saline\n급성 신손상\n- Creatinine 상승 0.3 mg/dl 또는 50% 또는 핍뇨 (요량 < 0.5ml/kg/h)\n- prerenal (탈수, 설사 등), intrinsic (acute tubular necrosis), postrenal (obstruction)\n- dx. : FENa, kidney US, DTPA 신 스캔\nkidney US : AKI 는 비슷, CKD 크기 감소 / hydronephrosis - 신후성 급성 신손상\nDoppler 로 신 혈류상태 평가 가능\ncf. AKI 3주 이후에도 이뇨 일어나지 않고 신기능 회복 안되면 - DTPA 신스캔\n- FENa = (U/PNa / U/PCr) x 100 ; <1 이면 prerenal\n- tx. : (1) prerenal - 저혈량증 0.9% NS (심하지 않으면 0.45%) \ncf. 간경변, 간신증후군에서는 수액 주의\n(2) intrarenal / (3) postrenal - foley / 치료 안되면 신대체요법\n=> 설사, low BP, high HR, Cr 증가, hyponatremia -> prerenal AKI 의심, 일단 NS\n답. 3) 0.9% Normal saline IV\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 새 정답: 3) 0.9% Normal saline IV.\n\n[보강] 다량의 설사와 섭취 불량에 혈압 80/50 mmHg, 맥박 130회/분이면 저혈량성 쇼크가 우선임. 등장성 결정질액을 신속히 정주하고 혈압·관류·소변량을 재평가함. Na 124 mmol/L만으로 3% 식염수를 선택하지 않으며, 경련이나 뚜렷한 의식 저하 등 저나트륨혈증에 의한 신경학적 증상이 있을 때 고려함. 기존 해설의 0.45% 식염수는 초기 소생액으로 부적절함. 용적 회복과 칼륨 보충 중 Na가 빠르게 오를 수 있으므로 자주 측정하고, 저칼륨혈증을 감안해 24시간 상승폭이 8 mmol/L를 넘지 않도록 함.[9][10]\n\n[참고지침] 대한신장학회 저나트륨혈증 진단·관리 권고(2022), 유럽 저나트륨혈증 진단·치료 지침(2014).[9][10]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "신장내과+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "3% Normal saline IV",
   "Packed RBC transfusion"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:32:06.501Z",
+   "chars": 424
+  }
+ ]
 }

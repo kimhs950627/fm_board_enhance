@@ -8,8 +8,8 @@
  ],
  "answer": "cilostazole",
  "answer_source": "작성자 추정",
- "explanation": "말초동맥질환에서는 항혈소판제를 통한 심혈관 사건 예방과 간헐적 파행 증상 완화를 구분해 접근한다. 아스피린 복용 중이더라도 파행 증상 개선 목적에는 혈관확장 작용을 가진 cilostazol을 고려할 수 있다. ABI 저하와 증상 유무를 함께 평가하고, 안정 시 통증이나 조직 손실 등 중증 허혈이면 혈관 재개통 평가로 의뢰한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "말초동맥질환에서는 항혈소판제를 통한 심혈관 사건 예방과 간헐적 파행 증상 완화를 구분해 접근한다. 아스피린 복용 중이더라도 파행 증상 개선 목적에는 혈관확장 작용을 가진 cilostazol을 고려할 수 있다. ABI 저하와 증상 유무를 함께 평가하고, 안정 시 통증이나 조직 손실 등 중증 허혈이면 혈관 재개통 평가로 의뢰한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 1번 cilostazol**이다. 다만 단순히 발목상완지수(ABI)가 0.9 이하라는 사실만으로 cilostazol을 추가하는 것은 적절하지 않으며, 생활을 제한하는 간헐적 파행이 있을 때의 답이다.  \n[보강] 2024 미국심장학회/미국심장협회(ACC/AHA) 지침은 증상성 말초동맥질환의 파행 증상과 보행거리를 개선하는 약제로 cilostazol을 인정하고, pentoxifylline은 효과가 입증되지 않아 권고하지 않는다. Cilostazol은 심부전에서는 금기이며, 항혈소판제인 aspirin을 대체하는 약제가 아니라 증상완화 목적의 추가 치료이다. 무증상 ABI 저하라면 운동요법, 금연, 스타틴 및 심혈관 위험감소가 우선이다.[25][26]  \n[참고지침] 2024 ACC/AHA 말초동맥질환 지침; 2024 ESC 말초동맥·대동맥질환 지침.[24]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete",
@@ -27,5 +27,14 @@
   "pentoxyphylline"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['paod'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['paod'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:29:09.846Z",
+   "chars": 453
+  }
+ ]
 }

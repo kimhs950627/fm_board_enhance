@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "GERD는 CCB·BB·항콜린제·니트로글리세린·BZD·테오필린·NSAIDs/aspirin 등이 악화시킬 수 있다. 오랜 속쓰림이 줄고 연하곤란이 새로 생기면 소화성 협착과 식도암을 배제해야 하며 EGD·조직검사를 시행한다. 진단 보조로 후두경, 24시간 pH 검사가 쓰이고 치료는 PPI/PCAB와 필요 시 prokinetics 병용이다. 장기 산억제는 Fe·B12·Mg 흡수 저하를 유발할 수 있다. 바렛식도는 산억제로 소실되지 않으며 GERD 증상이 있을 때만 치료한다. 칸디다증은 fluconazole, 구강작열감은 clonazepam·amitriptyline·gabapentin/pregabalin 등을 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "GERD는 CCB·BB·항콜린제·니트로글리세린·BZD·테오필린·NSAIDs/aspirin 등이 악화시킬 수 있다. 오랜 속쓰림이 줄고 연하곤란이 새로 생기면 소화성 협착과 식도암을 배제해야 하며 EGD·조직검사를 시행한다. 진단 보조로 후두경, 24시간 pH 검사가 쓰이고 치료는 PPI/PCAB와 필요 시 prokinetics 병용이다. 장기 산억제는 Fe·B12·Mg 흡수 저하를 유발할 수 있다. 바렛식도는 산억제로 소실되지 않으며 GERD 증상이 있을 때만 치료한다. 칸디다증은 fluconazole, 구강작열감은 clonazepam·amitriptyline·gabapentin/pregabalin 등을 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 기록 없음. 문제 요지로 보아 **Zenker 게실**이 정답임. 이 문항에는 보기가 없고 \"R type\"의 의미도 알 수 없음. Zenker 게실은 인두식도 이행부(Killian 삼각)에 생기는 인두 점막 탈출임.\n[보강] 기존 해설은 GERD 중심이라 이 문항과 맞지 않음. 해설을 Zenker 게실로 바꿔야 함. 병태생리는 윤상인두근(cricopharyngeus)의 이완 장애로 인두내압이 올라가 점막이 탈출하는 것임. 증상은 연하곤란, 소화 안 된 음식의 역류, 구취, 기침·흡인임. 진단은 바륨 식도조영술이 기본이고 내시경 시 천공 위험이 있어 조심함. 무증상이거나 1 cm 미만이면 경과관찰함. 증상이 있으면 윤상인두근 절개(myotomy)가 핵심이며, 내시경 stapler 게실절개술이 선호되고 유연내시경이나 Z-POEM도 가능함. 내시경 접근은 개복보다 수술시간, 입원기간, 합병증에서 유리함.[7][8][9][10]\n[참고지침] 학회 지침이 아니라 리뷰 문헌 기준임: Management Strategies for Zenker's Diverticulum 2025, Zenker's diverticulum: exploring treatment options. 한국 지침은 확인하지 못함.[7][8]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-73"
+ "orig_id": "2022-exam-73",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:31:01.379Z",
+   "chars": 636
+  }
+ ]
 }

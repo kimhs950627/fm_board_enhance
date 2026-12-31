@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "[안과]\n당뇨망막병증\n- 우리나라 실명 m/c, 당뇨 유병기간과 밀접한 관련, 증식성/비증식성\n비증식성 NPDR (microaneurysm, hemorrhage, cotton wool spots)\n증식성 PDR (new vessel formation, retinal detachment, vitreous hemorrhage)\n- dx. : 정맥 확장, 미세혈관 자류, 망막 출혈은 점 또는 불꽃 모양\n- tx. : 신생혈관 없으면 치료 필요X, 안저 검사 정기, 레이저 치료 (범망막광응고술, PRP)\n*혈관이 새로 생겨 있으면 - 증식성 당뇨 망막병증\n답. 4) 6개월에 1회씩 안저검사",
- "explanation_source": "안과",
+ "explanation": "[안과]\n당뇨망막병증\n- 우리나라 실명 m/c, 당뇨 유병기간과 밀접한 관련, 증식성/비증식성\n비증식성 NPDR (microaneurysm, hemorrhage, cotton wool spots)\n증식성 PDR (new vessel formation, retinal detachment, vitreous hemorrhage)\n- dx. : 정맥 확장, 미세혈관 자류, 망막 출혈은 점 또는 불꽃 모양\n- tx. : 신생혈관 없으면 치료 필요X, 안저 검사 정기, 레이저 치료 (범망막광응고술, PRP)\n*혈관이 새로 생겨 있으면 - 증식성 당뇨 망막병증\n답. 4) 6개월에 1회씩 안저검사\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 4번은 문제 조건상 틀림. 새 정답은 5) 1년에 1회씩 안저검사임.\n[보강] 이 환자는 38세 여성이고, 건강검진에서 처음 당뇨병을 진단받았으며 증상이 없음. 비증식성이라는 점 외에 중증도 언급이 없으면 \"경도 NPDR\"로 보는 것이 가장 자연스러움. 경도 NPDR의 추적 간격은 ICO 2018 기준으로 6~12개월임. 대한당뇨병학회 지침은 망막병증이 있으면 최소 매년 검사, 진행하면 더 자주 하라고 함. 중등도 NPDR은 3~6개월, 중증 NPDR은 3개월 간격임. 따라서 6개월 간격이 틀리다고 단정하기는 어려움. 다만 보기 중에서는 \"최소 매년\"인 5번이 가장 방어 가능한 답임. 시험 출제 의도는 \"NPDR이면 치료 없이 정기 추적\"이었을 가능성이 높음. 6개월과 1년이 둘 다 보기에 있으면 출제 오류 소지가 있음. 아스피린(1)은 망막병증 치료 효과가 없음. 광응고술(3)과 유리체절제술(2)은 증식성이나 황반부종, 유리체출혈에서 고려함. 기존 해설의 \"신생혈관이 없으면 치료 불필요, 정기 추적\"은 맞음. 다만 간격을 6개월로 고정한 부분은 근거가 약함.[5][6][7]\n[참고지침] 대한당뇨병학회 2025 당뇨병 진료지침 및 2019 진료지침의 당뇨병성망막병증 파트, ICO 2018 추적 간격.[5][8][9][10]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "안과+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "6개월에 1회씩 안저검사",
   "1년에 1회씩 안저검사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:32:34.518Z",
+   "chars": 653
+  }
+ ]
 }

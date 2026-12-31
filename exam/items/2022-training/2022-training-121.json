@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "답",
- "explanation": "[소화기내과 / 감염내과]\n급성 감염성 설사질환\n- 물설사 - S. aureus, B. cereus (1-6시간) ; 노로, 로타\n- 이질성 설사 - 점액성, 혈성 - Salmonella (유제품), Shigella, campylobacter, EHEC (갈은 고기, 소시지 - HUS), EIEC - m/c salmonella\n- 캄보디아, 생우유 - Campylobacter\n- dx. : 열이나면서 염증성 장질환 의심인 경우 - 대변 배양 검사\n- tx. : 경구 수분, 전해질 공급 - 탈수 심할경우 IV - 그래도 호전 안되면 loperamide [2022 인트]\ncf. 여행자 설사 - 혈변, 발열 있으면 항생제 - tx. : 태국 이외 FQ (cipro, levo), azithro, rifaximin / 태국 azithro, FQ (FQ 내성 높음)\ncf. EHEC (고기, 소시지, 생우유), shigella (감자, 상추, 야채), vibrio (갑각류)\n=> 발열(-), 혈성 설사(-), 수양성 설사 - 바이러스성 설사에 가까우며 - conservative care",
- "explanation_source": "원문",
+ "explanation": "[소화기내과 / 감염내과]\n급성 감염성 설사질환\n- 물설사 - S. aureus, B. cereus (1-6시간) ; 노로, 로타\n- 이질성 설사 - 점액성, 혈성 - Salmonella (유제품), Shigella, campylobacter, EHEC (갈은 고기, 소시지 - HUS), EIEC - m/c salmonella\n- 캄보디아, 생우유 - Campylobacter\n- dx. : 열이나면서 염증성 장질환 의심인 경우 - 대변 배양 검사\n- tx. : 경구 수분, 전해질 공급 - 탈수 심할경우 IV - 그래도 호전 안되면 loperamide [2022 인트]\ncf. 여행자 설사 - 혈변, 발열 있으면 항생제 - tx. : 태국 이외 FQ (cipro, levo), azithro, rifaximin / 태국 azithro, FQ (FQ 내성 높음)\ncf. EHEC (고기, 소시지, 생우유), shigella (감자, 상추, 야채), vibrio (갑각류)\n=> 발열(-), 혈성 설사(-), 수양성 설사 - 바이러스성 설사에 가까우며 - conservative care\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 2) 수분 및 전해질 공급**이다. 외식 후 발생한 급성 수양성 설사이고 활력징후가 안정적이며 발열·혈변·쇼크 소견이 없어 우선 경구 수분보충요법이 적절하다.  \n[보강] 금식은 권장되지 않으며, 탈수가 심하거나 경구 섭취가 불가능할 때만 정맥 수액을 고려한다. 발열, 혈변, 중증 전신증상, 패혈증 의심 또는 특정 고위험군이 아니면 경험적 항생제는 일반적으로 필요하지 않다. 지사제는 성인에서 비혈성·비발열성 설사에 선택적으로 사용할 수 있지만, 이 문항의 첫 조치는 수분·전해질 보충이다. 프로바이오틱스는 일부 상황에서 증상기간을 줄일 수 있으나 필수 초기 처치가 아니다. 기존 해설의 병원체 나열은 이 환자의 초기 처치 결정에는 불필요하다.  \n[참고지침] IDSA 감염성 설사 진료지침, 2017; WHO 설사 치료 지침, 2005; ACG 급성 설사 지침, 2016.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "지사제 투여",
   "프로바이오틱스 투여"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:32:26.536Z",
+   "chars": 461
+  }
+ ]
 }

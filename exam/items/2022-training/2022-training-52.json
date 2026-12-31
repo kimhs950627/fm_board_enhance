@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문",
- "explanation": "위막성 대장염 PMC pseudomembranous colitis\n- 항생제 치료 이후 발생, C. dincile\n- sx. : 수양성 설사, 발열, 혈변, N/V, 백혈구 증가\n- dx. : 빠른 진단은 내시경 - 설사, toxin A, B (C. dincile)\n- tx. : oral vancomycin, metronidazole, hdaxomicin",
- "explanation_source": "개인해설",
+ "explanation": "위막성 대장염 PMC pseudomembranous colitis\n- 항생제 치료 이후 발생, C. dincile\n- sx. : 수양성 설사, 발열, 혈변, N/V, 백혈구 증가\n- dx. : 빠른 진단은 내시경 - 설사, toxin A, B (C. dincile)\n- tx. : oral vancomycin, metronidazole, hdaxomicin\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 3) vancomycin**이다. Metronidazole 복용에도 증상이 지속되는 C. difficile 감염에서는 경구 vancomycin으로 변경하는 것이 보기 중 적절하다.  \n[보강] 최신 지침에서는 비전격성 초회 감염의 선호 약제로 fidaxomicin을 제시하지만, 보기에는 없고 경구 vancomycin은 여전히 허용되는 표준 치료이다. 장폐색·독성 거대결장·저혈압 또는 쇼크가 있으면 전격성 감염으로 분류하여 고용량 경구/비위관 vancomycin과 정맥 metronidazole 병합이 필요하나, 이 증례에는 그러한 소견이 제시되지 않았다. 치료 실패로 판단하기 전에 지속 설사의 다른 원인과 중증도를 재평가한다.[38][33]  \n[참고지침] IDSA/SHEA C. difficile 감염 지침(2017, 2021 개정); AGA C. difficile 감염 임상진료 업데이트(2026)\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "개인해설+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "amikacin"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['metronidazole'] extra=['ciprofloxacin', 'difficile']"
+ "rewrite_reject": "token_mismatch missing=['metronidazole'] extra=['ciprofloxacin', 'difficile']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:37:41.368Z",
+   "chars": 476
+  }
+ ]
 }

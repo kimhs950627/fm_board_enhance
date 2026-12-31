@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "급성 세균성 피부감염은 주로 A군 베타용혈성 연쇄구균에 의해 발생하며, 경계가 뚜렷한 홍반성·부종성 판과 압통, 발열 및 오한을 특징으로 한다. 병변은 얼굴이나 하지에 호발하고 빠르게 확대될 수 있으며, 임상 소견으로 진단한다. 치료는 페니실린계 항생제가 기본이고, 중증이거나 합병증이 있으면 입원 치료를 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "급성 세균성 피부감염은 주로 A군 베타용혈성 연쇄구균에 의해 발생하며, 경계가 뚜렷한 홍반성·부종성 판과 압통, 발열 및 오한을 특징으로 한다. 병변은 얼굴이나 하지에 호발하고 빠르게 확대될 수 있으며, 임상 소견으로 진단한다. 치료는 페니실린계 항생제가 기본이고, 중증이거나 합병증이 있으면 입원 치료를 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없음. 복원문상 정답은 단독(erysipelas)임. 원본 사진이 없어 영상 소견은 독립적으로 확인할 수 없음.\n\n[보강] 단독은 표재성 진피와 림프관을 침범하며, 경계가 뚜렷하고 약간 융기된 홍반이 특징임. 더 깊은 진피·피하조직을 침범해 경계가 흐린 연조직염과 구별하는 단서임. 기존 해설의 연쇄구균 표적 치료는 타당함. 국내 지침은 경구 페니실린 V 대신 아목시실린을 제시하며, 합병증 없이 5일 이내 호전되면 5일 치료를 권고함.[1][2]\n\n[참고지침] 국내 「피부·연조직 감염 항생제 사용지침」(2017).[2]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-104"
+ "orig_id": "2022-exam-104",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:29:53.247Z",
+   "chars": 322
+  }
+ ]
 }

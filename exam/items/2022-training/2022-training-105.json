@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "정답",
- "explanation": "야경증 sleep terror\n- 수면중 깨어나 강한 발성, 고도의 자율신경반응 동반, NREM 3, 4 단계\n- tx. : 치료 필요x, 심할 때 diazepam 소량",
- "explanation_source": "원문",
+ "explanation": "야경증 sleep terror\n- 수면중 깨어나 강한 발성, 고도의 자율신경반응 동반, NREM 3, 4 단계\n- tx. : 치료 필요x, 심할 때 diazepam 소량\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 정답은 2) 야경증임. 입면 1~2시간 뒤 비명과 울음, 발한·빈호흡이 나타나고 다음 날 꿈 내용을 기억하지 못하는 것이 전형적임. 막연한 공포만 기억하는 것은 야경증에 부합함.[1][2]\n\n[보강] 야경증은 주로 수면 전반 1/3의 깊은 비렘수면에서 불완전하게 각성하는 현상임. 기존 해설의 ‘3·4단계’는 현행 분류의 N3에 해당함. 악몽은 주로 수면 후반에 나타나며, 완전히 깬 뒤 꿈 내용을 기억하는 점이 다름. 대부분 약물 없이 호전되며, 충분하고 규칙적인 수면과 발작 중 다치지 않도록 보호하는 것이 우선임. ‘심하면 소량 diazepam’은 표준 권고가 아니며, 빈번하고 심해 주간 기능을 저해하는 경우에만 전문의 평가 후 단기 clonazepam을 고려할 수 있음.[1][2][3]\n\n[참고지침] 미국수면의학회 국제수면장애분류 제3판 개정본(ICSD-3-TR, 2023); 국내 참고자료: 국립정신건강센터 국가정신건강정보포털 「야경증」(2021).[1][2]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "하지불안증후군",
   "렘수면행동장애"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:31:37.181Z",
+   "chars": 507
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "실로스타졸",
  "answer_source": "복원",
- "explanation": "ABI 저하는 말초동맥질환을 시사하며 간헐적 파행 등 증상 유무와 ABI 값을 함께 평가한다. 증상이 있으면 항혈소판제를 필수로 사용하고 파행 증상 완화와 보행거리 증가를 위해 cilostazol을 고려할 수 있다. 안정시 통증, 조직손실, 급성 사지허혈 등 중증 소견이면 혈관 재개통이나 우회술 의뢰가 필요하다. 젊은 흡연자의 다리 통증에서는 버거병을 감별하고 금연이 치료의 핵심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "ABI 저하는 말초동맥질환을 시사하며 간헐적 파행 등 증상 유무와 ABI 값을 함께 평가한다. 증상이 있으면 항혈소판제를 필수로 사용하고 파행 증상 완화와 보행거리 증가를 위해 cilostazol을 고려할 수 있다. 안정시 통증, 조직손실, 급성 사지허혈 등 중증 소견이면 혈관 재개통이나 우회술 의뢰가 필요하다. 젊은 흡연자의 다리 통증에서는 버거병을 감별하고 금연이 치료의 핵심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안(실로스타졸)은 **조건부로 맞음**. 보기가 없어 확정할 수 없음. 증상성 간헐파행이면 \"실로스타졸(파행 증상 완화·보행거리 증가)\"이 맞음. 심혈관 사건 예방이 문제의 요점이라면 항혈소판제(아스피린 또는 클로피도그렐)와 스타틴이 정답임.\n[보강] 기존 해설의 \"항혈소판제 필수\"는 맞음. 증상성 PAD에는 아스피린 또는 클로피도그렐 단독요법이 권고되고, 출혈 위험이 낮으면 저용량 rivaroxaban 2.5mg bid와 아스피린 병용도 고려함. 실로스타졸은 2024 ACC/AHA에서 파행 증상 개선 목적으로 COR 1, LOE A임. 다만 절단, 재개통, 심근경색, 뇌졸중, 사망을 줄인다는 근거는 부족함. 심부전 환자에게는 금기임(PDE3 억제제). 이 부분은 검색 근거 없이 일반 지식으로 보충함. 한국 가정의학회 지침도 중증이면 혈관성형술이나 재건술을 고려하도록 함. 모든 PAD 환자에게 스타틴을 처방해야 함. 금연, 운동치료, 당뇨 조절, 발 관리도 병행함.[4][5][6]\n[참고지침] 2024 ACC/AHA PAD 지침, 대한가정의학회지 \"말초동맥질환의 진단과 치료\".[4][5]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "ABI 떨어진 할아버지",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['abi'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['abi'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:28:21.165Z",
+   "chars": 574
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "항핵항체",
  "answer_source": "원문표기",
- "explanation": "SLE는 다양한 장기를 침범하는 자가면역질환으로 나비모양 발진과 광과민성이 대표적이다. 진단은 임상소견과 함께 ANA를 선별검사로 확인하고 anti-dsDNA, anti-Sm, 보체(C3/C4)를 함께 평가한다. anti-Sm은 특이적이나 민감도가 높지 않아 단독으로 배제하지 않는다. 활성도는 anti-dsDNA 상승과 보체 감소, SLEDAI로 평가한다. 치료는 경증에 하이드록시클로로퀸, 중증에 스테로이드와 면역억제제를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "SLE는 다양한 장기를 침범하는 자가면역질환으로 나비모양 발진과 광과민성이 대표적이다. 진단은 임상소견과 함께 ANA를 선별검사로 확인하고 anti-dsDNA, anti-Sm, 보체(C3/C4)를 함께 평가한다. anti-Sm은 특이적이나 민감도가 높지 않아 단독으로 배제하지 않는다. 활성도는 anti-dsDNA 상승과 보체 감소, SLEDAI로 평가한다. 치료는 경증에 하이드록시클로로퀸, 중증에 스테로이드와 면역억제제를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안(항핵항체) 맞음. 정답 개념은 항핵항체(ANA) 검사임.[1][2]\n[보강] 2019 EULAR/ACR 전신홍반루푸스(SLE) 분류기준에서 HEp-2 세포 기반 ANA ≥1:80은 필수 진입기준이므로, 의심 시 가장 먼저 시행함. 진입기준 충족 후 7개 임상 영역(급성 피부 루푸스 6점 등)과 3개 면역 영역(anti-dsDNA·anti-Sm 6점, 보체 저하 등)의 최고 가중치 합이 10점 이상일 때 분류함. ANA는 민감도가 높으나 특이도가 낮아 단독 확진은 불가하며, 주사·지루피부염·피부근염·약물유발 루푸스와 감별해야 함. 기존 해설은 대체로 타당하나 최신 분류기준의 진입기준·점수체계 설명을 보강해야 함.[1][3][4]\n[참고지침] 2019 EULAR/ACR 전신홍반루푸스 분류기준[1][2]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "얼굴에 나비 모양 발진이 있고, 햇빛을 받으면 악화된다. 진단을 위해 필요한 검사는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:28:52.929Z",
+   "chars": 411
+  }
+ ]
 }

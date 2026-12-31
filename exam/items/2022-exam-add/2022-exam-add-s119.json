@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "심부정맥혈전증은 항응고 치료가 중심이며 LMWH에서 와파린으로 전환 시 bridging을 고려하고, DOAC 단독요법은 bridging이 불필요하다. 항응고 금기 시 IVC filter를 고려한다. 폐색전증 의심 시 조영증강 흉부 CT가 빠르고 정확하며, 골절 후에는 지방색전증을 감별해야 하고 점상출혈 등이 단서가 된다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "심부정맥혈전증은 항응고 치료가 중심이며 LMWH에서 와파린으로 전환 시 bridging을 고려하고, DOAC 단독요법은 bridging이 불필요하다. 항응고 금기 시 IVC filter를 고려한다. 폐색전증 의심 시 조영증강 흉부 CT가 빠르고 정확하며, 골절 후에는 지방색전증을 감별해야 하고 점상출혈 등이 단서가 된다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 기록 없음. 보기가 없어 개념 수준으로 답함. 장시간 비행 후 편측 하지 부종·통증이 있으면 심부정맥혈전증(DVT)이 맞음. 호흡곤란·흉통이 동반되면 폐색전증을 의심함.\n[보강] 장거리 이동(>4시간)은 DVT 위험을 높이며, 위험인자는 최근 수술, VTE 과거력, 산후, 활동성 암, 에스트로겐 사용, 비만, 임신 등임. 기존 해설에서 고칠 점은 두 가지임. 첫째, LMWH에서 와파린으로 전환할 때는 \"bridging 고려\"가 아니라 최소 5일 중복 투여하고 INR ≥2가 24시간 이상 유지될 때까지 LMWH를 유지함. DOAC 단독은 bridging이 불필요하다는 설명은 맞음. 둘째, 진단은 Wells 점수 → D-dimer → 압박 초음파가 기본이고, 조영 CT는 PE 의심 시 쓰는 검사임. 치료는 DOAC 우선, 항응고 금기 시 IVC filter를 고려함. 예방은 위험 없는 여행자에게는 보조 조치를 권하지 않고, 고위험군에게는 압박스타킹이나 예방적 LMWH를 제안함. 아스피린은 둘 다 어려울 때만 고려함.[3][4]\n[참고지침] ASH VTE Prophylaxis Guideline 2018, CDC Yellow Book, ACCP 9th ed. 2012. 치료 부분은 ASH 2020 VTE treatment와 CHEST 2021 지침 기준임.[3][4][5]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-119"
+ "orig_id": "2022-exam-119",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:30:06.484Z",
+   "chars": 677
+  }
+ ]
 }

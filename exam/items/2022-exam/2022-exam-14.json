@@ -5,8 +5,8 @@
  "options": [],
  "answer": "임신유지 & 산전검사",
  "answer_source": "복원",
- "explanation": "임신 초기 풍진은 미열, 홍반구진, 림프절비대를 보일 수 있고 접촉력이 중요하다. 풍진 IgG와 IgM을 확인해 면역 상태와 급성 감염을 평가하며, 1분기 감염은 선천성 풍진 증후군 위험이 높다. 임신 유지 여부와 산전검사는 임상상과 검사 결과를 종합해 상담한다. 선천성 풍진 증후군은 심장기형, 난청, 백내장, 소두증 등을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "임신 초기 풍진은 미열, 홍반구진, 림프절비대를 보일 수 있고 접촉력이 중요하다. 풍진 IgG와 IgM을 확인해 면역 상태와 급성 감염을 평가하며, 1분기 감염은 선천성 풍진 증후군 위험이 높다. 임신 유지 여부와 산전검사는 임상상과 검사 결과를 종합해 상담한다. 선천성 풍진 증후군은 심장기형, 난청, 백내장, 소두증 등을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 \"임신유지 & 산전검사\"는 부정확함. 보기가 없어 개념 수준으로 정리하면 \"급성 감염 확진 시 임신 주수별 위험도 평가와 상담\"이 맞음. 일괄 임신유지는 정답이 아님.\n[보강] 첫 산전검사에서 풍진 IgG·IgM을 확인함. IgM 단독 양성은 지속성 IgM이나 위양성일 수 있어 단정하면 안 됨. 2~3주 후 IgG 4배 상승과 IgG avidity(저avidity면 최근 감염)로 확진함. 태아 감염 위험은 8주까지 약 85%, 12주 약 50%, 13~20주 약 15%, 20주 이후 거의 0%임. 1삼분기 급성 감염이 확진되면 태아 초음파와 양수 PCR을 시행하고, 임신 종결을 포함해 상담함. 생백신이므로 임신 중에는 금기이고, 면역이 없으면 산후에 접종함. 접종 후 28일 이내에는 임신을 피함. CRS 3대 징후는 백내장, 난청, 심기형임.[5][6][7][8][9]\n[참고지침] 질병관리청 선천성 풍진증후군 정보(KDCA), 대한산부인과학회 산전진찰 지침, ACOG 임신 중 감염 권고\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "임신 초기에 풍진에 대해 설명하시오.",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:27:55.822Z",
+   "chars": 518
+  }
+ ]
 }

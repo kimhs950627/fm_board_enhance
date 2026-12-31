@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "[소화기내과]\n자발성 세균 복막염 (Spontaneous bacterial peritonitis, SBP)\n- 간경변 환자에서 발열, 전체 복벽의 통증 -> para 에서 PMN 1200x80 > 250 으로 항생제 적응증 -> cefotaxime",
- "explanation_source": "원문",
+ "explanation": "[소화기내과]\n자발성 세균 복막염 (Spontaneous bacterial peritonitis, SBP)\n- 간경변 환자에서 발열, 전체 복벽의 통증 -> para 에서 PMN 1200x80 > 250 으로 항생제 적응증 -> cefotaxime\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4) cefotaxime**이다.  \n[보강] 간경변증 환자의 복수에서 다형핵 호중구가 250/mm³ 이상이면 배양 결과와 관계없이 자발성 세균성 복막염으로 진단하고 즉시 경험적 정맥 항생제를 시작한다. 이 환자의 300/mm³는 진단 기준을 충족한다. 지역사회획득 감염이고 병원 내 다제내성균 위험이 제시되지 않았으므로 3세대 세팔로스포린인 cefotaxime이 적절하다. 병원획득 감염, 최근 입원, 패혈성 쇼크 또는 다제내성균 위험이 있으면 carbapenem 등 더 넓은 경험적 치료가 필요하다. 고위험군에서는 알부민 병용도 고려한다.[4]  \n[참고지침] American Association for the Study of Liver Diseases 복수·자발성 세균성 복막염 지침, 2021; Asian Pacific Association for the Study of the Liver 간경변 복수 지침, 2024.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "clindamycin"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['ciprofloxacin']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['ciprofloxacin']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:37:21.232Z",
+   "chars": 488
+  }
+ ]
 }

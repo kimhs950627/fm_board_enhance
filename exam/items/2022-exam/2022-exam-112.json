@@ -5,8 +5,8 @@
  "options": [],
  "answer": "증량",
  "answer_source": "원문",
- "explanation": "갑상선호르몬 복용 중 TSH가 높게 유지되면 대치가 부족한 상태로 해석할 수 있다. 먼저 복약 순응도, 공복 복용 여부, 철분·칼슘 등 흡수 방해 약물, 임신 여부를 확인한다. 다른 원인이 없으면 levothyroxine 용량을 조정하고 4~6주 간격으로 TSH를 재평가한다. 심혈관질환이 있으면 소량부터 증량하며 협심증 악화를 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "갑상선호르몬 복용 중 TSH가 높게 유지되면 대치가 부족한 상태로 해석할 수 있다. 먼저 복약 순응도, 공복 복용 여부, 철분·칼슘 등 흡수 방해 약물, 임신 여부를 확인한다. 다른 원인이 없으면 levothyroxine 용량을 조정하고 4~6주 간격으로 TSH를 재평가한다. 심혈관질환이 있으면 소량부터 증량하며 협심증 악화를 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안의 “증량”은 조건부로 맞지만, 자동 증량이 정답은 아니다. 새 정답은 **복약·흡수 방해 요인과 원발성/중추성 갑상선기능저하증 여부를 확인한 뒤, 필요 시 levothyroxine을 조정하고 4~6주 후 TSH를 재평가**하는 것이다.  \n[보강] 복용 순응도, 공복 복용, 철분·칼슘·제산제·양성자펌프억제제, 위장관 흡수장애, 임신을 먼저 확인한다. 고령자에서 TSH 7 mIU/L은 연령 관련 정상 범위일 수 있어 증량이 오히려 심방세동·골절을 유발할 수 있다. 심혈관질환이 있으면 12.5~25 μg씩 서서히 조정한다.[4][8][13]  \n[참고지침] European Thyroid Association levothyroxine guideline, 2025; American Thyroid Association hypothyroidism guideline, 2014; European Society of Endocrinology guideline, 2022.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "갑상선약 먹어도 TSH 7",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['tsh'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['tsh'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:27:58.825Z",
+   "chars": 500
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "포도구균 TSS는 독소성 외단백질로 고열·저혈압·전신발진 및 손발 탈락성 홍반, 다장기손상을 보이며 탐폰 제거·수액·혈압유지와 Vancomycin+Clindamycin이 핵심이다. 혈액배양 음성만으로 배제하지 않는다. 단독은 경계 명확한 홍반·열감·부종·빠른 진행이 단서이고 Penicillin·macrolide·Cefazolin을 고려한다. 장구균 요로감염은 Ampicillin/Imipenem, VRE에서는 Vancomycin을 피한다. 파상풍은 Td 접종력과 상처 오염도에 따라 Td/TIG를 결정하고, 광견병은 면역력 없으면 Vaccine+RIG를 사용한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "포도구균 TSS는 독소성 외단백질로 고열·저혈압·전신발진 및 손발 탈락성 홍반, 다장기손상을 보이며 탐폰 제거·수액·혈압유지와 Vancomycin+Clindamycin이 핵심이다. 혈액배양 음성만으로 배제하지 않는다. 단독은 경계 명확한 홍반·열감·부종·빠른 진행이 단서이고 Penicillin·macrolide·Cefazolin을 고려한다. 장구균 요로감염은 Ampicillin/Imipenem, VRE에서는 Vancomycin을 피한다. 파상풍은 Td 접종력과 상처 오염도에 따라 Td/TIG를 결정하고, 광견병은 면역력 없으면 Vaccine+RIG를 사용한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **명백히 틀렸다**. 새 정답은 **상기도 연쇄상구균 감염 후 1–3주에 발생하는 급성 사슬알균후 사구체신염(PSGN)**이다.  \n[보강] 상기도 감염 약 10일 후 혈뇨, 부종, 고혈압, 소변 단백 및 급성 신기능 저하가 나타나면 PSGN을 우선 고려한다. 검사에는 요검사와 요침사, 혈청 creatinine, C3/C4, ASO 또는 anti-DNase B가 포함된다. C3 감소가 흔하며 대개 수주 내 회복하지만 8–12주 이상 지속되거나 급속히 진행하는 신염, 신증후군, 비전형적 소견이면 신장생검을 고려한다. 치료는 염분·수분 조절, 부종·고혈압 및 신기능에 따른 지지요법이며, 잔존한 연쇄상구균 감염에는 항생제를 사용한다. 기존 해설의 독성쇼크증후군·봉와직염·장구균·파상풍·광견병 내용은 이 문항과 무관하다.[21][55]  \n[참고지침] KDIGO 사구체질환 지침(2021), 아시아소아신장학회 감염관련 사구체신염 지침(2026).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-58"
+ "orig_id": "2022-exam-58",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:30:43.593Z",
+   "chars": 489
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "[내분비내과]\n갑상선기능저하 Hypothyroidism\n- sx. : 피로, 호흡곤란, 변비, non-pitting edema\n- dx. : TFT (선별 검사로는 TSH 좋음) - TRH 자극 검사\n*TRH 자극 검사 : TSH 반응 없음 (뇌하수체 병변), 부분적, 지연 (뇌하수체 결핍 또는 시상하부 병변)\n- tx. : Levothyroxine - 60세 이상 50ug 시작, CVD 없고 60세 미만 1.6ug/kg/day, CVD 예상 환자 25-50ug 시작, 4-6주 증량\ncf. 복용 잊었다면 한꺼번에 먹지 말것! 주의\n- f/u : TSH (기준 아래쪽) - 12.5ug or 25ug 단위로 조절 \n=> 체중 감소, 피로, 무른 변 - hyperthyroidism - TFT",
- "explanation_source": "원문",
+ "explanation": "[내분비내과]\n갑상선기능저하 Hypothyroidism\n- sx. : 피로, 호흡곤란, 변비, non-pitting edema\n- dx. : TFT (선별 검사로는 TSH 좋음) - TRH 자극 검사\n*TRH 자극 검사 : TSH 반응 없음 (뇌하수체 병변), 부분적, 지연 (뇌하수체 결핍 또는 시상하부 병변)\n- tx. : Levothyroxine - 60세 이상 50ug 시작, CVD 없고 60세 미만 1.6ug/kg/day, CVD 예상 환자 25-50ug 시작, 4-6주 증량\ncf. 복용 잊었다면 한꺼번에 먹지 말것! 주의\n- f/u : TSH (기준 아래쪽) - 12.5ug or 25ug 단위로 조절 \n=> 체중 감소, 피로, 무른 변 - hyperthyroidism - TFT\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 2) TSH**이다. 체중감소, 열감, 두근거림, 빈맥, 잦은 무른 변, 월경량 감소는 갑상샘기능항진증을 시사하므로 1차 선별검사는 갑상샘자극호르몬(TSH)이다. 기존 해설의 “갑상선기능저하” 표기는 명백히 틀렸으며, 이 증례는 갑상샘기능항진증 평가에 해당한다.  \n[보강] TSH가 낮으면 유리 티록신(FT4)과 필요 시 유리 또는 총 삼요오드티로닌(T3)을 추가한다. 원인 감별에는 갑상샘수용체항체, 갑상샘 초음파 또는 갑상샘 스캔을 임상 상황에 따라 이용한다. 심전도는 빈맥·부정맥 평가에 보조적으로 유용하지만, 원인질환을 찾는 최초 검사는 아니다. 코르티솔은 쿠싱증후군을 의심할 소견이 없고, HbA1c와 에스트라디올도 우선검사가 아니다.[31][38][44]  \n[참고지침] 대한갑상선학회 갑상선기능항진증 진료 권고안; 미국갑상선학회 갑상선기능항진증 지침, 2016.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "Cortisol",
   "Estradiol"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:32:26.547Z",
+   "chars": 459
+  }
+ ]
 }

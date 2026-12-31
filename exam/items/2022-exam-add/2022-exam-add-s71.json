@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "아편양제 중독은 동공축소, 호흡억제, 의식저하로 나타나며 기도확보와 호흡지원이 우선이다. 원인 미상 중독에서는 저혈당·비타민 결핍·아편양제·벤조디아제핀 등을 감별하고, 유기인산계 중독은 무스카린성과 니코틴성 증상을 구분해 처치한다. 아세트아미노펜 중독에는 N-acetyl cysteine, 항콜린제 중독에는 physostigmine을 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "아편양제 중독은 동공축소, 호흡억제, 의식저하로 나타나며 기도확보와 호흡지원이 우선이다. 원인 미상 중독에서는 저혈당·비타민 결핍·아편양제·벤조디아제핀 등을 감별하고, 유기인산계 중독은 무스카린성과 니코틴성 증상을 구분해 처치한다. 아세트아미노펜 중독에는 N-acetyl cysteine, 항콜린제 중독에는 physostigmine을 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 기록 없음. 모르핀 등 아편양제 중독의 해독제는 **naloxone**이 맞음. 보기가 없어 개념 수준으로 판단함.\n[보강] 기존 해설에서 아편양제 중독이 동공축소, 호흡억제, 의식저하로 나타난다는 설명은 맞음. 다만 NAC(아세트아미노펜)과 physostigmine(항콜린제)은 다른 독물의 해독제이므로 이 문항에서는 오답 감별용임. naloxone은 mu 수용체 길항제임. 투여 목표는 완전한 의식 회복이 아니라 호흡억제 교정(호흡수 10회/분 초과, SpO2 92% 초과)과 기도반사 유지임. 급성 금단을 피하려고 IV 100–200 μg씩 60초 간격으로 적정함. naloxone은 작용시간이 짧아 재진정 위험이 있으므로 마지막 투여 후 최소 4시간 관찰함. 아편양제 호흡억제에는 naloxone이 표준 해독제임. 신기능 저하 시 morphine 독성 위험이 커짐.[3][4][5][6]\n[참고지침] RCEM/NPIS Acute Opioid Toxicity Guideline 2024, NHS GGC/Cornwall naloxone guideline. 한국 지침은 확인하지 못함.[3][4][6]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-71"
+ "orig_id": "2022-exam-71",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:31:01.359Z",
+   "chars": 577
+  }
+ ]
 }

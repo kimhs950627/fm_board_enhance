@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[신경과]\n★ 두통 감별진단 : 원발성 (편두통, 긴장성 두통, 삼차 신경통, 군발두통), 이차성 (SAH, 뇌내출혈 / 뇌수막염 / 뇌종양)\n=> 두통 + 발열 -> r/o meningitis 이나, IICP 확인해야 하므로 바로 puncture 는 안됨, 일단 BCx.",
- "explanation_source": "원문",
+ "explanation": "[신경과]\n★ 두통 감별진단 : 원발성 (편두통, 긴장성 두통, 삼차 신경통, 군발두통), 이차성 (SAH, 뇌내출혈 / 뇌수막염 / 뇌종양)\n=> 두통 + 발열 -> r/o meningitis 이나, IICP 확인해야 하므로 바로 puncture 는 안됨, 일단 BCx.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안(5번)은 맞음. 새 정답도 5) 혈액 배양검사임.\n[보강] 급성 두통, 발열, 경부 경직이 있어 세균성 수막염을 의심해야 함. 의식이 명료하고 국소 신경학적 결손이 없어도 지연은 위험함. 기존 해설의 \"IICP 확인 때문에 바로 천자 불가\"는 부분적으로만 맞음. 천자 전 CT가 필요한 경우(면역저하, 중추신경계 질환, 유두부종, 의식저하, 국소 결손, 경련)가 아니면 CT 없이 천자할 수 있음. 선택지 중에는 혈액 배양이 가장 안전한 첫 조치이며, 배양 후 경험적 항생제(+덱사메타손)를 지체 없이 시작함. 요추 천자(3번)는 금기가 없으면 시행하되 항생제를 늦추면 안 됨. 갑작스러운 심한 두통이므로 SAH 감별도 필요함.\n[참고지침] IDSA 세균성 수막염 진료지침 2004, ESCMID 급성 세균성 수막염 지침 2016.\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "두부 단순촬영",
   "혈액 배양검사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:32:50.170Z",
+   "chars": 423
+  }
+ ]
 }

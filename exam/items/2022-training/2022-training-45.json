@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "원문",
- "explanation": "파킨슨증후군 (Parkinsonism) : 운동 완만, 근경직, 안정 떨림 (resting tremor) - 파킨슨병, 정상압수두증 (NPH)\n파킨슨병 (Parkinson's disease) : Resting tremor, rigidity, bradykinesia, postural instability - 치료 Levodopa\ncf. 본태성 떨림 : 치료 beta-blocker (propranolol)\n정상압수두증 (NPH) : 보행장애, 요실금, 기억력 장애 - 뇌실-복강간 단갈술\n이차성 파킨슨증 : 약물 유도성 - 도파민 수용체를 고갈 시키는 약물 - 항정신병약, Levosulpiride",
- "explanation_source": "신경과",
+ "explanation": "파킨슨증후군 (Parkinsonism) : 운동 완만, 근경직, 안정 떨림 (resting tremor) - 파킨슨병, 정상압수두증 (NPH)\n파킨슨병 (Parkinson's disease) : Resting tremor, rigidity, bradykinesia, postural instability - 치료 Levodopa\ncf. 본태성 떨림 : 치료 beta-blocker (propranolol)\n정상압수두증 (NPH) : 보행장애, 요실금, 기억력 장애 - 뇌실-복강간 단갈술\n이차성 파킨슨증 : 약물 유도성 - 도파민 수용체를 고갈 시키는 약물 - 항정신병약, Levosulpiride\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 1) levodopa**이다. 안정 시 떨림은 파킨슨병을 시사하지만, 문제에 운동완만이나 경직이 명시되지 않아 임상적으로는 진단이 완결되지 않았다. 다만 제시된 보기 중 65세 환자의 파킨슨증 운동 증상에 가장 적절한 치료는 levodopa이다.  \n[보강] 파킨슨병의 핵심 진단은 운동완만에 안정 시 떨림 또는 경직이 동반되는 것이다. 반복 낙상과 초기 자세불안정이 두드러지면 진행성 핵상마비, 다계통위축증, 혈관성 파킨슨증, 정상압수두증 등을 감별해야 한다. 정상압수두증은 보행장애·인지저하·요실금이 중심이며 안정 시 떨림은 전형적이지 않다. 65세 이상에서는 levodopa가 우선 고려된다.[14][32]  \n[참고지침] Emirates Neurology Society Parkinson병 합의지침, 2026; Trevisan et al, Parkinson병 진료 고찰, 2024.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "신경과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "clonazepam",
   "methimazole"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:37:21.199Z",
+   "chars": 468
+  }
+ ]
 }

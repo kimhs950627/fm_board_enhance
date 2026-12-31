@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "공황장애에서는 두근거림과 죽을 것 같다는 느낌이 나타나며 급성 발작과 예기불안을 보입니다. 급성 발작과 예기불안에는 벤조디아제핀이 단기간 사용되고, 예방치료에는 SSRI가 사용됩니다. 광장공포증은 빠져나가기 어렵거나 도움받기 어려운 장소를 두려워하는 점에서 구분합니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "공황장애에서는 두근거림과 죽을 것 같다는 느낌이 나타나며 급성 발작과 예기불안을 보입니다. 급성 발작과 예기불안에는 벤조디아제핀이 단기간 사용되고, 예방치료에는 SSRI가 사용됩니다. 광장공포증은 빠져나가기 어렵거나 도움받기 어려운 장소를 두려워하는 점에서 구분합니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 기록 없으나 복원 답안인 '공황장애'가 정답임. 예측 불가능한 급성 호흡곤란·질식감·죽을 것 같은 공포 등 반복적 공황발작과 예기불안이 핵심 특징임.[14]\n[보강] 기존 해설의 SSRI·단기 벤조디아제핀 및 광장공포증 감별 내용은 대체로 맞으나 인지행동치료(CBT)가 누락됨. 한국형 공황장애 치료지침서(2018)는 초기 치료로 항우울제(SSRI 최우선: escitalopram·paroxetine·sertraline 등, 또는 SNRI venlafaxine)+벤조디아제핀+CBT 병용을, 유지치료로 항우울제+CBT(최소 1년 이상 유지)를 최우선 권고함. 급성 호흡곤란 호소 시 심근경색·폐색전증·천식 등 기질적 질환 감별이 선행돼야 함.[14][15][16]\n[참고지침] 대한불안의학회 한국형 공황장애 치료지침서 개정판(2018).[14][15]\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-17"
+ "orig_id": "2022-exam-17",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:31:00.254Z",
+   "chars": 434
+  }
+ ]
 }

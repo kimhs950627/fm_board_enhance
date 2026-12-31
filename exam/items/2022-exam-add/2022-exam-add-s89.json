@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "바이러스성 수막염은 CSF에서 림프구 우세, 포도당 정상~경미 감소, 단백 정상~경미 상승을 보이고, 세균성은 중성구 우세와 포도당 감소가 특징이다. 세균성 수막염이 의심되면 금기상황을 배제하고 혈액배양 후 CSF 검사를 시행하며 연령별 경험적 항생제를 즉시 시작한다. 신생아는 Ampicillin+Gentamicin, 3개월~50세 미만은 Ceftriaxone+Vancomycin, 50세 이상은 Ampicillin을 추가하는 식으로 Listeria와 Pneumococcus, Meningococcus를 고려한다. 헤르페스 뇌염은 측두엽·전두엽 하부 침범과 발열·두통·발작·인지이상을 보이며 acyclovir IV 치료를 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "바이러스성 수막염은 CSF에서 림프구 우세, 포도당 정상~경미 감소, 단백 정상~경미 상승을 보이고, 세균성은 중성구 우세와 포도당 감소가 특징이다. 세균성 수막염이 의심되면 금기상황을 배제하고 혈액배양 후 CSF 검사를 시행하며 연령별 경험적 항생제를 즉시 시작한다. 신생아는 Ampicillin+Gentamicin, 3개월~50세 미만은 Ceftriaxone+Vancomycin, 50세 이상은 Ampicillin을 추가하는 식으로 Listeria와 Pneumococcus, Meningococcus를 고려한다. 헤르페스 뇌염은 측두엽·전두엽 하부 침범과 발열·두통·발작·인지이상을 보이며 acyclovir IV 치료를 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 문제의 임상 소견과 뇌척수액 결과가 복원되지 않아 확정할 수 없다. 새 정답은 **림프구 우세, 정상 포도당, 경도 단백 상승을 보이며 세균성·결핵성·진균성 수막염이 배제된 경우 바이러스성 수막염**이다.\n\n[보강] 기존 해설의 뇌척수액 설명은 대체로 맞지만, 연령별 경험적 항생제 용량과 대상이 제시되지 않은 상태에서 단정한 것은 부적절하다. 수막염이 의심되면 혈액배양과 요추천자를 준비하되, 의식저하·국소신경징후·유두부종·경련이 있으면 뇌영상 후 시행한다. 세균성 수막염을 배제할 때까지 경험적 항생제를 지연하지 않으며, 헤르페스 뇌염처럼 의식·행동변화, 국소발작 또는 측두엽 소견이 있으면 정맥 아시클로버를 병행한다.[11]\n\n[참고지침] 2018 IDSA 중추신경계 감염 지침; 2018 ASCO 신경계 면역관련 이상반응 지침의 뇌척수액 평가 원칙.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-89"
+ "orig_id": "2022-exam-89",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:31:08.433Z",
+   "chars": 440
+  }
+ ]
 }

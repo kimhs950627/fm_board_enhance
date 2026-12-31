@@ -5,8 +5,8 @@
  "options": [],
  "answer": "항생제 점안",
  "answer_source": "원문",
- "explanation": "콘택트렌즈 착용 중 수면 후 농성 분비물과 통증, 충혈이 있으면 세균성 각막염을 의심해야 한다. 특히 렌즈 착용은 Pseudomonas 등 각막 감염 위험을 높이므로 즉시 렌즈를 제거하고 안과적 평가가 필요하다. 치료 원칙은 원인균을 고려한 항생제 점안이며 심한 경우 입원 치료를 고려한다. 각막궤양 여부를 확인하고 스테로이드 점안은 임의로 사용하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "콘택트렌즈 착용 중 수면 후 농성 분비물과 통증, 충혈이 있으면 세균성 각막염을 의심해야 한다. 특히 렌즈 착용은 Pseudomonas 등 각막 감염 위험을 높이므로 즉시 렌즈를 제거하고 안과적 평가가 필요하다. 치료 원칙은 원인균을 고려한 항생제 점안이며 심한 경우 입원 치료를 고려한다. 각막궤양 여부를 확인하고 스테로이드 점안은 임의로 사용하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안은 세균성 각막염을 묻는 취지라면 맞음. 정답은 녹농균을 포함해 치료 범위를 잡은 경험적 항생제 점안임. 다만 복원된 문구의 농성 분비물만으로 각막염과 결막염을 구분할 수는 없음.[3][4]\n\n[보강] 렌즈를 즉시 제거하고, 통증·눈부심·시력저하가 있거나 각막 침윤이 의심되면 당일 안과에서 세극등 및 형광염색으로 각막을 평가함. 작고 주변부에 위치한 궤양은 경험적 점안으로 치료할 수 있으나, 중심부 또는 큰 궤양은 각막 검체의 도말·배양을 고려함. 스테로이드 점안은 초기 경험적 치료로 사용하지 않음.[3][4]\n\n[참고지침] 미국안과학회(AAO) 세균성 각막염 Preferred Practice Pattern(2024).[5]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "콘택트렌즈를 착용한 채로 잠든 후 농성 분비물이 발생하였다.",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:28:56.179Z",
+   "chars": 368
+  }
+ ]
 }

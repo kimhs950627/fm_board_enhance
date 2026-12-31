@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안이 없고 문제와 보기도 복원되지 않음(\"보고 진단명?\"만 남음). 주제를 특정할 수 없어 정답을 확정할 수 없음.\n[보강] 기존 해설도 주제를 특정하지 못한 상태임. 인접 문항(문항 1·4)이 혈뇨와 C3 정상을 다루므로 같은 사구체 질환 세트일 가능성은 있음. 이는 추측일 뿐 근거로 쓸 수 없음. 원문 영상이나 검사 소견, 보기가 확보되면 다시 판정해야 함.\n[참고지침] 해당 없음. 원문 복원 후 재검토 필요함.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -22,5 +22,14 @@
  "options_clean": [],
  "rewrite": "raw",
  "orig_id": "2022-exam-hc3b3f3f4",
- "images": []
+ "images": [],
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:29:35.832Z",
+   "chars": 248
+  }
+ ]
 }

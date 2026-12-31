@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[순환기내과]\n고혈압\n- 가정 135/85, 24시간 주간 135/85, 야간 120/70, 24시간 평균 130/80\n- 2회 측정했을 때 둘다 나와야\ncf. 일차성 알도스테론증 : 저K, 고혈압 - aldosterone renin ratio -> 확진 iv saline loading test\ncf. 갈색세포종 : 두통, 고혈압 - urine metanephrine test\n백의고혈압 whitecoat HTN\n- 고혈압 기준 안되는데 진료실에서만 높음\n- dx. : 24hr BP monitoring 해볼 수 있음\n- tx. : 추적관찰\ncf. 가면고혈압 : 진료실 정상, 집 높음 - 남자, 음주흡연, oral pill (피임약)",
- "explanation_source": "순환기내과",
+ "explanation": "[순환기내과]\n고혈압\n- 가정 135/85, 24시간 주간 135/85, 야간 120/70, 24시간 평균 130/80\n- 2회 측정했을 때 둘다 나와야\ncf. 일차성 알도스테론증 : 저K, 고혈압 - aldosterone renin ratio -> 확진 iv saline loading test\ncf. 갈색세포종 : 두통, 고혈압 - urine metanephrine test\n백의고혈압 whitecoat HTN\n- 고혈압 기준 안되는데 진료실에서만 높음\n- dx. : 24hr BP monitoring 해볼 수 있음\n- tx. : 추적관찰\ncf. 가면고혈압 : 진료실 정상, 집 높음 - 남자, 음주흡연, oral pill (피임약)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 1) 가면 고혈압**이다. 진료실 혈압은 정상에 가깝지만 24시간 활동혈압의 주간 평균이 148/92 mmHg로 높아, 진료실 밖에서만 고혈압이 확인되는 가면 고혈압에 해당한다. 백의고혈압은 진료실에서 높고 가정·활동혈압이 정상인 경우이다.\n\n[보강] 주간 활동혈압 기준은 대체로 135/85 mmHg 이상이므로 이 환자의 148/92 mmHg는 명확히 비정상이다. 가면 고혈압은 지속성 고혈압과 유사한 심혈관 위험을 보일 수 있어 단순히 정상으로 보아서는 안 된다. 가정혈압 측정법과 기기 정확도를 확인하고, 심혈관 위험도·표적장기 손상을 평가한 뒤 생활습관 교정 및 약물치료 필요성을 판단한다. [7][20]\n\n[참고지침] 2020 International Society of Hypertension Global Hypertension Practice Guidelines; 2025 AHA/ACC 고혈압 가이드라인.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "순환기내과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "이차성 고혈압",
   "수축기 단독 고혈압"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:38:00.337Z",
+   "chars": 485
+  }
+ ]
 }

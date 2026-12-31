@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "비장 절제 후에는 비장의 여과 기능과 피막형 세균에 대한 방어가 떨어져 폐렴구균, 수막알균, Hib 등에 의한 중증 감염 위험이 커진다. 따라서 수술 전후로 예방접종력을 확인하고 필요한 접종을 완료하며, 접종 시기와 추가 접종은 국가 지침과 개별 백신 일정을 따른다. 발열이나 감염 증상 발생 시 신속한 평가가 필요하고, 환자 교육도 함께 시행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "비장 절제 후에는 비장의 여과 기능과 피막형 세균에 대한 방어가 떨어져 폐렴구균, 수막알균, Hib 등에 의한 중증 감염 위험이 커진다. 따라서 수술 전후로 예방접종력을 확인하고 필요한 접종을 완료하며, 접종 시기와 추가 접종은 국가 지침과 개별 백신 일정을 따른다. 발열이나 감염 증상 발생 시 신속한 평가가 필요하고, 환자 교육도 함께 시행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 비교할 수 없다. 보기가 없더라도 정답 개념은 **폐렴구균, 수막알균, b형 헤모필루스 인플루엔자(Hib) 백신**이다. 이는 전통적인 비장절제 후 ‘3대 예방접종’에 해당한다. 인플루엔자 백신도 매년 권장되지만, “3개”를 고르는 문항이라면 위 세 가지가 정답이다.[3][6]  \n[보강] 계획된 비장절제라면 가능하면 수술 2주 전 접종하고, 응급수술이면 회복 후 약 2주 뒤 접종한다. 현재 성인 폐렴구균 일정은 백신력에 따라 PCV20 단독 또는 PCV15 후 PPSV23이며, 수막알균은 MenACWY와 MenB를 고려한다. Hib는 국내 시험의 전통적 정답이지만, 일부 최신 영국 지침은 소아기 접종이 완료된 성인에서 추가 Hib를 생략한다.[4][5][9]  \n[참고지침] 2024 British Society for Haematology asplenia guideline; 2023 ACIP pneumococcal vaccine recommendations; 2020 ACIP meningococcal vaccination recommendations.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete",
@@ -20,5 +20,14 @@
  "stem_clean": "비장 절제수술 받은후 받아야 하는 예방접종 (보기는 기억 안나네요. 3개 그르기)",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['3'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['3'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:29:04.796Z",
+   "chars": 564
+  }
+ ]
 }

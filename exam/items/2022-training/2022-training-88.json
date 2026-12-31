@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "정답",
- "explanation": "[류마티스내과]\n류마티스 관절염 RA\n- sx. : 1시간 이상 지속 조조강직\n- dx. : 관절 (5점), RF, anti-CCP (3점), CRP, ESR (1점), 기간 6주 (1점) - 6점 넘으면 RA\ncf. RF : 정상인에서도 5%는 양성\ncf. 점수 낮으면 경과관절\n- tx. : Methotrexate (MTX), 통증 조절 steroid 병합하기도; hydroxychloroquine\ns/e - 시력저하, 심장 문제\n- Methotrexate 치료 중 빈혈: folate def.\n- 치료 효과 판정: ESR, CRP\n답. 4) methotrexate",
- "explanation_source": "류마티스내과",
+ "explanation": "[류마티스내과]\n류마티스 관절염 RA\n- sx. : 1시간 이상 지속 조조강직\n- dx. : 관절 (5점), RF, anti-CCP (3점), CRP, ESR (1점), 기간 6주 (1점) - 6점 넘으면 RA\ncf. RF : 정상인에서도 5%는 양성\ncf. 점수 낮으면 경과관절\n- tx. : Methotrexate (MTX), 통증 조절 steroid 병합하기도; hydroxychloroquine\ns/e - 시력저하, 심장 문제\n- Methotrexate 치료 중 빈혈: folate def.\n- 치료 효과 판정: ESR, CRP\n답. 4) methotrexate\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 4는 부적절하다. 새 정답은 **1) rituximab**이다. HBsAg 양성 환자에서 methotrexate와 leflunomide는 간독성 및 B형간염 재활성화 위험 때문에 우선 선택으로 보기 어렵고, hydroxychloroquine은 미란성 고활성 류마티스관절염의 치료 강도가 부족하다.  \n[보강] Rituximab 역시 안전한 약은 아니며, 시작 전 HBV DNA·HBeAg·간기능 평가와 간 전문의 협진, 항바이러스 예방요법이 전제되어야 한다. ACR은 HBsAg 양성 환자가 생물학적 또는 표적합성 DMARD를 시작할 때 예방적 항바이러스 치료를 강하게 권고한다. 혈소판 감소와 빈혈도 평가해야 하므로 단순히 rituximab만 투여하는 해설은 불충분하다.[7]  \n[참고지침] 2021 ACR 류마티스관절염 치료지침; AASLD 만성 B형간염 지침 2018 및 2023 업데이트.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "류마티스내과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -32,5 +32,14 @@
   "hydroxychloroquine"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['1.2', '10.3', '12.9', '125000', '15'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['1.2', '10.3', '12.9', '125000', '15'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:38:25.952Z",
+   "chars": 460
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "답",
- "explanation": "[피부과]\n유사건선\n- 원인 불명의 만성적이고 수년~수십년 지속, 치료 반응x\n- Auspitz 징후(-), 운모상 비늘, nail pits, 두피, 팔꿈치, 무릎\n- 소판모양유사건선 (구진, 결절x), 대판모양유사건선, 태선모양잔비늘증 (얕은 구진)\n- tx. : 경과관찰 [2022 인트] - 5cm 이하 크기, 반점이므로 경과 관찰\ncf. 소판상유건선(SPP, <5cm)으로 적극적인 치료가 필요하지는 않고 초기 3~6개월마다 나중에는 1년마다 경과관찰 필요. 반면 대판상유건선(LPP, >=5cm)은 적극적인 치료(고역가 국소 스테로이드 등)를 포함하여 초기 3개월마다 나중에는 6개월에서 1년마다 정기적 경과관찰 필요하며 반복적 조직검사도 필요함.\n=> Auspits(-), 조갑함몰(-) - 유사건선 - 5cm 이하이므로 경과관찰",
- "explanation_source": "피부과",
+ "explanation": "[피부과]\n유사건선\n- 원인 불명의 만성적이고 수년~수십년 지속, 치료 반응x\n- Auspitz 징후(-), 운모상 비늘, nail pits, 두피, 팔꿈치, 무릎\n- 소판모양유사건선 (구진, 결절x), 대판모양유사건선, 태선모양잔비늘증 (얕은 구진)\n- tx. : 경과관찰 [2022 인트] - 5cm 이하 크기, 반점이므로 경과 관찰\ncf. 소판상유건선(SPP, <5cm)으로 적극적인 치료가 필요하지는 않고 초기 3~6개월마다 나중에는 1년마다 경과관찰 필요. 반면 대판상유건선(LPP, >=5cm)은 적극적인 치료(고역가 국소 스테로이드 등)를 포함하여 초기 3개월마다 나중에는 6개월에서 1년마다 정기적 경과관찰 필요하며 반복적 조직검사도 필요함.\n=> Auspits(-), 조갑함몰(-) - 유사건선 - 5cm 이하이므로 경과관찰\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 1) 경과관찰이 맞음.\n[보강] 4cm 이하, 가려움 없음, 수년간 황갈색 반점 → 소판상 유사건선(small plaque parapsoriasis, 지날 모양 피부증 포함)에 해당함. 양성 경과이고 치료 반응이 불량하므로 적극 치료는 불필요함. 기존 해설의 \"Auspitz 징후, nail pit, 두피·팔꿈치·무릎\"은 건선(psoriasis)의 특징이라 유사건선 설명에 섞여 있어 정리가 필요함. 5cm 이상 대판상형은 균상식육종(MF)으로 진행할 위험이 있어 조직검사와 정기 추적이 필요함. 이 문항은 5cm 미만이므로 1년 단위 관찰이면 충분함. 4) 주기적 조직검사와 3) 면역조절제는 과함. 2) 항진균제는 어루러기·백선 감별 시에만 KOH로 확인 후 고려함.\n[참고지침] 대한피부과학회 교과서 및 일반 피부과 교과서의 유사건선 항목, 국제 피부 림프종 가이드라인(EORTC/ISCL 분류). 문항에 대한 직접 근거는 교과서 수준이며 지침 연도는 특정하지 못함.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "피부과+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "국소 레티노이드 도포"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['auspits'] extra=['auspitz']"
+ "rewrite_reject": "token_mismatch missing=['auspits'] extra=['auspitz']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:32:13.891Z",
+   "chars": 504
+  }
+ ]
 }

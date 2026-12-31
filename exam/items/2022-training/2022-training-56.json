@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "유전성 난소암\n- Site specihc ovarian cancer syndrome & breast ovarian cancer syndrome - 유방암 있는 사람은 난소암의 고위험군\n- Lynch II syndrome (=HNPCC, Hereditary nonpolyposis colorectal cancer syndrome)\n: 적어도 2세대 이상, 3명 이상이 colon cancer 또는 endometrial cancer 로 진단되고 그 중 적어도 한 사람은 50세 이전에 진단 *동반되는 암 CEBO : Colon, Endometrial, Breast, Ovary cancer\n- BRCA 1 & 2 gene mutation : AD 로 유전, ovary, breast cancer\nRecommended management for women at High risk ovarian cancer\n(1) 자식을 원하지 않는 경우 - Prophylactic bilateral salpingo-oophorectomy (BSO)\n(2) 자식을 원하는 경우 : Screning by TV-USG every 6 months\n(3) 자식을 원하지만 아직 자녀 계획이 없는 경우 : Oral contraceptives\n유전성 난소암 고위험군의 예방 및 진료지침\n1. 유전자 검사를 포함한 유전상담을 받아야 한다.\n2. 예방적 수술을 하지 않은 경우는 6개월 마다 질초음파검사를 시행한다.\n3. 임신이 필요한 경우 아니면 경구피임약 복용을 권장한다.\n4. 임신을 원하지 않거나 출산을 마친 경우 35~40세에 예방적 난관난소절제술이 권장된다.\n5. 30세부터 매년 유방검사(mammography, 초음파검사, MRI 등)를 시행한다.\n6. HNPCC가 확인된 경우는 추가로 정기적 대장내시경검사, 자궁내막검사를 시행, 출산을 마친 경우 예방적 자궁절제술도 고려한다.",
- "explanation_source": "KMC",
+ "explanation": "유전성 난소암\n- Site specihc ovarian cancer syndrome & breast ovarian cancer syndrome - 유방암 있는 사람은 난소암의 고위험군\n- Lynch II syndrome (=HNPCC, Hereditary nonpolyposis colorectal cancer syndrome)\n: 적어도 2세대 이상, 3명 이상이 colon cancer 또는 endometrial cancer 로 진단되고 그 중 적어도 한 사람은 50세 이전에 진단 *동반되는 암 CEBO : Colon, Endometrial, Breast, Ovary cancer\n- BRCA 1 & 2 gene mutation : AD 로 유전, ovary, breast cancer\nRecommended management for women at High risk ovarian cancer\n(1) 자식을 원하지 않는 경우 - Prophylactic bilateral salpingo-oophorectomy (BSO)\n(2) 자식을 원하는 경우 : Screning by TV-USG every 6 months\n(3) 자식을 원하지만 아직 자녀 계획이 없는 경우 : Oral contraceptives\n유전성 난소암 고위험군의 예방 및 진료지침\n1. 유전자 검사를 포함한 유전상담을 받아야 한다.\n2. 예방적 수술을 하지 않은 경우는 6개월 마다 질초음파검사를 시행한다.\n3. 임신이 필요한 경우 아니면 경구피임약 복용을 권장한다.\n4. 임신을 원하지 않거나 출산을 마친 경우 35~40세에 예방적 난관난소절제술이 권장된다.\n5. 30세부터 매년 유방검사(mammography, 초음파검사, MRI 등)를 시행한다.\n6. HNPCC가 확인된 경우는 추가로 정기적 대장내시경검사, 자궁내막검사를 시행, 출산을 마친 경우 예방적 자궁절제술도 고려한다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 1) 즉시 예방적 난소난관 절제술**이다. BRCA1 병원성 변이가 확인되고 출산을 완료한 39세 여성에서는 위험감소 양측 난관난소절제술을 시행할 시기이다.  \n[보강] BRCA1 보인자는 일반적으로 35~40세, 늦어도 출산 완료 후 위험감소 양측 난관난소절제술을 권고받는다. 정상 초음파와 CA-125는 난소암을 배제하지 못하며, 매년 질식초음파·CA-125는 예방적 수술의 대안이 아니다. 자궁적출술은 모든 BRCA1 보인자에게 일률적으로 추가하지 않으며, 자궁질환, tamoxifen 사용, 향후 에스트로겐 단독 호르몬치료 필요성 등을 고려해 개별 결정한다. 기존 해설의 Lynch 증후군 설명은 이 문항의 핵심인 BRCA1 관리와 직접 관련이 없다.[41]  \n[참고지침] NCCN 유전성 유방·난소암 지침 2025; ACOG 유전성 유방암·난소암 위험감소 권고; ESMO 유전성 유방암 지침 2023.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "즉시 자궁적출술 및 난소난관 절제술",
   "매년 질식초음파 및 CA-125 검사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:37:39.434Z",
+   "chars": 479
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "COPD는 만성 기침, 가래, 호흡곤란을 보이는 질환으로 가장 중요한 원인은 흡연이다. 치료의 기본은 금연과 기관지 확장제이며, 자연경과를 변화시킬 수 있는 치료로 금연, 산소요법, 폐용적 감소술이 제시된다. 급성악화 위험도와 증상에 따라 약물 및 비약물 치료를 함께 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "COPD는 만성 기침, 가래, 호흡곤란을 보이는 질환으로 가장 중요한 원인은 흡연이다. 치료의 기본은 금연과 기관지 확장제이며, 자연경과를 변화시킬 수 있는 치료로 금연, 산소요법, 폐용적 감소술이 제시된다. 급성악화 위험도와 증상에 따라 약물 및 비약물 치료를 함께 고려한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 기록 없으나 복원 답안인 '금연'이 정답임. 흡연하는 모든 COPD 환자에서 폐기능(FEV1) 저하 속도와 질환 진행을 늦추는 가장 효과적이고 근본적인 중재임.[1][2]\n[보강] 기존 해설의 자연경과 개선 치료(금연, 장기 산소요법, 폐용적감소술) 개념은 타당함. 대한결핵및호흡기학회 2024 및 GOLD 2026 지침에서는 금연을 핵심 질환조절 전략으로 강조하며, 상담과 니코틴대체요법·약물치료 병행을 권고하고 전자담배는 금연 보조수단으로 권고하지 않음. 예방접종(인플루엔자·폐렴구균·COVID-19·RSV)과 호흡재활도 필수임.[1][2][3][4]\n[참고지침] 대한결핵및호흡기학회 COPD 진료지침(2024), GOLD Report(2026).[3][5]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-140"
+ "orig_id": "2022-exam-140",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:31:00.228Z",
+   "chars": 386
+  }
+ ]
 }

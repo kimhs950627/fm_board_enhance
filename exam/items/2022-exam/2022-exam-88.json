@@ -5,8 +5,8 @@
  "options": [],
  "answer": "심초음파(감염심 내막염)",
  "answer_source": "원문",
- "explanation": "인공판막 수술 후 발열은 감염 심내막염을 먼저 의심하고 Duke criteria에 따라 혈액배양과 심초음파를 시행한다. TTE는 애매할 때, TEE는 확실한 경우나 인공판막 평가에 활용한다. 인공판막 감염은 CoNS가 흔하고 S.aureus도 고려하며 혈액배양 기반 IV 항생제를 4~6주 투여한다. 심부전 진행, 항생제 불응, 큰 vegetation, 반복 색전, 인공판막 감염은 수술 적응증이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "인공판막 수술 후 발열은 감염 심내막염을 먼저 의심하고 Duke criteria에 따라 혈액배양과 심초음파를 시행한다. TTE는 애매할 때, TEE는 확실한 경우나 인공판막 평가에 활용한다. 인공판막 감염은 CoNS가 흔하고 S.aureus도 고려하며 혈액배양 기반 IV 항생제를 4~6주 투여한다. 심부전 진행, 항생제 불응, 큰 vegetation, 반복 색전, 인공판막 감염은 수술 적응증이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 판막 수술 후 원인 불명 발열로 감염성 심내막염이 의심되면 심초음파를 시행함. 인공판막 환자라면 경식도 심초음파(TEE)가 핵심 검사임.[1][2]\n\n[보강] 기존 해설과 달리 경흉부 심초음파(TTE)는 애매할 때 하는 검사가 아니라 일차 영상검사임. 인공판막 감염이 의심되면 TTE 결과와 관계없이 조기에 TEE를 시행하고, 항생제 투여 전 혈액배양 3세트를 채취함. 초기 영상이 음성 또는 불확실해도 의심이 높으면 5–7일 내 반복함. 인공판막 심내막염의 항생제 치료 기간은 기존 해설의 ‘4–6주’가 아니라 원칙적으로 6주 이상임.[1][2]\n\n[참고지침] 유럽심장학회(ESC) 감염성 심내막염 진료지침(2023).[1]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "심장 판막 수술 이후 발열 시 시행하는 검사는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:28:56.167Z",
+   "chars": 370
+  }
+ ]
 }

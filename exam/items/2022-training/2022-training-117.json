@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[내분비내과]\n부신 우연종 Adrenal incidentaloma\n- 복부 영상검사 상 우연히 발견된 부신 종괴, 대부분 비기능성, 양성\n- dx. : 호르몬 과다 선별검사\n**호르몬 검사 음성이면 - 경과 관찰 [2022 인트]\n=> 4cm 이하 크기, 호르몬 검사 모두 음성이므로 경과 관찰",
- "explanation_source": "원문",
+ "explanation": "[내분비내과]\n부신 우연종 Adrenal incidentaloma\n- 복부 영상검사 상 우연히 발견된 부신 종괴, 대부분 비기능성, 양성\n- dx. : 호르몬 과다 선별검사\n**호르몬 검사 음성이면 - 경과 관찰 [2022 인트]\n=> 4cm 이하 크기, 호르몬 검사 모두 음성이므로 경과 관찰\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답: 1) 경과관찰.\n[보강] 최신 ESE/ENSAT 2023 지침은 비조영 CT에서 균일한 저음영(≤10 HU)을 보이는 명확한 양성·비기능성 부신 우연종은 크기와 무관하게 추가 영상이나 호르몬 추적검사 없이 경과관찰(신규 증상 발생 시에만 재평가)을 권고함. 과거 대한내분비학회 2017 지침은 3~6개월 뒤 영상 추적 및 4~5년간 매년 호르몬 검사를 권고했으나, 최신 근거에서는 불필요한 추적검사를 배제함. 기존 해설은 4 cm 기준만 언급해 지침 변화와 무증상 고코르티솔혈증 배제 표준인 1 mg 야간 덱사메타손 억제검사 누락을 보완하지 못함.[4][5][6][7][8]\n[참고지침] ESE/ENSAT Clinical Practice Guidelines on the Management of Adrenal Incidentalomas (2023), 대한내분비학회 부신우연종의 진료지침 (2017).\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "오른쪽 부신절제"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.9', '100', '1250', '140', '15.5'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.9', '100', '1250', '140', '15.5'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:32:51.661Z",
+   "chars": 471
+  }
+ ]
 }

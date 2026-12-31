@@ -5,8 +5,8 @@
  "options": [],
  "answer": "금연",
  "answer_source": "원문",
- "explanation": "COPD는 만성 기침·가래·호흡곤란을 보이는 질환으로 가장 중요한 위험인자는 흡연이다. 진단은 폐기능검사에서 FEV1/FVC < 70%를 확인한다. 치료의 기본은 금연과 기관지확장제(LAMA/LABA)이며, 기관지확장제는 증상과 급성 악화를 관리한다. 자연경과를 바꾸는 치료는 금연, 산소요법, 폐용적 감소술이므로 금연이 진행 속도를 늦추는 핵심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "COPD는 만성 기침·가래·호흡곤란을 보이는 질환으로 가장 중요한 위험인자는 흡연이다. 진단은 폐기능검사에서 FEV1/FVC < 70%를 확인한다. 치료의 기본은 금연과 기관지확장제(LAMA/LABA)이며, 기관지확장제는 증상과 급성 악화를 관리한다. 자연경과를 바꾸는 치료는 금연, 산소요법, 폐용적 감소술이므로 금연이 진행 속도를 늦추는 핵심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 새 정답: 금연임.\n[보강] 금연은 COPD에서 FEV1 감소 속도를 늦추는 대표적 중재임. GOLD는 흡연이 질병 진행에 나쁜 영향을 준다고 보고, 흡연자 모두에게 금연 치료를 제공하라고 권고함. 상담과 니코틴대체요법·약물요법을 병행하면 금연 성공률이 올라감. 기존 해설에는 오류가 있음. 기관지확장제(LAMA/LABA)는 증상과 악화를 줄이지만 폐기능 감소 자체를 바꾼다는 근거는 부족함. 또 \"산소요법, 폐용적감소술이 자연경과를 바꾼다\"는 서술은 부정확함. 산소요법은 만성 저산소혈증 환자의 생존을 개선하고, 폐용적감소술은 선택된 환자의 증상·운동능력·생존을 개선함. 진단 기준은 기관지확장제 투여 후 FEV1/FVC < 0.7임.[10][11]\n[참고지침] GOLD 2023, GOLD 2025 보고서, 대한결핵 및 호흡기학회 COPD 진료지침\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "COPD 진행 속도를 늦추는 방법은?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:27:55.833Z",
+   "chars": 440
+  }
+ ]
 }

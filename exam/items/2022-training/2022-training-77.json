@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "안구건조증\n- sx. : 이물감 있고 가렵고 뻑뻑\n- dx. : 쉬르머 검사, 눈물막 파괴시간 검사, 각결막 염색 검사법\n- tx. : 인공눈물, 원인 질환 치료, 눈물점 lacrimal puntum 막아 눈물 배출 막음, 건조한 상태 피함, 가습기, 특수 안경\ncf. 안구건조증 주의할 약물 : 이뇨제 (thiazide), 항히스타민제, 항콜린제, 항정신병약제, isotretinoin, 경구 피임제",
- "explanation_source": "원문",
+ "explanation": "안구건조증\n- sx. : 이물감 있고 가렵고 뻑뻑\n- dx. : 쉬르머 검사, 눈물막 파괴시간 검사, 각결막 염색 검사법\n- tx. : 인공눈물, 원인 질환 치료, 눈물점 lacrimal puntum 막아 눈물 배출 막음, 건조한 상태 피함, 가습기, 특수 안경\ncf. 안구건조증 주의할 약물 : 이뇨제 (thiazide), 항히스타민제, 항콜린제, 항정신병약제, isotretinoin, 경구 피임제\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 답안은 맞습니다. 정답은 5) 증상이 심한 경우 눈물점을 막는 시술을 권한다입니다.\n[보강] 눈물점 폐쇄는 눈\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "각막 손상이 의심되면 스테로이드 연고를 사용한다",
   "증상이 심한 경우 눈물점을 막는 시술을 권한다"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:38:08.513Z",
+   "chars": 72
+  }
+ ]
 }

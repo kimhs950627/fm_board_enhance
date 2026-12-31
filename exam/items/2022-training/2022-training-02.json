@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "해설",
- "explanation": "[정신건강의학과]\n공황장애 (Panic disorder) : 심계항진, 땀흘림, 숨찬 느낌 등 - 1개월 이상, 반복적 공황발작, 예기 불안 10분 정도, 1시간 이상은 드물다\n치료 : SSRI (TOC), TCA, MAOI, 인지행동치료\n적응장애 (Adjustment disorder) : 가정불화, 이사, 결혼, 전학, 새로운 직장 등 생명에 직접적 위해 가하지 않으면서 경험할만한 것들, 6개월 까지\n급성 스트레스 장애 (3일~1개월), PTSD (1개월 후 진단)\n사회공포증 (Social phobia, 사회불안장애) : 타인 시선 회피, 대화 공포, 얼굴 붉어짐 등이 사회적 상황 전반으로\n치료 : SSRI (TOC) *무대공포 : 베타차단제 (propranolol, atenolol)\n주요우울장애 (Major depressive disorder) : 2주, 하루종일 우울, 삶 흥미 감소, 불면, 정신초조, 체중 감소/증가, 피로, 자책, 자살사건 포함 '하루 살이가 자다가 정신 차리고 살 찌려고 '피자 사묵자' - GDS\n* 애도 반응도 주요우울장애에 포함 됨\n치료 - SSRI (Vuoxetine, sertraline, paroxetine, 성기능장애시 bupropion), *양극성장애애서 항우울 치료x\n=> 큰 충격 이후 정신 장애, 1개월 지났으므로 PTSD",
- "explanation_source": "원문",
+ "explanation": "[정신건강의학과]\n공황장애 (Panic disorder) : 심계항진, 땀흘림, 숨찬 느낌 등 - 1개월 이상, 반복적 공황발작, 예기 불안 10분 정도, 1시간 이상은 드물다\n치료 : SSRI (TOC), TCA, MAOI, 인지행동치료\n적응장애 (Adjustment disorder) : 가정불화, 이사, 결혼, 전학, 새로운 직장 등 생명에 직접적 위해 가하지 않으면서 경험할만한 것들, 6개월 까지\n급성 스트레스 장애 (3일~1개월), PTSD (1개월 후 진단)\n사회공포증 (Social phobia, 사회불안장애) : 타인 시선 회피, 대화 공포, 얼굴 붉어짐 등이 사회적 상황 전반으로\n치료 : SSRI (TOC) *무대공포 : 베타차단제 (propranolol, atenolol)\n주요우울장애 (Major depressive disorder) : 2주, 하루종일 우울, 삶 흥미 감소, 불면, 정신초조, 체중 감소/증가, 피로, 자책, 자살사건 포함 '하루 살이가 자다가 정신 차리고 살 찌려고 '피자 사묵자' - GDS\n* 애도 반응도 주요우울장애에 포함 됨\n치료 - SSRI (Vuoxetine, sertraline, paroxetine, 성기능장애시 bupropion), *양극성장애애서 항우울 치료x\n=> 큰 충격 이후 정신 장애, 1개월 지났으므로 PTSD\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안(5번) 맞음. 정답: 5) 외상후 스트레스 장애.\n[보강] DSM-5-TR에서 외상후 스트레스 장애(PTSD)는 외상 노출 후 침습(악몽), 회피(자동차·외출 회피), 인지·기분의 부정적 변화(멍함·위축), 과각성·반응성 변화(자주 놀람) 4개 증상군이 1개월 초과 지속될 때 진단함. 본 증례는 3개월 전 교통사고 후 2개월간 증상이 지속돼 3일~1개월 이내인 급성 스트레스 장애(4번)와 감별됨. 적응장애(2번)는 PTSD 진단기준 미충족 시 고려함. 치료는 외상초점 인지행동치료(TF-CBT)·EMDR 등 심리치료가 1차이며, 필요시 SSRI 등 약물치료를 병행함. 기존 해설은 PTSD 4대 증상군과 1차 치료 내용이 누락돼 보완함.[5][6][7][8]\n[참고지침] 대한신경정신의학회·대한불안의학회 한국형 PTSD 치료지침(2022), APA DSM-5-TR(2022).\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [
   "ocr_order"
@@ -39,5 +39,14 @@
   "급성 스트레스 장애",
   "외상후 스트레스 장애"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:31:42.224Z",
+   "chars": 450
+  }
+ ]
 }

@@ -8,8 +8,8 @@
  ],
  "answer": "NSAID 투여",
  "answer_source": "원문",
- "explanation": "동상은 가능한 빨리 40~42도 물에 담가 재가온하는 것이 핵심이다. 손상 부위는 문지르지 말고 부드러운 마른 옷으로 덮으며 직접 열을 가하거나 물집을 터뜨리지 않는다. 예방적 항생제는 권장하지 않고 감염 징후가 있을 때만 정맥 항생제를 사용한다. 통증과 염증 조절을 위해 NSAID를 고려할 수 있으나 출혈·신장기능 등 금기를 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "동상은 가능한 빨리 40~42도 물에 담가 재가온하는 것이 핵심이다. 손상 부위는 문지르지 말고 부드러운 마른 옷으로 덮으며 직접 열을 가하거나 물집을 터뜨리지 않는다. 예방적 항생제는 권장하지 않고 감염 징후가 있을 때만 정맥 항생제를 사용한다. 통증과 염증 조절을 위해 NSAID를 고려할 수 있으나 출혈·신장기능 등 금기를 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 정답은 **1) NSAID 투여**이다. 다만 동상 치료의 핵심은 NSAID 자체가 아니라 가능한 한 조기에 38~42℃ 온수로 신속 재가온하는 것이며, NSAID는 재가온 중 통증과 염증을 줄이기 위한 보조치료이다.[4][11]  \n[보강] 항생제는 감염이 없는 동상에 일률적으로 예방 투여하지 않는다. 봉와직염, 외상에 의한 오염 또는 명백한 감염이 있으면 투여하며, 중증 물집·개방성 조직손상에서는 개별적으로 고려할 수 있다. 재가온 전후 조직을 문지르거나 직접 열을 가하지 않고, 물집은 일률적으로 제거하지 않는다.[3]  \n[참고지침] American Burn Association Clinical Practice Guidelines on the Treatment of Severe Frostbite, 2023; Wilderness Medical Society Clinical Practice Guidelines for Frostbite, 2019.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete",
@@ -31,5 +31,14 @@
   "NSAID 투여",
   "항생제"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:36:57.279Z",
+   "chars": 501
+  }
+ ]
 }

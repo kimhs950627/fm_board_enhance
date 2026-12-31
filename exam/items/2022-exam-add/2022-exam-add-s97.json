@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "안구건조증에서는 항히스타민제, 삼환계 항우울제, SSRI, 이뇨제, 베타차단제, 항콜린제, 항정신병약, 호르몬제 등이 관련될 수 있으므로 복용 약물을 검토한다. 검사로는 눈물막 파괴시간검사, Schirmer 검사, 염색검사를 시행할 수 있다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "안구건조증에서는 항히스타민제, 삼환계 항우울제, SSRI, 이뇨제, 베타차단제, 항콜린제, 항정신병약, 호르몬제 등이 관련될 수 있으므로 복용 약물을 검토한다. 검사로는 눈물막 파괴시간검사, Schirmer 검사, 염색검사를 시행할 수 있다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없음. 복원문이 일반적인 안구건조증의 초기 치료를 묻는다면, 인공눈물 점안이 타당함.[5]\n\n[보강] 한국 지침의 핵심 진단 기준은 안구 증상과 눈물막 파괴시간(TBUT) 7초 미만의 조합임. 기존 해설에 열거된 쉬르머검사와 안구표면 염색검사는 필수 검사가 아니라 보조 검사임. 인공눈물과 함께 건조한 환경 노출을 줄이고 항히스타민제·항우울제 등 악화 가능 약물을 검토함. 마이봄샘 기능장애에 따른 증발형이면 온찜질과 눈꺼풀 위생을 병행함.[5]\n\n[참고지침] 한국건성안학회 안구건조증 진단·관리 개정 지침(2024년 게재).[5]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-97"
+ "orig_id": "2022-exam-97",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:31:10.631Z",
+   "chars": 327
+  }
+ ]
 }

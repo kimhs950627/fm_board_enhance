@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "정답",
- "explanation": "[소화기내과]\n자발세균복막염 SBP\n- 복수 호중구 250 이상, E.coli, K.pneumoni, Pneumococci\n- tx. : empi 3rd cefotaxime, 미만이더라도 의심되면 한다\n- 예방 : norVoxacin, ciproVoxacin\nSBP 예방적 항생제 : norVoxacin 400mg daily or ciproVoxacin 750mg weekly\n=> SBP 를 물어보는 것이라 생각해서 복수천자 (열나면 혈액 배양검사도 당연히 해야겠지만...)",
- "explanation_source": "원문",
+ "explanation": "[소화기내과]\n자발세균복막염 SBP\n- 복수 호중구 250 이상, E.coli, K.pneumoni, Pneumococci\n- tx. : empi 3rd cefotaxime, 미만이더라도 의심되면 한다\n- 예방 : norVoxacin, ciproVoxacin\nSBP 예방적 항생제 : norVoxacin 400mg daily or ciproVoxacin 750mg weekly\n=> SBP 를 물어보는 것이라 생각해서 복수천자 (열나면 혈액 배양검사도 당연히 해야겠지만...)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 2) 복수천자**이다. 간경변·복수 환자에서 발열, 복통 또는 간성뇌증이 발생하면 자발성 세균성 복막염을 우선 배제해야 하므로 지체 없이 진단적 복수천자를 시행한다.  \n[보강] 의식 변화와 퍼덕떨림은 간성뇌증에 합당하지만, 유발 감염을 먼저 찾아야 한다. 복수 다형핵호중구 수가 250/mm³ 초과이면 자발성 세균성 복막염으로 진단하며, 복수 배양은 침상에서 혈액배양병에 접종하는 것이 권장된다. 혈액배양도 동시에 시행할 수 있으나, 보기 중 첫 조치로는 복수천자가 가장 적절하다. 목 경축과 눈부심이 없어 척수천자는 우선 검사가 아니다.[4] [6]  \n[참고지침] 미국간학회 복수·자발성 세균성 복막염 진료지침 2021; Gut 복수 진료지침 2020; 미국간학회 중환자 간경변 진료지침 2024.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "options_before_stem"
@@ -32,5 +32,14 @@
   "두부 컴퓨터단층촬영"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['lactulose', 'spironolactone'] extra=['flapping']"
+ "rewrite_reject": "token_mismatch missing=['lactulose', 'spironolactone'] extra=['flapping']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:39:19.397Z",
+   "chars": 420
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "[류마티스내과]\n통풍 gout\n- sx. : 1st MTP joint, recurrent typical episodes, soft tissue swelling, 과음, 생선\n- 24시간 이내 시작 하는 것이 효과적\n- dx. : 관절 천자, 듀얼 에너지 컴퓨터단층촬영 (DECT)\n- tx. : NSAIDs, glucocorticoid, colchicine cf. 한두개 관절인 경우 - 관절내 당질코르티코이드 주사\n요산수치 낮춤 - febuxostat (신기능 관계없이 사용 가능), allopurinol\n배설촉진제 - probenecid, benzbromarone\nQ. 급성 통풍 이후, 통증은 가라 앉음, 치료 어떤거? - febuxostat, allopurinol, benzbromarone\n=> 1st MTP joint pain, 급성이므로 증상 조절, Cr 높아서 NSAIDs 불가, glucocorticoid 사용",
- "explanation_source": "KMC",
+ "explanation": "[류마티스내과]\n통풍 gout\n- sx. : 1st MTP joint, recurrent typical episodes, soft tissue swelling, 과음, 생선\n- 24시간 이내 시작 하는 것이 효과적\n- dx. : 관절 천자, 듀얼 에너지 컴퓨터단층촬영 (DECT)\n- tx. : NSAIDs, glucocorticoid, colchicine cf. 한두개 관절인 경우 - 관절내 당질코르티코이드 주사\n요산수치 낮춤 - febuxostat (신기능 관계없이 사용 가능), allopurinol\n배설촉진제 - probenecid, benzbromarone\nQ. 급성 통풍 이후, 통증은 가라 앉음, 치료 어떤거? - febuxostat, allopurinol, benzbromarone\n=> 1st MTP joint pain, 급성이므로 증상 조절, Cr 높아서 NSAIDs 불가, glucocorticoid 사용\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 답 **맞음: 4) prednisolone**. 신기능이 저하된 고령자의 급성 통풍 발작에 적절한 선택이다.\n\n[보강] 사진에서 오른발의 발등 부종과 발적이 보이고, 이중에너지 CT의 양측 엄지발가락 관절 부위 녹색 신호는 요산염 침착을 시사한다. 한국 통풍 진료지침은 급성 발작에서 약제 선택 시 부작용 위험을 고려하도록 한다.[28]\n\n프레드니솔론은 급성 통풍의 항염증 치료제이다. 신기능 저하에서는 나프록센보다 선호할 수 있으며, 예시로 1일 30 mg을 3~5일 경구 투여한다.[7][2]\n\n콜히친도 저용량 대안이지 신기능 저하만으로 절대 금기는 아니다.[7] 알로푸리놀은 급성 통증을 직접 조절하는 약은 아니지만, 적응증이 있으면 항염증 치료와 함께 발작 중에도 시작할 수 있다.[17] 감염이 의심되면 관절천자를 고려한다.\n\n[참고지침] 한국 통풍 진료지침 2023; KDIGO 만성콩팥병 진료지침 2024.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "오른발 사진 <사진1>",
   "발 이중에너지컴퓨터단층촬영 (Dual-energy CT) <사진2>"
@@ -36,5 +36,14 @@
  "rewrite_reject": "token_mismatch missing=['1.73', '1.87', '2.87', '28', '36.6'] extra=[]",
  "images": [
   "exam/images/2022-training/p0042-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:33:31.601Z",
+   "chars": 468
+  }
  ]
 }

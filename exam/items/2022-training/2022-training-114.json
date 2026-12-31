@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[혈액내과]\n혈소판감소증 thrombocytopenia\n- sx. : 출혈소견 - 점상출혈 petechiae ; 혈전 (DIC), 신경증상 (TTP)\ncf. 거짓혈소판감소증 - 채혈시 EDTA\n- dx. : PBS, Cr, LDH, AST/ALT, Bilirubin\n미세혈관병증용혈빈혈 (schistocyte, LDH 증가, haptoglobin 증가) : TTP, HUS, DIC -> 약물 관련 배제도 필요함\n=> ITP 는 위의 질환이 모두 아니라는 것이 확인되면 진단\n- ITP sx. : URI Hx. \n- ITP tx. : anti-D, corticosteroid, IVIG / 비장절제술, 리툭시맙 / 스테로이드, 면역억제제\n*30k 이상이면 경과관찰 / 30k 이하면 스테로이드 우선 / 혈소판 수혈은 5k 이하**\ncf. 비장절제술 전 : 폐렴구균 예방접종 - S. pneumoniae, H. inVuenza b, N. meningitidis\ncf. 비장절제술 적응증 - 약물 치료 반응 없거나, 재발**\nQ. 40세 여성, 생리량 많아지고 멍 잘들고, 점상출혈, 간비장종대 없음, PLT 15k - 경구 steroid\n=> ITP, PLT < 30k 이므로 steroid\n답. 5) 경구용 스테로이드",
- "explanation_source": "혈액내과",
+ "explanation": "[혈액내과]\n혈소판감소증 thrombocytopenia\n- sx. : 출혈소견 - 점상출혈 petechiae ; 혈전 (DIC), 신경증상 (TTP)\ncf. 거짓혈소판감소증 - 채혈시 EDTA\n- dx. : PBS, Cr, LDH, AST/ALT, Bilirubin\n미세혈관병증용혈빈혈 (schistocyte, LDH 증가, haptoglobin 증가) : TTP, HUS, DIC -> 약물 관련 배제도 필요함\n=> ITP 는 위의 질환이 모두 아니라는 것이 확인되면 진단\n- ITP sx. : URI Hx. \n- ITP tx. : anti-D, corticosteroid, IVIG / 비장절제술, 리툭시맙 / 스테로이드, 면역억제제\n*30k 이상이면 경과관찰 / 30k 이하면 스테로이드 우선 / 혈소판 수혈은 5k 이하**\ncf. 비장절제술 전 : 폐렴구균 예방접종 - S. pneumoniae, H. inVuenza b, N. meningitidis\ncf. 비장절제술 적응증 - 약물 치료 반응 없거나, 재발**\nQ. 40세 여성, 생리량 많아지고 멍 잘들고, 점상출혈, 간비장종대 없음, PLT 15k - 경구 steroid\n=> ITP, PLT < 30k 이므로 steroid\n답. 5) 경구용 스테로이드\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 출혈이 경미하다는 문항 해석에서는 기존 가답안이 틀림. 한국 권고 기준 새 정답: 1) 경과 관찰. 다만 월경과다가 빈혈을 유발한 유의한 출혈이라면 5) 경구용 스테로이드가 타당함.[6]\n\n[보강] 한국 권고는 새로 진단된 성인 면역혈소판감소증에서 무증상·경미한 출혈이고 혈소판이 20,000/mm³ 이상이면 관찰을 우선함. 이 환자는 25,000/mm³이나 Hb 9.5 g/dL이므로 월경 출혈량과 빈혈의 관련성을 확인해야 함. 기존 해설의 30,000/mm³는 미국혈액학회 기준이며, 혈소판 수혈을 5,000/mm³ 이하라는 수치만으로 결정한다는 설명도 틀림. 수혈은 중대한 출혈에서 응급 병합치료의 일부로 사용함.[6][7][8]\n\n[참고지침] 대한혈액학회 면역혈소판감소증 권고(2022), 미국혈액학회 성인 일차성 면역혈소판감소증 지침(2026), 면역혈소판감소증 중대 출혈 응급관리 지침(2026).[6][7][8]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "혈액내과+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "면역글로불린",
   "경구용 스테로이드"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:32:06.492Z",
+   "chars": 470
+  }
+ ]
 }

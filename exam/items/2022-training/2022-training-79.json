@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "[순환기내과]\n심방조동 AFL Atrial Vutter\n- 전형적인 톱날모양 P파, 심방 200-400회분\ncf. PSVT 감별 : 2:1 or 4:1 전도 -> AFL\n- dx. : 진단되면 - 심장의 구조적 문제 파악 위해 심초음파\n- tx. : v/s unstable 이면 DC cardioversion 50J, RFCA 효과 좋다",
- "explanation_source": "원문",
+ "explanation": "[순환기내과]\n심방조동 AFL Atrial Vutter\n- 전형적인 톱날모양 P파, 심방 200-400회분\ncf. PSVT 감별 : 2:1 or 4:1 전도 -> AFL\n- dx. : 진단되면 - 심장의 구조적 문제 파악 위해 심초음파\n- tx. : v/s unstable 이면 DC cardioversion 50J, RFCA 효과 좋다\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다**. 정답은 **5) Atrial flutter(심방조동)**이다.\n\n[보강] 사진에서 특히 하벽 유도에 규칙적으로 반복되는 톱니 모양의 조동파가 보이고, 심실 박동은 대체로 규칙적이다. 이는 불규칙한 심방 활동과 대개 불규칙한 심실 반응을 보이는 심방세동보다 심방조동에 합당하다.[3][4] 심방조동도 넓은 의미의 심실상빈맥이지만, 제시된 보기 중에는 더 구체적인 5번이 적절하다. 기존 해설의 **2:1 또는 4:1 전도만으로 확진한다는 취지는 부정확**하며, 조동파의 형태와 규칙성을 함께 판단한다. 심방조동에 의한 혈역학적 불안정 시에는 즉시 동기화 전기율동전환이 권고된다. 기존 해설의 50 J는 가능한 낮은 에너지이나, 2025년 미국심장협회 지침은 미국 시판 이상성 제세동기에서 초기 200 J를 권장한다.[6]\n\n[참고지침] 유럽심장리듬학회 심방빈맥 임상 합의문 2025; 미국심장협회 성인 전문소생술 지침 2025.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "심전도 <사진>"
  ],
@@ -35,5 +35,14 @@
   "Atrial ﬂutter"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['tachcardia'] extra=['fibrillation', 'flutter']"
+ "rewrite_reject": "token_mismatch missing=['tachcardia'] extra=['fibrillation', 'flutter']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:34:55.028Z",
+   "chars": 485
+  }
+ ]
 }

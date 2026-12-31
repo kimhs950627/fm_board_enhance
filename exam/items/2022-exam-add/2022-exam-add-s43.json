@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "복잡 요로감염은 당뇨나 구조적·기능적 이상에서 호발하며, 반복적 신우신염과 무균성 농뇨 등이 있으면 요로결핵을 감별한다. 무증상 세균뇨는 대개 경과관찰하지만 임신 중이거나 비뇨기과 수술 예정인 경우에는 치료를 고려한다. 재발성 단순 방광염은 성교 후 재발 여부를 확인하고, 복잡 요로감염 치료에서는 항생제 반응을 보며 약제를 조정한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "복잡 요로감염은 당뇨나 구조적·기능적 이상에서 호발하며, 반복적 신우신염과 무균성 농뇨 등이 있으면 요로결핵을 감별한다. 무증상 세균뇨는 대개 경과관찰하지만 임신 중이거나 비뇨기과 수술 예정인 경우에는 치료를 고려한다. 재발성 단순 방광염은 성교 후 재발 여부를 확인하고, 복잡 요로감염 치료에서는 항생제 반응을 보며 약제를 조정한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 비교할 수 없다. 발열·옆구리 통증 또는 배뇨증상과 **늑골척추각 압통(CVAT)**이 있으면 급성 신우신염을 우선 진단하며, 가장 적절한 검사는 **요배양검사(항생제 감수성 포함)**이다.  \n[보강] 급성 단순 방광염과 달리 신우신염이 의심되면 항생제 투여 전 중간뇨 배양을 시행하는 것이 원칙이며, 배양 결과에 따라 항생제를 조정한다. 임신, 남성, 당뇨, 면역저하, 반복 감염 또는 요로폐색 가능성이 있으면 복잡성 신우신염으로 평가한다. 패혈증, 신기능 악화, 치료 48–72시간 내 호전 없음, 결석·폐색 의심 시 입원과 신장 초음파 또는 CT가 필요하다. 무증상 세균뇨는 임신 또는 점막 손상이 예상되는 비뇨기 시술 외에는 일반적으로 치료하지 않는다.  \n[참고지침] European Association of Urology Guidelines on Urological Infections, 2024; Infectious Diseases Society of America Guideline for Acute Uncomplicated Cystitis and Pyelonephritis, 2010.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-43"
+ "orig_id": "2022-exam-43",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:37:14.973Z",
+   "chars": 584
+  }
+ ]
 }

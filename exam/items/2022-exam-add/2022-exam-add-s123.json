@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "트리코모나스 질염은 황녹색 분비물과 생선비린내, 딸기모양 자궁경부가 관찰되고 편모가 달린 타원형 원충이 확인된다. 세균성 질염은 맑고 균질한 회백색 분비물과 whiff 양성, KOH 검사 후 생선비린내로 진단한다. 원인에 맞는 항원충제 또는 항생제 치료 후 재발을 확인하고, 항원충제 복용 중에는 금주한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "트리코모나스 질염은 황녹색 분비물과 생선비린내, 딸기모양 자궁경부가 관찰되고 편모가 달린 타원형 원충이 확인된다. 세균성 질염은 맑고 균질한 회백색 분비물과 whiff 양성, KOH 검사 후 생선비린내로 진단한다. 원인에 맞는 항원충제 또는 항생제 치료 후 재발을 확인하고, 항원충제 복용 중에는 금주한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 정오 판단은 불가하다. 개념상 **딸기모양 자궁경부는 Trichomonas vaginalis 질염을 시사**하지만, 여성의 최신 정답 치료는 “metronidazole 2 g 1회”가 아니라 **metronidazole 500 mg 경구 1일 2회, 7일**이다.[23][51]  \n[보강] 단회 2 g 요법은 남성의 권장요법이며 여성에서는 대체요법으로 남아 있다. Kissinger 등의 무작위시험(여성 623명)은 7일 요법에서 1개월 재검 양성이 단회요법보다 약 절반으로 감소했으며, 이 결과가 2021년 CDC 권고 변경의 근거가 되었다. 성파트너 동시 치료, 치료 완료와 증상 소실 전 성관계 중단, 3개월 재검도 중요하다.[25][26]  \n[참고지침] CDC Sexually Transmitted Infections Treatment Guidelines, 2021; WHO STI 관리지침, 2021.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-123"
+ "orig_id": "2022-exam-123",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:30:14.609Z",
+   "chars": 479
+  }
+ ]
 }

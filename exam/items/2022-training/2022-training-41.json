@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[순환기내과]\n실신 syncope\n- 일시적인 의식소실, 보통 넘어지고, 보통 특별한 치료 없이 완전 회복\n- 원인 : (1) cardiogenic (쓰러지기전 부정맥) -> Holter, cardiac echo \n(2) vasovagal (쓰러지기전 메스꺼움, 깜깜) -> tilt\n(3) 기타 : 기립실신, neurologic\n서맥형 부정맥 - 동서맥 sinus bradycardia : HR < 60 - 고령, 약제제\n동기능부전증후군 sick sinus syndrome\n- 동결절의 자동능이나 동방 전도에 장애 - 심박출량 감소에 의한 증상 (실신, 현기증, 운동시 호흡곤란)\n동반\n+ EKG 지속성 동서맥 (sinus bradycardia), 동정지, 동방차단, 빈맥-서맥 증후군\n- dx. : 24시간 심전도 검사 (Holter)\n- tx. : 증상 있으면 pacemaker\n=> SSS, 증상 있으므로 pacemaker\n답. 5) 심박동기 삽입",
- "explanation_source": "KMC",
+ "explanation": "[순환기내과]\n실신 syncope\n- 일시적인 의식소실, 보통 넘어지고, 보통 특별한 치료 없이 완전 회복\n- 원인 : (1) cardiogenic (쓰러지기전 부정맥) -> Holter, cardiac echo \n(2) vasovagal (쓰러지기전 메스꺼움, 깜깜) -> tilt\n(3) 기타 : 기립실신, neurologic\n서맥형 부정맥 - 동서맥 sinus bradycardia : HR < 60 - 고령, 약제제\n동기능부전증후군 sick sinus syndrome\n- 동결절의 자동능이나 동방 전도에 장애 - 심박출량 감소에 의한 증상 (실신, 현기증, 운동시 호흡곤란)\n동반\n+ EKG 지속성 동서맥 (sinus bradycardia), 동정지, 동방차단, 빈맥-서맥 증후군\n- dx. : 24시간 심전도 검사 (Holter)\n- tx. : 증상 있으면 pacemaker\n=> SSS, 증상 있으므로 pacemaker\n답. 5) 심박동기 삽입\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **5번은 즉각적인 조치를 묻는다면 틀림**. 새 정답은 **2) 아트로핀 주사**이다. 다만 영구 치료를 묻는 의도였다면 5번도 조건부로 타당하다.\n\n[보강] 사진은 규칙적인 현저한 서맥을 보이나, 화질상 P파와 방실 전도 관계가 불명확하여 동기능부전증후군으로 단정하기 어렵다. 증상성 서맥의 초기 치료로 아트로핀이 합리적이며, 반응이 없거나 불안정하면 임시 심박조율을 고려한다.[8] 기존 해설처럼 증상만으로 즉시 영구 심박동기를 확정하기보다 약물·전해질 이상 등 가역적 원인과 증상–리듬의 연관성을 확인해야 한다.[3]\n\n[참고지침] 한국 지침은 검색 결과에서 확인되지 않았다. 미국심장협회 성인 전문소생술 지침 2025; 미국심장학회·미국심장협회·심장리듬학회 서맥 지침 2018.[8][5]\n\n**핵심 요점:** 이 문항은 초기 처치와 장기 치료의 구분이 필요하다. 불안정이 지속되면 임시 심박조율로 이행하고, 비가역적 증상성 서맥이 확인되면 영구 심박동기를 검토한다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "심전도 <사진>"
  ],
@@ -44,5 +44,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2022-training/p0049-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:33:48.163Z",
+   "chars": 504
+  }
  ]
 }

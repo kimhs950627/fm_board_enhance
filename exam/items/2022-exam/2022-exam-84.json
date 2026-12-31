@@ -5,8 +5,8 @@
  "options": [],
  "answer": "valacyclovir",
  "answer_source": "원문",
- "explanation": "남성 생식기 궤양에 수포와 재발이 동반되면 단순헤르페스 감염을 우선 고려한다. 재발성 헤르페스는 항바이러스제를 조기에 사용하거나 재발이 잦으면 억제 요법을 고려한다. 성접촉 상대 평가와 다른 성전파성 질환 동반 여부를 함께 확인하고, 병변과 전신 상태에 따라 치료 기간을 정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "남성 생식기 궤양에 수포와 재발이 동반되면 단순헤르페스 감염을 우선 고려한다. 재발성 헤르페스는 항바이러스제를 조기에 사용하거나 재발이 잦으면 억제 요법을 고려한다. 성접촉 상대 평가와 다른 성전파성 질환 동반 여부를 함께 확인하고, 병변과 전신 상태에 따라 치료 기간을 정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 정답은 **valacyclovir**이며, 수포를 동반한 재발성 남성 성기궤양은 임상적으로 재발성 생식기 단순헤르페스가 가장 합당하다. 단, 첫 진단이거나 비전형적 병변이면 병변의 핵산증폭검사 또는 배양으로 확인한다.[14]  \n[보강] 재발 시 증상 시작 24시간 이내 valacyclovir를 시작하는 삽화치료가 효과적이며, 2024 유럽 지침은 valacyclovir 500 mg 하루 2회 3일을 단기요법으로 제시한다. 재발이 잦거나 삶의 질 저하가 크면 장기 억제요법을 고려한다. 매독 검사, 인간면역결핍바이러스 검사 및 다른 성매개감염 평가와 파트너 상담이 필요하며, 병변이 있을 때 성접촉은 피한다.[17][31]  \n[참고지침] Sexually Transmitted Infections Treatment Guidelines, CDC, 2021; 2024 European guidelines for the management of genital herpes, 2024; British Association of Sexual Health and HIV national guideline, 2024.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "남자 성기 궤양, 수포 동반, 재발",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:36:57.311Z",
+   "chars": 583
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[류마티스내과]\n척추관절병증 spondyloarthritis\n- 강직척추염 AS\n- sx. : 천장관절염, 요통, 휴식시 악화, 소염제 및 운동 후 호전\n- dx. : MR (AS 평가 때 영상으로 천장관절염 먼저 평가), HLA-B27\n- 합병증 : anterior uveitis\ncf. Reiter's syndrome: SpA - arthritis, ocular, musculoskeletal\n=> 골반통, iliac area 의 uptake 로 척추관절병증 고려\n답. 1) HLA-B27 ; bone scan 해석만 벌써 두번째...",
- "explanation_source": "류마티스내과",
+ "explanation": "[류마티스내과]\n척추관절병증 spondyloarthritis\n- 강직척추염 AS\n- sx. : 천장관절염, 요통, 휴식시 악화, 소염제 및 운동 후 호전\n- dx. : MR (AS 평가 때 영상으로 천장관절염 먼저 평가), HLA-B27\n- 합병증 : anterior uveitis\ncf. Reiter's syndrome: SpA - arthritis, ocular, musculoskeletal\n=> 골반통, iliac area 의 uptake 로 척추관절병증 고려\n답. 1) HLA-B27 ; bone scan 해석만 벌써 두번째...\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **맞음**. 제시된 검사 중 정답은 **1) HLA-B27**이다. 다만 이는 척추관절염을 뒷받침하는 검사이지 단독 확진검사는 아니다.\n\n[보강] 사진에서는 양측 골반과 손목·발목 부위의 섭취가 보이지만, 해상도가 낮아 천장관절염을 확정하기 어렵다. 기존 해설처럼 장골 부위 섭취만으로 강직척추염을 진단해서는 안 된다. HLA-B27은 양성이어도 확진되지 않고 음성이어도 배제되지 않는다. [7] 염증성 요통과 포도막염 병력 등을 확인하고, 의심이 지속되면 천장관절 자기공명영상이 권고된다. [25]\n\n[참고지침] 유럽근골격영상의학회(ESSR) 천장관절염 영상 권고 2024; 축성 척추관절염 생체표지자 지침 2024. [25][7]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "류마티스내과+vera",
  "images_hint": [
   "뼈 스캔 <사진>"
  ],
@@ -44,5 +44,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2022-training/p0016-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:32:36.906Z",
+   "chars": 369
+  }
  ]
 }

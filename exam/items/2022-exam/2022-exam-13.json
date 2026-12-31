@@ -5,8 +5,8 @@
  "options": [],
  "answer": "폐결핵",
  "answer_source": "복원",
- "explanation": "객혈, 야간발한, 체중감소와 공동성 병변은 폐결핵을 시사하는 전형적 임상상이다. 폐결핵이 의심되면 흉부 X선 후 객담 항산균 도말·배양을 시행하고, 배양은 시간이 걸리므로 핵산증폭검사로 빠르게 확인한다. 임산부에서는 기존 치료를 유지하면서 피리독신을 병행하고 간기능을 모니터링한다. 감별에는 폐농양, 악성종양, 비결핵 항산균 감염 등을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "객혈, 야간발한, 체중감소와 공동성 병변은 폐결핵을 시사하는 전형적 임상상이다. 폐결핵이 의심되면 흉부 X선 후 객담 항산균 도말·배양을 시행하고, 배양은 시간이 걸리므로 핵산증폭검사로 빠르게 확인한다. 임산부에서는 기존 치료를 유지하면서 피리독신을 병행하고 간기능을 모니터링한다. 감별에는 폐농양, 악성종양, 비결핵 항산균 감염 등을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안(폐결핵) 맞음. 객혈·야간발한·체중감소 및 공동성 병변의 전형적 소견으로 폐결핵이 정답임.[5][6]\n[보강] 2024 결핵 진료지침(5판)상 폐결핵 의심 시 흉부 X선과 함께 최소 2회(가능하면 3회, 1차는 즉석 채담) 객담 항산균 도말·배양 및 Xpert MTB/RIF 또는 결핵균 핵산증폭검사(NAAT)를 동시 시행함. 도말·배양 양성 시 신속·통상 약제감수성검사로 내성결핵 여부를 확인해야 함. 기존 해설의 진단 흐름은 타당하나 임산부 치료 서술은 문항 맥락과 무관한 불필요한 내용임. 감별질환으로 비결핵 항산균(NTM) 폐질환, 폐농양, 폐암, 진균감염을 고려함.[6][7][8][9]\n[참고지침] 결핵 진료지침 5판(질병관리청·대한결핵및호흡기학회, 2024), 2024 국가결핵관리지침[5][6]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "R-type",
@@ -21,5 +21,14 @@
  "stem_clean": "2교시 R-type 마지막 문제인 듯? 딱 결핵증상 줌 객혈, 야간발한 체중감소 있고 공동도 있다는 착한 문제",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['2', 'r-type'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['2', 'r-type'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:28:52.939Z",
+   "chars": 412
+  }
+ ]
 }

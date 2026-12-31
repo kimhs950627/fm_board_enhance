@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "해설",
- "explanation": "[종양내과] SVC syndrome - sx. : 호흡곤란, 청색증, 얼굴, 상지 부종, 안구 돌출 - 경정맥 확장, collateral veins 수 증가 - 증상은 대개 진행, 일부 곁정맥 순환 발달하면서 증상 완화 => LUL lesion, 종양으로 인한 압박 소견, SVC syndrome",
- "explanation_source": "KMC",
+ "explanation": "[종양내과] SVC syndrome - sx. : 호흡곤란, 청색증, 얼굴, 상지 부종, 안구 돌출 - 경정맥 확장, collateral veins 수 증가 - 증상은 대개 진행, 일부 곁정맥 순환 발달하면서 증상 완화 => LUL lesion, 종양으로 인한 압박 소견, SVC syndrome\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **맞음**. 정답은 **2) SVC syndrome(상대정맥증후군)**이다.\n\n[보강] 눈 주위와 상지의 부종, 경정맥 확장은 상대정맥 유출 장애를 시사한다. 사진에서는 **우측 상부 폐야·종격동의 음영 증가**가 보이므로, 기존 해설의 ‘좌상엽(LUL) 병변’은 방향이 잘못되었다. 다만 단순 X선만으로 종양 압박을 확정할 수는 없다. 삽입형 정맥 포트가 있어 카테터 관련 혈전도 감별하며, 조영증강 흉부 CT로 폐쇄 위치와 원인을 평가한다.[4] 천명음이나 의식 변화가 생기면 응급 평가가 필요하다.[4]\n\n[참고지침] 미국영상의학회(ACR), *Thoracic Venous Occlusions–Suspected Superior Vena Cava Syndrome*, 2026.[4]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "흉부 X선 검사 사진"
  ],
@@ -42,5 +42,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2022-training/p0051-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:33:38.574Z",
+   "chars": 398
+  }
  ]
 }

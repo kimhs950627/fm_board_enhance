@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "동남아 여행 후 발열 - 말라리아, 뎅기열 - 말라리아 : 말초도말검사 특이적, 발열 - 뎅기열 (dengue fever) : 간비종대, 혈소판 감소, '가슴 반점모양 발진', '심한 근육통, 후안와 통증' - IgM, ELISA 장티푸스 Salmonella typhi - 3/4 는 동남아 여행한 이후 발병, typhoid fever \"장장 CFA\" - 1군 법정 전염병 - 인도, 발열, 복통, \"장미반점 Rose spot\" - 전신감염 고려, 상대적 서맥 (맥박 빠르지 않음) -> 창자열 typhoid fever - dx. : 혈액배양 - S. typhi or S. parathyri 동정 (blood 1주, Urine 2주, Stool 3주) - tx. : Ceftriaxone - FQ, cefotaxime, azithromycin - 중증이면 dexamethasone 병합 => 위에 해당되는 내용은 없음 => 황달, N/V, diarrhea, 피로 - 간염 의심 - 동남아 여행 고려하여 A형 간염 체크",
- "explanation_source": "원문",
+ "explanation": "동남아 여행 후 발열 - 말라리아, 뎅기열 - 말라리아 : 말초도말검사 특이적, 발열 - 뎅기열 (dengue fever) : 간비종대, 혈소판 감소, '가슴 반점모양 발진', '심한 근육통, 후안와 통증' - IgM, ELISA 장티푸스 Salmonella typhi - 3/4 는 동남아 여행한 이후 발병, typhoid fever \"장장 CFA\" - 1군 법정 전염병 - 인도, 발열, 복통, \"장미반점 Rose spot\" - 전신감염 고려, 상대적 서맥 (맥박 빠르지 않음) -> 창자열 typhoid fever - dx. : 혈액배양 - S. typhi or S. parathyri 동정 (blood 1주, Urine 2주, Stool 3주) - tx. : Ceftriaxone - FQ, cefotaxime, azithromycin - 중증이면 dexamethasone 병합 => 위에 해당되는 내용은 없음 => 황달, N/V, diarrhea, 피로 - 간염 의심 - 동남아 여행 고려하여 A형 간염 체크\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 4번이 맞음. 새 정답은 4) IgM anti-HAV.\n[보강] 황달, 식욕부진, 오심, 구토, 설사, 열, 피로가 있고 동남아 여행력이 있음. 잠복기 2~8주와도 맞아서 급성 A형 간염이 1순위임. 확진은 IgM anti-HAV 양성으로 함. 증상 초기에는 음성일 수 있어서, 의심이 강하면 재검하거나 total anti-HAV와 함께 해석함. 기존 해설에서 말라리아, 뎅기열, 장티푸스를 길게 다룬 부분은 이 문항의 답과 무관함. 그 질환들은 황달 중심의 간염 양상과 맞지 않아서 오답 보기(1, 2, 5)로만 구분하면 됨. 이 환자는 음주력이 있어서 알코올성 간염과 약물(진통제, 아세트아미노펜)에 의한 간손상도 감별함. 다만 여행 직후 발열과 설사가 있어서 A형 간염 검사가 우선임. CMV DNA는 면역저하자나 단핵구증 양상에서 고려함.[1][2][3][4]\n[참고지침] 서울대병원·서울아산병원·세브란스 A형 간염 진단 안내(IgM anti-HAV 기준). 대한간학회 A형 간염 진료 권고는 직접 확인하지 못했음.[1][2][3]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "IgM anti-HAV",
   "Stool culture"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:32:35.520Z",
+   "chars": 541
+  }
+ ]
 }

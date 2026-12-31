@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "만성 B형 간염은 HBsAg 양성이 6개월 이상 유지되고 HBV DNA가 양성이면 확진하며 IgM anti-HBc를 확인한다. 자연경과는 면역관용기에서 HBeAg 양성 면역활성기로 진행하고 이후 비증식기로 이행한다. 치료 목표는 바이러스 증식과 간염 억제, 궁극적으로 HBsAg 소실 및 HBV DNA 불검출 상태의 유지이다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "만성 B형 간염은 HBsAg 양성이 6개월 이상 유지되고 HBV DNA가 양성이면 확진하며 IgM anti-HBc를 확인한다. 자연경과는 면역관용기에서 HBeAg 양성 면역활성기로 진행하고 이후 비증식기로 이행한다. 치료 목표는 바이러스 증식과 간염 억제, 궁극적으로 HBsAg 소실 및 HBV DNA 불검출 상태의 유지이다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 기록 없음. 보기가 없어 개념 수준으로 답함. HBsAg(+)/HBeAg(+)만으로는 항바이러스제 투여가 자동으로 정답이 아님. HBV DNA와 ALT를 확인해야 함. 2022 대한간학회 기준으로 HBeAg 양성 간염은 HBV DNA ≥20,000 IU/mL이고 ALT ≥정상상한 2배일 때 치료함. 그래서 HBV DNA 고농도에 ALT가 상승한 면역활동기를 제시한 문항이라면 \"항바이러스제 투여\"가 맞음.[6]\n[보강] 면역관용기(DNA 매우 높고 ALT 정상)는 기존 기준으로 치료 대상이 아니고 추적 관찰함. 기존 해설에서 \"IgM anti-HBc 확인\"은 급성 B형간염 진단에 쓰는 검사임. 만성 판정은 HBsAg 6개월 이상 지속과 IgM anti-HBc 음성·IgG anti-HBc 양성으로 함. 2026 대한간학회 개정안은 치료 대상을 크게 넓혀, 중등도 바이러스혈증(HBV DNA 2,000 IU/mL~8 log₁₀ IU/mL)이면 ALT와 무관하게 치료를 시작하도록 권고함. 2022년 시험 문항은 당시 기준(2018/2022)으로 채점하는 것이 안전함. 1차 약제는 entecavir, tenofovir(TDF/TAF)임.[7][8]\n[참고지침] 대한간학회 만성 B형간염 진료 가이드라인 2018·2022, 2026[7][9][10]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-120"
+ "orig_id": "2022-exam-120",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:30:06.494Z",
+   "chars": 658
+  }
+ ]
 }

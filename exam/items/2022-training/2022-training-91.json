@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[가정의학과]\nPaternalism (온정주의) : 의료인이 지식을 바탕으로 환자는 알 수 없는 환자의 선을 추구할 수 있는 주체\nConVict of interest (이해상충) : 전문적 판단이라는 일차적 목적이 이차적 목적(예를 들어 개인의 재정적 이득)에 의하여 부당하게 영향을 받는 상황",
- "explanation_source": "[가정의학과]",
+ "explanation": "[가정의학과]\nPaternalism (온정주의) : 의료인이 지식을 바탕으로 환자는 알 수 없는 환자의 선을 추구할 수 있는 주체\nConVict of interest (이해상충) : 전문적 판단이라는 일차적 목적이 이차적 목적(예를 들어 개인의 재정적 이득)에 의하여 부당하게 영향을 받는 상황\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5번 conflict of interest(이해상충)**이다. 제약회사로부터 식사와 기념품을 받은 뒤 해당 회사 약품 처방이 증가한 상황은 전문적 판단이 사적·상업적 이해에 의해 영향을 받을 위험을 뜻한다.  \n[보강] 핵심은 단순히 선물을 받았다는 사실이 아니라, 환자에게 최선인 약제 선택이라는 일차적 의무와 제약회사와의 경제적·관계적 이익이라는 이차적 이해가 충돌한다는 점이다. 이는 paternalism, 진실 말하기, 비밀보장, 설명에 근거한 동의의 문제가 아니다. 실제 이해상충이 입증되지 않아도 부당한 영향의 가능성과 외관만으로 공개·회피·관리 대상이 된다.[43][44]  \n[참고지침] 세계의사회(WMA) 국제의료윤리강령 2022; 미국심장협회(AHA) 지침 개발 및 이해상충 관리 원칙 2025.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "[가정의학과]+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "conﬂict of interest"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['confidentiality', 'conflict']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['confidentiality', 'conflict']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:38:25.721Z",
+   "chars": 426
+  }
+ ]
 }

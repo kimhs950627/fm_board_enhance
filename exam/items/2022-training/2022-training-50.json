@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "알코올 중독 치료\n- 혐오조건화 Disulhram, Calcium carbamide\n보상 감소 Naltrexone (음주 시 좋은 느낌 차단)\n대체요법 Acamprosate (금주 시 좋지 않은 느낌 차단) - 신장 배설, 간 위험x\n- 금단 증상 종료 후 - 항갈망제 3-6개월 이상 처방 - naltrexone, acamprosate\nQ. 황홀감 때문에 술마시는 사람, 금단 증상 후 사용하기 좋은 약물? - Naltrexone\n알코올 금단 섬망\n- 환각, 의식혼탁 등 섬망\n- 주로 환시, 벌레 같은 생물체, 괴물 등의 환시\n- tx. : chlordiazepoxide, lorazepam IV - 망상/환각 haloperidol\n*노인, 간 기능 저하 환자 : lorazepam, oxazepam",
- "explanation_source": "원문",
+ "explanation": "알코올 중독 치료\n- 혐오조건화 Disulhram, Calcium carbamide\n보상 감소 Naltrexone (음주 시 좋은 느낌 차단)\n대체요법 Acamprosate (금주 시 좋지 않은 느낌 차단) - 신장 배설, 간 위험x\n- 금단 증상 종료 후 - 항갈망제 3-6개월 이상 처방 - naltrexone, acamprosate\nQ. 황홀감 때문에 술마시는 사람, 금단 증상 후 사용하기 좋은 약물? - Naltrexone\n알코올 금단 섬망\n- 환각, 의식혼탁 등 섬망\n- 주로 환시, 벌레 같은 생물체, 괴물 등의 환시\n- tx. : chlordiazepoxide, lorazepam IV - 망상/환각 haloperidol\n*노인, 간 기능 저하 환자 : lorazepam, oxazepam\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) chlordiazepoxide**이다. 금주 3일 후 환시, 불안, 식은땀은 중증 알코올 금단, 특히 진전섬망을 시사하며 우선 약제는 벤조디아제핀이다.  \n[보강] Chlordiazepoxide는 작용시간이 긴 벤조디아제핀으로 발작과 진전섬망 예방에 적합하다. Carbamazepine은 경증 금단의 대안 또는 보조요법이지 중증 금단의 일차 단독치료가 아니다. Propranolol은 자율신경 증상을 가릴 수 있어 단독 사용하면 안 되며, naltrexone과 acamprosate는 급성 금단이 안정된 뒤 재발 방지에 사용한다. 금단 중증도 척도와 활력징후·의식의 연속 관찰, 티아민 투여가 필요하다. 간질환이나 고령에서는 lorazepam 또는 oxazepam이 더 안전할 수 있다.[30]  \n[참고지침] British Association for Psychopharmacology 약물의존 약물치료 지침(2026); American Society of Addiction Medicine 알코올 금단 지침(2020)\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "carbamazepine",
   "chlordiazepoxide"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:37:41.349Z",
+   "chars": 545
+  }
+ ]
 }

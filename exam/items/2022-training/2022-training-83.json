@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "[신경과]\n벨 마비 Bell palsy\n- sx. : 입 돌아감, 한쪽만 눈 못감고, 이마 주름 없음\n- tx. : steroid (prednisone)**\n- 예후 - 수주~2개월 내 회복\n=> neurologic dehcit (-) 으로 MR 바로 찍을 필요는 없어보임. steroid\n답. 4) 프레드니손 투여*",
- "explanation_source": "원문",
+ "explanation": "[신경과]\n벨 마비 Bell palsy\n- sx. : 입 돌아감, 한쪽만 눈 못감고, 이마 주름 없음\n- tx. : steroid (prednisone)**\n- 예후 - 수주~2개월 내 회복\n=> neurologic dehcit (-) 으로 MR 바로 찍을 필요는 없어보임. steroid\n답. 4) 프레드니손 투여*\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 4는 맞다. 새 정답은 **4) 프레드니손 투여**이다. 전형적인 급성 일측성 말초 안면마비로, 발병 3일 이내이므로 벨마비로 판단하고 경구 스테로이드를 투여한다.  \n[보강] 성인 벨마비에서는 발병 72시간 이내 스테로이드가 완전 회복률을 높인다. Sullivan 등의 무작위시험에서 3개월 회복률은 프레드니솔론군 83.0%, 비투여군 63.6%였다. 통상 10일 치료가 사용된다. 전형적 소견이면 뇌 CT와 신경전도검사는 일상적으로 필요하지 않다. 눈이 완전히 감기지 않으면 각막 보호가 필수이며, 귀 통증·수포, 양측 또는 반복 마비, 진행성 신경학적 이상이면 다른 원인을 평가한다.[35][36][40]  \n[참고지침] 대한안면신경마비 임상진료지침 2026; AAO-HNSF 벨마비 지침 2013.  \n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "프레드니손 투여",
   "뇌 컴퓨터단층촬영"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:38:25.935Z",
+   "chars": 412
+  }
+ ]
 }

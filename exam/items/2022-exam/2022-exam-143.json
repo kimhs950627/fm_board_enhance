@@ -5,8 +5,8 @@
  "options": [],
  "answer": "슈도에페드린",
  "answer_source": "원문",
- "explanation": "BPH는 IPSS로 증상 중증도를 평가하고 환자의 불편감을 기준으로 치료 방향을 정한다. α-차단제는 평활근 이완으로 배뇨 증상을 개선하고, 전립선 크기가 큰 경우 5α-환원효소억제제를 병합한다. 기침약의 Pseudoephedrine, Phenylephrine 같은 교감신경흥분제는 방광출구 수축을 증가시켜 소변 저류를 악화시킬 수 있다. 항콜린제, NSAIDs, CCB, 진정제, 마약성 진통제도 배뇨장애를 유발할 수 있어 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "BPH는 IPSS로 증상 중증도를 평가하고 환자의 불편감을 기준으로 치료 방향을 정한다. α-차단제는 평활근 이완으로 배뇨 증상을 개선하고, 전립선 크기가 큰 경우 5α-환원효소억제제를 병합한다. 기침약의 Pseudoephedrine, Phenylephrine 같은 교감신경흥분제는 방광출구 수축을 증가시켜 소변 저류를 악화시킬 수 있다. 항콜린제, NSAIDs, CCB, 진정제, 마약성 진통제도 배뇨장애를 유발할 수 있어 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 가답안(슈도에페드린) 정답으로 확인됨. 보기가 복원되지 않았으나 개념 수준에서 'α-아드레날린 작용제(슈도에페드린, 페닐레프린 등 경구 비충혈제거제)'가 정답이 됨.\n[보강] 기존 해설의 방향은 대체로 정확함. BPH 환자에서 슈도에페드린·페닐레프린 같은 α-작용제는 전립선 및 방광경부 평활근의 α1-수용체를 자극하여 요도 저항을 증가시키고 급성 요폐를 유발할 수 있음. 급성 요폐는 BPH 남성 요폐의 대표 원인이며 치료상 비상 상황으로 분류됨. 미국 FDA는 모든 경구 비충혈제거제에 '전립선 비대에 의한 배뇨곤란 시 의사와 상담' 경고문을 의무화하고 있고, BNF에서는 요폐를 동반한 전립선비대에서 금기로 명시함. 다만 기존 해설의 'NSAIDs, CCB가 배뇨장애를 유발'한다는 표현은 다소 부정확함—CCB는 배뇨근 수축을 오히려 감소시키는 기전이며, 대표적 주의 약제는 α-작용제, 1세대 항히스타민제(디펜하이드라민 등), 항콜린제, 마약성 진통제, 일부 진정제(백클로펜, 벤조다이아제핀, 시클로벤자프린)임. 알레르기 치료가 필요하면 세티리진·로라타딘 같은 2세대 항히스타민제가 대안이 됨.[1][2][3][4]\n[참고지침] AUA Guideline BPH/LUTS 2021, EAU Guidelines on Non-neurogenic Male LUTS 2024, AAFP 요폐 평가 지침(2018)\n\n\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "BPH 환자가 기침할 때 주의해야 할 약물은?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "label": "Perplexity kimik3thinking",
+   "at": "2026-12-31T16:29:15.697Z",
+   "chars": 689
+  }
+ ]
 }

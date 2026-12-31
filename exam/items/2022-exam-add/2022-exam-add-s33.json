@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "섬유근통은 중추 감작이 원인으로 통증이 전신적이고 광범위하게 나타난다. 우울증, 불안장애, 과민성장증후군, 긴장성 두통이 동반될 수 있다. 검사 소견이 정상이어도 광범위한 통증과 동반 증상을 바탕으로 접근하며, 치료에는 TCA인 아미트리프틸린과 보조적 SSRI인 플루옥세틴이 제시된다. 복원 단서만으로 특정 진단을 확정할 수 없다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "섬유근통은 중추 감작이 원인으로 통증이 전신적이고 광범위하게 나타난다. 우울증, 불안장애, 과민성장증후군, 긴장성 두통이 동반될 수 있다. 검사 소견이 정상이어도 광범위한 통증과 동반 증상을 바탕으로 접근하며, 치료에는 TCA인 아미트리프틸린과 보조적 SSRI인 플루옥세틴이 제시된다. 복원 단서만으로 특정 진단을 확정할 수 없다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기록된 가답은 없으나 복원 결론인 섬유근통은 개념상 맞음. 관절통 한 줄만으로 확정할 수는 없음.\n[보강] 기존 해설의 진단 방향은 대체로 맞으나, 플루옥세틴을 보조 표준약처럼 적은 점은 틀림. 2016년 ACR은 전신 통증, WPI·SSS, 3개월 이상이며 압통점 18곳은 필수가 아님. 혈액·영상 정상은 지지 소견이지 진단 검사는 아님. 갑상선저하와 염증관절염은 먼저 감별함. 운동·교육이 우선이고, 약은 저용량 아미트리프틸린, 둘록세틴, 프레가발린임.[8][9][10]\n[참고지침] ACR 섬유근통 진단기준(2016), EULAR 섬유근통 관리 권고(2017).\n\n\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-33"
+ "orig_id": "2022-exam-33",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T16:32:24.043Z",
+   "chars": 326
+  }
+ ]
 }

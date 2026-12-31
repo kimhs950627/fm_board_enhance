@@ -5,8 +5,8 @@
  "options": [],
  "answer": "folate 경구",
  "answer_source": "복원",
- "explanation": "거대적혈모구 빈혈은 MCV 증가와 과분엽 호중구, LDH 및 간접 빌리루빈 상승을 보이는 대적혈구 빈혈로 접근한다. MTX 같은 항대사제는 folate 결핍을 유발할 수 있으므로 약물력과 혈청 folate, B12를 함께 평가한다. B12 결핍은 신경학적 증상이 동반될 수 있어 감별이 필요하고, 결핍이 확인되면 원인 약물 조정과 해당 비타민 보충 원칙을 적용한다. 대적혈구 빈혈에서는 망상적혈구와 용혈 표지자도 함께 해석한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "거대적혈모구 빈혈은 MCV 증가와 과분엽 호중구, LDH 및 간접 빌리루빈 상승을 보이는 대적혈구 빈혈로 접근한다. MTX 같은 항대사제는 folate 결핍을 유발할 수 있으므로 약물력과 혈청 folate, B12를 함께 평가한다. B12 결핍은 신경학적 증상이 동반될 수 있어 감별이 필요하고, 결핍이 확인되면 원인 약물 조정과 해당 비타민 보충 원칙을 적용한다. 대적혈구 빈혈에서는 망상적혈구와 용혈 표지자도 함께 해석한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **경구 folate**는 대체로 맞다. 보기와 빈혈의 형태가 복원되지 않았으므로 개념상 정답은 **methotrexate 관련 folate 결핍 또는 독성에 대한 folic acid 보충**이다. 단, 중증 범혈구감소나 골수억제가 있다면 단순 보충만으로 충분하지 않고 methotrexate 중단 및 독성 평가가 필요하다.[36-1, 39-1]\n[보강] Methotrexate는 엽산 대사를 억제하여 거대적혈모구성 빈혈과 점막염을 유발할 수 있으므로 folic acid 또는 folinic acid를 병용한다. 빈혈이 있다고 곧바로 엽산만 투여하지 말고 CBC와 MCV, 망상적혈구, 말초도말, vitamin B12, ferritin, LDH, bilirubin, haptoglobin, 신기능을 확인해 B12 결핍·용혈·출혈·신성빈혈을 감별한다. B12 결핍을 배제하지 않은 채 엽산만 투여하면 신경학적 손상이 지속될 수 있다.[37-2, 54-1]\n[참고지침] 2021 American College of Rheumatology 류마티스관절염 지침; ESPEN 염증성장질환 임상영양 지침(2023); ESPEN 미량영양소 지침(2024).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "MTX, hydro- 쓰고있는 사람 빈혈",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['hydro'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['hydro'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:28:41.759Z",
+   "chars": 600
+  }
+ ]
 }

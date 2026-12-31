@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "*ADL - 목욕하기 세수하기 옷 입기 / 화장실 사용 대소변 조절 / 이동하기 식사하기\n- ADL 먼저 나빠지는 것 - 목욕하기**\n- 시계 그리기 검사, MMSE\n- 도구적 일상생활 수행 능력 IADL - 몸단장, 집안일, 식사 준비, 약먹기, 금전관리, 전화사용\n- Timed Get Up and Go - 의자에서 일어나 3미터 걸은 뒤, 다시 돌아와 의자에 앉는데 걸리는 시간 - 10초 이내 수행하면 이동성 손상x\n답. 3) timed-up-and-go test",
- "explanation_source": "원문",
+ "explanation": "*ADL - 목욕하기 세수하기 옷 입기 / 화장실 사용 대소변 조절 / 이동하기 식사하기\n- ADL 먼저 나빠지는 것 - 목욕하기**\n- 시계 그리기 검사, MMSE\n- 도구적 일상생활 수행 능력 IADL - 몸단장, 집안일, 식사 준비, 약먹기, 금전관리, 전화사용\n- Timed Get Up and Go - 의자에서 일어나 3미터 걸은 뒤, 다시 돌아와 의자에 앉는데 걸리는 시간 - 10초 이내 수행하면 이동성 손상x\n답. 3) timed-up-and-go test\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 3) timed-up-and-go test**이다. 이 검사는 의자에서 일어나 3 m를 걸은 뒤 돌아와 앉는 방식으로, 보행·이동성과 동적 균형을 평가하므로 낙상평가에 적합하다.  \n[보강] 기존 해설의 “10초 이내면 정상”은 현재 임상 적용에서 지나치게 단정적이다. 일반적으로 12초 이상은 낙상위험 증가를 시사하는 기준으로 널리 사용되지만, 보행 보조기 사용, 환경, 수행 지시와 기능 수준을 함께 해석해야 한다. Thompson 검사는 아킬레스건, finger-to-nose 검사는 소뇌기능, Hawkins-Kennedy 검사는 어깨 충돌을 평가한다. 의자 일어나기 반복검사는 하지 근력 평가에 더 가깝다.  \n[참고지침] CDC STEADI 낙상예방 지침(2017); American Geriatrics Society/British Geriatrics Society 낙상 예방 지침(2011).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "get up and sit down test"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['finger']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['finger']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:32:29.228Z",
+   "chars": 474
+  }
+ ]
 }

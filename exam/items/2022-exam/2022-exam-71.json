@@ -5,8 +5,8 @@
  "options": [],
  "answer": "naloxone",
  "answer_source": "복원",
- "explanation": "오피오이드 중독은 호흡억제, 의식저하, 동공축소가 특징이며 모르핀 투여 중에도 과량이나 축적 시 나타날 수 있다. 길항제인 naloxone은 호흡억제 등 생명을 위협하는 증상에서 사용하지만 반감기가 짧아 재평가와 관찰이 필요하다. 금단 유발을 피하기 위해 용량은 임상 반응에 맞춰 조절하고 기도·호흡·순환을 우선 지원한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "오피오이드 중독은 호흡억제, 의식저하, 동공축소가 특징이며 모르핀 투여 중에도 과량이나 축적 시 나타날 수 있다. 길항제인 naloxone은 호흡억제 등 생명을 위협하는 증상에서 사용하지만 반감기가 짧아 재평가와 관찰이 필요하다. 금단 유발을 피하기 위해 용량은 임상 반응에 맞춰 조절하고 기도·호흡·순환을 우선 지원한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 틀림. 문항이 \"중독 증상\"을 묻는데 naloxone은 증상이 아니라 해독제임. 새 정답은 오피오이드 과량의 3대 징후인 동공축소(pinpoint pupil), 호흡억제, 의식저하임. 보기에 있다면 동공축소가 대표 답임.\n[보강] 기존 해설의 앞부분(호흡억제, 의식저하, 동공축소)은 정답 내용을 이미 담고 있음. 그런데 가답안에는 치료약을 적어 놓았으므로 해설과 가답안이 서로 어긋남. 서맥, 저혈압, 저체온, 장음 감소·변비, 요정체도 동반될 수 있음. 신부전 환자에서 모르핀의 활성 대사체(M6G)가 축적되어 독성이 생길 수 있음. 치료는 기도·호흡 확보가 우선이고, 호흡억제가 있으면 naloxone을 소량씩 적정함. 모르핀 지속 투여 환자는 급성 금단이 올 수 있어서임. 모르핀 지속형 제제는 naloxone 반감기가 짧아 반복 투여나 지속 주입과 관찰이 필요함.\n[참고지침] 이번에 직접 확인한 지침은 없고 일반 의학 지식으로 정리함. 일반적으로 참고하는 자료는 WHO 오피오이드 과량 관리 지침(2014)과 CDC 오피오이드 처방 지침(2022)임.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "모르핀을 투여 중인 환자에서 나타나는 중독 증상은?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:28:51.127Z",
+   "chars": 554
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "제공된 참고교재는 외상 후 비장파열의 임상 양상만 다루고 지방색전증에 관한 내용은 제시하지 않는다. 비장파열은 좌측 하부 늑골 골절 시 흔한 합병증으로 좌측 상복부 통증, 좌측 어깨 방사통, 저혈압과 빈맥 등 쇼크 증상을 동반할 수 있다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "제공된 참고교재는 외상 후 비장파열의 임상 양상만 다루고 지방색전증에 관한 내용은 제시하지 않는다. 비장파열은 좌측 하부 늑골 골절 시 흔한 합병증으로 좌측 상복부 통증, 좌측 어깨 방사통, 저혈압과 빈맥 등 쇼크 증상을 동반할 수 있다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안은 기록 없음. 복원문이 묻는 개념은 외상 후 지방색전증후군(FES)임. 다만 교통사고 병력만으로는 진단할 수 없어 원문 정답은 확정할 수 없음.[1][2]\n[보강] 대퇴골 등 장골 또는 골반 골절 후 대개 24~72시간에 저산소혈증, 의식 변화, 점상출혈이 나타나면 의심함. 세 소견이 모두 나타날 필요는 없으며, 치료는 산소 공급과 필요시 기계환기 등 지지요법이 중심임. 기존 해설의 비장파열은 복강 내 출혈과 쇼크를 설명하는 별개 진단으로, 지방색전증후군의 근거가 아님.[1][2]\n[참고지침] 미국 동부외상외과학회(EAST) 대퇴골 골절 고정 시점 지침(2014, 골절 처치 참고); BJA Education 「Fat embolism syndrome」(2021, 진단·치료 종설).[1][3]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-48"
+ "orig_id": "2022-exam-48",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:30:49.642Z",
+   "chars": 406
+  }
+ ]
 }

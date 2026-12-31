@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "가을철 열성질환은 렙토스피라증, 쯔쯔가무시병, 신증후군 출혈열을 포함한다. 렙토스피라증은 Leptospira 감염으로 잠복기 1~2주이며 발열·근육통·두통, 결막출혈, 황달·신부전이 나타날 수 있다. 쯔쯔가무시병은 Orientia tsutsugamushi 감염으로 발열·발진·가피와 림프절 종대가 특징이다. 신증후군 출혈열은 한탄바이러스 등과 관련되며 잠복기 2~4주이고 발열 후 저혈압·핍뇨·이뇨·회복의 경과를 보일 수 있다. 치료는 원인질환별 항생제 또는 대증·신대체요법으로 임상경과에 맞춰 시행한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "가을철 열성질환은 렙토스피라증, 쯔쯔가무시병, 신증후군 출혈열을 포함한다. 렙토스피라증은 Leptospira 감염으로 잠복기 1~2주이며 발열·근육통·두통, 결막출혈, 황달·신부전이 나타날 수 있다. 쯔쯔가무시병은 Orientia tsutsugamushi 감염으로 발열·발진·가피와 림프절 종대가 특징이다. 신증후군 출혈열은 한탄바이러스 등과 관련되며 잠복기 2~4주이고 발열 후 저혈압·핍뇨·이뇨·회복의 경과를 보일 수 있다. 치료는 원인질환별 항생제 또는 대증·신대체요법으로 임상경과에 맞춰 시행한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 개념상 정답은 **가피가 있는 급성 발열 환자에서 쯔쯔가무시병을 의심하고 doxycycline을 투여한다**이다. 가피는 진드기 유충에 의한 *Orientia tsutsugamushi* 감염을 시사하지만 항상 관찰되지는 않는다.[5][21]  \n[보강] Doxycycline은 비중증 성인에서 일반적으로 100 mg 하루 2회, 5~7일 투여가 근거가 있으며, 중증 환자는 장기부전·쇼크·뇌염 여부에 따라 입원 및 정맥치료가 필요하다. 중증 쯔쯔가무시병에서는 정맥 doxycycline과 azithromycin 병합이 단독요법보다 임상 복합결과를 개선했다.[3][6] 임신·소아에서는 azithromycin을 우선 고려할 수 있다.  \n[참고지침] 국내 쯔쯔가무시증 관리지침은 검색 결과에서 직접 확인되지 않음; 쯔쯔가무시병 치료 임상시험(2018, 2023) 및 국제 감염학 근거.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-74"
+ "orig_id": "2022-exam-74",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:31:01.966Z",
+   "chars": 472
+  }
+ ]
 }

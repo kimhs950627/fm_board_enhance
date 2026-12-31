@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "정답",
- "explanation": "[산부인과 / 감염내과]\n질염 및 기타 감염\n- 골반염 : 복부골반통증, 자궁경부 운동성 압통 ; 불임, 자궁외 임신, 만성 골반통증\n- 세균성 질염 : 생선 비린내, dx. KOH - tx. metronidazole, clindamycin cream\n- 트리코모나스 : 외음부 가려움, 배뇨통, 녹황색 분비물, strawberry cervix - tx. metronidazole, tinidazole\n*Metronidazole 투약 중 또는 투약 24시간 이내 금주\n- 캔디다 질염 : 치즈양상 분비물 - tx. Vuconazole [2022 인트]\n*임신 중 캔디다 : topical only - clotrimazole 질내 도포\n- 임질 : N. gonorrhea, 그람 음성 쌍구균, ceftriaxone IM + azithromycin, 파트너 치료 / 경구 1차 아님\n- 위축성 질염 : estrogen cream 1g 매일\n- HPV 억제요법 : 연 6회이상 재발 - 지속적 valacyclovir po\n=> 외음부 가려움, 치즈 모양, 두껍고 덩어리 - 칸디다 질염 - Vuconazole\n답. 3) Vuconazole",
- "explanation_source": "KMC",
+ "explanation": "[산부인과 / 감염내과]\n질염 및 기타 감염\n- 골반염 : 복부골반통증, 자궁경부 운동성 압통 ; 불임, 자궁외 임신, 만성 골반통증\n- 세균성 질염 : 생선 비린내, dx. KOH - tx. metronidazole, clindamycin cream\n- 트리코모나스 : 외음부 가려움, 배뇨통, 녹황색 분비물, strawberry cervix - tx. metronidazole, tinidazole\n*Metronidazole 투약 중 또는 투약 24시간 이내 금주\n- 캔디다 질염 : 치즈양상 분비물 - tx. Vuconazole [2022 인트]\n*임신 중 캔디다 : topical only - clotrimazole 질내 도포\n- 임질 : N. gonorrhea, 그람 음성 쌍구균, ceftriaxone IM + azithromycin, 파트너 치료 / 경구 1차 아님\n- 위축성 질염 : estrogen cream 1g 매일\n- HPV 억제요법 : 연 6회이상 재발 - 지속적 valacyclovir po\n=> 외음부 가려움, 치즈 모양, 두껍고 덩어리 - 칸디다 질염 - Vuconazole\n답. 3) Vuconazole\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 3) fluconazole**이다. 무취의 치즈양 분비물과 외음부 가려움·홍반·부종은 칸디다 외음질염에 전형적이다. 비임신 성인의 단순 감염에서는 fluconazole 150 mg 경구 1회가 선택지 중 적절하다.[13]  \n[보강] 실제 진료에서는 질분비물의 수산화칼륨(KOH) 현미경검사와 질 pH 확인이 권장된다. 외음부 부종·홍반이 광범위하거나 증상이 심하면 7–14일 국소 아졸 또는 fluconazole 72시간 간격 2회가 고려된다. 임신 중에는 경구 fluconazole을 피하고 국소 아졸 7일을 사용한다. 재발성·복잡성 감염은 배양 및 Candida 종 확인이 필요하다.  \n[참고지침] CDC 성매개감염 치료지침(2021); AWMF 외음질 칸디다증 지침(2021).[13][21]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "ciproﬂoxacin"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['ciprofloxacin', 'fluconazole']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['ciprofloxacin', 'fluconazole']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:32:29.217Z",
+   "chars": 419
+  }
+ ]
 }

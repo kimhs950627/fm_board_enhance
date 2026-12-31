@@ -5,8 +5,8 @@
  "options": [],
  "answer": "lorazepam",
  "answer_source": "복원",
- "explanation": "알코올 금단은 음주 중단 후 교감신경 항진, 불안, 진전, 발한, 경련, 섬망 등으로 나타난다. 금단 섬망은 생명을 위협할 수 있어 조기 평가와 벤조디아제핀 계열을 중심으로 한 치료가 원칙이다. 티아민 보충과 전해질 교정, 수분 상태 평가를 병행하고, 섬망에서는 로라제팜 등이 사용될 수 있으나 환자 상태에 따라 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "알코올 금단은 음주 중단 후 교감신경 항진, 불안, 진전, 발한, 경련, 섬망 등으로 나타난다. 금단 섬망은 생명을 위협할 수 있어 조기 평가와 벤조디아제핀 계열을 중심으로 한 치료가 원칙이다. 티아민 보충과 전해질 교정, 수분 상태 평가를 병행하고, 섬망에서는 로라제팜 등이 사용될 수 있으나 환자 상태에 따라 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **lorazepam**은 ‘알코올 금단 증후군’이 문제의 핵심이었다면 맞을 가능성이 높다. 다만 원문 증상과 보기가 복원되지 않아 특정 약제를 단정할 수 없으며, 개념적 정답은 **벤조디아제핀계 약물**이다. Lorazepam은 고령자나 간기능 저하 환자에서 특히 적절한 선택이다.[34-1, 52-1]\n[보강] 알코올 금단의 중등도 이상 증상, 금단경련 또는 섬망에서는 벤조디아제핀이 1차 치료이며, CIWA-Ar 또는 임상 상태에 따라 증상 유발 요법이나 고정 용량 요법을 적용한다. 간질환이 뚜렷하면 lorazepam 또는 oxazepam이 유리하고, 단순 불안·불면이나 취한 상태를 금단으로 오인해서는 안 된다. 저혈당, 감염, 두부손상, 간성뇌증, 약물중독을 함께 배제하며 티아민과 전해질 교정을 병행한다.[34-2, 43-1, 52-1]\n[참고지침] British Association for Psychopharmacology 알코올·약물 의존 약물치료 지침(2026); Canadian guideline for high-risk drinking and alcohol use disorder(2023).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "술먹고 상태 안 좋아진거 1",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['1'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['1'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:28:41.769Z",
+   "chars": 584
+  }
+ ]
 }

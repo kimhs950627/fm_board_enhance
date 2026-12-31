@@ -5,8 +5,8 @@
  "options": [],
  "answer": "CCB로 바꾸기",
  "answer_source": "원문",
- "explanation": "임신 중 ACEi는 태아 신장 발달 장애, 양수과소, 자궁 내 성장지연, 동맥관 개존 등과 관련되어 중단해야 한다. 임신성 고혈압에서는 methyldopa, nifedipine, hydralazine, labetalol 등 임신부 사용 가능한 약제로 전환을 고려한다. 약제 선택은 임신 주수, 혈압 정도, 단백뇨와 전자간증 위험을 함께 평가해 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "임신 중 ACEi는 태아 신장 발달 장애, 양수과소, 자궁 내 성장지연, 동맥관 개존 등과 관련되어 중단해야 한다. 임신성 고혈압에서는 methyldopa, nifedipine, hydralazine, labetalol 등 임신부 사용 가능한 약제로 전환을 고려한다. 약제 선택은 임신 주수, 혈압 정도, 단백뇨와 전자간증 위험을 함께 평가해 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 새 정답은 \"ACEi를 즉시 중단하고 임신 가능 항고혈압제(CCB: nifedipine, 또는 labetalol, methyldopa)로 변경\"임.\n[보강] ACOG는 임신 중 만성고혈압의 약물치료로 labetalol 또는 nifedipine을 다른 약보다 우선 권고하고, ACEi/ARB/직접 레닌 억제제/MRA는 일반적으로 권고하지 않음. 2025년 코호트 연구에서도 labetalol과 nifedipine의 효과·안전성이 비슷했음. 임신 확인 즉시 중단해야 함. 특히 2~3분기 노출은 태아 신기능 장애, 양수과소, 폐 저형성, 두개골 골화 장애와 관련됨. 투약 시작 기준은 ACOG 기준으로 SBP 160 이상 또는 DBP 110 이상임. 고혈압 임신부에게는 12~28주 사이에 저용량 aspirin 81mg 시작도 권고됨. 기존 해설의 \"hydralazine\"은 급성 중증 고혈압에 주로 쓰고 만성 유지약으로는 우선순위가 낮음. 그리고 \"임신성 고혈압\"이라고 한 부분은 기저 만성고혈압 환자로 보는 것이 정확함.[8][9][10]\n[참고지침] ACOG Practice Bulletin No. 203 만성 고혈압(2019), 대한고혈압학회 진료지침(임신 중 고혈압 항목)임. 후자는 이번에 직접 확인하지 못함.\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "ACEi 쓰던 여자 임신함",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['acei'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['acei'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:28:51.138Z",
+   "chars": 643
+  }
+ ]
 }

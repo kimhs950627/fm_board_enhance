@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[순환기내과]\n감염 심내막염 infective endocarditis\n- sx. : 발열 + 심장 증상\n- Prosthetic valve endocarditis (PVE) - S. epidermidis (수술 후 2개월 이내), Coagulase\nnegative Staphylococci (2-12개월), Streptococci (1년 이후)\n- 지역사회 m/c : 사슬알균\n- dx. : 혈액배양, 심초음파** - TTE (TEE 는 TTE negative 더라도 의심일 경우)\nEKG - upward concavity (U), V2-6 ST elevation\n- tx. : 항생제 - 호전 없거나 심부전, 합병증 있으면 수술\n=> 열, 심잡음, 발가락 Osler's node, 발바닥 Janeway lesion -> 심내막염 / 지역사회 사슬알균 m/c",
- "explanation_source": "원문",
+ "explanation": "[순환기내과]\n감염 심내막염 infective endocarditis\n- sx. : 발열 + 심장 증상\n- Prosthetic valve endocarditis (PVE) - S. epidermidis (수술 후 2개월 이내), Coagulase\nnegative Staphylococci (2-12개월), Streptococci (1년 이후)\n- 지역사회 m/c : 사슬알균\n- dx. : 혈액배양, 심초음파** - TTE (TEE 는 TTE negative 더라도 의심일 경우)\nEKG - upward concavity (U), V2-6 ST elevation\n- tx. : 항생제 - 호전 없거나 심부전, 합병증 있으면 수술\n=> 열, 심잡음, 발가락 Osler's node, 발바닥 Janeway lesion -> 심내막염 / 지역사회 사슬알균 m/c\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **맞음. 5) Staphylococci(포도알균)**. 보기 중에서는 특히 황색포도알균이 가능성이 높다. 다만 사진만으로 균종을 확정할 수는 없다.[7]\n\n[보강] 발바닥의 다발성 붉은 출혈성 반점은 **제인웨이 병변**에 합당하며, 발열·오한·심잡음과 함께 감염심내막염을 시사한다. 제인웨이 병변은 보통 통증이 없고, 오슬러 결절은 압통이 있는 결절이지만 사진만으로 통증 여부는 판별할 수 없다.[14] 기존 해설의 ST분절 상승은 심내막염의 진단 소견이 아니다. 미국심장협회의 2015년 지침은 의심 시 서로 다른 부위에서 혈액배양 3세트와 신속한 심장초음파를 권고한다.[4]\n\n[참고지침] 미국심장협회 성인 감염심내막염 지침, 2015년. 관련 한국 지침은 검색 결과에서 확인되지 않았다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "발에 <사진>과 같은 병변"
  ],
@@ -44,5 +44,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2022-training/p0071-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:33:48.283Z",
+   "chars": 403
+  }
  ]
 }

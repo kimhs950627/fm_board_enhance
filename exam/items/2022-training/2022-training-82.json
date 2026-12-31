@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "[호흡기내과]\n천식 asthma\n- 기도 염증, 과민성, 협착\n- sx. : 호흡곤란, 기침, wheezing, 가슴답답 ; 밤, 기상 직후 악화\n- 천식 악화 - rhinovirus, RSV, 알레르겐, 운동, 공기 오염 등\n- dx. : 폐기능 검사 기본, 증상 없으면 메타콜린 유발검사 (FEV1 감소 20%) / 증상 있으면 기관지 확장제 반응 검사 ; FEV1 증가 12%, 200mL 증가 하면 진단 (기도가역성)\n- tx. : prn SABA, 항류코트리엔제 -> **low-dose ICS -> +LABA -> medium -> high -> +oral corticosteroid\n- 천식 증상 조절 : 일주일 3회 주간증상, 야간증상, 일주일 3회 증상완화제, 활동제한 - 3개\ncf. ICS-포모테롤 formoterol - 2019 이후 더이상 prn SABA 권고 안함 (문제 바뀌나) [2022 인트 문제 바뀜]\n=> needed los ICS-formoterol -> daily low dose ICS 또는 needed ICS-formoterol -> low dose ICS/LABA -> mid dose ICS/LABA -> high dose ICS/LABA\n=> step up 필요 -> mid dose ICS/LABA (문제에 정확하게 없는 듯?)\n답. 3) 중간 용량 흡입 스테로이드-포모테롤** *그동안 매번 low dose ICS 였는데 이제 최신 지견 반영...",
- "explanation_source": "원문",
+ "explanation": "[호흡기내과]\n천식 asthma\n- 기도 염증, 과민성, 협착\n- sx. : 호흡곤란, 기침, wheezing, 가슴답답 ; 밤, 기상 직후 악화\n- 천식 악화 - rhinovirus, RSV, 알레르겐, 운동, 공기 오염 등\n- dx. : 폐기능 검사 기본, 증상 없으면 메타콜린 유발검사 (FEV1 감소 20%) / 증상 있으면 기관지 확장제 반응 검사 ; FEV1 증가 12%, 200mL 증가 하면 진단 (기도가역성)\n- tx. : prn SABA, 항류코트리엔제 -> **low-dose ICS -> +LABA -> medium -> high -> +oral corticosteroid\n- 천식 증상 조절 : 일주일 3회 주간증상, 야간증상, 일주일 3회 증상완화제, 활동제한 - 3개\ncf. ICS-포모테롤 formoterol - 2019 이후 더이상 prn SABA 권고 안함 (문제 바뀌나) [2022 인트 문제 바뀜]\n=> needed los ICS-formoterol -> daily low dose ICS 또는 needed ICS-formoterol -> low dose ICS/LABA -> mid dose ICS/LABA -> high dose ICS/LABA\n=> step up 필요 -> mid dose ICS/LABA (문제에 정확하게 없는 듯?)\n답. 3) 중간 용량 흡입 스테로이드-포모테롤** *그동안 매번 low dose ICS 였는데 이제 최신 지견 반영...\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 3은 맞다. 새 정답은 **3) 중간 용량 흡입 스테로이드-포모테롤**이다. 주간 증상이 주 3일이고 야간 각성·활동 제한이 있어 조절되지 않는 천식에 해당한다. FEV1 78%라는 비교적 보존된 폐기능만으로 치료를 유지하지 않는다.  \n[보강] 치료 증량 전 흡입기 사용법, 순응도, 흡연·비염 등 동반질환과 진단을 확인해야 한다. 현재 저용량 유지 및 필요 시 흡입 스테로이드-포모테롤에도 조절되지 않으므로 MART를 중간 용량으로 증량하는 것이 적절하다. 류코트리엔 조절제나 tiotropium은 우선 선택이 아니며, 조절 후 2~3개월 유지되면 최소 유효 단계로 감량한다.[6][10][14]  \n[참고지침] GINA 전략보고서 2026; BTS/NICE/SIGN 천식 지침 2024; NAEPP 천식 지침 2020.  \n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "유지 약제 중단 및 필요에 따른 저용량 흡입 스테로이드-포모테롤 사용"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['2.02', '2.32', '73', '78', '85'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['2.02', '2.32', '73', '78', '85'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:38:25.927Z",
+   "chars": 423
+  }
+ ]
 }

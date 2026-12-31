@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "[피부과]\n여드름 acne\n- tx. : 면포만 있으면 benzoyl peroxidase, 레티노이드 (*일광 화상, 임산부 금기), 아젤라산 / 염증성이면 항생제 (tetracyclin, erythromycin)\n- Acne conglobata : 남자, 중증 여드름 - 항생제는 초기 고용량 isotretinoin \n*소아 임산부는 erythromycin, clindamycin\n- 스테로이드 병터내주사 - 깊은 고름 물집, 결절의 크기 줄이기 위함 - 트리암시놀론\n- 광범위한 병터를 보이는 여드름에 쓰는 경구항생제로 테트라사이클린, 독시사이클린, 미노사이클린, 리메사이클린, 에리트로마이신, 아지트로마이신 등을 사용 [2022 인트]\n=> 나머지는 다 안맞는다, minocycline",
- "explanation_source": "원문",
+ "explanation": "[피부과]\n여드름 acne\n- tx. : 면포만 있으면 benzoyl peroxidase, 레티노이드 (*일광 화상, 임산부 금기), 아젤라산 / 염증성이면 항생제 (tetracyclin, erythromycin)\n- Acne conglobata : 남자, 중증 여드름 - 항생제는 초기 고용량 isotretinoin \n*소아 임산부는 erythromycin, clindamycin\n- 스테로이드 병터내주사 - 깊은 고름 물집, 결절의 크기 줄이기 위함 - 트리암시놀론\n- 광범위한 병터를 보이는 여드름에 쓰는 경구항생제로 테트라사이클린, 독시사이클린, 미노사이클린, 리메사이클린, 에리트로마이신, 아지트로마이신 등을 사용 [2022 인트]\n=> 나머지는 다 안맞는다, minocycline\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 정답은 4) minocycline임. 얼굴과 몸통에 걸친 염증성 여드름으로 경구 항생제가 필요한 상황이라면, 보기 중 미노사이클린이 가장 적절함.[4][5]\n\n[보강] 분포가 넓다는 사실만으로 중등도·중증을 확정할 수는 없으므로 염증성 구진·농포, 결절과 흉터 여부를 확인함. 미국피부과학회는 독시사이클린을 강하게, 미노사이클린을 조건부로 권고함. 경구 항생제는 단독으로 쓰지 않고 내성 억제를 위해 벤조일퍼옥사이드 등 국소제와 병용하며, 사용 기간을 최소화함. 기존 해설의 ‘초기 고용량 isotretinoin’은 일반 원칙이 아님. 이소트레티노인은 중증·흉터성 또는 표준 치료에 반응하지 않는 여드름에서 고려하는 별도 치료제임.[5]\n\n[참고지침] 미국피부과학회 여드름 진료지침(2024); 국내 참고: 대한의사협회지 「여드름의 약물요법」(2010, 종설).[4][5]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "TMP-SMX"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['ciprofloxacin']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['ciprofloxacin']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:32:33.283Z",
+   "chars": 453
+  }
+ ]
 }

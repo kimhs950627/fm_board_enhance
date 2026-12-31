@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "[외과] 내치핵 (Internal hemorrhoid) : Dentate line 상부, 통증 거의 없음 - 1단계 (출혈만), 2단계 (prolapse 되었다가 자연적으로 들어감), 3단계 (손으로 집어 넣어야), 4단계 (손으로 넣어도 안들어감) - Tx. : 1단계 (식습관 개선), 2단계 (고무밴드결찰술)*** 3, 4단계 (수술적 치핵절제술) cf. 외치핵 (External hemorrhoid) : 통증 동반, thrombosis 있으면 severe pain, anal fissure => FM Board review 에서는 1-2단계가 온수좌욕으로 답으로 되어 있습니다",
- "explanation_source": "원문",
+ "explanation": "[외과] 내치핵 (Internal hemorrhoid) : Dentate line 상부, 통증 거의 없음 - 1단계 (출혈만), 2단계 (prolapse 되었다가 자연적으로 들어감), 3단계 (손으로 집어 넣어야), 4단계 (손으로 넣어도 안들어감) - Tx. : 1단계 (식습관 개선), 2단계 (고무밴드결찰술)*** 3, 4단계 (수술적 치핵절제술) cf. 외치핵 (External hemorrhoid) : 통증 동반, thrombosis 있으면 severe pain, anal fissure => FM Board review 에서는 1-2단계가 온수좌욕으로 답으로 되어 있습니다\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답은 2) 온수좌욕(보존적 치료).\n[보강] 무통성 출혈과 배변 후 저절로 들어가는 탈출이면 Goligher 2도 내치핵임. 초치는 섬유소, 수분 섭취와 좌욕 등 보존요법임. 고무밴드결찰은 보존요법에 실패한 1~3도에서 시행하는 외래 시술이라 초치로는 부적절함. 기존 해설의 \"2단계는 고무밴드결찰술\"은 초치 기준으로는 부정확함. 수술은 3~4도나 시술 실패 때 시행함. 냉동요법은 현재 거의 쓰지 않음. 국소 질산염은 치열에 쓰는 약제임. 35세 여성이라도 출혈이 지속되면 대장 병변 배제 여부를 고려함.\n[참고지침] 대한대장항문학회 치핵 진료 권고안, ASCRS Hemorrhoid Guideline 2024.\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "고무결찰요법",
   "국소질산염 도포"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:33:01.011Z",
+   "chars": 364
+  }
+ ]
 }

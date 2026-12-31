@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "연하곤란은 구강기·인두기·식도기로 나누어 접근하며, 인두기 장애에서는 구개와 인두 근육의 운동·감각 및 구역반사 경로를 함께 평가한다. 흡인, 기침, 비음, 영양저하 여부를 확인하고 신경학적 원인과 구조적 병변을 감별하기 위해 후두경 및 삼킴검사를 고려한다. 치료는 원인 교정과 흡인 예방, 식이 조절 및 재활을 병행한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "연하곤란은 구강기·인두기·식도기로 나누어 접근하며, 인두기 장애에서는 구개와 인두 근육의 운동·감각 및 구역반사 경로를 함께 평가한다. 흡인, 기침, 비음, 영양저하 여부를 확인하고 신경학적 원인과 구조적 병변을 감별하기 위해 후두경 및 삼킴검사를 고려한다. 치료는 원인 교정과 흡인 예방, 식이 조절 및 재활을 병행한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 개념적으로 연하곤란은 **설인신경(제9뇌신경)과 미주신경(제10뇌신경)의 병변**에서 발생한다. 단일 신경을 고르는 문항에서 구역반사의 구심성 장애나 인두 감각 소실을 묻는다면 제9뇌신경이 답이 될 수 있으나, 인두·후두 근육의 운동과 기도 보호 장애는 주로 제10뇌신경 병변과 관련된다.  \n[보강] 제9뇌신경은 인두 및 후설부 감각과 경돌인두근 운동을 담당하고, 제10뇌신경은 대부분의 인두·후두 근육, 성대 폐쇄와 기침을 담당한다. 따라서 “연하곤란=9번”으로 단정하면 불완전하며, 비음·구개마비·쉰목소리·흡인 여부로 IX/X 병변을 구분해야 한다.[8]  \n[참고지침] *The Effect of Cranial Nerve Stimulation on Swallowing* (2020); *Brainstem and vagal dysfunction in pharyngoesophageal and esophageal dysphagia* (2026).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-108"
+ "orig_id": "2022-exam-108",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:29:54.734Z",
+   "chars": 509
+  }
+ ]
 }

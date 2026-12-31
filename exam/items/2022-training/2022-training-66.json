@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "Premature atrial contractions, PACs\n- 심전도상 비정상 모양의 P파가 조기에 나타나거나 P-P간격, P-R간격이 늘어난다. QRS파형과 간격은 정상으로 나타난다. \n- 정상인에서도 흔히 나타나며 술, 담배, 카페인 류, 교감신경자극제, 피로, 긴장, 흥분, 수면부족, 심질환(심방비대, 심부전증, 심근경색 등 허혈성 심질환, 심막염 등), 기타 질환(전해질 불균형, 혈액의 알칼리화, 산소부족) 등에 의해 발생될 수 있다. \n- sx. : 대부분 증상이 없으며 간혹 가슴이 두근거림을 호소하는 경우가 있다. \n- tx. : 유발 질환이 없는 경우엔 대부분 치료는 필요 없다. 베라파밀이나 베타차단제가 사용될 수 있다.\n=> P파 1번 빠르게 나타남, QRS 정상 -> PAC\ncf. ventricular premature contractions (VPC) : P, QRS 모두 이상하게 크게 나타남",
- "explanation_source": "원문",
+ "explanation": "Premature atrial contractions, PACs\n- 심전도상 비정상 모양의 P파가 조기에 나타나거나 P-P간격, P-R간격이 늘어난다. QRS파형과 간격은 정상으로 나타난다. \n- 정상인에서도 흔히 나타나며 술, 담배, 카페인 류, 교감신경자극제, 피로, 긴장, 흥분, 수면부족, 심질환(심방비대, 심부전증, 심근경색 등 허혈성 심질환, 심막염 등), 기타 질환(전해질 불균형, 혈액의 알칼리화, 산소부족) 등에 의해 발생될 수 있다. \n- sx. : 대부분 증상이 없으며 간혹 가슴이 두근거림을 호소하는 경우가 있다. \n- tx. : 유발 질환이 없는 경우엔 대부분 치료는 필요 없다. 베라파밀이나 베타차단제가 사용될 수 있다.\n=> P파 1번 빠르게 나타남, QRS 정상 -> PAC\ncf. ventricular premature contractions (VPC) : P, QRS 모두 이상하게 크게 나타남\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞을 가능성이 높다. ② premature atrial contractions(조기심방수축)**.\n\n[보강] 그림의 아래쪽 리듬 유도에서 정상 박동보다 일찍 나오는 좁은 QRS파가 관찰되어 조기심방수축에 합당하다. 다만 사진 해상도가 낮아 조기 P파의 형태는 확정하기 어렵다. 기존 해설의 “PR 간격이 늘어난다”는 조기심방수축의 필수 조건이 아니며, 심실조기수축도 P파와 QRS파가 **모두 크게 나타나는 것**으로 정의하지 않는다. 발열·근육통은 알렌드로네이트와 관련될 수 있으나, 이 심전도만으로 약물과 조기수축의 인과관계를 확정할 수 없다.[17]\n\n[참고지침] 이번 검색에서 조기심방수축의 심전도 판독을 직접 다루는 한국·국제 지침은 확인되지 않았다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "심전도 <사진>"
  ],
@@ -37,5 +37,14 @@
  "rewrite_reject": "token_mismatch missing=['alendronate'] extra=[]",
  "images": [
   "exam/images/2022-training/p0076-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:34:09.214Z",
+   "chars": 386
+  }
  ]
 }

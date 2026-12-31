@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "[정형외과 / 류마티스내과]\n건선 관절염 psoriatic arthritis\n- 건선 환자에서 발생하는 자가면역 및 자가염증성 특징\n- RF(-), DIP joint 침범, spine, SI joint 침범, 특징적 방사선 소견, 가족력\n- 평균 발생연령 37세\n- sx. : 관절염 polyarthritis, 손톱 변화 (90%, pitting, yellowish discoloration of the nail margin, hyperkeratosis)\n- dx. : ESR, CRP 상승, RF (-)\n- tx. : anti-TNF alpha agent\n답. 3) psoriatic arthritis**",
- "explanation_source": "KMC",
+ "explanation": "[정형외과 / 류마티스내과]\n건선 관절염 psoriatic arthritis\n- 건선 환자에서 발생하는 자가면역 및 자가염증성 특징\n- RF(-), DIP joint 침범, spine, SI joint 침범, 특징적 방사선 소견, 가족력\n- 평균 발생연령 37세\n- sx. : 관절염 polyarthritis, 손톱 변화 (90%, pitting, yellowish discoloration of the nail margin, hyperkeratosis)\n- dx. : ESR, CRP 상승, RF (-)\n- tx. : anti-TNF alpha agent\n답. 3) psoriatic arthritis**\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 3은 맞다. 새 정답은 **3) 건선관절염**이다. 손톱 건선성 변화, 원위지관절염, 손가락 단축을 동반한 dactylitis, 천장관절염, RF 음성 및 whiskering은 건선관절염의 전형적 조합이다.  \n[보강] 피부에 명백한 건선이 없어도 손발톱 변화와 관절·척추 침범으로 임상적으로 강하게 의심할 수 있다. 류마티스관절염은 주로 대칭성 MCP·PIP 관절염을 보이며 DIP 침범과 골증식은 비전형적이다. 통풍은 요산 수치만으로 확진하지 않으며, 반응성관절염은 최근 감염과 enthesitis가 핵심이다. 활동성 말초관절염과 불량 예후 인자가 있으면 신속한 csDMARD가 권고되며, MTX·leflunomide·sulfasalazine 중 선택한다.[37][44]  \n[참고지침] EULAR 건선관절염 약물치료 권고안 2023; GRAPPA 건선관절염 권고안 2021.  \n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "rheumatoid arthritis"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['nsaid'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['nsaid'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:38:25.945Z",
+   "chars": 454
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "젊은 운동선수의 견관절 전방탈구는 외전·외회전 자세에서 발생하는 경우가 많고, 정복 후에도 재탈구 위험이 높다. 정복 전후로 액와신경 등 신경혈관 상태를 확인하고, 정복 후에는 연령과 활동 수준에 맞춘 고정과 재활을 시행한다. 재발성 탈구나 구조적 병변이 의심되면 영상검사와 정형외과 평가를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "젊은 운동선수의 견관절 전방탈구는 외전·외회전 자세에서 발생하는 경우가 많고, 정복 후에도 재탈구 위험이 높다. 정복 전후로 액와신경 등 신경혈관 상태를 확인하고, 정복 후에는 연령과 활동 수준에 맞춘 고정과 재활을 시행한다. 재발성 탈구나 구조적 병변이 의심되면 영상검사와 정형외과 평가를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안이 없고 보기도 없어서 개념 수준으로만 확정함. 가장 가능성 높은 답은 전방탈구 때 생기는 Bankart 병변(전하방 관절와순 박리)과 Hill-Sachs 병변, 그리고 액와신경 손상 확인임.\n[보강] 기존 해설은 대체로 맞지만 두 가지가 부족함. 첫째, 투구 동작의 late cocking 단계(외전·외회전)에서 전방불안정성이 생김. 둘째, 젊은 운동선수는 비수술적 치료 후 재탈구율이 매우 높아서 조기 관절경 Bankart 봉합술을 적극 고려함. 정복 전후에 견갑하부 감각(액와신경)과 요골맥박을 확인하고, 방사선(AP, Y-view, axillary view)으로 골절과 Hill-Sachs 병변을 평가함. 구조적 병변 평가에는 MR 관절조영술을 씀. 이 문항은 보기가 복원되지 않아 정답 보기는 미확정임.\n[참고지침] 지침이 아닌 AAOS 및 일반 정형외과 교과서 수준 개념임. 한국 전용 지침은 확인하지 못했음.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "야구선수 우측 견관절 전방탈구",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:29:17.627Z",
+   "chars": 474
+  }
+ ]
 }

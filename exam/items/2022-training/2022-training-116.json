@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "[신경과]\n본태떨림 essential tremor\n- 활동성 떨림 - 빠른 진동, 운동성, 경직x, 교형이상x\n- 떨림 유발 약물 - Metoclopramide, Levosulpiride, fluoxetine, valproic acid\n- tx. : 설명 안심 - beta blocker (propranolol), 항경련제 (primidone)\n=> action tremor 로 본태성 떨림에 가까움 - BB",
- "explanation_source": "원문",
+ "explanation": "[신경과]\n본태떨림 essential tremor\n- 활동성 떨림 - 빠른 진동, 운동성, 경직x, 교형이상x\n- 떨림 유발 약물 - Metoclopramide, Levosulpiride, fluoxetine, valproic acid\n- tx. : 설명 안심 - beta blocker (propranolol), 항경련제 (primidone)\n=> action tremor 로 본태성 떨림에 가까움 - BB\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답: 2) 프로프라놀롤.\n[보강] 음주 후 호전 및 반동 악화, 가족력, 자세성·운동성 양손 떨림, 정상 TSH·ceruloplasmin으로 본태떨림(essential tremor) 진단됨. AAN 및 MDS 근거기반 리뷰 모두 상지 본태떨림 1차 약제로 propranolol과 primidone을 권고함. Gabapentin(4번)은 2차 선택지이며 levodopa(1번)는 파킨슨병, penicillamine(5번)은 윌슨병 치료제, diazepam(3번)은 비권고임. 처방 전 천식·서맥·방실차단 등 베타차단제 금기 확인이 필요함.[1][2][3]\n[참고지침] AAN Treatment of Essential Tremor Guideline Update (2011), MDS Evidence-Based Review of Treatments for Essential Tremor (2019).\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "페니실라민"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.34', '0.70', '1.12', '1.24', '1.77'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.34', '0.70', '1.12', '1.24', '1.77'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:32:51.652Z",
+   "chars": 465
+  }
+ ]
 }

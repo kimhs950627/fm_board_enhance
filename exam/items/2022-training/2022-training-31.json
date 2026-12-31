@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "답",
- "explanation": "[피부과]\n일광 화상 sunburn\n- 일광욕 후, 발적, 통증, 처음 붉다가 부종, 수포\n- tx. : indomethacin (NSAIDs) / 피부과에서는 칼라민 로션, 스테로이드\n=> 문제는 '얼굴에 사용 가능한 스테로이드' 묻는거고 왕족... 1% hydrocortisone (level 7)\n0.05% clobetasol cream (5단계), 1% hydrocortisone cream (7단계), 0.1% triamcinolone\nointment (4단계), 0.1% methylprednisolone lotion (4단계)",
- "explanation_source": "원문",
+ "explanation": "[피부과]\n일광 화상 sunburn\n- 일광욕 후, 발적, 통증, 처음 붉다가 부종, 수포\n- tx. : indomethacin (NSAIDs) / 피부과에서는 칼라민 로션, 스테로이드\n=> 문제는 '얼굴에 사용 가능한 스테로이드' 묻는거고 왕족... 1% hydrocortisone (level 7)\n0.05% clobetasol cream (5단계), 1% hydrocortisone cream (7단계), 0.1% triamcinolone\nointment (4단계), 0.1% methylprednisolone lotion (4단계)\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답은 1) 1% hydrocortisone.\n[보강] 안면은 피부가 얇아 흡수율이 높음. 그래서 저역가 스테로이드를 단기간만 쓰는 것이 원칙임. 이 증례는 일광 노출 후 생긴 가려운 홍반으로, 다형일광진 같은 광과민 피부염에 가까움. 기존 해설의 \"일광화상\" 분류는 통증, 수포가 없어 정확하지 않음. clobetasol 0.05%는 최고역가(1군, 초강력)라 기존 해설의 \"5단계\"는 틀림. desoximetasone 0.25%는 고역가, triamcinolone 0.1%와 methylprednisolone aceponate는 중간~고역가임. 이들은 안면에 부적절함. 장기 사용 시 위축, 모세혈관확장, 스테로이드 주사비(rosacea)양 피부염 위험이 있음. 햇빛 차단을 병행함.\n[참고지침] 대한피부과학회 접촉피부염, 광피부질환 관련 진료 권고, AAD topical corticosteroid 사용 원칙(potency 분류 기준).\n\n위 내용은 별도 검색 없이 기억하는 지식으로 작성했음. 그래서 [n] 인용 표시는 붙이지 못했고, 지침명과 연도는 최신 개정판과 다를 수 있음. 특히 3번은 보기 구성 때문에 판단이 갈릴 수 있음.\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "0.1% triamcinolone acetonide",
   "0.1% methylprednisolone aceponate"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:33:01.033Z",
+   "chars": 601
+  }
+ ]
 }

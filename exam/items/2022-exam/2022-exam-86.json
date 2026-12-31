@@ -5,8 +5,8 @@
  "options": [],
  "answer": "immunoglobulin",
  "answer_source": "원문",
- "explanation": "길랑-바레 증후군은 위장관이나 상기도 감염 후 발생하며 상하지 위약감과 이상감각이 하지에서 상지로 진행하는 말초신경 질환이다. 심부건반사 소실이 동반될 수 있고 호흡곤란 등 중증 진행을 확인해야 한다. 치료 원칙은 Immunoglobulin 또는 Plasmapheresis이며 두 치료는 병용하지 않는다. 진행 정도와 호흡기능을 모니터링하면서 합병증을 관리하고 중증근무력증, LEMS 등 신경이음부 질환과 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "길랑-바레 증후군은 위장관이나 상기도 감염 후 발생하며 상하지 위약감과 이상감각이 하지에서 상지로 진행하는 말초신경 질환이다. 심부건반사 소실이 동반될 수 있고 호흡곤란 등 중증 진행을 확인해야 한다. 치료 원칙은 Immunoglobulin 또는 Plasmapheresis이며 두 치료는 병용하지 않는다. 진행 정도와 호흡기능을 모니터링하면서 합병증을 관리하고 중증근무력증, LEMS 등 신경이음부 질환과 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 ‘immunoglobulin’은 맞다. 새 정답은 ‘정맥 면역글로불린(IVIG); 단, 혈장교환도 동등한 대안이며 두 치료의 병용은 권장하지 않음’이다.  \n[보강] 길랑-바레증후군에서는 진행성 근력저하, 보행 불능, 연수·호흡근 침범 또는 자율신경 불안정성이 있으면 IVIG 또는 혈장교환을 고려한다. 치료 선택과 별개로 호흡능력, 연하, 기침, 자율신경 변화를 반복 평가해야 하며, 급격한 호흡저하·연하장애·빈맥성 부정맥은 중환자 감시가 필요한 소견이다. 단순 하지 마비와 심부건반사 소실만으로 중증도를 판단할 수 없으며, 척수병변·중증근무력증·보툴리즘·진드기마비도 감별한다.  \n[참고지침] European Academy of Neurology/Peripheral Nerve Society 길랑-바레증후군 지침 2023; American Academy of Neurology 진료 권고.[34-1]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "하지 마비, 심부건반사 소실(길랑바레)",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:36:51.346Z",
+   "chars": 465
+  }
+ ]
 }

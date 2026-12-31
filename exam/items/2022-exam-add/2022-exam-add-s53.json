@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "철결핍 빈혈은 Hb와 Hct 감소, MCV 감소, MCH와 MCHC 감소를 보이며 혈청 페리틴과 철은 감소하고 TIBC는 증가한다. 만성질환 빈혈은 염증성 단백질인 페리틴이 정상 또는 증가하고 TIBC는 정상이며 MCV는 정상이거나 약간 감소한다. 두 빈혈은 철 저장량과 철결합능의 차이로 감별한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "철결핍 빈혈은 Hb와 Hct 감소, MCV 감소, MCH와 MCHC 감소를 보이며 혈청 페리틴과 철은 감소하고 TIBC는 증가한다. 만성질환 빈혈은 염증성 단백질인 페리틴이 정상 또는 증가하고 TIBC는 정상이며 MCV는 정상이거나 약간 감소한다. 두 빈혈은 철 저장량과 철결합능의 차이로 감별한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 새 정답은 **만성질환(염증) 빈혈**이다. 폐질환과 같은 만성 염증 상태에서 발생한 정상구성·정상색소성 빈혈이라면 이 진단이 가장 적절하다.  \n[보강] 철결핍 빈혈은 대개 ferritin 및 혈청 철 감소, TIBC 증가를 보이지만 초기에는 MCV가 정상일 수 있다. 반면 만성질환 빈혈은 혈청 철·트랜스페린 포화도 감소, TIBC 감소 또는 정상, ferritin 정상 또는 증가가 전형적이다. 염증이 있으면 ferritin만으로 철결핍을 배제할 수 없으므로 CRP와 transferrin saturation을 함께 해석해야 하며, ferritin <100 ng/mL 또는 TSAT <20%이면 혼합성 철결핍을 고려한다.[5][8]  \n[참고지침] ECCO-ESGAR 진단지침(2018), 미국혈액학회 철결핍 진단지침(2026), 영국혈액학회 철결핍 지침(2024).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-53"
+ "orig_id": "2022-exam-53",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:30:43.564Z",
+   "chars": 466
+  }
+ ]
 }

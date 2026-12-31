@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "[산부인과] 유방울혈\n- 젖의 양이 급속도로 증가하거나, 적당한 수유 안하면\n- sx. : 화끈거림, 단단, 통증 - 산욕열\n- tx. : 동반된 감염 체크, 유방 찜질, 마사지, 자주 수유하면 저절로 가라앉음\n유방염, 유선염 mastitis\n- S. aureus m/c, Streptococcus viridans\n- sx. : 압통, 국소발열, 몸살\n- tx. : 고름 형성전 빠르게 항생제 - 페니실린, 세팔로스포린 - cephalexin\n*모유 수유는 지속\ncf. 유선염, 유방농양, 유두균열, B/C 간염 보균자 - 수유 지속 *아테놀 투여 - 수유 중단\n=> 유선염보다는 유방울혈에 가까움, 답 3",
- "explanation_source": "산부인과",
+ "explanation": "[산부인과] 유방울혈\n- 젖의 양이 급속도로 증가하거나, 적당한 수유 안하면\n- sx. : 화끈거림, 단단, 통증 - 산욕열\n- tx. : 동반된 감염 체크, 유방 찜질, 마사지, 자주 수유하면 저절로 가라앉음\n유방염, 유선염 mastitis\n- S. aureus m/c, Streptococcus viridans\n- sx. : 압통, 국소발열, 몸살\n- tx. : 고름 형성전 빠르게 항생제 - 페니실린, 세팔로스포린 - cephalexin\n*모유 수유는 지속\ncf. 유선염, 유방농양, 유두균열, B/C 간염 보균자 - 수유 지속 *아테놀 투여 - 수유 중단\n=> 유선염보다는 유방울혈에 가까움, 답 3\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답은 3) 유방마사지. 산후 3일, 양측성 유방 그득함·압통, 미열(37.9도), 발적 없음, 백혈구 정상 → 유방염이 아닌 유방울혈(breast engorgement)임.\n[보강] 유방울혈은 통상 산후 2~7일에 양측 유방 전체가 단단하게 부풀며 발생하고, 미열은 동반 가능하나 고열·국소 발적·한쪽 집중 통증이 있으면 유방염을 의심해야 함. 치료의 핵심은 수유 지속과 유방 비움이며, 수유 전 온찜질과 유방마사지를 시행하고 필요시 진통제(이부프로펜 등)를 사용함. 유방염으로 진행하면 S. aureus 등 감염에 대해 수유를 유지하면서 항생제를 쓰고, 농양 형성 시 배농이 필요함. 본 증례는 발적 없고 전신염증 소견이 없으므로 항생제·흡인 불필요함.[1][2][3]\n[참고지침] 아이사랑포털 산후 유방관리(보건복지부), ABM Clinical Protocol #20 Engorgement\n\n\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "산부인과+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "유방 바늘흡인"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['12.0', '180000', '9000', 'mm3'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['12.0', '180000', '9000', 'mm3'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "label": "Perplexity kimik3thinking",
+   "at": "2026-12-31T16:36:12.163Z",
+   "chars": 464
+  }
+ ]
 }

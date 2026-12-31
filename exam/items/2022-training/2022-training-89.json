@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "정답",
- "explanation": "[내분비내과]\n*당뇨병 환자의 저혈당 : 인슐린 너무 많거나, 외부 포도당 감소, 인슐린-비의존성 포도당 사용 (운동) 증가, 인슐린 감수성 증가, 내인성 포도당 생성 감소, 인슐린 제거율 감소 (신부전) - 당뇨병성 신증 m/i\n- DM med : 1. Insulin secretagogue : s/e 저혈당, 체중증가\n1) Sulfonylurea (Glimepiride)\n2) Non-SU : Meglitinide (Repaglinide) - 빠른 작용, 식후 혈당 조절에 효과적\n=> 저혈당 이후 현재 회복된 상태, 저혈당 유발할 수 있는 약제인 sulfonylurea 를 중단",
- "explanation_source": "원문",
+ "explanation": "[내분비내과]\n*당뇨병 환자의 저혈당 : 인슐린 너무 많거나, 외부 포도당 감소, 인슐린-비의존성 포도당 사용 (운동) 증가, 인슐린 감수성 증가, 내인성 포도당 생성 감소, 인슐린 제거율 감소 (신부전) - 당뇨병성 신증 m/i\n- DM med : 1. Insulin secretagogue : s/e 저혈당, 체중증가\n1) Sulfonylurea (Glimepiride)\n2) Non-SU : Meglitinide (Repaglinide) - 빠른 작용, 식후 혈당 조절에 효과적\n=> 저혈당 이후 현재 회복된 상태, 저혈당 유발할 수 있는 약제인 sulfonylurea 를 중단\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 3번 sulfonylurea 중단**이다. 중증 저혈당으로 의식소실이 발생했고, HbA1c가 6.5%로 낮으며 인슐린이 상승해 sulfonylurea에 의한 내인성 고인슐린혈증이 가장 타당하다.  \n[보강] 포도당 투여로 회복해도 sulfonylurea 효과가 지속되면 재발할 수 있으므로 관찰과 반복 혈당 측정이 필요하다. 반복 또는 포도당에 불응하는 저혈당이면 octreotide를 추가할 수 있지만, 이 문항처럼 단회 회복 후 우선 조치는 원인 약제 중단이다. 인슐린 추가와 albumin·ARB는 부적절하다.[6][10][20]  \n[참고지침] 미국당뇨병학회(ADA) Standards of Care 2024; 미국임상내분비학회(AACE) 당뇨병 종합관리지침 2022; sulfonylurea 중독 치료 문헌 2015.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "ARB 추가"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.8', '1', '1.2', '10.2', '100'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.8', '1', '1.2', '10.2', '100'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:38:25.702Z",
+   "chars": 433
+  }
+ ]
 }

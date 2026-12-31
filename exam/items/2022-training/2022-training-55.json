@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "류마티스성 다발근통 Polymyalgia rheumatica, PMR\n- 목, 어깨, 고관절 통증 - Temporal arteritis\n- dx. : ESR, CRP 증가\n- tx. : Prednisone - NSAIDs 는 효과 없다\n=> PMR, steroid",
- "explanation_source": "KMC",
+ "explanation": "류마티스성 다발근통 Polymyalgia rheumatica, PMR\n- 목, 어깨, 고관절 통증 - Temporal arteritis\n- dx. : ESR, CRP 증가\n- tx. : Prednisone - NSAIDs 는 효과 없다\n=> PMR, steroid\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **약제 선택으로는 맞다. 정답은 3) prednisone**이다. 다만 시야 흐림이 동반된 이 환자는 단순 PMR이 아니라 시력 위협을 동반한 거대세포동맥염으로 보아야 한다.  \n[보강] 고령, 새 두통, 두피 압통, 턱 파행, 발열, 빈혈, 매우 높은 ESR·CRP는 거대세포동맥염에 합당하다. 시각 증상이 있으면 측두동맥 생검이나 영상검사를 기다리지 말고 즉시 고용량 글루코코르티코이드를 시작해야 한다. 실제 임상에서는 시력 위협이 명확하면 정맥 methylprednisolone pulse를 고려하고, 그렇지 않더라도 고용량 경구 prednisone을 지체 없이 투여한다. Aspirin이나 sumatriptan은 시력 소실 예방을 위한 초기 치료가 아니다.[32]  \n[참고지침] 2021 ACR/Vasculitis Foundation 거대세포동맥염 지침; 2018 EULAR 대혈관혈관염 권고; 2020 BSR 거대세포동맥염 지침.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "isosorbide mononitrate"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0', '1', '10', '135', '13500'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0', '1', '10', '135', '13500'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:37:39.422Z",
+   "chars": 488
+  }
+ ]
 }

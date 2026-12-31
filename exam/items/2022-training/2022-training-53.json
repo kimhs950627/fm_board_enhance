@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "고혈압\n- 가정 135/85, 24시간 주간 135/85, 야간 120/70, 24시간 평균 130/80\n- 2회 측정했을 때 둘다 나와야\ncf. 일차성 알도스테론증 : 저K, 고혈압 - aldosterone renin ratio -> 확진 iv saline loading test\ncf. 갈색세포종 : 두통, 고혈압 - urine metanephrine test\n- tx. : 'ABCD' - ACEi/ARB, BB, CCB, diuretics\n*약제 선택\n(1) 관상동맥, 빈맥, AD - BB\n(2) 말초혈관, 80세 이상 노인, 뇌졸중 - CCB\n(3) 나머지 ACEi/ARB 우선\ncf. 보통 병용 : ACEi+CCB\n** 금기 : ACEi - 임신, 혈관부종 / BB - 천식, 심한 서맥 / CCB - 서맥 / Diuretics - 통풍, 저칼륨혈증",
- "explanation_source": "원문",
+ "explanation": "고혈압\n- 가정 135/85, 24시간 주간 135/85, 야간 120/70, 24시간 평균 130/80\n- 2회 측정했을 때 둘다 나와야\ncf. 일차성 알도스테론증 : 저K, 고혈압 - aldosterone renin ratio -> 확진 iv saline loading test\ncf. 갈색세포종 : 두통, 고혈압 - urine metanephrine test\n- tx. : 'ABCD' - ACEi/ARB, BB, CCB, diuretics\n*약제 선택\n(1) 관상동맥, 빈맥, AD - BB\n(2) 말초혈관, 80세 이상 노인, 뇌졸중 - CCB\n(3) 나머지 ACEi/ARB 우선\ncf. 보통 병용 : ACEi+CCB\n** 금기 : ACEi - 임신, 혈관부종 / BB - 천식, 심한 서맥 / CCB - 서맥 / Diuretics - 통풍, 저칼륨혈증\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) losartan**이다. 당뇨병, 고혈압, 요 알부민-크레아티닌 비 50 mg/g이 동반되어 알부민뇨가 있는 당뇨병성 신장질환 위험군이다.  \n[보강] ACE 억제제 또는 ARB가 알부민뇨 감소와 신장 보호를 위해 우선 권고된다. Losartan은 통풍 환자에서 요산을 증가시키지 않는 장점도 있다. Hydrochlorothiazide는 통풍을 악화시킬 수 있고, bisoprolol은 천식에서 우선 선택이 아니다. 혈압이 160/100 mmHg 이상이면 초기 2제 요법을 고려하지만, 이 문항의 보기 중 적절한 단일 약제는 losartan이다.[14][23]  \n[참고지침] 대한당뇨병학회 당뇨병 진료지침 2023; KDIGO 당뇨병-만성콩팥병 지침 2022; ADA 당뇨병 표준진료 2025.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "hydrochlorothiazide",
   "losartan"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:37:39.404Z",
+   "chars": 419
+  }
+ ]
 }

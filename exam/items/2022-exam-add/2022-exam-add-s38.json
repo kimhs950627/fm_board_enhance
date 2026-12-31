@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "백선은 피부사상균 감염으로 Trichophyton, Microsporum, Epidermophyton이 원인이 되며 KOH 검사와 진균 배양으로 진단한다. M.canis 감염은 Wood lamp에서 황녹색 형광을 보이고, 머리백선은 황녹색, 어루러기는 황금색, 홍색음선은 붉은 산호빛 형광으로 요약된다. 땀을 많이 흘린 뒤 발생한 피부 병변에서는 진균성 피부질환을 감별하는 것이 중요하다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "백선은 피부사상균 감염으로 Trichophyton, Microsporum, Epidermophyton이 원인이 되며 KOH 검사와 진균 배양으로 진단한다. M.canis 감염은 Wood lamp에서 황녹색 형광을 보이고, 머리백선은 황녹색, 어루러기는 황금색, 홍색음선은 붉은 산호빛 형광으로 요약된다. 땀을 많이 흘린 뒤 발생한 피부 병변에서는 진균성 피부질환을 감별하는 것이 중요하다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 가답안 기록이 없어 정오를 판정할 수 없습니다. 복원된 단서대로라면 정답 개념은 어루러기(전풍)입니다.\n[보강] \n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-38"
+ "orig_id": "2022-exam-38",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:30:37.585Z",
+   "chars": 71
+  }
+ ]
 }

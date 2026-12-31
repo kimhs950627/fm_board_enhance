@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "Methotrexate는 항엽산제로 folate 결핍을 유발해 대적혈구성 빈혈을 일으킬 수 있다. 말초혈액에서 MCV 증가, 과분엽 호중구, 망상적혈구 감소가 보이고 LDH와 간접 빌리루빈 상승이 동반될 수 있다. B12 결핍과 감별이 필요하며 신경학적 증상 유무와 혈청 B12, folate를 확인한다. folate 결핍이 확인되면 경구 folate 보충을 고려하고 MTX 사용 상황과 용량을 함께 검토한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "Methotrexate는 항엽산제로 folate 결핍을 유발해 대적혈구성 빈혈을 일으킬 수 있다. 말초혈액에서 MCV 증가, 과분엽 호중구, 망상적혈구 감소가 보이고 LDH와 간접 빌리루빈 상승이 동반될 수 있다. B12 결핍과 감별이 필요하며 신경학적 증상 유무와 혈청 B12, folate를 확인한다. folate 결핍이 확인되면 경구 folate 보충을 고려하고 MTX 사용 상황과 용량을 함께 검토한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 해설의 핵심은 **맞다**. Methotrexate(MTX)는 엽산 대사를 억제하여 거대적혈모구성 빈혈·범혈구감소를 일으킬 수 있다. 다만 새 정답은 **B12 결핍을 먼저 배제하면서 MTX 관련 엽산결핍을 평가하고, MTX를 중단·조정하며 엽산을 보충하는 것**이다.[1]  \n[보강] CBC, MCV, 망상적혈구, 혈청 B12·엽산, 간·신장기능을 확인한다. 엽산만 투여하면 B12 결핍의 빈혈은 호전되어도 신경손상이 진행할 수 있다. 저용량 MTX에서는 엽산 또는 folinic acid 병용이 독성을 줄이며, 임상적으로 유의한 빈혈·백혈구감소·혈소판감소가 있으면 MTX 독성으로 보고 즉시 중단 또는 감량을 검토한다.[84][67]  \n[참고지침] American College of Rheumatology 류마티스관절염 치료 가이드라인, 2021; ESPEN 염증성장질환 임상영양 가이드라인, 2023.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "# mtx 투여 중인 사람 folate deficiency anemia",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['anemia', 'deficiency', 'folate'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['anemia', 'deficiency', 'folate'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:28:59.199Z",
+   "chars": 464
+  }
+ ]
 }

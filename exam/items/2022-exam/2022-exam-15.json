@@ -5,8 +5,8 @@
  "options": [],
  "answer": "2",
  "answer_source": "복원",
- "explanation": "NNT는 한 명의 환자에서 치료 효과를 보기 위해 치료해야 하는 환자 수로, 시험군과 대조군의 부정적 사건 발생률 차이의 역수이다. 절대위험감소가 5%라면 NNT는 1/0.05로 계산한다. NNH는 한 예의 위해가 나타날 때까지 치료받은 환자 수로, 위해 발생률 차이의 역수로 구한다. 임상에서는 NNT와 NNH를 함께 비교해 치료 이득과 위해를 직관적으로 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "NNT는 한 명의 환자에서 치료 효과를 보기 위해 치료해야 하는 환자 수로, 시험군과 대조군의 부정적 사건 발생률 차이의 역수이다. 절대위험감소가 5%라면 NNT는 1/0.05로 계산한다. NNH는 한 예의 위해가 나타날 때까지 치료받은 환자 수로, 위해 발생률 차이의 역수로 구한다. 임상에서는 NNT와 NNH를 함께 비교해 치료 이득과 위해를 직관적으로 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 가답안 '2'는 오답으로 판단됨. 위험차(ARR)가 5%(0.05)이면 NNT = 1/0.05 = 20이므로 정답은 20이 되어야 함. 보기가 복원되지 않아 정확한 보기 번호는 확인 불가하나, 보기에 '20'이 있다면 그것이 정답임.\n[보강] 기존 해설의 개념 설명은 맞는데 정작 가답안(2)과 모순됨—해설 자체가 'NNT는 1/0.05'라고 적혀 있으므로 계산하면 20이 나오는데 가답안만 2로 기재된 모순 상태임. 명확히 오류임을 지적함. 정리하면 NNT = 1/|ARR|이며, 치료군 사건율 10%, 대조군 15%라면 ARR = 0.05, NNT = 20임. 소수점이 생기면 올림(ceil) 처리하는 것이 원칙임(예: ARR 8% → 1/0.08 = 12.5 → NNT 13). NNH도 같은 방식으로 위해 발생률 차이의 역수로 계산하고, 치료 결정 시 NNT와 NNH를 함께 제시해 이득-위해를 비교함.\u001d 시험에서는 '몇 명을 치료해야 1명의 추가 이득이 생기는가'라는 문구가 나오면 NNT임을 확인할 것.\n[참고지침] 2022 가정의학(한국가정의학회 교과서) 근거중심의학 단원, Cochrane/EBM 표준 개념\n\n\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "NNT 구하는 문제 5% 차이나서",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['nnt'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['nnt'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "label": "Perplexity kimik3thinking",
+   "at": "2026-12-31T16:29:15.705Z",
+   "chars": 583
+  }
+ ]
 }

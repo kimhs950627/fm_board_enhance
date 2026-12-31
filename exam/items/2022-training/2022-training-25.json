@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "간질성 폐질환 Interstitial Lung Disease ILD\n- sx. : 마른기침, 호흡곤란 - 양측 폐하부 수포음음\n- dx. : ESR, CRP, LDH - CXR 에서 bilateral reticular pattern\nHRCT - diffuse ground glass pattern, 말기 cystic area (honeycomb pattern)\nPFT - VC, TLC 감소, FEV1/FVC 정상 또는 증가\n- tx. : Glucocortiucoid\ncf. KMLE 에 똑같은 문제가 있네요... 2019 2권 호흡기 p.261",
- "explanation_source": "원문",
+ "explanation": "간질성 폐질환 Interstitial Lung Disease ILD\n- sx. : 마른기침, 호흡곤란 - 양측 폐하부 수포음음\n- dx. : ESR, CRP, LDH - CXR 에서 bilateral reticular pattern\nHRCT - diffuse ground glass pattern, 말기 cystic area (honeycomb pattern)\nPFT - VC, TLC 감소, FEV1/FVC 정상 또는 증가\n- tx. : Glucocortiucoid\ncf. KMLE 에 똑같은 문제가 있네요... 2019 2권 호흡기 p.261\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. ⑤ 사이질폐질환**이 가장 적절하다.\n\n[보강] 진행성 운동 시 호흡곤란과 마른기침, 양측 들숨 말기 미세 수포음, 운동 후 산소포화도 저하가 근거다. 사진에서는 양측 폐하부에 경미한 망상 음영이 의심되지만, 이것만으로 아형이나 벌집폐를 확진할 수는 없다.[3] 석면증도 사이질폐질환의 한 종류이나, 이 사례에는 석면 노출력이 제시되지 않아 ②를 특정할 근거가 부족하다. 기존 해설의 **스테로이드를 일률적인 치료로 제시한 부분은 부정확**하다. 원인과 아형에 따라 치료가 다르며 특발성 폐섬유증에는 항섬유화 치료가 사용된다.[12] 고해상도 흉부 CT, 폐기능·확산능 검사와 직업·환경 노출력 확인이 필요하다.[4][5] 최근 악화와 운동 시 포화도 84%를 고려하면 당일 평가와 감염·폐색전증 등 동반 원인 감별이 적절하다.\n\n[참고지침] 미국흉부학회·유럽호흡기학회 등 특발성 폐섬유증 진료지침 2022; 미국흉부학회 등 과민성 폐렴 진단지침 2020. 국내 지침은 검색 결과에서 확인되지 않았다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "가슴 X-선 <사진>"
  ],
@@ -42,5 +42,14 @@
   "기관지확장증",
   "사이질폐질환"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:33:01.054Z",
+   "chars": 525
+  }
+ ]
 }

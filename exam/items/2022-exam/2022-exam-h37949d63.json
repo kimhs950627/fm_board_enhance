@@ -5,8 +5,8 @@
  "options": [],
  "answer": "뇌동맥류 파열",
  "answer_source": "원문",
- "explanation": "갑작스러운 심한 두통에 의식 소실과 경부강직이 동반되면 지주막하출혈, 특히 뇌동맥류 파열을 먼저 의심한다. 무거운 물건을 드는 등 발살바 동작이 유발 요인이 될 수 있고, 발열이 없어도 감염성 뇌막염과 감별이 필요하다. 이런 red flag 두통에서는 즉시 비조영 뇌CT를 시행하고, 필요하면 요추천자나 혈관영상으로 추가 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "갑작스러운 심한 두통에 의식 소실과 경부강직이 동반되면 지주막하출혈, 특히 뇌동맥류 파열을 먼저 의심한다. 무거운 물건을 드는 등 발살바 동작이 유발 요인이 될 수 있고, 발열이 없어도 감염성 뇌막염과 감별이 필요하다. 이런 red flag 두통에서는 즉시 비조영 뇌CT를 시행하고, 필요하면 요추천자나 혈관영상으로 추가 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **뇌동맥류 파열은 임상적으로 타당**하다. 다만 보기가 없으므로 더 정확한 정답 개념은 **동맥류성 지주막하출혈(aSAH)**이며, 동맥류 파열 여부는 혈관영상으로 확정한다. 갑작스러운 최대 강도의 두통, 의식소실, 경부강직은 감염성 수막염보다 지주막하출혈을 우선 의심하게 하는 소견이다.[40]  \n[보강] 즉시 비조영 뇌CT를 시행하고, CT가 음성이거나 진단 불충분한데 의심도가 높으면 증상 발생 시점에 따라 요추천자 또는 CT혈관조영술을 추가한다. 확진 후에는 CT혈관조영술 또는 디지털감산혈관조영술로 원인 동맥류를 확인한다. 발열이 없다는 사실은 지주막하출혈을 배제하지 않으며, 단순 긴장성 두통이나 편두통으로 판단하면 안 된다.[40][61]  \n[참고지침] 2023 AHA/ASA Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage; 2022 Lancet review on spontaneous subarachnoid hemorrhage.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "갑자기 발생한 두통이 있고, 어제 무거운 물건을 들다가 의식 소실이 있었으며, 이후 목 강직과 두통이 있다. 혈압 160/90, 발열 없음",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:29:04.814Z",
+   "chars": 545
+  }
+ ]
 }

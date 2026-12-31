@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "급성 심부전 증후군에 해당하는 증례이다. 4) 급성 심부전 초기에 환자가 졸증 및 심한 울혈 소견 보이는 경우에 morphine의 사용은 단기간 심부전 증상 조절에 도움을 줄 수 있다. Kang S-M. Medical Treatment of Acute Decompensated Heart Failure Syndrome. Korean Journal of Medicine 2015;88(2):121.",
- "explanation_source": "원문",
+ "explanation": "급성 심부전 증후군에 해당하는 증례이다. 4) 급성 심부전 초기에 환자가 졸증 및 심한 울혈 소견 보이는 경우에 morphine의 사용은 단기간 심부전 증상 조절에 도움을 줄 수 있다. Kang S-M. Medical Treatment of Acute Decompensated Heart Failure Syndrome. Korean Journal of Medicine 2015;88(2):121.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **5번 nitrate는 현재 기준으로 틀렸다**. 혈압 90/60 mmHg인 급성 폐부종에서 nitrate는 저혈압을 악화시킬 수 있다. 따라서 엄밀한 현재 임상 답은 **보기 없음**이다. 4번 morphine은 과거 해설처럼 급성 심부전의 표준 치료로 인정되지 않으며, 단지 극심한 불안·통증의 선택적 완화에 한정된다.[39][51]  \n[보강] 급성 폐부종 자체에는 정맥 루프이뇨제와 산소화·호흡보조가 기본이지만, 이 환자처럼 수축기 혈압이 낮으면 심인성 쇼크 여부와 저관류를 먼저 평가한다. 저관류가 있으면 혈관수축제 또는 수축촉진제와 집중치료가 필요하며, nitrate·비침습적 양압환기도 혈역학적 악화 여부를 보며 신중히 적용한다.[37][54][55]  \n[참고지침] 2022 AHA/ACC/HFSA heart failure guideline; 2022 ACEP acute heart failure clinical policy; 2024 EFIM acute heart failure guidance.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "answer_conflict"
@@ -32,5 +32,14 @@
   "nitrate"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['min'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['min'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:29:04.822Z",
+   "chars": 525
+  }
+ ]
 }

@@ -10,8 +10,8 @@
  ],
  "answer": "Denosumab",
  "answer_source": "원문",
- "explanation": "cr 2.1이지 않았나요ㅜ 그래서 zoleronate alendronate빼고 70세넘어서 serm빼고 denosumab 햇네요. eGFR 28 이었습니다",
- "explanation_source": "원문",
+ "explanation": "cr 2.1이지 않았나요ㅜ 그래서 zoleronate alendronate빼고 70세넘어서 serm빼고 denosumab 햇네요. eGFR 28 이었습니다\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **Denosumab(3번)**은 제시된 신기능(eGFR 28 mL/min/1.73 m²)을 전제로 하면 타당하다. Alendronate와 zoledronate는 일반적으로 eGFR 35 미만에서 피하며, raloxifene은 주로 척추골절 예방 약제로 고령의 고위험 환자에서 우선 선택이 아니다. 다만 실제로는 척추골절과 T-score −3대이므로 골절 초고위험군으로 전문의 평가 및 골형성제도 고려한다.[5-1, 12-1, 25-1]\n[보강] Denosumab은 신배설 약물이 아니어서 대안이지만, 진행된 만성콩팥병에서는 중증 저칼슘혈증 위험이 증가한다. 투여 전 칼슘·인·마그네슘·25-hydroxyvitamin D와 치과 상태를 확인하고, 칼슘·비타민 D를 보충하며 투여 후 저칼슘혈증을 감시한다. 중단하거나 투여가 지연되면 반동성 척추골절을 막을 후속 항흡수제 계획이 필요하다.[3-1, 5-1]\n[참고지침] 대한골대사학회 골다공증 진료지침(2022); Endocrine Society 폐경 후 골다공증 약물치료 지침(2019); European osteoporosis guideline(2018).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -28,5 +28,14 @@
   "Zoledronate"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['lumbar', 'raloxifen', 'x-ray'] extra=['raloxifene']"
+ "rewrite_reject": "token_mismatch missing=['lumbar', 'raloxifen', 'x-ray'] extra=['raloxifene']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:28:41.750Z",
+   "chars": 580
+  }
+ ]
 }

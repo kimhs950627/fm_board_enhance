@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[혈액내과]\n거대적혈모구 빈혈 (Megaloblastic anemia) : folic acid (vit.B9), cobalamin (vit.B12) 부족\nfolic acid def. (섭취부족, 산양젖, 신경학적 증상o), cobalamin def. (채식주의자, 위절제술, 신경학적 증상x)\n임상 양상 : 설염 glossitis, sore tongue ; PBS - Hypersegmented neutrophil\n치료 : cobalamin 먼저 투여, folate",
- "explanation_source": "원문",
+ "explanation": "[혈액내과]\n거대적혈모구 빈혈 (Megaloblastic anemia) : folic acid (vit.B9), cobalamin (vit.B12) 부족\nfolic acid def. (섭취부족, 산양젖, 신경학적 증상o), cobalamin def. (채식주의자, 위절제술, 신경학적 증상x)\n임상 양상 : 설염 glossitis, sore tongue ; PBS - Hypersegmented neutrophil\n치료 : cobalamin 먼저 투여, folate\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **틀리다. 정답은 4) cyanocobalamin 투여**이다.  \n[보강] 위전절제술 후에는 내인자와 위산이 소실되어 장기간 후에도 비타민 B12 결핍이 발생할 수 있다. 거대적혈구성 빈혈(MCV 112 fL), 백혈구·혈소판 감소, 말초 감각이상과 무기력은 거대적아구성 빈혈 및 신경학적 B12 결핍에 합당하다. 신경학적 증상이 있으므로 혈청 B12, methylmalonic acid, homocysteine을 확인하되 치료를 지연하지 않고 비경구 cyanocobalamin을 우선 고려한다. 엽산만 투여하면 빈혈은 호전되어도 신경손상이 진행할 수 있다. 수혈은 혈역학적 불안정이나 심한 증상이 없으면 우선 치료가 아니다.[8][10]  \n[참고지침] NICE 비타민 B12 결핍 지침, 2024; 비만대사수술 영양·대사 지침, 2020.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "erythropoietin 투여"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['112', '140000', '28', '3900', '79'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['112', '140000', '28', '3900', '79'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:37:21.220Z",
+   "chars": 434
+  }
+ ]
 }

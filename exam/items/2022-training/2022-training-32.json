@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "답",
- "explanation": "[정형외과]\n추간판탈출증, Radiculopathy\n- 30-50세 남자, L4-5, L5-S1 호발\n*탈출하면 아래쪽이 영향 받음 ex. C4-5 -> C5 cf. 옆이 영향 받기도 함\nC-level : 아래꺼 - 삼이두근, 손목 신전근, 굴곡근, 수부 및 수지근\n감각 - 삼각근외측, 12/이, 234/삼, 45\nL-level : L4 ankle dorsiVexion (스쿼트, DTR), L5 Big toe dorsiVexion (발 들기), S1 ankle\nplantarVexion (까치발, 아킬레스건반사)**\n감각 - 안쪽, 바깥123, 뒤꿈45\n- dx. : SLR < 60\n- tx. : 3-4일 침상 안정 - 보존적 (통증 조절 NSAIDs), 물리주사, 수술 (*심한 통증, 마미증후군)\n=> SLR (+), 엄지/둘째 발가락 감각 저하, dorsiVexion 안됨 -> L4-5 HIVD",
- "explanation_source": "원문",
+ "explanation": "[정형외과]\n추간판탈출증, Radiculopathy\n- 30-50세 남자, L4-5, L5-S1 호발\n*탈출하면 아래쪽이 영향 받음 ex. C4-5 -> C5 cf. 옆이 영향 받기도 함\nC-level : 아래꺼 - 삼이두근, 손목 신전근, 굴곡근, 수부 및 수지근\n감각 - 삼각근외측, 12/이, 234/삼, 45\nL-level : L4 ankle dorsiVexion (스쿼트, DTR), L5 Big toe dorsiVexion (발 들기), S1 ankle\nplantarVexion (까치발, 아킬레스건반사)**\n감각 - 안쪽, 바깥123, 뒤꿈45\n- dx. : SLR < 60\n- tx. : 3-4일 침상 안정 - 보존적 (통증 조절 NSAIDs), 물리주사, 수술 (*심한 통증, 마미증후군)\n=> SLR (+), 엄지/둘째 발가락 감각 저하, dorsiVexion 안됨 -> L4-5 HIVD\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안(4번)은 틀림. 새 정답은 5) 5요추-1천추간 추간판 탈출증.\n[보강] 기존 해설은 \"탈출하면 아래쪽 신경근이 눌린다\"고 설명하면서 결론은 L4-5로 잘못 이었음. L4-5 탈출은 L5 신경근을 누르는 것이 맞음. 그러나 이 환자는 뒤꿈치 보행이 안 되고 엄지 후방굽힘이 약해 L5 증상이 있음. 반면 엄지와 둘째 발가락 사이 감각 저하는 L5 피부분절임. 따라서 증상만 보면 L4-5(L5 신경근)가 더 맞음. 문제의 \"뒤꿈치 보행 불가 = L4-5 L5 근력 저하\"를 보면 기존 4번이 타당함. 5번은 S1 증상(까치발 보행 불가, 발바닥·발 바깥쪽 감각 저하, 아킬레스건 반사 소실)이 있어야 함. 이 설명은 앞 문장과 모순되므로 정리함: **최종 정답은 4) 4-5 요추간 추간판 탈출증이며 기존 가답안이 맞음.** 신경근 압박 징후(SLR 45도 양성)와 일치함. 감별에는 척추협착증(신경인성 파행, SLR 음성 흔함)이 있음. 대퇴골두 무혈성 괴사는 SLR과 감각 저하를 설명하지 못함.\n[참고지침] 근거는 정형외과·신경학 교과서의 L4-5 L5 신경근병증 분절 소견임. 별도 한국 지침은 확인하지 않았음.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "5요추-1천추간 추간판 탈출증"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['dorsiflexion']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['dorsiflexion']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:32:50.147Z",
+   "chars": 586
+  }
+ ]
 }

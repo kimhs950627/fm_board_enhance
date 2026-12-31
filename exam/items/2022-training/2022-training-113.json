@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "[혈액내과] 철결핍 빈혈 iron deficiency anemia\n- sx. : 일반 빈혈 증상\n- dx. : CBC, PB smear 에서 hypochromic RBC\n- tx. : oral iron\n- 경구용 철분제 - 공복, 취침시 복용 / 오렌지 주스, 고기, 생선 같이 복용 (방해 제산제, H2 RA, PPI, quinolone 등) s/e 오심, 변비, 설사\nelemental iron 으로 매일 200mg 복용 권장\nferritin 50 정도까지, 2-6개월 지속\n***IDA vs. ACD : ferritin 정상/증가이면 IDA 아님 (ferritin < 30 / ferritin > 100)\n- 농축 적혈구 수혈 : Hb < 7g/dL\n만성질환 빈혈 ACD\n- 대부분 혈색소 10-11 정도\n- tx. : 기저 질환 치료, 적혈구조혈자극인자 EPO (만성 간질환)\n=> Hb 9.8, MCV 80 으로 normo, iron 28 이나 ferritin 이 정상 이상 -> 만성질환빈혈\n답. 4) 만성질환빈혈",
- "explanation_source": "원문",
+ "explanation": "[혈액내과] 철결핍 빈혈 iron deficiency anemia\n- sx. : 일반 빈혈 증상\n- dx. : CBC, PB smear 에서 hypochromic RBC\n- tx. : oral iron\n- 경구용 철분제 - 공복, 취침시 복용 / 오렌지 주스, 고기, 생선 같이 복용 (방해 제산제, H2 RA, PPI, quinolone 등) s/e 오심, 변비, 설사\nelemental iron 으로 매일 200mg 복용 권장\nferritin 50 정도까지, 2-6개월 지속\n***IDA vs. ACD : ferritin 정상/증가이면 IDA 아님 (ferritin < 30 / ferritin > 100)\n- 농축 적혈구 수혈 : Hb < 7g/dL\n만성질환 빈혈 ACD\n- 대부분 혈색소 10-11 정도\n- tx. : 기저 질환 치료, 적혈구조혈자극인자 EPO (만성 간질환)\n=> Hb 9.8, MCV 80 으로 normo, iron 28 이나 ferritin 이 정상 이상 -> 만성질환빈혈\n답. 4) 만성질환빈혈\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 보기 중 가장 타당함. 새 정답: 4) 만성질환빈혈. 단, 제시된 검사만으로 원인을 확정할 수는 없음.\n\n[보강] 트랜스페린 포화도는 28÷345로 약 8%여서 적혈구 생성에 이용할 철이 부족함. 페리틴 172 ng/mL는 단독 절대적 철결핍빈혈보다 저장철을 충분히 이용하지 못하는 상태를 시사함. 다만 총철결합능이 정상 상한에 가깝고, 고혈압·당뇨병만으로 만성질환빈혈을 진단할 수는 없음. 기존 해설의 ‘페리틴 정상·상승이면 철결핍이 아님’은 잘못된 단정임. 실제로는 크레아티닌·추정 사구체여과율과 CRP를 확인해 신장질환·염증 및 철결핍 동반 가능성을 평가함.[4]\n\n[참고지침] 영국소화기학회 성인 철결핍빈혈 관리 지침(2021, 2026년 재검토).[4][5]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "엽산결핍증에 의한 빈혈"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0', '0.8', '10', '141', '150'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0', '0.8', '10', '141', '150'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:32:06.481Z",
+   "chars": 390
+  }
+ ]
 }

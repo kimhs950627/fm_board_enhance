@@ -5,8 +5,8 @@
  "options": [],
  "answer": "아침 첫 담배 언제 피냐",
  "answer_source": "복원",
- "explanation": "흡연 의존도는 하루 흡연량뿐 아니라 첫 담배까지의 시간, 금연 시도와 금단 증상, 강한 갈망 등을 함께 평가한다. 아침 첫 담배를 피우는 시점이 빠를수록 니코틴 의존도가 높은 것으로 해석한다. Fagerström 테스트 같은 도구를 활용해 의존도를 정량화하고 금연 상담과 약물 치료 필요성을 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "흡연 의존도는 하루 흡연량뿐 아니라 첫 담배까지의 시간, 금연 시도와 금단 증상, 강한 갈망 등을 함께 평가한다. 아침 첫 담배를 피우는 시점이 빠를수록 니코틴 의존도가 높은 것으로 해석한다. Fagerström 테스트 같은 도구를 활용해 의존도를 정량화하고 금연 상담과 약물 치료 필요성을 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 새 정답은 \"아침에 일어나서 첫 담배를 언제 피우는가\"(기상 후 첫 흡연까지의 시간)임.\n[보강] 기상 후 첫 흡연까지의 시간(TTFC)은 Fagerström 니코틴 의존도 검사(FTND)의 첫 문항이며, 단일 문항으로는 의존도를 가장 잘 반영함. FTND의 예측 타당도 상당 부분이 이 문항에서 나옴. 금연 후 재발과도 관련되어, 기상 5분 이내 흡연자는 절반이 7일 안에 재발함. 선택지에 하루 흡연량이 같이 있으면 둘 다 의존도 지표임. 다만 단일 문항 중에는 TTFC가 더 우수함. TTFC와 하루 흡연량 두 문항을 합친 것이 HSI(0~6점)이고, FTND는 6문항 0~10점임. 기존 해설의 \"빠를수록 의존도 높음\"은 타당함. 5분 이내, 6~30분, 31~60분, 60분 초과로 구분함.[5][6][7]\n[참고지침] Fagerström FTND(Heatherton 1991), HSI, Baker 등(2007)임. 한국 금연 진료지침에서도 FTND를 사용함.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "담배 의존도를 확인하는 질문은?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:28:51.114Z",
+   "chars": 507
+  }
+ ]
 }

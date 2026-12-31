@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "[감염내과 / 소아청소년과]\nHenoch-Schonlein purpura (헤노흐-쉔라인 자반병) : 전신성 혈관염, 상기도 감염 선행 - 피부 자반증, 복통, 관절증상, 신증상 - IgA 50% 정도 증가 - 치료는 대증치료, Prednisone (관절통, 복부 통증 완화)\n; Hematuria, Skin, Purpura, Pain (abdomen, joints)\ncf. Idiopathic thrombocytopenic purpura (ITP) : 어린 아이, 바이러스 감염 - 출혈, 자반, 신비대x, 림프비대x, PLT 만 감소 - 치료는 prednisolone, IVIG, splenectomy\nThrombotic thrombocytopenic purpura (TTP) : 혈소판 감소, 보라색 발진, 빈혈, 단백뇨, 혈뇨 ; AKI 동반되기도 - PLT 감소, PBS - 원인 질환 치료, 혈장 교환술, Prednisone, splenectomy\n피부근염 (Dermatomyositis) : 근력 저하에 앞서 매우 특징적인 피부 발진이 먼저 - 윗눈꺼풀의 붓기와 함께 자주색을 띠는 헬리오트로프 발진(heliotrope rash)과, 얼굴이나 가슴의 붉은 발진, 주먹을 쥐었을 때 손등 부위의 홍반과 피부가 보랏빛이 되면서 벗겨지는 고트론 징후(Gottron sign)\n=> ESR, Cr mild elevation, purpra, abd. pain, ankle pain, 감기약 - HSP",
- "explanation_source": "원문",
+ "explanation": "[감염내과 / 소아청소년과]\nHenoch-Schonlein purpura (헤노흐-쉔라인 자반병) : 전신성 혈관염, 상기도 감염 선행 - 피부 자반증, 복통, 관절증상, 신증상 - IgA 50% 정도 증가 - 치료는 대증치료, Prednisone (관절통, 복부 통증 완화)\n; Hematuria, Skin, Purpura, Pain (abdomen, joints)\ncf. Idiopathic thrombocytopenic purpura (ITP) : 어린 아이, 바이러스 감염 - 출혈, 자반, 신비대x, 림프비대x, PLT 만 감소 - 치료는 prednisolone, IVIG, splenectomy\nThrombotic thrombocytopenic purpura (TTP) : 혈소판 감소, 보라색 발진, 빈혈, 단백뇨, 혈뇨 ; AKI 동반되기도 - PLT 감소, PBS - 원인 질환 치료, 혈장 교환술, Prednisone, splenectomy\n피부근염 (Dermatomyositis) : 근력 저하에 앞서 매우 특징적인 피부 발진이 먼저 - 윗눈꺼풀의 붓기와 함께 자주색을 띠는 헬리오트로프 발진(heliotrope rash)과, 얼굴이나 가슴의 붉은 발진, 주먹을 쥐었을 때 손등 부위의 홍반과 피부가 보랏빛이 되면서 벗겨지는 고트론 징후(Gottron sign)\n=> ESR, Cr mild elevation, purpra, abd. pain, ankle pain, 감기약 - HSP\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 2) Henoch-Schönlein purpura**, 현재 명칭으로는 **IgA 혈관염(IgA vasculitis)**이다. 사진의 양측 하지에 주로 분포하는 자반과 정상 혈소판, 복통·설사·발목 관절통의 동반은 전형적이다. 혈청 IgA가 정상이어도 IgA 혈관염을 배제하지 못한다.\n\n[보강] 기존 해설의 “IgA가 약 50%에서 증가한다”는 설명은 진단에 필수적인 소견이 아니므로 부정확하다. 진단은 혈소판감소가 없는 자반을 필수로 하고 복부 증상, 관절 증상, 신장 침범 또는 IgA 침착성 조직소견 중 하나가 동반되는 임상 기준으로 판단한다. Cr 1.5 mg/dL는 12세에서 신기능 저하 가능성이 있어 단순 피부형이 아니라 **IgA 혈관염 신염 또는 급성신손상**을 우선 평가해야 한다. 소변검사, 단백/크레아티닌비, 혈압, 추정사구체여과율을 확인하고 소아신장 전문의 협진을 고려한다. 혈소판감소와 용혈성 빈혈이 없어 ITP·TTP·HUS 가능성은 낮지만, 설사와 신기능 저하가 있으므로 말초혈액도말, LDH, 빌리루빈, 합토글로빈을 확인할 수 있다. 신기능 저하가 확인되면 신장생검을 신속히 고려한다.[3,9,11]\n\n[참고지침] KDIGO IgAN·IgA 혈관염 임상진료지침 2025; IPNA 소아 IgA 신병증·IgA 혈관염 신염 권고 2024; EULAR/PRINTO/PRES SHARE 권고 2019; 중국소아과학회 소아 IgA 혈관염 지침 2025.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -35,5 +35,14 @@
  "rewrite_reject": "token_mismatch missing=['0', '1.5', '10000', '113', '20'] extra=[]",
  "images": [
   "exam/images/2022-training/p0117-1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:31:49.605Z",
+   "chars": 739
+  }
  ]
 }

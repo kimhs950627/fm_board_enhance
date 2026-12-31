@@ -5,8 +5,8 @@
  "options": [],
  "answer": "carbamazepine",
  "answer_source": "원문",
- "explanation": "식사나 하품 같은 구강·안면 움직임에 의해 유발되는 짧고 찌릿한 얼굴 통증은 삼차신경통의 전형적 양상으로, 혈관에 의한 삼차신경 압박 등 원인을 감별한다. 진단은 임상 양상이 중심이며, 다발성 경화증이나 종양 등 이차 원인을 시사하는 신경학적 이상이 있으면 영상검사를 고려한다. 치료 원칙은 발작성 통증을 줄이는 약물 치료가 우선이고, 대표적으로 carbamazepine이나 oxcarbazepine 같은 항경련제를 사용한다. 약물 반응이 부족하거나 부작용이 있으면 신경차단술이나 수술적 치료를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "식사나 하품 같은 구강·안면 움직임에 의해 유발되는 짧고 찌릿한 얼굴 통증은 삼차신경통의 전형적 양상으로, 혈관에 의한 삼차신경 압박 등 원인을 감별한다. 진단은 임상 양상이 중심이며, 다발성 경화증이나 종양 등 이차 원인을 시사하는 신경학적 이상이 있으면 영상검사를 고려한다. 치료 원칙은 발작성 통증을 줄이는 약물 치료가 우선이고, 대표적으로 carbamazepine이나 oxcarbazepine 같은 항경련제를 사용한다. 약물 반응이 부족하거나 부작용이 있으면 신경차단술이나 수술적 치료를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **carbamazepine은 맞다**. 새 정답은 **carbamazepine**이며, 보기에서 oxcarbazepine이 제시되었다면 역시 일차 치료 선택지로 인정할 수 있다. 식사·하품·양치·말하기로 유발되는 짧고 전기충격 같은 통증은 전형적 삼차신경통에 해당한다. [보강] Carbamazepine은 효과가 확립된 1차 약제이고, oxcarbazepine은 약물상호작용이 상대적으로 적은 대안이다. 치료 전 전혈구검사, 간기능, 나트륨 및 약물상호작용을 확인하며, 졸림·어지럼·발진·저나트륨혈증을 감시한다. 양측성 증상, 감각저하, 지속성 통증, 젊은 연령 또는 약물반응 부족이면 다발성경화증·종양 등 이차성 원인을 배제하기 위해 뇌 MRI를 고려한다. 약물 불응·불내성이면 신경외과 또는 통증·신경과 전문의 평가가 필요하다. **임상적 요점:** 이 문항의 답은 carbamazepine이며, 비전형적 소견이 있으면 단순 삼차신경통으로 단정하지 않는다.  \n[참고지침] European Academy of Neurology guideline on trigeminal neuralgia, 2019; American Academy of Neurology/European Federation of Neurological Societies practice parameter, 2008.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "식사할 때나 하품할 때 얼굴에 찌릿한 통증이 발생하는 경우의 치료는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:29:34.454Z",
+   "chars": 678
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "만성질환빈혈",
  "answer_source": "원문",
- "explanation": "폐결핵 치료 예정 환자에서 빈혈이 의심되면 먼저 혈색소, MCV, 망상적혈구, 철대사 지표를 확인해 철결핍성, 대적혈구성, 만성질환빈혈을 감별한다. 만성 감염과 염증에서는 철 이용 저하로 만성질환빈혈이 나타날 수 있으므로 결핵의 염증 상태와 영양 상태를 함께 평가한다. 철결핍이 동반되었는지 ferritin, TIBC, transferrin saturation 등으로 확인하고 원인에 맞게 접근한다. 치료는 결핵 치료와 함께 빈혈 원인을 교정하는 방향으로 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "폐결핵 치료 예정 환자에서 빈혈이 의심되면 먼저 혈색소, MCV, 망상적혈구, 철대사 지표를 확인해 철결핍성, 대적혈구성, 만성질환빈혈을 감별한다. 만성 감염과 염증에서는 철 이용 저하로 만성질환빈혈이 나타날 수 있으므로 결핵의 염증 상태와 영양 상태를 함께 평가한다. 철결핍이 동반되었는지 ferritin, TIBC, transferrin saturation 등으로 확인하고 원인에 맞게 접근한다. 치료는 결핵 치료와 함께 빈혈 원인을 교정하는 방향으로 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **만성질환빈혈은 대체로 맞지만 단정하면 불충분**하다. 새 정답은 **결핵 관련 염증성 빈혈(anemia of inflammation, 과거 만성질환빈혈)**이며, 철결핍성 빈혈이 혼재할 수 있으므로 혈액검사로 확인해야 한다.[7][9]  \n[보강] 결핵에서는 대개 정구성·저증식성 빈혈이 나타나며, 염증-헵시딘 증가로 철이 저장되지만 조혈에 이용되지 않는다. 그러나 영양결핍, 객혈·출혈, 여성의 월경, HIV, 약제 및 골수 침범도 감별해야 한다. CBC와 망상적혈구, 말초도말, ferritin·transferrin saturation(TSAT), C-reactive protein을 평가하고, 염증이 있을 때 ferritin만으로 철결핍을 배제하지 않는다.[5][12]  \n[참고지침] American Society of Hematology 철결핍 진단 가이드라인, 2026; WHO 결핵 통합 가이드라인, 2022.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "폐결핵 치료 예정인 환자에서 빈혈이 의심될 때 적절한 접근은?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:28:59.189Z",
+   "chars": 478
+  }
+ ]
 }

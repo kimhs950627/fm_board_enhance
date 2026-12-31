@@ -5,8 +5,8 @@
  "options": [],
  "answer": "IgA nephropathy",
  "answer_source": "복원",
- "explanation": "보기 복원이 충분하지 않아 선택지는 특정하지 않고 개념만 정리한다. 상기도 감염 뒤 혈뇨가 나타날 때 IgA nephropathy는 감기 후 짧은 잠복기(수일)와 육안적 혈뇨, 반복되는 유사 증상, 정상 C3/C4가 특징이다. 반면 사슬알균 감염 후 급성 사구체신염은 1~2주 전 감염력과 C3 감소, C4 정상~감소를 함께 본다. 따라서 감염 시점과 보체, 재발 여부를 감별의 핵심으로 두고 신기능과 소변검사를 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "보기 복원이 충분하지 않아 선택지는 특정하지 않고 개념만 정리한다. 상기도 감염 뒤 혈뇨가 나타날 때 IgA nephropathy는 감기 후 짧은 잠복기(수일)와 육안적 혈뇨, 반복되는 유사 증상, 정상 C3/C4가 특징이다. 반면 사슬알균 감염 후 급성 사구체신염은 1~2주 전 감염력과 C3 감소, C4 정상~감소를 함께 본다. 따라서 감염 시점과 보체, 재발 여부를 감별의 핵심으로 두고 신기능과 소변검사를 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **IgA 신병증**은 문제의 “감기 3일 뒤”가 혈뇨 발생 시점을 의미한다면 맞다. 보기 복원이 없어 보기 번호와 문구는 확정할 수 없지만, 개념상 가장 적절한 진단은 상기도감염과 동시 또는 수일 내 발생하는 IgA 신병증이다.  \n[보강] IgA 신병증은 감염 후 1~3일의 짧은 간격으로 육안적 혈뇨가 나타나는 synpharyngitic hematuria가 특징이며, 연쇄상구균 감염 후 1~3주 뒤 발생하는 급성 사구체신염과 구별한다. 소변침사, 단백뇨, 혈청 크레아티닌 및 C3/C4를 평가하고, 지속·반복 혈뇨나 단백뇨가 있으면 신장내과 평가와 신장생검을 고려한다.[3] [5]  \n[참고지침] KDIGO IgA 신병증·IgA 혈관염 지침(2025), KDIGO 사구체질환 지침(2021).[4]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "R-type",
@@ -21,5 +21,14 @@
  "stem_clean": "R type 감기 3일뒤",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['type'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['type'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:28:35.729Z",
+   "chars": 411
+  }
+ ]
 }

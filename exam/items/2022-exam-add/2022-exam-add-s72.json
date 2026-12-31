@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "야경증은 경련질환을 반드시 배제해야 하며 감별을 위해 수면뇌파(EEG)를 고려한다. 분리불안장애는 학교 가기를 싫어하는 양상으로 나타날 수 있고, TCA(imipramine)나 SSRI(fluoxetine)를 사용한다. 틱장애는 행동치료와 haloperidol 또는 pimozide를 기본으로 하며 risperidone, SSRI 등도 고려하고, ADHD가 동반되면 clonidine을 사용할 수 있다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "야경증은 경련질환을 반드시 배제해야 하며 감별을 위해 수면뇌파(EEG)를 고려한다. 분리불안장애는 학교 가기를 싫어하는 양상으로 나타날 수 있고, TCA(imipramine)나 SSRI(fluoxetine)를 사용한다. 틱장애는 행동치료와 haloperidol 또는 pimozide를 기본으로 하며 risperidone, SSRI 등도 고려하고, ADHD가 동반되면 clonidine을 사용할 수 있다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 기록 없음. 문제 문구가 \"자폐아가 답\"뿐이라 정답은 **자폐스펙트럼장애(ASD)**로 봄. 보기가 없어 개념 수준으로 판단함.\n[보강] 기존 해설은 야경증, 분리불안, 틱장애만 다뤄 이 문항과 맞지 않음. 해설을 ASD 중심으로 다시 써야 함. 핵심은 DSM-5-TR 기준의 두 영역임. 하나는 사회적 의사소통·상호작용의 지속적 결손이고, 다른 하나는 제한적·반복적 행동·관심임. 증상은 초기 발달기에 나타남. 선별은 18–24개월에 M-CHAT-R/F를 쓰고, 언어·청력 평가와 발달평가를 병행함. 치료는 조기 집중 행동·발달 중재가 중심임. 약물은 핵심 증상이 아니라 과민성이나 공격성 같은 동반 증상에 risperidone이나 aripiprazole을 씀. ADHD 동반 시 약물 치료를 고려함. 이 항목은 검색 근거 없이 일반 지식으로 작성함.\n[참고지침] DSM-5-TR(2022), AAP 발달감시·ASD 선별 권고(2020). 한국 지침은 확인하지 못함.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-72"
+ "orig_id": "2022-exam-72",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:31:01.369Z",
+   "chars": 502
+  }
+ ]
 }

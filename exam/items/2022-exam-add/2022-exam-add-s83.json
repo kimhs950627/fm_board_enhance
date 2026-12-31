@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "비장파열은 좌측 하부 늑골 골절 시 흔히 동반되는 합병증으로, 복부 둔상 후 반드시 염두에 두어야 한다. 좌측 상복부 통증과 좌측 어깨로의 방사통인 Kehr 징후가 나타날 수 있고, 저혈압·빈맥 등 쇼크 증상을 동반할 수 있다. 외상 후 이러한 소견이 있으면 복부 손상과 출혈을 신속히 평가하고 혈역학 상태를 확인해야 한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "비장파열은 좌측 하부 늑골 골절 시 흔히 동반되는 합병증으로, 복부 둔상 후 반드시 염두에 두어야 한다. 좌측 상복부 통증과 좌측 어깨로의 방사통인 Kehr 징후가 나타날 수 있고, 저혈압·빈맥 등 쇼크 증상을 동반할 수 있다. 외상 후 이러한 소견이 있으면 복부 손상과 출혈을 신속히 평가하고 혈역학 상태를 확인해야 한다.\n\n※ 원문이 한 줄 복원 수준으로 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 지문 상 정답(SDH, 경막하혈종)은 **맞는 답임**. 비조영 뇌 CT에서 SDH는 뇌 표면을 따라 넓게 퍼진 **초승달(crescent) 모양 고밀도 집출**로 나타나며 봉합선을 넘어 퍼지는 것이 특징임.[11][12]\n\n[보강] 기존 해설은 비장파열·Kehr 징후 내용으로 본 문항과 완전히 무관한 엉뚱한 해설이므로 **폐기하고 아래로 대체함**. 감별 핵심: 경막외혈종(EDH)은 두개골 골절+중뇌막동맥 손상으로 볼록한 렌즈(biconvex) 형태이며 봉합선을 넘지 않음. SDH는 교정정맥(bridging vein) 파열로 초승달형이며 dural reflection(falx, tentorium) 경계까지만 퍼짐. 급성은 hyperdense, 아급성(약 3~21일)은 isodense로 놓치기 쉽고, 만성(≥3주)은 hypodense함. 술도서 기준으로 급성 SDH는 두께 >10 mm 또는 중선편위 >5 mm면 GCS와 무관하게 수술적 배출 대상이며, GCS <9이면 ICP 모니터링을 함. 사진형 문제에서는 형태(초승달 vs 볼록렌즈)와 봉합선 침범 여부로 판단함.[11][12][13][14]\n\n[참고지침] Brain Trauma Foundation, Guidelines for the Surgical Management of TBI 2006(성인 중증외상성 뇌손상 외과적 관리); StatPearls Subdural Hematoma.[14][15]\n\n***\n\n요약하면 문항 1과 4는 올바른 지문 정답(피로골절, SDH)에 엉뚱한 해설이 붙은 것으로, 해설만 교체하면 됨. 문항 2, 3의 지문 유추 답(NSAID, 우울증/가성치매)은 현 지침과 일치함. 복원 전 지문 원본(보기 포함)이 필요하면 제공해주면 보기 번호까지 검증 가능함.\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "orig_id": "2022-exam-83"
+ "orig_id": "2022-exam-83",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "label": "Perplexity kimik3thinking",
+   "at": "2026-12-31T16:32:19.542Z",
+   "chars": 876
+  }
+ ]
 }

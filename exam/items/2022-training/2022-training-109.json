@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "[호흡기내과]\n만성폐쇄성폐질환 (COPD) : 폐기종, 만성 기관지염, small airway disease - 흡연, 기도 과민성\n증상 : 기침, 객담, exertional dyspnea, 흡연자 - Barrel chest\n진단 : PFT (확장제 흡입 후 FEV1/FVC < 70% 이면 비가역적 기도폐쇄), CXR 에서 increased lung volume\n치료 : 금연, 기관지확장제, 흡입형 스테로이드, 산소, 폐렴구균백신\nFEV<50% or 급성악화 2번 이상 : ICS+LABA FEV>50% and 급성악화 1번 평가 : SAMA or LAMA\n급성 악화에서 : O2 (sat>90 유지), 속효성 기관지 확장제, 항생제, 경구 스테로이드\nCOPD 의 급성 악화 (Acute exacerbation of COPD) : 원인 infection m/c, arrhythmia, pneumothorax, pulmonary thromboembolism\n치료 : short acting bronchodilators, antibiotics, oral glucocorticoid, O2 (m/i, sat > 90%, PaO2 60-65 유지),\nMechanical ventilation (NIPPV, 적응증 PaCO2 > 45mmHg or pH < 7.35)\n기계 환기 (Mechanical ventilator) : 적응증 - 저산소혈증과 동반된 급성 호흡부전, 고탄산형 환기부전\n(1) Hypoxemic respiratory failure : FiO2 > 0.6 임에도 불구하고 SaO2 < 90%\n(2) Hypercarbic respiratory failure : PCO2 > 50mmHg, pH < 7.30\n=> COPD 급성 악화, PaCO2 수치 높음, 비침습적 양압 환기",
- "explanation_source": "원문",
+ "explanation": "[호흡기내과]\n만성폐쇄성폐질환 (COPD) : 폐기종, 만성 기관지염, small airway disease - 흡연, 기도 과민성\n증상 : 기침, 객담, exertional dyspnea, 흡연자 - Barrel chest\n진단 : PFT (확장제 흡입 후 FEV1/FVC < 70% 이면 비가역적 기도폐쇄), CXR 에서 increased lung volume\n치료 : 금연, 기관지확장제, 흡입형 스테로이드, 산소, 폐렴구균백신\nFEV<50% or 급성악화 2번 이상 : ICS+LABA FEV>50% and 급성악화 1번 평가 : SAMA or LAMA\n급성 악화에서 : O2 (sat>90 유지), 속효성 기관지 확장제, 항생제, 경구 스테로이드\nCOPD 의 급성 악화 (Acute exacerbation of COPD) : 원인 infection m/c, arrhythmia, pneumothorax, pulmonary thromboembolism\n치료 : short acting bronchodilators, antibiotics, oral glucocorticoid, O2 (m/i, sat > 90%, PaO2 60-65 유지),\nMechanical ventilation (NIPPV, 적응증 PaCO2 > 45mmHg or pH < 7.35)\n기계 환기 (Mechanical ventilator) : 적응증 - 저산소혈증과 동반된 급성 호흡부전, 고탄산형 환기부전\n(1) Hypoxemic respiratory failure : FiO2 > 0.6 임에도 불구하고 SaO2 < 90%\n(2) Hypercarbic respiratory failure : PCO2 > 50mmHg, pH < 7.30\n=> COPD 급성 악화, PaCO2 수치 높음, 비침습적 양압 환기\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 4) 비침습적 양압환기는 조건부로 맞음. pH 7.35는 경계값이고 확실히 정답이라고 단정하기는 어려움.\n[보강] 만성폐쇄성폐질환 급성악화에서 NIV 적응증은 호흡성 산증(pH ≤7.35, PaCO2 ≥45 mmHg), 심한 호흡곤란과 호흡근 피로(빈호흡 약 24회 이상), 지속되는 저산소증임. 이 환자는 PaCO2 53, 호흡 24회/분, 심한 호흡곤란, 저산소증(PaO2 54)이어서 NIV 쪽 판단이 타당함. HCO3 30은 만성 CO2 저류에 대한 보상을 시사함. 의식이 명료하고 pH가 정상 하한이므로 일부 기준(pH <7.35)에서는 아직 NIV 적응이 아님. 이 경우 산소(SaO2 88~92% 목표로 적정)와 기관지확장제, 전신 스테로이드(예: prednisolone 40mg 5일)가 우선임. 항생제는 농성 객담 등 근거가 있을 때만 쓰므로 문항에는 근거가 없음. 5) 기관삽관은 NIV 실패나 의식저하 때 씀. 기존 해설의 \"SAMA/LAMA 평가\" 부분은 GOLD ABE 체계로 바꿔서 이해해야 함.\n[참고지침] GOLD 2023~2024 보고서, 대한결핵및호흡기학회 COPD 진료지침.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -30,5 +30,14 @@
   "기관 삽관"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['meq']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['meq']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:32:13.909Z",
+   "chars": 580
+  }
+ ]
 }

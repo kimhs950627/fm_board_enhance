@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "응급 비장적출술 후에도 비장 기능 상실은 지속되므로 폐렴구균, 수막알균, b형 헤모필루스 인플루엔자 등 캡슐성 세균 예방접종이 필요하다. 인플루엔자 접종도 호흡기 감염 예방 차원에서 함께 고려한다. 접종은 수술 전 가능하면 시행하고, 응급으로 못 했으면 회복 후 조기에 시작하며 접종력과 면역상태를 확인한다. 폐렴구균은 PCV와 PPV의 순서와 간격을 참고자료 기준으로 지킨다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "응급 비장적출술 후에도 비장 기능 상실은 지속되므로 폐렴구균, 수막알균, b형 헤모필루스 인플루엔자 등 캡슐성 세균 예방접종이 필요하다. 인플루엔자 접종도 호흡기 감염 예방 차원에서 함께 고려한다. 접종은 수술 전 가능하면 시행하고, 응급으로 못 했으면 회복 후 조기에 시작하며 접종력과 면역상태를 확인한다. 폐렴구균은 PCV와 PPV의 순서와 간격을 참고자료 기준으로 지킨다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 응급 비장절제 후 시험에서 요구하는 3가지는 **폐렴구균, 수막알균, Hib 백신**으로 보는 것이 가장 안전하다. 그러나 최신 성인 지침만 적용하면 핵심은 폐렴구균·수막알균·인플루엔자이며, Hib는 과거 접종력이 없거나 불완전한 성인에게 선택적으로 시행한다. [보강] 응급수술에서는 수술 직후 면역반응이 충분하지 않을 수 있어 일반적으로 수술 후 14일에 접종하되, 추적관찰이 불확실하면 퇴원 전 더 일찍 시행할 수 있다. 수막알균은 MenACWY뿐 아니라 MenB도 위험군에서 권고되며, 인플루엔자는 매년 접종한다. 백신이 패혈증 위험을 완전히 제거하지 않으므로 발열 시 즉시 진료가 필요하다는 교육도 필수다.[20] [27] [4]  \n[참고지침] British Society for Haematology asplenia guideline, 2024; World Society of Emergency Surgery splenic trauma guideline, 2017; ACIP meningococcal recommendations, 2020.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "응급 비장적출술을 받은 환자에서 예방접종해야 하는 3가지는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:29:34.437Z",
+   "chars": 566
+  }
+ ]
 }

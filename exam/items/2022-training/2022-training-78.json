@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문",
- "explanation": "[소화기내과 / 외과]\n급성 담낭염 acute cholecystitis\n- sx. : 담도성 통증, 황달, spiking fever (Charcot triad)\n- 정맥 수액공급, 항생제, 진통제 - 가능한 조기 수술이 최선\n급성 담낭염 대증적 항생제 - E. coli, Enterococcus, Klebsiella\n- anti : ceftriaxone + metronidazole, amp/sul, 고위험군 pip/tazo\n**담낭절제술 적응증 : 3cm 담석, 석회화 담낭, 1cm 담낭용종, 췌담관합류 이상\n- 수술 안할경우 추적관찰 : 처음 1년간 3-6개월, 이후 1년에 1회 복부 초음파, 저지방식이\n**크기가 1cm 이하더라도 위험인자 (담낭결석동반, 나이>50세) 이면 악성 의심하여 수술\n- 담도 폐쇄 환자 결핍 : vit. ADEK (지용성) - vit.K\n- 담석 영향 식이 - 고콜레스테롤, 포화지방산, 정제 탄수, 설탕, '적당량 음주' - 우유 그냥 먹어도 됨\n- Cholestyramine : 담낭 절제술 후 설사 - 담즙 흡착물질, 담즙산 불활성화, 설사 줄임",
- "explanation_source": "원문",
+ "explanation": "[소화기내과 / 외과]\n급성 담낭염 acute cholecystitis\n- sx. : 담도성 통증, 황달, spiking fever (Charcot triad)\n- 정맥 수액공급, 항생제, 진통제 - 가능한 조기 수술이 최선\n급성 담낭염 대증적 항생제 - E. coli, Enterococcus, Klebsiella\n- anti : ceftriaxone + metronidazole, amp/sul, 고위험군 pip/tazo\n**담낭절제술 적응증 : 3cm 담석, 석회화 담낭, 1cm 담낭용종, 췌담관합류 이상\n- 수술 안할경우 추적관찰 : 처음 1년간 3-6개월, 이후 1년에 1회 복부 초음파, 저지방식이\n**크기가 1cm 이하더라도 위험인자 (담낭결석동반, 나이>50세) 이면 악성 의심하여 수술\n- 담도 폐쇄 환자 결핍 : vit. ADEK (지용성) - vit.K\n- 담석 영향 식이 - 고콜레스테롤, 포화지방산, 정제 탄수, 설탕, '적당량 음주' - 우유 그냥 먹어도 됨\n- Cholestyramine : 담낭 절제술 후 설사 - 담즙 흡착물질, 담즙산 불활성화, 설사 줄임\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 3) 복강경 쓸개절제술**이다. 무증상 담석만으로는 수술하지 않지만, 석회화 담낭(도자기 담낭)은 담낭암 위험과 연관된 고위험 소견이므로 외과적 절제를 고려한다. 다만 석회화가 국소적인지 벽 전체인지, 종괴가 동반되는지는 확인해야 한다.  \n[보강] 기존 해설의 “담석이 1 cm 이하이고 나이 50세 이상이면 악성 의심으로 수술”은 근거가 부족하다. 담석 1 cm와 무증상, 체질량지수 28 자체는 수술 적응증이 아니다. 반면 석회화 담낭은 추적 초음파보다 수술 상담이 우선이며, 초음파에서 종괴 평가가 불충분하면 조영증강 컴퓨터단층촬영을 고려한다.[12] [15]  \n[참고지침] 일본 소화기학회 담석증 진료지침 2016·2021; ACR 담낭 우연소견 권고 2020.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2022,
@@ -37,5 +37,14 @@
   "복부 컴퓨터단층촬영",
   "추적 복부 초음파 검사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:39:19.386Z",
+   "chars": 403
+  }
+ ]
 }

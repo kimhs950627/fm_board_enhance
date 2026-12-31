@@ -5,8 +5,8 @@
  "options": [],
  "answer": "티아민",
  "answer_source": "복원",
- "explanation": "만성 음주 환자에서 의식 변화, 안구운동 이상, 실조 등이 나타나면 Wernicke 뇌병증을 고려해야 한다. 티아민 결핍은 포도당 투여 전후로 보충이 필요하며, 예방과 치료 모두에서 티아민 보충이 핵심이다. 알코올 금단과 섬망을 감별하면서 전해질, 혈당, 감염 등 유발 요인을 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "만성 음주 환자에서 의식 변화, 안구운동 이상, 실조 등이 나타나면 Wernicke 뇌병증을 고려해야 한다. 티아민 결핍은 포도당 투여 전후로 보충이 필요하며, 예방과 치료 모두에서 티아민 보충이 핵심이다. 알코올 금단과 섬망을 감별하면서 전해질, 혈당, 감염 등 유발 요인을 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **티아민**은 Wernicke 뇌병증 또는 만성 음주자의 결핍 예방을 묻는 문항이라면 맞다. 개념적 정답은 **비경구 thiamine 투여**이며, 특히 의식 변화·안구운동장애·실조가 있으면 경구제가 아니라 즉시 정맥 또는 근육 투여가 필요하다.[41-1, 43-1]\n[보강] 전형적인 3징후가 모두 나타나는 경우는 드물어 일부 증상만 있어도 임상적으로 의심하고 치료한다. 포도당 투여가 필요한 저혈당에서는 포도당을 지연시키기보다 티아민을 가능한 한 먼저 또는 동시에 투여하는 것이 안전하다. 저영양, 저마그네슘혈증, 저인산혈증, 저칼륨혈증 및 재급식증후군을 평가·교정하고, 알코올 금단 자체라면 티아민만으로는 부족하며 벤조디아제핀이 필요하다.[34-1, 37-1, 47-1]\n[참고지침] EFNS Wernicke 뇌병증 진단·치료·예방 지침(2010); British Association for Psychopharmacology 알코올 금단 지침(2026); Canadian guideline for high-risk drinking and alcohol use disorder(2023).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "술먹고 상태 안 좋아진거 2",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['2'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['2'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:28:41.780Z",
+   "chars": 571
+  }
+ ]
 }
