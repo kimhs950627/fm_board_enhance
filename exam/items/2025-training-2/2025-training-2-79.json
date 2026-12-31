@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문 표시",
- "explanation": "BATHE는 Background, Affect, Trouble, Handling, Empathy 순으로 환자의 배경, 정서, 문제, 대처, 공감을 탐색하는 면담 기법이다. Handling 단계는 환자가 현재 문제를 어떻게 관리·대처하고 있는지 구체적 행동을 묻는 부분이다. 제시된 질문은 체중조절을 위해 스스로 어떻게 관리하는지를 물어 대처방식을 확인하므로 handling에 해당한다. 이 단계에서는 환자의 자가관리 전략을 비판 없이 확인하고 이후 상담의 근거로 삼는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "BATHE는 Background, Affect, Trouble, Handling, Empathy 순으로 환자의 배경, 정서, 문제, 대처, 공감을 탐색하는 면담 기법이다. Handling 단계는 환자가 현재 문제를 어떻게 관리·대처하고 있는지 구체적 행동을 묻는 부분이다. 제시된 질문은 체중조절을 위해 스스로 어떻게 관리하는지를 물어 대처방식을 확인하므로 handling에 해당한다. 이 단계에서는 환자의 자가관리 전략을 비판 없이 확인하고 이후 상담의 근거로 삼는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 4번(handling)이 맞음. 새 정답도 4) handling임.\n[보강] BATHE는 Background, Affect, Trouble, Handling, Empathy 순서의 5단계임. 외래에서 심리사회적 요인을 빠르게 평가하는 면담법으로 약 15분 진료에 맞게 고안됨. 각 단계의 전형 질문은 다음과 같음.[7][8][9]\n- Background: \"요즘 생활은 어떠세요?\"\n- Affect: \"그 일이 어떻게 느껴지세요?\"\n- Trouble: \"그중 가장 힘든 점은 무엇인가요?\"\n- Handling: \"그 문제를 어떻게 다루고 계신가요?\"\n- Empathy: \"많이 힘드시겠어요\" 같은 공감 표현\n\n\"체중조절을 위해 스스로 어떻게 관리하고 있나요?\"는 현재 대처 방식을 묻는 질문이므로 handling에 해당함. empathy는 질문이 아니라 의사의 공감 반응임. 기존 해설은 정확함.\n[참고지침] Stuart & Lieberman BATHE 기법, AAFP 1998, 대한가정의학회지 BATHE 연구 2012.[7][8][10]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2025,
@@ -38,5 +38,14 @@
   "handling",
   "empathy"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:47:04.881Z",
+   "chars": 540
+  }
+ ]
 }

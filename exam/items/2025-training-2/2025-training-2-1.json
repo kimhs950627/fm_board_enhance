@@ -11,8 +11,8 @@
  ],
  "answer": "라",
  "answer_source": "가답안",
- "explanation": "TSH 상승과 free T4 감소는 원발성 갑상선기능저하증을 시사한다. anti-TPO 항체가 강양성이고 anti-thyroglobulin 항체도 양성이면 하시모토 갑상선염을 우선 고려한다. 그레이브스병은 TSH 저하와 free T4/T3 상승, TSH 수용체 항체 양성으로 감별한다. 아급성 갑상선염은 감기 후 통증성 갑상선과 항진증 경과, 중독성 다결절 갑상선종은 결절과 TSH 저하로 구분한다. 무증상 갑상선 기능이상은 TSH와 free T4 조합으로 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "TSH 상승과 free T4 감소는 원발성 갑상선기능저하증을 시사한다. anti-TPO 항체가 강양성이고 anti-thyroglobulin 항체도 양성이면 하시모토 갑상선염을 우선 고려한다. 그레이브스병은 TSH 저하와 free T4/T3 상승, TSH 수용체 항체 양성으로 감별한다. 아급성 갑상선염은 감기 후 통증성 갑상선과 항진증 경과, 중독성 다결절 갑상선종은 결절과 TSH 저하로 구분한다. 무증상 갑상선 기능이상은 TSH와 free T4 조합으로 판단한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다**. 정답은 **4) 하시모토 갑상선염**이다. TSH 상승과 유리 T4 감소는 무증상 갑상선기능저하증이 아니라 **명백한 원발성 갑상선기능저하증**에 해당하며, 매우 높은 항TPO 항체와 항티로글로불린 항체가 하시모토 갑상선염을 강하게 지지한다.[3][4]\n\n[보강] TSH 5.2 mIU/L로 상승 폭은 크지 않지만 유리 T4가 기준치 미만이므로 ‘무증상’이 아니다. T3가 정상인 것은 갑상선기능저하증을 배제하지 않으며, 상승한 TSH에 대한 보상으로 정상 범위를 유지할 수 있어 진단에 필수적이지 않다. TSI가 경미하게 양성인 것만으로 그레이브스병을 진단하지 않으며, 그레이브스병이라면 일반적으로 TSH 억제와 T4/T3 상승이 나타난다. 하시모토 갑상선염에 동반된 일시적 TSI 양성 또는 검사 경계값으로 해석하는 것이 타당하다. 명백한 갑상선기능저하증에서는 레보티록신 치료가 표준이다.[4][12][20]\n\n[참고지침] European Society of Endocrinology Clinical Practice Guideline: Endocrine Work-up in Obesity (2020); American Thyroid Association 지침(2012, BMJ 요약).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [],
  "year": 2025,
@@ -38,5 +38,14 @@
   "하시모토 갑상선염",
   "중독성 다결절 갑상선종"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T15:45:38.528Z",
+   "chars": 632
+  }
+ ]
 }

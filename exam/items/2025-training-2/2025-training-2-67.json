@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문 체크",
- "explanation": "갑상선기능저하증은 피로, 체중 증가, 서맥, 저체온, 부종 등이 나타나며 원발성에서는 TSH 증가와 free T4 감소를 확인한다. 중추성 갑상선기능저하증에서는 TSH와 free T4가 모두 감소할 수 있어 패턴을 구분해야 한다. 점액부종 혼수는 저체온, 저혈압, 의식저하를 동반하는 응급 상황으로 즉시 평가와 치료가 필요하다. 치료는 levothyroxine이며 심혈관질환이 있으면 소량부터 시작해 서서히 증량한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "갑상선기능저하증은 피로, 체중 증가, 서맥, 저체온, 부종 등이 나타나며 원발성에서는 TSH 증가와 free T4 감소를 확인한다. 중추성 갑상선기능저하증에서는 TSH와 free T4가 모두 감소할 수 있어 패턴을 구분해야 한다. 점액부종 혼수는 저체온, 저혈압, 의식저하를 동반하는 응급 상황으로 즉시 평가와 치료가 필요하다. 치료는 levothyroxine이며 심혈관질환이 있으면 소량부터 시작해 서서히 증량한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 3번(갑상샘기능저하증)은 틀린 것으로 판단함. 보기 4·5번이 판독 불가 상태라 확정 번호는 제시하기 어려움. 개념 수준에서는 갑상선 이상이 아니라 당뇨병과 관련된 병태가 답이어야 함.\n[보강] TSH 4.02(참고치 0.34–4.25)와 fT4 1.20은 정상 범위이므로 원발성 갑상선기능저하증은 배제됨. TSH와 fT4가 모두 낮은 중추성 패턴도 아님. 주요 이상 소견은 HbA1c 6.7%, 공복혈당 123, 미세알부민뇨(UACR 122.9 mg/g, 30–300 범위), eGFR 64.5, CK 884 상승임. 이는 당뇨병과 초기 당뇨병콩팥병을 시사함. 발기부전, 성욕감퇴, 피로는 당뇨 합병증이나 성선기능저하증으로 설명 가능함. LDL-C 40~56이므로 스타틴 복용 시 근병증 가능성도 있음. 문항 원문이 심하게 깨져 있어 질문 의도 재확인이 필요함. 기존 해설은 검사 수치와 무관한 일반론이라 이 문항에 맞지 않음.\n[참고지침] 대한당뇨병학회 진료지침(최신판), ADA Standards of Care. 이번에 직접 확인하지는 못했음.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "split"
@@ -33,5 +33,14 @@
   "뇌 마세포반근"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0', '0.34', '0.7', '1.16', '1.20'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0', '0.34', '0.7', '1.16', '1.20'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T15:47:04.859Z",
+   "chars": 547
+  }
+ ]
 }
