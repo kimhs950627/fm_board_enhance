@@ -5,8 +5,8 @@
  "options": [],
  "answer": "gastrin 측정",
  "answer_source": "회상",
- "explanation": "재발성·다발성 소화성 궤양에서는 H. pylori 감염 여부와 NSAIDs 복용력을 먼저 확인한다. H. pylori 음성인데 재발성 궤양이나 십이지장 다발성 궤양이 있으면 Zollinger-Ellison 증후군을 감별해야 하며 serum gastrin 측정이 핵심이다. 가스트린종은 위산 과다로 궤양이 반복될 수 있으므로 임상 조합을 놓치지 않는다. 궤양 치료와 함께 원인 교정, 제균 적응증, PPI/PCAB 사용을 병행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "재발성·다발성 소화성 궤양에서는 H. pylori 감염 여부와 NSAIDs 복용력을 먼저 확인한다. H. pylori 음성인데 재발성 궤양이나 십이지장 다발성 궤양이 있으면 Zollinger-Ellison 증후군을 감별해야 하며 serum gastrin 측정이 핵심이다. 가스트린종은 위산 과다로 궤양이 반복될 수 있으므로 임상 조합을 놓치지 않는다. 궤양 치료와 함께 원인 교정, 제균 적응증, PPI/PCAB 사용을 병행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 가답안은 맞음. 재발·다발·난치·비전형 위치 궤양에서 Zollinger–Ellison(가스트린종) 선별의 핵심은 공복 혈청 gastrin 측정임.\n[보강] H. pylori와 NSAID를 먼저 배제하는 순서는 맞음. 국내 비출혈 궤양 지침도 졸링거-엘리슨 징후에서 혈중 가스트린을 보도록 함. 다만 gastrin만으로 진단하지 않음. PPI는 고가스트린혈증을 만들므로 중단 후 측정하고, 위 pH 2 미만의 산 과다와 함께 해석함. 중간값이면 secretin 검사, MEN1·고칼슘혈증도 확인함. 기존 해설은 PPI 중단과 위산 측정이 빠져 불완전함.[7][8]\n[참고지침] 대한소화기학회 비출혈 소화성궤양 진료지침 2009, 약제연관 소화성궤양 진료지침 2020, ZES 진단 기준(공복 gastrin·위 pH).\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "재발성 다발성 궤양: gastrin 측정",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T16:12:20.395Z",
+   "chars": 410
+  }
+ ]
 }

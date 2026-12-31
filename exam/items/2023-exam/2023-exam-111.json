@@ -5,8 +5,8 @@
  "options": [],
  "answer": "일단 N/S",
  "answer_source": "회상",
- "explanation": "당뇨병성 케톤산증은 인슐린 부족과 탈수로 케톤 생성이 증가해 대사성 산증이 생기는 급성 합병증이다. 다음·다뇨·구토·복통과 Kussmaul 호흡, 아세톤 냄새가 나타날 수 있으며 혈당 상승, 케톤 증가, pH 저하, 중탄산염 감소로 진단한다. 초기 조치는 수액 소생이 우선으로 생리식염수 등 등장성 수액을 투여하고, 이후 인슐린과 칼륨 보충을 상태에 맞게 진행한다. 유발 요인인 감염·스트레스·스테로이드·탈수를 확인하고 교정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "당뇨병성 케톤산증은 인슐린 부족과 탈수로 케톤 생성이 증가해 대사성 산증이 생기는 급성 합병증이다. 다음·다뇨·구토·복통과 Kussmaul 호흡, 아세톤 냄새가 나타날 수 있으며 혈당 상승, 케톤 증가, pH 저하, 중탄산염 감소로 진단한다. 초기 조치는 수액 소생이 우선으로 생리식염수 등 등장성 수액을 투여하고, 이후 인슐린과 칼륨 보충을 상태에 맞게 진행한다. 유발 요인인 감염·스트레스·스테로이드·탈수를 확인하고 교정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안(N/S)은 맞음. 새 정답은 \"생리식염수 등 등장성 수액 우선 투여\"임. 보기가 없어 개념 수준으로 판단함.\n[보강] 인슐린보다 수액 소생이 먼저임. 신장·심장 문제가 없는 성인은 처음 2~4시간 동안 생리식염수나 균형 정질액을 시간당 500~1,000 mL로 투여함. 균형 정질액(LR 등)도 동등한 선택지라서, 보기에 있으면 오답으로 처리하면 안 됨. 인슐린은 진단 후 가능한 한 빨리 시작하며, 지속 정주(IV continuous infusion)가 선호됨. K⁺가 3.3~3.5 mmol/L 미만이면 인슐린 전에 칼륨을 먼저 보충해야 함. 칼륨 보충은 수액 1 L당 20~30 mmol이 기본임. 유발 요인(감염 등)도 동시에 찾아 치료함. 소아는 뇌부종 위험 때문에 수액을 더 천천히 주고 초기 인슐린 bolus를 금함.[1][2][3]\n[참고지침] ADA/EASD/JBDS/AACE/DTS Hyperglycemic Crises in Adults 합의문 2024, ISPAD 2022(소아)[1]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "DKA 케이스 조치는 ? 일단 N/S",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "option_count"
+ "rewrite_reject": "option_count",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:18:00.427Z",
+   "chars": 522
+  }
+ ]
 }

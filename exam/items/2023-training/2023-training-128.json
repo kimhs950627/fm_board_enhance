@@ -11,8 +11,8 @@
  ],
  "answer": "마",
  "answer_source": "가답안",
- "explanation": "쌕쌕거림 Wheezing 입니다. 기도가 좁아져서 고음의 호흡음... 즉 기도 obstruction을 의심할수 있습니다. Q.115에서 한번 다뤘었는데요 GINA 2023/2024 가이드라인에서 임상증상 + VARIABLE EXPIRATORY AIRFLOW LIMITATION (기관지확장제 투여후 FEV1 12% 이상증가 & 200mL이상 증가) 이 있으면 천식으로 진단합니다. 현재 환자는 임상증상이 있고 FEV1/FVC <55%로 폐쇄성 패턴이므로 기관지확장제반응검사를 통해 가역성을 평가하여 천식진단을 내리는것이 좋겠습니다.",
- "explanation_source": "KMC",
+ "explanation": "쌕쌕거림 Wheezing 입니다. 기도가 좁아져서 고음의 호흡음... 즉 기도 obstruction을 의심할수 있습니다. Q.115에서 한번 다뤘었는데요 GINA 2023/2024 가이드라인에서 임상증상 + VARIABLE EXPIRATORY AIRFLOW LIMITATION (기관지확장제 투여후 FEV1 12% 이상증가 & 200mL이상 증가) 이 있으면 천식으로 진단합니다. 현재 환자는 임상증상이 있고 FEV1/FVC <55%로 폐쇄성 패턴이므로 기관지확장제반응검사를 통해 가역성을 평가하여 천식진단을 내리는것이 좋겠습니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안(마) 맞음. 정답: 5) 기관지확장제 반응 폐기능검사.\n[보강] 비염 병력, 감기 후 호흡곤란, 양측 천명음, 폐쇄성 환기장애(FEV1/FVC 55%, FEV1 55%)를 보여 천식이 강력히 의심됨. 기저 폐기능에서 기류제한이 확인되면 가변적 호기 기류제한 입증을 위해 salbutamol 200~400 mcg 흡입 10~15분 후 기관지확장제 반응검사를 우선 시행하며, 성인에서 FEV1(또는 FVC)이 기저치 대비 12% 이상이면서 200 mL 이상 증가 시 양성으로 진단함. 메타콜린 유발검사는 기저 폐기능이 정상일 때 시행하며, 기저 FEV1이 예측치의 60% 미만(본 증례 55%)에서는 중증 기관지수축 위험으로 권고되지 않음.[5][6][7][8]\n[참고지침] 대한결핵및호흡기학회 천식 진료지침 (2022/2026), 대한천식알레르기학회 메타콜린 기관지유발검사 의견서 (2023), GINA Global Strategy for Asthma Management and Prevention (2026).[5][6][8][9]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "split"
@@ -39,5 +39,14 @@
   "운동유발 폐기능검사",
   "기관지확장제 반응 폐기능검사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:15:42.776Z",
+   "chars": 537
+  }
+ ]
 }

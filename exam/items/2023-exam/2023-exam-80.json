@@ -5,8 +5,8 @@
  "options": [],
  "answer": "furosemide",
  "answer_source": "원문",
- "explanation": "STEMI에서 폐부종과 저산소증이 동반되면 산소 공급과 함께 울혈을 줄이는 치료를 고려한다. 혈압이 안정적이면 니트로글리세린을 사용할 수 있고, 폐울혈에는 이뇨제를 고려하되 저혈압·우심실경색에서는 주의한다. 통증 조절과 항혈소판제 투여 후에는 가능한 한 빠른 재관류 치료가 예후를 좌우한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "STEMI에서 폐부종과 저산소증이 동반되면 산소 공급과 함께 울혈을 줄이는 치료를 고려한다. 혈압이 안정적이면 니트로글리세린을 사용할 수 있고, 폐울혈에는 이뇨제를 고려하되 저혈압·우심실경색에서는 주의한다. 통증 조절과 항혈소판제 투여 후에는 가능한 한 빠른 재관류 치료가 예후를 좌우한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 furosemide는 폐울혈 치료로는 타당하나, STEMI의 최우선 다음 처치로는 틀림. 정답은 응급 관상동맥조영술 및 일차적 경피적 관상동맥중재술(primary PCI)을 통한 재관류임.[5][6]\n[보강] 활력징후가 안정돼도 재관류를 지연하면 안 됨. 기존 해설처럼 체액 과부하가 동반된 폐울혈에는 정주 furosemide를 병행할 수 있음(이뇨제 미사용 환자 20–40 mg). 산소 투여 중 SpO₂ 91%라는 수치만으로 산소 중단을 결정하지 않고 호흡 상태와 산소 요구량을 재평가함.[6][7]\n[참고지침] 대한심장학회 심근경색연구회 재관류 전문가 합의문(2021, 2026 집중 개정), 대한심부전학회 급성·진행성 심부전 진료지침(2023), ESC 급성관상동맥증후군 지침(2023).[5][6][7][8]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "no_options",
@@ -21,5 +21,14 @@
  "stem_clean": "흉통내원한사람 ekg로 inferolateral로 st상승해있었다서술됨 폐부종소견서술됨 몰핀 아스피린 산소 등등 해서 v/s어느정도 stable, spo2 91% 다음 처치는",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['spo2', 'stable'] extra=['2', 'inferolateral']"
+ "rewrite_reject": "token_mismatch missing=['spo2', 'stable'] extra=['2', 'inferolateral']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:11:52.816Z",
+   "chars": 417
+  }
+ ]
 }

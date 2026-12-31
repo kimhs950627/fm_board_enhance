@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안 By KMC",
- "explanation": "클로나제팜과 같은 벤조디아제핀 계열의 약물을 장기간 복용한 후 중단할 때는 점진적인 용량 감소가 권장됩니다. 급격한 중단은 금단 증상이나 재발을 일으킬 수 있으므로, 천천히 약물을 줄여나가는 것이 안전합니다. 일반적으로 벤조디아제핀의 용량을 줄일 때는 환자의 반응을 보면서 1주일에 25%씩 감량(㉮)하는 것이 통상적인 접근법입니다. 이 방법은 금단 증상을 최소화하면서 환자가 점차적으로 약물 없이 생활할 수 있도록 돕습니다. 1주일에 50%씩 용량을 줄이는 것(㉯)은 너무 급격할 수 있어 금단 증상을 유발할 위험이 있습니다. 작용시간이 짧은 약물로의 교체(㉰)는 이 경우에는 일반적으로 권장되지 않습니다. 복용 간격을 점차적으로 늘리는 방법(㉱, ㉲)도 가능하지만, 이는 약물의 반감기와 환자가 경험할 수 있는 금단 증상의 가능성에 따라 결정되어야 합니다. 아래에 클로나제팜의 테이퍼링을 추가합니다. Week 1: 35 mg daily / Week 2: 30 mg daily (25% reduction) / Week 3: 25 mg daily / Week 4: 20 mg daily (50% reduction) / Week 5 to 8: Continue 20 mg daily for 1 month / Week 9 to 10: 15 mg daily / Week 11 to 12: 10 mg daily (75% reduction) / Week 13 to 14: 5 mg daily / Week 15: Discontinue",
- "explanation_source": "KMC",
+ "explanation": "클로나제팜과 같은 벤조디아제핀 계열의 약물을 장기간 복용한 후 중단할 때는 점진적인 용량 감소가 권장됩니다. 급격한 중단은 금단 증상이나 재발을 일으킬 수 있으므로, 천천히 약물을 줄여나가는 것이 안전합니다. 일반적으로 벤조디아제핀의 용량을 줄일 때는 환자의 반응을 보면서 1주일에 25%씩 감량(㉮)하는 것이 통상적인 접근법입니다. 이 방법은 금단 증상을 최소화하면서 환자가 점차적으로 약물 없이 생활할 수 있도록 돕습니다. 1주일에 50%씩 용량을 줄이는 것(㉯)은 너무 급격할 수 있어 금단 증상을 유발할 위험이 있습니다. 작용시간이 짧은 약물로의 교체(㉰)는 이 경우에는 일반적으로 권장되지 않습니다. 복용 간격을 점차적으로 늘리는 방법(㉱, ㉲)도 가능하지만, 이는 약물의 반감기와 환자가 경험할 수 있는 금단 증상의 가능성에 따라 결정되어야 합니다. 아래에 클로나제팜의 테이퍼링을 추가합니다. Week 1: 35 mg daily / Week 2: 30 mg daily (25% reduction) / Week 3: 25 mg daily / Week 4: 20 mg daily (50% reduction) / Week 5 to 8: Continue 20 mg daily for 1 month / Week 9 to 10: 15 mg daily / Week 11 to 12: 10 mg daily (75% reduction) / Week 13 to 14: 5 mg daily / Week 15: Discontinue\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 1번이 맞음. 새 정답은 1) 1주일에 25%씩 용량 감량임.\n[보강] 이 환자는 클로나제팜을 2개월 복용했고 증상이 호전됐음. 선택지 중에서는 점진적 감량이 맞고, 1번이 가장 적절함. 보기 2의 50%씩 감량은 너무 빨라서 금단과 재발 위험이 큼. 보기 3의 단시간 작용 약물로 교체는 금단 위험을 키우므로 부적절함. 보기 4와 5의 투약 간격 연장은 혈중농도 변동이 커서 권장되지 않음. 2025 미국 공동 지침은 첫 감량을 5~10%로 시작하고, 속도는 대개 2주에 25%를 넘지 말라고 함. 장기 복용 환자라면 이보다 느려야 함. 약 2개월 복용한 이 환자에게는 선택지 1번이 시험 정답으로 허용됨. 기존 해설의 \"Week 1: 35 mg daily\" 같은 용량 예시는 클로나제팜의 통상 용량과 맞지 않아 틀림. 실제 감량은 환자 반응에 맞춰 조정하고 심리사회적 지원을 병행해야 함. 한국 범불안장애 지침은 유지 약물치료 중심이며, 벤조디아제핀의 구체적 감량 속도는 확인하지 못했음.[3][4]\n[참고지침] 2025 Joint Clinical Practice Guideline on Benzodiazepine Tapering(ASAM 등 10개 학회), 2024 한국형 범불안장애 치료지침.\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "split"
@@ -39,5 +39,14 @@
   "1주일에 1일씩 복용간격을 늘림",
   "2주일에 1일씩 복용간격을 늘림"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:17:29.746Z",
+   "chars": 629
+  }
+ ]
 }

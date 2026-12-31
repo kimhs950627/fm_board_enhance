@@ -5,8 +5,8 @@
  "options": [],
  "answer": "MPS",
  "answer_source": "전공의 카페",
- "explanation": "근막통증증후군은 근육 과사용, 반복적 스트레스, 자세 불균형과 관련되며 통증이 특정 근육 부위에 국소적으로 나타나고 trigger point가 있다. 섬유근통증후군은 전신적이고 광범위한 통증과 압통점을 보이는 점에서 감별한다. 치료는 스트레칭, 물리치료, NSAIDs, 근이완제 등 보존적 접근을 시행한다. 통증 부위가 국소적인지 전신적인지가 감별의 핵심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "근막통증증후군은 근육 과사용, 반복적 스트레스, 자세 불균형과 관련되며 통증이 특정 근육 부위에 국소적으로 나타나고 trigger point가 있다. 섬유근통증후군은 전신적이고 광범위한 통증과 압통점을 보이는 점에서 감별한다. 치료는 스트레칭, 물리치료, NSAIDs, 근이완제 등 보존적 접근을 시행한다. 통증 부위가 국소적인지 전신적인지가 감별의 핵심이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안(MPS) 부적절함. 새 정답은 개념 수준에서 \"허혈성 심질환(협심증)에 의한 연관통 배제\", 즉 심장성 통증임.\n[보강] 운동 시 유발되고 어깨와 가슴을 구분하기 어려운 통증은 협심증의 연관통(왼팔·어깨 방사)이 가장 먼저 의심됨. 기존 해설은 MPS와 섬유근통만 비교해서 위험 질환을 놓침. MPS, 회전근개 질환, 경추 신경근병증, 늑연골염은 심장성 원인을 배제한 뒤에 감별함. 심전도, 운동부하검사, 심장 효소 검사로 먼저 확인함. 이 문항은 보기가 복원되지 않았고 내 근거는 일반 임상 원칙임. 검색 근거는 없음.\n[참고지침] 2021 AHA/ACC 흉통 평가 가이드라인(검색 확인 없이 일반 지식으로 기재).\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "운동 후 통증이 어깨인지 가슴인지 구분이 되지 않는다.",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:13:33.487Z",
+   "chars": 361
+  }
+ ]
 }

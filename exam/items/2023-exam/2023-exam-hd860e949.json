@@ -5,8 +5,8 @@
  "options": [],
  "answer": "ANA",
  "answer_source": "원문",
- "explanation": "SLE가 의심될 때 선별검사로 항핵항체(ANA)를 먼저 확인한다. ANA는 민감도가 높아 음성이면 SLE 가능성이 낮지만 특이성이 낮아 양성만으로 진단하지 않는다. anti-dsDNA, anti-Sm, 보체(C3/C4) 등을 함께 평가해 진단과 활성도를 판단한다. 치료는 경증과 중증, 장기 침범에 따라 하이드록시클로로퀸이나 스테로이드·면역억제제를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "SLE가 의심될 때 선별검사로 항핵항체(ANA)를 먼저 확인한다. ANA는 민감도가 높아 음성이면 SLE 가능성이 낮지만 특이성이 낮아 양성만으로 진단하지 않는다. anti-dsDNA, anti-Sm, 보체(C3/C4) 등을 함께 평가해 진단과 활성도를 판단한다. 치료는 경증과 중증, 장기 침범에 따라 하이드록시클로로퀸이나 스테로이드·면역억제제를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 가답 ‘ANA’는 맞음. 루푸스 증상이 있으면 선별·진입검사로 항핵항체(HEp-2, 1:80 이상)를 시행함. 양성만으로 진단하지 않음.\n[보강] 2019 EULAR/ACR 분류기준은 ANA ≥1:80을 필수 진입기준으로 두고, 음성이면 SLE로 분류하지 않음.  민감도는 높으나 특이도는 낮아 건강인, 다른 자가면역질환, 약물에서도 양성일 수 있음. 분류·활성도에는 anti-dsDNA, anti-Sm, 항인지질항체, 보체, 소변검사를 더함. 최소 1개 임상 항목과 가중 합 10점 이상이 분류 기준임. 기존 해설의 선별 설명은 타당함. 분류기준을 임상 진단과 동일시하면 안 되고, 강한 의심에서 ANA가 음성이면 재검과 특이항체를 고려함. 하이드록시클로로퀸 등 치료는 이 문항의 답이 아님.[8][9]\n[참고지침] 2019 EULAR/ACR 전신홍반루푸스 분류기준; 대한내과학회지 2020 SLE 새 분류기준 종설.\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "루푸스 증상이 있을 때 적절한 선별검사는 무엇인가?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T16:13:59.467Z",
+   "chars": 468
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "페소테로딘",
  "answer_source": "복기",
- "explanation": "절박성 요실금은 과민성 방광과 관련되어 갑자기 참을 수 없는 요의가 나타나고 배뇨를 참기 어려운 유형이다. 복압요실금은 기침, 재채기 등 복압 상승 시 소변이 새는 점에서 감별한다. 일반치료로 방광 훈련, 카페인과 알코올 제한, 신경 조절 치료를 고려한다. 약물치료로는 항콜린제인 oxybutynin, tolterodine, fesoterodine과 선택적 β-3 작용제인 mirabegron을 사용한다. 복압요실금은 Kegel 운동과 체중 감량, 금연, 슬링 수술 등이 중심이며 약물 효과는 제한적이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "절박성 요실금은 과민성 방광과 관련되어 갑자기 참을 수 없는 요의가 나타나고 배뇨를 참기 어려운 유형이다. 복압요실금은 기침, 재채기 등 복압 상승 시 소변이 새는 점에서 감별한다. 일반치료로 방광 훈련, 카페인과 알코올 제한, 신경 조절 치료를 고려한다. 약물치료로는 항콜린제인 oxybutynin, tolterodine, fesoterodine과 선택적 β-3 작용제인 mirabegron을 사용한다. 복압요실금은 Kegel 운동과 체중 감량, 금연, 슬링 수술 등이 중심이며 약물 효과는 제한적이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안인 페소테로딘(fesoterodine)은 약물치료를 묻는다면 맞음. 절박성 요실금에 쓰는 항무스카린제이며, 보기가 없어 유일한 정답인지는 확인할 수 없음.[9][10]\n\n[보강] 초기 평가에서 소변검사로 요로감염 등을 확인하고, 모든 환자에게 방광훈련과 카페인 조절 등 행동치료를 제안함. 약물은 페소테로딘 같은 항무스카린제 또는 미라베그론 같은 β3 작용제 중 선택함. 항무스카린제는 구강건조·변비 및 인지 부작용 가능성을 설명하고, 환자의 동반질환과 선호를 반영함. 기존 해설에서 신경조절을 일반치료와 나란히 둔 것은 부정확함. 신경조절은 방광훈련과 구분되는 시술적 선택지임.[9][10][11]\n\n[참고지침] 대한노인요양비뇨의학회 「과민성방광 지침서」(2019), AUA/SUFU 「특발성 과민성방광 진단 및 치료 지침」(2024).[9][10][11]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "절박성 요실금에 대해 설명한 후, 치료는 무엇인가?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:12:20.702Z",
+   "chars": 437
+  }
+ ]
 }

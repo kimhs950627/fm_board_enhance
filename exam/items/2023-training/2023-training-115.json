@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "환자의 PFT를 봅시다. FEV1/FVC 비율이 77%네요,,, 우선 젊은성인에서 75%~80%이상은 정상으로 간주합니다.\n허나 FEV1이 기관지 확장제 투여후 15% (330ml)증가했습니다.\nGINA 2023/2024 에 따르면 기도가역성의 기준을 FEV1 투여후 12% & 200mL 이상의 증가로 삼고 있습니다.\n따라서 기도가역성이 있고 간헐적인 호흡곤란과 야간증상이 있으므로 폐기능검사에서 폐쇄성 패턴이 명확하지 않더라도 천식진단이 가능합니다 (GINA Guideline Box 1 참고) 따라서 치료는 As Needed Lowdose ICS+Fomoterol (GINA 2023... Step 1치료)인데 없죠? 그래서 Lowdose ICS 고릅니다만 정확한 답은 Lowdose ICS+Fomoterol 이겠습니다.\n* GINA 2023/2024 가이드라인에서 임상증상 + VARIABLE EXPIRATORY AIRFLOW LIMITATION (여기서는 12%&200mL) 이 있으면 천식으로 진단합니다.\n4] 오답선지 해설 By KMC :\n㉮ 흡입 항콜린제: COPD에 사용.\n㉯ 저용량 흡입 스테로이드제: 필요시 LowDose ICS + Fomoterol이 맞습니다\n㉰ 고용량 흡입 스테로이드제: 주로 중등도 이상의 천식이나 저용량 흡입 스테로이드에 반응이 부족한 경우에 사용됩니다.\n㉱ 지속성 경구 베타작용제: LABA는 1차 선택 약제가 아닙니다.\n㉲ 경구 스테로이드제: 급성 천식 악화나 심한 천식 발작 시 단기간 사용해 볼 수 있습니다.\n바뀐 가이드라인에서는 LowDose ICS+Fomoterol이 1차 치료입니다 외우세요\n*LowDose ICS + 필요시 SABA 아닙니다!\n필요시 LowDose ICS+Fomoterol 복합제입니다. (롱텀하게 fu 해봣더니 필요시 SABA가 예후가 더 안좋더라로 알고계시면됩니다.)",
- "explanation_source": "KMC",
+ "explanation": "환자의 PFT를 봅시다. FEV1/FVC 비율이 77%네요,,, 우선 젊은성인에서 75%~80%이상은 정상으로 간주합니다.\n허나 FEV1이 기관지 확장제 투여후 15% (330ml)증가했습니다.\nGINA 2023/2024 에 따르면 기도가역성의 기준을 FEV1 투여후 12% & 200mL 이상의 증가로 삼고 있습니다.\n따라서 기도가역성이 있고 간헐적인 호흡곤란과 야간증상이 있으므로 폐기능검사에서 폐쇄성 패턴이 명확하지 않더라도 천식진단이 가능합니다 (GINA Guideline Box 1 참고) 따라서 치료는 As Needed Lowdose ICS+Fomoterol (GINA 2023... Step 1치료)인데 없죠? 그래서 Lowdose ICS 고릅니다만 정확한 답은 Lowdose ICS+Fomoterol 이겠습니다.\n* GINA 2023/2024 가이드라인에서 임상증상 + VARIABLE EXPIRATORY AIRFLOW LIMITATION (여기서는 12%&200mL) 이 있으면 천식으로 진단합니다.\n4] 오답선지 해설 By KMC :\n㉮ 흡입 항콜린제: COPD에 사용.\n㉯ 저용량 흡입 스테로이드제: 필요시 LowDose ICS + Fomoterol이 맞습니다\n㉰ 고용량 흡입 스테로이드제: 주로 중등도 이상의 천식이나 저용량 흡입 스테로이드에 반응이 부족한 경우에 사용됩니다.\n㉱ 지속성 경구 베타작용제: LABA는 1차 선택 약제가 아닙니다.\n㉲ 경구 스테로이드제: 급성 천식 악화나 심한 천식 발작 시 단기간 사용해 볼 수 있습니다.\n바뀐 가이드라인에서는 LowDose ICS+Fomoterol이 1차 치료입니다 외우세요\n*LowDose ICS + 필요시 SABA 아닙니다!\n필요시 LowDose ICS+Fomoterol 복합제입니다. (롱텀하게 fu 해봣더니 필요시 SABA가 예후가 더 안좋더라로 알고계시면됩니다.)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **2번은 시험 보기 중 가장 타당하여 맞다.** 새 정답은 **2) 저용량 흡입 스테로이드제**이다. 다만 현재 실제 진료에서는 17세의 경증 천식에 **필요 시 저용량 ICS-formoterol**이 우선 권고되므로, 보기에는 정확한 최신 1차 치료가 없다. 사진상 FEV1은 2.17 L에서 2.50 L로 15%(330 mL) 증가하여 가역성이 확인된다.[1]\n\n[보강] FEV1/FVC가 77%로 보존되어도 천식을 배제할 수 없다. FVC가 예측치 64%로 낮아 제한성 환기장애 또는 노력 부족이 동반되었을 가능성은 있으므로, 필요하면 전폐용량(TLC)으로 확인한다. 그러나 임상 증상과 기관지확장제 반응을 고려하면 천식이 가장 타당하다. 고용량 ICS와 경구 스테로이드는 초기 경증 증상에 과도하며, 지속성 경구 베타작용제 단독은 권고되지 않는다.[2]\n\n[참고지침] Global Initiative for Asthma (GINA) Strategy Report 2026; National Asthma Education and Prevention Program 2020 Focused Updates; European Respiratory Society 소아·청소년 천식 진단 지침 2021.[1-3]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "폐기능검사 결과 사진"
  ],
@@ -42,5 +42,14 @@
   "지속성 경구 베타작용제",
   "경구 스테로이드제"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:15:02.387Z",
+   "chars": 633
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Mirtazapine",
  "answer_source": "회상",
- "explanation": "Mirtazapine은 NaSSA 계열 항우울제로, 불면이나 체중감소가 두드러지는 우울증, 특히 노인 우울증에서 고려할 수 있다. 작용 기전상 진정과 식욕 증가를 기대할 수 있어 살이 빠진 우울증 환자의 약물 선택 시 고려된다. 주요 부작용은 졸림과 체중증가이며, 다른 항우울제와 마찬가지로 효과 판정까지 충분한 기간을 두고 추적한다. 우울증 치료에서는 증상 심각도와 자살 위험, 동반 불면·식욕 저하를 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "Mirtazapine은 NaSSA 계열 항우울제로, 불면이나 체중감소가 두드러지는 우울증, 특히 노인 우울증에서 고려할 수 있다. 작용 기전상 진정과 식욕 증가를 기대할 수 있어 살이 빠진 우울증 환자의 약물 선택 시 고려된다. 주요 부작용은 졸림과 체중증가이며, 다른 항우울제와 마찬가지로 효과 판정까지 충분한 기간을 두고 추적한다. 우울증 치료에서는 증상 심각도와 자살 위험, 동반 불면·식욕 저하를 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답: Mirtazapine.[4][5]\n[보강] Mirtazapine은 NaSSA 계열로 5-HT2/5-HT3 및 H1 수용체 길항 작용을 통해 진정과 식욕 증가를 유도하므로, 체중감소와 불면이 두드러진 주요우울장애에서 1차 선택약으로 적합함. 최신 KMAP-DD 2025에서도 멜랑콜리아형·불안 동반 우울증 및 불면·체중감소·성기능장애를 고려한 약물 선택에서 mirtazapine을 1차 약물로 권고함. 저용량(7.5~15 mg)에서 H1 차단으로 진정이 강하고 증량 시 노르아드레날린 작용으로 진정이 상대적으로 완화됨. 반면 과다수면·체중증가가 우려되는 환자에서는 bupropion 등이 유리함. 기존 해설은 전반적으로 타당하나, 1차 권고 근거와 지질·체중 등 대사 부작용 모니터링을 보완할 필요가 있음.[4][5]\n[참고지침] 한국형 우울장애 약물치료 알고리듬(KMAP-DD 2025, 대한신경정신의학회·대한우울조울병학회).[4][5]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "살빠진 우울증 환자 치료 Mirtazapine",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['mirtazapine'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['mirtazapine'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:11:37.050Z",
+   "chars": 492
+  }
+ ]
 }

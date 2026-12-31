@@ -11,8 +11,8 @@
  ],
  "answer": "나",
  "answer_source": "가답안",
- "explanation": "x-ray상에서 lateral malleolus 부분에 Zbula fx가 보입니다. 또한 3일전에 계단에서 발을 헛디뎌 넘어진후 오른쪽발목에 통증 부종이 생기고 걷기 힘들다고 하는건 발목의 골절이나 심한손상을 의미하기도 하죠",
- "explanation_source": "KMC",
+ "explanation": "x-ray상에서 lateral malleolus 부분에 Zbula fx가 보입니다. 또한 3일전에 계단에서 발을 헛디뎌 넘어진후 오른쪽발목에 통증 부종이 생기고 걷기 힘들다고 하는건 발목의 골절이나 심한손상을 의미하기도 하죠\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **나**는 맞다. 새 정답은 **2) Fibular fracture(비골 골절, lateral malleolar fracture)**이다. 사진에서는 우측 원위 비골, 즉 외측 복사뼈 부위의 골절선이 보이며, 단순 염좌나 아킬레스건병증으로 설명되지 않는다.\n\n[보강] 발목 외상 후 외측 복사뼈 주위의 압통·부종과 4보 보행 곤란은 Ottawa ankle rules 양성으로 골절 영상검사가 필요한 소견이다.[4] 제시된 방사선 사진은 원위 비골 골절에 합당하며, 골절의 안정성은 단순 전위보다 거골정렬과 내측 clear space, 체중부하 영상 또는 stress 검사로 판단한다. 따라서 이 문항의 진단은 비골 골절이며, “Zbular fracture”는 **fibular fracture의 오기**로 보는 것이 타당하다. Weber B 여부와 수술 필요성은 추가 영상 및 관절격자 안정성 평가가 필요하다.[4]\n\n[참고지침] ACR Appropriateness Criteria: Acute Trauma to the Ankle, 2020; Vuurberg et al. 급성 발목 염좌 근거기반 지침, 2018.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "발목 X선 <사진>"
  ],
@@ -35,5 +35,14 @@
   "talotibial ligament rupture"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['zbular'] extra=['fibular']"
+ "rewrite_reject": "token_mismatch missing=['zbular'] extra=['fibular']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:14:44.884Z",
+   "chars": 582
+  }
+ ]
 }

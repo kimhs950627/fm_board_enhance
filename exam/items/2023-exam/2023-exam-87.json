@@ -5,8 +5,8 @@
  "options": [],
  "answer": "스테로이드",
  "answer_source": "회상",
- "explanation": "ITP는 면역성 혈소판 파괴로 혈소판 감소와 자반, 멍, 점막출혈이 나타나는 질환이다. 치료는 혈소판 수치와 출혈 양상에 따라 결정하며, PLT <30000이면 스테로이드를 사용하고 재발 시 비장절제술을 고려한다. PLT 3만 이상이면 추적관찰을 우선한다. 치료 결정 시 출혈 위험과 임상 경과를 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "ITP는 면역성 혈소판 파괴로 혈소판 감소와 자반, 멍, 점막출혈이 나타나는 질환이다. 치료는 혈소판 수치와 출혈 양상에 따라 결정하며, PLT <30000이면 스테로이드를 사용하고 재발 시 비장절제술을 고려한다. PLT 3만 이상이면 추적관찰을 우선한다. 치료 결정 시 출혈 위험과 임상 경과를 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안(스테로이드)은 맞음. 새 정답도 스테로이드(corticosteroid)임.\n[보강] ASH 2019는 새로 진단된 성인 ITP에서 혈소판 <30×10⁹/L이고 무증상이거나 경미한 점막출혈이면 관찰보다 스테로이드를 제안함(조건부 권고). ≥30이면 관찰을 강하게 권고함. 혈소판 15,000이면 <30 기준에 해당하므로 스테로이드 대상임. 약제는 prednisone 0.5–2 mg/kg/day 또는 dexamethasone 40mg/day 4일임. 스테로이드는 6주 이내의 단기 투여를 권고함(6주 초과 장기 투여는 반대). 스테로이드 단독이 리툭시맙 병용보다 우선임. 혈소판 <20이면 입원도 제안함. 기존 해설의 \"재발 시 비장절제술\"은 단순화된 내용임. 이차 치료는 TPO 수용체 작용제, 리툭시맙, 비장절제술 중에서 선택함.[5][6]\n[참고지침] ASH 2019 ITP guideline. 2026 ASH 개정판이 나왔으나 위 권고(1a, 4)는 계승된 것으로 보임.[7]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "ITP 환자 plt 15000인가 암튼 낮았음 치료는? 스테로이드",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "option_count"
+ "rewrite_reject": "option_count",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:11:52.416Z",
+   "chars": 509
+  }
+ ]
 }

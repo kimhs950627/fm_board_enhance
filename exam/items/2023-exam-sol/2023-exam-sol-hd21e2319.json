@@ -5,8 +5,8 @@
  "options": [],
  "answer": "말초동맥질환",
  "answer_source": "가답안",
- "explanation": "운동 시 종아리 통증이 생기고 쉬면 호전되는 간헐적 파행은 말초동맥질환을 시사한다. 진단은 증상 유무와 ABI를 기본으로 하고 경계값이나 정상 ABI에서 증상이 있으면 운동부하 ABI를 고려한다. 치료는 항혈소판제와 cilostazol 같은 증상개선제, 위험인자 관리가 중심이다. 안정 시 통증이나 급성 사지허혈, 약물에도 증상이 지속되면 혈관재개통이나 우회술 의뢰를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "운동 시 종아리 통증이 생기고 쉬면 호전되는 간헐적 파행은 말초동맥질환을 시사한다. 진단은 증상 유무와 ABI를 기본으로 하고 경계값이나 정상 ABI에서 증상이 있으면 운동부하 ABI를 고려한다. 치료는 항혈소판제와 cilostazol 같은 증상개선제, 위험인자 관리가 중심이다. 안정 시 통증이나 급성 사지허혈, 약물에도 증상이 지속되면 혈관재개통이나 우회술 의뢰를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 말초동맥질환은 맞음. 새 정답도 말초동맥질환(간헐적 파행)임.\n[보강] 운동 시 종아리 통증이 쉬면 호전되는 양상은 동맥성 파행임. 진단은 ABI로 하고, 정상이거나 경계값인데 증상이 있으면 운동부하 ABI를 고려함. 감별은 척추관협착증(신경인성 파행, 쉬어도 앉아야 호전)과 만성 정맥부전임. 기존 해설에서 치료 순서를 보강해야 함. 1차 치료는 감독하 운동치료로, 주 3회 이상 회당 30~60분씩 최소 12주 하는 것이 1등급 근거(LOE A)로 권고됨. 감독하 운동이 어렵거나 불가능하면 가정 기반 보행 프로그램을 권함. 약물은 cilostazol이 1차 증상 개선제이고 심부전이 없으면 3개월간 시험 투여함. 항혈소판제와 위험인자 관리는 기본이며, 파행 증상 자체에는 운동치료와 cilostazol이 우선임.[9][10]\n[참고지침] SVS 간헐적 파행 진료지침 focused update 2024, 다학회 PAD 지침(cilostazol 1등급 권고). 대한 지침은 확인하지 못함.[9][10]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "운동을 하다 보면 종아리가 아프다. 쉬면 호전된다.",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:19:20.109Z",
+   "chars": 520
+  }
+ ]
 }

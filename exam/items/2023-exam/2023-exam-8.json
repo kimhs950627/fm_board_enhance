@@ -5,8 +5,8 @@
  "options": [],
  "answer": "sitagliptin",
  "answer_source": "복원",
- "explanation": "Sitagliptin은 DPP-4 억제제로 인크레틴 분해를 줄여 식후 인슐린 분비를 촉진하고 글루카곤 분비를 억제한다. 혈당 의존적으로 작용해 저혈당 위험이 비교적 낮고 체중 변화가 적은 편이다. 제2형 당뇨병에서 단독 또는 병용요법으로 사용하며, 신기능에 따른 용량 조절과 췌장염 등 이상반응을 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "Sitagliptin은 DPP-4 억제제로 인크레틴 분해를 줄여 식후 인슐린 분비를 촉진하고 글루카곤 분비를 억제한다. 혈당 의존적으로 작용해 저혈당 위험이 비교적 낮고 체중 변화가 적은 편이다. 제2형 당뇨병에서 단독 또는 병용요법으로 사용하며, 신기능에 따른 용량 조절과 췌장염 등 이상반응을 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 sitagliptin은 판정 불가함. 복원문에는 정답이라는 진술만 있고 질문·임상 조건·보기가 없어 독립적으로 확정할 수 없음. 개념상 sitagliptin은 제2형 당뇨병에 쓰는 DPP-4 억제제임.[1]\n[보강] 기존 해설의 혈당 의존적 인슐린 분비 증가, 낮은 단독 저혈당 위험, 체중 중립성은 타당함. 1일 용량은 eGFR 45 이상 100 mg, 30 이상~45 미만 50 mg, 30 미만 또는 투석 시 25 mg임. 다만 심부전이나 만성콩팥병에서 장기 보호가 우선이면, 해당 이득이 입증된 SGLT2 억제제를 우선 고려함.[1][2][3]\n[참고지침] 대한당뇨병학회 당뇨병 진료지침 제9판(2025).[4]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "ok",
- "answer_raw": "sitagliptin"
+ "answer_raw": "sitagliptin",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:11:52.806Z",
+   "chars": 362
+  }
+ ]
 }

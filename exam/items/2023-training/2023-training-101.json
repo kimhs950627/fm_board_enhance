@@ -11,8 +11,8 @@
  ],
  "answer": "㉲",
  "answer_source": "해설 By KMC",
- "explanation": "마) ACEi\n단백뇨(소변에거품)가 있네요 만성 신질환에서 흔합니다. 장기간 DM이 있었고 알부민/크레아티닌 비 258 은 단백뇨로 평가 가능하겠습니다. (물론 스트릭트한 기준은 300이상) 신손상 초기단계라 볼 수 있고 신장보호를 위해서 RAS를 억제하는 ACEi가 가장 옳은 답이겠습니다.\n[오답선지 해설] ㉮ Diuretics: 이뇨제는 부종이나 혈압 조절에 도움이 될 수 있지만, 단백뇨가 있는 환자에게 1차로 선택하지 않습니다. ㉯ Beta blocker: 베타 차단제는 1차 치료로 선택하지 않습니다. 신장 보호 효과가 부족합니다. ㉰ Alpha blocker: 알파 차단제 또한 1차 치료로 선택하지 않습니다. ㉱ Calcium channel blocker: 칼슘 채널 차단제 또한 1차 치료로 선택하지 않습니다.",
- "explanation_source": "KMC",
+ "explanation": "마) ACEi\n단백뇨(소변에거품)가 있네요 만성 신질환에서 흔합니다. 장기간 DM이 있었고 알부민/크레아티닌 비 258 은 단백뇨로 평가 가능하겠습니다. (물론 스트릭트한 기준은 300이상) 신손상 초기단계라 볼 수 있고 신장보호를 위해서 RAS를 억제하는 ACEi가 가장 옳은 답이겠습니다.\n[오답선지 해설] ㉮ Diuretics: 이뇨제는 부종이나 혈압 조절에 도움이 될 수 있지만, 단백뇨가 있는 환자에게 1차로 선택하지 않습니다. ㉯ Beta blocker: 베타 차단제는 1차 치료로 선택하지 않습니다. 신장 보호 효과가 부족합니다. ㉰ Alpha blocker: 알파 차단제 또한 1차 치료로 선택하지 않습니다. ㉱ Calcium channel blocker: 칼슘 채널 차단제 또한 1차 치료로 선택하지 않습니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 ㉲(5번)는 맞음. 정답은 5) angiotensin converting enzyme inhibitor(ACE 억제제)임.[6]\n\n[보강] 당뇨병 환자에서 혈압 160/98 mmHg와 알부민뇨가 동반되어 ACE 억제제 또는 ARB를 우선 사용함. 소변 알부민/크레아티닌 비 258 mg/g은 A2(30–300 mg/g, 중등도 증가)임. 기존 해설과 달리 300 mg/g은 알부민뇨 진단의 하한이 아니며, 거품뇨나 단회 검사만으로 만성콩팥병 또는 그 병기를 확정할 수 없음. 소변 검사를 반복해 지속성을 확인하고 eGFR도 함께 평가함. ACE 억제제 시작 또는 증량 후 2–4주 내 혈압·크레아티닌·칼륨을 확인하며, ARB와 병용하지 않음.[6][7][8][9]\n\n[참고지침] 대한당뇨병학회 당뇨병 진료지침 제9판(2025년), KDIGO 만성콩팥병 평가 및 관리 지침(2024년).[7][10]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -30,5 +30,14 @@
   "angiotensin converting enzyme inhibitor"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['cl-138'] extra=['138']"
+ "rewrite_reject": "token_mismatch missing=['cl-138'] extra=['138']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:14:09.419Z",
+   "chars": 460
+  }
+ ]
 }

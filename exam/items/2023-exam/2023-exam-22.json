@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "혈소판수치만 낮습니다. ITP 증상도 없습니다. PBS를 해서 혈소판이 뭉쳐져있어 lab에서만 낮게나오는건지 진짜 낮은건지 볼 수도 있겠습니다. 요샌 헤파린 코팅튜브를 보통 사용하기때문에 이런일은 잘 없다고합니다.",
- "explanation_source": "전공의 카페",
+ "explanation": "혈소판수치만 낮습니다. ITP 증상도 없습니다. PBS를 해서 혈소판이 뭉쳐져있어 lab에서만 낮게나오는건지 진짜 낮은건지 볼 수도 있겠습니다. 요샌 헤파린 코팅튜브를 보통 사용하기때문에 이런일은 잘 없다고합니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 4번은 타당하며, 정답은 **4) 말초혈액 도말검사**이다.  \n[보강] 혈소판 35,000/μL의 중증 단독 혈소판감소증에서는 우선 말초도말로 혈소판 응집에 의한 위혈소판감소증, 거대 혈소판, 분열적혈구, 비정형 백혈구를 확인한다. 분열적혈구가 있으면 혈전성 미세혈관병증·파종혈관내응고를, 용혈 소견이 있으면 망상적혈구·LDH·빌리루빈·하프토글로빈을 추가한다. VIII인자, 프로트롬빈시간, LDH, 망상적혈구는 도말보다 먼저 시행할 검사가 아니다. 최근 리뷰도 모든 초기 혈소판감소증에서 도말검사를 우선하도록 제시한다.[3]  \n[참고지침] International Consensus Report on Primary Immune Thrombocytopenia, 2019; Korean expert consensus on thrombotic thrombocytopenic purpura, 2026.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "전공의 카페+vera",
  "images_hint": [],
  "flags": [
   "uncertain_answer"
@@ -39,5 +39,14 @@
   "말초혈액 도말검사",
   "혈청 LDH"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:11:17.326Z",
+   "chars": 463
+  }
+ ]
 }

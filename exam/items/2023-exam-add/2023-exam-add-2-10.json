@@ -10,8 +10,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "급성 간염은 발열·오심·구토·황달과 현저한 AST/ALT 상승으로 발현하며, 약제성 간손상·바이러스성 간염·자가면역성 간염 등을 감별해야 한다. Ibuprofen 등 최근 복용 약물과 보충제·한약·음주력을 확인하고, HAV IgM, HBsAg·IgM anti-HBc·anti-HBs, anti-HCV/HCV RNA 등 시기별 혈청표지자를 해석해야 한다. 항체 병력만으로 급성 HBV를 배제할 수 없으며, PT/INR·의식변화·저혈당 등 급성 간부전 징후와 임신 가능성도 함께 평가한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "급성 간염은 발열·오심·구토·황달과 현저한 AST/ALT 상승으로 발현하며, 약제성 간손상·바이러스성 간염·자가면역성 간염 등을 감별해야 한다. Ibuprofen 등 최근 복용 약물과 보충제·한약·음주력을 확인하고, HAV IgM, HBsAg·IgM anti-HBc·anti-HBs, anti-HCV/HCV RNA 등 시기별 혈청표지자를 해석해야 한다. 항체 병력만으로 급성 HBV를 배제할 수 없으며, PT/INR·의식변화·저혈당 등 급성 간부전 징후와 임신 가능성도 함께 평가한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안은 기록 없음. 보기 중 가장 적절한 단일 검사는 2) IgM anti-HAV임. 급성 A형간염을 확인하는 검사이며, 증상과 간수치만으로 원인을 확정할 수는 없음.[9]\n\n[보강] 발열·오심·구토의 전구증상 뒤 현저한 ALT 상승과 고빌리루빈혈증이 나타난 급성 간세포성 손상임. 기존 해설대로 ‘B형간염 항체가 있다’는 병력만으로 급성 B형간염을 배제하지 않으며, 실제로는 HBsAg와 IgM anti-HBc도 함께 확인함. 이부프로펜 복용만으로 약제성 간손상으로 단정하지 말고, 아세트아미노펜 노출과 허혈성 손상도 평가함. PT/INR과 의식 상태를 즉시 확인하고, PT 연장 또는 간성뇌증이 있으면 긴급 간 전문의 평가가 필요함.[9][10]\n\n[참고지침] 질병관리청 「바이러스 간염 관리지침」(2026), 미국소화기학회(ACG) 「비정상 간 생화학검사 평가」 지침(2017).[10][11]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -35,5 +35,14 @@
   "IgM anti-HBc",
   "Ceruloplasmin"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:18:43.004Z",
+   "chars": 458
+  }
+ ]
 }

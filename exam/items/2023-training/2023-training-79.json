@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "75G OGTT가 179mg/dL, 즉 IGT(140~199) 기준을 만족하네요\nHbA1C가 6.1인것도 판단에 도움을 줄 수 있겠습니다.\n답은 내당능장애입니다.\n㉮ 정상: 정상은 75g OGTT <140mg/dL 입니다.\n㉯ 공복혈당장애: 공복혈당장애(Impaired Fasting Glucose, IFG)는 공복시 혈당이 100~125 mg/dL인 상태를 의미하며, 이 환자의 공복 혈당은 98 mg/dL로 정상 범위입니다.\n㉰ 내당능장애: 내당능장애(Impaired Glucose Tolerance, IGT)는 경구 당부하검사에서 2시간 후 혈당이 140~199 mg/dL이고, HbA1c 수치가 5.7%에서 6.4% 사이일때 진단합니다.\n㉱ 제1형 당뇨병: 1형당뇨는 인슐린 의존적이며, 보통 C-peptide 수치가 낮게 나옵니다. 이 환자는 C-peptide 수치가 정상 범위 내에 있으므로 배제할수 있습니다.\n㉲ 제2형 당뇨병: 제2형 당뇨병 진단기준인 공복혈당이 126 mg/dL 이상이거나, 2시간 후 혈당이 200 mg/dL 이상인 기준에 미치지 못합니다.",
- "explanation_source": "KMC",
+ "explanation": "75G OGTT가 179mg/dL, 즉 IGT(140~199) 기준을 만족하네요\nHbA1C가 6.1인것도 판단에 도움을 줄 수 있겠습니다.\n답은 내당능장애입니다.\n㉮ 정상: 정상은 75g OGTT <140mg/dL 입니다.\n㉯ 공복혈당장애: 공복혈당장애(Impaired Fasting Glucose, IFG)는 공복시 혈당이 100~125 mg/dL인 상태를 의미하며, 이 환자의 공복 혈당은 98 mg/dL로 정상 범위입니다.\n㉰ 내당능장애: 내당능장애(Impaired Glucose Tolerance, IGT)는 경구 당부하검사에서 2시간 후 혈당이 140~199 mg/dL이고, HbA1c 수치가 5.7%에서 6.4% 사이일때 진단합니다.\n㉱ 제1형 당뇨병: 1형당뇨는 인슐린 의존적이며, 보통 C-peptide 수치가 낮게 나옵니다. 이 환자는 C-peptide 수치가 정상 범위 내에 있으므로 배제할수 있습니다.\n㉲ 제2형 당뇨병: 제2형 당뇨병 진단기준인 공복혈당이 126 mg/dL 이상이거나, 2시간 후 혈당이 200 mg/dL 이상인 기준에 미치지 못합니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 3번(내당능장애)이 맞음.\n[보강] 공복혈당 98 mg/dL는 정상(<100)임. 75 g OGTT 2시간 혈당 179 mg/dL는 140~199 범위라 내당능장애에 해당함. 당뇨병 진단 기준(공복 ≥126, OGTT 2시간 ≥200, HbA1c ≥6.5%)에는 모두 미달함. HbA1c 6.1%는 당뇨병전단계 범위(5.7~6.4%)임. 6.1% 이상이면 OGTT를 시행하도록 권고하며, 이 검사가 이미 시행된 상태임. 기존 해설은 내당능장애를 \"HbA1c 5.7~6.4%일 때 진단\"한다고 썼는데 틀림. 내당능장애는 OGTT 2시간 혈당만으로 정의하고, HbA1c 5.7~6.4%는 별개의 당뇨병전단계 기준임. C-peptide가 정상이라 1형은 배제됨. BMI는 약 27.1로 비만이고 혈압도 높아서 생활습관 교정과 체중 감량이 필요하며, 매년 추적 검사를 해야 함.[1][2][3]\n[참고지침] 대한당뇨병학회 당뇨병 진료지침 제8판(2023). 제9판(2025)이 이미 발간됨. 이번에는 제8판 내용을 확인함.[2][4]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -30,5 +30,14 @@
   "제2형 당뇨병"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0', '0.8', '179', '2.5', '3.5'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0', '0.8', '179', '2.5', '3.5'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:17:11.697Z",
+   "chars": 534
+  }
+ ]
 }

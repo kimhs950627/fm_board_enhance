@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "답",
- "explanation": "생리 직전 자주 발생, 한 쪽 머리에 박동성 -> 편두통 가능성. 편두통 예방 약물은 1427쪽 표3에 나와 있습니다. (b-blocker/ valproic acid, topiramate/ amitriptyline, venlafaxine)",
- "explanation_source": "가정의학 개정5판 교과서 1425-1427쪽",
+ "explanation": "생리 직전 자주 발생, 한 쪽 머리에 박동성 -> 편두통 가능성. 편두통 예방 약물은 1427쪽 표3에 나와 있습니다. (b-blocker/ valproic acid, topiramate/ amitriptyline, venlafaxine)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **3번 propranolol은 맞다**. 새 정답은 **3번 propranolol**이다. 4번 phenytoin은 2번과 중복 기재된 오기로 보인다.  \n[보강] 한쪽 박동성 두통이 반복되고 진통제에 반응하지 않으며 월경 직전 악화되면 월경 관련 편두통을 시사한다. 편두통 예방약으로 propranolol, topiramate, valproate, amitriptyline 등이 사용되며, 보기 중 propranolol이 유일한 표준 예방약이다. 예측 가능한 월경 편두통에서는 월경 전후 단기간의 비스테로이드성 소염제 또는 triptan 예방도 고려하지만 제시된 보기에는 없다. 천식, 서맥, 저혈압, 방실차단에서는 propranolol을 피한다.[1]  \n[참고지침] American Headache Society 편두통 예방 지침 2021; International Headache Society 권고 2024.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "가정의학 개정5판 교과서 1425-1427쪽+vera",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -38,5 +38,14 @@
   "phenytoin",
   "carbamazepine"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:11:43.525Z",
+   "chars": 474
+  }
+ ]
 }

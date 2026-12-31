@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문 답",
- "explanation": "전신 부종, 저알부민혈증, 심한 단백뇨; NS(신증후군)인데 소아에서는 먼저 MCD(최소변화콩팥병증) 의심 하에 신생검을 하지 않고 steroid를 사용해봄.",
- "explanation_source": "원문",
+ "explanation": "전신 부종, 저알부민혈증, 심한 단백뇨; NS(신증후군)인데 소아에서는 먼저 MCD(최소변화콩팥병증) 의심 하에 신생검을 하지 않고 steroid를 사용해봄.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 3번이 맞음. 정답은 3) Prednisolone임.\n[보강] 7세 여아, 부종, 저알부민혈증(2.4), 고도 단백뇨(4.4 g/day)가 있고 ANA와 dsDNA가 음성이며 Cr이 정상임. 소아 특발성 신증후군(주로 미세변화형)에 해당하므로 신생검 없이 경험적으로 스테로이드를 투여함. KDIGO는 prednisolone 60 mg/m²/일(또는 2 mg/kg/일, 최대 60 mg)을 4주 투여한 뒤 격일 40 mg/m²로 4주 더 쓰는 8주 요법, 또는 6+6주 12주 요법을 권고함. 12주를 넘겨 연장하지 않음. 대한소아신장학회 2025 권고도 8~12주 경구 prednisolone을 제시함. Rituximab, levamisole, cyclophosphamide, cycloserine은 재발 빈번형·스테로이드 의존형에서 쓰는 스테로이드 절감제이며 초발 치료가 아님.[1][2][3]\n[참고지침] 대한소아신장학회 소아 스테로이드 감수성 신증후군 진료권고안 2025, KDIGO 2025 소아 신증후군 가이드라인(2021 사구체질환 지침 기반), IPNA 2023.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -37,5 +37,14 @@
   "Cycloserine",
   "Cyclophosphamide"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:13:33.496Z",
+   "chars": 562
+  }
+ ]
 }

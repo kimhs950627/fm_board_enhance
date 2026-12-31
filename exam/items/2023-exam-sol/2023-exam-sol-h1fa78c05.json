@@ -5,8 +5,8 @@
  "options": [],
  "answer": "가와사키",
  "answer_source": "원문",
- "explanation": "5일 이상 발열, 결막충혈, 손발의 인설, 딸기혀는 가와사키병의 임상 특징을 시사한다. 가와사키병은 주로 소아의 중소혈관염으로 관상동맥 합병증 위험이 있어 조기 인식이 중요하다. 진단은 임상 기준으로 하며 발열 기간과 점막·피부·림프절 소견을 종합한다. 의심 시 심초음파 등 관상동맥 평가와 전문과 의뢰를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "5일 이상 발열, 결막충혈, 손발의 인설, 딸기혀는 가와사키병의 임상 특징을 시사한다. 가와사키병은 주로 소아의 중소혈관염으로 관상동맥 합병증 위험이 있어 조기 인식이 중요하다. 진단은 임상 기준으로 하며 발열 기간과 점막·피부·림프절 소견을 종합한다. 의심 시 심초음파 등 관상동맥 평가와 전문과 의뢰를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 \"가와사키병\"은 맞음. 새 정답도 가와사키병(Kawasaki disease)임.\n[보강] 기존 해설의 \"5일 이상 발열\"은 고전적 기준임. 2024 AHA 개정은 ≥4개 주증상이 있으면 발열 4일째에도 진단할 수 있고, 경험 있는 임상의는 3일째에도 진단할 수 있다고 함. 진단 기준 자체는 2017년과 같음. 불완전형은 발열이 지속되면서 주증상이 2~3개이고, 염증 지표나 심초음파 소견이 맞는 경우임. 손발의 인설은 보통 회복기 소견이라 급성기 진단 기준인 손발 부종·홍반과 구분해야 함. 진단은 발열 10일 이내가 목표이고, 심초음파 평가와 IVIG 치료가 필요함. MIS-C와의 감별도 필요함. 해설에서 \"중소혈관염\"은 대략 맞지만 주로 중간 크기 근성 동맥을 침범함.[1][2][3]\n[참고지침] 2024 AHA Kawasaki disease Scientific Statement, 2021 ACR/Vasculitis Foundation KD 지침. 한국 전용 지침은 확인하지 못해 국제 지침 기준으로 작성함.[1][2]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "소아에서 5일 이상 발열, 결막충혈, 손발의 인설, 딸기혀가 나타날 때 고려해야 할 것은?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:19:00.861Z",
+   "chars": 536
+  }
+ ]
 }

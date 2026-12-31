@@ -5,8 +5,8 @@
  "options": [],
  "answer": "NSAID",
  "answer_source": "카페 해설",
- "explanation": "아급성 갑상선염은 바이러스 감염 후 발생하는 통증성 갑상선염으로, 초기에는 갑상선중독증을 보이다가 회복기에는 일시적 갑상선기능저하증이 나타날 수 있다. 갑상선 압통과 ESR 상승, RAIU 감소가 감별에 도움이 된다. 경증 통증은 NSAID로 조절하고 두근거림에는 beta-blocker를 사용하며, 심한 통증에는 스테로이드를 고려한다. 항갑상선제는 갑상선중독증이 염증성 파괴에 의한 것이므로 일반적으로 사용하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "아급성 갑상선염은 바이러스 감염 후 발생하는 통증성 갑상선염으로, 초기에는 갑상선중독증을 보이다가 회복기에는 일시적 갑상선기능저하증이 나타날 수 있다. 갑상선 압통과 ESR 상승, RAIU 감소가 감별에 도움이 된다. 경증 통증은 NSAID로 조절하고 두근거림에는 beta-blocker를 사용하며, 심한 통증에는 스테로이드를 고려한다. 항갑상선제는 갑상선중독증이 염증성 파괴에 의한 것이므로 일반적으로 사용하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 NSAID는 경증 통증성 아급성 갑상선염의 초기 치료를 묻는 경우 맞음. 새 정답은 비스테로이드성 소염제(NSAID)임. 다만 중증도와 보기가 복원되지 않아 원문 정답을 확정할 수는 없음.[4][5]\n[보강] 기존 해설은 대체로 맞음. 처음부터 통증이 중등도 이상이거나 충분한 용량의 NSAID에 수일간 반응하지 않으면 글루코코르티코이드로 치료함. 두근거림·떨림에는 베타차단제를 사용함. 갑상선중독증은 새 호르몬 합성 증가가 아니라 염증으로 저장된 호르몬이 유출된 결과이므로 항갑상선제는 쓰지 않음. 갑상선 압통, ESR 상승, 방사성요오드 섭취율 감소가 그레이브스병과의 감별에 도움 됨.[5]\n[참고지침] 미국갑상선학회(ATA) 갑상선기능항진증 및 기타 갑상선중독증 진료지침(2016, 권고 117); 국내 참고: 대한내분비학회 개원의 연수강좌(2021, 정식 지침 아님).[4][5]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "fragment",
@@ -21,5 +21,14 @@
  "stem_clean": "Subacute thyroiditis",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['subacute', 'thyroiditis'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['subacute', 'thyroiditis'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:13:20.469Z",
+   "chars": 456
+  }
+ ]
 }

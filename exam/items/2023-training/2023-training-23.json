@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "환자의 랩을 보면 현재 HIV Ab(+) 로 AIDS 감염상태입니다. 이는 면역 체계에 영향을 미치며, 이로 인해 더 취약한 면역상태에서 기회감염 (본선지에서는 뇌내 감염)이 발생할 수 있습니다. 또한, HCV 양성 결과는 다른 감염 위험을 증가시킬 수 있습니다.\nMRI는 subdural 보다는 단순 cerebral abscess 로 생각되어집니다.\n4] 오답선지 해설 By KMC :\n㉮ 뇌경색(cerebral infarction): 혈액공급이 차단되어 뇌 조직이 손상되는 상태입니다.\n㉯ 뇌종양(brain tumor): 증상이 종양의 성장과 압력에 의해 발생할 수 있습니다.\n㉰ 뇌농양(cerebral abscess): 감염이 뇌 내에 국한되어 발생하는 농양입니다.\n㉱ 경막하 농양(subdural empyema): 뇌와 두개골 사이의 공간에 감염이 발생하는 상태입니다.\n㉲ 세균성 뇌막염(bacterial meningitis): 뇌막의 염증을 일으키는 감염입니다.",
- "explanation_source": "KMC",
+ "explanation": "환자의 랩을 보면 현재 HIV Ab(+) 로 AIDS 감염상태입니다. 이는 면역 체계에 영향을 미치며, 이로 인해 더 취약한 면역상태에서 기회감염 (본선지에서는 뇌내 감염)이 발생할 수 있습니다. 또한, HCV 양성 결과는 다른 감염 위험을 증가시킬 수 있습니다.\nMRI는 subdural 보다는 단순 cerebral abscess 로 생각되어집니다.\n4] 오답선지 해설 By KMC :\n㉮ 뇌경색(cerebral infarction): 혈액공급이 차단되어 뇌 조직이 손상되는 상태입니다.\n㉯ 뇌종양(brain tumor): 증상이 종양의 성장과 압력에 의해 발생할 수 있습니다.\n㉰ 뇌농양(cerebral abscess): 감염이 뇌 내에 국한되어 발생하는 농양입니다.\n㉱ 경막하 농양(subdural empyema): 뇌와 두개골 사이의 공간에 감염이 발생하는 상태입니다.\n㉲ 세균성 뇌막염(bacterial meningitis): 뇌막의 염증을 일으키는 감염입니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. ③ 뇌농양(cerebral abscess)**이 가장 가능하다.\n\n[보강] 사진의 뇌실질 내 둥근 고리 조영증강 병변과 확산강조영상의 중심 고신호, 발열·두통·근력저하는 뇌농양을 지지한다. 경막하 농흉은 주로 뇌 표면을 따라 퍼지는 뇌실질 밖 병변이다. 다만 확산 제한은 별도의 겉보기확산계수 영상 확인이 필요하며, 영상만으로 종양 등을 완전히 배제할 수 없다.[24] 기존 해설과 달리 HIV 항체 양성만으로 후천면역결핍증이나 중증 면역저하를 확정할 수 없다. 절대 CD4 수 확인이 필요하다. 진행성 근력저하는 응급 평가 및 신경외과 협의가 필요하며, 가능한 경우 농양 흡인과 검체 검사가 권고된다.[8]\n\n[참고지침] 유럽임상미생물감염학회 뇌농양 진단·치료 지침, 2023년.[8]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "뇌 자기공명영상 <사진>"
  ],
@@ -35,5 +35,14 @@
   "bacterial meningitis"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.93', '1.19', '100', '11.9', '114'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.93', '1.19', '100', '11.9', '114'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:16:49.200Z",
+   "chars": 405
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "다",
  "answer_source": "가답안",
- "explanation": "환자가 2주전부터 말이 어눌해지고 발음이 부정확해지는 증상 + 근력저하를 호소하고있습니다 신경학적증상이 점진적으로 진행되는데 현재 소뇌기능이상이 없으므로 원인은 소뇌성이라기보단 중추신경계의 다른원인이라고 보아야 할 것입니다. 뇌졸중 혹은 뇌종양같은 병변을 생각할수 있겠죠 따라서 뇌경색등을 확인하기위한 Brain MRI를 답으로 고를수 있겠습니다. 4] 오답선지 해설 By KMC : ㉮ aspirin: 뇌졸중 예방에 사용할수 있으나 현재는 원인 w/u이 필요합니다. ㉯ IV normal saline: 전해질 보충..... ㉱ CSF 검사: 뇌염, 수막염 등 감염성 원인을 배제할 때 사용합니다. ㉲ carotid sonography: 경동맥 협착으로 인한 허혈성 뇌졸중의 위험을 평가할 수 있으나, risk 판별이지 증상이 나타난이후에는 의미가 없을듯 보입니다.",
- "explanation_source": "KMC",
+ "explanation": "환자가 2주전부터 말이 어눌해지고 발음이 부정확해지는 증상 + 근력저하를 호소하고있습니다 신경학적증상이 점진적으로 진행되는데 현재 소뇌기능이상이 없으므로 원인은 소뇌성이라기보단 중추신경계의 다른원인이라고 보아야 할 것입니다. 뇌졸중 혹은 뇌종양같은 병변을 생각할수 있겠죠 따라서 뇌경색등을 확인하기위한 Brain MRI를 답으로 고를수 있겠습니다. 4] 오답선지 해설 By KMC : ㉮ aspirin: 뇌졸중 예방에 사용할수 있으나 현재는 원인 w/u이 필요합니다. ㉯ IV normal saline: 전해질 보충..... ㉱ CSF 검사: 뇌염, 수막염 등 감염성 원인을 배제할 때 사용합니다. ㉲ carotid sonography: 경동맥 협착으로 인한 허혈성 뇌졸중의 위험을 평가할 수 있으나, risk 판별이지 증상이 나타난이후에는 의미가 없을듯 보입니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 \"다\"(3번)가 맞음. 새 정답은 3) brain MRI임.\n[보강] 2주간 말 어눌함(구음장애), 한쪽 근력저하(Rt III), 증상 변동·진행이 있음. 뇌경색(lacunar, 진행성 뇌졸중)이나 뇌종양이 의심되므로 원인 진단이 먼저임. 뇌경색은 DWI MRI가 CT보다 민감함. AHA/ASA 2021은 뇌졸중·TIA 의심 시 뇌 CT 또는 MRI로 진단을 확정하라고 권고함. 기존 해설의 \"경동맥 초음파는 증상 후엔 의미 없음\"은 틀림. 증상성 경동맥 협착 확인은 중요하며 비침습 경동맥 영상(초음파/CTA/MRA)이 권고됨. 다만 이는 MRI로 병변을 확인한 뒤 시행하는 2차 검사임. aspirin은 영상으로 출혈을 배제하고 허혈성을 확인한 뒤 투여함. 생리식염수와 CSF 검사는 근거가 없음.[1][2]\n[참고지침] 2021 AHA/ASA Guideline for Prevention of Stroke in Patients with Stroke and TIA. 한국 지침은 이번 검색에서 확인하지 못했음.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -37,5 +37,14 @@
   "CSF 검사",
   "carotid sonography"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:17:29.737Z",
+   "chars": 528
+  }
+ ]
 }

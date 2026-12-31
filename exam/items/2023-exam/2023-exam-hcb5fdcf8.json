@@ -5,8 +5,8 @@
  "options": [],
  "answer": "둘록세틴",
  "answer_source": "원문",
- "explanation": "우울증 치료는 SSRI, SNRI, NDRI, NaSSA, SARI, TCA 등 환자 특성에 맞춰 선택한다. 동반된 손발 저림이 신경병성 통증과 관련될 수 있어 약제의 적응증과 부작용을 함께 고려한다. SNRI는 우울증에 사용되며 소화기증상, 성기능장애, 금단증상과 용량의존적 혈압상승을 주의한다. 항우울제는 투여 후 효과까지 시간이 걸리므로 초기 반응만으로 조기 중단하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "우울증 치료는 SSRI, SNRI, NDRI, NaSSA, SARI, TCA 등 환자 특성에 맞춰 선택한다. 동반된 손발 저림이 신경병성 통증과 관련될 수 있어 약제의 적응증과 부작용을 함께 고려한다. SNRI는 우울증에 사용되며 소화기증상, 성기능장애, 금단증상과 용량의존적 혈압상승을 주의한다. 항우울제는 투여 후 효과까지 시간이 걸리므로 초기 반응만으로 조기 중단하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 둘록세틴은 **조건부로 맞음**. 보기가 없어 개념상 정답은 \"신경병성 통증 동반 우울증에는 SNRI(duloxetine)\"임. \n[보강] 손발 저림이 당뇨병성 말초신경병증 같은 신경병성 통증이면 duloxetine이 우울증과 통증을 함께 다루는 선택임. 다만 먼저 원인을 감별해야 함. 당뇨(특히 metformin 복용 중이면 비타민 B12 결핍), 갑상선기능저하, 빈혈, 알코올 문제를 확인함. 과호흡이나 불안에 의한 증상도 감별함. 기존 해설의 SNRI 주의사항은 타당함. 혈압상승, 오심, 성기능장애, 금단증상이 있고 간질환이나 알코올 과다 사용에서는 주의함. 효과 판정에는 보통 4~6주가 걸림. 이 문항에는 검색 근거를 확보하지 못했고, 일반적 임상 지식으로 작성함.\n[참고지침] 대한우울조울병학회 우울증 치료 권고안, ADA Standards of Care(신경병증 통증 1차 약제로 SNRI 포함). 두 지침 모두 이번에 직접 확인하지 못했음.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "우울증 증상과 손발 저림이 있을 때 치료는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:12:45.910Z",
+   "chars": 496
+  }
+ ]
 }

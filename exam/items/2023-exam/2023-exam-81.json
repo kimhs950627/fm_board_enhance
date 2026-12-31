@@ -5,8 +5,8 @@
  "options": [],
  "answer": "decubitus x-ray",
  "answer_source": "회상",
- "explanation": "흉수가 의심될 때 단순 흉부촬영은 액체의 양과 위치를 평가하는 기본 검사이다. 측와위(decubitus) 촬영은 자세 변화에 따라 액체가 이동하는지 보아 소량 흉수와 국소화된 흉수를 감별하는 데 도움을 준다. 흉수 확인 후에는 진단적 흉강천자로 Light’s criteria를 적용해 여출액과 삼출액을 감별하고, 필요 시 흉관 삽입 적응증을 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "흉수가 의심될 때 단순 흉부촬영은 액체의 양과 위치를 평가하는 기본 검사이다. 측와위(decubitus) 촬영은 자세 변화에 따라 액체가 이동하는지 보아 소량 흉수와 국소화된 흉수를 감별하는 데 도움을 준다. 흉수 확인 후에는 진단적 흉강천자로 Light’s criteria를 적용해 여출액과 삼출액을 감별하고, 필요 시 흉관 삽입 적응증을 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안인 측와위 흉부 X선은 흉수의 이동성을 보는 검사로는 맞지만, 현재 지침상 우선 추가 영상검사로는 흉부 초음파가 더 적절함. 원문과 보기가 없어 당시 의도한 정답은 확정할 수 없음.[9][10]\n[보강] 측와위 촬영의 역할에 관한 기존 해설은 타당함. 다만 초음파는 소량 흉수, 격벽·국소화 여부와 안전한 천자 위치를 함께 평가할 수 있음. 새로 발견된 원인 불명의 편측 흉수는 안전하게 채취할 수 있으면 초음파 유도 진단적 흉강천자를 시행하고, Light 기준으로 여출액과 삼출액을 구분함. 모든 흉수에 천자가 필요한 것은 아님.[9][10][11]\n[참고지침] 영국흉부학회(BTS) 흉막질환 진료지침(2023).[9]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "pleural effusion 환자 다음 검사는? decubitus x-ray",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "option_count"
+ "rewrite_reject": "option_count",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:11:52.826Z",
+   "chars": 362
+  }
+ ]
 }

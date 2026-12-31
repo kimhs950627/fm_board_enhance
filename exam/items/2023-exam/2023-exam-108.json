@@ -5,8 +5,8 @@
  "options": [],
  "answer": "DOAC",
  "answer_source": "회상",
- "explanation": "심방세동에서 항응고 치료는 뇌졸중 위험을 줄이는 핵심이며, 환자의 혈전색전증 위험과 출혈 위험을 함께 평가해 결정한다. 비판막성 심방세동에서는 DOAC을 사용할 수 있고, 판막 질환이나 중증 신장애 등 상황에 따라 선택이 달라진다. 항응고제 시작 전 신기능과 약물 상호작용을 확인하고, 출혈 위험 요인을 교정한다. 심박수·리듬 조절과 함께 항응고 적응증을 재평가하는 것이 원칙이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 일반 원칙 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept-general",
+ "explanation": "심방세동에서 항응고 치료는 뇌졸중 위험을 줄이는 핵심이며, 환자의 혈전색전증 위험과 출혈 위험을 함께 평가해 결정한다. 비판막성 심방세동에서는 DOAC을 사용할 수 있고, 판막 질환이나 중증 신장애 등 상황에 따라 선택이 달라진다. 항응고제 시작 전 신기능과 약물 상호작용을 확인하고, 출혈 위험 요인을 교정한다. 심박수·리듬 조절과 함께 항응고 적응증을 재평가하는 것이 원칙이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 일반 원칙 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **DOAC**은 조건부로 맞지만 불완전하다. 새 정답 개념은 **비판막성 심방세동에서 혈전색전 위험이 항응고 적응증에 해당하면 DOAC을 선택**하는 것이다. 기계판막 또는 중등도 이상 류마티스성 승모판협착이 있으면 DOAC이 아니라 warfarin이 원칙이다.\n\n[보강] 심방세동에서 항응고제 선택은 심방세동 자체가 아니라 뇌졸중 위험점수와 판막 상태에 따라 결정한다. 한국에서도 일반적으로 비판막성 심방세동의 적응증이 충족되면 apixaban, rivaroxaban, dabigatran, edoxaban 같은 DOAC이 warfarin보다 선호되지만, 신기능·연령·체중·출혈 위험·상호작용에 따른 용량 조정이 필요하다. 승모판협착, 기계판막, 중증 신장기능 저하에서는 약제 선택이 달라진다. 문제의 환자 정보와 보기가 없으므로 “모든 afib에 DOAC”은 틀린 해석이다. **임상적 요점:** 먼저 판막질환과 혈전위험을 확인한 뒤 DOAC 또는 warfarin을 선택한다.\n\n[참고지침] 대한부정맥학회 심방세동 진료지침, 2022; 2023 ACC/AHA/ACCP/HRS 심방세동 지침; 2024 ESC 심방세동 지침.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept-general+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "afib 인가 암튼 뭔가 DOAC 주는 문제가 있었어요",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['afib', 'doac'] extra=['atrial', 'fibrillation']"
+ "rewrite_reject": "token_mismatch missing=['afib', 'doac'] extra=['atrial', 'fibrillation']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:10:57.961Z",
+   "chars": 589
+  }
+ ]
 }

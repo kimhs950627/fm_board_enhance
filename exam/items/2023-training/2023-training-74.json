@@ -11,8 +11,8 @@
  ],
  "answer": "가",
  "answer_source": "가답안",
- "explanation": "검사결과를 보면 ASC-H인데 ASC-H의 Full Term은 다음과 같습니다. Atypical Squamous Cells of Undetermined Significance - Cannot Exclude HSIL. 즉 비정형세포의 이상, 고등급의 상피내 병변(High-grade Squamous Intraepithelial Lesion, HSIL)을 배제할 수 없음을 의미합니다. 이러한 결과는 자궁경부에 중대한 이상 세포가 있을 가능성을 시사하며, 추가적인 검사가 필요합니다. 플로우를 보면 ASC-H에서는 표준적으로 조직검사(생검)을 시행합니다. 따라서 답은 질확대경 검사\n[오답선지 해설] ㉯ 자궁내막조직생검(Endometrial biopsy): 자궁내막의 병리를 평가하는 데 사용되지만, ASC-H 결과에 대한 일차적인 추천 조치는 아닙니다. ㉰ 자궁경관내소파술(Endocervical curettage): 자궁경관 내부의 세포를 긁어서 검사하는 방법이며, 질확대경 검사와 함께 수행될 수 있으나 단독으로 진행하기보다는 질확대경 검사 중에 필요한 경우에 추가적으로 수행됩니다. ㉱ 6개월 후 자궁경부질세포진검사: ASC-H 결과가 나온 경우, 즉각적인 검사를 시행합니다. ㉲ 1년 후 자궁경부질세포진검사: ASC-H 결과가 나온 경우, 즉각적인 검사를 시행합니다.",
- "explanation_source": "KMC",
+ "explanation": "검사결과를 보면 ASC-H인데 ASC-H의 Full Term은 다음과 같습니다. Atypical Squamous Cells of Undetermined Significance - Cannot Exclude HSIL. 즉 비정형세포의 이상, 고등급의 상피내 병변(High-grade Squamous Intraepithelial Lesion, HSIL)을 배제할 수 없음을 의미합니다. 이러한 결과는 자궁경부에 중대한 이상 세포가 있을 가능성을 시사하며, 추가적인 검사가 필요합니다. 플로우를 보면 ASC-H에서는 표준적으로 조직검사(생검)을 시행합니다. 따라서 답은 질확대경 검사\n[오답선지 해설] ㉯ 자궁내막조직생검(Endometrial biopsy): 자궁내막의 병리를 평가하는 데 사용되지만, ASC-H 결과에 대한 일차적인 추천 조치는 아닙니다. ㉰ 자궁경관내소파술(Endocervical curettage): 자궁경관 내부의 세포를 긁어서 검사하는 방법이며, 질확대경 검사와 함께 수행될 수 있으나 단독으로 진행하기보다는 질확대경 검사 중에 필요한 경우에 추가적으로 수행됩니다. ㉱ 6개월 후 자궁경부질세포진검사: ASC-H 결과가 나온 경우, 즉각적인 검사를 시행합니다. ㉲ 1년 후 자궁경부질세포진검사: ASC-H 결과가 나온 경우, 즉각적인 검사를 시행합니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **가(1번)는 맞다. 정답은 1) 질확대경 검사**이다.\n\n[보강] 사진에서 검체는 ‘적절’하며, 상피세포 이상 중 **ASC-H**에 표시되어 있다. ASC-H는 ‘고등급 편평상피내병변을 배제할 수 없는 비정형 편평세포’로, 기존 해설의 영문 풀이는 ASC-US와 혼동한 오류다. 미국 지침은 사람유두종바이러스(HPV) 결과와 무관하게 질확대경 검사를 권고한다. 의심 병변은 표적 생검하며, 비임신 환자에서는 상황에 따라 자궁경관 채취를 병행한다. 단순 세포진 재검만 하고 기다리는 선택은 적절하지 않다.[4][20]\n\n[참고지침] 한국의 해당 관리 지침은 검색 자료에서 확인되지 않았다. 미국 ASCCP 위험 기반 자궁경부 이상검사 관리 합의지침(2019, 2020년 발표)을 참고했다.[4]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "자궁경부질세포진 검사 결과"
  ],
@@ -44,5 +44,14 @@
   "6개월 후 자궁경부질세포진 검사",
   "1년 후 자궁경부질세포진 검사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:19:42.055Z",
+   "chars": 404
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "독시사이클린",
  "answer_source": "원문",
- "explanation": "임균성 요도염 치료 후 증상이 지속되면 클라미디아 등 비임균성 요도염 동반 가능성을 평가한다. 요도염은 분비물 성상과 Gram stain, NAAT로 임균성과 비임균성을 구분한다. 비임균성은 azithromycin 또는 doxycycline으로 치료하고 파트너 치료가 필요하다. 임균성은 ceftriaxone과 azithromycin 병합 원칙으로 정리한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "임균성 요도염 치료 후 증상이 지속되면 클라미디아 등 비임균성 요도염 동반 가능성을 평가한다. 요도염은 분비물 성상과 Gram stain, NAAT로 임균성과 비임균성을 구분한다. 비임균성은 azithromycin 또는 doxycycline으로 치료하고 파트너 치료가 필요하다. 임균성은 ceftriaxone과 azithromycin 병합 원칙으로 정리한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 ‘독시사이클린’은 일반적인 임질 치료 실패의 정답으로는 틀리다. 보기 없이 묻는다면 정답은 **재감염·복약 및 파트너 치료 여부를 확인한 뒤 임균 배양검사와 항균제 감수성검사를 시행하는 것**이다. 독시사이클린은 클라미디아가 배제되지 않은 경우의 동시 감염 치료에 해당한다.[3]\n\n[보강] 증상 지속만으로 클라미디아라고 판단하여 독시사이클린을 단독 투여하면 임균 치료 실패나 내성 임균을 놓칠 수 있다. 치료 실패가 의심되면 임균 배양 및 감수성검사를 우선하고, 인두 임질이면 치료 후 확인검사를 시행한다. 재감염이 치료 실패보다 흔하므로 파트너 치료와 성접촉력도 확인한다.[3] 과거의 ‘세프트리악손+아지스로마이신 병합 원칙’은 현재 표준이 아니며, 클라미디아 동시 감염이 확인 또는 배제되지 않은 경우에만 별도 치료를 고려한다.[12]\n\n[참고지침] 미국 CDC Sexually Transmitted Infections Treatment Guidelines, 2021; CDC Gonococcal Infection Update, 2020; BASHH Gonorrhoea Guideline, 2025.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "임질 치료 후에도 증상이 지속되는 경우",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:13:43.883Z",
+   "chars": 578
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "부프로피온",
  "answer_source": "가답안",
- "explanation": "금연 치료는 니코틴 대체요법, varenicline, bupropion 등을 환자 특성에 맞게 선택한다. 우울증 병력이 있으면 정신과적 상태와 약물 상호작용을 확인하고, bupropion은 발작 역치를 낮출 수 있어 섭식장애나 발작 병력 등 금기를 점검한다. 금단 증상과 우울 증상 악화를 모니터링하며 행동상담을 병행한다. 약물 선택은 금기와 선호도를 종합해 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "금연 치료는 니코틴 대체요법, varenicline, bupropion 등을 환자 특성에 맞게 선택한다. 우울증 병력이 있으면 정신과적 상태와 약물 상호작용을 확인하고, bupropion은 발작 역치를 낮출 수 있어 섭식장애나 발작 병력 등 금기를 점검한다. 금단 증상과 우울 증상 악화를 모니터링하며 행동상담을 병행한다. 약물 선택은 금기와 선호도를 종합해 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안(부프로피온)은 틀렸을 가능성이 높음. 새 정답은 바레니클린(varenicline)임. 보기가 복원되지 않아 개념 수준으로 판단함.\n[보강] 한국 지침은 일반 인구에서 부프로피온보다 바레니클린을 우선 권고함(강한 권고, 근거 중등도). 정신질환 동반 시에도 니코틴 패치보다 바레니클린을 우선 권고함(강한 권고, 근거 높음). EAGLES 연구에서도 정신질환 동반 흡연자의 신경정신계 안전성과 효능이 확인됨. 부프로피온은 우울증 유무와 관계없이 쓸 수 있고 체중 증가를 약간 억제하는 장점이 있음. 그러나 기존 해설처럼 우울증 때문에 부프로피온을 우선 고르는 논리는 근거가 약함. 단, 보기에 \"바레니클린\"이 없고 부프로피온이 있으면 출제 의도는 부프로피온일 수 있어 보기 확인이 필요함. 이는 추정이며 출처는 없음.[1][2][3]\n[참고지침] 2023 금연치료 임상진료지침(건보공단·대한금연학회), 2024 금연치료 임상진료지침(KSRNT·NECA), EAGLES 2016[1][2][3][4]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "젊은 여성 금연약, 우울증이 있다. 금연 치료약?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:13:53.222Z",
+   "chars": 516
+  }
+ ]
 }

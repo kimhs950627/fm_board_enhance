@@ -11,7 +11,7 @@
  ],
  "answer": "마) 스타틴",
  "answer_source": "가답안",
- "explanation": "환자는 현재 DM 있는 HL환자로 TC 235 LDL 167로 높습니다. 또한 위험인자(흡연+, 55세이상여자) 및 DM이 있어 Strict 하게 조절 해야합니다 아마 LDL<70 타겟일겁니다. 자세한건 목표치 표 참고하세요 HMG-CoA reductase inhibitor : 스타틴이 답입니다. 오답선지 해설 By KMC : ㉮ Zbrate : TG 낮추기 위해 사용됩니다. 현재 108로 정상 범위. ㉯ PCSK-9 inhibitor : 물론 LDL을 낮출 수 있지만, 고위험군이나 기존 치료에 반응하지 않는 환자들에",
+ "explanation": "환자는 현재 DM 있는 HL환자로 TC 235 LDL 167로 높습니다. 또한 위험인자(흡연+, 55세이상여자) 및 DM이 있어 Strict 하게 조절 해야합니다 아마 LDL<70 타겟일겁니다. 자세한건 목표치 표 참고하세요 HMG-CoA reductase inhibitor : 스타틴이 답입니다. 오답선지 해설 By KMC : ㉮ Zbrate : TG 낮추기 위해 사용됩니다. 현재 108로 정상 범위. ㉯ PCSK-9 inhibitor : 물론 LDL을 낮출 수 있지만, 고위험군이나 기존 치료에 반응하지 않는 환자들에\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답: 5) HMG-CoA reductase inhibitor.\n[보강] 당뇨병(유병기간 1년)과 주요 심혈관 위험인자 2개(여성 55세 이상, 현재 흡연)를 동반하므로 LDL-C 목표치는 70 mg/dL 미만임(표적장기손상이나 위험인자 3개 이상이면 55 mg/dL 미만 선택 고려). 일차 약물은 스타틴이며, 최대내약용량으로 목표 미달 시 에제티미브 추가 후 PCSK9 억제제를 고려함. 보기 1)은 fibrate 오타로, fibrate와 오메가-3는 고중성지방혈증(특히 TG 500 mg/dL 이상 췌장염 예방)에 쓰며 현 환자는 TG 108 mg/dL로 적응증 없음.[1][2]\n[참고지침] 한국지질·동맥경화학회 이상지질혈증 진료지침 제5판(2022), 대한당뇨병학회 당뇨병 진료지침 제9판(2025).[1][2][3]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
  "images_hint": [],
  "flags": [
   "split"
@@ -38,5 +38,15 @@
   "omega-3 fatty acid",
   "HMG-CoA reductase inhibitor"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "explanation_source": "pplx",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:17:57.166Z",
+   "chars": 426
+  }
+ ]
 }

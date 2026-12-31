@@ -8,8 +8,8 @@
  ],
  "answer": "repaglinide",
  "answer_source": "복원",
- "explanation": "당뇨병 약제 선택은 신기능, 저혈당 위험, 체중과 심부전 동반 여부를 함께 고려한다. eGFR 40대에서는 metformin 등 신기능 금기 기준을 확인하고, TZD는 부종·심부전·체중 증가 위험을, repaglinide는 식후 혈당 조절과 저혈당 위험을 고려한다. 약제별 신기능 허용 범위와 환자 동반질환을 확인해 개별화한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "당뇨병 약제 선택은 신기능, 저혈당 위험, 체중과 심부전 동반 여부를 함께 고려한다. eGFR 40대에서는 metformin 등 신기능 금기 기준을 확인하고, TZD는 부종·심부전·체중 증가 위험을, repaglinide는 식후 혈당 조절과 저혈당 위험을 고려한다. 약제별 신기능 허용 범위와 환자 동반질환을 확인해 개별화한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **② 레파글리니드는 가능한 선택이나 정답 확정 불가**. 제시된 정보만으로 ① 티아졸리딘디온과 ② 중 하나를 유일한 정답으로 구별할 수 없다.\n\n[보강] 두 약제 모두 신기능이 40대라는 이유만으로 금기인 것은 아니다. 부종·심부전, 저혈당 위험, 기존 약제와 혈당 조절 상태가 선택에 영향을 주므로 원문 복원이 필요하다.[6][7]\n\n레파글리니드는 식전 복용하며 저혈당에 주의한다.[1]\n\n티아졸리딘디온의 한 약제인 피오글리타존은 신기능에 따른 용량 조절이 필요하지 않지만, 체액저류와 심부전 악화에 주의한다.[2]\n\n제2형 당뇨병과 만성콩팥병이 확인된다면 신장·심혈관 이점이 입증된 약제도 검토한다.[11][10]\n\n[참고지침] 대한당뇨병학회 당뇨병 진료지침 2023; KDIGO 만성콩팥병 당뇨병 관리 지침 2022.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete",
@@ -27,5 +27,14 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['tzd'] extra=[]",
- "answer_raw": "repaglinide"
+ "answer_raw": "repaglinide",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:12:06.571Z",
+   "chars": 419
+  }
+ ]
 }

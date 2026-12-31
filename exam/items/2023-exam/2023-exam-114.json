@@ -5,8 +5,8 @@
  "options": [],
  "answer": "모다니필",
  "answer_source": "회상",
- "explanation": "기면병은 청소년~20대 초반에 주간졸림과 탈력발작이 나타나는 수면장애다. 주간졸림에는 Modafinil을 사용하고, 탈력발작에는 Fluoxetine, Venlafaxine 같은 항우울제를 적용한다. 증상 축에 따라 약물을 구분하는 것이 치료 원칙이다. 수면위생과 규칙적 수면도 함께 상담한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "기면병은 청소년~20대 초반에 주간졸림과 탈력발작이 나타나는 수면장애다. 주간졸림에는 Modafinil을 사용하고, 탈력발작에는 Fluoxetine, Venlafaxine 같은 항우울제를 적용한다. 증상 축에 따라 약물을 구분하는 것이 치료 원칙이다. 수면위생과 규칙적 수면도 함께 상담한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 \"모다피닐\"은 맞음. 주간졸림(EDS)에 대한 정답으로 유효함.\n[보강] AASM 2021은 성인 기면병에 modafinil, pitolisant, sodium oxybate를 strong 권고로 제시함. solriamfetol도 권고 약제이고, armodafinil은 조건부 권고임. 소아는 modafinil 또는 sodium oxybate임. 항우울제(fluoxetine, venlafaxine)는 탈력발작에 off-label로 쓰이는 약이며, AASM 지침에는 언급되지 않음. 따라서 해설의 \"탈력발작에 항우울제\" 구분은 임상 관행으로는 타당하지만 지침 권고는 아님. 탈력발작에는 sodium oxybate와 pitolisant가 근거 있는 선택지임. 보기에 이 약들이 같이 나오면 문항의 증상 축(졸림 vs 탈력발작)을 먼저 확인해야 함. 수면위생과 학교·직장 조정도 병행함.[8][9][10][11][12][13][14]\n[참고지침] AASM Treatment of Central Disorders of Hypersomnolence 2021[8]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "기면증 치료는? 모다니필",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "option_count"
+ "rewrite_reject": "option_count",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:18:00.446Z",
+   "chars": 548
+  }
+ ]
 }

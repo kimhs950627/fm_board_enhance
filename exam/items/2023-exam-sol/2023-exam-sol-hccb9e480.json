@@ -5,8 +5,8 @@
  "options": [],
  "answer": "hydroquinone 크림",
  "answer_source": "전공의 카페",
- "explanation": "기록된 정답은 hydroquinone 크림이다. 사진처럼 여름철 자외선 노출에 악화되고 겨울에 호전되는 양측성 얼굴 색소침착은 기미를 시사하며, 임신·경구피임제·갑상선질환 등 유발 요인을 함께 살핀다. 감별로는 염증후과다색소침착, 흑자, 오타모반 등이 있으나 병변 분포와 병력, 우드등 검사로 구분한다. 치료는 자외선 차단이 기본이며 hydroquinone 크림을 중심으로 azelaic acid, tranexamic acid, retinoid 등을 병합하고 필요 시 저출력 레이저를 신중히 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 문항 내용을 바탕으로 정리했습니다.",
- "explanation_source": "clean-meta",
+ "explanation": "기록된 정답은 hydroquinone 크림이다. 사진처럼 여름철 자외선 노출에 악화되고 겨울에 호전되는 양측성 얼굴 색소침착은 기미를 시사하며, 임신·경구피임제·갑상선질환 등 유발 요인을 함께 살핀다. 감별로는 염증후과다색소침착, 흑자, 오타모반 등이 있으나 병변 분포와 병력, 우드등 검사로 구분한다. 치료는 자외선 차단이 기본이며 hydroquinone 크림을 중심으로 azelaic acid, tranexamic acid, retinoid 등을 병합하고 필요 시 저출력 레이저를 신중히 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 문항 내용을 바탕으로 정리했습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 hydroquinone 크림은 맞음. 새 정답도 hydroquinone 크림(기미의 1차 외용 미백제)임.\n[보강] 햇빛에 악화되는 기미의 기본 치료는 자외선 차단임. SPF50+이면서 UVA/UVB와 가시광선을 막는 철산화물 함유 제품이 권장됨. hydroquinone은 기미 치료의 기준 약제로, 활성기에는 4%, 유지기에는 2%를 쓰고, 자극·외인성 오크로노시스(ochronosis)에 주의함. hydroquinone, tretinoin, 스테로이드 삼중복합제는 단독 요법보다 효과가 우수함. 경구 tranexamic acid는 중등도 이상에서 추가하되 혈전 병력이나 에스트로겐 복합제 사용 시 주의함. 기존 해설의 \"retinoid 병합\"은 타당함. 다만 단독 보기라면 \"자외선 차단\"이 선행 요소이고 레이저는 보조임. 갑상선 기능과 호르몬 상태 평가도 권장됨.[5][6][7]\n[참고지침] ISD 2024 기미 치료 지침(Latin American consensus), 인도 색소질환 전문가 합의안, Ann Dermatol 2024 리뷰. 대한피부과학회 지침은 확인하지 못함.[5][6][8]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "clean-meta+pplx",
  "images_hint": [
   "기미 사진"
  ],
@@ -24,5 +24,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "ok",
- "images": []
+ "images": [],
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:19:20.099Z",
+   "chars": 576
+  }
+ ]
 }

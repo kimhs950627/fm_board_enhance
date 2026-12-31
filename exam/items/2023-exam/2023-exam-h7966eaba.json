@@ -5,8 +5,8 @@
  "options": [],
  "answer": "6",
  "answer_source": "원문",
- "explanation": "양성예측도는 검사에서 양성으로 나온 사람 중 실제 질병이 있는 사람의 비율이다. 2×2표에서 a를 진양성, b를 위양성이라 하면 양성예측도는 a/(a+b)로 계산한다. 이 값은 유병률의 영향을 받으므로 같은 민감도와 특이도라도 대상 집단에 따라 달라진다. 문제에서는 a와 b가 각각 진양성과 위양성인지 확인한 뒤 공식에 대입한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "양성예측도는 검사에서 양성으로 나온 사람 중 실제 질병이 있는 사람의 비율이다. 2×2표에서 a를 진양성, b를 위양성이라 하면 양성예측도는 a/(a+b)로 계산한다. 이 값은 유병률의 영향을 받으므로 같은 민감도와 특이도라도 대상 집단에 따라 달라진다. 문제에서는 a와 b가 각각 진양성과 위양성인지 확인한 뒤 공식에 대입한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 \"6\"은 보기 번호로는 해석하기 어려움. 5지선다라면 6번은 존재하지 않음. 수치로 보면 a=진양성 90, b=위양성 60일 때 PPV = 90/(90+60) = 0.6, 즉 60%임. 이 값이 \"6\"에 대응하는 것으로 보임. 이 경우 가답안은 맞는 쪽으로 보이나, 원문 보기 확인이 필요함.\n[보강] PPV = TP/(TP+FP)임. 민감도×유병률이 분자에, (1−특이도)×(1−유병률)이 분모에 더해짐. 그래서 유병률이 낮을수록 PPV가 떨어짐. 주의점은 문제의 a, b가 2×2표의 어느 칸인지임. a=진양성, b=위양성이면 60%임. a, b가 각각 양성 환자 수와 음성 환자 수이거나 다른 칸 배치이면 답이 달라짐. 기존 해설이 이 점을 명시한 것은 적절함. 90/(90+60)로 계산해야 하고, 90/60(=1.5)이나 90/(a+b+…)로 계산하면 안 됨.[4][5][6]\n[참고지침] 예방의학·역학 교재의 진단검사 평가 공식(TP/(TP+FP)), MedCalc PPV 공식[5]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "양성예측도를 구하시오. (a: 90, b: 60)",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:18:23.230Z",
+   "chars": 516
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "원문 복원이 부족하여 해당 주제를 특정할 수 없습니다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 없음. 원문 복원 불완전으로 단일 정답 확정은 불가함. 다만 위험인자·특이소견 없는 무증상 40대 남성이라면 선별 목적 복부초음파 미권고(불필요)가 지침상 타당한 개념임.[15][16]\n[보강] 기존 해설대로 원문이 불충분하나, 검진 출제 맥락상 간암·복부대동맥류 선별 적응증을 묻는 문항일 가능성이 높음. 한국 국가암검진 및 2026년 개정 간암 검진 권고안은 만 40세 이상 중 고위험군(간경변증, 만성 B형·C형간염)에 한해 6개월마다 간초음파+혈청 AFP를 권고하며 일반 40대 남성은 대상이 아님. USPSTF 지침상 복부대동맥류 선별 초음파도 65~75세 흡연력 남성에만 1회 권고(Grade B)함. 특이소견 없는 40대 남성의 국가암검진 기본 대상은 2년 주기 위암 검진임.[15][16][17][18][19]\n[참고지침] 국립암센터 국가암검진 사업 및 간암 검진 권고안 개정안 (2026), USPSTF AAA Screening (2019).[15][17][19]\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "stem_clean": "40대 남자 특이소견없음. 복부초음파? ... 생각나면 추가할게요..ㅠㅜ",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:13:34.740Z",
+   "chars": 506
+  }
+ ]
 }

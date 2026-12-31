@@ -7,8 +7,8 @@
  ],
  "answer": "1",
  "answer_source": "원문",
- "explanation": "인후통 후 항생제에 반응하지 않고 발열, 근육통, 오한, 편도 삼출물, 경부 림프절 비대와 비정형 림프구 증가가 동반되면 EBV에 의한 감염성 단핵구증을 고려한다. 말초혈액의 atypical lymphocyte와 이종항체 검사가 진단에 도움된다. 독감 등 호흡기 바이러스 감염은 oseltamivir 치료와 예방 원칙이 별도로 적용되므로 임상양상으로 감별한다. 세균성 인두염이 배제되면 항생제는 불필요하며, EBV에서 일부 항생제 사용 시 발진 위험에 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "인후통 후 항생제에 반응하지 않고 발열, 근육통, 오한, 편도 삼출물, 경부 림프절 비대와 비정형 림프구 증가가 동반되면 EBV에 의한 감염성 단핵구증을 고려한다. 말초혈액의 atypical lymphocyte와 이종항체 검사가 진단에 도움된다. 독감 등 호흡기 바이러스 감염은 oseltamivir 치료와 예방 원칙이 별도로 적용되므로 임상양상으로 감별한다. 세균성 인두염이 배제되면 항생제는 불필요하며, EBV에서 일부 항생제 사용 시 발진 위험에 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 복원된 보기에서는 1) 이종항체(이종친화항체 검사)가 정답임. 전형적인 젊은 성인의 감염단핵구증에서 초기 검사로 타당하나, EBV 자체를 확증하는 검사는 아님.[6][7][8]\n\n[보강] 발열·삼출성 인두편도염·경부 림프절 비대와 비정형 림프구 10%는 감염단핵구증을 시사하지만, 10%만으로 확진하지 못함. 발병 첫 주에는 이종항체가 위음성일 수 있어 음성이어도 의심이 높으면 EBV 특이항체를 확인함. VCA IgM 양성·EBNA 항체 음성이면 일차 EBV 감염을 지지함. 미국 CDC는 위양성·위음성 때문에 Monospot의 일반적 사용을 권고하지 않으므로, 시험의 초기 검사와 원인 확인 검사를 구분해야 함.[6][7][8]\n\n[참고지침] 질병관리청 「감염단핵구증」(공개 페이지 연도 미표기), AAFP 「감염단핵구증 신속 근거 검토」(2023), 미국 CDC 「EBV 검사 안내」(2024).[6][7][8]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete",
@@ -26,5 +26,14 @@
   "이종항체"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['atypical', 'lymphocyte'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['atypical', 'lymphocyte'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:12:20.690Z",
+   "chars": 478
+  }
+ ]
 }

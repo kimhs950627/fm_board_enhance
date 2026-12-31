@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "임신 중 무증상 세균뇨는 발열 등 증상이 없어도 요배양에서 10^5 CFU/ml 이상이 확인되면 치료 대상이다. 1회 검출만으로도 합병증 위험이 높아 배양 기준을 확인하고 경구 항생제를 선택한다. Nitrofurantoin, amoxicillin-clavulanate, cephalexin, fosfomycin 등이 사용 가능하며, 재발성 요로감염 위험군에서는 임신 말기 4개월을 제외하고 nitrofurantoin 또는 cephalexin 예방요법을 지속적 또는 성교 후 투여할 수 있다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "임신 중 무증상 세균뇨는 발열 등 증상이 없어도 요배양에서 10^5 CFU/ml 이상이 확인되면 치료 대상이다. 1회 검출만으로도 합병증 위험이 높아 배양 기준을 확인하고 경구 항생제를 선택한다. Nitrofurantoin, amoxicillin-clavulanate, cephalexin, fosfomycin 등이 사용 가능하며, 재발성 요로감염 위험군에서는 임신 말기 4개월을 제외하고 nitrofurantoin 또는 cephalexin 예방요법을 지속적 또는 성교 후 투여할 수 있다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안은 기록 없음. 새 정답은 3) 경구 항생제임.\n[보강] 임신 중 무증상 세균뇨는 배양에서 ≥10^5 CFU/mL이면 치료함. 치료하면 신우신염 발생이 줄어듦. 선택 약제는 cephalexin 5–7일, nitrofurantoin 5–7일, amoxicillin, fosfomycin 3 g 1회 등임. 감수성 결과가 나오면 약을 조정함. 증상과 발열이 없으므로 입원·정맥 항생제(4)는 과함. 신장초음파(2)와 경과 관찰(1)도 부적절함. 5)의 치료 후 재배양은 치료 뒤 추적에 해당하고 초치료가 아님. 기존 해설의 \"예방요법\"은 재발 시에만 해당하는 내용임. 이 문항에는 직접 적용되지 않음.[6][11]\n[참고지침] ACOG Clinical Consensus No.4 요로감염(2023). 한국 지침은 검색되지 않음.\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -39,5 +39,14 @@
   "1주일 뒤 소변검사 및 요배양"
  ],
  "rewrite": "raw",
- "images": []
+ "images": [],
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:13:10.147Z",
+   "chars": 418
+  }
+ ]
 }

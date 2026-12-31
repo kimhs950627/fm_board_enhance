@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "복부 박동성 종괴와 CT상 대동맥박리는 대동맥류와 감별하며, 박리는 고혈압이 주요 원인이다. 급성기에는 수축기혈압과 심박수를 낮춰 shear stress를 줄이는 것이 핵심이며 베타차단제를 우선 사용한다. Hydralazine이나 dihydropyridine 계열 칼슘차단제는 반사성 빈맥으로 박리를 악화시킬 수 있어 피한다. 상행대동맥 침범 여부와 합병증에 따라 수술적 치료를 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "복부 박동성 종괴와 CT상 대동맥박리는 대동맥류와 감별하며, 박리는 고혈압이 주요 원인이다. 급성기에는 수축기혈압과 심박수를 낮춰 shear stress를 줄이는 것이 핵심이며 베타차단제를 우선 사용한다. Hydralazine이나 dihydropyridine 계열 칼슘차단제는 반사성 빈맥으로 박리를 악화시킬 수 있어 피한다. 상행대동맥 침범 여부와 합병증에 따라 수술적 치료를 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없음. 새 정답은 개념 수준에서 정맥 베타차단제(esmolol, labetalol 등)로 심박수·혈압을 먼저 낮추는 anti-impulse therapy임.\n[보강] 급성대동맥증후군(AAS)에서는 ICU 입원과 동맥압 감시, 즉각적인 anti-impulse therapy가 1등급 권고임. 초기에는 정맥 베타차단제를 쓰고, 금기나 불내성이면 비디히드로피리딘 CCB(verapamil, diltiazem)를 씀. 베타차단제 후에도 혈압이 조절되지 않을 때만 정맥 혈관확장제(nicardipine, clevidipine, nitroprusside)를 추가함. 따라서 기존 해설의 \"dihydropyridine CCB는 피한다\"는 부정확함. 베타차단 없이 혈관확장제를 먼저 쓰는 것이 문제임. 복부대동맥 박동성 종괴와 박리 소견이면 복부대동맥류 동반 여부를 감별함.[5][6]\n[참고지침] 2022 ACC/AHA Aortic Disease Guideline[5][6]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "복부에서 박동성 종괴가 촉지되고, CT상 복부대동맥 박리가 확인되었다.",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:13:53.232Z",
+   "chars": 503
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "20% 알루미늄",
  "answer_source": "원문",
- "explanation": "발가락 및 발바닥 체중부하 부위의 각질층이 세균성 단백질분해효소에 의해 국소적으로 녹아 작은 오목(pit)을 형성하는 질환이다. 땀과 습윤, 밀폐된 신발, 과다발한이 주요 악화 요인이며 악취와 각질 침연이 동반될 수 있다. 진단은 임상 양상으로 하며, 치료 개념은 습기를 줄이고 발을 건조하게 유지하는 환경 조절과 함께 각질 제거·항균 작용을 고려하는 것이다. 재발 방지를 위해 통기성 신발과 흡습성 양말, 발한 관리가 중요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "발가락 및 발바닥 체중부하 부위의 각질층이 세균성 단백질분해효소에 의해 국소적으로 녹아 작은 오목(pit)을 형성하는 질환이다. 땀과 습윤, 밀폐된 신발, 과다발한이 주요 악화 요인이며 악취와 각질 침연이 동반될 수 있다. 진단은 임상 양상으로 하며, 치료 개념은 습기를 줄이고 발을 건조하게 유지하는 환경 조절과 함께 각질 제거·항균 작용을 고려하는 것이다. 재발 방지를 위해 통기성 신발과 흡습성 양말, 발한 관리가 중요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 ‘20% 알루미늄’이 20% 염화알루미늄을 뜻한다면 다한증 보조요법으로는 맞지만, 감염의 일차 치료 답으로는 부적절함. 보기 미복원으로 번호는 확정할 수 없으며, 정답 개념은 국소 항균치료(예: 클린다마이신)임.[6][7]\n\n[보강] 오목각질용해증은 각질층의 표재성 세균감염이므로 단순 각질 제거가 치료의 핵심은 아님. 국소 클린다마이신·에리트로마이신 등을 하루 2회, 보통 2~4주 사용함. 과산화벤조일은 항균 작용이 있어 단독 또는 병용할 수 있음. 발을 잘 말리고 양말을 자주 갈아 신으며, 발한이 심할 때 20% 염화알루미늄을 보조로 사용함.[6][7][8]\n\n[참고지침] 영국 Primary Care Dermatology Society 「Pitted keratolysis」 임상지침(2024), DermNet 「Pitted keratolysis」 임상자료(2023).[6][8]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "20% 알루미늄"
+ "answer_restored": "20% 알루미늄",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:18:42.996Z",
+   "chars": 456
+  }
+ ]
 }

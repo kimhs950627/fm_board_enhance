@@ -11,8 +11,8 @@
  ],
  "answer": "라",
  "answer_source": "가답안 By KMC",
- "explanation": "환자는 현재 피로 오심 구토증상과 함Rp 14.2의 매우 높은 Ca 수치를 보이고 있습니다. 이는 증상(피로 오심 구토)의 원인이 될 수 있으며 암환자에서 흔하게 발생합니다. 따라서 고칼슘혈증을 교정하기 위한 정맥내 생리식염수주입이 옳겠습니다. (생리식염수 주입은 Dehydration을 교정함과 동시에 신장을 통한 Ca배출을 증가시킵니다.)",
- "explanation_source": "KMC",
+ "explanation": "환자는 현재 피로 오심 구토증상과 함Rp 14.2의 매우 높은 Ca 수치를 보이고 있습니다. 이는 증상(피로 오심 구토)의 원인이 될 수 있으며 암환자에서 흔하게 발생합니다. 따라서 고칼슘혈증을 교정하기 위한 정맥내 생리식염수주입이 옳겠습니다. (생리식염수 주입은 Dehydration을 교정함과 동시에 신장을 통한 Ca배출을 증가시킵니다.)\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 4번(정맥 내 생리식염수 주입)이 맞음.\n[보강] 보정 칼슘은 약 14.8 mg/dL(14.2+0.8×(4−3.2))로 중증(>14) 고칼슘혈증임. 뼈 전이가 있는 유방암이라 악성종양 관련 고칼슘혈증이 가장 유력함. 1차 치료는 생리식염수 수액으로 탈수를 교정하고 칼슘 배설을 늘리는 것임. 이어서 bisphosphonate(zoledronic acid)나 denosumab을 투여함. 칼슘을 빨리 낮춰야 할 때는 calcitonin을 병용함. 응급 투석은 심한 신부전이나 심부전 때문에 수액을 쓸 수 없거나 치료에 반응하지 않을 때만 고려함. Cr 0.72로 신기능이 정상이라 해당하지 않음. 수혈(Hb 9.8)과 TPN은 근거가 없음. 방사선 치료는 통증이나 골절 위험 같은 국소 문제에 쓰는 치료이고, 지금의 대사 응급 상황에는 해당하지 않음. 기존 해설은 맞음.\n[참고지침] ESMO Clinical Practice Guideline: Hypercalcaemia of malignancy (2023). NCCN Guidelines, Palliative Care/Hypercalcemia. 이 두 지침은 기억에 근거해 적었고 이번에 따로 검색해 확인하지 않음.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "split"
@@ -39,5 +39,14 @@
   "정맥 내 생리식염수 주입",
   "뼈 전이 부위 방사선 치료"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:17:11.686Z",
+   "chars": 612
+  }
+ ]
 }

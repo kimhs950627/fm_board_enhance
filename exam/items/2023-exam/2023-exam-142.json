@@ -5,8 +5,8 @@
  "options": [],
  "answer": "ppi + amoxacillin + clarithromycin",
  "answer_source": "복기",
- "explanation": "H. pylori와 위궤양이 동반된 경우 제균 치료는 PPI 또는 PCAB 기반 삼제요법이 중심이며 amoxicillin과 clarithromycin 조합이 대표적이다. 제균 후 궤양 치유를 위해 PPI/PCAB를 일정 기간 유지하고, 약제 종료 후 일정 간격을 두고 요소호기검사나 CLO 등으로 제균 확인과 궤양 치유 확인을 시행한다. 치료 기간과 추적 시점은 제시된 치료 흐름에 맞춰 계획한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "H. pylori와 위궤양이 동반된 경우 제균 치료는 PPI 또는 PCAB 기반 삼제요법이 중심이며 amoxicillin과 clarithromycin 조합이 대표적이다. 제균 후 궤양 치유를 위해 PPI/PCAB를 일정 기간 유지하고, 약제 종료 후 일정 간격을 두고 요소호기검사나 CLO 등으로 제균 확인과 궤양 치유 확인을 시행한다. 치료 기간과 추적 시점은 제시된 치료 흐름에 맞춰 계획한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안(PPI + amoxicillin + clarithromycin)은 시험 보기 구성상 정답일 가능성이 높으나, 현재 지침 기준으로는 최선이 아님. 3제를 고르는 문항이므로 보기에 있으면 이 조합이 정답임. 다만 현재 국내 지침은 이 3제를 1차 선택지로 제한적으로만 인정함[7][8][9]\n[보강] 한국 2020 지침은 1차로 14일 표준 3제, 비비스무트 4제(concomitant), 내성검사 후 7일 3제, 비스무트 4제를 제시함. 국내 clarithromycin 내성이 17.8%에서 33.3%로 올라 2025 개정판은 경험적 clarithromycin 3제를 특정 조건에서만 쓰게 함. 대신 내성검사 기반 맞춤치료와 경험적 4제를 축으로 삼고, 순차요법은 삭제했으며 PPI 대신 P-CAB을 쓸 수 있게 함. 한 국내 RCT에서도 표준 3제의 제균율이 7일·14일 모두 80% 미만이었음. 기존 해설의 \"삼제요법이 중심\"이라는 표현은 현재 기준으로는 맞지 않음. 제균 확인은 치료 종료 후 4주 이상 지나 요소호기검사로 하며, PPI·P-CAB은 검사 2주 전에 중단함[7][8][9][10][11]\n[참고지침] 한국 H. pylori 치료 지침 2020 개정안, 한국 H. pylori 진단·치료 지침 2025 개정판.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "제균 치료 3제를 고르는 문제",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:11:01.427Z",
+   "chars": 647
+  }
+ ]
 }

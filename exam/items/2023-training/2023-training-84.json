@@ -11,7 +11,7 @@
  ],
  "answer": "가) Dapagliwozin",
  "answer_source": "가답안",
- "explanation": "배뇨통 잔뇨감 빈뇨는 요로감염 혹은 세균성방광염의 가능성을 시사합니다. 다만 소변검사에서 3+과 WBC가 다수 관찰되는데 이는 SGLT2i 인 Dapagliwozin에서 볼 수 있는데요 SGLT2i 는 신장에서 당의 재흡수를 감소시켜 소변으로 당을 배출시키는데 이 과정에서 요로감염이나 소변검사 이상 결과가 나올수 있습니다. 오답선지 해설 By KMC : ㉯ metformin : 요로 감염과 관련된 부작용은 드물며 주로 위장관 부작용(복통, 설사 등)이 나타납니다. ㉰ cobalamin : 비타민 B12, 요로 감염 증상과 관련이 없으며, 배뇨 증상과도 무관합니다. ㉱ amlodipine : CCB. 주로 부작용으로 부종이나 두통이 나타날 수 있으며, 요로 감염과 관련된 부작용은 없습니다. ㉲ aspirin : 요로 감염을 일으키지 않습니다.",
+ "explanation": "배뇨통 잔뇨감 빈뇨는 요로감염 혹은 세균성방광염의 가능성을 시사합니다. 다만 소변검사에서 3+과 WBC가 다수 관찰되는데 이는 SGLT2i 인 Dapagliwozin에서 볼 수 있는데요 SGLT2i 는 신장에서 당의 재흡수를 감소시켜 소변으로 당을 배출시키는데 이 과정에서 요로감염이나 소변검사 이상 결과가 나올수 있습니다. 오답선지 해설 By KMC : ㉯ metformin : 요로 감염과 관련된 부작용은 드물며 주로 위장관 부작용(복통, 설사 등)이 나타납니다. ㉰ cobalamin : 비타민 B12, 요로 감염 증상과 관련이 없으며, 배뇨 증상과도 무관합니다. ㉱ amlodipine : CCB. 주로 부작용으로 부종이나 두통이 나타날 수 있으며, 요로 감염과 관련된 부작용은 없습니다. ㉲ aspirin : 요로 감염을 일으키지 않습니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 1) dapagliflozin(다파글리플로진).\n[보강] 다파글리플로진은 근위세뇨관의 SGLT2를 억제해 포도당 재흡수를 줄이므로, 공복혈당 145 mg/dL에서도 요당 3+를 설명할 수 있음. 반면 배뇨통·빈뇨와 다수의 요중 백혈구는 방광염을 시사하며, 농뇨 자체를 약의 직접 효과로 설명하면 부정확함. 이 계열은 생식기 진균감염 위험을 높이지만 세균성 요로감염 위험을 뚜렷이 높인다는 근거는 부족함. 따라서 약제가 요당을 설명한다는 것과 감염을 일으켰다고 단정하는 것은 구분해야 함.[13][14][15]\n[참고지침] 대한당뇨병학회 「당뇨병 진료지침」(2025) 및 「SGLT2억제제의 안전한 사용에 대한 성명서」(2025).[8][15]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
  "images_hint": [],
  "flags": [
   "split"
@@ -31,5 +31,15 @@
   "aspirin"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['dapagli', 'ozin'] extra=['dapagliflozin']"
+ "rewrite_reject": "token_mismatch missing=['dapagli', 'ozin'] extra=['dapagliflozin']",
+ "explanation_source": "pplx",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:17:23.671Z",
+   "chars": 377
+  }
+ ]
 }

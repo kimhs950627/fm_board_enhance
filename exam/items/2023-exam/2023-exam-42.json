@@ -5,8 +5,8 @@
  "options": [],
  "answer": "weight reduction",
  "answer_source": "회상",
- "explanation": "비알코올 지방간질환은 대사 위험인자와 관련된 간 지방축적 질환으로, 치료의 중심은 체중감량과 생활습관 교정이다. 식이 조절과 규칙적 운동으로 체중을 줄이고 당뇨·고지혈증·고혈압 등 동반 대사질환을 관리한다. 음주력과 약물성 간손상, 바이러스간염 등 다른 원인을 감별해야 한다. 간효소와 섬유화 위험을 평가해 추적하며, 진행성 섬유화가 의심되면 전문 진료를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "비알코올 지방간질환은 대사 위험인자와 관련된 간 지방축적 질환으로, 치료의 중심은 체중감량과 생활습관 교정이다. 식이 조절과 규칙적 운동으로 체중을 줄이고 당뇨·고지혈증·고혈압 등 동반 대사질환을 관리한다. 음주력과 약물성 간손상, 바이러스간염 등 다른 원인을 감별해야 한다. 간효소와 섬유화 위험을 평가해 추적하며, 진행성 섬유화가 의심되면 전문 진료를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안은 과체중·비만을 동반한 대사이상지방간질환을 전제로 맞음. 개념 정답은 식사 조절과 운동을 통한 체중감량임. 보기와 체질량지수가 복원되지 않아 번호나 환자별 목표는 확정할 수 없음.[1][2]\n\n[보강] 대한간학회는 과체중·비만 환자에서 기저 체중의 5–7% 이상 감량하면 간내 지방이 줄고, 염증·섬유화 개선에는 7–10% 이상 감량이 필요하다고 권고함. 음주량과 다른 간질환 원인을 확인하고, 간효소 수치만으로 판단하지 말고 FIB-4 등으로 진행성 섬유화 위험을 평가함.[2][3]\n\n[참고지침] 대한간학회 대사이상지방간질환 진료 가이드라인(2025), 비알코올 지방간질환 진료 가이드라인(2021, 생활습관 교정).[1][2]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "지방간 남자환자 weight reduction",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['reduction', 'weight'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['reduction', 'weight'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:11:23.872Z",
+   "chars": 369
+  }
+ ]
 }

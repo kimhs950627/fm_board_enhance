@@ -5,8 +5,8 @@
  "options": [],
  "answer": "ANA",
  "answer_source": "전공의 카페",
- "explanation": "SLE가 의심될 때 선별검사로 ANA를 우선 확인하며, ANA는 민감도가 높지만 특이도는 낮다. 진단 보조로 anti-dsDNA, anti-Sm, 보체(C3/C4)를 함께 평가하고 anti-Sm은 특이적이다. 질병 활성도는 SLEDAI와 보체 감소, anti-dsDNA 상승으로 평가한다. 경증과 중증에 따라 hydroxychloroquine, 스테로이드, 면역억제제 선택이 달라진다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "SLE가 의심될 때 선별검사로 ANA를 우선 확인하며, ANA는 민감도가 높지만 특이도는 낮다. 진단 보조로 anti-dsDNA, anti-Sm, 보체(C3/C4)를 함께 평가하고 anti-Sm은 특이적이다. 질병 활성도는 SLEDAI와 보체 감소, anti-dsDNA 상승으로 평가한다. 경증과 중증에 따라 hydroxychloroquine, 스테로이드, 면역억제제 선택이 달라진다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안(ANA)은 맞음. 새 정답도 ANA(항핵항체)임.\n[보강] ANA는 선별검사로 민감도가 높지만 특이도는 낮음. 2019 EULAR/ACR 분류기준은 ANA ≥1:80(HEp-2 IF 또는 동등한 검사)을 필수 진입기준으로 정함. 메타분석에서 ANA 민감도는 약 98%였음. 다른 연구에서는 민감도 99.5%, 특이도 19.4%였음. ANA가 음성이면 SLE 분류가 어려움. 이후 확진·감별에는 anti-dsDNA 또는 anti-Sm(6점)과 저보체(C3/C4)를 확인함. 이 기준은 분류기준이라 진단기준으로 단독 사용하면 안 됨. 기존 해설의 \"anti-Sm은 특이적\"이라는 설명은 타당함. 단, SLEDAI·치료 부분은 이번 근거로 확인하지 않았음.[7][8][9][10]\n[참고지침] 2019 EULAR/ACR SLE 분류기준[7][10][11]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "루푸스 증상이 있는 환자에서 적절한 선별검사는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:13:53.243Z",
+   "chars": 435
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "prokinetics",
  "answer_source": "회상",
- "explanation": "당뇨병성 위마비는 당뇨 과거력이 있는 환자에서 소화불량, 오심, 조기포만감이 식사와 관련되어 나타나면 의심한다. 기계적 폐색 등 다른 원인을 배제하고 혈당 조절을 최적화하는 것이 기본이며, 증상 조절을 위해 prokinetics를 고려할 수 있다. 약제 선택과 기간은 증상과 동반질환, 부작용을 고려해 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "당뇨병성 위마비는 당뇨 과거력이 있는 환자에서 소화불량, 오심, 조기포만감이 식사와 관련되어 나타나면 의심한다. 기계적 폐색 등 다른 원인을 배제하고 혈당 조절을 최적화하는 것이 기본이며, 증상 조절을 위해 prokinetics를 고려할 수 있다. 약제 선택과 기간은 증상과 동반질환, 부작용을 고려해 결정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 prokinetics**이다. 당뇨병성 위마비가 확인되고 기계적 위출구 폐색이 배제된 환자의 증상 개선에는 위장관 운동촉진제가 권고된다.  \n[보강] 진단은 오심, 구토, 조기포만감 등의 증상과 폐색 배제 후 4시간 위배출 신티그래피로 확립하는 것이 표준적이다. 치료의 기본은 혈당 조절, 소량·저지방·저섬유 식사 및 위배출을 지연시키는 약제의 재검토이다. 약물 중에서는 metoclopramide가 대표적이며, 효과와 근거는 제한적이므로 추체외로 증상과 지연성 운동이상증 위험 때문에 통상 12주 이내의 제한적 사용이 원칙이다. erythromycin은 단기간 선택지가 될 수 있으나 빈맥성 내성, QT 연장 및 약물상호작용을 고려한다.[34]  \n[참고지침] AGA 위마비 임상진료지침(2025); ACG 위마비 임상진료지침(2022); ADA 당뇨병 표준진료(2024).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "당뇨 위마비는 prokinetics 골랐어요",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['prokinetics'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['prokinetics'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:11:21.252Z",
+   "chars": 461
+  }
+ ]
 }

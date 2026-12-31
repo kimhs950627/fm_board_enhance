@@ -11,8 +11,8 @@
  ],
  "answer": "자문",
  "answer_source": "가답안",
- "explanation": "한 의료 전문가가 다른 전문가에게 의견을 구하는 상황이므로, 이러한 상황에서 사용되는 적절한 의학 용어는 \"자문(Consultation)\"입니다. 오답선지 해설: ㉯ 의뢰(Referral): 한 의료 전문가가 환자를 다른 전문가에게 치료를 위해 보내는 것입니다. ㉰ 전과(Transfer): 환자를 한 의료 기관이나 병동에서 다른 기관이나 병동으로 옮기는 것입니다. ㉱ 회송(Discharge): 환자가 병원에서 치료를 마치고 집이나 다른 치료 기관으로 돌아가는 것입니다. ㉲ 교차 의뢰(Cross-referral): 다른 전문 분야의 전문가 사이에 환자에 대한 정보와 의견을 교환하는 것입니다.",
- "explanation_source": "KMC",
+ "explanation": "한 의료 전문가가 다른 전문가에게 의견을 구하는 상황이므로, 이러한 상황에서 사용되는 적절한 의학 용어는 \"자문(Consultation)\"입니다. 오답선지 해설: ㉯ 의뢰(Referral): 한 의료 전문가가 환자를 다른 전문가에게 치료를 위해 보내는 것입니다. ㉰ 전과(Transfer): 환자를 한 의료 기관이나 병동에서 다른 기관이나 병동으로 옮기는 것입니다. ㉱ 회송(Discharge): 환자가 병원에서 치료를 마치고 집이나 다른 치료 기관으로 돌아가는 것입니다. ㉲ 교차 의뢰(Cross-referral): 다른 전문 분야의 전문가 사이에 환자에 대한 정보와 의견을 교환하는 것입니다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안(1 자문)은 맞음. 새 정답도 1) 자문. 단 기존 해설은 오답선지 설명이 일부 틀림.\n[보강] 자문(consultation)은 환자 관리 주체는 주치의로 유지하고 타과 전문가에게 의견만 구하는 것임. 이 환자는 AST/ALT가 3일 만에 2,500~3,400 U/L로 급등했으므로 급성 간염이나 급성 간손상을 의심하고 소화기내과 의견을 구한 상황임. 기존 해설에는 오류가 있음. 회송(㉱)은 'Discharge(퇴원)'가 아님. 회송은 의뢰받은 기관이 환자 상태가 호전된 뒤 의뢰했던 기관이나 적절한 다른 기관으로 환자를 되돌려 보내는 행위임. 의뢰는 진료를 위해 환자를 다른 의료기관으로 보내는 행위임. 교차의뢰를 '정보·의견 교환'이라 한 설명도 근거가 없음. 이 문항에서는 환자 이동이 없으므로 의뢰와 회송은 답이 아님. 참고로 급성 간염 환자는 INR 1.5 초과나 의식 변화 등 급성 간부전 징후를 확인해야 함.[1][2][3]\n[참고지침] 진료의뢰·회송 중계시스템 운영 등에 관한 세부사항(2024), 협력기관 간 진료의뢰·회송 시범사업 지침(2020~2021), 대한소화기학회 급성 B형 간염 교육자료.\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -30,5 +30,14 @@
   "교차의뢰"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['alt'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['alt'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:15:52.203Z",
+   "chars": 585
+  }
+ ]
 }

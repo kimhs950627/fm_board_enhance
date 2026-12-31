@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "absence seizure; ethosuximide(or valproate) 만약 10초가 아니라 10분이라면? 그렇더라도 현재 absence status epilepticus (ASE)로 보기에는 무리가 있고 증상 없는 의식 회복 상태이므로 그대로 ethosuximide(or valproate) 고르면 될 것 같다. 만약 증상 지속 시간이 30분 이상(논란 있음) or 의식회복이 완전하지 않는 등 명확하게 ASE에 해당한다면 급성기 1차 치료로 lorazepam IV.",
- "explanation_source": "원문",
+ "explanation": "absence seizure; ethosuximide(or valproate) 만약 10초가 아니라 10분이라면? 그렇더라도 현재 absence status epilepticus (ASE)로 보기에는 무리가 있고 증상 없는 의식 회복 상태이므로 그대로 ethosuximide(or valproate) 고르면 될 것 같다. 만약 증상 지속 시간이 30분 이상(논란 있음) or 의식회복이 완전하지 않는 등 명확하게 ASE에 해당한다면 급성기 1차 치료로 lorazepam IV.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 맞음. 정답은 4) Ethosuximide임. 다른 발작 유형이 동반되지 않은 전형적 결신발작의 1차 약제임.[6]\n[보강] 10초간 행동이 멈추고 눈을 깜박인 뒤 발작 후 혼돈 없이 즉시 활동을 재개한 점이 전형적임. 다른 발작 유형이 동반되면 ethosuximide 단독요법은 적절하지 않음. 기존 해설의 ‘10분이어도 같은 약을 선택하고 30분 이상이면 지속상태’라는 설명은 틀림. 결신 지속상태의 시간 기준은 약 10–15분으로, 10분가량 지속되면 이후 회복했더라도 지속상태 등 다른 진단을 고려해 신속히 뇌파 평가를 해야 함.[6][7][8][9]\n[참고지침] NICE 뇌전증 지침 NG217(2022, 2026 갱신), ILAE 발작 분류(2025) 및 뇌전증 지속상태 정의·분류(2015).[6][7][9]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -37,5 +37,14 @@
   "Ethosuximide",
   "Carbamazepine"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:12:51.922Z",
+   "chars": 420
+  }
+ ]
 }

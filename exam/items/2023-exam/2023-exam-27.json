@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "이거 18년도 기출(내분비26쪽)에도비슷하게 나왔는데 감량이 맞다고 봅니다\n근데 저문제에선 감량이 없어서 유지로 골랐구요\n\n일단 내분비학3판(2023)에서도 16주 까지 PTU 사용가능하다 나와있고\nMMI 변경은 이제 굳이 싶긴합니다.\n\nftf를 upper limit으로 유지해야하기때문에 ptu 감량하면서 fu 해보는게 맞는거같고",
- "explanation_source": "톡방논의내용/해설 복붙",
+ "explanation": "이거 18년도 기출(내분비26쪽)에도비슷하게 나왔는데 감량이 맞다고 봅니다\n근데 저문제에선 감량이 없어서 유지로 골랐구요\n\n일단 내분비학3판(2023)에서도 16주 까지 PTU 사용가능하다 나와있고\nMMI 변경은 이제 굳이 싶긴합니다.\n\nftf를 upper limit으로 유지해야하기때문에 ptu 감량하면서 fu 해보는게 맞는거같고\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **4번은 현재도 가장 적절하다. 정답은 4) 메티마졸로 교체**이다. 다만 PTU를 반드시 중단해야 한다는 뜻은 아니며, 16주 이후 PTU 지속도 허용되는 선택지다.  \n[보강] TSH 0.05만으로 PTU를 증량하면 안 되고, FT4가 정상범위 중간인 1.2이므로 현재 용량을 증량하거나 레보티록신을 추가하지 않는다. 임신 1분기에는 PTU가 선호되지만, 2분기부터는 PTU의 중증 간독성 위험 때문에 메티마졸 전환을 일반적으로 고려한다. ATA 지침은 2분기 전환 또는 PTU 지속 모두 가능하다고 하며, 전환 시 갑상선기능 악화 위험과 간독성 위험을 비교한 개별 판단을 권고한다. FT4를 임신 관련 상한 부근으로 유지하고 2~4주 간격으로 재검한다.[13][16]  \n[참고지침] American Thyroid Association Hyperthyroidism Guideline, 2016; American Thyroid Association Thyroid Disease in Pregnancy Guideline, 2026.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "톡방논의내용/해설 복붙+vera",
  "images_hint": [],
  "flags": [
   "uncertain_answer"
@@ -39,5 +39,14 @@
   "메티마졸로 교체",
   "레보티록신 추가"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:11:17.337Z",
+   "chars": 539
+  }
+ ]
 }

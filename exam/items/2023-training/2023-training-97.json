@@ -11,8 +11,8 @@
  ],
  "answer": "마) Escitalopram",
  "answer_source": "가답안",
- "explanation": "현재 환자는 COVID-19 관련 뉴스를 접할 때마다 가슴이 답답하고 숨을 쉴 수 없으며 식은땀이 나는 증상을 호소하고 있습니다. 이는 공황 발작의 전형적인 증상을 보여주며 불안에 의한 신체증상의 반복, 외출기피 등은 불안장애로 볼 수 있겠습니다. 공황장애 및 불안장애의 1차 치료제는 SSRI 이므로 SSRI인 에시탈로프람을 고르면 되겠습니다. [오답선지] ㉮ Bupropion: 주로 우울증 및 금연 보조제로 사용됩니다 ㉯ Imipramine: TCA 항우울제로 공황 장애 치료에 사용될 수 있지만, SSRI보다 부작용이 많아 1차 선택 약물로는 권장되지 않습니다. ㉰ Hydroxyzine: 항히스타민제로 불안증 완화에 도움이 될 수 있지만, 단기적인 증상 완화에만 사용되며 공황의 장기 치료제는 아닙니다. ㉱ Amitriptyline: TCA 항우울제로 주로 만성 통증이나 우울증에 사용됩니다. [카페/채팅방 논의] 공황장애+특정공포증 [참고개념] 항불안제 : 불안장애/공황장애/강박장애 - BDZ Clonazepam/Diazepam /Lorazepam/Alprazolam 항히스타민제 - Buspiron (수면유도 근이완) * 부프로피온아님 항우울제일부 SSRI(Fluoxetin/Sertraline/Escitalopram/Paroxetin) - BB도 가능",
- "explanation_source": "KMC",
+ "explanation": "현재 환자는 COVID-19 관련 뉴스를 접할 때마다 가슴이 답답하고 숨을 쉴 수 없으며 식은땀이 나는 증상을 호소하고 있습니다. 이는 공황 발작의 전형적인 증상을 보여주며 불안에 의한 신체증상의 반복, 외출기피 등은 불안장애로 볼 수 있겠습니다. 공황장애 및 불안장애의 1차 치료제는 SSRI 이므로 SSRI인 에시탈로프람을 고르면 되겠습니다. [오답선지] ㉮ Bupropion: 주로 우울증 및 금연 보조제로 사용됩니다 ㉯ Imipramine: TCA 항우울제로 공황 장애 치료에 사용될 수 있지만, SSRI보다 부작용이 많아 1차 선택 약물로는 권장되지 않습니다. ㉰ Hydroxyzine: 항히스타민제로 불안증 완화에 도움이 될 수 있지만, 단기적인 증상 완화에만 사용되며 공황의 장기 치료제는 아닙니다. ㉱ Amitriptyline: TCA 항우울제로 주로 만성 통증이나 우울증에 사용됩니다. [카페/채팅방 논의] 공황장애+특정공포증 [참고개념] 항불안제 : 불안장애/공황장애/강박장애 - BDZ Clonazepam/Diazepam /Lorazepam/Alprazolam 항히스타민제 - Buspiron (수면유도 근이완) * 부프로피온아님 항우울제일부 SSRI(Fluoxetin/Sertraline/Escitalopram/Paroxetin) - BB도 가능\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 5) escitalopram(에스시탈로프람). 보기 중 공황장애에 대한 1차 약물로 가장 적절한 선택적 세로토닌 재흡수 억제제(SSRI)임.[11][12]\n\n[보강] 기존 해설의 약제 선택은 타당하나, 공황발작과 공황장애는 구분해야 함. 발작이 감염 뉴스에만 유발되는지, 예기치 않은 발작도 반복되는지 확인해야 함. 외출 회피의 이유가 감염 자체에 대한 두려움이라면 광장공포증으로 단정할 수 없음. 특히 52세에서 처음 생긴 흉부 압박감·식은땀·호흡곤란은 불안으로 귀인하기 전에 급성관상동맥증후군 등 신체 원인을 평가함. 공황장애로 확인되면 인지행동치료도 1차 선택지이며, 이미프라민은 SSRI가 부적합하거나 충분한 치료에도 반응이 없을 때 고려함.[12][13][14]\n\n[참고지침] 「한국형 공황장애 치료지침서」(2018), 영국 NICE CG113 「성인 범불안장애 및 공황장애 관리」(2011, 2020 개정).[11][12]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "split"
@@ -39,5 +39,14 @@
   "amitriptyline",
   "escitalopram"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:17:54.129Z",
+   "chars": 484
+  }
+ ]
 }

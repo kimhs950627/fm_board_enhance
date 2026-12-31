@@ -5,8 +5,8 @@
  "options": [],
  "answer": "SSRI",
  "answer_source": "원문",
- "explanation": "사회불안장애는 발표나 무대 같은 사회적 수행 상황에서 과도한 불안과 회피를 보이는 질환이다. 치료의 중심은 SSRI와 인지행동치료이며, SSRI는 장기적 증상 조절에 사용한다. 수행불안이나 무대공포가 특정 상황에 국한되면 베타차단제를 일시적으로 고려할 수 있다. 벤조디아제핀은 단기 증상 완화에 쓰지만 의존성 때문에 장기 사용은 피한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "사회불안장애는 발표나 무대 같은 사회적 수행 상황에서 과도한 불안과 회피를 보이는 질환이다. 치료의 중심은 SSRI와 인지행동치료이며, SSRI는 장기적 증상 조절에 사용한다. 수행불안이나 무대공포가 특정 상황에 국한되면 베타차단제를 일시적으로 고려할 수 있다. 벤조디아제핀은 단기 증상 완화에 쓰지만 의존성 때문에 장기 사용은 피한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안(SSRI)은 사회불안장애 일차 약물치료 맥락에서 맞음. 단, 복원 보기가 없어 무대공포증(수행형) 단독 치료를 물었다면 베타차단제(propranolol) PRN이 정답일 수 있음.[6][7][8][9]\n[보강] 기존 해설은 대체로 타당하나 아형별 구분과 근거 보강 필요함. 대한불안의학회 지침은 사회불안장애 일차 약물로 SSRI(escitalopram, paroxetine, sertraline) 또는 venlafaxine 단독을 권고하며, 베타차단제·벤조디아제핀 단독은 2차로 분류함. NICE 지침은 개별 CBT를 최우선 권고하고 약물 선호 시 escitalopram·sertraline을 일차로 제시함. 무대공포증(수행형)은 상황 1~2시간 전 propranolol PRN이 떨림·심계항진 등 신체증상 완화에 유효하나, 전반형 사회불안장애의 매일 유지요법은 권고되지 않음.[6][7][9][10][11]\n[참고지침] 대한불안의학회 사회불안장애 약물치료 지침(2017·2021), NICE 사회불안장애 진료지침(CG159, 2013).[6][7][12]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "사회공포증과 무대공포증에 대한 설명으로 옳은 것은?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:19:06.999Z",
+   "chars": 551
+  }
+ ]
 }

@@ -10,8 +10,8 @@
  ],
  "answer": "3",
  "answer_source": "원문",
- "explanation": "다른 보기중에 rosuvastatin으로 변경 있었음\n- 일교시 LDL이 127 인가 그랬어요. 보기중에 아토바스타틴 증량, ezetimibe로 변경 도 있었는데 그냥 LDL이 130 미만이길래 아토바스타틴 유지 했네요\n- 남환 50대고 hdl 30 이라서 130미만이 목표",
- "explanation_source": "원문",
+ "explanation": "다른 보기중에 rosuvastatin으로 변경 있었음\n- 일교시 LDL이 127 인가 그랬어요. 보기중에 아토바스타틴 증량, ezetimibe로 변경 도 있었는데 그냥 LDL이 130 미만이길래 아토바스타틴 유지 했네요\n- 남환 50대고 hdl 30 이라서 130미만이 목표\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. **3) Atorvastatin 유지**. 제시된 정보로 중등도 위험군을 적용하면 LDL-C 127 mg/dL은 목표치인 130 mg/dL 미만임.[1]\n\n[보강] 위험인자는 남성 45세 이상과 HDL-C 40 mg/dL 미만의 두 가지임. 다만 2026년 지침은 위험강화인자가 동반되면 목표를 더 낮출 수 있으므로, 기존 해설처럼 LDL-C가 130 미만이라는 이유만으로 항상 유지하는 것은 아님. TG 300 mg/dL은 공복 지질 재검, 음주·당대사 등 이차 원인 평가와 생활습관 교정이 우선임. 경미한 간효소 상승만으로 스타틴을 바꾸지는 않으며, 실제 상승 폭과 추이를 확인함.[1][2]\n\n[참고지침] 한국지질·동맥경화학회 「이상지질혈증 진료지침」(2026, 2022).[1][2]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -28,5 +28,14 @@
   "rosuvastatin 변경"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['atorvastatin', 'ezetimibe', 'rosuvastatin', 'tg300'] extra=['300']"
+ "rewrite_reject": "token_mismatch missing=['atorvastatin', 'ezetimibe', 'rosuvastatin', 'tg300'] extra=['300']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:18:21.123Z",
+   "chars": 406
+  }
+ ]
 }

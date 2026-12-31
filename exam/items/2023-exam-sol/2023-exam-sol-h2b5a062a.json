@@ -8,8 +8,8 @@
  ],
  "answer": "몸백선증",
  "answer_source": "원문",
- "explanation": "테두리가 붉고 가운데가 하얗으며 가려운 병변은 몸백선(Tinea corporis)의 가능성을 고려한다. 몸백선은 피부사상균 감염으로 경계 뚜렷한 원형 홍반성 인설반을 보이며 KOH 검사에서 branched hyphae를 확인해 진단한다. 다형홍반은 표적병변 등 다른 임상 양상을 보이므로 감별이 필요하다. 진균 감염이 확인되면 항진균 치료를 하고, 국소 스테로이드 단독 사용은 피한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "테두리가 붉고 가운데가 하얗으며 가려운 병변은 몸백선(Tinea corporis)의 가능성을 고려한다. 몸백선은 피부사상균 감염으로 경계 뚜렷한 원형 홍반성 인설반을 보이며 KOH 검사에서 branched hyphae를 확인해 진단한다. 다형홍반은 표적병변 등 다른 임상 양상을 보이므로 감별이 필요하다. 진균 감염이 확인되면 항진균 치료를 하고, 국소 스테로이드 단독 사용은 피한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 \"1) 몸백선증\"은 맞음. 새 정답도 1) 몸백선증(tinea corporis)임.\n[보강] 몸백선의 전형 소견은 가장자리가 붉고 인설이 있으며 중심이 맑아지는 가려운 환상 판임. 다형홍반(2번)은 표적(target) 병변이 특징이고 주로 손발 등 말단에 대칭으로 생김. 감염(HSV 등)이나 약물이 유발하며 인설성 환상 병변과는 다름. 진단은 임상 소견과 병변 가장자리를 긁어 10~20% KOH로 검사하는 것임. 현미경에서는 격벽이 있고 가지 치는(septate, branching) 균사가 보임. KOH 위음성이 최대 15%라, 비전형이거나 불확실하면 진균 배양을 시행함. 입원 환자에서 병변이 생긴 상황이라 습윤·밀폐 환경도 위험 요인임. 감별 질환은 습진, 건선, 지루피부염 등임. 국소 스테로이드 단독 사용은 피한다는 기존 해설의 내용은 타당함.[6][7][8][9][10]\n[참고지침] AAFP Tinea 진단·치료 리뷰(2014), StatPearls Tinea Corporis(2025), MSD Manual(2025). 한국 지침은 확인하지 못함.[6][7][10]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -30,5 +30,14 @@
   "몸백선증",
   "다형홍반"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:19:00.882Z",
+   "chars": 564
+  }
+ ]
 }

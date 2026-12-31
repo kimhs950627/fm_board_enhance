@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "(족보 문제) 2020년 논의 글 참고: 진주종으로 인한 안면신경 마비는 유양돌기절제술이 즉시 필요하고 진주종의 제거로 손상부위의 압박을 감소시킬 수 있으므로 더이상의 안면신경감압술은 필요하지 않다.",
- "explanation_source": "원문(족보)",
+ "explanation": "(족보 문제) 2020년 논의 글 참고: 진주종으로 인한 안면신경 마비는 유양돌기절제술이 즉시 필요하고 진주종의 제거로 손상부위의 압박을 감소시킬 수 있으므로 더이상의 안면신경감압술은 필요하지 않다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 5번 “유양돌기절제술”은 가장 타당하다. 진주종과 이루에 안면신경마비가 동반되면 단순 안면마비 치료나 항바이러스·경구 항생제보다 진주종을 제거하는 응급성 이비인후과 수술이 우선이다.  \n[보강] 기존 해설의 “안면신경감압술은 필요하지 않다”는 단정은 틀리다. 수술의 핵심은 진주종 제거이며, 안면신경관 침범, 신경 노출, 마비 정도와 지속 기간에 따라 유양돌기절제술과 부분적 안면신경 감압을 함께 고려할 수 있다. 발병 3~7일 이내의 조기 수술이 회복에 유리하다는 보고가 있으므로 즉시 의뢰하고 측두골 고해상도 전산화단층촬영과 청력평가를 시행한다.[20] [24]  \n[참고지침] *ESR Essentials: Imaging of Middle Ear Cholesteatoma*, 2024; *Management of Cholesteatoma*, 2024.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문(족보)+vera",
  "images_hint": [
   "전형적인 진주종 고막 사진"
  ],
@@ -35,5 +35,14 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['predisolone'] extra=['prednisolone']",
- "images": []
+ "images": [],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:11:41.952Z",
+   "chars": 439
+  }
+ ]
 }

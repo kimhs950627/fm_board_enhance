@@ -5,8 +5,8 @@
  "options": [],
  "answer": "흉부 CT",
  "answer_source": "원문",
- "explanation": "반복 폐렴 병력과 객혈이 있으면 기관지확장증을 의심하고 흉부 CT로 기관지 확장과 signet ring sign을 확인한다. CT는 구조적 이상과 국소 병변을 평가하는 확진적 영상검사다. 치료는 객담 배출, 감염 예방, 급성 악화 시 항생제가 중심이며 녹농균 감염 가능성을 고려한다. 폐농양이 동반되면 혐기성균을 포함한 항생제와 필요 시 배액을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "반복 폐렴 병력과 객혈이 있으면 기관지확장증을 의심하고 흉부 CT로 기관지 확장과 signet ring sign을 확인한다. CT는 구조적 이상과 국소 병변을 평가하는 확진적 영상검사다. 치료는 객담 배출, 감염 예방, 급성 악화 시 항생제가 중심이며 녹농균 감염 가능성을 고려한다. 폐농양이 동반되면 혐기성균을 포함한 항생제와 필요 시 배액을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안은 기관지확장증 확인 검사로 맞음. 정답은 얇은 절편 흉부 CT임. 다만 ‘객혈의 첫 영상검사’를 묻는 문항이라면 흉부 X선이 정답임.[1][2]\n[보강] 반복 폐렴과 객혈은 기관지확장증을 의심할 단서임. CT에서 기관지 내경이 인접 폐동맥보다 큰 반지징후와 말초로 갈수록 기관지가 가늘어지지 않는 소견을 확인함. 한국 지침은 반복 객혈 또는 24시간 30 mL 초과 객혈에 조영증강 흉부 CT를 권고함. 반복 폐렴을 반복 객혈과 혼동하면 안 됨.[1][2]\n[참고지침] 객혈 환자의 영상진단검사 한국형 권고안(2018), 영국흉부학회 성인 기관지확장증 지침(2019).[1][2]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "최근 5년간 폐렴을 많이 앓은 여성에서 객혈이 있을 때 필요한 검사는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:12:51.903Z",
+   "chars": 340
+  }
+ ]
 }

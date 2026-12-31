@@ -11,8 +11,8 @@
  ],
  "answer": "1) 수혈 중단",
  "answer_source": "원문",
- "explanation": "unstable vital sign이 10분만에 발생해서 acute hemolytic transfusion reaction으로 판단하고 1. 수혈 중단 골랐습니다.",
- "explanation_source": "원문",
+ "explanation": "unstable vital sign이 10분만에 발생해서 acute hemolytic transfusion reaction으로 판단하고 1. 수혈 중단 골랐습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 정답은 **1) 수혈 중단**이다. 발열 39℃, 저혈압, 빈맥, 흉통·호흡곤란이 수혈 10분 이내 발생했으므로 급성 용혈성 수혈반응, 세균오염, 아나필락시스 또는 수혈관련 급성폐손상(TRALI)을 모두 고려해야 한다.  \n[보강] 수혈을 즉시 중단하고 정맥로는 생리식염수로 유지하며, 환자·혈액백·교차시험 표지를 재확인하고 ABC를 평가한다. 혈액은행에 즉시 통보하고 혈액백 및 환자 혈액·소변 검사를 보낸다. 세균오염이 의심되면 환자와 혈액제제의 배양이 필요하지만, 이는 초기 최우선 조치가 아니다. 기존 해설처럼 급성 용혈반응으로 단정할 수는 없다.[5]  \n[참고지침] 급성 수혈반응 조사·관리 지침, 2023; 소아 혈액제제 수혈 임상진료지침, 2024.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -38,5 +38,14 @@
  ],
  "rewrite": "raw",
  "answer_restored": "1) 수혈 중단",
- "images": []
+ "images": [],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:12:57.891Z",
+   "chars": 392
+  }
+ ]
 }

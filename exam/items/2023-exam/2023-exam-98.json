@@ -5,8 +5,8 @@
  "options": [],
  "answer": "카테콜아민",
  "answer_source": "회상",
- "explanation": "갈색세포종은 발작성 고혈압, 두통, 심계항진, 발한이 특징이며 공황발작 유사 증상, 체중 감소, 고혈당이 동반될 수 있다. 진단은 24시간 소변 catecholamine(메타네프린) 증가를 확인하고 부신 MRI/CT 또는 MIBG scan으로 병변을 확인한다. 치료는 수술 전 알파차단제를 먼저 투여한 뒤 베타차단제를 추가하고 수술적 절제를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "갈색세포종은 발작성 고혈압, 두통, 심계항진, 발한이 특징이며 공황발작 유사 증상, 체중 감소, 고혈당이 동반될 수 있다. 진단은 24시간 소변 catecholamine(메타네프린) 증가를 확인하고 부신 MRI/CT 또는 MIBG scan으로 병변을 확인한다. 치료는 수술 전 알파차단제를 먼저 투여한 뒤 베타차단제를 추가하고 수술적 절제를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 부분적 부정확(구체화 필요). 현행 지침상 1차 선별검사는 단순 카테콜아민이 아닌 혈장 유리 메타네프린(plasma free metanephrines) 또는 24시간 소변 분획 메타네프린(24-hr urinary fractionated metanephrines)임.[4][5]\n[보강] 기존 해설은 \"24시간 소변 catecholamine(메타네프린)\"으로 두 검사를 혼용했으나, 종양 내 지속 대사로 인해 메타네프린이 단순 카테콜아민이나 VMA보다 민감도와 진단 가치가 월등히 높음. 대한내분비학회와 미국내분비학회 모두 혈장 유리 또는 소변 분획 메타네프린을 1차 검사로 권고함. 갈색세포종 배제 전 부신 조직검사는 금기이며, 수술 전 알파차단제 우선 투여 후 베타차단제 추가 원칙은 타당함.[4][5][6]\n[참고지침] 대한내분비학회 부신우연종 진료지침 (2017), Endocrine Society Pheochromocytoma and Paraganglioma Guideline (2014)[4][5][7]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "갈색세포종 의심되는 환자 검사는? 카테콜아민",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "option_count"
+ "rewrite_reject": "option_count",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:12:23.570Z",
+   "chars": 526
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "둘록세틴",
  "answer_source": "가답안",
- "explanation": "우울증상과 손발 저림이 함께 있으면 우울장애와 말초신경병증성 통증을 함께 평가한다. SNRI인 duloxetine과 venlafaxine은 우울증과 신경병증성 통증에 사용할 수 있다. SNRI는 소화기증상, 성기능장애, 금단증상과 용량의존적 혈압상승, 발한, 구갈을 주의한다. 치료 반응은 수주에 걸쳐 평가하며 다른 항우울제의 부작용 프로필과 동반질환을 고려해 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "우울증상과 손발 저림이 함께 있으면 우울장애와 말초신경병증성 통증을 함께 평가한다. SNRI인 duloxetine과 venlafaxine은 우울증과 신경병증성 통증에 사용할 수 있다. SNRI는 소화기증상, 성기능장애, 금단증상과 용량의존적 혈압상승, 발한, 구갈을 주의한다. 치료 반응은 수주에 걸쳐 평가하며 다른 항우울제의 부작용 프로필과 동반질환을 고려해 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 duloxetine은 맞음. 보기가 없어 개념 수준에서 우울증 동반 신경병증성 통증(손발 저림)의 1차 선택은 SNRI인 duloxetine임.\n[보강] 동반 우울·불안이 있으면 duloxetine(또는 venlafaxine)이 우선임. 신경병증성 통증 1차 약제는 TCA(amitriptyline), SNRI, 가바펜티노이드로 효능이 비슷하므로 동반질환으로 고르며, 우울·불안이 동반되면 duloxetine이 1차임. 통증 효과는 60 mg/day 이상에서 나타나고, 그보다 낮은 용량은 우울에만 도움이 될 수 있음. 시작 용량은 30 mg이고 1~2주 뒤 증량함. 손발 저림의 원인(당뇨, B12 결핍, 갑상선 기능저하, 알코올 등)을 먼저 감별해야 함. 기존 해설은 대체로 타당하나 \"60 mg 이상\" 용량 근거가 빠졌고, 간질환이나 중증 신장애(CrCl<30)에서는 금기·주의가 필요하다는 점도 빠졌음.[1][2]\n[참고지침] NICE 신경병증성 통증 지침(1차: amitriptyline 또는 duloxetine), IASP NeuPSIG·EFNS·CPS 지침. 한국 지침은 검색에서 확인하지 못함.[3][4]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "우울증 증상과 손발 저림이 있을 때 치료는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:19:20.091Z",
+   "chars": 586
+  }
+ ]
 }

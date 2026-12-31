@@ -11,8 +11,8 @@
  ],
  "answer": "마",
  "answer_source": "가답안",
- "explanation": "㉲ Tdap: 성인용 디프테리아-파상풍-백일해 백신으로, 11세 이상 청소년과 성인에서 추가 접종용으로 사용됩니다. DTaP 5차 접종 후 추가로 필요한 예방접종입니다.",
- "explanation_source": "KMC",
+ "explanation": "㉲ Tdap: 성인용 디프테리아-파상풍-백일해 백신으로, 11세 이상 청소년과 성인에서 추가 접종용으로 사용됩니다. DTaP 5차 접종 후 추가로 필요한 예방접종입니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 마가 맞음. 정답은 5) Tdap임.\n\n[보강] 5세에 DTaP 5차를 완료한 11세는 국내 표준 일정상 11~12세에 시행하는 6차 추가접종 대상이므로 Tdap 1회를 접종함. 학교 안내에 파상풍·디프테리아만 적혀 있더라도, Tdap에는 백일해 항원도 포함되며 Td에는 없음. 기존 해설의 ‘성인용’은 성인에게만 쓰는 백신이라는 뜻이 아니며, 이 문항에서는 청소년 정규 추가접종에 해당함. DTaP 5차를 반복하지 않으며, 6차 이후에는 10년마다 Td 또는 Tdap으로 추가접종함.[8][9]\n\n[참고지침] 질병관리청 국가예방접종 지침(의료기관용, 2026) 및 예방접종도우미 파상풍 표준 접종 일정(2025 검토).[8][10]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "split"
@@ -39,5 +39,14 @@
   "DTaP",
   "Tdap"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:14:35.842Z",
+   "chars": 368
+  }
+ ]
 }

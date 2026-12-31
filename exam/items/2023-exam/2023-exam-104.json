@@ -5,8 +5,8 @@
  "options": [],
  "answer": "pramipaxole",
  "answer_source": "회상",
- "explanation": "하지불안증후군은 다리에 불편감과 함께 움직이고 싶은 충동이 쉬거나 저녁·밤에 악화되고 움직이면 완화되는 임상 진단 질환이다. 철결핍, 신부전, 임신, 약물 등 이차 원인을 확인하고 철분 상태를 평가한다. 치료는 비약물 요법과 함께 도파민 작용제인 pramipexole이나 alpha-2-delta 리간드 등을 증상 중증도에 따라 고려한다. 악화 요인이 되는 약물과 수면 위생을 함께 점검한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "하지불안증후군은 다리에 불편감과 함께 움직이고 싶은 충동이 쉬거나 저녁·밤에 악화되고 움직이면 완화되는 임상 진단 질환이다. 철결핍, 신부전, 임신, 약물 등 이차 원인을 확인하고 철분 상태를 평가한다. 치료는 비약물 요법과 함께 도파민 작용제인 pramipexole이나 alpha-2-delta 리간드 등을 증상 중증도에 따라 고려한다. 악화 요인이 되는 약물과 수면 위생을 함께 점검한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **pramipaxole**은 약물명 철자가 틀렸으며, **pramipexole(프라미펙솔)**은 과거에는 맞는 치료 선택이었다. 그러나 현재 지침상 새 정답 개념은 **철 저장 평가 후 철분 보충 및 gabapentin·pregabalin·gabapentin enacarbil 계열을 우선 고려**하는 것이다. 프라미펙솔은 선택적·단기간 사용으로 제한된다.\n\n[보강] 하지불안증후군은 임상 진단이며, 혈청 ferritin과 transferrin saturation을 확인하고 철결핍, 만성콩팥병, 임신, 유발약물을 평가한다. 2025년 미국수면의학회 지침은 ferritin ≤75 ng/mL 또는 transferrin saturation <20%에서 철분치료를 고려하도록 하며, 도파민 작용제의 장기 사용은 augmentation, 충동조절장애, 졸림 위험 때문에 일반적 1차 치료로 권하지 않는다.[21] 프라미펙솔의 효과는 입증되었지만 augmentation 위험이 있어 신중한 선택이다.[48]\n\n[참고지침] American Academy of Sleep Medicine 임상진료지침, 2025; RLS Foundation 치료 알고리즘, 2026.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "하지불안증후군 환자 약은? pramipaxole",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "option_count"
+ "rewrite_reject": "option_count",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:10:57.951Z",
+   "chars": 607
+  }
+ ]
 }

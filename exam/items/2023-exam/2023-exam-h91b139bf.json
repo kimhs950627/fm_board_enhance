@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "엽산 결핍은 대적혈구성 빈혈과 거대적혈모구성 변화를 일으킬 수 있다. 골수 내 비효율적 조혈로 범혈구감소증이 동반될 수 있으며, 비타민 B12가 정상이면 엽산 결핍을 우선 고려한다. 치료는 경구 엽산 보충이며, 원인인 알코올, 영양 결핍, 약물, 흡수장애를 확인한다. 엽산만 먼저 보충하면 B12 결핍의 신경학적 손상을 가릴 수 있어 B12 상태를 함께 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "엽산 결핍은 대적혈구성 빈혈과 거대적혈모구성 변화를 일으킬 수 있다. 골수 내 비효율적 조혈로 범혈구감소증이 동반될 수 있으며, 비타민 B12가 정상이면 엽산 결핍을 우선 고려한다. 치료는 경구 엽산 보충이며, 원인인 알코올, 영양 결핍, 약물, 흡수장애를 확인한다. 엽산만 먼저 보충하면 B12 결핍의 신경학적 손상을 가릴 수 있어 B12 상태를 함께 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n### [ITEM: 2023-exam-h91b139bf]\n[정답확인] 기존 가답안 기록은 없어 맞고 틀림을 판정할 수 없다. 소견상 가장 적절한 개념적 답은 엽산 결핍에 의한 거대\n[ITEM: 문항 1 | id=2023-exam-h91b139bf]\n[정답확인] 기존 가답안은 기록이 없어 판단할 수 없다. 개념상 정답은 **엽산결핍에 의한 거대적혈모구성 빈혈 및 범혈구감소증**이다. 다만 혈청 비타민 B12가 정상이어도 기능적 결핍을 완전히 배제하지는 못한다.\n\n[보강] 엽산과 비타민 B12 결핍은 모두 거대적혈모구와 범혈구감소증을 일으킨다. 혈청 B12가 경계치이거나 임상 소견과 불일치하면 methylmalonic acid와 homocysteine을 추가한다. 엽산 결핍이 확인되면 엽산을 보충하되, B12 결핍을 배제하거나 함께 치료해야 신경학적 손상 은폐를 피할 수 있다. 지속되는 범혈구감소증은 골수이형성증후군, 약물, 알코올, 구리결핍도 감별한다.[67][72][87]\n\n[참고지침] ESPEN Practical Micronutrient Guideline, 2024; British Society for Haematology Guideline, 2014.\n\n[ITEM: 문항 2 | id=2023-exam-h95d3c629]\n[정답확인] 기존 가답안 **febuxostat은 틀릴 가능성이 높다.** 보기 없이 개념적으로는 **저용량 allopurinol을 우선 시작하고 혈청 요산 목표에 맞춰 증량**하는 것이 정답이다. 단, 무증상 고요산혈증만을 의미했다면 약물치료 자체가 권장되지 않는다.\n\n[보강] 만성콩팥병이 동반된 통풍에서도 allopurinol이 일차 선택이며, 시작 용량을 낮추고 점진적으로 증량한다. 한국인에서는 중증 피부 이상반응 위험과 관련된 HLA-B*58:01 검사를 고려한다. 관상동맥질환 병력이 있는 환자에서 CARES 무작위시험은 febuxostat이 allopurinol보다 심혈관 사망과 전체 사망이 높았다(전체 사망 위험비 1.22, 심혈관 사망 위험비 1.34). FAST 결과가 안전성 우려를 완화했지만, 기존 심혈관질환에서는 febuxostat을 allopurinol 불내약·금기 때만 고려하는 것이 안전하다.[36][37][38][63]\n\n[참고지침] 2020 American College of Rheumatology Gout Guideline; KDIGO 2024 Chronic Kidney Disease Guideline.\n\n[ITEM: 문항 3 | id=2023-exam-h98bb2340]\n[정답확인] 기존 가답안은 대체로 맞다. 제시된 사진이 전형적인 환상 홍반과 주변부 인설을 보였다면 개념적 정답은 **체부백선(tinea corporis)**이다.\n\n[보강] 요로감염이나 패혈증 치료 병력은 체부백선의 진단 근거가 아니며, 항생제 사용 후 발생한 칸디다증 또는 약물발진과 혼동해서는 안 된다. 경계가 융기되고 주변부에 인설이 집중된 환상 병변이면 체부백선을 우선 고려하지만, 습진, 접촉피부염, 건선, 어루러기, 칸디다 감염, 실금 관련 피부염과 감별한다. 불확실하거나 광범위·재발·치료불응이면 병변 활성 가장자리의 KOH 검사를 시행하고 필요 시 배양한다. 국소 병변은 terbinafine 또는 azole계 국소제가 적절하며, 다발성·광범위·면역저하·국소치료 실패에서는 경구치료와 피부과 의뢰를 고려한다.[105][115][127][136]\n\n[참고지침] American Academy of Pediatrics Report of the Committee on Infectious Diseases, 2021–2024; Evidence-based topical treatments for tinea corporis and cruris, Cochrane review, 2014.\n\n[ITEM: 문항 4 | id=2023-exam-h99353795]\n[정답확인] 기존 가답안 **독시사이클린은 일반적인 정답으로는 틀리다.** 보기 없이 개념적으로는 **재감염·순응도·동반감염을 평가하고, 임균 배양 및 항균제 감수성검사를 시행하는 것**이 우선이다. 독시사이클린은 임질 자체가 아니라 클라미디아 동시감염 또는 비임균성 요도염 치료에 해당한다.\n\n[보강] 임질 치료 후 증상이 지속되면 치료 실패보다 치료받지 않은 파트너에 의한 재감염이 흔하므로 성 파트너 평가와 금욕 여부를 확인한다. 임균 배양과 감수성검사, 필요 시 핵산증폭검사로 인두·직장 감염을 재평가한다. 클라미디아, Mycoplasma genitalium, Trichomonas vaginalis도 검사한다. 객관적인 요도염 증거 없이 증상만 지속되면 경험적 항생제 연장은 근거가 부족하다. 재발성 비임균성 요도염에서 M. genitalium이 확인되면 내성검사에 따른 순차치료가 필요하며, 독시사이클린 단독은 충분한 제균치료가 아니다.[5][8][16][20]\n\n[참고지침] CDC Sexually Transmitted Infections Treatment Guidelines, 2021; British Association for Sexual Health and HIV Gonorrhoea Guideline, 2025; European M. genitalium Guideline, 2021.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "incomplete",
@@ -20,5 +20,14 @@
  "stem_clean": "정맥주사pancytopenia lab, megaloblast, folate 감소, vitb12는 정상",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['12', 'lab'] extra=['b12', 'pancytopenia', 'vitamin']"
+ "rewrite_reject": "token_mismatch missing=['12', 'lab'] extra=['b12', 'pancytopenia', 'vitamin']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:12:32.935Z",
+   "chars": 2587
+  }
+ ]
 }

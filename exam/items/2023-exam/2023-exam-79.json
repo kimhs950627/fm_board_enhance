@@ -5,8 +5,8 @@
  "options": [],
  "answer": "전벽심근경색",
  "answer_source": "원문",
- "explanation": "최대한 비슷한 사진을 구해봤습니다. (V2~5까지 ST elevation있었고, II, III, aVF에 Reciprocal change 있었음)",
- "explanation_source": "원문",
+ "explanation": "최대한 비슷한 사진을 구해봤습니다. (V2~5까지 ST elevation있었고, II, III, aVF에 Reciprocal change 있었음)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **대체로 맞다**. 새 정답은 **급성 전벽 ST분절상승 심근경색(STEMI), 전하행지(LAD) 폐색 의심**이다. 제시된 심전도에서 V2–V5의 연속적인 ST분절 상승과 II, III, aVF의 상호 ST분절 하강이 보이며, 흉통·구역·구토 및 심근효소 상승이 이를 뒷받침한다.[3]\n\n[보강] 단순히 “전벽심근경색”보다 **급성 전벽 STEMI**가 정확한 표현이다. V2–V5 소견은 전벽, 특히 전중격에서 전측벽으로 이어지는 광범위 전벽 허혈을 시사하며, 하벽 유도의 reciprocal change는 급성 관상동맥 폐색 가능성을 높인다. 트로포닌 상승만으로 NSTEMI를 진단하는 것이 아니라, 지속적 ST 상승이 있으면 STEMI로 분류한다. 심전도는 최초 접촉 10분 이내 판독하고, 진단 즉시 일차 경피적 관상동맥중재술을 위한 PCI 가능 병원으로 이송해야 하며, 효소 결과를 기다려 재관류를 지연하지 않는다.[4]\n\n[참고지침] 2025 ACC/AHA/ACEP/NAEMSP/SCAI 급성관상동맥증후군 관리 지침; 2021 AHA/ACC 흉통 평가·진단 지침; 2020 ESC 급성관상동맥증후군 지침.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "EKG 사진 (V2~5 ST elevation, II, III, aVF reciprocal change)"
  ],
@@ -26,5 +26,14 @@
  "stem_clean": "50대 남자 흉통으로 내원함. 구토, 구역도 동반. Lab 시행함 CK 상승, CK-MB 상승, Troponin-T 상승 (정상치 주어짐) 내원 시 시행한 EKG는 다음과 같다. 진단은?",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['lab'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['lab'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:12:00.653Z",
+   "chars": 585
+  }
+ ]
 }

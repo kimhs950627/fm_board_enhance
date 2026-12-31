@@ -5,8 +5,8 @@
  "options": [],
  "answer": "febuxostat",
  "answer_source": "원문",
- "explanation": "급성 발작이 아닌 통풍에서는 재발과 합병증 예방을 위해 요산저하 치료를 고려한다. 요산을 낮추는 약물로 allopurinol과 febuxostat이 사용되며, 신기능 저하와 관상동맥질환 과거력 같은 동반질환을 함께 평가해 약제를 선택한다. 급성 염증 조절에는 콜히친, NSAIDs, 스테로이드가 사용되지만 이 환자는 급성기가 아니므로 예방적 관점이 중심이다. 치료 중에는 요산 수치와 신기능, 약물 부작용을 추적한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "급성 발작이 아닌 통풍에서는 재발과 합병증 예방을 위해 요산저하 치료를 고려한다. 요산을 낮추는 약물로 allopurinol과 febuxostat이 사용되며, 신기능 저하와 관상동맥질환 과거력 같은 동반질환을 함께 평가해 약제를 선택한다. 급성 염증 조절에는 콜히친, NSAIDs, 스테로이드가 사용되지만 이 환자는 급성기가 아니므로 예방적 관점이 중심이다. 치료 중에는 요산 수치와 신기능, 약물 부작용을 추적한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 가답안 febuxostat는 틀림. 급성기가 아니면 1차는 저용량 allopurinol임(크레아티닌 상승 시 50 mg/일 시작, 혈청요산 6 mg/dL 미만으로 증량).\n[보강] 해설이 신기능만 보고 febuxostat를 고른 점이 오류임. CARES에서 심혈관질환자 febuxostat군의 심혈관·전체 사망이 더 높았고, ACR 2020은 CKD 3기 이상에도 allopurinol을 1차로 강하게 권고하며 심혈관질환 병력 시 대체약 전환을 조건부 권고함. NICE NG219도 주요 심혈관질환에는 allopurinol을 1차로 명시함. 한국 요약도 이 경우 febuxostat를 피하라고 함. 한국인은 HLA-B*5801 확인이 필요하고, CKD에서는 요산배설촉진제보다 XOI가 우선임. 시작 3–6개월은 NSAID 대신 용량 조절한 colchicine 예방을 병용함. 한국 통풍지침 2023은 약제 우열을 확정하지 않았으나 심혈관 주의를 뒤집지는 않음.[1][2][3][4][5]\n[참고지침] ACR Gout 2020, NICE NG219(2022), 한국 통풍 진료지침 2023.\n\n\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "통풍환자 급성기 아님. cr elevation 관상동맥질환 과거력 치료는?",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['elevation'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['elevation'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T16:20:44.429Z",
+   "chars": 565
+  }
+ ]
 }

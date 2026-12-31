@@ -5,8 +5,8 @@
  "options": [],
  "answer": "IPF",
  "answer_source": "전공의 카페",
- "explanation": "흡연 중년 남성의 restrictive pattern은 폐용적 검사로 확인하고, 간질성 폐질환·흉벽·신경근 질환 등을 감별한다. 흡연 관련 간질성 폐질환에는 IPF 등이 포함되며 HRCT가 구조적 평가에 중요하다. 폐기능만으로 진단하지 않고 병력, 신체검진, 영상, 필요 시 폐생검을 종합한다. 급성 악화와 감염, 심부전 등 가역적 원인도 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "흡연 중년 남성의 restrictive pattern은 폐용적 검사로 확인하고, 간질성 폐질환·흉벽·신경근 질환 등을 감별한다. 흡연 관련 간질성 폐질환에는 IPF 등이 포함되며 HRCT가 구조적 평가에 중요하다. 폐기능만으로 진단하지 않고 병력, 신체검진, 영상, 필요 시 폐생검을 종합한다. 급성 악화와 감염, 심부전 등 가역적 원인도 함께 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안(IPF)은 보기 미복원으로 단정 불가하나 개념적으로 타당함(특발성 폐섬유증, IPF). 흡연 중년 남성의 제한성 환기장애는 IPF 및 흡연 관련 간질성 폐질환(RB-ILD, DIP 등)을 우선 의심함.\n[보강] 폐활량검사상 FVC 감소·FEV1/FVC 정상이면 총폐용량(TLC)으로 진성 제한성 장애를 확인하고 DLCO를 측정함. 진단 핵심은 고해상도 흉부 CT(HRCT)이며, 전형적 UIP 또는 적절한 임상 맥락(흡연 중년·고령 남성 등)의 probable UIP 패턴에서 타 원인을 배제하면 다학제 토의(MDD)로 폐생검 없이 IPF 진단 가능함. 기존 해설의 '필요 시 폐생검'은 UIP 패턴에서 외과적 폐생검을 강력히 권고하지 않는 최신 지침을 반영해 보완해야 함. 확정 시 항섬유화제(pirfenidone, nintedanib)와 금연·호흡재활을 시행함.[1][2][3][4]\n[참고지침] 대한결핵 및 호흡기학회 간질성폐질환(ILD) 임상진료지침(2023년 개정판), ATS/ERS/JRS/ALAT IPF 임상진료지침(2018/2022)[1][2][5]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "흡연하는 중년 남자 PFT restrive pattern",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['pattern', 'pft', 'restrive'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['pattern', 'pft', 'restrive'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:14:49.557Z",
+   "chars": 555
+  }
+ ]
 }

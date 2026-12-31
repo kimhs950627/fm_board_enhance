@@ -11,8 +11,8 @@
  ],
  "answer": "Rt. lateral femoral condyle depressed fracture",
  "answer_source": "가답안 By KMC",
- "explanation": "deep sulcus terminalis sign 이 있습니다.\n[오답선지 해설] ㉮ Rt. patellar fracture: 이것은 슬개골(무릎뼈) 골절을 의미합니다. 슬개골 골절은 보통 슬개골 자체에 국한되는 골절선을 보여야 합니다. ㉯ Rt. tibial bicondylar fracture: 경골 양측의 관절 부분에 해당하는 골절입니다. 경골의 양쪽이 분명하게 골절된 모습을 보여야 합니다. ㉰ Rt. Zbular body linear fracture: 이것은 경골의 골체에 선형 골절이 있는 경우를 가리킵니다. 선형 골절은 경골의 길이 방향으로 직선적인 골절선을 보여야 합니다. ㉱ Rt. tibial tuberosity avulsion fracture: 이것은 경골 돌기가 떨어져 나간 골절을 의미합니다. 이 부위는 무릎 아래 경골의 전면에서 볼 수 있어야 합니다. ㉲ Rt. lateral femoral condyle depressed fracture: 이것은 대퇴골 외측의 관절 부위가 하방으로 꺼진 골절을 의미합니다. 이는 대퇴골의 하단 부분에서 관절면이 아래로 파인 모습을 보여야 합니다.",
- "explanation_source": "KMC",
+ "explanation": "deep sulcus terminalis sign 이 있습니다.\n[오답선지 해설] ㉮ Rt. patellar fracture: 이것은 슬개골(무릎뼈) 골절을 의미합니다. 슬개골 골절은 보통 슬개골 자체에 국한되는 골절선을 보여야 합니다. ㉯ Rt. tibial bicondylar fracture: 경골 양측의 관절 부분에 해당하는 골절입니다. 경골의 양쪽이 분명하게 골절된 모습을 보여야 합니다. ㉰ Rt. Zbular body linear fracture: 이것은 경골의 골체에 선형 골절이 있는 경우를 가리킵니다. 선형 골절은 경골의 길이 방향으로 직선적인 골절선을 보여야 합니다. ㉱ Rt. tibial tuberosity avulsion fracture: 이것은 경골 돌기가 떨어져 나간 골절을 의미합니다. 이 부위는 무릎 아래 경골의 전면에서 볼 수 있어야 합니다. ㉲ Rt. lateral femoral condyle depressed fracture: 이것은 대퇴골 외측의 관절 부위가 하방으로 꺼진 골절을 의미합니다. 이는 대퇴골의 하단 부분에서 관절면이 아래로 파인 모습을 보여야 합니다.\n\n【Vera Health 재추론 보강】\n[정답확인] **기존 가답안은 타당하다. ⑤ 우측 대퇴골 외측과 함몰골절**(Rt. lateral femoral condyle depressed fracture)이 가장 적절하다.\n\n[보강] 우측 측면 X선에서 대퇴골 외측과 관절면의 국소 함몰, 즉 깊은 외측 대퇴골 고랑 징후가 의심된다. 다만 이 영상만으로 함몰의 깊이나 급성 골절을 확정하기는 어렵다. 이 징후는 **전방십자인대 손상의 간접 징후**이기도 하므로, 인대와 반월상연골 동반 손상 평가가 필요하다.[3][4] 자기공명영상은 골수와 연부조직 평가에 유용하다.[14] 또한 기존 해설의 ③을 ‘경골 골체’로 풀이한 것은 잘못이다. ‘Zbular’가 fibular의 오기라면 비골 골체를 뜻한다.\n\n[참고지침] 국내 관련 지침은 검색 결과에서 확인되지 않았다. 미국영상의학회 *급성 무릎 외상 영상검사 적절성 기준*, 2020.[14]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "무릎 X선 사진",
   "해당부위가 OS 동기가 알려준 Rt. lateral femral condyle depressed Fx (사진PDF참고)"
@@ -36,5 +36,14 @@
  "rewrite_reject": "token_mismatch missing=['zbular'] extra=['fibular']",
  "images": [
   "exam/images/2023-training/p0012-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:15:53.648Z",
+   "chars": 446
+  }
  ]
 }

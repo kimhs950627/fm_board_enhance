@@ -5,8 +5,8 @@
  "options": [],
  "answer": "독시사이클린",
  "answer_source": "복기",
- "explanation": "임균성 요도염은 ceftriaxone과 azithromycin 병합으로 치료하고 파트너 치료가 필요하다. 치료 후에도 증상이 지속되면 클라미디아 등 비임균성 동시감염, 재감염, 약제 내성 등을 감별한다. 비임균성 요도염에는 azithromycin 또는 doxycycline을 사용할 수 있다. 증상 지속 시 재검과 파트너 평가를 함께 시행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "임균성 요도염은 ceftriaxone과 azithromycin 병합으로 치료하고 파트너 치료가 필요하다. 치료 후에도 증상이 지속되면 클라미디아 등 비임균성 동시감염, 재감염, 약제 내성 등을 감별한다. 비임균성 요도염에는 azithromycin 또는 doxycycline을 사용할 수 있다. 증상 지속 시 재검과 파트너 평가를 함께 시행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 가답안 doxycycline은 클라미디아 미배제 또는 남은 비임균성 요도염에 한해 맞음(100 mg 1일 2회 7일). 내성 임균의 단독 치료약은 아님.\n[보강] 해설의 ceftriaxone+azithromycin 병합은 구권고라 틀림. 2023 한국 지침과 CDC 2021은 합병증 없는 임질에 ceftriaxone 500 mg(또는 1 g) 단독을 권하고, 클라미디아 미배제 시에만 doxycycline을 추가함. 임산부는 azithromycin 1 g임. 증상 지속의 대부분은 재감염이라 성접촉이 있으면 ceftriaxone 재치료와 파트너 치료가 우선임. 성접촉 없이 3–5일 내 호전 없거나 배양·NAAT가 남으면 치료실패로 보고 감수성 검사를 함. 이미 doxycycline까지 했는데 남으면 M. genitalium(내성 시 moxifloxacin)과 트리코모나스를 감별함. 비뇨생식기 완치판정 NAAT는 3주 후, 재감염 선별은 3개월 내임.[8][9]\n[참고지침] 성매개감염 진료지침 2023(질병관리청·대한요로생식기감염학회), CDC STI Guidelines 2021.\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "임질 치료 후에도 증상이 지속되는 경우",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T16:20:44.447Z",
+   "chars": 563
+  }
+ ]
 }

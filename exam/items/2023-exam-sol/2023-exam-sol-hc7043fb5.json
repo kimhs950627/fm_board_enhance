@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "Croup은 파라인플루엔자 바이러스에 의한 급성 후두염으로 개 짖는 기침, 쉰 목소리, 흡기성 천명이 특징이다. 경증은 dexamethasone 경구나 budesonide 흡입 스테로이드로 치료한다. 중등도 이상은 흡입 에피네프린과 스테로이드를 사용하며 산소공급과 기도확보를 준비한다. 에피네프린은 흡입 경로가 원칙이고 근육주사로 투여하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "Croup은 파라인플루엔자 바이러스에 의한 급성 후두염으로 개 짖는 기침, 쉰 목소리, 흡기성 천명이 특징이다. 경증은 dexamethasone 경구나 budesonide 흡입 스테로이드로 치료한다. 중등도 이상은 흡입 에피네프린과 스테로이드를 사용하며 산소공급과 기도확보를 준비한다. 에피네프린은 흡입 경로가 원칙이고 근육주사로 투여하지 않는다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 복원된 보기 중 **경구 덱사메타손**이 있다면 그것이 경증 크룹의 정답이다. 따라서 5번이 경구 dexamethasone이라면 기존 해설의 방향은 맞다. 2번 에피네프린 근육주사는 틀리며, 중등도 이상 크룹에서는 **흡입 에피네프린**과 스테로이드가 적절하다.\n\n[보강] 크룹의 중증도에 따라 치료가 달라진다. 경증은 경구 덱사메타손 1회가 표준이며, 중등도 또는 중증의 안정 시 협착음과 흉벽 함몰에는 네뷸라이저 에피네프린을 추가한다. 에피네프린은 근육주사가 아니라 흡입 투여이며, 효과가 일시적이므로 투여 후 재평가와 관찰이 필요하다. 휴식 시 협착음의 지속, 청색증, 의식저하, 피로 또는 진행하는 호흡부전은 기도 확보가 가능한 환경에서의 긴급 처치가 필요하다. 항생제는 세균성 크룹이 아닌 한 필요하지 않다.\n\n[참고지침] Canadian Paediatric Society, Acute Management of Croup in the Emergency Department, 2017; American Academy of Family Physicians, Croup: Diagnosis and Management, 2018.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "파라인플루엔자 croup 치료는? 보기에 2번에피네프린 im, 5번 dexa 경구 있음",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "option_count"
+ "rewrite_reject": "option_count",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:13:43.912Z",
+   "chars": 584
+  }
+ ]
 }

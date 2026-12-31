@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "2023년2교시60번문제인데요\n\n4? 를 원하는가봄\n\n이거 답은 위장관운동촉진제인 domperidone으로 가나요?...\n\n설사를 하는데.. 4번을 줘야할듯\n\n저는 alosetron 했습니다\n\n2번,4번이 다 지사제라..\n\n2번으로 가야겠네요\n\ndomperidone은 오히려 주지 말라는 약이라....저기선 alosetron이 교과서적인 정답인데 해리슨 보면 남자한테는 쓰지 말라고 나와있더라구요 ㅋㅋㅋ 논란 피하려고 일부러 젊은 여성으로 준 것 같긴 합니다",
- "explanation_source": "복붙",
+ "explanation": "2023년2교시60번문제인데요\n\n4? 를 원하는가봄\n\n이거 답은 위장관운동촉진제인 domperidone으로 가나요?...\n\n설사를 하는데.. 4번을 줘야할듯\n\n저는 alosetron 했습니다\n\n2번,4번이 다 지사제라..\n\n2번으로 가야겠네요\n\ndomperidone은 오히려 주지 말라는 약이라....저기선 alosetron이 교과서적인 정답인데 해리슨 보면 남자한테는 쓰지 말라고 나와있더라구요 ㅋㅋㅋ 논란 피하려고 일부러 젊은 여성으로 준 것 같긴 합니다\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 2) alosetron은 부적절할 가능성이 큼. 새 정답은 4) loperamide임. 단 출제 논란 소지가 있음.\n[보강] 이 환자는 25세 여성으로, 배변 후 복통이 완화되는 IBS-D임. 소화불량과 가스 증상은 경증으로 보임. alosetron은 중증(만성 6개월 초과)이면서 통상 치료에 실패한 여성에게만 허용되고 REMS 제한이 있음. 허혈성 대장염과 심한 변비 위험 때문에 1차 선택이 될 수 없음. ACG 2021은 rifaximin을 먼저 권고하고, alosetron은 조건부·저근거 권고임. 3)과 5)의 prokinetic은 설사 환자에게 부적합함. 1) 차전자피는 변비형이나 전반적 증상에서 보조 역할임. 기존 해설의 \"해리슨에 나온 교과서적 정답\"은 중증·난치 조건 없이는 성립하지 않음. 한국 국내에서는 alosetron이 사실상 사용되지 않음.[6][7][8]\n[참고지침] ACG IBS 임상지침 2021, 대한소화기기능성질환·운동학회 IBS 진료지침 2017(개정판 확인 필요), Lotronex 급여 기준[6][7][8]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "복붙+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -30,5 +30,14 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['ibs'] extra=[]",
- "answer_raw": "2"
+ "answer_raw": "2",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:11:31.653Z",
+   "chars": 545
+  }
+ ]
 }

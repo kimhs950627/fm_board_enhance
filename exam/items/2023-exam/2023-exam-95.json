@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문(족보?)",
- "explanation": "좌측 하부 늑골 골절 후 좌측 상복부 통증, 좌측 어깨 방사통(Kehr 징후), 저혈압과 빈맥 같은 쇼크 증상이 나타나면 비장파열을 고려해야 한다. 비장파열은 좌측 하부 늑골 골절 시 흔한 합병증으로 복강 내 출혈에 의한 저혈량 쇼크가 핵심이다. 진단과 치료는 활력징후 안정화와 복부 평가를 병행하며 신속히 진행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "좌측 하부 늑골 골절 후 좌측 상복부 통증, 좌측 어깨 방사통(Kehr 징후), 저혈압과 빈맥 같은 쇼크 증상이 나타나면 비장파열을 고려해야 한다. 비장파열은 좌측 하부 늑골 골절 시 흔한 합병증으로 복강 내 출혈에 의한 저혈량 쇼크가 핵심이다. 진단과 치료는 활력징후 안정화와 복부 평가를 병행하며 신속히 진행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답은 2) 비장파열.\n[보강] 좌측 하부 늑골(11~12번) 골절 후 입원 2일차에 발생한 저혈압(90/60)·빈맥(130/분)과 좌측 어깨 방사통(Kehr 징후)은 지연성 비장파열에 의한 복강 내 출혈 및 저혈량 쇼크의 전형적 소견임. 기흉·심장눌림증은 호흡곤란·경정맥 확장 등 흉부 징후가 주되며, 식도천공·흉막하농양은 발열이나 염증 소견이 동반되어 감별됨. WSES 지침상 본 증례처럼 혈역학적 불안정이 있으면 비수술적 치료(NOM)는 금기이며 즉각적인 응급 수술(개복술)이 적응증임. 혈역학적으로 안정된 경우에만 조영증강 CT 후 NOM이나 조영제 누출(blush) 시 혈관조영 색전술(AG/AE)을 시행함.[1][2][3]\n[참고지침] WSES Splenic Trauma Classification and Guidelines (2017)[1][3]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "answer_uncertain"
@@ -33,5 +33,14 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['1112'] extra=['11', '12', 'mmhg']",
- "images": []
+ "images": [],
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:12:23.560Z",
+   "chars": 444
+  }
+ ]
 }

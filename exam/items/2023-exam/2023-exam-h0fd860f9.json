@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "테오필린은 치료역이 좁고 부작용으로 오심, 구토, 식욕감소, 두통, 불면, 중추신경계 흥분이 나타나며 심한 경우 부정맥과 발작이 생길 수 있어 혈중 농도 감시가 필요하다. 흡연, phenytoin, rifampin, carbamazepine, phenobarbital은 테오필린 농도를 낮출 수 있어 병용·습관 요인을 확인해야 한다. 부작용이나 농도 이상 시 용량조절 또는 중단을 고려하며 테오필린은 보조치료로만 사용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "테오필린은 치료역이 좁고 부작용으로 오심, 구토, 식욕감소, 두통, 불면, 중추신경계 흥분이 나타나며 심한 경우 부정맥과 발작이 생길 수 있어 혈중 농도 감시가 필요하다. 흡연, phenytoin, rifampin, carbamazepine, phenobarbital은 테오필린 농도를 낮출 수 있어 병용·습관 요인을 확인해야 한다. 부작용이나 농도 이상 시 용량조절 또는 중단을 고려하며 테오필린은 보조치료로만 사용한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 해설의 방향은 **맞다**. 보기 없는 개념 정답은 **테오필린은 치료역이 좁고 간 대사와 약물상호작용·동반질환에 따라 청소율이 크게 변하므로 혈중농도 감시가 필요하다**이다.  \n[보강] 고령, 심부전, 간질환, 발열, 저산소증에서는 제거가 감소해 독성이 증가할 수 있고, 흡연은 농도를 낮추는 반면 시메티딘·마크롤라이드·시프로플록사신 등은 농도를 높일 수 있다. 독성은 오심·구토·불면·떨림에서 빈맥·부정맥·경련으로 진행할 수 있다. 따라서 새 약제나 급성 질환이 생기거나 독성 증상이 나타날 때 농도를 재확인하며, 현재 천식 치료에서는 흡입제가 우선이고 테오필린은 제한적으로 사용한다.[69]  \n[참고지침] Global Initiative for Asthma(GINA) 전략보고서(2025); 테오필린 약물정보 및 치료약물농도감시 원칙.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "지병이 많은 사람에서 천식 치료제인 테오필린의 혈중 농도 감시가 필요한 이유는 무엇인가?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:12:09.927Z",
+   "chars": 426
+  }
+ ]
 }

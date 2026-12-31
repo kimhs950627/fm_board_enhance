@@ -5,8 +5,8 @@
  "options": [],
  "answer": "흡인치료",
  "answer_source": "전공의 카페",
- "explanation": "기흉 치료는 크기, 증상, 원발성·이차성 여부, 재발성에 따라 결정한다. 작고 무증상인 경우 관찰 또는 흡인을 고려할 수 있고, 호흡곤란이나 큰 기흉에서는 흉관삽입을 고려한다. 재발성 기흉은 VATS 등 수술적 치료를 고려한다. 최대 호기 chest PA가 기흉 확인에 도움이 된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "기흉 치료는 크기, 증상, 원발성·이차성 여부, 재발성에 따라 결정한다. 작고 무증상인 경우 관찰 또는 흡인을 고려할 수 있고, 호흡곤란이나 큰 기흉에서는 흉관삽입을 고려한다. 재발성 기흉은 VATS 등 수술적 치료를 고려한다. 최대 호기 chest PA가 기흉 확인에 도움이 된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n### [ITEM: 2023-exam-sol-hf8459284]\n[정답확인] 기존 답안 ‘흡인치료’는 일반적으로 정답으로 보기 어렵습니다. 작은 크기이고 무증상인 기흉은 임상적으로\n[ITEM: ]\n[정답확인] 기존 가답안 ‘흡인치료’는 부적절하다. 새 정답은 **관찰 및 추적 흉부영상**이다. 크기가 작고 무증상인 원발성 자연기흉은 즉시 흡인하지 않고 경과관찰할 수 있다.  \n[보강] 2023년 영국흉부학회(BTS) 지침은 증상이나 생리적 이상이 없는 원발성 자연기흉에서 기흉 크기와 관계없이 보존적 치료를 고려하도록 한다[4][5][4][5]. 2024년 유럽호흡기학회(ERS)·유럽흉부외과학회(EACTS)·유럽흉부외과의사협회(ESTS) 지침도 임상적으로 안정되고 증상이 경미한 경우 보존적 치료를 조건부 권고한다[3][3]. 흡인은 증상이 있거나 보존적 치료 대상이 아닌 원발성 자연기흉에서 고려하며, 이차성 자연기흉은 기저 폐질환과 호흡상태에 따라 더 적극적인 처치가 필요하다.  \n[참고지침] BTS Pleural Disease Guideline, 2023; ERS/EACTS/ESTS Clinical Practice Guideline on Spontaneous Pneumothorax, 2024.\n\n[ITEM: ]\n[정답확인] 기존 가답안은 기록이 없으며, 정답은 **양성예측도(positive predictive value, PPV)**이다. 즉, 검사 결과가 양성인 사람 중 실제로 질병이 있는 사람의 확률이다.  \n[보강] 양성예측도는 민감도와 특이도뿐 아니라 검사 대상 집단의 유병률 또는 개인의 사전확률에 의해 결정된다[38][52][38][52]. 계산식은 \\(PPV=\\frac{민감도\\times 유병률}{(민감도\\times 유병률)+(1-특이도)\\times(1-유병률)}\\)이다. 따라서 같은 검사라도 질병 유병률이 낮은 선별검사 환경에서는 위양성이 늘어 양성예측도가 낮아질 수 있다. 민감도는 ‘질병이 있을 때 양성일 확률’, 특이도는 ‘질병이 없을 때 음성일 확률’로, 양성 후 질병 확률을 직접 의미하지 않는다.  \n[참고지침] EASL Clinical Practice Guidelines on Non-invasive Tests, 2021; Alzheimer’s Association Clinical Practice Guideline on Blood-based Biomarkers, 2025.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "기흉 치료문제 (기흉 크기가 작고 무증상)",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:14:02.870Z",
+   "chars": 1188
+  }
+ ]
 }

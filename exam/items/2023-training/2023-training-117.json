@@ -11,8 +11,8 @@
  ],
  "answer": "마) DC 카디오",
  "answer_source": "가답안",
- "explanation": "EKG는 QRS Complex가 계속됩니다 VT네요 BP 80/50 + 흉통, 어지럼증 등등 : 혈역학적불안정 상태 네요 Tx는 즉각적인 DC CardioVersion 입니다. [오답선지 해설] ㉮ adenosine: 상심실성 빈맥(SVT)의 치료에 사용됩니다 ㉯ lidocaine: Stable 한 VT에 써볼수 있습니다. 현재는 혈역학적 unstabale 이라 DC Cardio 부터합니다. ㉰ dopamine: 혈압낮아서 써볼수는 있겠는데 1차치료는 아니죠 ㉱ amiodarone: 현재는 혈역학적 unstabale 이라 DC Cardio 부터합니다.",
- "explanation_source": "KMC",
+ "explanation": "EKG는 QRS Complex가 계속됩니다 VT네요 BP 80/50 + 흉통, 어지럼증 등등 : 혈역학적불안정 상태 네요 Tx는 즉각적인 DC CardioVersion 입니다. [오답선지 해설] ㉮ adenosine: 상심실성 빈맥(SVT)의 치료에 사용됩니다 ㉯ lidocaine: Stable 한 VT에 써볼수 있습니다. 현재는 혈역학적 unstabale 이라 DC Cardio 부터합니다. ㉰ dopamine: 혈압낮아서 써볼수는 있겠는데 1차치료는 아니죠 ㉱ amiodarone: 현재는 혈역학적 unstabale 이라 DC Cardio 부터합니다.\n\n【Vera Health 재추론 보강】\n[정답확인] **기존 가답안은 맞다. 5) cardioversion(전기적 심율동전환)**이다.\n\n[보강] 사진은 규칙적이고 빠른 넓은 QRS 복합파 빈맥으로, 단형성 심실빈맥이 의심된다. 혈압 80/50 mmHg와 흉통·어지럼증은 혈역학적 불안정을 시사하므로, 맥박이 있는 것으로 판단되면 즉시 **동기화 전기적 심율동전환**이 권고된다.[3] 아데노신이나 항부정맥제 투여로 전기 치료를 지연하지 않는다. 의식이 있으면 가능할 때 진정을 고려하되 충격을 지연하지 않으며, 무맥성 심실빈맥이면 심폐소생술과 비동기화 제세동이 필요하다.[4][8]\n\n[참고지침] 미국심장협회 성인 전문소생술 지침, 2025; 유럽소생협의회 성인 전문소생술 지침, 2025.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "심전도 <사진>"
  ],
@@ -44,5 +44,14 @@
   "amiodarone",
   "cardioversion"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:15:09.649Z",
+   "chars": 365
+  }
+ ]
 }

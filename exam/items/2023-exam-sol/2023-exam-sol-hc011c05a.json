@@ -9,8 +9,8 @@
  ],
  "answer": "제왕절개",
  "answer_source": "원문",
- "explanation": "자궁경부에 '통증이 있는' 다수의 작은 수포들이 있다고 했고 HSV 문제였고 보기에는 응급 재왕절개술, 유도 분만, acyclovir 투약, .. 있습니다. 자궁경부 아니고 질? 외음부? 였던 거 같아요",
- "explanation_source": "원문",
+ "explanation": "자궁경부에 '통증이 있는' 다수의 작은 수포들이 있다고 했고 HSV 문제였고 보기에는 응급 재왕절개술, 유도 분만, acyclovir 투약, .. 있습니다. 자궁경부 아니고 질? 외음부? 였던 거 같아요\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **1번 응급 제왕절개술**이 맞다. 39주에 자궁경부 또는 하부 생식기에 활동성 HSV 수포가 있고 양막이 파수된 상황이라면, 정답은 **활동성 생식기 헤르페스 병변이 있는 분만 시 제왕절개술**이다. 아시클로버 투여만으로 분만 방식의 선택을 대신할 수 없다.[3]\n\n[보강] 분만 시작 시 병변 또는 전구증상이 없으면 질식분만이 가능하지만, 활동성 병변이 있으면 신생아 HSV 감염 위험을 낮추기 위해 제왕절개가 권고된다. 특히 임신 3기 초발 감염은 바이러스 배출이 길고 신생아 전파 위험이 높아 제왕절개를 적극 고려한다.[36] 이미 양막이 파수되었더라도 활동성 병변이 있으면 제왕절개를 우선 고려하며, 파수 후 경과시간에 따라 예방효과가 달라질 수 있다. 아시클로버는 모체 감염 치료 또는 억제요법으로 보조적으로 사용한다.[30]\n\n[참고지침] ACOG Practice Bulletin 220, Management of Genital Herpes in Pregnancy, 2020; CDC Sexually Transmitted Infections Treatment Guidelines, 2021; European Guidelines for Genital Herpes, 2024.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -31,5 +31,14 @@
   "유도 분만",
   "acyclovir 투약"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:13:43.904Z",
+   "chars": 624
+  }
+ ]
 }

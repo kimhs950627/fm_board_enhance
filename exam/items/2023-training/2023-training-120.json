@@ -11,8 +11,8 @@
  ],
  "answer": "라) TTP",
  "answer_source": "가답안",
- "explanation": "LDH 1000이상, Reticulocyte 5% 이상이므로 용혈성 빈혈입니다.\n혈소판감소가 있네요\n신기능장에, BUN/Cr 48/2.8\n신경학적증상 (어지러움)\n발열\nTTP의 전형적인 증상 5가지를 다보여주네요 (의식변화, 혈소판감소증, 신기능저하, 용혈성빈혈, 발열)\n[오답선지 해설] ㉮ Sideroblastic anemia: 철 대사 이상으로 인해 골수에서 정상적인 적혈구를 생성하지못해 생기는 빈혈입니다.\n㉯ Iron deficiency anemia: 철 결핍성 빈혈은 페리틴이나 TIBC랩을 주겠죠?\n㉰ Idiopathic thrombocytopenic purpura (ITP): ITP는 자가면역성으로 보통 혈소판 감소증을 동반하지만, 발열, 신경학적 증상, LDH상승, 용혈성 빈혈 등은 나타나지 않습니다.\n㉲ Disseminated intravascular coagulation (DIC): DIC에서는 혈소판 감소와 용혈성 빈혈이 나타날 수 있으나, 보통 DIC는 PT와 aPTT가 연장됩니다. 아직 PT/aPTT는 정상범위입니다.\n[참고할만한 카페 / 채팅방 논의 내용] 임산부, 몇주인지는 안알려줌.(아마의식이 없는듯?)\nTTP 증상 (자반, 혈소판감소, 혈전) + MAHA로 인한 빈혈, indirect bil상승, 황달 LDH상승, 발열, renal failure\n안타까운상황입니다 답>라\n아직 DIC까진 안간거 같습니다 PT, aPPT 정상범위",
- "explanation_source": "KMC",
+ "explanation": "LDH 1000이상, Reticulocyte 5% 이상이므로 용혈성 빈혈입니다.\n혈소판감소가 있네요\n신기능장에, BUN/Cr 48/2.8\n신경학적증상 (어지러움)\n발열\nTTP의 전형적인 증상 5가지를 다보여주네요 (의식변화, 혈소판감소증, 신기능저하, 용혈성빈혈, 발열)\n[오답선지 해설] ㉮ Sideroblastic anemia: 철 대사 이상으로 인해 골수에서 정상적인 적혈구를 생성하지못해 생기는 빈혈입니다.\n㉯ Iron deficiency anemia: 철 결핍성 빈혈은 페리틴이나 TIBC랩을 주겠죠?\n㉰ Idiopathic thrombocytopenic purpura (ITP): ITP는 자가면역성으로 보통 혈소판 감소증을 동반하지만, 발열, 신경학적 증상, LDH상승, 용혈성 빈혈 등은 나타나지 않습니다.\n㉲ Disseminated intravascular coagulation (DIC): DIC에서는 혈소판 감소와 용혈성 빈혈이 나타날 수 있으나, 보통 DIC는 PT와 aPTT가 연장됩니다. 아직 PT/aPTT는 정상범위입니다.\n[참고할만한 카페 / 채팅방 논의 내용] 임산부, 몇주인지는 안알려줌.(아마의식이 없는듯?)\nTTP 증상 (자반, 혈소판감소, 혈전) + MAHA로 인한 빈혈, indirect bil상승, 황달 LDH상승, 발열, renal failure\n안타까운상황입니다 답>라\n아직 DIC까진 안간거 같습니다 PT, aPPT 정상범위\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 라)는 맞음. 보기 중 정답은 4) thrombotic thrombocytopenic purpura(혈전성 혈소판감소성 자반증, TTP)임.[1][2]\n\n[보강] 중증 혈소판감소(23,000/mm³), 간접 빌리루빈·LDH 상승, 망상적혈구 증가, 신기능 저하는 미세혈관병성 용혈빈혈을 동반한 혈전성 미세혈관병증을 시사함. 어지럼만으로 의식변화를 인정할 수 없으며, 고전적 5징후가 모두 있어야 진단하는 것도 아님. 정상 PT/aPTT는 DIC보다 TTP를 지지하나 DIC를 배제하지는 못함. 말초도말에서 분열적혈구를 확인하고, 혈장교환 전 채혈한 ADAMTS13 활성도 <10%로 TTP를 확진함. 실제 임신 환자에서는 Cr 2.8 mg/dL인 만큼 보체매개 비정형 용혈성요독증후군도 감별하고, 혈압·간효소로 전자간증/HELLP 가능성을 평가함.[1][2][3][4]\n\n[참고지침] 대한혈액학회 TTP 관리 전문가 합의(2026), ISTH TTP 진단 지침(2020), 국제 실무그룹 임신·산후 혈전성 미세혈관병증 권고(2020).[2][3][5]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -30,5 +30,14 @@
   "disseminated intravascular coagulation"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.7', '1000', '12.7', '12.8', '15.4'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.7', '1000', '12.7', '12.8', '15.4'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:14:46.114Z",
+   "chars": 546
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "나",
  "answer_source": "가답안",
- "explanation": "이런게 왜 FM문제인가 싶지만.... 맥쿨이벤트가 있어서 나온문제같긴합니다. 현재 환자는 고열(40.5℃), 저혈압(72/40 mmHg), 빈맥(맥박 130회/분), 양측 상하지 경직, 그리고 의식 변화를 보이고 있습니다. 최근에 메토클로프라미드(metoclopramide, 맥페란,맥쿨)를 정맥 주사로 투여받았는데 메토클로프라미드는 도파민수용체 길항제로 작용하는데 중추신경계에도 작용하여 도파민 D2수용체를 차단할수 있고 이때문에 도파민 억제와 관련된 부작용인 악성신경이완증후군(Neuroleptic Malignant Syndrome, NMS)을 발생시킬수 있습니다.... 악성신경이완증후군(Neuroleptic Malignant Syndrome, NMS)의 전형적인 증상은 다음과 같습니다: 1. 고열: 매우 높은 체온 2. 근육 강직: 양측 상하지 경직이 나타남 3. 자율신경계 불안정: 저혈압과 빈맥이 동반됨 4. 의식 변화: 혼란이나 의식 저하가 나타날 수 있음 5. 혈액검사 소견: 근육 손상으로 인해 CK가 상승하는 것이 흔합니다 NMS의 치료는 도파민 작용제인 브로모크립틴입니다. 브로모크립틴은 도파민 수용체를 자극하여 NMS의 증상을 완화할 수 있습니다.",
- "explanation_source": "KMC",
+ "explanation": "이런게 왜 FM문제인가 싶지만.... 맥쿨이벤트가 있어서 나온문제같긴합니다. 현재 환자는 고열(40.5℃), 저혈압(72/40 mmHg), 빈맥(맥박 130회/분), 양측 상하지 경직, 그리고 의식 변화를 보이고 있습니다. 최근에 메토클로프라미드(metoclopramide, 맥페란,맥쿨)를 정맥 주사로 투여받았는데 메토클로프라미드는 도파민수용체 길항제로 작용하는데 중추신경계에도 작용하여 도파민 D2수용체를 차단할수 있고 이때문에 도파민 억제와 관련된 부작용인 악성신경이완증후군(Neuroleptic Malignant Syndrome, NMS)을 발생시킬수 있습니다.... 악성신경이완증후군(Neuroleptic Malignant Syndrome, NMS)의 전형적인 증상은 다음과 같습니다: 1. 고열: 매우 높은 체온 2. 근육 강직: 양측 상하지 경직이 나타남 3. 자율신경계 불안정: 저혈압과 빈맥이 동반됨 4. 의식 변화: 혼란이나 의식 저하가 나타날 수 있음 5. 혈액검사 소견: 근육 손상으로 인해 CK가 상승하는 것이 흔합니다 NMS의 치료는 도파민 작용제인 브로모크립틴입니다. 브로모크립틴은 도파민 수용체를 자극하여 NMS의 증상을 완화할 수 있습니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안(나) 맞음. 정답: 2) bromocriptine.\n[보강] 도파민 D2 수용체 길항제인 metoclopramide 정주 후 고열(40.5℃), 양측 강직, 자율신경 불안정(저혈압·빈맥), 의식저하, CK 상승(895 IU/L), 백혈구증가증 및 급성신손상(Cr 3.43)이 동반된 전형적 악성신경이완증후군(NMS)임. 기존 해설의 병태생리 설명은 타당하나, 실제 치료는 원인 약물 즉각 중단과 중환자실 지지치료(수액·냉각·신손상 교정)가 최우선이며, 중등도~중증에서 도파민 작용제인 bromocriptine(경구·비위관 2.5~5 mg, 8시간마다, 증상 호전 후 10일 유지 후 감량)이나 dantrolene을 병용함. 세로토닌증후군·패혈증과 감별 필요하며, 급성 뇌출혈이 없으므로 mannitol·hypertonic saline은 부적절함.[1][2][3][4]\n[참고지침] Royal College of Psychiatrists & Royal College of Physicians NMS Joint Statement, StatPearls NMS Management (2023), Journal of Neurocritical Care NMS Protocol.[1][3][4]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -30,5 +30,14 @@
   "dexamethasone"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['13000', '14.5', '171', '3.43', '35'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['13000', '14.5', '171', '3.43', '35'] extra=[]",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:15:42.768Z",
+   "chars": 621
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "수술",
  "answer_source": "원문",
- "explanation": "노인이 넘어져 손목 통증과 변형이 있으면 Colles 골절 등 원위 요골 골절을 의심한다. 치료는 전위·불안정성·관절면 침범에 따라 폐쇄 정복 후 석고 고정 또는 수술적 정복을 선택한다. BMD가 낮으면 골다공증 평가와 낙상 예방이 필요하다. 신경혈관 상태와 동반 손목 손상을 확인하고 추적 영상으로 정렬을 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "노인이 넘어져 손목 통증과 변형이 있으면 Colles 골절 등 원위 요골 골절을 의심한다. 치료는 전위·불안정성·관절면 침범에 따라 폐쇄 정복 후 석고 고정 또는 수술적 정복을 선택한다. BMD가 낮으면 골다공증 평가와 낙상 예방이 필요하다. 신경혈관 상태와 동반 손목 손상을 확인하고 추적 영상으로 정렬을 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안('수술')은 조건부 타당함. 배측 전위된 원위 요골 골절(Colles 골절)로 추정되며, 65세 미만 불안정 골절이면 5) 관혈적 정복 및 플레이트, 65세 이상 또는 안정 골절이면 2) 도수정복 후 캐스트가 정답임.[6][7]\n[보강] AAOS/ASSH 지침상 비노인(<65세)에서 정복 후 요골 단축 >3 mm, 배측 경사 >10°, 관절내 전위 >2 mm 중 하나에 해당하면 수술적 고정(수장측 잠김 금속판 등)이 영상·기능적 결과를 개선함. 반면 65세 이상 고령자에서는 수술이 비수술(도수정복 후 석고고정) 대비 장기 기능 이득이 없다는 강한 근거가 있음. BMD T-score -1.7은 골다공증이 아닌 골감소증이나, 취약골절 동반 시 이차성 원인 평가와 골절위험도 산정·낙상 예방이 필요함.[6][7][8]\n[참고지침] AAOS/ASSH 원위 요골 골절 임상진료지침(2020)[6][7]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "ocr"
@@ -33,5 +33,14 @@
   "관혈적 정복 및 플레이트"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['colles']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['colles']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:14:49.569Z",
+   "chars": 463
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "검사 양성일 때 실제 질병이 있을 확률은 양성예측도(PPV)이며, 민감도·특이성뿐 아니라 유병률에 크게 좌우된다. 같은 검사라도 고위험군에서는 PPV가 높고 저유병률 집단에서는 낮아진다. 따라서 검사 전 확률과 임상 맥락을 함께 해석해야 한다. 필요하면 베이즈 정리나 2x2 표로 PPV를 계산한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "검사 양성일 때 실제 질병이 있을 확률은 양성예측도(PPV)이며, 민감도·특이성뿐 아니라 유병률에 크게 좌우된다. 같은 검사라도 고위험군에서는 PPV가 높고 저유병률 집단에서는 낮아진다. 따라서 검사 전 확률과 임상 맥락을 함께 해석해야 한다. 필요하면 베이즈 정리나 2x2 표로 PPV를 계산한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 없음. 정답 개념은 양성예측도(Positive Predictive Value, PPV)임.[8][9]\n[보강] PPV는 전체 검사 양성자 중 실제 질병 보유자의 비율($$TP/(TP+FP)$$)을 뜻하며, 기존 해설의 핵심 개념은 정확함. 감별 개념으로 민감도는 실제 환자 중 검사 양성 비율, 특이도는 비환자 중 검사 음성 비율, 음성예측도(NPV)는 검사 음성자 중 실제 비환자 비율임. 민감도·특이도는 검사 고유 특성이지만, PPV·NPV는 대상 집단의 유병률(검사 전 확률)에 크게 의존하므로 유병률이 낮을수록 위양성이 늘어 PPV가 급감함. 따라서 일차의료 선별검사 양성 시 검사 전 확률과 임상 맥락을 함께 평가해 확진검사를 연계해야 함.[8][9][10]\n[참고지침] StatPearls Diagnostic Testing Accuracy (2023), StatPearls Prevalence (2026).[8][9]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "no_options",
@@ -21,5 +21,14 @@
  "stem_clean": "어떤 검사를 받았는데 검사상 양성으로 나왔을 때 실제로 질병이 있을 확률은?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:13:34.720Z",
+   "chars": 479
+  }
+ ]
 }

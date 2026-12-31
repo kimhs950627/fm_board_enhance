@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문 답",
- "explanation": "absence seizure; ethosuximide(or valproate)\n만약 10초가 아니라 10분이라면? 그렇더라도 현재 absence status epilepticus (ASE)로 보기에는 무리가 있고 증상 없는 의식 회복 상태이므로 그대로 ethosuximide(or valproate) 고르면 될 것 같다. 만약 증상 지속 시간이 30분 이상(논란 있음) or 의식회복이 완전하지 않는 등 명확하게 ASE에 해당한다면 급성기 1차 치료로 lorazepam IV.",
- "explanation_source": "원문",
+ "explanation": "absence seizure; ethosuximide(or valproate)\n만약 10초가 아니라 10분이라면? 그렇더라도 현재 absence status epilepticus (ASE)로 보기에는 무리가 있고 증상 없는 의식 회복 상태이므로 그대로 ethosuximide(or valproate) 고르면 될 것 같다. 만약 증상 지속 시간이 30분 이상(논란 있음) or 의식회복이 완전하지 않는 등 명확하게 ASE에 해당한다면 급성기 1차 치료로 lorazepam IV.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답은 4) Ethosuximide임.[9]\n[보강] 8세 소아의 10초간 응시·눈깜박임 후 즉각 의식 회복은 전형적 소아 결신발작임. 단독 결신발작의 1차 선택약은 ethosuximide이며, 불응 시 valproate, lamotrigine, levetiracetam을 고려함. 보기 2) phenytoin, 5) carbamazepine과 primidone(phenobarbital 대사체)은 결신발작을 악화시킬 수 있어 회피해야 함. 기존 해설의 '10분은 ASE로 보기 어렵고 30분 이상' 서술은 오류임. 2015 ILAE 기준상 결신발작 뇌전증지속상태(ASE)의 응급치료 개시 시점(t1)은 10~15분이므로 10분 이상 지속 시 ASE에 준해 정주 벤조디아제핀 투여를 고려함.[9][10][11][12][13]\n[참고지침] NICE 뇌전증 진료지침 NG217(2022/2026), ILAE 뇌전증지속상태 분류·정의(2015)[9][12][13][14]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [
   "split"
@@ -39,5 +39,14 @@
   "Ethosuximide",
   "Carbamazepine"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:14:49.580Z",
+   "chars": 504
+  }
+ ]
 }

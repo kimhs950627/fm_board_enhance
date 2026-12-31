@@ -11,8 +11,8 @@
  ],
  "answer": "1)",
  "answer_source": "원문",
- "explanation": "reference: 가정의학 개정5판 교과서 2082쪽\n예방: 재발성 요로감염의 위험에 있는 임산부는 임신 말기의 4개월 동안을 제외하고, nitrofurantoin이나 cephalexin으로 지속적 또는 성교 후 예방요법이 추천된다.",
- "explanation_source": "원문",
+ "explanation": "reference: 가정의학 개정5판 교과서 2082쪽\n예방: 재발성 요로감염의 위험에 있는 임산부는 임신 말기의 4개월 동안을 제외하고, nitrofurantoin이나 cephalexin으로 지속적 또는 성교 후 예방요법이 추천된다.\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 1) cephalexin은 맞음.\n[보강] 임신 중 재발성 요로감염(임신 중 2회 이상)이나 신우신염 뒤에는 억제요법을 고려함. 감수성 있는 약제를 하루 1회 저용량으로 쓰며, 대표 처방은 nitrofurantoin 100 mg 또는 cephalexin 250–500 mg임. ACOG 2023은 임신 나머지 기간과 산후 4–6주까지 지속하라고 함. 기존 해설의 \"임신 말기 4개월 제외\"는 교과서 문구임. 이 문구는 nitrofurantoin·sulfonamide의 말기 사용 우려에서 나온 것으로 보임. ACOG는 2·3삼분기에 nitrofurantoin과 sulfonamide를 계속 1차 약제로 쓸 수 있다고 봄. fluoroquinolone, clindamycin, metronidazole은 요로감염 예방에 부적합함. 보기 중 가장 안전한 선택은 cephalexin임.[6][7]\n[참고지침] ACOG Clinical Consensus No.4 요로감염(2023, 2026 reaffirmed).\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -37,5 +37,14 @@
   "metronidazole"
  ],
  "rewrite": "raw",
- "answer_restored": "1)"
+ "answer_restored": "1)",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:13:10.118Z",
+   "chars": 523
+  }
+ ]
 }

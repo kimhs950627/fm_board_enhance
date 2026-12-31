@@ -5,8 +5,8 @@
  "options": [],
  "answer": "복부대동막 박리",
  "answer_source": "원문",
- "explanation": "복부 박동성 종괴와 CT상 대동맥박리가 확인되면 혈압과 심박수를 조절해 혈관 벽의 전단응력을 줄이는 것이 우선이다. 대동맥박리 치료는 베타차단제를 중심으로 하며 필요 시 nitroprusside나 labetalol을 고려한다. Hydralazine과 DHP계 칼슘차단제는 직접 혈관확장으로 박리를 악화시킬 수 있어 피한다. 상행대동맥을 침범한 경우에는 수술적 치료를 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "복부 박동성 종괴와 CT상 대동맥박리가 확인되면 혈압과 심박수를 조절해 혈관 벽의 전단응력을 줄이는 것이 우선이다. 대동맥박리 치료는 베타차단제를 중심으로 하며 필요 시 nitroprusside나 labetalol을 고려한다. Hydralazine과 DHP계 칼슘차단제는 직접 혈관확장으로 박리를 악화시킬 수 있어 피한다. 상행대동맥을 침범한 경우에는 수술적 치료를 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 가답 ‘복부대동막 박리’는 진단의 오기재이지 처치가 아니므로 틀림. 즉시 처치는 금기가 없는 한 정맥 베타차단제로 심박수·혈압을 낮추는 anti-impulse 치료와 통증 조절임. 복부 단독의 합병증 없는 박리는 내과치료가 초기 전략이고, 파열·장기허혈·조절 안 되는 통증·고혈압이면 혈관내치료 또는 수술을 긴급 평가함.\n[보강] 박동성 종괴만으로는 복부대동맥류를 떠올리지만, CT로 박리가 확인됐으므로 크기 추적만으로 끝내지 않음. 2022 ACC/AHA는 급성대동맥증후군에서 정맥 베타차단제를 먼저 쓰고, 혈압이 남으면 혈관확장제를 추가함.  베타차단 전 nitroprusside·hydralazine·DHP 칼슘차단제 단독은 반사성 빈맥으로 전단응력을 키울 수 있음. 베타차단제 금기이면 비DHP 칼슘차단제를 고려함. 기존 해설의 약제 방향은 대체로 맞으나 가답 문구는 처치가 아님.[6][7]\n[참고지침] 2022 ACC/AHA 대동맥질환 진료지침; 2022 STS/AATS B형 대동맥박리 지침; 서울대학교병원 대동맥박리 의학정보.\n\n\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "복부에서 박동성 종괴가 촉지되고, CT상 복부대동맥 박리가 확인된 환자에서 가장 적절한 처치는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T16:13:59.457Z",
+   "chars": 538
+  }
+ ]
 }

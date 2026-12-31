@@ -5,8 +5,8 @@
  "options": [],
  "answer": "1",
  "answer_source": "회상",
- "explanation": "ASC-US는 HPV 검사 결과에 따라 관리가 달라진다. HPV 양성이면 질확대경검사를 시행하고, HPV 음성인 ASC-US는 즉시 질확대경 대상이 아니므로 세포검사와 HPV 검사를 이용한 추적 관찰로 관리한다. ASC-H나 HSIL은 즉시 질확대경검사를 시행하는 점과 구별한다. 추적 간격은 국가·지침에 따라 정하되 검사 결과와 연령, 과거 이상 병력을 함께 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "ASC-US는 HPV 검사 결과에 따라 관리가 달라진다. HPV 양성이면 질확대경검사를 시행하고, HPV 음성인 ASC-US는 즉시 질확대경 대상이 아니므로 세포검사와 HPV 검사를 이용한 추적 관찰로 관리한다. ASC-H나 HSIL은 즉시 질확대경검사를 시행하는 점과 구별한다. 추적 간격은 국가·지침에 따라 정하되 검사 결과와 연령, 과거 이상 병력을 함께 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 틀림. 정답: 3년 후 HPV 기반 검사(HPV 단독 또는 HPV+세포 병합검사) 또는 일상 선별검사 복귀.[10][11][12]\n[보강] 기존 문제의 '1년 후 병합검사'와 가답안 '1'은 오답임. ASCCP 2019 위험도 기반 지침에서 HPV 음성 ASC-US(과거력 불명/정상)의 5년 CIN3+ 위험도는 0.40%로 낮아 1년이 아닌 3년 후 HPV 기반 재검을 권고함. 대한부인종양학회(KSGO) 권고안에서도 ASC-US에서 HPV 음성이면 일반 선별검사(3~5년 주기)로 복귀함. 기존 해설은 추적 간격을 모호하게 서술해 오류를 짚지 못함. 1년 후 병합검사는 '세포 정상(NILM)+고위험 HPV 양성', 'HPV 음성 LSIL', 또는 최근 5년 내 HPV 음성이었던 'HPV 양성 ASC-US'에 적용되므로 감별해야 함. HPV 양성 ASC-US는 원칙적으로 질확대경검사 대상임.[10][11][12][13][14][15][16]\n[참고지침] 대한부인종양학회(KSGO) 자궁경부암 조기검진 권고안(2021~2026), ASCCP 위험도 기반 관리 합의 지침(2019, 2023 업데이트).[10][13][15]\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "ASCUS 나오고 , HPV 음성이다, 다음 팔로업은? 1년후 hpv + 자궁경부세포 검사",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "option_count"
+ "rewrite_reject": "option_count",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:11:37.069Z",
+   "chars": 589
+  }
+ ]
 }

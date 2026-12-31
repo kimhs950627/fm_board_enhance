@@ -5,8 +5,8 @@
  "options": [],
  "answer": "BB",
  "answer_source": "회상",
- "explanation": "편두통 치료는 급성기 치료와 예방치료를 구분한다. 예방치료는 두통 빈도와 장애 정도가 큰 경우 고려하며, propranolol 같은 베타차단제, topiramate·valproate 같은 항경련제, CCB, amitriptyline 등이 사용된다. 최근에는 anti-CGRP 항체도 예방 옵션으로 언급된다. 급성기에는 triptan·NSAIDs 등을 쓰지만 관상동맥질환 등 금기와 약물과용두통을 함께 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "편두통 치료는 급성기 치료와 예방치료를 구분한다. 예방치료는 두통 빈도와 장애 정도가 큰 경우 고려하며, propranolol 같은 베타차단제, topiramate·valproate 같은 항경련제, CCB, amitriptyline 등이 사용된다. 최근에는 anti-CGRP 항체도 예방 옵션으로 언급된다. 급성기에는 triptan·NSAIDs 등을 쓰지만 관상동맥질환 등 금기와 약물과용두통을 함께 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답: 베타차단제(BB; propranolol, metoprolol 등).[6][7]\n[보강] 대한두통학회 지침(2021)은 삽화편두통 경구 1차 예방약물로 베타차단제(propranolol, metoprolol), 항경련제(topiramate, valproate/divalproex), 항우울제(amitriptyline)를 권고함. 최신 지침 보강점으로, 2021 대한두통학회 지침과 2024 미국두통학회(AHS) 합의 성명은 항CGRP 단클론항체(galcanezumab, fremanezumab, erenumab, eptinezumab) 및 경구 CGRP 길항제를 기존 경구약 실패 여부와 무관하게 1차 예방 옵션으로 권고함. 베타차단제는 천식·서맥 시 금기이며, 경구 예방약은 적정 용량으로 최소 2개월 이상 투여 후 효과를 판정하고 효과 시 3개월 이상 유지 후 감량을 고려함.[6][7][8][9]\n[참고지침] 대한두통학회 편두통 예방치료 약제 진료지침(2021), 미국두통학회(AHS) CGRP 예방치료 합의 성명(2024).[6][8]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "편두통 예방약물은?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:11:37.060Z",
+   "chars": 549
+  }
+ ]
 }

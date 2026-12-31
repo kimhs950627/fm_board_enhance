@@ -5,8 +5,8 @@
  "options": [],
  "answer": "MTX",
  "answer_source": "원문",
- "explanation": "류마티스 관절염 치료의 중심은 DMARDs이며 MTX와 LEF가 기본 약제로 사용된다. NSAIDs와 스테로이드는 통증 조절을 위한 단기 치료로 제한한다. MTX가 불충분하면 하이드록시클로로퀸, 설파살라진, 생물학적 제제 병합을 고려하며 하이드록시클로로퀸의 시력저하 부작용을 확인한다. MTX 치료 중 빈혈이 나타나면 엽산 결핍을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "류마티스 관절염 치료의 중심은 DMARDs이며 MTX와 LEF가 기본 약제로 사용된다. NSAIDs와 스테로이드는 통증 조절을 위한 단기 치료로 제한한다. MTX가 불충분하면 하이드록시클로로퀸, 설파살라진, 생물학적 제제 병합을 고려하며 하이드록시클로로퀸의 시력저하 부작용을 확인한다. MTX 치료 중 빈혈이 나타나면 엽산 결핍을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 MTX는 **맞음**. 보기가 없어 개념상 정답은 \"MTX 기반 csDMARD 조기 시작\"임. \n[보강] 해설에 틀린 부분이 있음. LEF를 MTX와 같은 기본 약제로 둔 것은 부정확함. 금기가 없으면 MTX 단독이 HCQ, SSZ, LEF, 병합요법보다 선호되고, 경구로 시작해 4~6주에 걸쳐 15 mg/주까지 증량함. 질병활성도가 낮은 DMARD-naïve 환자는 HCQ를 우선 고려할 수 있음. MTX가 불충분하면 생물학적 제제나 tsDMARD를 추가함. 그래서 \"MTX 불충분 시 HCQ·SSZ 병합\"이라는 서술은 순서가 모호함. MTX 투여 중 빈혈은 엽산 결핍 외에 골수억제도 감별해야 하고, 엽산 보충이 필요함. NSAIDs와 스테로이드는 가교 치료로 최소 기간만 씀.[1][2]\n[참고지침] 대한내과학회지 2022 RA 치료지침 업데이트(2021 ACR, 2019 EULAR 기반), 2021 ACR RA 가이드라인. 대한류마티스학회 자체 지침은 당시 개발 중이었음.[1][2]\n\n\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "류마티스 증상이 있을 때 적절한 치료는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:12:45.893Z",
+   "chars": 516
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "나",
  "answer_source": "가답안",
- "explanation": "금연을 결심하고 1개월내에 금연할 계획을 가지고 있습니다. 준비단계네요 이때 금연날짜를 명확히하는게 금연성공률을 높이는데 중요한 요소입니다. 따라서 나) 금연일 결정 권고 를 고르면 되겠습니다.",
- "explanation_source": "KMC",
+ "explanation": "금연을 결심하고 1개월내에 금연할 계획을 가지고 있습니다. 준비단계네요 이때 금연날짜를 명확히하는게 금연성공률을 높이는데 중요한 요소입니다. 따라서 나) 금연일 결정 권고 를 고르면 되겠습니다.\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안(나) 맞음. 정답: 2) 금연일 결정 권고.\n[보강] 1개월 내 금연 계획이 있는 환자는 행동변화단계상 준비단계(preparation)로, 5A 상담 중 지원하기(Assist) 단계에 해당함. 이 단계에서는 STAR 전략에 따라 구체적 금연일(가급적 2주 이내)을 정하고, 주변 지지 요청·금단 대처·약물치료(30갑년 의존 고려 시 바레니클린 1차 권고)를 병행함. 보기 1·3·4는 금연 의지가 없는 단계의 5R 동기강화상담에 해당하며, 추적방문(Arrange)도 금연일 직후 1주 이내 접촉이 원칙이므로 1달 후 재방문은 부적절함. 최신 국내 지침은 준비 전 단계라도 바레니클린 사전 약물치료 시작을 권고함.[10][11][12][13][14][15]\n[참고지침] 국민건강보험공단·대한금연학회 금연치료지원사업 임상진료지침 (2023), WHO Toolkit for 5A's and 5R's Brief Tobacco Interventions, USPHS Treating Tobacco Use and Dependence Guideline.[11][12][14][16]\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -37,5 +37,14 @@
   "금연 필요성 교육",
   "1달 후 재방문 교육"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:15:42.788Z",
+   "chars": 555
+  }
+ ]
 }

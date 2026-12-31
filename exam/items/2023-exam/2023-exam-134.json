@@ -5,8 +5,8 @@
  "options": [],
  "answer": "duloxetine",
  "answer_source": "회상",
- "explanation": "당뇨병성 신경병증의 통증 치료는 혈당 조절을 기본으로 하면서 증상 완화를 위한 약물을 병행한다. 통증성 신경병증에는 duloxetine, pregabalin, gabapentin, amitriptyline 등이 사용될 수 있으며 환자의 동반질환과 부작용을 고려해 선택한다. 발저림이 있으면 metformin 장기복용에 따른 vitamin B12 결핍도 감별한다. 치료 반응과 졸림·어지럼 등 부작용을 추적하며 용량을 조정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "당뇨병성 신경병증의 통증 치료는 혈당 조절을 기본으로 하면서 증상 완화를 위한 약물을 병행한다. 통증성 신경병증에는 duloxetine, pregabalin, gabapentin, amitriptyline 등이 사용될 수 있으며 환자의 동반질환과 부작용을 고려해 선택한다. 발저림이 있으면 metformin 장기복용에 따른 vitamin B12 결핍도 감별한다. 치료 반응과 졸림·어지럼 등 부작용을 추적하며 용량을 조정한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 가답안은 조건부로 맞음. 통증성 당뇨병신경병증의 증상 치료 초기 약제로 duloxetine은 맞으나, 신경병증의 유일한 치료는 아님.\n[보강] 발생·진행 지연의 기본은 혈당 조절임. ADA 2025는 gabapentinoid, SNRI, 삼환계항우울제, 나트륨통로차단제를 초기 약으로 권하고 duloxetine은 근거가 있는 SNRI임. pregabalin과 우열을 단일 정답으로 고정하지 않음. 아편유사제는 1차가 아님. 기존 해설의 약제 목록과 metformin 관련 B12 결핍 감별은 맞으나, duloxetine을 병인 치료로 읽히게 한 점은 과함.[3]\n[참고지침] 대한당뇨병학회 당뇨병 진료지침 2021·2023, ADA Standards of Care 2025, AAN 통증성 당뇨병신경병증 지침.\n\n\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "당뇨신경병증 치료는? duloxetine",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "option_count"
+ "rewrite_reject": "option_count",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T16:12:20.375Z",
+   "chars": 409
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "흡인치료",
  "answer_source": "원문",
- "explanation": "기흉 크기가 작고 무증상이면 우선 관찰하거나 단순 흡인을 고려할 수 있다. 참고자료는 50% 미만에서 바늘 흉강천자를, 50% 이상에서 흉관삽입술을 제시한다. 증상이 있거나 호흡곤란이 심하면 흉관 배액 등 적극적 치료가 필요하다. 재발성 기흉은 VATS를 고려하고, 기흉 확인에는 최대 호기 chest PA가 도움이 된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "기흉 크기가 작고 무증상이면 우선 관찰하거나 단순 흡인을 고려할 수 있다. 참고자료는 50% 미만에서 바늘 흉강천자를, 50% 이상에서 흉관삽입술을 제시한다. 증상이 있거나 호흡곤란이 심하면 흉관 배액 등 적극적 치료가 필요하다. 재발성 기흉은 VATS를 고려하고, 기흉 확인에는 최대 호기 chest PA가 도움이 된다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안(흡인치료)은 틀림. 정답 개념은 보존적 치료(경과관찰 및 필요 시 산소투여)임.[1][2]\n[보강] BTS 2023 및 ERS/EACTS/ESTS 2024 지침은 혈역학적으로 안정된 무증상 또는 경미한 증상의 일차성 자연기흉에서 크기에 관계없이 보존적 경과관찰을 1차 권고함. 기존 해설의 '50% 미만 바늘 흉강천자' 기준은 구식이며, 최신 지침은 영상 크기보다 증상과 생리적 안정성을 우선 평가함. 또한 '최대 호기 흉부 X선'은 진단 민감도 개선 근거가 없어 일상적 시행을 권고하지 않으며, 표준 흡기 기립 흉부 PA를 권고함. 증상 동반 시 바늘 흡인이나 외래 배액기구를, 고위험·이차성 기흉 시 흉관삽입술을 고려함.[3][4][5][6][7]\n[참고지침] BTS Pleural Disease Guideline (2023), Joint ERS/EACTS/ESTS Spontaneous Pneumothorax Guideline (2024).[4]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "기흉 크기가 작고 무증상인 환자의 치료는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:13:34.709Z",
+   "chars": 492
+  }
+ ]
 }

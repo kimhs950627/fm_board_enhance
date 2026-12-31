@@ -11,8 +11,8 @@
  ],
  "answer": "지중해성빈혈",
  "answer_source": "가답안",
- "explanation": "3] 해설 By KMC :\n이탈리아 여성의 혈액검사 결과는 Hb 11.2 g/dL (감소), MCV 60 fL (감소), Reticulocyte 0.6% (정상 하한값 미달), Iron 50 μg/dL (정상), Ferritin 60 ug/L (정상), TIBC 320 μg/dL (정상)입니다. 또한, 말초혈액펴바른 검사에서 미세구성증(microcytosis), 저색소증(hypochromia), acanthocyte, target cell이 관찰되었습니다.\n이러한 결과는 철 결핍이 아니라 (철 수치와 페리틴 수치가 정상이므로) 다른 형태의 미세구성 빈혈을 나타냅니다. 특히 이탈리아 지중해 지역의 유전적 배경을 고려할 때, 이는 지중해 빈혈증인 thalassemia를 의심하게 합니다. thalassemia는 헤모글로빈 합성에 이상이 있어 특징적으로 미세구성 저색소 빈혈을 보이며, 말초혈액펴바른 검사에서 target cell과 같은 형태학적 이상을 관찰할 수 있습니다.\n4] 오답선지 해설 By KMC :\n㉮ sideroblastic anemia: 철이 골수의 적혈구 전구체에 축적되지만 헤모글로빈으로 사용되지 않는 상태입니다. 보통 철과 페리틴 수치가 증가합니다.\n㉯ iron deZciency anemia: 철 결핍 빈혈은 철분 수치, 페리틴 수치의 감소와 TIBC의 증가를 보입니다.\n㉱ hemolytic anemia: 용혈성 빈혈은 일반적으로 Reticulocyte 수치의 증가와 다른 용혈 표지자의 증가를 보입니다.\n㉲ megaloblastic anemia: 대적혈구 빈혈은 보통 MCV의 증가와 비타민 B12 또는 엽산 결핍과 관련이 있습니다.",
- "explanation_source": "KMC",
+ "explanation": "3] 해설 By KMC :\n이탈리아 여성의 혈액검사 결과는 Hb 11.2 g/dL (감소), MCV 60 fL (감소), Reticulocyte 0.6% (정상 하한값 미달), Iron 50 μg/dL (정상), Ferritin 60 ug/L (정상), TIBC 320 μg/dL (정상)입니다. 또한, 말초혈액펴바른 검사에서 미세구성증(microcytosis), 저색소증(hypochromia), acanthocyte, target cell이 관찰되었습니다.\n이러한 결과는 철 결핍이 아니라 (철 수치와 페리틴 수치가 정상이므로) 다른 형태의 미세구성 빈혈을 나타냅니다. 특히 이탈리아 지중해 지역의 유전적 배경을 고려할 때, 이는 지중해 빈혈증인 thalassemia를 의심하게 합니다. thalassemia는 헤모글로빈 합성에 이상이 있어 특징적으로 미세구성 저색소 빈혈을 보이며, 말초혈액펴바른 검사에서 target cell과 같은 형태학적 이상을 관찰할 수 있습니다.\n4] 오답선지 해설 By KMC :\n㉮ sideroblastic anemia: 철이 골수의 적혈구 전구체에 축적되지만 헤모글로빈으로 사용되지 않는 상태입니다. 보통 철과 페리틴 수치가 증가합니다.\n㉯ iron deZciency anemia: 철 결핍 빈혈은 철분 수치, 페리틴 수치의 감소와 TIBC의 증가를 보입니다.\n㉱ hemolytic anemia: 용혈성 빈혈은 일반적으로 Reticulocyte 수치의 증가와 다른 용혈 표지자의 증가를 보입니다.\n㉲ megaloblastic anemia: 대적혈구 빈혈은 보통 MCV의 증가와 비타민 B12 또는 엽산 결핍과 관련이 있습니다.\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답은 3) thalassemia(지중해빈혈)임. Hb 11.2 g/dL의 경도 빈혈에 비해 MCV 60 fL로 소구성이 현저하고 표적적혈구가 관찰되어, 지중해빈혈 보인자형이 가장 의심됨.[7][8]\n\n[보강] 페리틴 60 µg/L와 정상 TIBC는 전형적 철결핍빈혈에 덜 부합함. 다만 기존 해설처럼 정상 페리틴만으로 철결핍을 배제할 수는 없음. 트랜스페린 포화도가 약 16%이므로 염증 여부와 철결핍 동반 가능성도 평가함. 혈색소 전기영동 또는 고성능 액체크로마토그래피에서 HbA₂ 상승은 β형 보인자를 지지함. α형 보인자는 혈색소 분획이 정상일 수 있어 의심이 지속되면 유전자검사를 고려함.[7][8]\n\n[참고지침] 대한혈액학회 적혈구질환연구회 유전용혈빈혈 진단 임상진료지침(2022), 영국소화기학회 성인 철결핍빈혈 관리 지침(2021).[7][9]\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -30,5 +30,14 @@
   "megaloblastic anemia"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.6', '0.8', '11.2', '141', '2.0'] extra=['deficiency']"
+ "rewrite_reject": "token_mismatch missing=['0.6', '0.8', '11.2', '141', '2.0'] extra=['deficiency']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:15:16.641Z",
+   "chars": 442
+  }
+ ]
 }

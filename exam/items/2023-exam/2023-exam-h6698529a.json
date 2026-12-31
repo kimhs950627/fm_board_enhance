@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문",
- "explanation": "전신 부종, 저알부민혈증, 심한 단백뇨; NS(신증후군)인데 소아에서는 먼저 MCD(최소변화콩팥병증) 의심 하에 신생검을 하지 않고 steroid를 사용해봄.",
- "explanation_source": "원문",
+ "explanation": "전신 부종, 저알부민혈증, 심한 단백뇨; NS(신증후군)인데 소아에서는 먼저 MCD(최소변화콩팥병증) 의심 하에 신생검을 하지 않고 steroid를 사용해봄.\n\n【Vera Health 재추론 보강】\n### [ITEM: 2023-exam-h6698529a]\n[정답확인] 기존 가답안은 맞습니다. 정답은 3) Prednisolone입니다. 신증후군으로 새로 진단된 7세 소아에서는 \n[ITEM: 문항 1 | id=2023-exam-h6698529a]\n[정답확인] 기존 가답안은 **맞다. 정답은 3) Prednisolone**이다. 부종, 저알부민혈증, 신증 범위 단백뇨로 소아 특발성 신증후군에 합당하며, 7세의 전형적 첫 발병에서는 최소변화병변과 스테로이드 감수성 신증후군이 우선 고려된다.  \n[보강] 정상에 가까운 신기능과 음성 ANA·anti-dsDNA는 루푸스 신염 가능성을 낮춘다. 전형적 소아 신증후군은 첫 발병부터 신장생검이나 cyclophosphamide를 시행하지 않고 경구 corticosteroid 치료에 대한 반응을 확인한다. 혈뇨, 저보체혈증, 지속성 고혈압, 급성신손상 또는 스테로이드 저항성이 있으면 생검 및 이차성 원인 평가가 필요하다. IPNA 권고는 전형적 첫 발병에서 routine biopsy를 권하지 않는다.[7]  \n[참고지침] IPNA steroid-sensitive nephrotic syndrome 권고, 2022/2023; IPNA steroid-resistant nephrotic syndrome 권고, 2020.[3]\n\n[ITEM: 문항 2 | id=2023-exam-h6e67711b]\n[정답확인] 기존 가답안은 **개념상 타당하나 보기 부재로 번호는 확인할 수 없다**. 정답 개념은 **크롬친화세포종을 의심하고 혈장 유리 metanephrine 또는 24시간 소변 분획 metanephrine을 우선 측정하는 것**이다.  \n[보강] 젊은 환자의 고혈압에 발작성 두통과 빈맥이 동반되면 크롬친화세포종뿐 아니라 원발성 알도스테론증, 신혈관성 고혈압, 대동맥 축착도 감별한다. 선별검사는 단순 catecholamine이나 vanillylmandelic acid보다 혈장 유리 metanephrine 또는 소변 분획 metanephrine이 우선이다. 양성이면 먼저 생화학적 확인 후 복부 CT 또는 MRI로 위치를 평가하며, 수술 전에는 α차단을 먼저 시행하고 β차단은 그 이후에 고려한다.[19] 젊은 연령 자체보다 발작성 혈압 변동과 catecholamine 증상군이 핵심이다.[14]  \n[참고지침] European Society of Cardiology 고혈압 지침, 2024; Endocrine Society PPGL 지침, 2014; AHA/ACC 고혈압 지침, 2025.[23]\n\n[ITEM: 문항 3 | id=2023-exam-h7966eaba]\n[정답확인] 기존 해설의 공식은 **조건부로 맞다**. a가 진양성(true positive), b가 위양성(false positive)이라는 2×2표의 정의라면 양성예측도는 \\(a/(a+b)=90/(90+60)=0.60\\), 즉 **60%**이다. 보기가 없으므로 개념적 정답은 **양성예측도 60%**이다.  \n[보강] 양성예측도는 “검사 양성자 중 실제 질병자 비율”이며, 민감도·특이도만으로 결정되지 않고 대상 집단의 유병률에 크게 좌우된다. 따라서 a와 b의 의미가 문제에서 명확하지 않다면 숫자만으로 계산해서는 안 된다. a가 진양성, b가 위양성이 아닌 다른 세포를 뜻하는 표기라면 해당 공식과 정답은 달라진다. 양성예측도와 달리 민감도는 진양성/(진양성+위음성), 특이도는 진음성/(진음성+위양성)이다.  \n[참고지침] 검사 진단정확도 기본 원칙; STARD 2015 보고지침. (이 문항은 특정 치료지침보다 2×2 진단표 정의와 산술 계산이 핵심이다.)\n\n[ITEM: 문항 4 | id=2023-exam-h8f9440f4]\n[정답확인] 기존 가답안은 **문항의 보기 복원이 없어 번호는 확정할 수 없지만, 해설의 핵심은 대체로 맞다**. 정답 개념은 **임신 24~28주에 임신성 당뇨병 선별검사를 시행하는 것**이다.  \n[보강] 가족력은 임신성 당뇨병의 위험인자이므로 임신 초기 첫 방문에서 과거 당뇨병 또는 현성 당뇨병을 평가할 수 있지만, 초기 검사가 정상이어도 24~28주 정규 선별을 생략하지 않는다. 한국에서 흔히 사용하는 2단계 접근은 50-g 경구 포도당 부하검사로 선별한 뒤 양성이면 100-g 3시간 경구당부하검사로 확진하는 방식이다. 기관에 따라 처음부터 75-g 2시간 검사라는 1단계 접근도 인정되므로, 보기에는 검사 방식과 기준을 함께 확인해야 한다.  \n[참고지침] 대한당뇨병학회 당뇨병 진료지침 최신판; American College of Obstetricians and Gynecologists Practice Bulletin No. 190, 2018; American Diabetes Association Standards of Care 최신판.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -37,5 +37,14 @@
   "Cycloserine",
   "Cyclophosphamide"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:12:28.185Z",
+   "chars": 2357
+  }
+ ]
 }

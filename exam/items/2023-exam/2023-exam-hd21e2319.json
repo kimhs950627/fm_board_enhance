@@ -5,8 +5,8 @@
  "options": [],
  "answer": "말초동맥질환",
  "answer_source": "원문",
- "explanation": "운동 시 종아리 통증이 쉬면 호전되는 간헐적 파행은 말초동맥질환을 시사한다. 진단에는 증상 유무와 ABI를 확인하며 ABI 저하는 PAD 평가에 중요하다. 치료는 항혈소판제가 핵심이고 파행 증상 완화에는 cilostazol을 사용할 수 있다. 급성 사지허혈이나 안정 시 통증, 약물치료에도 남는 증상은 혈관 재개통이나 우회술 의뢰를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "운동 시 종아리 통증이 쉬면 호전되는 간헐적 파행은 말초동맥질환을 시사한다. 진단에는 증상 유무와 ABI를 확인하며 ABI 저하는 PAD 평가에 중요하다. 치료는 항혈소판제가 핵심이고 파행 증상 완화에는 cilostazol을 사용할 수 있다. 급성 사지허혈이나 안정 시 통증, 약물치료에도 남는 증상은 혈관 재개통이나 우회술 의뢰를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 말초동맥질환은 **맞음**. 새 정답은 \"하지 말초동맥질환(간헐적 파행)\"임. \n[보강] 해설에서 치료의 핵심을 항혈소판제로만 본 것은 불충분함. 증상이 생활을 제한하는 파행에는 감독하 운동치료(SET)가 1차 치료이며, 어려우면 구조화된 지역사회·가정 운동을 권고함. SET는 주 3회 이상, 최소 12주 시행함. cilostazol은 파행 증상과 보행거리 개선에 권고되지만 어떤 중증도든 심부전이 있으면 금기임. 재개통은 약물·운동에 반응하지 않는 생활제한 파행에서 고려함. 만성 사지위협허혈(CLTI)에서는 사지 보존을 위해 시행함. 감별은 척추관협착증(신경인성 파행)임. 이 경우 앉거나 허리를 굽히면 호전되고 맥박은 정상임. ABI ≤0.9가 진단 기준임.[6][7][8]\n[참고지침] 2024 ACC/AHA 등 11개 학회 하지 PAD 가이드라인. 국내 PAD 전용 지침은 확인하지 못했음.[6][7]\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "운동을 하다 보면 종아리가 아프다. 쉬면 호전된다.",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:12:45.922Z",
+   "chars": 468
+  }
+ ]
 }

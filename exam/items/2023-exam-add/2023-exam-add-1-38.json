@@ -5,8 +5,8 @@
  "options": [],
  "answer": "vit B12",
  "answer_source": null,
- "explanation": "장기간 biguanide 계열 약물 복용 시 수용성 미량영양소의 흡수 저하가 생길 수 있으며, 이는 DNA 합성과 신경수초 유지에 필요하다. 결핍 시 혀 통증·위축, 피로, 말초신경병증에 따른 하지 감각저하가 나타날 수 있고 거대적혈구성 혈액 변화가 동반될 수 있다. 당뇨병 환자의 감각저하를 당뇨병성 신경병증으로만 보지 말고 약물 유발 결핍, 위장관 흡수장애, 식이 부족을 함께 감별해야 한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "장기간 biguanide 계열 약물 복용 시 수용성 미량영양소의 흡수 저하가 생길 수 있으며, 이는 DNA 합성과 신경수초 유지에 필요하다. 결핍 시 혀 통증·위축, 피로, 말초신경병증에 따른 하지 감각저하가 나타날 수 있고 거대적혈구성 혈액 변화가 동반될 수 있다. 당뇨병 환자의 감각저하를 당뇨병성 신경병증으로만 보지 말고 약물 유발 결핍, 위장관 흡수장애, 식이 부족을 함께 감별해야 한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 비타민 B12(코발라민) 결핍**이다. 장기간 metformin 복용과 혀 통증, 피로, 하지 감각저하가 함께 있으면 B12 결핍에 의한 설염 및 말초신경병증을 우선 고려한다.  \n[보강] B12 결핍은 거대적혈구성 빈혈이 없어도 신경학적 증상이 먼저 나타날 수 있다. 혈청 B12를 확인하고 경계역이면 methylmalonic acid와 homocysteine을 추가한다. 당뇨병성 신경병증과 병존할 수 있으므로 이를 단순히 당뇨 합병증으로 단정하면 안 된다. 장기간 metformin 투여군에서 B12 저하와 신경병증 위험이 증가했다.[7][13]  \n[참고지침] American Diabetes Association Standards of Care in Diabetes 2024–2026; NICE NG28, 2024.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "vit B12"
+ "answer_restored": "vit B12",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:12:46.463Z",
+   "chars": 432
+  }
+ ]
 }

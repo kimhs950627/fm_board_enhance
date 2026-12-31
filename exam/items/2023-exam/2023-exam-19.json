@@ -5,8 +5,8 @@
  "options": [],
  "answer": "독시사이클린",
  "answer_source": "복원",
- "explanation": "임균 요도염 치료 후 분비물이 지속되면 비임균성 요도염, 특히 클라미디아나 마이코플라즈마 동반 감염을 고려한다. 요도염은 분비물 성상과 Gram stain, NAAT로 임균성과 비임균성을 구분하며 파트너 치료가 필요하다. 비임균성 요도염 치료에는 azithromycin 또는 doxycycline을 사용하고, 증상 지속 시 재감염과 치료 실패를 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "임균 요도염 치료 후 분비물이 지속되면 비임균성 요도염, 특히 클라미디아나 마이코플라즈마 동반 감염을 고려한다. 요도염은 분비물 성상과 Gram stain, NAAT로 임균성과 비임균성을 구분하며 파트너 치료가 필요하다. 비임균성 요도염 치료에는 azithromycin 또는 doxycycline을 사용하고, 증상 지속 시 재감염과 치료 실패를 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 가답안 **doxycycline — 맞음**. 임균 치료 1개월 후 분비물 지속은 동반 치료가 안 된 비임균성 요도염(NGU), 즉 Chlamydia 또는 Mycoplasma genitalium 감염을 의미하며 경험적 1차는 doxycycline 100 mg bid 7일임.\n[보강] 기존 해설 방향은 타당하나 세부 업데이트가 필요함. CDC 2021 기준 NGU 1차는 azithromycin이 아니라 doxycycline이 우선임 — azithromycin 내성 증가 때문임. doxycycline 치료 후에도 지속되면 M. genitalium을 가장 의심(median cure rate 31%로 효과가 낮음)하고, 내성검사 불가 시 doxycycline 후 moxifloxacin 400 mg 7일 2단계 요법을 권고함. 국내 및 아시아(UAA-AAUS) 지침도 doxycycline 또는 azithromycin을 1차로, 실패 시 sitafloxacin/moxifloxacin을 고려함. 임균 자체는 ceftriaxone으로 치료되는데 분비물이 남는 것은 클라미디아 미치료(국내 지침상 임균 치료 시 doxycycline 병용이 원칙)가 흔한 원인임. 파트너 동시 치료와 치료 후 1주 성관계 금지 상담이 필수임.[6][7][8][9]\n[참고지침] 질병관리청 성매개질환 진료지침; CDC STI Treatment Guidelines 2021; UAA-AAUS 요도염 지침 2021; European M. genitalium guideline 2021[6][7][8]\n\n\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "ok",
- "answer_raw": "독시사이클린"
+ "answer_raw": "독시사이클린",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "label": "Perplexity kimik3thinking",
+   "at": "2026-12-31T16:12:45.190Z",
+   "chars": 780
+  }
+ ]
 }

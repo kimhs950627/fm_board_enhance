@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "외상성 사건이후 증상이 유발되고 이로인해 큰 스트레스를 받고있다는 점에서 전형적인 PTSD라고 볼 수 있겠습니다. PTSD는 사건이후 6개월이상일때 진단할수 있으며 6개월 미만인경우 급성스트레스 장애로 볼수있습니다. 치료는 SSRI\n[오답선지 해설] ㉮ beta blocker: 베타 차단제는 주로 심혈관계 질환, 특히 고혈압과 협심증, 빈맥 등의 치료에 사용됩니다. 불안이나 긴장으로 인한 신체 증상을 완화하는 데 도움이 될 수 있으나, PTSD 치료의 일차 약물은 아닙니다. ㉯ benzodiazepine: 벤조디아제핀은 불안 완화에 효과적이지만, PTSD 환자에게는 장기간 사용 시 의존성 문제가 발생할 수 있어 일반적으로 1차 선택 약물로 사용하지 않습니다. ㉰ acetylcholine esterase inhibitor: 주로 알츠하이머와 같은 치매 치료에 사용되는 약물로, PTSD 치료의 일차 약물은 아닙니다. ㉱ serotonin-dopamine antagonist: 이 PTSD 증상이 매우 심하고 항우울제에 반응하지 않는 경우 보조적으로 사용할 수 있습니다. PTSD 치료의 일차 약물은 아닙니다.\n[참고] BB는 천식으로 불가능. PTSD의 약물치료 ① SSRI (가장 효과적): 24세 미만에서는 자살시도 증가 (사용시 유의) ② 기타 항우울제: TCA, SNRI, MAO inhibitor 등 ③ Buspirone, 항경련제, 비정형 항정신병약물",
- "explanation_source": "KMC",
+ "explanation": "외상성 사건이후 증상이 유발되고 이로인해 큰 스트레스를 받고있다는 점에서 전형적인 PTSD라고 볼 수 있겠습니다. PTSD는 사건이후 6개월이상일때 진단할수 있으며 6개월 미만인경우 급성스트레스 장애로 볼수있습니다. 치료는 SSRI\n[오답선지 해설] ㉮ beta blocker: 베타 차단제는 주로 심혈관계 질환, 특히 고혈압과 협심증, 빈맥 등의 치료에 사용됩니다. 불안이나 긴장으로 인한 신체 증상을 완화하는 데 도움이 될 수 있으나, PTSD 치료의 일차 약물은 아닙니다. ㉯ benzodiazepine: 벤조디아제핀은 불안 완화에 효과적이지만, PTSD 환자에게는 장기간 사용 시 의존성 문제가 발생할 수 있어 일반적으로 1차 선택 약물로 사용하지 않습니다. ㉰ acetylcholine esterase inhibitor: 주로 알츠하이머와 같은 치매 치료에 사용되는 약물로, PTSD 치료의 일차 약물은 아닙니다. ㉱ serotonin-dopamine antagonist: 이 PTSD 증상이 매우 심하고 항우울제에 반응하지 않는 경우 보조적으로 사용할 수 있습니다. PTSD 치료의 일차 약물은 아닙니다.\n[참고] BB는 천식으로 불가능. PTSD의 약물치료 ① SSRI (가장 효과적): 24세 미만에서는 자살시도 증가 (사용시 유의) ② 기타 항우울제: TCA, SNRI, MAO inhibitor 등 ③ Buspirone, 항경련제, 비정형 항정신병약물\n\n【Perplexity geminineonthinking 재추론 보강】\n[정답확인] 기존 가답안 맞음. 정답: 5) selective serotonin reuptake inhibitor.\n[보강] 기존 해설의 'PTSD는 6개월 이상, 미만은 급성스트레스장애(ASD)'는 틀림. DSM-5 기준 ASD는 외상 후 3일~1개월, PTSD는 증상이 1개월 이상 지속 시 진단함. 약물 일차치료는 SSRI(sertraline, paroxetine) 또는 SNRI(venlafaxine)이며 공황 유사 증상에도 효과적임. 천식 동반으로 1) beta blocker는 기관지 수축 위험이 있어 부적절함. 2) benzodiazepine은 의존성·인지저하 및 PTSD 치료 효과 저해로 지침상 사용 반대(Strong against)임. 4) 비정형 항정신병약물도 단독 일차치료로 비권고함.[4][5][6][7]\n[참고지침] DSM-5(2013), VA/DoD PTSD 및 급성스트레스장애 임상진료지침(2023).[5][7]\n\n\n\n※ 이 보강은 Perplexity geminineonthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -37,5 +37,14 @@
   "serotonin-dopamine antagonist",
   "selective serotonin reuptake inhibitor"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "geminineonthinking",
+   "label": "Perplexity geminineonthinking",
+   "at": "2026-12-31T16:17:57.174Z",
+   "chars": 472
+  }
+ ]
 }

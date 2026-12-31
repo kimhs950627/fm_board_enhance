@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문(응시자 선택)",
- "explanation": "-12개월 후 pap smear + hpv 재검 골랐습니다... / Ascus -> HPV 음성 확인됬음에도 colposcopy 음성까지 확인한 상황인데.. 저희 교과서를 기준으로 하면 3년뒤 재검 5번 같긴 한데ㅠㅠ 잘 모르겠습니다. Hpv가 음성인데 질확대경 안해도 되는데 굳이 또 해서 음성까지 봤다는건 3년뒤 5번인듯 / 저희 교과서를 기준으로 해서 정리해보면 1. 복원이 잘못된게 아니라면.. 5번) 3년뒤 병용검사가 정답 2. 복원이 잘못된거라면 .. 예를 들어 HPV 양성이라 colposcopy해서 음성확인인 상황이라면 4번) 1년 뒤 병용검사가 정답이겠군요. / 앗 이거 다른분도 HPV(-)라고 적으셨네요. 그럼 2023기출은 답이 아마도 5번이 맞을거같긴하네요",
- "explanation_source": "전공의 카페",
+ "explanation": "-12개월 후 pap smear + hpv 재검 골랐습니다... / Ascus -> HPV 음성 확인됬음에도 colposcopy 음성까지 확인한 상황인데.. 저희 교과서를 기준으로 하면 3년뒤 재검 5번 같긴 한데ㅠㅠ 잘 모르겠습니다. Hpv가 음성인데 질확대경 안해도 되는데 굳이 또 해서 음성까지 봤다는건 3년뒤 5번인듯 / 저희 교과서를 기준으로 해서 정리해보면 1. 복원이 잘못된게 아니라면.. 5번) 3년뒤 병용검사가 정답 2. 복원이 잘못된거라면 .. 예를 들어 HPV 양성이라 colposcopy해서 음성확인인 상황이라면 4번) 1년 뒤 병용검사가 정답이겠군요. / 앗 이거 다른분도 HPV(-)라고 적으셨네요. 그럼 2023기출은 답이 아마도 5번이 맞을거같긴하네요\n\n【Perplexity claude55sonnetthinking 재추론 보강】\n[정답확인] 기존 가답안 4(12개월 후 Pap + HPV 재검)는 틀림. 새 정답은 5) 36개월 후 Pap smear + HPV 재검임.\n[보강] ASC-US에서 reflex HPV가 음성이면 5년 CIN3+ 위험이 약 0.40%로 3년 재검 기준에 해당함. 이 경우 3년 뒤 재검을 권고함. 2019 ASCCP는 HPV 음성 ASC-US에서 3년 뒤 cytology를 권고하되, HPV 기반 검사(cotest)는 3년 간격임. HPV 음성이라 원래 질확대경이 필요 없는 상황이며, 질확대경이 음성이어도 위험은 더 낮아질 뿐 1년 재검 사유가 아님. 1년 재검은 HPV 양성 ASC-US나 LSIL에서 질확대경 CIN2 미만일 때의 방식임. 문항이 HPV 양성으로 복원 오류였다면 4번이 되지만, 현재 본문 기준으로는 5번임. 한국 산부인과 지침의 세부 수치는 확인하지 못함.[8][9][10]\n[참고지침] 2019 ASCCP Risk-Based Management Consensus Guidelines(2020 발표)\n\n※ 이 보강은 Perplexity claude55sonnetthinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "전공의 카페+pplx",
  "images_hint": [],
  "flags": [
   "answer_uncertain"
@@ -39,5 +39,14 @@
   "12개월 후 Pap smear + HPV 재검",
   "36개월 후 Pap smear + HPV 재검"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "claude55sonnetthinking",
+   "label": "Perplexity claude55sonnetthinking",
+   "at": "2026-12-31T16:11:52.432Z",
+   "chars": 516
+  }
+ ]
 }

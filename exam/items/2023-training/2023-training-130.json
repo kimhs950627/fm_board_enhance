@@ -11,8 +11,8 @@
  ],
  "answer": "다",
  "answer_source": "가답안",
- "explanation": "2주이상지속된 열감 두통 코막힘 + PNS(후비루) 증상은 급성부비동염을 시사합니다. 또한 x-ray상 rt. Maxillary에 삼출물이 고여있는소견까지 보이네요 문제는 penicilin Allergy hx가 있으니 B-lactam 계 항생제 사용은 제한됩니다. 따라서 FQ계열인 레보플록사신이 답이 되겠습니다.",
- "explanation_source": "KMC",
+ "explanation": "2주이상지속된 열감 두통 코막힘 + PNS(후비루) 증상은 급성부비동염을 시사합니다. 또한 x-ray상 rt. Maxillary에 삼출물이 고여있는소견까지 보이네요 문제는 penicilin Allergy hx가 있으니 B-lactam 계 항생제 사용은 제한됩니다. 따라서 FQ계열인 레보플록사신이 답이 되겠습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] **기존 가답안 ‘다’는 조건부로 타당: ③ levofloxacin(레보플록사신).** 페니실린 알레르기 환자의 급성 세균성 비부비동염에서 선택할 수 있으나, 알레르기 양상이 제시되지 않아 ③만을 유일한 현행 정답으로 확정하기는 어렵다.[10][13]\n\n[보강] 2주간 호전 없는 증상과 39℃ 발열, 일측 안면 압통은 세균성 비부비동염을 의심하게 한다. 사진에서 오른쪽 상악동 음영 증가가 의심되지만, 화질상 뚜렷한 액체층은 확정하기 어렵다. 기존 해설의 **“페니실린 알레르기면 모든 베타락탐을 제한한다”는 설명은 부정확**하다. 비중증 알레르기에서는 ② cefuroxime도 지침에 따라 고려할 수 있다.[13] 2025년 미국 지침은 페니실린 알레르기 시 플루오로퀴놀론 권고를 삭제했다.[11] **임상적 요점:** 실제 처방 전 알레르기 반응을 확인하고, 안구 주위 부종이나 시력 변화가 있으면 합병증 평가가 시급하다.\n\n[참고지침] 확인된 한국 지침 없음. 미국 이비인후과학회 성인 부비동염 지침 2015·2025; 브라질 비과학회 비부비동염 합의문 2024(2025년 게재).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "부비동 X선 <사진>"
  ],
@@ -35,5 +35,14 @@
   "amoxicillin/clavulanate"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['levo', 'oxacin'] extra=['levofloxacin']"
+ "rewrite_reject": "token_mismatch missing=['levo', 'oxacin'] extra=['levofloxacin']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:16:08.332Z",
+   "chars": 560
+  }
+ ]
 }

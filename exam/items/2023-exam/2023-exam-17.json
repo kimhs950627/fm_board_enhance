@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "답만 있음\nGraclee ᄎ\n가족력 없고 direct coombs test positive라 autoimmune hemolytic anemia가 맞는 것 같아요",
- "explanation_source": "전공의 카페",
+ "explanation": "답만 있음\nGraclee ᄎ\n가족력 없고 direct coombs test positive라 autoimmune hemolytic anemia가 맞는 것 같아요\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 가답안 **3) autoimmune hemolytic anemia — 맞음**. 간접빌리루빈 우세한 용혈(Hb 7, T.Bil 7.0/0.8) + spherocyte + direct Coombs 양성이면 온난항체형 AIHA 진단이 성립함.\n[보강] 감별의 핵심은 direct antiglobulin test(Coombs)임. 유전성 구형적혈구증(HS)과 AIHA 모두 spherocyte와 osmotic fragility 양성을 보이므로 이 둘로는 구분이 안 되고, DAT 양성(IgG±C3d)이면 AIHA로 확정함. 또한 가족력 없음과 AST/ALT 200대 상승은 HS보다는 AIHA에 부합함. 진단 알고리즘상 모든 환자에서 LDH, 빌리루빈, haptoglobin, 망상적혈구, 말초도말(온난형은 spherocyte, 미세혈관병증 배제 위해 schistocyte 확인)을 기본으로 측정하고 단일특이 DAT를 시행함. 치료 1차는 glucocorticoid, 불응 시 rituximab임.[3][4][5]\n[참고지침] AIHA 제1차 국제 합의(Blood Reviews, 2019); MSD Manual Professional(2024~)[4]\n\n\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "전공의 카페+pplx",
  "images_hint": [],
  "flags": [
   "no_answer"
@@ -32,5 +32,14 @@
  ],
  "rewrite": "raw",
  "rewrite_reject": "token_mismatch missing=['direct', 'fragility', 'osmotic', 'pbs', 'spherocyte'] extra=[]",
- "answer_raw": "3"
+ "answer_raw": "3",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "label": "Perplexity kimik3thinking",
+   "at": "2026-12-31T16:12:45.178Z",
+   "chars": 598
+  }
+ ]
 }

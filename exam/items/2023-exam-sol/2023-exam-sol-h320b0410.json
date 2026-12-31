@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "말초동맥질환은 파행 증상과 ABI를 함께 평가한다. ABI가 낮으면 증상 유무에 따라 PAD로 보고 단일 항혈소판제를 고려하며, 경계값에서 증상이 있으면 운동부하 ABI 재검을 시행한다. 맥박 약화나 촉지 불가 시 도플러 초음파로 평가하고, 간헐적 파행 증상 완화에는 cilostazol을 고려한다. 급성 사지허혈이나 안정시 통증, 약물 치료 후에도 증상 지속 시 혈관 재개통 또는 우회술 의뢰를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "말초동맥질환은 파행 증상과 ABI를 함께 평가한다. ABI가 낮으면 증상 유무에 따라 PAD로 보고 단일 항혈소판제를 고려하며, 경계값에서 증상이 있으면 운동부하 ABI 재검을 시행한다. 맥박 약화나 촉지 불가 시 도플러 초음파로 평가하고, 간헐적 파행 증상 완화에는 cilostazol을 고려한다. 급성 사지허혈이나 안정시 통증, 약물 치료 후에도 증상 지속 시 혈관 재개통 또는 우회술 의뢰를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안이 없고 증례·보기 모두 미복원되어 정답 확정 불가함. 진단을 묻는 문항이라면 하지 말초동맥질환(PAD)이 의심될 때 일차 검사는 안정 시 발목상완지수(ABI)임.[1][2]\n\n[보강] 맥박이 약하다고 이중 도플러 초음파부터 시행하는 것이 원칙은 아님. ABI ≤0.90은 비정상이며, 운동 시 하지 증상이 의심스러운데 안정 시 ABI가 경계 또는 정상(0.91–1.40)이면 운동부하 ABI, >1.40이면 발가락상완지수를 시행함. 단일 항혈소판제는 증상성 PAD에서 권고되며 무증상에서는 고려 가능함. 실로스타졸은 파행 개선에 쓰지만 심부전에서는 금기임. 급성 사지허혈은 일반 의뢰가 아닌 응급 평가 대상이며, 안정통·비치유 상처가 허혈성이라면 신속히 혈관 전문 평가가 필요함.[2][3][4]\n\n[참고지침] 한국 하지동맥 중재적 재개통술 지침(2015), 미국 ACC/AHA 다학회 하지 말초동맥질환 관리 지침(2024).[1][3]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -19,5 +19,14 @@
  "stem_clean": "족보에서 말초동맥질환 문제 나온듯",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "empty"
+ "rewrite_reject": "empty",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:19:04.324Z",
+   "chars": 484
+  }
+ ]
 }

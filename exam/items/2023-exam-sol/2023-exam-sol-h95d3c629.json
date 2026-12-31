@@ -5,8 +5,8 @@
  "options": [],
  "answer": "febuxostat",
  "answer_source": "전공의 카페",
- "explanation": "통풍은 요산 결정에 의한 관절염으로 급성 발작과 재발 예방 치료를 구분한다. 급성기에는 콜히친, NSAIDs, 스테로이드로 통증과 염증을 조절한다. 급성기가 아닌 재발 예방에서는 allopurinol이나 febuxostat 같은 요산저하제를 사용해 요산을 낮추고 합병증을 예방한다. 관상동맥질환 과거력은 치료 선택 시 함께 고려할 동반질환으로 본다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "통풍은 요산 결정에 의한 관절염으로 급성 발작과 재발 예방 치료를 구분한다. 급성기에는 콜히친, NSAIDs, 스테로이드로 통증과 염증을 조절한다. 급성기가 아닌 재발 예방에서는 allopurinol이나 febuxostat 같은 요산저하제를 사용해 요산을 낮추고 합병증을 예방한다. 관상동맥질환 과거력은 치료 선택 시 함께 고려할 동반질환으로 본다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **febuxostat**는 틀릴 가능성이 높다. 새 정답은 **allopurinol을 1차 요산저하제로 선택**하는 것이다. 만성콩팥기능 저하가 있어도 저용량으로 시작해 요산 수치에 따라 증량하며, febuxostat은 allopurinol 불내성·금기 또는 목표 미달 때의 대안이다.  \n[보강] 관상동맥질환 병력이 있는 환자에서 febuxostat을 우선 선택하는 것은 부적절하다. CARES 무작위시험은 심혈관질환 동반 통풍 환자 6,190명에서 복합 심혈관 결과는 비열등했지만, febuxostat의 심혈관 사망 위험이 더 높았다(HR 1.34; 95% CI, 1.03-1.73). ACR은 심혈관질환 병력이 있거나 새 심혈관 사건이 발생한 환자에서 가능하면 febuxostat을 다른 약제로 변경하도록 권고한다.[5] 한국인에서는 allopurinol 시작 전 HLA-B*58:01 검사도 고려한다.  \n[참고지침] American College of Rheumatology 통풍 관리지침, 2020; KDIGO 만성콩팥병 평가·관리지침, 2024.[3]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "통풍환자 급성기 아님. cr elevation 관상동맥질환 과거력 치료는?",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['elevation'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['elevation'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:13:42.765Z",
+   "chars": 554
+  }
+ ]
 }

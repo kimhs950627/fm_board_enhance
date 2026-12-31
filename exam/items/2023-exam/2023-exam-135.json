@@ -5,8 +5,8 @@
  "options": [],
  "answer": "체중감량",
  "answer_source": "회상",
- "explanation": "비알코올 지방간질환의 기본 치료는 체중 감량과 생활습관 교정이다. 식이 조절과 규칙적인 운동으로 체중을 줄이고, 당뇨·고지혈증·고혈압 등 대사 위험인자를 함께 관리한다. 음주를 피하고 간기능과 대사 지표를 추적하며, 필요하면 간섬유화 평가를 고려한다. 약물 치료는 생활습관 교정을 대체하지 않으며 적응증에 따라 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "비알코올 지방간질환의 기본 치료는 체중 감량과 생활습관 교정이다. 식이 조절과 규칙적인 운동으로 체중을 줄이고, 당뇨·고지혈증·고혈압 등 대사 위험인자를 함께 관리한다. 음주를 피하고 간기능과 대사 지표를 추적하며, 필요하면 간섬유화 평가를 고려한다. 약물 치료는 생활습관 교정을 대체하지 않으며 적응증에 따라 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 가답안은 맞음. 과체중·비만 남성의 대사이상 지방간(MASLD, 구 NAFLD) 기본 치료는 체중 감량과 생활습관 교정임.\n[보강] 2025 대한간학회 MASLD 지침은 생활습관 항목을 2021 NAFLD 지침에 둠. 약 5% 감량으로 지방증, 7~10%로 지방간염, 10% 이상에서 섬유화 호전을 기대하고, 주 1 kg 이하·운동·금주가 원칙임. 약물은 생활습관을 대체하지 않음. 기존 해설 방향은 맞음. 다만 한국 남성에는 비비만 지방간이 많아, 이미 마른 환자에서 무리한 감량은 정답이 아님.[4][5][6]\n[참고지침] 대한간학회 NAFLD 진료 가이드라인 2021, KASL MASLD 2025, AASLD 2023, EASL–EASD–EASO 2024.\n\n\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "지방간이 있는 남성 환자: 체중 감량",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T16:12:20.384Z",
+   "chars": 383
+  }
+ ]
 }

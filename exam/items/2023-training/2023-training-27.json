@@ -11,8 +11,8 @@
  ],
  "answer": "PMR",
  "answer_source": "가답안",
- "explanation": "72세 남성 환자는 3개월 동안 양쪽 어깨, 팔꿈치, 골반, 무릎의 통증과 뻣뻣함을 경험하고 있으며, 특히 아침에 심한 증상을 보입니다. 혈액 검사에서 높은 ESR과 hs-CRP 수치는 활동성 염증을 나타냅니다. RA(류마티스 인자)는 정상 범위 내이고 Anti-CCP 항체는 음성입니다. PMR이 가장 의심되는 증례입니다. PMR은 중년 이후에 발생하는 염증성 질환으로, 어깨와 골반 부위의 통증과 뻣뻣함이 특징입니다. 특히 아침에 심하고, ESR과 CRP 수치가 높게 나타나는 경우가 많습니다.\n오답선지 해설: ㉯ rheumatoid arthritis (RA): 만성 염증성 관절 질환으로, RA 인자나 Anti-CCP 항체 양성이 특징적입니다. 이 환자는 이러한 특정 항체가 음성이지만, RA 인자가 약간 증가한 것을 보입니다. ㉰ hypothyroidism: 갑상선 기능 저하증으로, 통증과 뻣뻣함을 유발할 수 있지만, TSH 수치는 이 환자에게서 정상 범위입니다. ㉱ rhabdomyolysis: 근육이 파괴되면서 발생하는 상태로, CK와 myoglobin 수치가 증가합니다. 이 환자의 CK와 myoglobin 수치는 정상 범위 내입니다. ㉲ dermatomyositis: 근육과 피부에 영향을 미치는 자가면역 질환으로, CK 수치의 상승과 피부 증상을 동반합니다. 이 환자는 CK가 정상이며 피부 증상에 대한 언급이 없습니다.",
- "explanation_source": "KMC",
+ "explanation": "72세 남성 환자는 3개월 동안 양쪽 어깨, 팔꿈치, 골반, 무릎의 통증과 뻣뻣함을 경험하고 있으며, 특히 아침에 심한 증상을 보입니다. 혈액 검사에서 높은 ESR과 hs-CRP 수치는 활동성 염증을 나타냅니다. RA(류마티스 인자)는 정상 범위 내이고 Anti-CCP 항체는 음성입니다. PMR이 가장 의심되는 증례입니다. PMR은 중년 이후에 발생하는 염증성 질환으로, 어깨와 골반 부위의 통증과 뻣뻣함이 특징입니다. 특히 아침에 심하고, ESR과 CRP 수치가 높게 나타나는 경우가 많습니다.\n오답선지 해설: ㉯ rheumatoid arthritis (RA): 만성 염증성 관절 질환으로, RA 인자나 Anti-CCP 항체 양성이 특징적입니다. 이 환자는 이러한 특정 항체가 음성이지만, RA 인자가 약간 증가한 것을 보입니다. ㉰ hypothyroidism: 갑상선 기능 저하증으로, 통증과 뻣뻣함을 유발할 수 있지만, TSH 수치는 이 환자에게서 정상 범위입니다. ㉱ rhabdomyolysis: 근육이 파괴되면서 발생하는 상태로, CK와 myoglobin 수치가 증가합니다. 이 환자의 CK와 myoglobin 수치는 정상 범위 내입니다. ㉲ dermatomyositis: 근육과 피부에 영향을 미치는 자가면역 질환으로, CK 수치의 상승과 피부 증상을 동반합니다. 이 환자는 CK가 정상이며 피부 증상에 대한 언급이 없습니다.\n\n【Perplexity grok47thinking 재추론 보강】\n[정답확인] 기존 가답안은 맞음. 정답은 1) polymyalgia rheumatica임.\n[보강] 72세, 양측 어깨·골반통, 조조강직 약 1시간, ESR 100·hs-CRP 54.6으로 2012 EULAR/ACR 진입기준을 충족함. 강직 2점, 고관절통 1점, RF·anti-CCP 음성 2점으로 초음파 없이 5점(기준 ≥4)임.  팔꿈치·무릎통으로 ‘말초관절통 없음’ 1점은 못 받지만 분류는 유지되며, PMR의 말초 활막염은 드물지 않음. 기존 해설의 ‘RF 약간 증가’는 오류임. 8.2 IU/mL는 참고치 <15로 음성임. TSH·CK·myoglobin 정상으로 갑상선기능저하·횡문근융해·피부근염은 배제됨. 혈청음성 류마티스관절염보다 근위 띠 우세·고령·고염증에 PMR이 맞음. 거대세포동맥염 동반 여부는 임상에서 확인함.[4][5]\n[참고지침] 2012 EULAR/ACR PMR 분류기준, 국내 PMR 산정특례 기준.\n\n\n\n※ 이 보강은 Perplexity grok47thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [],
  "year": 2023,
@@ -30,5 +30,14 @@
   "dermatomyositis"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['99', 'tsh2'] extra=['2.99', 'tsh']"
+ "rewrite_reject": "token_mismatch missing=['99', 'tsh2'] extra=['2.99', 'tsh']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "grok47thinking",
+   "label": "Perplexity grok47thinking",
+   "at": "2026-12-31T16:18:10.108Z",
+   "chars": 466
+  }
+ ]
 }

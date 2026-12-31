@@ -11,8 +11,8 @@
  ],
  "answer": "나",
  "answer_source": "가답안",
- "explanation": "선지에 제시된 환자는 소변량 감소와 다리 부종을 경험하고 있으며, 혈액검사 결과 높은 혈액요소질소(BUN)/크레아티닌 비율과 고칼륨혈증을 보이고 있습니다. 또한 소변 검사에서는 단백뇨가 확인되었습니다. 이는 신기능 장애를 의심해볼수 있는 소견이며, NSAIDs ibuprofen은 신기능에 부정적인 영향을 줄 수 있습니다. (eGFR 30ml/min 미만에서 NSAIDs 사용은 권고되지 않습니다) 또한 고혈압 치료제인 ramipril은 혈압을 조절하는데 사용되지만, 일부 환자에서는 신장 기능을 악화시킬 수도 있습니다.\n㉮ Ramipril 중단: ACE 억제제로, 신장 기능에 영향을 줄 수 있으므로, 신장 기능 저하가 의심되는 환자",
- "explanation_source": "KMC",
+ "explanation": "선지에 제시된 환자는 소변량 감소와 다리 부종을 경험하고 있으며, 혈액검사 결과 높은 혈액요소질소(BUN)/크레아티닌 비율과 고칼륨혈증을 보이고 있습니다. 또한 소변 검사에서는 단백뇨가 확인되었습니다. 이는 신기능 장애를 의심해볼수 있는 소견이며, NSAIDs ibuprofen은 신기능에 부정적인 영향을 줄 수 있습니다. (eGFR 30ml/min 미만에서 NSAIDs 사용은 권고되지 않습니다) 또한 고혈압 치료제인 ramipril은 혈압을 조절하는데 사용되지만, 일부 환자에서는 신장 기능을 악화시킬 수도 있습니다.\n㉮ Ramipril 중단: ACE 억제제로, 신장 기능에 영향을 줄 수 있으므로, 신장 기능 저하가 의심되는 환자\n\n【Perplexity gpt6_2_sol_thinking 재추론 보강】\n[정답확인] 기존 가답안 나는 맞음. 새 정답은 2) ibuprofen 중단임.[3][4]\n[보강] 이부프로펜 복용 3개월 후 핍뇨가 발생했고, 세균이 관찰되지 않는 농뇨·호산구 증가·단백뇨가 동반되어 약물 유발 급성 간질성 신염이 의심됨. 원인 의심 약제는 확진을 기다리지 않고 중단함. 기존 해설과 달리 BUN/크레아티닌 비는 $$31/2.5=12.4$$로 높지 않음. 실제 진료에서는 칼륨 5.5 mEq/L와 핍뇨를 당일 재평가하고 24시간 이내 신장내과와 상의함. 라미프릴의 일시 보류도 신기능과 칼륨 추이에 따라 검토하되, 원인 의심 약제 중단을 대신하지는 못함.[3][4]\n[참고지침] 영국 NICE 급성 신손상 예방·발견·관리 지침 NG148(2019, 2024 갱신).[4]\n\n\n\n※ 이 보강은 Perplexity gpt6_2_sol_thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+pplx",
  "images_hint": [],
  "flags": [
   "split"
@@ -32,5 +32,14 @@
   "erythropoietin 투여"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['10', '13500', '15', '2.5', '29'] extra=['ciprofloxacin']"
+ "rewrite_reject": "token_mismatch missing=['10', '13500', '15', '2.5', '29'] extra=['ciprofloxacin']",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "gpt6_2_sol_thinking",
+   "label": "Perplexity gpt6_2_sol_thinking",
+   "at": "2026-12-31T16:16:31.347Z",
+   "chars": 387
+  }
+ ]
 }

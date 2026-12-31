@@ -5,8 +5,8 @@
  "options": [],
  "answer": "긁어내기",
  "answer_source": "복원",
- "explanation": "전염성 물렁종은 poxvirus에 의한 표재성 피부감염으로 접촉을 통해 전파되며 소아에서 흔하다. 진단은 특징적인 중심 함몰이 있는 구진을 임상적으로 확인하는 것이 중심이다. 치료는 자연소실을 기다릴 수 있으나 병변 수와 미용 문제를 고려해 긁어내기나 소파술 같은 물리적 제거를 시행할 수 있고, 수영장 등 접촉 환경에서는 전파 예방을 함께 상담한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "전염성 물렁종은 poxvirus에 의한 표재성 피부감염으로 접촉을 통해 전파되며 소아에서 흔하다. 진단은 특징적인 중심 함몰이 있는 구진을 임상적으로 확인하는 것이 중심이다. 치료는 자연소실을 기다릴 수 있으나 병변 수와 미용 문제를 고려해 긁어내기나 소파술 같은 물리적 제거를 시행할 수 있고, 수영장 등 접촉 환경에서는 전파 예방을 함께 상담한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Perplexity kimik3thinking 재추론 보강】\n[정답확인] 기존 가답안 **긁어내기(curettage) — 시험 답안으로는 유지 가능하나, 현 지침 기준으로는 정정이 필요함**. 면역정상 소아 전염성 물렁종의 1차 접근은 관찰(경과 관찰·자연소실 대기)이며, curettage는 선택적 활성 치료임.\n[보강] 기존 해설의 \"긁어내기나 소파술을 시행할 수 있다\"는 표현은 맞으나 순서가 뒤바뀜. AAD, Cochrane, Royal Children's Hospital 지침 모두 자연소실(수개월~수년)을 고려해 관찰을 1차로 권고하고, 소아에서 curettage/냉동치료는 통증과 흉터 때문에 상례적 권고가 아님. 다만 본 문항처럼 수영 등 접촉 전파 위험이 있는 환경에서는 전파 단축 목적으로 적극 치료를 택할 근거가 있으며, 이때 물리적 제거 중 소아에서는 전기소작보다 curettage가 미용 결과와 통증 면에서 선호됨. 최근 FDA 승인 국소제(cantharidin 0.7%, berdazimer 10.3%)도 선택지로 추가됨. 출제 의도(전통적 답)상 curettage가 정답 처리될 가능성이 높으니 시험용으로는 1번 유지하되 최신 지침과의 괴리를 인지할 것.[10][11][12][13]\n[참고지침] AAD/Cochrane 근거 정리 및 StatPearls 2025; RCH Melbourne clinical guideline; JDD 소아 물렁종 전문가 합의 2024[10][11][13]\n\n요약하면 기존 가답안 4개 중 오답은 없었고, 다만 문항 1의 기존 해설은 무관한 내용이므로 교체하고, 문항 4는 최신 지침 방향(관찰 우선)을 함께 기억하는 것이 안전함.\n\n※ 이 보강은 Perplexity kimik3thinking로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+pplx",
  "images_hint": [],
  "flags": [
   "options_incomplete",
@@ -21,5 +21,14 @@
  "options_clean": [],
  "rewrite": "raw",
  "rewrite_reject": "option_count",
- "answer_raw": "긁어내기"
+ "answer_raw": "긁어내기",
+ "augmented": [
+  {
+   "provider": "pplx",
+   "model": "kimik3thinking",
+   "label": "Perplexity kimik3thinking",
+   "at": "2026-12-31T16:12:45.201Z",
+   "chars": 799
+  }
+ ]
 }
