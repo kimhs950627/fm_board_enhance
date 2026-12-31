@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "정답",
- "explanation": "폐렴 pneumonia\n- 폐실질의 염증 - 대엽성, 기관지, 간질성 / 지역사회획득, 병원내 (72hr)\n- 폐렴구균 (S. pneumoniae) 이 절반. 우리나라 결핵 감염 / 40세 이전은 '비정형 폐렴'\n- sx. : 기침, 열, 객담, 흉막성 흉통, 호흡곤란\n- 입원 기준 - CURB-65 - Confusion, blood Urea > 19, RR > 30, BP < 90/60, age >= 65\n- tx. : beta-lactam + macrolide / respiratory quinolone 'BMQ' [2022 인트]\n흡인성 폐렴 - metronidazole / pip/tazo / Imipenem\n답. 3) S. pneumoniae",
- "explanation_source": "원문 해설",
+ "explanation": "폐렴 pneumonia\n- 폐실질의 염증 - 대엽성, 기관지, 간질성 / 지역사회획득, 병원내 (72hr)\n- 폐렴구균 (S. pneumoniae) 이 절반. 우리나라 결핵 감염 / 40세 이전은 '비정형 폐렴'\n- sx. : 기침, 열, 객담, 흉막성 흉통, 호흡곤란\n- 입원 기준 - CURB-65 - Confusion, blood Urea > 19, RR > 30, BP < 90/60, age >= 65\n- tx. : beta-lactam + macrolide / respiratory quinolone 'BMQ' [2022 인트]\n흡인성 폐렴 - metronidazole / pip/tazo / Imipenem\n답. 3) S. pneumoniae\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 답 ③을 확정하기는 어렵다. 출제 단서상 우선 답은 **① S. aureus(황색포도알균)**이나, ③ S. pneumoniae(폐렴구균)도 가능해 문항만으로 단정할 수 없다.\n\n[보강] 인플루엔자 후 발생한 세균성 폐렴에서는 황색포도알균이 중요한 원인이며, 폐렴구균도 감별해야 한다.[3] 사진에는 우측 중·하부의 폐경화가 보인다. 위쪽의 수평 경계가 공기-액체층인지는 이 사진만으로 확정하기 어렵고, 영상만으로 원인균을 구별할 수 없다. 따라서 기존 해설처럼 일반적인 폐렴구균 빈도만으로 ③을 정답으로 확정할 근거는 부족하다.\n\n[참고지침] 미국흉부학회·미국감염병학회 성인 지역사회획득폐렴 진료지침, 2019.[3]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문 해설+vera",
  "images_hint": [
   "흉부 X-선 사진"
  ],
@@ -42,5 +42,14 @@
   "M. tuberculosis",
   "M. pneumoniae"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:45:00.341Z",
+   "chars": 356
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "[정신건강의학과]\n하지불안증후군 (Restless leg syndrome, RLS) : 수면 직전 or 수면 중하지에 근절거리는 이상감각, 조조함\ntx. IDA 교정, Pramipexole, Ropinirole, L-dopa",
- "explanation_source": "원문",
+ "explanation": "[정신건강의학과]\n하지불안증후군 (Restless leg syndrome, RLS) : 수면 직전 or 수면 중하지에 근절거리는 이상감각, 조조함\ntx. IDA 교정, Pramipexole, Ropinirole, L-dopa\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **현재 기준으로는 틀린 것으로 보는 것이 타당하다. 새 정답은 2) gabapentin**이다. 안정 시 악화되고 야간에 두드러지며 움직이면 호전되는 양상은 하지불안증후군(RLS)에 전형적이다. 프라미펙솔은 과거 표준 치료였으나 장기 사용 시 증상 증강(augmentation) 때문에 현재 우선 선택이 아니다.\n\n[보강] 2025년 미국수면의학회 지침은 임상적으로 유의한 RLS에서 페리틴과 트랜스페린 포화도를 정기적으로 평가하도록 하며, 성인에서는 가바펜틴에나카빌 등 α2δ 리간드를 강하게 권고하고 도파민작용제의 일상적 사용에는 조건부로 반대한다. 보기에는 가바펜틴에나카빌이 없으므로 gabapentin이 가장 가까운 답이다. 철결핍, 신장질환 및 악화 약물(항히스타민제·일부 항우울제)을 확인한다.[12][5]\n\n[참고지침] American Academy of Sleep Medicine RLS·PLMD 임상진료지침, 2025; Updated Algorithm for Management of RLS, 2026.[12][5]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "pramipexole",
   "carbamazepine"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:49:23.392Z",
+   "chars": 537
+  }
+ ]
 }

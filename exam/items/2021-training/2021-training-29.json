@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[알레르기 내과]\n★ 콧물/코막힘 감별 : 알레르기 비염, 감염 (상기도 감염, 급성 부비동염), 비감염 (혈관운동 비염, 비척수액 콧물, 약물유발)\n알레르기 비염 (Allergic rhinitis) : IgE 매개 염증반응에 의한 재채기, 콧물, 코막힘, 코가려움 - 하루 1시간 이상 증상\n3-4월 나무, 6-8월 잔디, 호미풀, 8-10월 쑥, 돼지풀\n진단 : 병력, specific IgE (ELISA, RAST), Allergic skin test (skin prick test - allergen specific IgE)\n치료 : 회피요법 (가장 중요), antihistamine (비페색은 효과 적다, 1세대 졸림), alpha-adrenergic agent, intranasal high-potency glucocorticoid (비페색에도 효과, 사실상 일차 치료제)",
- "explanation_source": "원문",
+ "explanation": "[알레르기 내과]\n★ 콧물/코막힘 감별 : 알레르기 비염, 감염 (상기도 감염, 급성 부비동염), 비감염 (혈관운동 비염, 비척수액 콧물, 약물유발)\n알레르기 비염 (Allergic rhinitis) : IgE 매개 염증반응에 의한 재채기, 콧물, 코막힘, 코가려움 - 하루 1시간 이상 증상\n3-4월 나무, 6-8월 잔디, 호미풀, 8-10월 쑥, 돼지풀\n진단 : 병력, specific IgE (ELISA, RAST), Allergic skin test (skin prick test - allergen specific IgE)\n치료 : 회피요법 (가장 중요), antihistamine (비페색은 효과 적다, 1세대 졸림), alpha-adrenergic agent, intranasal high-potency glucocorticoid (비페색에도 효과, 사실상 일차 치료제)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **틀리다. 정답은 5) 국소용 비강내 스테로이드제**이다. 회피요법은 보조적으로 필요하지만, 제시된 재채기·콧물·코막힘·소양감이 반복되는 알레르기 비염의 가장 효과적인 약물치료는 비강내 스테로이드다.  \n[보강] 비강내 스테로이드는 코막힘을 포함한 비염의 여러 증상을 동시에 개선하며, 2세대 항히스타민제보다 비폐색 조절이 우수하다. 단순히 MAST 양성이라는 이유만으로 탈감작요법을 일차 선택하지는 않는다. 알레르겐 면역요법은 임상적으로 관련된 알레르겐에 대한 회피와 약물치료에도 중등도 이상 증상이 조절되지 않거나 약물 부작용이 문제일 때 고려한다.[5-1] 일본 지침도 증상형에 따라 비강 스테로이드와 항히스타민제를 핵심 치료로 제시한다.[7-1..7-2]  \n[참고지침] 2018 International Consensus Statement on Allergy and Rhinology; 2017 EAACI 알레르겐 면역요법 지침; 2020 일본 알레르기 비염 지침.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "탈감작요법",
   "국소용 비강내 스테로이드제"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:26.503Z",
+   "chars": 507
+  }
+ ]
 }

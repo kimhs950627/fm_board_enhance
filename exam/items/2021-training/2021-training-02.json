@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "정답",
- "explanation": "[호흡기내과]\n★ 만성 기침 감별: (1) 흡연자인 경우 COPD, 폐암\n(2) 비흡연자인 경우 ACEi, Asthma, PND, NAEB (Non-asthmatic eosinophilic bronchitis), GERD\n가슴막 삼출액 (Pleural effusion) ddx.: 악성 흉수, 결핵, 류마티스성 흉수, SLE, 폐기종, 식도파열\n폐렴 (Pneumonia): 발열, 오한, 기침, 가래 (mucoid or purulent or blood-tinged), 호흡곤란, 소화기, 두통 등\n청진 crackle, 호흡수 증가, 혈압감소/의식 변화\n원인 - typical (S. pneumoniae), atypical (mycoplasma, legionella, chlamydia, virus, P. jiroveci)\n진단 - CXR (Lobar, Klebsiella, Broncho, Interstitial), 혈액 배양\n치료 - 항생제 - typical (amoxicillin, levofloxacin 등), atypical (Macrolide - erythromycin, clarithromycin, azithromycin)\n결핵 (Tuberculosis) : M. tuberculosis, 열이나 감염된 사람과 밀폐된 공간에 있었는가, 면역력 약한 아린이\n증상 - Fever, night sweat, weight loss, anorexia, general malaise, weakness, Cough, Sputum (초기 nonproductive -> 나중에 purulent sputum, blood streaking)\n진단 - CXR (upper lobe 의 infiltrate, cavity (air-fluid level)), AFB, Sputum culture & PCR (확진), Tuberculin test (screening)\n치료 - \"2HERZ + 4HER\" 2개월 INH, RFP, PZA, EMB -> 4개월 INH, RFP, EMB\n=> 결핵, 농양, 규폐증 r/o. 만성 기침 및 CT 소견에서 폐암?\n답 2) 폐암*** [확실하지 않습니다]",
- "explanation_source": "호흡기내과",
+ "explanation": "[호흡기내과]\n★ 만성 기침 감별: (1) 흡연자인 경우 COPD, 폐암\n(2) 비흡연자인 경우 ACEi, Asthma, PND, NAEB (Non-asthmatic eosinophilic bronchitis), GERD\n가슴막 삼출액 (Pleural effusion) ddx.: 악성 흉수, 결핵, 류마티스성 흉수, SLE, 폐기종, 식도파열\n폐렴 (Pneumonia): 발열, 오한, 기침, 가래 (mucoid or purulent or blood-tinged), 호흡곤란, 소화기, 두통 등\n청진 crackle, 호흡수 증가, 혈압감소/의식 변화\n원인 - typical (S. pneumoniae), atypical (mycoplasma, legionella, chlamydia, virus, P. jiroveci)\n진단 - CXR (Lobar, Klebsiella, Broncho, Interstitial), 혈액 배양\n치료 - 항생제 - typical (amoxicillin, levofloxacin 등), atypical (Macrolide - erythromycin, clarithromycin, azithromycin)\n결핵 (Tuberculosis) : M. tuberculosis, 열이나 감염된 사람과 밀폐된 공간에 있었는가, 면역력 약한 아린이\n증상 - Fever, night sweat, weight loss, anorexia, general malaise, weakness, Cough, Sputum (초기 nonproductive -> 나중에 purulent sputum, blood streaking)\n진단 - CXR (upper lobe 의 infiltrate, cavity (air-fluid level)), AFB, Sputum culture & PCR (확진), Tuberculin test (screening)\n치료 - \"2HERZ + 4HER\" 2개월 INH, RFP, PZA, EMB -> 4개월 INH, RFP, EMB\n=> 결핵, 농양, 규폐증 r/o. 만성 기침 및 CT 소견에서 폐암?\n답 2) 폐암*** [확실하지 않습니다]\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 2) 폐암**이다. 사진에서 우측 흉강에 큰 일측성 흉수가 보이고, CT에서는 우측 중심부 폐문 부위의 종괴 또는 기관지 폐쇄와 인접한 무기폐성 변화가 의심된다. 73세의 3개월 지속 기침과 반복되는 혈담은 폐암을 강하게 시사한다. 다만 영상만으로 조직형이나 악성 흉수를 확정할 수는 없다.\n\n[보강] 폐렴은 발열·급성 경과와 염증성 경화가 주된 소견이고, 폐농양은 두꺼운 벽의 공동과 공기-액체층이 전형적이다. 결핵은 상엽 공동, tree-in-bud 결절 또는 석회화 병변이 더 특징적이며, 규폐증은 양측 다발성 소결절과 석회화 림프절이 주된 소견이다. 이 사진은 대량 일측성 흉수와 중심부 폐쇄성 병변이 핵심이므로 폐암이 가장 타당하다. 실제 진료에서는 흉수 천자·세포검사와 기관지내시경 조직검사가 권고된다.[27-1][27] [3]\n\n[참고지침] 「2018 Korean Clinical Imaging Guideline for Hemoptysis」(2018), Pan-Asian adapted ESMO Clinical Practice Guidelines for metastatic NSCLC(2018), British Thoracic Society Guideline for Pleural Disease(2023).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "호흡기내과+vera",
  "images_hint": [
   "흉부 X-선 및 컴퓨터단층촬영 사진"
  ],
@@ -42,5 +42,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2021-training/p0002-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:44:15.771Z",
+   "chars": 651
+  }
  ]
 }

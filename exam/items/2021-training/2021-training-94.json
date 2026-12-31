@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "[소화기내과]\n★ 구토 감별진단: 소아(날문협착증, 장중첩증), 신경(BPPV, 뇌수막염, 뇌출혈), 정신(신경성 폭식증), 감염(식중독, 급성 담낭염), 염증/폐색(위염, 위궤양, 십이지장 궤양, 위암)\n기계적 장폐색 mechanical ileus\n- 이전 복부 수술 이력, 조용한 기간 사이 두고 점점 강해지는 장음\n- AXR : step ladder sign cf. adynamic ileus : 같은 높이\n- tx. : 보존적 치료 (감압 NG tube, 수분 전해질 보충), 완전 폐색시에는 반드시 수술\n수술 필요한 경우 - strangulation, peritoneal irritation signs, incarcerated external hernia, midgut volvulus\ncf. 가스 아예 안보이면 완전 장폐색 의심\ncf. 커피콩 모양 종괴: 궤양성 담낭 담낭염\n=> old age, AXR 에서 air-fluid level 로 mechanical ileus 소견, post-op 소견이라 하기엔 40년 전이라 오래 되기도 했고, multiple mass 확인되는 것으로 미루어 보아 cancer 일 가능성 높음.",
- "explanation_source": "원문",
+ "explanation": "[소화기내과]\n★ 구토 감별진단: 소아(날문협착증, 장중첩증), 신경(BPPV, 뇌수막염, 뇌출혈), 정신(신경성 폭식증), 감염(식중독, 급성 담낭염), 염증/폐색(위염, 위궤양, 십이지장 궤양, 위암)\n기계적 장폐색 mechanical ileus\n- 이전 복부 수술 이력, 조용한 기간 사이 두고 점점 강해지는 장음\n- AXR : step ladder sign cf. adynamic ileus : 같은 높이\n- tx. : 보존적 치료 (감압 NG tube, 수분 전해질 보충), 완전 폐색시에는 반드시 수술\n수술 필요한 경우 - strangulation, peritoneal irritation signs, incarcerated external hernia, midgut volvulus\ncf. 가스 아예 안보이면 완전 장폐색 의심\ncf. 커피콩 모양 종괴: 궤양성 담낭 담낭염\n=> old age, AXR 에서 air-fluid level 로 mechanical ileus 소견, post-op 소견이라 하기엔 40년 전이라 오래 되기도 했고, multiple mass 확인되는 것으로 미루어 보아 cancer 일 가능성 높음.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **5번은 시험 의도상 맞다.** 새 정답은 **5) malignant bowel obstruction(악성 장폐색)**이다. 사진은 여러 소장 고리의 확장과 계단식 공기-액체층을 보여 기계적 장폐색에 합당하다. 다만 단순 복부 X선만으로 악성 원인을 확정할 수는 없다.\n\n[보강] **수술 직후가 아니므로 postoperative ileus는 부적절**하고, paralytic ileus는 전반적 장마비로서 국소적 전이점 없이 장 전체가 균일하게 팽창하는 양상이 보통이다. 담석성 장폐색이라면 폐색과 함께 장외 담석·담도공기(pneumobilia)가 Rigler 3징으로 나타나야 하나 사진에 뚜렷하지 않다. 40년 전 충수절제술 후 유착성 소장폐색도 중요한 감별이지만 보기에는 없으며, 복부의 여러 종괴는 악성 장폐색 또는 복막 전이를 시사한다. 확진과 원인·허혈 평가는 조영증강 복부 CT가 필요하다.[6]\n\n[참고지침] 한국 지침은 확인되지 않아, **WSES 복강표면 악성종양 응급수술 지침 2026**, **WSES 소장폐색 지침 2021**, **ACR Suspected Small-Bowel Obstruction 기준 2020**을 참고하였다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "복부 X-선 사진 두 장"
  ],
@@ -42,5 +42,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2021-training/p0116-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:03.928Z",
+   "chars": 606
+  }
  ]
 }

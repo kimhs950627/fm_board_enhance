@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "원문 답",
- "explanation": "[신경과]\n★ 실신 감별진단: ANS (미주신경성 실신, 기립성 저혈압, 배뇨 실신), 순환기 (MI, HCMP, 부정맥, 빈혈, 대동맥박리), 뇌 (SAH, TIA, Epilepsy), 내분비 (저혈당), 정신 (공황장애, 과다환기증후군)\n미주신경성 실신 (Vasovagal syncope) : 매우 덥거나 혼잡한 환경, 음주, 피로, 통증, 공복시 등등\n검사 - Head-up tilt test\n치료 - 주의, 베타차단제, SSRI, bupropion, 재발시 dual chamber pacemaker\n답: 1) tilt table test",
- "explanation_source": "신경과",
+ "explanation": "[신경과]\n★ 실신 감별진단: ANS (미주신경성 실신, 기립성 저혈압, 배뇨 실신), 순환기 (MI, HCMP, 부정맥, 빈혈, 대동맥박리), 뇌 (SAH, TIA, Epilepsy), 내분비 (저혈당), 정신 (공황장애, 과다환기증후군)\n미주신경성 실신 (Vasovagal syncope) : 매우 덥거나 혼잡한 환경, 음주, 피로, 통증, 공복시 등등\n검사 - Head-up tilt test\n치료 - 주의, 베타차단제, SSRI, bupropion, 재발시 dual chamber pacemaker\n답: 1) tilt table test\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 정답은 **1) tilt table test**이다. 병력상 배뇨 상황에서 발생한 실신, 반복되는 전실신, 휴식으로 호전되는 전구증상은 반사성 또는 기립성 실신을 시사한다.  \n[보강] 실제 진료에서는 먼저 병력·신체진찰, 기립혈압 및 12유도 심전도를 시행해야 한다. 이 평가에서 진단이 불명확하고 심장질환이 의심되지 않으면 tilt table test가 적절하다. Holter 검사는 두근거림이나 부정맥성 실신이 의심될 때 증상 빈도에 맞추어 선택하며, 뇌 CT는 국소 신경학적 이상이나 두부외상이 없으면 적응증이 아니다. 운동 중 실신이었다면 심초음파와 운동부하검사가 우선된다.[10][17]  \n[참고지침] 2018 ESC Syncope Practical Instructions; 2017 ACC/AHA/HRS Syncope Guideline; 2024 HRS Arrhythmias in Athletes Consensus.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "신경과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "Holter monitoring",
   "brain CT"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:55:55.752Z",
+   "chars": 485
+  }
+ ]
 }

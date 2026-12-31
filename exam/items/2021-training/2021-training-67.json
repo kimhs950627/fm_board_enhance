@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문 답",
- "explanation": "[비뇨의학과]\n급성 전립선염 acute prostatitis\n- sx. : 고열, 오한, 하부요통, 빈뇨 등 소변 증상\n- dx. : 그냥 요배양- 마사지X\n- tx. : fluoroquinolone (levofloxacin), azithromycin, doxycycline / 중등도 박테림, po ciprofloxacin 6주\n**가가이 6주임\n전뇨 있으면 알파차단제",
- "explanation_source": "원문",
+ "explanation": "[비뇨의학과]\n급성 전립선염 acute prostatitis\n- sx. : 고열, 오한, 하부요통, 빈뇨 등 소변 증상\n- dx. : 그냥 요배양- 마사지X\n- tx. : fluoroquinolone (levofloxacin), azithromycin, doxycycline / 중등도 박테림, po ciprofloxacin 6주\n**가가이 6주임\n전뇨 있으면 알파차단제\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 5는 틀리다. 새 정답은 **3) ciprofloxacin 2주**이다. 발열·오한·빈뇨·회음부 통증과 농뇨를 보이는 급성 세균성 전립선염으로, levofloxacin 6주는 주로 만성 세균성 전립선염에 해당하는 기간이다.\n\n[보강] 급성 전립선염은 치료 전 소변배양과 혈액배양을 시행하며 전립선 마사지는 균혈증 위험 때문에 피한다. 전립선 조직 침투가 좋은 fluoroquinolone 또는 trimethoprim-sulfamethoxazole이 사용되며, 일반적으로 2~4주 치료한다. 따라서 보기 중 ciprofloxacin 2주가 가장 적절하다. 중증 패혈증, 구토 또는 요폐가 있으면 초기 정맥 항생제와 입원이 필요하고, 48~72시간 내 호전이 없으면 전립선 농양을 영상검사로 배제한다.[6][7]\n\n[참고지침] IDSA 복잡성 요로감염 지침, 2025/2026; WHO AWaRe 항생제 지침, 2024; AJKD Urinary Tract Infections Core Curriculum, 2024.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "활력징후 모니터 화면"
  ],
@@ -43,5 +43,14 @@
   "levofloxacin 6주"
  ],
  "rewrite": "ok",
- "image_note": "그림(원문 참조): 활력징후 모니터 화면"
+ "image_note": "그림(원문 참조): 활력징후 모니터 화면",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:56:56.225Z",
+   "chars": 526
+  }
+ ]
 }

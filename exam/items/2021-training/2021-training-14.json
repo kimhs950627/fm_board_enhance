@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[감염내과]\n옴 (Scabies) : 굴 (burrow), 밤에 심해지는 가려움증, 손가락 사이, 배꼽 주위, 겨드랑이\n치료 : 피메트린 (permethrin) 1st, Ivermectin, Lindane 2nd\n답: 5) 5% permethrin 크림 전신도포",
- "explanation_source": "감염내과",
+ "explanation": "[감염내과]\n옴 (Scabies) : 굴 (burrow), 밤에 심해지는 가려움증, 손가락 사이, 배꼽 주위, 겨드랑이\n치료 : 피메트린 (permethrin) 1st, Ivermectin, Lindane 2nd\n답: 5) 5% permethrin 크림 전신도포\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) 5% permethrin 크림 전신도포**이다. 야간 소양감, 굴, 전형적 분포 및 가족 내 동시 발생은 옴에 합당하다.  \n[보강] 5% permethrin은 목 아래 전신에 바르고 일반적으로 8~14시간 후 씻어내며, 알이 완전히 제거되지 않을 수 있어 7일 후 반복 도포를 고려한다. 손가락 사이, 손톱 밑, 외음부·둔부, 배꼽 주변까지 빠짐없이 도포해야 하며 병변 부위만 바르는 것은 부적절하다. 가족과 밀접 접촉자는 증상이 없어도 동시에 치료하고, 의복·침구는 고온 세탁 또는 72시간 이상 격리한다. 치료 후 2주 이내 가려움은 지속될 수 있다.[3][42]  \n[참고지침] CDC Sexually Transmitted Infections Treatment Guidelines, 2021; NICE scabies management recommendations; International Alliance for the Control of Scabies 기준.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "감염내과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "국소 스테로이드제 전신도포",
   "5% permethrin 크림 전신도포"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:55:12.579Z",
+   "chars": 516
+  }
+ ]
 }

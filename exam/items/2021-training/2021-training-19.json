@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "설사 (Diarrhea) : 수양성 (Norovirus, Rotavirus / S. aureus, ETEC, vibrio cholerae), 혈성/점액성 (Shigella, Salmonella, EHEC, vibrio parahaemolyticus, C. difficile)\n(1) 수양성 : Rota (소아; 겨울/봄, 미열 이후 물 같은 설사), Noro (성인에서 집단 발병, 증상은 1-3일 only)\n(2) 혈성/점액성 : Shigella, Salmonella (Tenesmus, 직장 점혈), Campylobacter (닭고기)\ncf. 설사의 대증요법 : Bismuth, Smecta, Loperamide - 항생제 ciprofloxacin\n위막성 대장염 (Pseudomembranous colitis) : 항생제 복용 후 설사, C. difficile",
- "explanation_source": "원문",
+ "explanation": "설사 (Diarrhea) : 수양성 (Norovirus, Rotavirus / S. aureus, ETEC, vibrio cholerae), 혈성/점액성 (Shigella, Salmonella, EHEC, vibrio parahaemolyticus, C. difficile)\n(1) 수양성 : Rota (소아; 겨울/봄, 미열 이후 물 같은 설사), Noro (성인에서 집단 발병, 증상은 1-3일 only)\n(2) 혈성/점액성 : Shigella, Salmonella (Tenesmus, 직장 점혈), Campylobacter (닭고기)\ncf. 설사의 대증요법 : Bismuth, Smecta, Loperamide - 항생제 ciprofloxacin\n위막성 대장염 (Pseudomembranous colitis) : 항생제 복용 후 설사, C. difficile\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) pseudomembranous colitis**이다. 항생제 투여 7일 후 발생한 발열·복통·다량의 수양성 설사는 *Clostridioides difficile* 감염에 합당하다.  \n[보강] 기존 해설의 “C. difficile은 혈성·점액성 설사”라는 분류는 부정확하다. 전형적으로 항생제 이후 수양성 설사를 일으키며, 확진은 호환되는 증상과 대변 독소검사 또는 핵산증폭검사의 조합으로 판단한다. WBC 14,600/mm³, creatinine 1.25 mg/dL이면 IDSA 기준상 중증 기준인 WBC 15,000 이상 또는 creatinine 1.5 이상에는 해당하지 않는다. 초기 비전격성 감염은 fidaxomicin 또는 경구 vancomycin이 우선이다.[8][11]  \n[참고지침] IDSA/SHEA Clostridioides difficile Guideline 2021; AGA Clinical Practice Update 2026.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -32,5 +32,14 @@
   "pseudomembranous colitis"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['1.25', '11.4', '134', '14600', '175000'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['1.25', '11.4', '134', '14600', '175000'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:55:19.901Z",
+   "chars": 506
+  }
+ ]
 }

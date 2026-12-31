@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "해설",
- "explanation": "[소화기내과]\n지방간(Fatty liver) : 중상은 기저 질환에 따라 다름 - 술, 당뇨, 비만, 영양 실조, 간기능 문제\n진단: US (고에코성 간), CT (저음영), 생검 (진단 확실치 않을 때)\nNAFLD (Non Alcoholic Fatty Liver Disease) : 비만, 당뇨, 음주 안하는 환자에서 알코올 지방간과 비슷한 소견\nAST/ALT 경향 상승, US 상 전반적 고에코간 - 치료는 체중 감소 등 LSM\nTransient elastography, an enhanced form of ultrasound that measures the stiffness of your liver. Liver stiffness indicates fibrosis or scarring.\n답: 5) transient elastography",
- "explanation_source": "원문",
+ "explanation": "[소화기내과]\n지방간(Fatty liver) : 중상은 기저 질환에 따라 다름 - 술, 당뇨, 비만, 영양 실조, 간기능 문제\n진단: US (고에코성 간), CT (저음영), 생검 (진단 확실치 않을 때)\nNAFLD (Non Alcoholic Fatty Liver Disease) : 비만, 당뇨, 음주 안하는 환자에서 알코올 지방간과 비슷한 소견\nAST/ALT 경향 상승, US 상 전반적 고에코간 - 치료는 체중 감소 등 LSM\nTransient elastography, an enhanced form of ultrasound that measures the stiffness of your liver. Liver stiffness indicates fibrosis or scarring.\n답: 5) transient elastography\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **틀렸다. 새 정답은 2) liver CT**이다. 문제의 “중등도”가 지방 침착의 정도를 의미한다면, 보기 중 이를 확인하는 검사는 간 CT이다. 5) transient elastography는 주로 간경직도와 섬유화를 평가하며 지방간의 중증도 자체를 직접 판정하는 검사가 아니다.  \n[보강] 이 환자는 체질량지수 약 26, 공복혈당장애, 고중성지방혈증과 지방간이 있어 현재 용어로는 대사이상 관련 지방간질환(MASLD)이 우선이다. 다만 CT도 방사선과 조영제 부담이 있어 일상적인 지방량 정량검사로 권장되지는 않는다. 지방량 정량에는 MRI-PDFF가 가장 정확하지만 보기에는 없다. 실제 임상에서는 FIB-4를 먼저 계산하고, 섬유화 위험 평가를 위해 transient elastography를 순차적으로 시행한다. 따라서 기존 해설처럼 5번을 “중등도 지방간 확인”의 정답으로 설명한 것은 검사 목적을 혼동한 것이다.[36][39][50]  \n[참고지침] 대한간학회(KASL) 만성 간질환 비침습적 간섬유화 검사 지침(2024); EASL-EASD-EASO MASLD 지침(2024); 아시아태평양 간학회 MAFLD 지침(2025).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -33,5 +33,14 @@
   "transient elastography"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['103', '120', '135', '280', '34'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['103', '120', '135', '280', '34'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:57:44.728Z",
+   "chars": 602
+  }
+ ]
 }

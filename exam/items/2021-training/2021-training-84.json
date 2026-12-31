@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "해설",
- "explanation": "[외과]\n1주일 전 복부 대동맥류 수술 과거력, 복통, 등으로 방사-> Abdominal aorta aneurysm rupture 재발\n복부 대동맥류 (Abdominal aortic aneurysm, AAA) : 나이 많은 남자, 신동맥 아래에서 호발\n증상: 대부분 무증상, 진찰에서 palpable, pulsatile, nontender mass, 종종 있으면 rupture 예고 (응급)\n진단: x-ray, USG (선별 검사, 추적관찰), CT with contrast, MRI\n=> 응급이므로 CT\n답: 5) 복부 컴퓨터단층촬영 혈관조영술",
- "explanation_source": "원문",
+ "explanation": "[외과]\n1주일 전 복부 대동맥류 수술 과거력, 복통, 등으로 방사-> Abdominal aorta aneurysm rupture 재발\n복부 대동맥류 (Abdominal aortic aneurysm, AAA) : 나이 많은 남자, 신동맥 아래에서 호발\n증상: 대부분 무증상, 진찰에서 palpable, pulsatile, nontender mass, 종종 있으면 rupture 예고 (응급)\n진단: x-ray, USG (선별 검사, 추적관찰), CT with contrast, MRI\n=> 응급이므로 CT\n답: 5) 복부 컴퓨터단층촬영 혈관조영술\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) 복부 컴퓨터단층촬영 혈관조영술(CTA)**이다. 이 환자는 대동맥류 수술 후, 심방세동과 급성 복통·혈변·복부팽만·진찰 소견에 비해 심한 통증을 보여 **급성 장간막허혈**, 특히 상장간막동맥 색전 또는 수술 후 비폐색성 허혈을 우선 의심한다.  \n[보강] 아밀라아제·LDH·CK 상승은 장허혈에서도 나타날 수 있으나 진단 확정 검사는 아니다. Duplex 스캔은 급성 장간막허혈에서 말초 혈관을 충분히 평가하기 어려워 적절하지 않다. 복막자극징후가 없어도 배제되지 않으며, 의심 즉시 조영 CTA를 시행한다. CTA에서 장벽 조영감소, 장벽 내 가스, 문맥가스 등이 보이면 장괴사 가능성이 높아 즉시 혈관외과·외과 협진이 필요하다.[66][69][89]  \n[참고지침] 2024 ESC 말초동맥·대동맥질환 지침; 2022 ACR 장간막허혈 영상 적정성 기준; ESTES acute mesenteric ischaemia 지침(2016).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -33,5 +33,14 @@
   "복부 컴퓨터단층촬영 혈관조영술"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['112', '115', '14.3', '15800', '20'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['112', '115', '14.3', '15800', '20'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:57:44.719Z",
+   "chars": 498
+  }
+ ]
 }

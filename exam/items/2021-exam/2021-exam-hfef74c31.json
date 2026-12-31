@@ -5,8 +5,8 @@
  "options": [],
  "answer": "갑상선 항진증, 당뇨",
  "answer_source": "원문표시",
- "explanation": "의도하지 않은 체중 감소는 갑상선 기능항진증과 당뇨병을 함께 감별해야 한다. 갑상선 기능항진증은 체중 감소, 더위 민감성, 빈맥, 손 떨림, 불안 등으로 의심하고 TSH와 Free T4로 평가한다. 당뇨병은 다음, 다뇨, 다식 등과 함께 혈당 검사로 확인하며, 두 질환 모두 체중 감소의 흔한 내분비 원인이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "의도하지 않은 체중 감소는 갑상선 기능항진증과 당뇨병을 함께 감별해야 한다. 갑상선 기능항진증은 체중 감소, 더위 민감성, 빈맥, 손 떨림, 불안 등으로 의심하고 TSH와 Free T4로 평가한다. 당뇨병은 다음, 다뇨, 다식 등과 함께 혈당 검사로 확인하며, 두 질환 모두 체중 감소의 흔한 내분비 원인이다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다**. 보기가 복원되지 않았으나, 체중 감소의 대표적 내분비 감별은 **갑상선기능항진증과 당뇨병**이다. 따라서 개념상 정답은 기존 답안과 같다.\n\n[보강] 갑상선기능항진증은 더위불내성, 발한, 떨림, 빈맥, 불안, 설사와 함께 나타날 수 있어 갑상선자극호르몬(TSH)과 유리 티록신(Free T4)을 확인한다. 당뇨병은 다뇨·다음·다식, 탈수 또는 반복 감염이 동반될 수 있어 혈당과 당화혈색소를 평가한다. 실제 진료에서는 악성종양, 만성감염, 위장관 질환, 우울증·섭식장애, 약물 및 물질사용도 체중 감소 정도와 경과에 따라 감별한다.\n\n[참고지침] American Diabetes Association, Standards of Care in Diabetes—2027; 의도하지 않은 체중 감소에 대한 일반 내과적 평가 원칙.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "살 빠지는 여자 2가지 감별진단 (족보)",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['2'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['2'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:42:56.734Z",
+   "chars": 427
+  }
+ ]
 }

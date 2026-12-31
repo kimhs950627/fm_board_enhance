@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "답 변경 2023/01/27",
- "explanation": "게실염(Diverticulitis) : 대장 부위 돌로 혈액 순환 장애 - diverticula 내에서 염증 반응, 출혈, 천공 - 증상: 복통, 고열, 항문 출혈 진단 - CT (가장 유용, pericolic abscess, 대장벽 비후 (>4mm), Barium enema, colonoscopy (천공 가능성 있어 금검사에서는 금기) 치료 - 무증상이면 치료, 대부분 내과적 치료 bowel rest, IV fluid, anti * Anti : Trimethoprim/Sulfamethoxazole or (Ciprofloxacin + Metronidazole) +- Ampicillin 대장게실염 항생제 치료 [2022 FM Board review 3권 소화기 p.89] - 외래: ciprofloxacin, metronidazole or amoxicillin/clavulanate - 입원: ceftriaxone, metronidazole, 단일로 piperacillin/tazobactam (타조신)",
- "explanation_source": "소화기내과",
+ "explanation": "게실염(Diverticulitis) : 대장 부위 돌로 혈액 순환 장애 - diverticula 내에서 염증 반응, 출혈, 천공 - 증상: 복통, 고열, 항문 출혈 진단 - CT (가장 유용, pericolic abscess, 대장벽 비후 (>4mm), Barium enema, colonoscopy (천공 가능성 있어 금검사에서는 금기) 치료 - 무증상이면 치료, 대부분 내과적 치료 bowel rest, IV fluid, anti * Anti : Trimethoprim/Sulfamethoxazole or (Ciprofloxacin + Metronidazole) +- Ampicillin 대장게실염 항생제 치료 [2022 FM Board review 3권 소화기 p.89] - 외래: ciprofloxacin, metronidazole or amoxicillin/clavulanate - 입원: ceftriaxone, metronidazole, 단일로 piperacillin/tazobactam (타조신)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 답 **맞음: 4) piperacillin-tazobactam**. 복잡성 게실염이 의심될 때 적절한 정맥 항생제다.[7]\n\n[보강] 사진에서 좌측 대장 주변 염증과 둥근 액체 저류가 보여 **농양 동반 게실염이 의심**되나, 제한된 영상만으로 확진하거나 크기를 측정하기는 어렵다. 영상 판독 확인과 입원·외과 평가가 필요하다. 농양 크기와 접근성에 따라 배액을 고려하고, 악화하거나 범발성 복막염이 생기면 긴급 수술 평가가 필요하다.[13][10]\n\n5번 cefoxitin도 혐기성균을 포함한 복강 내 감염에 사용되므로 metronidazole 병용은 중복될 수 있으나, 5번을 무조건 무효로 볼 수 없어 단일정답 문항으로는 다소 모호하다.[1]\n\n기존 해설의 “무증상이면 치료”는 오류다. 무증상 게실증은 치료가 필요하지 않다.[18] 반복 혈변과 빈혈이 있어 회복 후 대장내시경으로 악성종양을 배제해야 한다.[8]\n\n[참고지침] 세계응급외과학회 급성 대장 게실염 지침 2020; 미국소화기학회 대장 게실염 임상지침 2026. 국내 지침은 검색 결과에서 확인되지 않았다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "소화기내과+vera",
  "images_hint": [
   "복부 CT 이미지 - 축면과 관상면"
  ],
@@ -44,5 +44,14 @@
   "piperacillin-tazobactam",
   "cefoxitin + metronidazole"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:45:00.656Z",
+   "chars": 555
+  }
+ ]
 }

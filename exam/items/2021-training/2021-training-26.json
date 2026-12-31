@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "[비뇨의학과] PSA normal range : 4.0ng/mL 미만; PSA 수치가 10.0ng/mL 가 넘다면 전립선 암의 위험도가 있음을 의미합니다. 4.0 ng/mL 에서 10.0 ng/mL 사이의 수치는 전립선 암(미국암학회에 따르면, 25% 정도), 양성 전립선비대증 또는 전립선염을 가리킵니다. free PSA 검사를 통해 유리형의 증간 여부를 백분율(free/total PSA 율)로 확인하며, 그 비율이 25% 이하인 경우에는 전립선암을 최종적으로 판단하는 전립선 조직검사를 시행 (전립선암에서는 더 많이 결합하기 때문임) 전립선암(전립선암, Prostate cancer) : peripheral zone m/c, 초기 무증상, 뼈에 대한 혈행성 전이 진단 : 직장수지검사(DRE), PSA (3-4ng/mL 이상인 경우 생검 시행), TRUS (transrectal US, TRUS-guided biopsy, 12 sites) 치료 : 국소 전립선암인 경우 근치전립선절제술, 재발 전이면 RT, CTx cf. PSA : 전립선암 종양 표지자- 전립선 비대증, 전립선염에서도 상승 가능, DRE, massage 때문에도 상승 가능 cf. Gleason's score : 전립선암의 예후 인자, 12 sites biopsy 중에서 가장 많이 나타나는 + 그 다음 많이 나타나는 양상의 분화도를 합친 숫자 => 25% 미만이므로 조직 검사 시행, 초음파 답. 2) 전립선 초음파",
- "explanation_source": "비뇨의학과",
+ "explanation": "[비뇨의학과] PSA normal range : 4.0ng/mL 미만; PSA 수치가 10.0ng/mL 가 넘다면 전립선 암의 위험도가 있음을 의미합니다. 4.0 ng/mL 에서 10.0 ng/mL 사이의 수치는 전립선 암(미국암학회에 따르면, 25% 정도), 양성 전립선비대증 또는 전립선염을 가리킵니다. free PSA 검사를 통해 유리형의 증간 여부를 백분율(free/total PSA 율)로 확인하며, 그 비율이 25% 이하인 경우에는 전립선암을 최종적으로 판단하는 전립선 조직검사를 시행 (전립선암에서는 더 많이 결합하기 때문임) 전립선암(전립선암, Prostate cancer) : peripheral zone m/c, 초기 무증상, 뼈에 대한 혈행성 전이 진단 : 직장수지검사(DRE), PSA (3-4ng/mL 이상인 경우 생검 시행), TRUS (transrectal US, TRUS-guided biopsy, 12 sites) 치료 : 국소 전립선암인 경우 근치전립선절제술, 재발 전이면 RT, CTx cf. PSA : 전립선암 종양 표지자- 전립선 비대증, 전립선염에서도 상승 가능, DRE, massage 때문에도 상승 가능 cf. Gleason's score : 전립선암의 예후 인자, 12 sites biopsy 중에서 가장 많이 나타나는 + 그 다음 많이 나타나는 양상의 분화도를 합친 숫자 => 25% 미만이므로 조직 검사 시행, 초음파 답. 2) 전립선 초음파\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **틀리다. 새 정답은 4번 전립선 자기공명영상촬영**이다. 전립선 초음파만으로는 암 위험을 적절히 분류하거나 조직검사 필요성을 결정하기 어렵다.  \n[보강] 65세 무증상 남성에서 PSA가 4.47에서 5.16 ng/mL로 상승했고 유리 PSA 비율이 7.36%로 낮아 임상적으로 의미 있는 전립선암 위험이 높다. 이미 반복 검사로 상승이 확인된 상황에서는 다중매개변수 MRI를 먼저 시행하고, PI-RADS 4–5이면 표적 및 필요 시 체계적 생검을 권고한다. PI-RADS 3은 PSA 밀도와 직장수지검사 등 위험인자를 함께 판단한다. 단순 추적검사만 하는 5번도 부적절하다.[8]  \n[참고지침] ESMO 전립선암 진료지침(2025), AUA/SUO 전립선암 조기진단 지침(2026), Pan-Asian adapted ESMO 지침(2022).[4][22]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "비뇨의학과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "전립선 자기공명영상촬영",
   "3개월 후 전립선 특이항원 재검사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:40.569Z",
+   "chars": 442
+  }
+ ]
 }

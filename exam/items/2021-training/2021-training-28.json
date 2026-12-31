@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[순환기내과]\n★ 고혈압 감별진단: 본태성, 백의, 이차성 (만성 신부전, 신동맥 협착 / 갑상선 항진증 / 원발성 알도스테론증, 쿠싱증후군, 크롬세포친화종), 기타 (약물, 폐경)\n고혈압 (Hypertension) : 치료 - \"ABCD\" ACEI/ARB, BB, CCB, Diuretics\nDiuretics - Vasodilation\nACEI/ARB - 부작용 dry cough, angioedema, hyperkalemia\nAldosterone antagonist (Spironolactone, Eplerenone) - 부작용 gynecomastia, impotence\nBB - 부작용 diabetogenic potential ; 금기 - asthma, COPD, sick sinus syndrome\nCCB - 부작용 flushing, headache, edema\n=> 2개월 전 amlodipine 추가하고 1개월 전부터 부종 발생 -> 약물 유발 부종",
- "explanation_source": "원문",
+ "explanation": "[순환기내과]\n★ 고혈압 감별진단: 본태성, 백의, 이차성 (만성 신부전, 신동맥 협착 / 갑상선 항진증 / 원발성 알도스테론증, 쿠싱증후군, 크롬세포친화종), 기타 (약물, 폐경)\n고혈압 (Hypertension) : 치료 - \"ABCD\" ACEI/ARB, BB, CCB, Diuretics\nDiuretics - Vasodilation\nACEI/ARB - 부작용 dry cough, angioedema, hyperkalemia\nAldosterone antagonist (Spironolactone, Eplerenone) - 부작용 gynecomastia, impotence\nBB - 부작용 diabetogenic potential ; 금기 - asthma, COPD, sick sinus syndrome\nCCB - 부작용 flushing, headache, edema\n=> 2개월 전 amlodipine 추가하고 1개월 전부터 부종 발생 -> 약물 유발 부종\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) 약물 유발 부종**이다. 양측 하지 부종이 amlodipine 추가 후 발생했고, 다른 심부전·신부전 소견보다 시간적 연관성이 뚜렷하다.  \n[보강] Amlodipine 같은 dihydropyridine계 칼슘통로차단제는 용량 의존적으로 발목·하지 부종을 유발한다. 2025년 미국 고혈압 지침도 amlodipine의 대표적 이상반응으로 하지 부종을 명시한다.[3-1] 22개 무작위시험 메타분석에서도 amlodipine군의 부종은 위약군보다 많았다(16.6% 대 6.2%; RR 2.90).[27-1] 이 부종은 체액 과다보다 모세혈관 정수압 증가가 주된 기전이므로 이뇨제보다 감량·중단 또는 다른 약제로 변경을 우선 고려한다.  \n[참고지침] 2025 AHA/ACC 성인 고혈압 지침; 2019 amlodipine 이상반응 메타분석.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -31,5 +31,14 @@
   "약물 유발 부종"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['amlodipine', 'telmisartan'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['amlodipine', 'telmisartan'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:26.493Z",
+   "chars": 442
+  }
+ ]
 }

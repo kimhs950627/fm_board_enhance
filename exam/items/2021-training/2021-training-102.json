@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "해설",
- "explanation": "[알레르기 내과 / 응급의학과]\n아나필락시스 (Anaphylaxis) : urticaria + angioedema, laryngeal edema, 저혈압, 쇼크, 빈맥\ncf. 감별진단 : vasovagal syncope - 대개 서맥 동반\n치료 - Epinephrine 1:1,1000 SC/IM 0.3~0.5mg (SC 도 가능함)\n답. 5) epinephrine 피하주사",
- "explanation_source": "알레르기 내과 / 응급의학과",
+ "explanation": "[알레르기 내과 / 응급의학과]\n아나필락시스 (Anaphylaxis) : urticaria + angioedema, laryngeal edema, 저혈압, 쇼크, 빈맥\ncf. 감별진단 : vasovagal syncope - 대개 서맥 동반\n치료 - Epinephrine 1:1,1000 SC/IM 0.3~0.5mg (SC 도 가능함)\n답. 5) epinephrine 피하주사\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **약제 선택은 맞지만 투여경로가 틀렸다. 새 정답은 5) epinephrine의 근육주사(IM)**이다. 벌에 쏘인 뒤 안면부종과 호흡곤란이 발생했으므로 아나필락시스이며, 보기의 ‘피하주사’는 현재 권고 경로가 아니다.  \n[보강] 에피네프린은 대퇴 전외측에 즉시 근육주사하며, 성인은 일반적으로 0.01 mg/kg, 최대 0.5 mg을 사용하고 반응이 불충분하면 5–15분 간격으로 반복한다. 살부타몰은 기관지경련의 보조치료일 뿐 에피네프린을 대체하지 못하고, prednisone은 작용이 늦어 초기 치료제가 아니다. 정맥주사는 불응성 쇼크 등에서 숙련자가 모니터링 하에 시행한다.[33][34]  \n[참고지침] European Academy of Allergy and Clinical Immunology 아나필락시스 지침 2021; European Resuscitation Council 지침 2021·2025; American Academy of Allergy, Asthma & Immunology 아나필락시스 실무지침 2023.[33][34][57]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "알레르기 내과 / 응급의학과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -37,5 +37,14 @@
   "prednisone 근육주사",
   "epinephrine 피하주사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:44:36.648Z",
+   "chars": 551
+  }
+ ]
 }

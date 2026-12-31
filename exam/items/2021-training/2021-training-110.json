@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[내분비내과]\n당뇨병의 진단 기준: (1) HbA1c > 6.5% (2) 공복혈당 > 126mg/dL (3) 75g OGTT 2시간 후 plasma glucose > 200mg/dL (4) random blood glucose > 200 + 고혈당의 전형적 증상 (다뇨, 다뇨, 체중감소)\n(1)~(3) 은 재검을 통해 확진 - 2개 이상일 경우 재검할 때는 둘 중 정상치보다 높았던 값을 재검\n답. 1) 당화혈색소 재검*",
- "explanation_source": "KMC",
+ "explanation": "[내분비내과]\n당뇨병의 진단 기준: (1) HbA1c > 6.5% (2) 공복혈당 > 126mg/dL (3) 75g OGTT 2시간 후 plasma glucose > 200mg/dL (4) random blood glucose > 200 + 고혈당의 전형적 증상 (다뇨, 다뇨, 체중감소)\n(1)~(3) 은 재검을 통해 확진 - 2개 이상일 경우 재검할 때는 둘 중 정상치보다 높았던 값을 재검\n답. 1) 당화혈색소 재검*\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **1) 당화혈색소 재검**이 맞다. 새 정답도 **1) 당화혈색소 재검**이다.  \n[보강] 당화혈색소 6.8%는 당뇨병 진단 기준인 6.5% 이상이지만, 공복혈장포도당 112 mg/dL은 당뇨병 범위가 아니다. 고혈당 증상이 없는 경우 서로 다른 검사 결과가 불일치하면 진단 기준을 넘은 검사, 즉 당화혈색소를 반복 검사하여 확인한다. 재검에서도 6.5% 이상이면 당뇨병으로 진단하며, 정상으로 나오면 공복혈당 또는 75-g 경구당부하검사로 재평가할 수 있다. 당화알부민은 일반적인 확진검사가 아니다.[3]  \n[참고지침] 미국당뇨병학회 당뇨병 표준진료지침(2027), 미국임상내분비학회 당뇨병 포괄관리지침(2022).[14]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -31,5 +31,14 @@
   "당화알부민 검사"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['1.2', '112', '14', '25', '35'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['1.2', '112', '14', '25', '35'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:54:51.773Z",
+   "chars": 366
+  }
+ ]
 }

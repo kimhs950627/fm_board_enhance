@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "천식 치료는 증상 빈도와 악화 위험에 따라 step 1~5로 단계화한다. 초치료는 대부분 step 1의 필요 시 저용량 ICS-formoterol로 시작하지만 폐기능 저하나 야간 각성이 있으면 step 3 이상을 고려한다. 흡입 스테로이드가 근본 치료이며 류코트리엔 조절제와 생물학적 제제를 중증 호산구성 천식 등에 사용한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "천식 치료는 증상 빈도와 악화 위험에 따라 step 1~5로 단계화한다. 초치료는 대부분 step 1의 필요 시 저용량 ICS-formoterol로 시작하지만 폐기능 저하나 야간 각성이 있으면 step 3 이상을 고려한다. 흡입 스테로이드가 근본 치료이며 류코트리엔 조절제와 생물학적 제제를 중증 호산구성 천식 등에 사용한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없으며, 제시된 임상상에서 가장 적절한 개념적 정답은 **기침형 천식(cough-variant asthma)**이다. 다만 제시된 자료만으로 확진할 수는 없다.  \n[보강] 8주 지속되는 마른기침, 정상 흉부 X선, 호흡곤란·천명 부재는 기침형 천식에 부합한다. 그러나 FEV1/FVC 77만으로 폐쇄성 환기장애를 확정할 수 없고, FEV1 53→62의 변화도 실제 용적과 예측치 기준이 없어 유의한 기관지확장제 반응인지 판단할 수 없다. 천식 확진에는 반복 폐기능검사, 기관지확장제 반응, 최대호기유속 변동 또는 메타콜린 유발검사가 필요하다. 흡연력 때문에 만성기관지염·초기 만성폐쇄성폐질환과 ACE억제제 복용에 의한 기침도 감별한다.[38][39][58]  \n[참고지침] GINA 2024; CHEST 기침형 천식·비천식성 호산구성 기관지염 지침, 2020; ERS 만성기침 지침, 2020.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -21,5 +21,14 @@
  "stem_clean": "39세 남자 8주간 기침이 있었다. 감기약 먹어도 그대로다. 호흡곤란, 가래 등 증상은 없다. 13년간 하루 반갑의 담배를 피웠고 고혈압, 고지혈증 약을 복용중이다. v/s stable 주어진 chest PA 는 정상으로 보였고 폐기능 검사는 FEV1 : 53 -> 62 / FEV1/FVC 77 진단은?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:43:18.663Z",
+   "chars": 466
+  }
+ ]
 }

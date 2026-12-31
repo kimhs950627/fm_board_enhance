@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "[소화기내과 / 외과]\n급성 담낭염 (Acute cholecystitis) : 담석 (GB stone) - RUQ pain, N/V, bilirubin 증가, 오한, 발열\nUS 상에서 shadowing 확인됨, 체위에 따라 이동\n치료: 무증상이면 경과 관찰, 증상/과거합병증, 3cm 이상, porcelain, wall thickening, APBDU 이면 수술\n약물 치료는 거의 안하긴 함 - UDCA\n* 입산부: 초기 관리는 보존적 요법 (통증 조절, 항생제), 재발성이면 담낭 절제술 2분기 (초기 담낭 절제술도 고려), 임신 후기 (수술은 가급적 피함 - 기숙적 어려움)",
- "explanation_source": "소화기내과 / 외과",
+ "explanation": "[소화기내과 / 외과]\n급성 담낭염 (Acute cholecystitis) : 담석 (GB stone) - RUQ pain, N/V, bilirubin 증가, 오한, 발열\nUS 상에서 shadowing 확인됨, 체위에 따라 이동\n치료: 무증상이면 경과 관찰, 증상/과거합병증, 3cm 이상, porcelain, wall thickening, APBDU 이면 수술\n약물 치료는 거의 안하긴 함 - UDCA\n* 입산부: 초기 관리는 보존적 요법 (통증 조절, 항생제), 재발성이면 담낭 절제술 2분기 (초기 담낭 절제술도 고려), 임신 후기 (수술은 가급적 피함 - 기숙적 어려움)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **틀리다. 1) 경과 관찰**이 이 사례에서 가장 적절하다.\n\n[보강] 체위에 따라 움직이고 후방음영이 없는 소견은 **담낭 슬러지**를 시사한다. 증상은 있으나 담도산통으로 확정할 만큼 전형적이지 않고 급성 담낭염 근거도 부족하므로, 식이 조절과 증상 관찰이 합리적이다. 기존 해설의 우르소데옥시콜산은 임신 중 담석·슬러지의 통상적 초기 치료가 아니다.[5] 다만 임신 후반이라는 이유만으로 필요한 수술을 금기시해서는 안 된다. 증상이 지속·악화하거나 합병증이 생기면 재평가가 필요하며, 임신 후반 담도산통에서는 수술과 비수술 치료를 모두 고려할 수 있다.[3]\n\n[참고지침] 미국간학회 생식건강·간질환 진료지침 2020; 미국소화기내시경외과학회 임신 중 복강경 지침 2024.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "소화기내과 / 외과+vera",
  "images_hint": [],
  "flags": [
   "answer_changed"
@@ -40,5 +40,14 @@
   "경피경간 담낭 배액",
   "금식 및 ampicillin 정주"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:55:47.903Z",
+   "chars": 396
+  }
+ ]
 }

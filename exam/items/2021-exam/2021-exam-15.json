@@ -8,8 +8,8 @@
  ],
  "answer": "CK",
  "answer_source": "메모",
- "explanation": "운동 후 혈뇨는 대부분 양성이지만 요잠혈 양성인데 현미경적 RBC가 없으면 횡문근융해증이나 용혈을 감별해야 한다. 횡문근융해증은 격렬한 운동, 근육손상, 경련, 약제, 저혈량·산증과 관련될 수 있다. 이때 CK와 신기능, 소변 현미경검사를 확인하고 원인 약물·탈수 교정을 고려한다. 지속 혈뇨나 고위험군에서는 방광암 등 다른 원인도 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "운동 후 혈뇨는 대부분 양성이지만 요잠혈 양성인데 현미경적 RBC가 없으면 횡문근융해증이나 용혈을 감별해야 한다. 횡문근융해증은 격렬한 운동, 근육손상, 경련, 약제, 저혈량·산증과 관련될 수 있다. 이때 CK와 신기능, 소변 현미경검사를 확인하고 원인 약물·탈수 교정을 고려한다. 지속 혈뇨나 고위험군에서는 방광암 등 다른 원인도 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 2) CK**이다. 운동 후 적색뇨에서 요시험지 혈액 양성이면서 현미경적 적혈구가 없으면 미오글로빈뇨를 의심하지만, 횡문근융해증의 확인과 중증도 평가에는 혈청 CK가 가장 유용하다. 혈청 미오글로빈은 반감기가 짧아 정상이어도 배제하기 어렵다.[10]  \n[보강] 요침사에서 실제 적혈구가 확인되면 운동성 혈뇨, 요로결석, 사구체질환을 감별한다. CK와 함께 크레아티닌, 칼륨, 칼슘, 인, 중탄산염을 평가하며, 근육통·근력저하·콜라색 소변이 있거나 CK가 현저히 상승하면 횡문근융해증으로 접근한다. 운동 후 혈뇨가 반복되거나 지속되면 비뇨기·신장 질환 평가가 필요하다.  \n[참고지침] *Updates on Rhabdomyolysis* (2026); *Exertional Rhabdomyolysis in Athletes: Systematic Review and Current Perspectives* (2022); *Sports Hematuria* (1990).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "ambiguous_qnum",
@@ -32,5 +32,14 @@
   "myoglobulin",
   "CK"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:48:44.298Z",
+   "chars": 509
+  }
+ ]
 }

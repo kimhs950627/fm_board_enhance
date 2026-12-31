@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "[산부인과]\n분만 전 출혈: 20주 전 (유산 m/c, 자궁외 임신, H-mole), 20주 이후 (태반조기박리 (통증 동반), 전치태반 (통증x))\n태반조기박리 (Placenta abruption) : placenta 가 seperation 됨, PIH, chronic hypertension m/c, 재발 잘함 - 임신후반기의 복통과 질출혈\n- Tx. : 초음파 검사, 태아 심박동감시장치 - 출혈 멈추고 양호하면 경과 관찰, distress 심하면 C-sec, 태아 사망일 경우 vaginal delivery\n- Cx. : Shock, DIC, renal failure, Uterolateral apoplexy (태반조기박리로 인한 myometrial hematoma, Hysterectomy 의 적응증 아님, '자궁에 명이 들었다')\n전치태반 (Placenta previa) : placenta 가 자궁 경부의 internal os 에 매우 근접, 원인 이전 C-sec, induced abortion - 무통성 질출혈 - 진단 USG\n- Tx. : 분만 연장 및 대기 치료, 만삭 근처면 c-sec (내전 금기), 출혈 심하면 그냥 em c-sec",
- "explanation_source": "KMC",
+ "explanation": "[산부인과]\n분만 전 출혈: 20주 전 (유산 m/c, 자궁외 임신, H-mole), 20주 이후 (태반조기박리 (통증 동반), 전치태반 (통증x))\n태반조기박리 (Placenta abruption) : placenta 가 seperation 됨, PIH, chronic hypertension m/c, 재발 잘함 - 임신후반기의 복통과 질출혈\n- Tx. : 초음파 검사, 태아 심박동감시장치 - 출혈 멈추고 양호하면 경과 관찰, distress 심하면 C-sec, 태아 사망일 경우 vaginal delivery\n- Cx. : Shock, DIC, renal failure, Uterolateral apoplexy (태반조기박리로 인한 myometrial hematoma, Hysterectomy 의 적응증 아님, '자궁에 명이 들었다')\n전치태반 (Placenta previa) : placenta 가 자궁 경부의 internal os 에 매우 근접, 원인 이전 C-sec, induced abortion - 무통성 질출혈 - 진단 USG\n- Tx. : 분만 연장 및 대기 치료, 만삭 근처면 c-sec (내전 금기), 출혈 심하면 그냥 em c-sec\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 2) 전치태반**이 가장 가능하다. 임신 후반기의 통증 없는 질출혈이 전형적이다.\n\n[보강] 첨부 영상은 잘려 있어 태반 가장자리와 자궁경부 내구의 관계를 명확히 확인하기 어렵다. 따라서 사진만으로 확진할 수 없으며, 질식 초음파로 태반이 내구를 덮는지 확인한다. 기존 해설의 ‘내구에 매우 근접’이라는 표현은 부정확하다. 내구를 덮지 않고 가까이만 있으면 저위태반으로 구분한다.[3][4] 태반조기박리는 흔히 통증을 동반하지만 통증이 없다고 완전히 배제되지는 않는다. 전치태반이 배제되기 전 손가락 내진은 출혈 위험 때문에 피한다.[5][33] 실제 출혈 중인 임신부는 산모·태아 상태의 신속한 평가가 필요하다.\n\n[참고지침] 확인된 한국 지침 없음. 영국 왕립산부인과학회 전치태반 진단·관리 지침(2018).[4]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "초음파 사진"
  ],
@@ -44,5 +44,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2021-training/p0091-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:57:10.467Z",
+   "chars": 422
+  }
  ]
 }

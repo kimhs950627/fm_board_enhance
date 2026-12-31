@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[정신건강의학과] 섬망 (Delirium) : 단기간에 의식 혼탁 (지남력 저하) + 주의집중력 저하 - 악화, 호전 반복, 밤에 악화 (1) Haloperidol (1st), risperidone, olanzapine, quetiapine (2) Lorazepam (알코올 금단 섬망에서만) 담. 5) quetiapine *2020년 42번 비슷",
- "explanation_source": "정신건강의학과",
+ "explanation": "[정신건강의학과] 섬망 (Delirium) : 단기간에 의식 혼탁 (지남력 저하) + 주의집중력 저하 - 악화, 호전 반복, 밤에 악화 (1) Haloperidol (1st), risperidone, olanzapine, quetiapine (2) Lorazepam (알코올 금단 섬망에서만) 담. 5) quetiapine *2020년 42번 비슷\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5번 quetiapine**이다. 수술 후 급성 발병, 지남력·주의력 저하, 과활동 및 위험행동은 과활동성 섬망이다.  \n[보강] 우선 감염, 통증, 저산소증, 대사 이상, 약물 및 금단 원인을 교정하고 재지남, 수면·감각 보조, 조기 움직임을 시행한다. 위험행동이 지속되어 약물이 필요할 때 파킨슨병에서는 도파민 차단이 강한 haloperidol, risperidone, olanzapine을 피하고 quetiapine을 고려한다. Diazepam은 알코올 금단이 아니면 섬망과 낙상·흡인 위험을 악화시킬 수 있다. 파킨슨병 약제는 갑자기 줄이거나 중단하지 말고 신경과 협진이 필요하다.[33]  \n[참고지침] 독일신경학회 파킨슨병 지침(2024), 유럽마취·중환자의학회 수술 후 섬망 지침(2024).[9]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "정신건강의학과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -39,5 +39,14 @@
   "naltrexone",
   "quetiapine"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:40.560Z",
+   "chars": 424
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[감염내과] Oral thrush, Oral candidiasis (칸디다성 구내염) : 칸디다 Candida albicans - 정상적으로 구강 내 있다가 감기, 전신 쇠약, 항생제 등으로 저항력 약해질 때 - 당뇨병 환자, 후천성 면역결핍증후군 환자 진단: 쉽게 없어지는 하얀 병소, 혀매경 관찰 치료 : 1mL Nystatin 현탁액 (1일 4회 경구 투여) - 반응 안하면 ketoconazole, itraconazole, fluconazole 등 가능 2020년 17번 문제와 비슷",
- "explanation_source": "원문",
+ "explanation": "[감염내과] Oral thrush, Oral candidiasis (칸디다성 구내염) : 칸디다 Candida albicans - 정상적으로 구강 내 있다가 감기, 전신 쇠약, 항생제 등으로 저항력 약해질 때 - 당뇨병 환자, 후천성 면역결핍증후군 환자 진단: 쉽게 없어지는 하얀 병소, 혀매경 관찰 치료 : 1mL Nystatin 현탁액 (1일 4회 경구 투여) - 반응 안하면 ketoconazole, itraconazole, fluconazole 등 가능 2020년 17번 문제와 비슷\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 1) Nystatin 액 가글**이다. 다만 정확한 사용법은 액제를 입안에 충분히 머금고 병변에 접촉시킨 뒤 삼키는 것이며, 단순히 가글 후 뱉는 방식은 부적절하다.  \n[보강] 혀의 발적과 문질러 제거될 수 있는 융기성 백색 병변, 당뇨병 및 흡입스테로이드 사용은 구강 칸디다증에 합당하다. 국소 nystatin 또는 clotrimazole이 경증 치료의 1차 선택이며, 광범위하거나 중등도 이상이고 연하곤란이 뚜렷하면 경구 fluconazole을 고려한다. 흡입스테로이드 사용 후 물로 입을 헹구고 뱉기, 스페이서 사용, 혈당 조절이 재발 예방에 중요하다. 고정된 백색판, 비문질러지는 병변, 2주 이상 지속되는 병변은 백반증 등 감별을 위해 조직검사가 필요하다.  \n[참고지침] IDSA 칸디다증 임상진료지침, 2016; WHO HIV 관련 구강 칸디다증 지침, 2014.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "복합 비타민 B제제 경구 투여",
   "Triamcinolone acetonide 도포"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:44:30.233Z",
+   "chars": 460
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "해설",
- "explanation": "[정형외과, 류마티스내과]\n골관절염 (Osteoarthritis) : 가장 흔한 관절염 - 활동에 의해 악화, 조조강직 30분 미만, 힘이 가해지는 부위와 관절\n** 영상소견 : joint narrowing, osteophytes, sclerosis, cyst\n치료 : 비약물적 치료 (체중 감소, 부하 운동 회피), 약물 치료 (acetaminophen, NSAIDs, Intraarticular injection (steroid))\nNSAIDs 속쓰림 빈번... 대안은 선택적 COX-2 억제제\n=> 문제에서는 기존 위궤양 출혈 이력 고려하여 esomeprazole 추가 가능\n답. 4) celecoxib => 5) celecoxib + esomeprazole [2023/01/27 답 변경]\n*2020년 97번 유사",
- "explanation_source": "KMC",
+ "explanation": "[정형외과, 류마티스내과]\n골관절염 (Osteoarthritis) : 가장 흔한 관절염 - 활동에 의해 악화, 조조강직 30분 미만, 힘이 가해지는 부위와 관절\n** 영상소견 : joint narrowing, osteophytes, sclerosis, cyst\n치료 : 비약물적 치료 (체중 감소, 부하 운동 회피), 약물 치료 (acetaminophen, NSAIDs, Intraarticular injection (steroid))\nNSAIDs 속쓰림 빈번... 대안은 선택적 COX-2 억제제\n=> 문제에서는 기존 위궤양 출혈 이력 고려하여 esomeprazole 추가 가능\n답. 4) celecoxib => 5) celecoxib + esomeprazole [2023/01/27 답 변경]\n*2020년 97번 유사\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 답 **5) celecoxib + esomeprazole**은 경구 비스테로이드항염증제(NSAID)가 필요한 경우 맞다. 다만 다른 치료의 실패 여부가 제시되지 않아, 5번이 반드시 첫 치료라는 뜻은 아니다.\n\n[보강] 사진은 양쪽 무릎 안쪽 관절 간격이 좁아져 골관절염에 합당하다. 기존 해설의 **‘부하 운동 회피’는 부정확**하다. 적절한 근력·유산소 운동이 권고된다. 실제 진료에서는 보기 밖의 국소 NSAID를 먼저 고려하고, 1번 아세트아미노펜도 경구 NSAID를 피할 때 대안이지만 효과는 제한적이다.[28][7]\n\n고령과 궤양 출혈 과거력으로 재출혈 위험이 높다. 경구 NSAID가 불가피하면 셀레콕시브와 에스오메프라졸 병용이 합리적이지만 위험이 없어지지는 않는다. 최소 유효 용량을 단기간 사용하고 혈압·신기능을 확인하며, 흑색변이나 토혈이 생기면 즉시 진료가 필요하다.[2][3]\n\n[참고지침] 미국류마티스학회·관절염재단 골관절염 지침(2019); 아시아태평양 공동 NSAID 안전 처방 권고(2020).[28][23]\n\n**임상 요점:** 이 환자에서는 국소 치료와 운동을 우선 고려하고, 경구 NSAID가 꼭 필요할 때 5번을 선택한다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "양쪽 무릎의 전후면 X-선 사진"
  ],
@@ -42,5 +42,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2021-training/p0138-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:49:31.459Z",
+   "chars": 602
+  }
  ]
 }

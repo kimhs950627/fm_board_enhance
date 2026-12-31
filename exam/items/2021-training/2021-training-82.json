@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "해설",
- "explanation": "임신과 갑상샘 기능저하증: 임신 확인되면 갑상샘 기능 평가\n임신 기간 중 T5 를 50% 이상 증량시켜야 함 - 출산 이후에는 다시 이전 용량으로\ncf. 임신 초기는 TSH 검소 정상 -> TSH 정상이라도 갑상샘저하를 의심해야 함\n답: 4) L-thyroxine 증량 [교차 답 확인. 4번]\ncf. 갑상샘 기능저하: Hashimoto's thyroiditis, 의원성, 약물 (Lithium)\n증상 - 피곤함, 위약감, 추위에 불내성, 변비, 체중증가, 월경과다(menorrhagia)\n치료 - Levothyroxine, 치료 효과 판정은 일차성일 경우 TSH, 이차성일 경우 fT4\ncf. hypothyroidism flowchart : TSH, free T4 -> 1차성, 2차성, subclinical",
- "explanation_source": "산부인과 / 내분비내과",
+ "explanation": "임신과 갑상샘 기능저하증: 임신 확인되면 갑상샘 기능 평가\n임신 기간 중 T5 를 50% 이상 증량시켜야 함 - 출산 이후에는 다시 이전 용량으로\ncf. 임신 초기는 TSH 검소 정상 -> TSH 정상이라도 갑상샘저하를 의심해야 함\n답: 4) L-thyroxine 증량 [교차 답 확인. 4번]\ncf. 갑상샘 기능저하: Hashimoto's thyroiditis, 의원성, 약물 (Lithium)\n증상 - 피곤함, 위약감, 추위에 불내성, 변비, 체중증가, 월경과다(menorrhagia)\n치료 - Levothyroxine, 치료 효과 판정은 일차성일 경우 TSH, 이차성일 경우 fT4\ncf. hypothyroidism flowchart : TSH, free T4 -> 1차성, 2차성, subclinical\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 4번은 **맞다.** 새 정답은 **4) L-thyroxine 증량**이다. 임신 5주에 TSH 10.1 uIU/mL이면 free T4가 정상이어도 임신 중 갑상선기능저하증의 치료 목표를 벗어나므로 유지가 아니라 증량이 적절하다.  \n[보강] 임신이 확인되면 레보티록신 요구량은 대개 약 25–30% 증가하며, 기존 복용자는 주당 추가 복용으로 증량할 수 있다. 모든 환자에게 일률적으로 50% 이상 증량하는 것은 근거가 부족하므로 기존 해설의 표현은 과도하다. TSH는 임신 초기 4주 간격으로 재검하고, 임신 삼분기별 목표범위를 적용한다. 리오티로닌 또는 건조갑상선제 병용·교체는 태아 중추신경계에 필요한 T4 공급을 보장하지 못하므로 권장되지 않는다.[41] [53]  \n[참고지침] ATA 임신·산후 갑상선질환 지침, 2017; 임신 중 갑상선질환 평가 및 치료 권고, 2022.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "산부인과 / 내분비내과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "L-thyroxine 증량",
   "comthyroid로 교체"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:57:45.293Z",
+   "chars": 456
+  }
+ ]
 }

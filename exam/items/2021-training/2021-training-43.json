@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[신장내과 / 비뇨의학과]\n★ 배뇨이상 감별 : 신장 (급성 신우신염), 방광 (방광염, 방광암), 전립선 (BPH, 전립선염, 전립선암), 요도 (요도염)\n약물 부작용\n- Aspirin : 과민반응 (두드러기), 위장질환 (오심, 구토, 소화 불량), 약 10%\n- Amlodipine : Edema, Headache, nausea, flushing\n- Cobalamin : 거의 부작용 없음\n- Metformin : 위장관 부작용 (식욕부진, 설사, 메스꺼움)\n- Dapagliflozin (상품명 포시가 Forxiga) : 저혈당, Cr 상승, 요로감염, 생식기 감염\n답: 1) dapagliflozin",
- "explanation_source": "원문",
+ "explanation": "[신장내과 / 비뇨의학과]\n★ 배뇨이상 감별 : 신장 (급성 신우신염), 방광 (방광염, 방광암), 전립선 (BPH, 전립선염, 전립선암), 요도 (요도염)\n약물 부작용\n- Aspirin : 과민반응 (두드러기), 위장질환 (오심, 구토, 소화 불량), 약 10%\n- Amlodipine : Edema, Headache, nausea, flushing\n- Cobalamin : 거의 부작용 없음\n- Metformin : 위장관 부작용 (식욕부진, 설사, 메스꺼움)\n- Dapagliflozin (상품명 포시가 Forxiga) : 저혈당, Cr 상승, 요로감염, 생식기 감염\n답: 1) dapagliflozin\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **1번은 맞다: 1) dapagliflozin**.  \n[보강] Dapagliflozin은 신장의 포도당 재흡수를 억제하여 당뇨를 유발하고, 다뇨·빈뇨 및 생식기 감염 위험을 증가시킨다. 이 환자의 치료 시작 2주 후 발생한 배뇨통, 빈뇨, 잔뇨감과 요당 3+는 약제 관련 하부요로감염 또는 생식기 감염을 시사한다. 다만 SGLT2 억제제가 요로감염 위험을 크게 증가시키는지는 연구마다 차이가 있어, 증상과 농뇨가 있으면 소변배양으로 감염을 확인해야 한다. 대규모 분석에서는 생식기 감염 위험은 뚜렷하게 증가했지만 요로감염 증가는 작았다(RR 1.06).[49]  \n[참고지침] 대한당뇨병학회 당뇨병 진료지침, 2023; KDIGO 만성콩팥병 평가·관리 지침, 2024; ADA Standards of Care in Diabetes, 2027.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -31,5 +31,14 @@
   "aspirin"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.9', '12.3', '145', '16', '162000'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.9', '12.3', '145', '16', '162000'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:56:09.390Z",
+   "chars": 433
+  }
+ ]
 }

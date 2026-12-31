@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Brain MRI (brain aneurysm check)",
  "answer_source": "원문",
- "explanation": "PCKD는 상염색체우성 다낭성 신장질환으로 신장 외 뇌동맥류 동반을 고려해야 한다. 뇌동맥류 선별은 Brain MRI로 확인할 수 있으며, 가족력 등 위험도에 따라 평가한다. 고혈압은 말기신장질환 진행을 촉진하므로 적극적으로 조절한다. 복통·혈뇨·신장 크기 증가 등 합병증 평가도 함께 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "PCKD는 상염색체우성 다낭성 신장질환으로 신장 외 뇌동맥류 동반을 고려해야 한다. 뇌동맥류 선별은 Brain MRI로 확인할 수 있으며, 가족력 등 위험도에 따라 평가한다. 고혈압은 말기신장질환 진행을 촉진하므로 적극적으로 조절한다. 복통·혈뇨·신장 크기 증가 등 합병증 평가도 함께 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n### [ITEM: 2021-exam-130]\n[정답확인] 기존 가답안은 조건부로 맞다. 상염색체우성 다낭성 신장질환(ADPKD)에서 뇌동맥류 선별검사는 모든 환자에게 일괄 시행하\n[ITEM: 1 | id=2021-exam-130]\n[정답확인] 기존 가답안은 **조건부로 맞다**. 다만 PCKD는 표준 질환명이 아니며, 상염색체우성 다낭성 신장질환(ADPKD)을 의미한다면 새 정답은 **뇌동맥류 선별을 위한 조영제 없는 time-of-flight 뇌 자기공명혈관조영술(MRA)**이다. 단순 Brain MRI보다 MRA가 정확한 표현이다.  \n[보강] 모든 ADPKD 환자에게 일률적 선별을 권고하지는 않는다. 뇌동맥류 또는 지주막하출혈 가족력, 본인 병력, 원인불명 돌연사 가족력, de novo 질환, 가족력이 불명확한 경우, 신장이식·대수술 전에는 선별을 논의한다. 음성인 고위험군은 위험도에 따라 5~10년 후 재검을 고려한다. 고혈압·흡연 조절과 벼락두통 발생 시 즉시 평가도 중요하다.[3]  \n[참고지침] KDIGO ADPKD 임상진료지침 2025.\n\n[ITEM: 2 | id=2021-exam-15]\n[정답확인] 기존 가답안 **2) CK**가 맞다. 운동 후 혈뇨가 요잠혈 양성이면서 현미경적 적혈구가 없다는 상황이라면, 혈청 CK가 운동성 횡문근융해증을 평가하는 우선 검사다.  \n[보강] 소변 dipstick의 혈액 양성은 헤모글로빈과 미오글로빈을 구별하지 못한다. 따라서 소변 현미경검사로 실제 적혈구 유무를 확인하고, CK와 함께 크레아티닌, 칼륨·칼슘·인, 소변량을 평가한다. 혈청 미오글로빈은 상승과 소실이 빠르므로 초기 보조검사로는 유용할 수 있으나 민감도가 낮고, CK가 진단의 표준 생화학 지표다. 반복 운동 후 근육통·근력저하·갈색뇨가 있으면 횡문근융해증을 우선 배제한다.[22] [22]  \n[참고지침] European Academy of Neurology(EAN) 고CK혈증 진료지침 2024; 운동성 횡문근융해증 관련 국제 근거.\n\n[ITEM: 3 | id=2021-exam-34]\n[정답확인] 기존 가답안 **praziquantel**이 맞다. 민물고기를 날로 먹은 뒤의 전형적 질환은 간흡충증(Clonorchis sinensis 감염)이며, 치료 개념은 praziquantel이다.  \n[보강] 진단은 대변 농축검사에서 충란을 확인하며, 만성 감염에서는 담도폐쇄·담관염·담석 및 담관암 위험을 평가한다. 성인 표준 치료는 praziquantel 25 mg/kg을 하루 3회, 2~3일 연속 투여하는 방식이다. 민물게·가재 생식과 폐흡충증을 혼동하지 말아야 하며, 민물고기와 관련되어도 Fasciola는 주로 수생식물 섭취가 위험요인이고 치료제가 다르다. 따라서 문항의 음식력이 ‘민물고기 회’라면 praziquantel이 가장 타당하다.[20]  \n[참고지침] UK Guidelines for the Investigation and Management of Eosinophilia in Returning Travellers and Migrants 2024.\n\n[ITEM: 4 | id=2021-exam-60]\n[정답확인] 심전도 그림이 복원되지 않아 기존 가답안 **심방조동을 확정할 수 없다**. 보기와 파형 없이 독립적으로 정답을 결정할 수 없으며, 실제 새 정답은 ‘규칙적인 톱니 모양 flutter wave와 방실전도 양상이 보이면 심방조동’이다.  \n[보강] 심방조동은 II, III, aVF에서 연속적인 톱니 모양 F파가 보이고, 심방률은 대개 약 300회/분이며 2:1 전도 시 심실률이 약 150회/분인 규칙적 좁은 QRS 빈맥으로 나타난다. 불규칙한 좁은 QRS 빈맥이면 심방세동, 규칙적 발작성 빈맥이면 방실결절회귀성 빈맥 등을 감별한다. 혈역학적 불안정이 있으면 진단명보다 즉시 동기화 심율동전환이 우선이다.  \n[참고지침] 2023 ACC/AHA/ACCP/HRS 심방세동 지침; 2019 ESC 심방세동 지침.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "PCKD 환자 case 에서 추후 환자에게서 더 시행해봐야 할 검사는 무엇인가?",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['case'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['case'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:41:45.888Z",
+   "chars": 1947
+  }
+ ]
 }

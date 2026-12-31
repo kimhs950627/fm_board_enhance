@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "pplx",
- "explanation": "thiamine-술\nflumazenil-BDZ\nnaloxone-opioid\nN-acetyl cystein-AAP\nphysostigmine-anticholinergics",
- "explanation_source": "원문",
+ "explanation": "thiamine-술\nflumazenil-BDZ\nnaloxone-opioid\nN-acetyl cystein-AAP\nphysostigmine-anticholinergics\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **2번은 현재 기준으로 틀리다**. 보기 중 상대적으로 가장 적절한 답은 **3번(thiamine + naloxone + N-acetylcysteine)**이나, 실제 임상에서는 **포도당과 thiamine을 투여하고, opioid 중독 소견이 있을 때만 naloxone을 추가**한다. NAC는 acetaminophen 중독이 의심되거나 혈중농도·복용력이 뒷받침될 때 사용한다.  \n[보강] 원인 불명의 혼수에 flumazenil을 일률적으로 투여하면 혼합약물 복용이나 만성 benzodiazepine 사용에서 경련·부정맥을 유발할 수 있어 권장되지 않는다. 2025년 미국심장협회 지침도 미분류 혼수 및 경련 위험 상황에서 flumazenil을 routine으로 사용하지 않도록 한다.[37] Naloxone은 호흡억제·축동 등 opioid 독성이 의심될 때 우선 고려한다.[45] 포도당 투여를 thiamine 투여 때문에 지연해서는 안 된다.  \n[참고지침] 미국심장협회(AHA) 심폐소생술 및 응급심혈관치료 지침, 2025; 미국중독학회(ASAM) 알코올 금단 임상진료지침, 2020.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "no_answer"
@@ -31,5 +31,14 @@
   "naloxone + flumazenil + physostigmine"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['stable'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['stable'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:42:35.632Z",
+   "chars": 573
+  }
+ ]
 }

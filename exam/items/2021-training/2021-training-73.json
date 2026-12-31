@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "알코올 사용 장애: CAGE screening (Cut-down, Annoyed, Guilt, Eye-opener - 이 중 2개 이상)\n- Tx.: 약물치료 - 흥분조절제(Disulfiram, Calcium carbamide), 보상효과 감소(Naltrexone), 대체요법(Acamprosate)\n=> 좋지 않은 느낌 차단이라는 acamprosate",
- "explanation_source": "정신건강의학과",
+ "explanation": "알코올 사용 장애: CAGE screening (Cut-down, Annoyed, Guilt, Eye-opener - 이 중 2개 이상)\n- Tx.: 약물치료 - 흥분조절제(Disulfiram, Calcium carbamide), 보상효과 감소(Naltrexone), 대체요법(Acamprosate)\n=> 좋지 않은 느낌 차단이라는 acamprosate\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답 4) acamprosate**이다. 이 문항의 “금주기간 동안의 좋지 않은 느낌”은 급성 금단의 경련·진전이 아니라, 금주 후 지속되는 음주 갈망과 불쾌감·재음주 위험을 의미한다.  \n[보강] Lorazepam과 chlordiazepoxide는 급성 알코올 금단 치료제이고, haloperidol은 금단 섬망의 보조약이다. Naltrexone은 음주의 보상감과 폭음 재발을 줄이는 약제이며, acamprosate는 이미 금주한 환자의 금주 유지와 재음주 예방에 적합하다. 특히 간경변에서는 간 대사가 거의 없는 acamprosate가 naltrexone보다 유리하지만, 중증 신기능 저하에서는 금기이다.[3][4]  \n[참고지침] AASLD Alcohol-Associated Liver Disease Practice Guidance, 2019; ACG Clinical Guideline: Alcohol-Associated Liver Disease, 2023; JAMA 알코올사용장애 약물치료 체계적 문헌고찰, 2023.[5][6]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "정신건강의학과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -31,5 +31,14 @@
   "chlordiazepoxide"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['acmprosate'] extra=['acamprosate']"
+ "rewrite_reject": "token_mismatch missing=['acmprosate'] extra=['acamprosate']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:57:17.289Z",
+   "chars": 546
+  }
+ ]
 }

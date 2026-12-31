@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "해설",
- "explanation": "[감염내과]\n감염 심내막염 (Infective endocarditis) : Streptococcus, S. aureus, 수술 후 12개월 이내는 S. epidermidis m/c - IV user 는 S. aureus 가 가장 많다\n증상: Fever (m/c), chill, sweat, Cardiac murmur, arterial embolism, splenomegaly\n검사 소견: Anemia, leukocytosis, microscopic hematuria\n진단: 혈액 배양+ 심초음파 cf. high risk 이면 TEE, low risk 이면 TTE\n치료: 경험적 항생제 Vancomycin + Gentamycin, 수술적 치료 (부본적으로 트리진 인공판막, 항생제 치료해도 계속 bacteremia 일 경우)\n* 예방: 인공판막, 이전 감염성 심내막염 병력, 교정되지 않은 청색증 심질환, 교정된 선천성 심질환 수술 후 6주 이내 - 치과 치료\n* 예방적 항생제: Amoxicillin 2g PO, Ampicillin IM or IV\n페니실린 알러지 있는 경우: Clarithromycin or azithromycin, Cephalexin, Clindamycin\n답: 4) cephalexin -> 5) clindamycin [2023/01/29 변경]",
- "explanation_source": "감염내과",
+ "explanation": "[감염내과]\n감염 심내막염 (Infective endocarditis) : Streptococcus, S. aureus, 수술 후 12개월 이내는 S. epidermidis m/c - IV user 는 S. aureus 가 가장 많다\n증상: Fever (m/c), chill, sweat, Cardiac murmur, arterial embolism, splenomegaly\n검사 소견: Anemia, leukocytosis, microscopic hematuria\n진단: 혈액 배양+ 심초음파 cf. high risk 이면 TEE, low risk 이면 TTE\n치료: 경험적 항생제 Vancomycin + Gentamycin, 수술적 치료 (부본적으로 트리진 인공판막, 항생제 치료해도 계속 bacteremia 일 경우)\n* 예방: 인공판막, 이전 감염성 심내막염 병력, 교정되지 않은 청색증 심질환, 교정된 선천성 심질환 수술 후 6주 이내 - 치과 치료\n* 예방적 항생제: Amoxicillin 2g PO, Ampicillin IM or IV\n페니실린 알러지 있는 경우: Clarithromycin or azithromycin, Cephalexin, Clindamycin\n답: 4) cephalexin -> 5) clindamycin [2023/01/29 변경]\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **5)는 현재 지침상 틀리다.** 과거 감염성 심내막염 병력이 있고 발치·임플란트는 예방적 항생제 대상이지만, penicillin에 의한 두드러기는 즉시형 알레르기 가능성이 있어 **clindamycin은 권장하지 않는다**. 따라서 현재 정답은 **보기 없음**이며, azithromycin·clarithromycin 또는 doxycycline이 대안이다.  \n[보강] cephalexin은 아나필락시스 위험이 낮은 비즉시형 알레르기에서만 고려할 수 있으므로, 제시된 두드러기 병력만으로 4번을 선택하기도 어렵다. 과거 해설은 2021 AHA 및 2023 ESC 이후 변경된 clindamycin의 C. difficile 감염 위험과 비권장 방침을 반영하지 못했다.[32][33][60]  \n[참고지침] 2021 AHA VGS 감염성 심내막염 예방 성명; 2023 ESC 감염성 심내막염 지침; 2020 ACC/AHA 판막질환 지침.[37]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "감염내과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -31,5 +31,14 @@
   "clindamycin"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['penicillin'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['penicillin'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:55:57.279Z",
+   "chars": 488
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "정답",
- "explanation": "[가정의학과]\n일차 의료의 속성\n최초 접촉 : 일반인이 자신의 건강 문제에 대한 적절한 진료 내용 판단 안될 때 인도, 지도\n지속성 : 예방주사, 단골, 진료비 절감 관련\n조정성 : 자문의뢰, 일차의료 핵심 요소들이 달성될 수 있도록 함\n포괄성 : 미분화된 환자를 보고 흔한 질병의 존재 여부, 중등, 중증도 결정 (지역사회 금연상담, 입증\n후 가족 관리 등)\n답. 5) 지속성",
- "explanation_source": "원문",
+ "explanation": "[가정의학과]\n일차 의료의 속성\n최초 접촉 : 일반인이 자신의 건강 문제에 대한 적절한 진료 내용 판단 안될 때 인도, 지도\n지속성 : 예방주사, 단골, 진료비 절감 관련\n조정성 : 자문의뢰, 일차의료 핵심 요소들이 달성될 수 있도록 함\n포괄성 : 미분화된 환자를 보고 흔한 질병의 존재 여부, 중등, 중증도 결정 (지역사회 금연상담, 입증\n후 가족 관리 등)\n답. 5) 지속성\n\n【Vera Health 재추론 보강】\n2021-training-46\n[정답확인] 기존 답안은 맞다. 정답은 5) 지속성이다.\n[보강] 지속성은 개인이 일정한 의료기관을 규칙적인 진료 장소로 이용하는 정도를 뜻한다. 일\n[ITEM: 2021-training-46 | id=2021-training-46]\n[정답확인] 기존 가답안 5번은 맞다. 정답은 **5) 지속성**이다. 지속성(continuity)은 환자가 특정 의사 또는 의료기관을 지속적·규칙적으로 이용하는 속성으로, 예방접종과 건강검진 등 예방서비스의 이용 증가와 관련된다.  \n[보강] 최초접촉은 건강문제 발생 시 처음 의료체계에 접근하는 속성이고, 포괄성은 예방부터 치료·재활까지 제공하는 범위, 조정성은 의뢰·전원 및 여러 의료서비스의 통합을 뜻한다. 따라서 “규칙적인 진료 장소로 삼고 있는가”라는 표현은 지속성을 직접 묻는다. 지속성은 단순히 단골 의사가 있다는 의미를 넘어 시간에 따른 진료의 연결성과 환자 정보의 축적을 포함한다.  \n[참고지침] WHO Framework on Integrated, People-Centred Health Services, 2016; WONCA Europe, The European Definition of General Practice/Family Medicine, 2022.\n\n[ITEM: 2021-training-47 | id=2021-training-47]\n[정답확인] 기존 가답안 1번은 시험 선택지 기준으로는 맞다. 정답은 **1) 알부민**이다. 다만 현재 기준에서 알부민 단독 측정은 영양상태를 확정하는 검사가 아니다.  \n[보강] 체중의 비의도적 감소, 저작곤란, 구강건조, 창백한 결막이 있어 영양불량과 철결핍빈혈을 함께 평가해야 한다. 알부민은 염증, 수분상태, 간·신장질환의 영향을 크게 받아 영양섭취의 단기 지표로 부적절하다. 실제 영양평가는 체중 변화와 체질량지수, 식사량, 근육량·기능, 수분상태를 포함한 포괄평가가 우선이며, 저작·치과 문제와 연하장애도 교정해야 한다. 페리틴은 철결핍 평가에는 유용하지만 이 문항의 “영양 상태”를 대표하는 선택지는 아니다.  \n[참고지침] ESPEN Practical Guideline: Clinical Nutrition and Hydration in Geriatrics, 2022; ESPEN Practical Guideline: Home Enteral Nutrition, 2021.[8][23]\n\n[ITEM: 2021-training-48 | id=2021-training-48]\n[정답확인] 기존 가답안 2번은 불완전하지만 선택지 중 최선이다. 정답은 **2) ANOVA**이며, 더 정확히는 동일 환자에서 치료 전후를 반복 측정하고 세 군을 비교하므로 **반복측정 분산분석 또는 선형 혼합모형**이 적절하다.  \n[보강] 단순 일원 ANOVA만으로는 동일 환자의 전후 측정값 사이 상관을 반영하지 못한다. 분석의 핵심은 군, 시간, 그리고 군×시간 상호작용이며, 상호작용이 세 치료군에서 우울척도 변화량이 다른지를 검정한다. 기저 우울척도에 군 간 불균형이 있거나 공변량을 보정하려면 기저값을 포함한 ANCOVA 또는 선형 혼합모형이 더 적절하다. t검정은 세 군 비교에 부적절하고, 카이제곱검정·상관분석·로지스틱 회귀도 연속형 반복측정 결과에는 맞지 않는다.[11][13][21]  \n[참고지침] CONSORT 2010 Explanation and Elaboration, 2010; FDA, Adjusting for Covariates in Randomized Clinical Trials for Drugs and Biological Products, 2023.\n\n[ITEM: 2021-training-49 | id=2021-training-49]\n[정답확인] 기존 가답안 5번은 맞다. 정답은 **5) 뒤아래소뇌동맥(PICA)**이다. 이는 왼쪽 가쪽 연수 증후군, 즉 Wallenberg 증후군에 해당한다.  \n[보강] 왼쪽 교감신경로 손상으로 동측 Horner 증후군(안검하수·축동)이 나타나고, 아래소뇌다리 및 전정핵 침범으로 운동실조가 발생한다. 의문핵 침범은 구역반사 저하와 삼킴곤란을 설명한다. 척수시상로 손상으로 몸통·사지의 반대쪽 통증·온도감각이 감소하고, 척수삼차신경로 손상으로 얼굴 동측의 통증·온도감각이 감소한다. 앞아래소뇌동맥(AICA) 병변은 주로 동측 말초성 안면마비와 청각증상을 동반하므로 이 증례와 다르다. 급성 발병이면 후순환 뇌경색으로 간주하여 즉시 뇌혈관영상과 연하·흡인 평가가 필요하다.  \n[참고지침] AHA/ASA Guidelines for the Early Management of Acute Ischemic Stroke, 2019; AHA/ASA Guideline for the Prevention of Stroke in Patients With Stroke and Transient Ischemic Attack, 2021.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -39,5 +39,14 @@
   "환자중심",
   "지속성"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:56:09.656Z",
+   "chars": 2412
+  }
+ ]
 }

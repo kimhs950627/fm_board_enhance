@@ -5,8 +5,8 @@
  "options": [],
  "answer": "증식성 당뇨망막병증",
  "answer_source": null,
- "explanation": "망막혈관질환은 고혈압이나 당뇨병 같은 전신질환과 관련될 수 있으며 안저검사로 평가한다. 중심망막동맥폐쇄에서는 황반부에 cherry spot이 관찰될 수 있다. 시력저하의 경과와 안저 소견을 함께 해석해 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "망막혈관질환은 고혈압이나 당뇨병 같은 전신질환과 관련될 수 있으며 안저검사로 평가한다. 중심망막동맥폐쇄에서는 황반부에 cherry spot이 관찰될 수 있다. 시력저하의 경과와 안저 소견을 함께 해석해 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **증식성 당뇨망막병증은 틀릴 가능성이 높다.** 사진에는 망막신생혈관, 유리체·망막앞 출혈, 다수의 미세혈관류나 점상출혈이 뚜렷하지 않다. 동맥이 가늘고 동정맥 교차부 변화가 보여, 새 정답은 **고혈압성 망막병증(동맥 협착 및 동정맥 교차 변화)**으로 판단하는 것이 타당하다. 다만 저해상도 사진만으로 확정은 어렵다.[보강] 증식성 당뇨망막병증은 신생혈관 또는 유리체·망막앞 출혈이 있어야 한다. 당뇨망막병증은 비증식성 병변과 황반부종을 함께 평가해야 하며, 시력저하는 황반부종·황반허혈·백내장·황반변성도 감별해야 한다. 실제 환자에서는 산동 안저검사와 빛간섭단층촬영이 필요하다. 한국 지침은 당뇨 환자의 정기 산동 안저검사와 이상 소견 시 안과 평가를 권고한다.[35] 증식성 단계의 기준은 신생혈관 또는 유리체·망막앞 출혈이다.[3]  \n[참고지침] 대한당뇨병학회 「2023 임상진료지침」(2024 개정본); American Academy of Ophthalmology, *Diabetic Retinopathy Preferred Practice Pattern*, 2019.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -25,5 +25,14 @@
  "answer_restored": "증식성 당뇨망막병증",
  "images": [
   "exam/images/2021-exam-add/p0036-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:43:19.592Z",
+   "chars": 563
+  }
  ]
 }

@@ -16,8 +16,8 @@
  ],
  "answer": "9",
  "answer_source": "가답안",
- "explanation": "[신경과 / 정신건강의학과]\n성격장애 (Personality disorders) : Cluster A (괴상하고 편벽된 성격 - 편집성, 조현성, 조현형), Cluster B (극적이고 변덕스러운 성격 - 히스테리성, 자기애적, 반사회적, 경계성), Cluster C (불안하고 겁 많은 성격 - 회피성, 의존성, 강박성)\n조현성 (Schizoid) - 사회적 관계형성능력의 결함, 정서적으로 매우매우, 사회로부터의 분리\n조현형 (Schizotypal) - 괴상한 행동, 미술적 사고, 이상한 지각경험\n편집성 (Paranoid) - 의처증, 의부증\n치매 (dementia) : 기억장애를 포함한 전반적 인지기능 장애, 생활/사회/직업적 기능 저하- MMSE\n알츠하이머 치매 (1st, 서서히, 최근 일 기억 안남, 미묘한 성격 변화), 혈관성 치매 (2nd, 갑자기), 루이소체 치매 (레비소체 치매, 환시), 이마관자엽 치매 (성격/행동 변화, 언어장애, Pick body)\n- 치료 : 알츠하이머 치매 - cholinesterase 억제제 (donepezil, rivastigmine, galantamine), NMDA rc. antagonist (memantine)\n=> 성격 장애라기 보다는 성격 변화 관련하여 전측두엽 치매로 생각하는 것이 맞습니다\n답: 5) 조현형 성격장애 => 9) 전두측두엽치매 [2023/01/27 답 변경]",
- "explanation_source": "KMC",
+ "explanation": "[신경과 / 정신건강의학과]\n성격장애 (Personality disorders) : Cluster A (괴상하고 편벽된 성격 - 편집성, 조현성, 조현형), Cluster B (극적이고 변덕스러운 성격 - 히스테리성, 자기애적, 반사회적, 경계성), Cluster C (불안하고 겁 많은 성격 - 회피성, 의존성, 강박성)\n조현성 (Schizoid) - 사회적 관계형성능력의 결함, 정서적으로 매우매우, 사회로부터의 분리\n조현형 (Schizotypal) - 괴상한 행동, 미술적 사고, 이상한 지각경험\n편집성 (Paranoid) - 의처증, 의부증\n치매 (dementia) : 기억장애를 포함한 전반적 인지기능 장애, 생활/사회/직업적 기능 저하- MMSE\n알츠하이머 치매 (1st, 서서히, 최근 일 기억 안남, 미묘한 성격 변화), 혈관성 치매 (2nd, 갑자기), 루이소체 치매 (레비소체 치매, 환시), 이마관자엽 치매 (성격/행동 변화, 언어장애, Pick body)\n- 치료 : 알츠하이머 치매 - cholinesterase 억제제 (donepezil, rivastigmine, galantamine), NMDA rc. antagonist (memantine)\n=> 성격 장애라기 보다는 성격 변화 관련하여 전측두엽 치매로 생각하는 것이 맞습니다\n답: 5) 조현형 성격장애 => 9) 전두측두엽치매 [2023/01/27 답 변경]\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 9번 전두측두엽치매**이다. 특히 행동변이형 전두측두엽치매에 해당한다. 55세의 비교적 이른 발병, 3개월간 진행한 사회적 탈억제·판단력 저하·위생 방치·수집행동, 기억장애가 두드러지지 않는 점이 핵심이다.[17]  \n[보강] 기존 해설은 성격장애의 분류에 치우쳐 있으며, 이 사례는 기존 성격의 장기적 양상이 아니라 중년 이후 새로 발생하고 진행하는 행동 변화이므로 성격장애보다 신경퇴행성 질환을 우선한다. 섬망은 급성 발병과 의식·주의력 변동이 필요하고, 레비소체치매는 인지 변동·환시·파킨슨증이, 알츠하이머병은 초기 삽화기억 저하가 더 특징적이다. 실제 진료에서는 약물·알코올·갑상선질환, 우울증 및 조현병을 배제하고 뇌 MRI와 신경심리검사를 시행한다.  \n[참고지침] Rascovsky et al. 행동변이형 전두측두엽치매 임상진단기준, 2011; 국제 전두측두엽치매 진료 전문가 합의 권고, 2020.[19]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [
   "answer_changed",
@@ -44,5 +44,14 @@
   "알츠하이머치매"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['1'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['1'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:28.962Z",
+   "chars": 485
+  }
+ ]
 }

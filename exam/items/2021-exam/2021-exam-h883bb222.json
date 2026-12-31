@@ -8,8 +8,8 @@
  ],
  "answer": "pramipexole",
  "answer_source": "원문추정",
- "explanation": "하지불안증후군은 다리를 움직이고 싶은 충동이 쉬거나 저녁·밤에 악화되고 움직이면 완화되는 임상 진단이다. 철결핍 등 이차 원인을 확인하고, 도파민 작용제인 pramipexole이나 ropinirole, alpha-2-delta 리간드를 치료에 고려한다. clonazepam은 수면 유지에는 도움이 될 수 있으나 하지불안증후군의 일차 치료는 아니다. 약물 선택은 증상 빈도와 중증도, 동반 수면장애를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "하지불안증후군은 다리를 움직이고 싶은 충동이 쉬거나 저녁·밤에 악화되고 움직이면 완화되는 임상 진단이다. 철결핍 등 이차 원인을 확인하고, 도파민 작용제인 pramipexole이나 ropinirole, alpha-2-delta 리간드를 치료에 고려한다. clonazepam은 수면 유지에는 도움이 될 수 있으나 하지불안증후군의 일차 치료는 아니다. 약물 선택은 증상 빈도와 중증도, 동반 수면장애를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안인 **pramipexole은 보기 중에서는 맞지만, 현재 기준의 최선의 1차 치료라는 의미라면 불완전하다.** 두 보기 중 정답은 2) pramipexole이다. [보강] 철 저장 상태를 확인하고 악화 약물 및 철결핍을 교정하는 것이 우선이다. 현재 만성 지속성 하지불안증후군에서는 gabapentin, pregabalin, gabapentin enacarbil 같은 α2δ 리간드와 철 치료가 우선 고려되며, pramipexole은 단기간 효과는 있으나 장기 사용 시 augmentation 위험 때문에 일상적 1차 약제로 권고되지 않는다. 2025년 미국수면의학회 지침은 pramipexole에 대해 표준적 사용을 권고하지 않고, clonazepam에는 사용을 권고하지 않는다.[35] 따라서 clonazepam보다 pramipexole이 맞지만, 최신 임상 답은 “철 평가 후 α2δ 리간드 우선”이다.  \n[참고지침] American Academy of Sleep Medicine 하지불안증후군 지침 2025; RLS Foundation Updated Algorithm 2026; AASM Practice Parameters 2012.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -30,5 +30,14 @@
   "clonazepam",
   "pramipexole"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:42:30.716Z",
+   "chars": 599
+  }
+ ]
 }

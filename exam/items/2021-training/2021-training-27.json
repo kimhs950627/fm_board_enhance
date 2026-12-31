@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문 답",
- "explanation": "[신장내과 / 가정의학과]\n단백뇨 (Proteinuria) : 정의>150mg/day, nephrotic proteinuria > 3.5g/day\n- 단백뇨 w/u 순서 : Dipstick 검사 (정성) -> 24시간 소변 단백 정량 검사 or spot 소변 단백/크레아티닌 검사-> 소변 단백 전기영동 검사 (병변위치 감별)",
- "explanation_source": "신장내과 / 가정의학과",
+ "explanation": "[신장내과 / 가정의학과]\n단백뇨 (Proteinuria) : 정의>150mg/day, nephrotic proteinuria > 3.5g/day\n- 단백뇨 w/u 순서 : Dipstick 검사 (정성) -> 24시간 소변 단백 정량 검사 or spot 소변 단백/크레아티닌 검사-> 소변 단백 전기영동 검사 (병변위치 감별)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안이 맞다. 정답은 5) 아침 첫 소변 알부민/크레아티닌 비이다.\n[보강] 무증상 단백뇨의 다음 단계는 정\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "신장내과 / 가정의학과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -39,5 +39,14 @@
   "복부 컴퓨터단층촬영",
   "아침 첫 소변 알부민/크레아티닌 비"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:55:34.165Z",
+   "chars": 72
+  }
+ ]
 }

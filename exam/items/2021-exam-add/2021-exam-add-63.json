@@ -5,8 +5,8 @@
  "options": [],
  "answer": "엎드려 손목에 추 매달기",
  "answer_source": null,
- "explanation": "어깨 통증과 운동제한에서는 Neer 및 Hawkins 검사로 충돌증후군을, Drop Arm 검사로 회전근개 파열을 감별한다. 흉곽출구증후군은 Roos test, 유착성 관절낭염은 Apley Scratch Test와 운동범위 검사로 평가한다. 전방 불안정 검사 소견과 삼각근 평평함, 견봉하 함몰에 대한 처치 내용은 참고교재에 제시되어 있지 않다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "어깨 통증과 운동제한에서는 Neer 및 Hawkins 검사로 충돌증후군을, Drop Arm 검사로 회전근개 파열을 감별한다. 흉곽출구증후군은 Roos test, 유착성 관절낭염은 Apley Scratch Test와 운동범위 검사로 평가한다. 전방 불안정 검사 소견과 삼각근 평평함, 견봉하 함몰에 대한 처치 내용은 참고교재에 제시되어 있지 않다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안인 **엎드려 손목에 추를 매다는 Stimson 방법**은 가능한 정답이다. 소견은 전방 어깨 탈구를 시사하며, 핵심 처치는 진통·진정과 신경혈관 평가 후 신속한 폐쇄정복이다. 보기가 없으므로 특정 정복법보다 ‘전방 탈구의 폐쇄정복’이 개념적 정답이다.  \n[보강] 삼각근 윤곽 소실과 견봉하 함몰은 전방 탈구의 전형적 외형이다. 정복 전후 방사선촬영, 액와신경 감각·삼각근 기능 및 원위 맥박 확인이 필요하다. Stimson법은 엎드린 자세에서 팔을 아래로 견인하는 생역학적 정복법 중 하나이며, 최근 지침은 숙련된 생역학적 방법을 우선하고 실패 시 시술진정·진통을 권고한다.[36-1][36-2]  \n[참고지침] Clinical practice on treatment of primary traumatic anterior shoulder dislocation, 2026; ESSKA-ESA consensus, 2026.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "엎드려 손목에 추 매달기"
+ "answer_restored": "엎드려 손목에 추 매달기",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:49:12.043Z",
+   "chars": 475
+  }
+ ]
 }

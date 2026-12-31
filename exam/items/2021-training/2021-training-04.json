@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "[혈액내과 / 류마티스내과 / 소아청소년과]\n빈혈이 있는 환아에 대한 진단 : 병력, 신체검진, CBC, 적혈구 지수 (RBC indices), 망상적혈구, 혈소판, 혈액 도말 검사\n백혈병 (Leukemia) : 조혈모세포가 분화되지 못하고 미분화 조혈세포가 비정상적으로 증식하는 질환\nBM and/or peripheral blood 에서 blast 가 30% 이상인 경우 AML\n소아기 특발성 관절염 (Juvenile Idiopathic Arthritis, JIA) : 15세 이하 소아, 최소 6주 이상 지속되는 관절염 1개 이상\n답. 4) 말초혈액패바른검사** (골수 검사가 필요할거 같은데...)",
- "explanation_source": "원문",
+ "explanation": "[혈액내과 / 류마티스내과 / 소아청소년과]\n빈혈이 있는 환아에 대한 진단 : 병력, 신체검진, CBC, 적혈구 지수 (RBC indices), 망상적혈구, 혈소판, 혈액 도말 검사\n백혈병 (Leukemia) : 조혈모세포가 분화되지 못하고 미분화 조혈세포가 비정상적으로 증식하는 질환\nBM and/or peripheral blood 에서 blast 가 30% 이상인 경우 AML\n소아기 특발성 관절염 (Juvenile Idiopathic Arthritis, JIA) : 15세 이하 소아, 최소 6주 이상 지속되는 관절염 1개 이상\n답. 4) 말초혈액패바른검사** (골수 검사가 필요할거 같은데...)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4) 말초혈액도말검사**이다. 다만 이 환자는 급성백혈병이 강하게 의심되므로 도말검사와 동시에 소아혈액종양 전문기관으로 긴급 의뢰하고 골수검사를 준비해야 한다.  \n[보강] 빈혈·백혈구감소·중증 혈소판감소가 함께 있고 뼈 통증과 멍이 있으면 급성림프모구백혈병을 우선 감별한다. 말초혈액도말은 모세포 확인과 즉각적인 방향 설정에 적절하지만, 도말에서 모세포가 보이지 않아도 백혈병을 배제할 수 없다. 확진에는 골수흡인·생검, 형태검사, 유세포분석, 세포유전학 및 분자검사가 필요하다.[2] LDH는 종양부하를 반영할 수 있으나 1차 확진검사는 아니다.[41]  \n[참고지침] ASCO의 CAP/ASH 급성백혈병 초기진단 지침, 2018; NCCN 소아 급성림프모구백혈병 지침, 2025.[42]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -32,5 +32,14 @@
   "그물모양적혈구생성지수"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['1680', '20000', '7.5', 'mm3'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['1680', '20000', '7.5', 'mm3'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:44:30.213Z",
+   "chars": 414
+  }
+ ]
 }

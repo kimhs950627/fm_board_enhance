@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "[신경과]\n중대뇌동맥경색 (MCA infarct) : 상분지, 하분지, 렌즈핵줄무늬체동맥\n상분지 폐색 - 이마엽, 마루엽 - 일차 운동/감각 피질, frontal eye field\n하분지 폐색 - 마루엽, 관자엽 - 감각실어, Gerstmann, 편측 무늬 등\n렌즈핵줄무늬체동맥 폐색 - 얼굴중추후군 (lacunar syndrome) - 순수 운동마비, 감각마비증 등\n호너 증후군 (Horner syndrome) : PICA 폐색 - lateral medullary, Wallenberg syndrome\n증상 - 축동, 안검하수, 안구 함몰, 동측 얼굴의 땀 결여증\n=> 호너 증후군, PICA, 답 5\n답. 5) 뒤아래소뇌동맥 [2023/01/27 답 변경]",
- "explanation_source": "원문",
+ "explanation": "[신경과]\n중대뇌동맥경색 (MCA infarct) : 상분지, 하분지, 렌즈핵줄무늬체동맥\n상분지 폐색 - 이마엽, 마루엽 - 일차 운동/감각 피질, frontal eye field\n하분지 폐색 - 마루엽, 관자엽 - 감각실어, Gerstmann, 편측 무늬 등\n렌즈핵줄무늬체동맥 폐색 - 얼굴중추후군 (lacunar syndrome) - 순수 운동마비, 감각마비증 등\n호너 증후군 (Horner syndrome) : PICA 폐색 - lateral medullary, Wallenberg syndrome\n증상 - 축동, 안검하수, 안구 함몰, 동측 얼굴의 땀 결여증\n=> 호너 증후군, PICA, 답 5\n답. 5) 뒤아래소뇌동맥 [2023/01/27 답 변경]\n\n【Vera Health 재추론 보강】\n[정답확인] **기존 가답안은 맞다. 정답은 5) 뒤아래소뇌동맥**이다. 임상적으로는 왼쪽 가쪽숨뇌경색에 의한 발렌베르크증후군이 가장 의심된다.\n\n[보강] 삼킴곤란과 구역반사 감소는 의문핵 침범을, 왼쪽 얼굴과 오른쪽 몸의 통증·온도감각 저하는 교차 감각로 침범을 시사한다.[3] 기존 해설의 정답은 타당하지만, **호너증후군만으로 뒤아래소뇌동맥 폐색을 확정할 수는 없다.** 실제 원인 혈관은 척추동맥일 수도 있으며 혈관영상 확인이 필요하다.[4] 앞아래소뇌동맥 경색은 안면마비나 청력저하가 동반되는 경우가 많아 감별에 도움이 된다.[7]\n\n[참고지침] 한국의 해당 증후군 지침은 검색에서 확인되지 않았다. 국제 참고자료: Vanni 등, 응급실 급성 단독 현훈 관리 합의문, 2024년.[7]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "앞아래소뇌동맥",
   "뒤아래소뇌동맥"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:56.257Z",
+   "chars": 389
+  }
+ ]
 }

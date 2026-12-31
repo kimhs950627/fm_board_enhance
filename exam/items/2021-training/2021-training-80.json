@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "정답",
- "explanation": "[소화기내과] ★ 급성 바이러스성 간염 진단: IgM anti-HAV, HBsAg, IgM anti-HBc, Anti HCV (확진은 HCV RNA) => LFT elevation, 급성 바이러스성 간염에 대한 표지자 음성, 알코올 이력, AST/ALT 약3배 정도로 알코올성 간염 답: 5) 알코올성 간염*",
- "explanation_source": "소화기내과",
+ "explanation": "[소화기내과] ★ 급성 바이러스성 간염 진단: IgM anti-HAV, HBsAg, IgM anti-HBc, Anti HCV (확진은 HCV RNA) => LFT elevation, 급성 바이러스성 간염에 대한 표지자 음성, 알코올 이력, AST/ALT 약3배 정도로 알코올성 간염 답: 5) 알코올성 간염*\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 5번은 **보기 중에서는 맞지만 진단명이 부정확하다.** 새 정답은 **5) 알코올성 간염(엄밀히는 알코올 관련 간질환 및 지방간)**이다. HCV RNA 음성이므로 현재 활동성 만성 C형간염은 아니다. 다만 황달과 총빌리루빈 수치가 제시되지 않아 현재 임상적 의미의 알코올성 간염을 확정할 수는 없다.  \n[보강] 알코올성 간염은 일반적으로 최근 황달, 총빌리루빈 >3 mg/dL, AST 50–400 IU/L, AST/ALT >1.5가 요구된다. 이 환자는 AST/ALT 약 2.9, 장기간 과음, 초음파상 지방간으로 알코올 관련 간질환에 합당하지만, 제시된 정보만으로는 ‘알코올성 지방간 또는 알코올 관련 간염 의심’이 정확하다. Anti-HCV 양성은 과거 감염 또는 소실된 감염을 의미하며, HCV RNA 음성은 현재 감염을 지지하지 않는다.[4] [10]  \n[참고지침] AASLD 알코올 관련 간질환 지침, 2019; ACG 알코올성 간질환 지침, 2018; AASLD/IDSA HCV 지침, 2019.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "소화기내과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -31,5 +31,14 @@
   "알코올성 간염"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['anti'] extra=['anti-hcv']"
+ "rewrite_reject": "token_mismatch missing=['anti'] extra=['anti-hcv']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:57:45.274Z",
+   "chars": 528
+  }
+ ]
 }

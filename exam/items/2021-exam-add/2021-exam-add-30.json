@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "말기 암환자 통증 관리는 경구약부터 시작하며, opioid 불응성 통증에는 NSAIDs를 추가할 수 있다. Meperidine과 pentazocine은 대사산물 독성, 신경독성, 금단증상 및 통증 증가 작용 때문에 암성·만성 통증에서 권장되지 않는다. 신경병증성 통증에는 gabapentin 또는 pregabalin을 1차로 고려하고 duloxetine 또는 amitriptyline 등을 다음으로 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "말기 암환자 통증 관리는 경구약부터 시작하며, opioid 불응성 통증에는 NSAIDs를 추가할 수 있다. Meperidine과 pentazocine은 대사산물 독성, 신경독성, 금단증상 및 통증 증가 작용 때문에 암성·만성 통증에서 권장되지 않는다. 신경병증성 통증에는 gabapentin 또는 pregabalin을 1차로 고려하고 duloxetine 또는 amitriptyline 등을 다음으로 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없으며, 제시된 처방이 “oxycodone 40 mg 아침·저녁 및 추가 5 mg”이라는 의미라면 **5 mg 추가용량은 돌발통증 구조용량으로는 대체로 부족할 가능성이 높다**. 총 정규 용량은 80 mg/일이므로 일반적인 돌발통증 용량은 대략 8–16 mg(1일 총량의 10–20%) 범위이다.[69][70]  \n[보강] 정확한 정답은 복원된 보기와 5 mg의 제형·투여 간격·실제 사용 횟수가 있어야 확정할 수 있다. 속효성 oxycodone 5 mg은 환자별 저용량 시작이나 신·간기능 저하에서는 가능하지만, 반복적으로 필요하면 기저 지속형 용량과 통증 원인을 재평가한다. 변비 예방, 진정·호흡억제 관찰이 필요하며, 장폐색·신경병증성 통증·복막 자극 등 통증 기전도 재평가한다.  \n[참고지침] NCCN Adult Cancer Pain, 2025; ASCO 성인 암성 통증 아편유사제 지침, 2022; ESMO 말기 암 환자 진료지침, 2021.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -21,5 +21,14 @@
  "stem_clean": "60대 남자, 위암 복막전이로 호스피스 치료중. oxycodone 40mg 아침, 저녁 복용하며 추가로 5mg 하",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:43:18.682Z",
+   "chars": 496
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "4",
  "answer_source": null,
- "explanation": "갑상선 기능항진증에서는 체중 감소, 더위 민감성, 빈맥, 손 떨림, 불안과 과다활동이 나타난다. 그레이브스병은 항진증의 가장 흔한 원인이며 TSH 저하와 Free T4/T3 상승, TSH 수용체 항체 양성을 보인다. 임상 증상과 갑상선 기능 검사, 항체 및 영상 소견을 종합해 원인을 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "갑상선 기능항진증에서는 체중 감소, 더위 민감성, 빈맥, 손 떨림, 불안과 과다활동이 나타난다. 그레이브스병은 항진증의 가장 흔한 원인이며 TSH 저하와 Free T4/T3 상승, TSH 수용체 항체 양성을 보인다. 임상 증상과 갑상선 기능 검사, 항체 및 영상 소견을 종합해 원인을 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 4는 보기와 진단명이 복원되지 않아 정답 여부를 확정할 수 없다. 제시된 증상만으로는 **조증 삽화(man ic episode), 즉 양극성장애 Ⅰ형의 첫 삽화 가능성**이 가장 높다.  \n[보강] 1개월간 수면욕구 감소, 과도한 소비, 행동 증가와 같은 증상은 조증의 핵심 양상이다. 갑상선기능항진증도 불면·불안·활동 증가를 유발할 수 있으므로 갑상선자극호르몬과 유리 티록신을 검사하고, 약물·각성제·스테로이드 사용 및 정신병적 증상을 감별한다. 증상이 사회적·직업적 기능을 뚜렷하게 손상시키거나 입원이 필요하면 조증으로 판단한다.  \n[참고지침] NICE Bipolar disorder guideline(CG185, 2014; 2023년 개정), CANMAT/ISBD 양극성장애 지침(2018).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "answer_uncertain",
@@ -23,5 +23,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "4"
+ "answer_restored": "4",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:54:51.701Z",
+   "chars": 407
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "담낭염은 금식, 수액, NSAIDs로 치료하고 감염이 있으면 3세대 cephalosporin 또는 ciprofloxacin과 metronidazole을 사용하며 중증에는 piperacillin-tazobactam을 고려한다. 담석으로 인한 증상이 있으면 담낭절제술을 고려하고, 총담관담석이 동반되면 ERCP로 제거한 뒤 복강경 담낭절제술을 시행한다. 증상 없는 담석이라도 3cm 이상, 석회화 담낭, 췌담관 합류이상이면 수술을 권장한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "담낭염은 금식, 수액, NSAIDs로 치료하고 감염이 있으면 3세대 cephalosporin 또는 ciprofloxacin과 metronidazole을 사용하며 중증에는 piperacillin-tazobactam을 고려한다. 담석으로 인한 증상이 있으면 담낭절제술을 고려하고, 총담관담석이 동반되면 ERCP로 제거한 뒤 복강경 담낭절제술을 시행한다. 증상 없는 담석이라도 3cm 이상, 석회화 담낭, 췌담관 합류이상이면 수술을 권장한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 새 정답은 **담석이 영상에서 보이더라도 증상이 전형적 담도통인지 먼저 판단하고, 비전형적 소화불량이면 담낭절제술을 바로 시행하지 않는 것**이다.  \n[보강] 식후 더부룩함, 트림, 육지기는 전형적 담도통보다 기능성 소화불량·위식도역류에 가깝다. 담석은 담도통, 급성 담낭염, 총담관담석, 췌장염이 있을 때 수술 적응이 된다. 증상성 담석에는 담낭절제술이 권고되지만, 비전형적 소화불량은 수술 후에도 지속될 수 있다. 77세의 새 소화불량이므로 복부 초음파 소견만으로 결론내리지 말고 간기능·빌리루빈, 필요 시 상부위장관내시경과 담도 평가가 우선이다.[8][6][18]  \n[참고지침] 일본 담석증 근거기반 임상진료지침 2016; British Society of Gastroenterology 기능성 소화불량 지침 2022.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -21,5 +21,14 @@
  "stem_clean": "77세 남자 4개월전부터 시작된 식사 후 더부룩한 증상으로 내원함. 식사 후 소화될때쯤 증상 발생함. 육지기도 발생. 식사 후 몇시간 뒤 트림이 나오고나면 조금 호전되는것 같음. 사진상 담낭 커져있고. 담석으로 보이는 게 보임",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:49:06.625Z",
+   "chars": 441
+  }
+ ]
 }

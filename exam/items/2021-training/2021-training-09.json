@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "해설",
- "explanation": "[정신건강의학과]\n조현병 (Schizophrenia) : '최소 6개월' 이상 다음 증상 중 2개 이상 있어야 함 - 망상, 환각, 와해된 언어\n- Tx. : haloperidol IM, 비정형 항정신병 약물 (olanzapine, risperidone), 기타 (Benzodiazepine)\ncf. 망상장애 (Delusional disorder) : 정교하고 체계화된 지속적인 망상, 최소 1개월\n분열정동장애 (Schizoaffective disorder) : 조현병 + 기분(정동)장애 양쪽 증상을 모두 가지고 있음\n- 항우울제, 항조증제 우선 사용\n조현양상장애 (Schizophreniform disorder) : 1개월~6개월, 조현병 유사 증상\n답. 1) schizophrenia",
- "explanation_source": "정신건강의학과",
+ "explanation": "[정신건강의학과]\n조현병 (Schizophrenia) : '최소 6개월' 이상 다음 증상 중 2개 이상 있어야 함 - 망상, 환각, 와해된 언어\n- Tx. : haloperidol IM, 비정형 항정신병 약물 (olanzapine, risperidone), 기타 (Benzodiazepine)\ncf. 망상장애 (Delusional disorder) : 정교하고 체계화된 지속적인 망상, 최소 1개월\n분열정동장애 (Schizoaffective disorder) : 조현병 + 기분(정동)장애 양쪽 증상을 모두 가지고 있음\n- 항우울제, 항조증제 우선 사용\n조현양상장애 (Schizophreniform disorder) : 1개월~6개월, 조현병 유사 증상\n답. 1) schizophrenia\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 1) schizophrenia(조현병)**이다. 망상성 사고와 환청이 1개월 이상 지속되고, 사회적 위축과 기능 저하가 약 9개월간 진행되어 조현양상장애보다 조현병에 해당한다.  \n[보강] 조현병은 핵심 정신병적 증상이 1개월 이상 존재하면서 전체 장애의 연속적 징후가 6개월 이상이어야 한다. 이 사례는 9개월간 대인관계·사회기능이 저하되었고, 1개월간 환청, 최근 불면과 와해된 행동이 있어 기준에 부합한다. 다만 청소년의 첫 정신병적 증상에서는 조증의 기분·에너지 변화, 물질 사용, 간질·자가면역성 뇌염 등 의학적 원인을 평가해야 한다.  \n[참고지침] DSM-5-TR(2022); AACAP 조현병 및 기타 정신병적 장애 평가지침(2013); 소아청소년 정신병 평가 리뷰(2023).[16]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "정신건강의학과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -39,5 +39,14 @@
   "schizoaffective disorder",
   "schizophreniform disorder"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:44:32.745Z",
+   "chars": 418
+  }
+ ]
 }

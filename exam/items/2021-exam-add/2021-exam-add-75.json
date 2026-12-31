@@ -10,8 +10,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "식도 칸디다증은 내시경에서 white patch로 확인되며 fluconazole을 사용하고, 정상면역자의 경증은 구강위생 교육 후 경과관찰할 수 있다. GERD는 CCB, BB, 항콜린제, BZD, NSAIDs 등이 유발 또는 악화 요인이 될 수 있어 복용 약물을 확인한다. 장기간 GERD에서 연하곤란이 새로 생기면 내시경과 조직검사로 소화성 협착과 식도암을 배제한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "식도 칸디다증은 내시경에서 white patch로 확인되며 fluconazole을 사용하고, 정상면역자의 경증은 구강위생 교육 후 경과관찰할 수 있다. GERD는 CCB, BB, 항콜린제, BZD, NSAIDs 등이 유발 또는 악화 요인이 될 수 있어 복용 약물을 확인한다. 장기간 GERD에서 연하곤란이 새로 생기면 내시경과 조직검사로 소화성 협착과 식도암을 배제한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 정답은 **1) fluconazole**이다. 식도 칸디다증은 단순 구강 칸디다증과 달리 전신 항진균 치료가 필요하다.  \n[보강] 내시경의 백색 반점과 연하곤란·연하통은 전형적 소견이며, 플루코나졸 경구 치료가 우선이다. 일반적으로 200~400 mg/day를 14~21일 사용한다. 정상면역자라도 식도 침범을 경과관찰만 하는 것은 부적절하다. 항생제, 음주, 당뇨, 스테로이드, 위산억제제 및 면역저하 여부를 확인하고, 치료 불응 시 조직검사·배양으로 헤르페스, 거대세포바이러스 및 내성 칸디다를 감별한다.[3]  \n[참고지침] 미국소화기학회 식도 감염·면역장애 임상진료 업데이트, 2024; ESCMID 칸디다증 지침, 2012.[4]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -35,5 +35,14 @@
   "PPI",
   "steroid(?"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:44:06.072Z",
+   "chars": 392
+  }
+ ]
 }

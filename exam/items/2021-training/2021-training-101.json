@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문: 답: 1) 부목 고정* (or 스테로이드 or 수술?) => 5) 수술적 치료 [2023/01/27 답 변경]",
- "explanation": "[정형외과] 수근관증후군 (Carpal tunnel syndrome) : 정중신경 (median nerve) 의 포착 (entrapment). 손목 부위에서 tendon sheath 에 의한 압박이 흔히 발생 - 감각이상, 통증, 마비 - 손목 굴곡시켜 작업하는 직업 증상 : 2,3번째 손가락, 손바닥의 동통, 저린 감각, 밤에 더 심함 - 무지구근의 위축 (thenar m. atrophy) 진단 : Phalen test (손목 굴곡), Tinel sign (툭툭 치면 저림) 치료 : 보존적 치료 (light splint, steroid injection), 수술적 치료 (transverse carpal ligament 절단; 보존적 치료 실패할 경우) FM Board review 에서는 CTS 에 대하여 대부분 수술적 치료로 답을 기술",
- "explanation_source": "정형외과",
+ "explanation": "[정형외과] 수근관증후군 (Carpal tunnel syndrome) : 정중신경 (median nerve) 의 포착 (entrapment). 손목 부위에서 tendon sheath 에 의한 압박이 흔히 발생 - 감각이상, 통증, 마비 - 손목 굴곡시켜 작업하는 직업 증상 : 2,3번째 손가락, 손바닥의 동통, 저린 감각, 밤에 더 심함 - 무지구근의 위축 (thenar m. atrophy) 진단 : Phalen test (손목 굴곡), Tinel sign (툭툭 치면 저림) 치료 : 보존적 치료 (light splint, steroid injection), 수술적 치료 (transverse carpal ligament 절단; 보존적 치료 실패할 경우) FM Board review 에서는 CTS 에 대하여 대부분 수술적 치료로 답을 기술\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) 수술적 치료**이다. 야간에 악화되는 정중신경 영역 감각이상과 무지구근 위축은 중증 수근관증후군에 해당하므로 단순 부목, 소염진통제 또는 병변 내 스테로이드 주사보다 수근관 감압술을 우선 고려한다.  \n[보강] 증상 기간이 1년이고 무지구 위축이 있어 보존적 치료의 성공 가능성이 낮다. 수술 전 신경전도검사·근전도검사로 중증도와 경추신경근병증, 척골신경병증을 감별할 수 있으나, 보기 중 최선의 조치는 수술이다. 스테로이드 주사는 단기 증상 완화에는 유용할 수 있어도 장기적 신경 손상이나 위축을 회복시키는 치료는 아니다.[3]  \n[참고지침] American Academy of Orthopaedic Surgeons/American Society for Surgery of the Hand 수근관증후군 임상진료지침 2025; Journal of Orthopaedic and Sports Physical Therapy 수근관증후군 지침 2026.[6][3]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "정형외과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "스테로이드 병변 내 주사",
   "수술적 치료"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:44:36.638Z",
+   "chars": 510
+  }
+ ]
 }

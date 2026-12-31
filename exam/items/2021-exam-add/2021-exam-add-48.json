@@ -7,8 +7,8 @@
  ],
  "answer": "2",
  "answer_source": null,
- "explanation": "갑상선절제 후 손끝과 입 주위 감각이상은 수술 후 칼슘 저하와 관련될 수 있어 칼슘 상태를 먼저 확인하는 것이 중요하다. 감각이상의 범위와 발생 시점을 확인하고 혈청 칼슘 결과를 증상과 함께 해석한다. 부갑상샘 및 칼슘대사 질환에서는 칼슘·인·ALP와 PTH를 종합해 원인을 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "갑상선절제 후 손끝과 입 주위 감각이상은 수술 후 칼슘 저하와 관련될 수 있어 칼슘 상태를 먼저 확인하는 것이 중요하다. 감각이상의 범위와 발생 시점을 확인하고 혈청 칼슘 결과를 증상과 함께 해석한다. 부갑상샘 및 칼슘대사 질환에서는 칼슘·인·ALP와 PTH를 종합해 원인을 감별한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **2번은 틀렸다.** 제시된 보기에서는 **1) serum Ca(혈청 칼슘)**가 정답이다. 갑상선절제 후 손끝 및 입 주위 감각이상은 급성 저칼슘혈증 또는 수술 후 부갑상샘기능저하의 전형적 신경근육 증상이다. 임상적으로는 총칼슘을 알부민으로 보정하거나 이온화 칼슘을 우선 측정한다.\n\n[보강] 증상이 심하거나 경련·후두경련·심전도 QT 연장이 있으면 응급 평가가 필요하다. 혈청 칼슘과 함께 인, 마그네슘, PTH, 크레아티닌 및 25-hydroxyvitamin D를 확인하여 수술 후 부갑상샘기능저하와 저마그네슘혈증을 감별한다. 조기 수술 후 PTH가 낮으면 저칼슘혈증 위험이 높지만, 증상 발생 시 첫 검사는 PTH보다 칼슘 상태 확인이다.[10][3]\n\n[참고지침] American Thyroid Association Statement on Postoperative Hypoparathyroidism, 2018; Evaluation and Management of Hypoparathyroidism: Second International Workshop, 2020; Best practice recommendations for hypoparathyroidism, 2025.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -28,5 +28,14 @@
   "serum Ca"
  ],
  "rewrite": "raw",
- "answer_restored": "2"
+ "answer_restored": "2",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:43:41.918Z",
+   "chars": 621
+  }
+ ]
 }

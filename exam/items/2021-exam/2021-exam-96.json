@@ -8,8 +8,8 @@
  ],
  "answer": "hydrocortisone",
  "answer_source": "원문 추정",
- "explanation": "지루성 피부염은 Malassezia와 피지 분비가 관련되며 얼굴의 홍반·노란 인설을 보인다. 얼굴에는 저효능 국소 스테로이드인 하이드로코티손을 단기간 사용해 염증을 조절하고, ketoconazole 같은 국소 항진균제를 병합할 수 있다. nystatin은 칸디다증 대상으로 지루성 피부염의 주 치료는 아니다. 강한 스테로이드의 장기 도포는 피부 위축 등을 피하도록 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "지루성 피부염은 Malassezia와 피지 분비가 관련되며 얼굴의 홍반·노란 인설을 보인다. 얼굴에는 저효능 국소 스테로이드인 하이드로코티손을 단기간 사용해 염증을 조절하고, ketoconazole 같은 국소 항진균제를 병합할 수 있다. nystatin은 칸디다증 대상으로 지루성 피부염의 주 치료는 아니다. 강한 스테로이드의 장기 도포는 피부 위축 등을 피하도록 주의한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **hydrocortisone은 맞다. 새 정답은 2번 hydrocortisone**이다. 얼굴 지루성 피부염의 염증과 가려움에는 저효능 국소 스테로이드를 짧게 사용할 수 있다.  \n[보강] 유지치료의 핵심은 Malassezia를 억제하는 ketoconazole 또는 ciclopirox 같은 국소 항진균제이며, nystatin은 칸디다에 주로 효과가 있어 일반적인 지루성 피부염의 표준 선택이 아니다. Hydrocortisone은 얼굴에 장기간 또는 반복적으로 사용하면 피부 위축, 모세혈관확장, 스테로이드 유발 피부염 위험이 있으므로 짧은 기간에 제한한다. 눈꺼풀 주변 사용이나 재발성 질환에서는 항진균제 중심 치료가 더 적절하다.  \n[참고지침] European S3 지루성 피부염 치료 지침(2016), American Academy of Dermatology 지루성 피부염 치료 권고(국제 임상 권고).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "incomplete_options",
@@ -32,5 +32,14 @@
   "nystatin",
   "hydrocortisone"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:42:05.555Z",
+   "chars": 468
+  }
+ ]
 }

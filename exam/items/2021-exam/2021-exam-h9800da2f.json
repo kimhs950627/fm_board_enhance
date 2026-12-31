@@ -5,8 +5,8 @@
  "options": [],
  "answer": "슬개대퇴증후군",
  "answer_source": "필기",
- "explanation": "슬개대퇴증후군은 무릎 앞쪽 통증이 오래 앉아 있다가 일어날 때, 계단 오르내릴 때 악화되는 임상 양상을 보인다. 장시간 앉은 자세가 위험 요인이며, 대퇴사두근 강화운동이 치료의 핵심이다. 감별로 반월판 손상은 관절연 압통·잠김·McMurray 검사, 전방십자인대 손상은 Lachman·전방전위검사, 장경대 마찰 증후군은 무릎 외측 통증과 압통을 확인한다. 슬개골연화증은 슬관절 압박 시 통증으로 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "슬개대퇴증후군은 무릎 앞쪽 통증이 오래 앉아 있다가 일어날 때, 계단 오르내릴 때 악화되는 임상 양상을 보인다. 장시간 앉은 자세가 위험 요인이며, 대퇴사두근 강화운동이 치료의 핵심이다. 감별로 반월판 손상은 관절연 압통·잠김·McMurray 검사, 전방십자인대 손상은 Lachman·전방전위검사, 장경대 마찰 증후군은 무릎 외측 통증과 압통을 확인한다. 슬개골연화증은 슬관절 압박 시 통증으로 감별한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 대체로 맞다. 정답은 **슬개대퇴 통증증후군**이다. 다만 무릎 앞쪽 또는 슬개골 주위 통증, 쪼그려 앉기·계단·장시간 앉기에서 악화되는 양상이 확인되어야 하며, 제시된 정보만으로 확정할 수는 없다.  \n[보강] 장시간 앉았다 일어나거나 계단을 오를 때 악화되는 전방 무릎 통증은 전형적이다. 치료는 대퇴사두근만이 아니라 **고관절 및 무릎 주변 근육을 포함한 운동치료**가 중심이며, 운동부하 조절과 필요 시 테이핑·보조기를 병행한다. 관절삼출, 잠김, 외상, 불안정성이 있으면 반월판·인대 손상 등을 재평가한다.[3]  \n[참고지침] Patellofemoral Pain Clinical Practice Guideline, 2019; International Patellofemoral Pain Research Retreat Consensus, 2018.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "여자가 오래 앉았다가 일어날 때, 계단을 오를 때 통증을 호소한다.",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:42:31.965Z",
+   "chars": 440
+  }
+ ]
 }

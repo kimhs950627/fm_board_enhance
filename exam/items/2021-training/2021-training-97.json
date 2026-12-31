@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문 답",
- "explanation": "[소화기내과 / 신경과]\n베르니케 증후군: 알코올 섭취에 따른 비타민 B1 (thiamine) 의 부족 - 비정상적인 보행, 눈동자가 떨리는 안구 진탕, 혼란 - MRI 로 진단, 이상소견 확인됨\n정상압수두증 (Normal Pressure Hydrocephalus, NPH) : 보행장애가 주된 증상 (종종 걸음), 인지 기능 장애, 배뇨장애\n간성뇌증 (Hepatic encephalopathy) : 간기능장애 + 의식장애, 행동변화, 성격 변화, 혼동 - Flapping tremor\n치료 : 유발인자 교정 (수액, 전해질 교정), Lactulose, 항생제\n알코올 금단 섬망 (진전섬망, delirium tremens) : 환각, 의식혼탁 - 불안, 초조, 식욕부진, 환시 (벌레 같은 생물체)",
- "explanation_source": "원문",
+ "explanation": "[소화기내과 / 신경과]\n베르니케 증후군: 알코올 섭취에 따른 비타민 B1 (thiamine) 의 부족 - 비정상적인 보행, 눈동자가 떨리는 안구 진탕, 혼란 - MRI 로 진단, 이상소견 확인됨\n정상압수두증 (Normal Pressure Hydrocephalus, NPH) : 보행장애가 주된 증상 (종종 걸음), 인지 기능 장애, 배뇨장애\n간성뇌증 (Hepatic encephalopathy) : 간기능장애 + 의식장애, 행동변화, 성격 변화, 혼동 - Flapping tremor\n치료 : 유발인자 교정 (수액, 전해질 교정), Lactulose, 항생제\n알코올 금단 섬망 (진전섬망, delirium tremens) : 환각, 의식혼탁 - 불안, 초조, 식욕부진, 환시 (벌레 같은 생물체)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4번 Wernicke 뇌병증**이다.  \n[보강] 거의 먹지 못한 만성 음주자에서 기억력 저하, 복시와 보행실조가 함께 발생했으므로 Wernicke 뇌병증을 임상적으로 진단하고 즉시 정맥 티아민을 투여해야 한다. 정상 뇌 컴퓨터단층촬영은 배제검사가 아니며, 자기공명영상은 진단을 보조할 뿐 치료를 지연해서는 안 된다. 전형적 3징후가 모두 필요하지 않고, 영양결핍·안구운동 이상·소뇌기능 이상·의식 또는 기억장애 중 2가지 이상이면 강하게 의심한다. 기존 해설의 “MRI로 진단”은 부정확하다. 알코올금단섬망은 자율신경 항진과 의식혼탁이 중심이고, 간성뇌증을 뒷받침할 간질환 정보가 없다.[40][5]  \n[참고지침] European Federation of Neurological Societies Wernicke 뇌병증 지침(2010); British Association for Psychopharmacology 알코올 관련 질환 약물치료 지침(2026).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -39,5 +39,14 @@
   "Wernicke encephalopathy",
   "normal pressure hydrocephalus"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:12.080Z",
+   "chars": 509
+  }
+ ]
 }

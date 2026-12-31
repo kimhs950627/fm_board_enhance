@@ -5,8 +5,8 @@
  "options": [],
  "answer": "뇌mri",
  "answer_source": null,
- "explanation": "다낭성 콩팥병은 영상에서 양측성 낭성 변화가 확인되는 유전성 질환으로, 고혈압 조절이 말기신장질환으로의 진행을 늦추는 데 중요하다. 두개내 동맥류 동반 가능성을 평가하기 위해 뇌 MRI를 고려하며, 가족력과 신경 증상도 함께 확인한다. 신장 기능과 혈압, 낭성 변화의 합병증을 추적 관찰한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "다낭성 콩팥병은 영상에서 양측성 낭성 변화가 확인되는 유전성 질환으로, 고혈압 조절이 말기신장질환으로의 진행을 늦추는 데 중요하다. 두개내 동맥류 동반 가능성을 평가하기 위해 뇌 MRI를 고려하며, 가족력과 신경 증상도 함께 확인한다. 신장 기능과 혈압, 낭성 변화의 합병증을 추적 관찰한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **‘뇌 MRI’는 조건 없이 제시했다면 부정확하다.** 현재 개념상 정답은 **ADPKD 환자의 뇌동맥류 위험인자를 확인하고, 적응증이 있으면 조영제 없는 뇌 자기공명혈관조영술(MRA)**이다. 단순히 다낭성 콩팥병이라는 이유만으로 모든 환자에게 뇌 MRI를 시행하지는 않는다.  \n[보강] 뇌동맥류 또는 지주막하출혈의 가족력, 원인불명 급사의 가족력, 개인 병력, 신규 발생 ADPKD·불명확한 가족력, 신장이식이나 대수술 전에는 선별검사를 논의한다. 선별검사가 필요하면 일반 뇌 MRI보다 비조영 time-of-flight MRA가 적절하고, CT 혈관조영술은 대안이다. 갑작스러운 벼락두통이나 신경학적 증상이 있으면 선별이 아니라 응급 뇌영상 평가가 필요하다.[35]  \n[참고지침] KDIGO 다낭성 콩팥병 임상진료지침 2025; KDIGO ADPKD Executive Summary 2025.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -23,5 +23,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "뇌mri"
+ "answer_restored": "뇌mri",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:44:13.351Z",
+   "chars": 465
+  }
+ ]
 }

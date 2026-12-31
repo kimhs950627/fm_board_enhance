@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "철결핍 빈혈은 Hb와 Hct 감소, MCV 감소, MCH/MCHC 감소의 소적혈구 저색소성 빈혈로 나타난다. 혈청 페리틴과 철은 감소하고 총 철결합능은 증가한다. 만성질환빈혈에서는 페리틴이 정상 또는 증가하고 총 철결합능은 정상인 경우가 많아 감별이 필요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "철결핍 빈혈은 Hb와 Hct 감소, MCV 감소, MCH/MCHC 감소의 소적혈구 저색소성 빈혈로 나타난다. 혈청 페리틴과 철은 감소하고 총 철결합능은 증가한다. 만성질환빈혈에서는 페리틴이 정상 또는 증가하고 총 철결합능은 정상인 경우가 많아 감별이 필요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[문항 1 | id=2021-exam-add-40]\n[정답확인] 기존 가답안이 없어 맞고 틀림을 판정할 수 없습니다. 보기가 복원되지 않아 선택지 정답도 특정할 수 없습니다. 임상\n[ITEM: \n[정답확인] 기존 해설의 결론인 **반동형성(reaction formation)**은 타당하다. 보기가 없으므로 개념 수준의 정답은 “받아들이기 어려운 욕구와 반대되는 행동을 과도하게 나타내는 방어기제”이다. 다만 손 씻기 자체는 강박장애의 강박행동이며, 이를 곧바로 방어기제 하나로 설명하는 것은 정신병리학적으로 단순화한 표현이다.  \n[보강] “자신을 더럽히고 싶다”는 내적 욕구를 억압하면서 반대로 과도하게 청결을 추구한다는 시험식 해석은 반동형성에 해당한다. 그러나 실제 강박장애에서는 오염에 대한 침투적 사고 또는 불안이 강박행동을 유발하고, 환자는 대개 그 행동이 과도함을 인식하면서도 반복한다. 정신병적 망상이나 충동조절장애와 구별하며, 하루 2~30회의 손 씻기와 기능장애·고통 여부를 확인해야 한다.[36][59]  \n[참고지침] American Psychiatric Association, Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision, 2022; Brazilian Research Consortium 성인 강박장애 치료 지침, 2023.\n\n[ITEM: \n[정답확인] 기존 해설은 **대체로 맞지만 불완전하다**. 보기가 없으므로 새 정답은 **인지행동치료 중 노출 및 반응방지(ERP)를 1차 심리치료로 시행하고, 필요하면 SSRI를 1차 약물치료로 사용**하는 것이다. 삼환계 항우울제 중에서는 일반 TCA가 아니라 클로미프라민이 근거 있는 대안이다.[55][44]  \n[보강] ERP는 오염 자극에 점진적으로 노출하면서 손 씻기 같은 강박행동을 하지 않도록 하는 치료이며, 단순 지지요법이나 일반적 이완훈련과 구별된다. 경증·중등도에서는 ERP 단독 또는 SSRI를 고려하고, 중등도 이상·기능장애가 크거나 단독치료 반응이 부족하면 ERP와 SSRI 병합을 고려한다. 약물은 충분한 용량과 기간 후 반응을 평가하며, 여러 SSRI 실패 시 클로미프라민 또는 전문의 기반 증강치료를 검토한다.[14][48]  \n[참고지침] Brazilian Research Consortium 성인 강박장애 치료 지침, 2023; Canadian Network for Mood and Anxiety Treatments 지침, 2025; American Psychiatric Association DSM-5-TR, 2022.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "stem_clean": "젊은 여성, 어지러움 등으로 내원. 최근 8일정도 생리하고 생리량 많았음. 랩은 IDA 양상이었고, Hb이",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:43:20.977Z",
+   "chars": 1302
+  }
+ ]
 }

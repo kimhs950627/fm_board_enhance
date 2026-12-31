@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "[소화기내과]\n위암 (Gastric cancer) : Adenomatous polyp (전암성 병변)\n조기위암 (EGC, Early gastric cancer) : regional LN 전이 상관없이 mucosa, submucosa 에 국한된 암 (stage T1)\n진행위암 (AGC, Advanced gastric cancer) : submucosa 넘어서, Borrmann's classification (3형 ulceroinfiltrating m/c)\n검사- screening endoscopy (우리나라 40세 이상 2년마다 시행), CT, EUS (T, N staging, 민감도 특이도 가장 높음)\n* EMR (Endoscopic mucosal resection) 적응증: 완전절제 가능, LN 전이 위험 없음, 분화도 좋음, mucosa 국한\nEGC type IIa 는 2cm 이하, EGC type IIc 는 1cm 이하이며 궤양이 없음\ncf. EMR 이후 추적관찰: 처음 1년 간은 3-6개월 마다, 이후에는 1년에 1-2회 내시경 검사",
- "explanation_source": "원문",
+ "explanation": "[소화기내과]\n위암 (Gastric cancer) : Adenomatous polyp (전암성 병변)\n조기위암 (EGC, Early gastric cancer) : regional LN 전이 상관없이 mucosa, submucosa 에 국한된 암 (stage T1)\n진행위암 (AGC, Advanced gastric cancer) : submucosa 넘어서, Borrmann's classification (3형 ulceroinfiltrating m/c)\n검사- screening endoscopy (우리나라 40세 이상 2년마다 시행), CT, EUS (T, N staging, 민감도 특이도 가장 높음)\n* EMR (Endoscopic mucosal resection) 적응증: 완전절제 가능, LN 전이 위험 없음, 분화도 좋음, mucosa 국한\nEGC type IIa 는 2cm 이하, EGC type IIc 는 1cm 이하이며 궤양이 없음\ncf. EMR 이후 추적관찰: 처음 1년 간은 3-6개월 마다, 이후에는 1년에 1-2회 내시경 검사\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **대체로 맞다. 정답은 5) 내시경점막절제술(EMR)**이다. 병변은 점막에 국한된 T1a, 분화형 선암이며 크기 2 cm, 궤양 없음, 림프절 전이 소견 없음으로 고전적 내시경 절제 적응증에 해당한다. 다만 현재는 일괄절제와 완전절제율이 더 높은 **내시경점막하박리술(ESD)**을 선호하므로, 실제 임상에서 EMR만을 최선이라고 단정하면 부정확하다.[23][3]  \n[보강] 기존 해설의 조기위암 정의는 맞지만, “EMR 적응증은 융기형 2 cm 이하, 함몰형 1 cm 이하”로 제한한 설명은 지나치게 오래된 기준이다. 현재 한국 지침은 고전적 절대 적응증에서 ESD를 일차 치료로 고려하며, 최종 절제표본에서 수직·수평 절제면, 림프혈관 침범, 실제 침윤 깊이를 확인한다. 비근치 절제이면 추가 위절제술을 검토한다.  \n[참고지침] 대한위암학회 「Korean Practice Guidelines for Gastric Cancer 2024」(2025 게재); Japanese Gastric Cancer Treatment Guidelines, 2025.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "부분 위절제술",
   "내시경점막절제술"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:57:52.142Z",
+   "chars": 552
+  }
+ ]
 }

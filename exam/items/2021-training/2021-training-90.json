@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "[순환기내과]\nhttp://m.mostonline.co.kr/news/articleView.html?idxno=63010\n답. 2) 낮 135/85, 밤 120/70, 전체 130/80 mmHg 미만",
- "explanation_source": "순환기내과",
+ "explanation": "[순환기내과]\nhttp://m.mostonline.co.kr/news/articleView.html?idxno=63010\n답. 2) 낮 135/85, 밤 120/70, 전체 130/80 mmHg 미만\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞으며, 정답은 2) 낮 135/85, 밤 120/70, 전체 130/80 mmHg 미만**이다. 24시간 활동혈압측정에서 정상 또는 고혈압 진단 기준은 진료실 혈압보다 낮게 설정한다. 따라서 주간 평균은 135/85 mmHg 미만, 야간 평균은 120/70 mmHg 미만, 24시간 평균은 130/80 mmHg 미만이 표준적인 기준이다.  \n[보강] 기존 해설에는 정답만 있고 의미 설명이 부족하다. 활동혈압은 백의고혈압과 가면고혈압을 구분하고 야간 혈압 저하 여부를 평가하는 데 유용하다. 수면 부족, 측정 중 각성, 부적절한 커프, 기록 누락이 있으면 결과를 그대로 해석하지 말고 유효 측정시간과 측정 횟수를 확인해야 한다. 한국 고혈압 지침도 이 기준을 사용한다.  \n[참고지침] 대한고혈압학회 「고혈압 진료지침」 2022; European Society of Hypertension 지침 2023.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "순환기내과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -39,5 +39,14 @@
   "낮 140/90, 밤 120/80, 전체 130/85 mmHg 미만",
   "낮 140/90, 밤 140/90, 전체 140/90 mmHg 미만"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:57:52.189Z",
+   "chars": 470
+  }
+ ]
 }

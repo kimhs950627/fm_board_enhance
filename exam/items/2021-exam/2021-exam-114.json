@@ -5,8 +5,8 @@
  "options": [],
  "answer": "prednisolone",
  "answer_source": "원문",
- "explanation": "류마티스성 다발근통은 50세 이상에서 어깨와 골반 근위부 통증, 45분 이상의 아침 강직을 보이며 ESR·CRP가 상승한다. 근력과 CK는 정상이어서 근염과 감별하는 것이 중요하다. 1차 치료는 저용량 스테로이드이며 빠르게 반응하는 것이 특징이다. 두통이나 시야장애가 있으면 거대세포동맥염 동반을 주의해 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "류마티스성 다발근통은 50세 이상에서 어깨와 골반 근위부 통증, 45분 이상의 아침 강직을 보이며 ESR·CRP가 상승한다. 근력과 CK는 정상이어서 근염과 감별하는 것이 중요하다. 1차 치료는 저용량 스테로이드이며 빠르게 반응하는 것이 특징이다. 두통이나 시야장애가 있으면 거대세포동맥염 동반을 주의해 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 맞다. 정답은 **경구 prednisolone( prednisone equivalent) 치료**이다. PMR의 초기 글루코코르티코이드는 보통 prednisolone 12.5–25 mg/day 범위에서 최소 유효용량으로 시작한다.[33]  \n[보강] 진단 전 감염, 류마티스관절염, 근염, 갑상선질환, 악성종양 등을 배제해야 하며, 50세 미만이면 PMR 가능성이 낮다. 두통·턱 파행·시야증상·측두동맥 이상이 있으면 거대세포동맥염을 우선 평가하고, 시력위협 증상이 의심되면 PMR 용량이 아닌 고용량 글루코코르티코이드가 필요하다. 초기 반응이 불충분하면 진단 재검토가 권고된다.  \n[참고지침] 2015 EULAR/ACR PMR 관리 권고; 2026 EULAR PMR·대혈관혈관염 권고.[33][38]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "no_options",
@@ -21,5 +21,14 @@
  "stem_clean": "polymyalgia rheumatica의 치료",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['rheumatica']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['rheumatica']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:41:46.170Z",
+   "chars": 410
+  }
+ ]
 }

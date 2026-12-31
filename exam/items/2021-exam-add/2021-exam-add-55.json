@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "제공된 참고교재는 65세 이상에서 철결핍 빈혈이 있을 때 위·대장내시경으로 출혈 원인을 감별해야 한다는 내용만 제시한다. 간접빌리루빈 상승, 망상적혈구 증가, 비장비대, 말초혈액 도말 소견을 종합한 용혈성 빈혈의 감별은 이 참고교재만으로 특정할 수 없다. 빈혈의 망상적혈구 반응과 용혈 지표를 함께 해석하는 것이 필요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "제공된 참고교재는 65세 이상에서 철결핍 빈혈이 있을 때 위·대장내시경으로 출혈 원인을 감별해야 한다는 내용만 제시한다. 간접빌리루빈 상승, 망상적혈구 증가, 비장비대, 말초혈액 도말 소견을 종합한 용혈성 빈혈의 감별은 이 참고교재만으로 특정할 수 없다. 빈혈의 망상적혈구 반응과 용혈 지표를 함께 해석하는 것이 필요하다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 비교할 수 없다. 정답 개념은 **유전구형적혈구증(hereditary spherocytosis, HS)** 이다. 간접빌리루빈 증가, 망상적혈구 증가, 비장비대와 말초도말의 구형적혈구가 함께 나타나는 전형적 소견이다.  \n[보강] 다만 구형적혈구만으로 확진할 수 없으며 온난 자가면역용혈성빈혈에서도 보일 수 있다. 직접항글로불린검사(DAT)를 우선 시행하고, 음성이면 eosin-5-maleimide(EMA) 결합검사 또는 삼투압 경사 적혈구변형도 검사를 고려한다. 유전구형적혈구증에서는 비장 절제 전 유전성 stomatocytosis를 배제해야 한다.[18]  \n[참고지침] International Council for Standardization in Haematology 유전성 적혈구막질환 검사 지침(2015); British Committee for Standards in Haematology 유전구형적혈구증 지침(2011).[8]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "stem_clean": "anemia고 lab은 indirect 비율 높고 reti 높은 hemolytic lab이였고 비장 3지촉지 smear그림에서는 동글동글 생겼습니다.",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:43:58.725Z",
+   "chars": 496
+  }
+ ]
 }

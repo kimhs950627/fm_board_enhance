@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "해설",
- "explanation": "PAP SMEAR 검사 : LSIL -> Colposcopy, biopsy\ncf. FM Board review 에서는 대부분 질확대경검사인 합니다",
- "explanation_source": "산부인과",
+ "explanation": "PAP SMEAR 검사 : LSIL -> Colposcopy, biopsy\ncf. FM Board review 에서는 대부분 질확대경검사인 합니다\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다**. 정답은 **2) 질확대경검사**이다. 45세의 LSIL은 일반적으로 질확대경검사와 표적 생검으로 CIN2 이상 병변을 확인한다.  \n[보강] 다만 현재는 과거 HPV 검사·세포검사 및 추적검사 결과를 반영한 위험도 기반 관리가 원칙이다. 최근 5년 내 음성 HPV 검사 또는 공동검사가 확인되면 즉시 질확대경검사 대신 1년 후 HPV 기반 재검사가 가능하다. HPV 검사는 LSIL의 일률적 초기 선별검사로는 양성률이 높아 제한적이며, 생검은 질확대경검사 중 병변을 표적해 시행한다. 자궁절제술·원뿔절제술은 적응증이 아니다.[3][8]  \n[참고지침] 2019 ASCCP 위험도 기반 지침(2020); 미국 질병통제예방센터 성매개감염 치료지침(2021); 유럽 자궁경부암 선별검사 질관리 지침(2010).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "산부인과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -37,5 +37,14 @@
   "냉동 원뿔절제술",
   "인유두종바이러스 검사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:50.657Z",
+   "chars": 419
+  }
+ ]
 }

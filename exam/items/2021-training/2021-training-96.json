@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "해설",
- "explanation": "[신장내과 / 비뇨의학과]\n★ 혈뇨 감별진단: 하부 요로 (요로 결석, 요로 감염, 방광암, 전립선염/전립선암, 요도 손상), 상부 요로 (호두까기 증후군, IgA 신병증, 사슬알균감염후 토리콩팥염 (PSGN), 급성 신우신염, 신장암), 가성혈뇨 (리팜핀 복용, 횡문근융해증)\n횡문근융해증 (Rhabdomyolysis) : 골격근 근육 세포 파괴, 근육 세포의 myoglobin 이 유출되어 급성 신부전 유발\n원인: 알코올, 약물 (statin), 수상 (crush, electric shock, burns, compression), severe exertion, prolonged seizure activity\n증상: 근육통, 부종\n치료: Hydration, urine alkalinization (NaHCO3), Loop diuretics (furosemide), Hemodialysis\ncf. Thiazide 는 hyperuricemia 를 유발할 수 있으므로 CIx.\n=> 소변 검사상 적혈구 0~4개, 가성혈뇨, Hx. 생각했을 때 rhabdo",
- "explanation_source": "신장내과 / 비뇨의학과",
+ "explanation": "[신장내과 / 비뇨의학과]\n★ 혈뇨 감별진단: 하부 요로 (요로 결석, 요로 감염, 방광암, 전립선염/전립선암, 요도 손상), 상부 요로 (호두까기 증후군, IgA 신병증, 사슬알균감염후 토리콩팥염 (PSGN), 급성 신우신염, 신장암), 가성혈뇨 (리팜핀 복용, 횡문근융해증)\n횡문근융해증 (Rhabdomyolysis) : 골격근 근육 세포 파괴, 근육 세포의 myoglobin 이 유출되어 급성 신부전 유발\n원인: 알코올, 약물 (statin), 수상 (crush, electric shock, burns, compression), severe exertion, prolonged seizure activity\n증상: 근육통, 부종\n치료: Hydration, urine alkalinization (NaHCO3), Loop diuretics (furosemide), Hemodialysis\ncf. Thiazide 는 hyperuricemia 를 유발할 수 있으므로 CIx.\n=> 소변 검사상 적혈구 0~4개, 가성혈뇨, Hx. 생각했을 때 rhabdo\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4번 횡문근융해증**이다. 콜라색 소변인데 요침사 적혈구가 거의 없고, 근육통과 급성 신기능 저하가 동반되어 혈뇨보다 미오글로빈뇨가 의심된다.  \n[보강] 소변잠혈 양성·현미경적 적혈구 부족은 미오글로빈뇨의 전형적 단서이며, 확진에는 혈청 크레아틴키나아제(CK) 측정이 필요하다. 만성 과음과 영양불량은 비외상성 횡문근융해증의 원인이 될 수 있다. 우선 생리식염수 기반 수액, 소변량·칼륨·칼슘·인·크레아티닌·CK 추적이 중요하다. 중탄산염, 만니톨, 루프이뇨제의 일률적 사용은 권장되지 않으며, 투석은 고칼륨혈증·중증 산증·불응성 요독증 등 일반 적응증에 따른다.[11][21]  \n[참고지침] Eastern Association for the Surgery of Trauma 횡문근융해증 관리 지침(2021); European Academy of Neurology 고CK혈증 지침(2024).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "신장내과 / 비뇨의학과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "횡문근융해증",
   "감염후사구체신염"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:12.072Z",
+   "chars": 472
+  }
+ ]
 }

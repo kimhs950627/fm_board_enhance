@@ -8,8 +8,8 @@
  ],
  "answer": "doxycyclin",
  "answer_source": "원문",
- "explanation": "요도분비물이 있으면 분비물이 농성인지 점액성인지로 임균성과 비임균성 요도염을 감별한다. 임균성은 그람염색에서 GNDC를 확인하고, NAAT로 클라미디아·마이코플라즈마를 확인한다. 치료는 임균성에서 ceftriaxone과 azithromycin을 병합하고, 비임균성에서는 azithromycin 또는 doxycycline을 사용하며 파트너 치료가 필요하다. 임균 치료 후 재발성 요도분비물에서는 비임균성 감염, 재감염, 치료 실패를 고려해 검사와 파트너 관리를 재평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "요도분비물이 있으면 분비물이 농성인지 점액성인지로 임균성과 비임균성 요도염을 감별한다. 임균성은 그람염색에서 GNDC를 확인하고, NAAT로 클라미디아·마이코플라즈마를 확인한다. 치료는 임균성에서 ceftriaxone과 azithromycin을 병합하고, 비임균성에서는 azithromycin 또는 doxycycline을 사용하며 파트너 치료가 필요하다. 임균 치료 후 재발성 요도분비물에서는 비임균성 감염, 재감염, 치료 실패를 고려해 검사와 파트너 관리를 재평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **doxycyclin은 보기 중에서는 대체로 맞다.** 정답은 2) doxycycline으로 보는 것이 타당하다. 다만 현재 지침상 재발성 요도분비물은 증상만으로 재치료하지 말고 요도염의 객관적 증거를 확인한 뒤 임균·클라미디아 핵산증폭검사를 시행해야 한다. [보강] 한 달 전 임균요도염 치료 후 다시 분비물이 생겼다면 재감염, 치료 실패, 치료되지 않은 파트너, 비임균성 요도염 및 *Mycoplasma genitalium*을 감별한다. 임균이 확인되거나 배제되지 않으면 ceftriaxone이 필요하고, 클라미디아가 배제되지 않은 비임균성 요도염에는 doxycycline이 적절하다. 기존 해설의 임균 치료에서 azithromycin 병합을 일률적으로 권고한 부분은 최신 지침과 맞지 않는다.  \n[참고지침] CDC Sexually Transmitted Infections Treatment Guidelines 2021; European guideline on urethritis 2021.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "incomplete_options",
@@ -27,5 +27,14 @@
   "doxycyclin"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['doxycyclin'] extra=['doxycycline']"
+ "rewrite_reject": "token_mismatch missing=['doxycyclin'] extra=['doxycycline']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:42:30.734Z",
+   "chars": 516
+  }
+ ]
 }

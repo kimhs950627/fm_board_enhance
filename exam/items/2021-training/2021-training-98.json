@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "원문 답",
- "explanation": "[산부인과]\n분만 예정일 (EDC) 산출, Naegele's rule : 최종 월경일 (LMP) 월 -3, 일 +7\nLMP (Last Menstruation Period) : 2021년 06월 01일 -> 임신 예정일 : 월 -3, 일 +7 => 2022년 03월 08일",
- "explanation_source": "원문",
+ "explanation": "[산부인과]\n분만 예정일 (EDC) 산출, Naegele's rule : 최종 월경일 (LMP) 월 -3, 일 +7\nLMP (Last Menstruation Period) : 2021년 06월 01일 -> 임신 예정일 : 월 -3, 일 +7 => 2022년 03월 08일\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 1번 2022년 3월 8일**이다. 분만예정일은 최종 월경 **첫날**인 2021년 6월 1일을 기준으로 계산한다.  \n[보강] Naegele 법칙은 최종 월경 첫날에 1년을 더하고 3개월을 뺀 뒤 7일을 더하는 방식으로, 2022년 3월 8일이 된다. 월경 종료일인 6월 7일을 기준으로 계산하면 안 된다. 28일 주기이므로 주기 보정도 필요 없다. 다만 실제 임신 주수와 예정일은 초기 초음파, 특히 임신 초기의 머리엉덩이길이 측정이 월경력과 불일치할 때 재평가할 수 있다. 양성 소변검사만으로 임신 위치나 생존 여부까지 판단할 수는 없다.  \n[참고지침] Naegele 법칙에 따른 국제 산과 표준 계산법; 임신 초기 초음파 기반 예정일 산정 원칙(국제 산과 임상 관행).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -31,5 +31,14 @@
   "2022년 04월 14일"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['01', '03', '04', '08'] extra=['3', '4', '8']"
+ "rewrite_reject": "token_mismatch missing=['01', '03', '04', '08'] extra=['3', '4', '8']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:12.087Z",
+   "chars": 406
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "해설",
- "explanation": "내치핵 (Internal hemorrhoid) : Dentate line 상부, 통증 거의 없음\n- 1단계 (출혈만), 2단계 (prolapse 되었다가 자연적으로 들어감), 3단계 (손으로 집어 넣어야), 4단계 (손으로 넣어도 안 들어감)\n- Tx. : 1단계 (식습관 개선), 2단계 (고무밴드결찰술), 3, 4단계 (수술적 치핵절제술)\ncf. 외치핵 (External hemorrhoid) : 통증 동반, thrombosis 있으면 severe pain, anal fissure",
- "explanation_source": "해설",
+ "explanation": "내치핵 (Internal hemorrhoid) : Dentate line 상부, 통증 거의 없음\n- 1단계 (출혈만), 2단계 (prolapse 되었다가 자연적으로 들어감), 3단계 (손으로 집어 넣어야), 4단계 (손으로 넣어도 안 들어감)\n- Tx. : 1단계 (식습관 개선), 2단계 (고무밴드결찰술), 3, 4단계 (수술적 치핵절제술)\ncf. 외치핵 (External hemorrhoid) : 통증 동반, thrombosis 있으면 severe pain, anal fissure\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 5는 틀리다. 새 정답은 **3) 고무결찰요법**이다. 손으로 밀어 넣어야 들어가는 탈출은 Goligher 3도 내치핵이며, 1차 치료로 수술보다 고무밴드결찰이 적절하다.\n\n[보강] 통증이 없는 출혈과 수기 환원이 필요한 탈출은 내치핵에 합당하다. 항문경으로 다른 출혈 원인을 확인하고, 식이섬유·변비 조절 등 기본치료 후에도 증상이 지속되면 고무결찰요법 또는 적외선응고를 고려한다. 두 방법 모두 1~3도에서 사용할 수 있지만, 고무결찰은 탈출과 재발성 출혈에 장기 효과가 더 좋다. 3도에서 결찰에 실패하거나 외치핵이 동반되거나 원형 탈출이면 치핵절제술을 고려한다.[26][31]\n\n[참고지침] European Society of ColoProctology 치핵질환 지침, 2020; American Gastroenterological Association Clinical Practice Update on Hemorrhoids, 2026.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "해설+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "적외선 응고요법",
   "치핵절제술"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:56:56.254Z",
+   "chars": 486
+  }
+ ]
 }

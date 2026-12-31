@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "[혈액내과]\nIdiopathic thrombocytopenic purpura (ITP) : 어린 아이, 바이러스 감염 - 출혈, 자반, 신비대, 림프비대, PLT 만 감소 - 치료는 prednisolone, IVIG, splenectomy\nThrombotic thrombocytopenic purpura (TTP) : 혈소판 감소, 보라색 발진, 빈혈, 단백뇨, 혈뇨; AKI 동반되기도 - PLT 감소, PBS - 원인 질환 치료, 혈장 교환술, Prednisone, splenectomy\n피부근염 (Dermatomyositis) : 근력 저하에 앞서 매우 특징적인 피부 발진이 먼저 - 윗눈꺼풀의 붉기와 함께 자주색을 띠는 헬리오트로프 발진(heliotrope rash)과, 얼굴이나 가슴의 붉은 발진, 수막을 쥐었을 때 손등 부위의 홍반과 피부가 보랏빛이 되면서 벗겨지는 고트론 징후(Gottron sign)",
- "explanation_source": "원문",
+ "explanation": "[혈액내과]\nIdiopathic thrombocytopenic purpura (ITP) : 어린 아이, 바이러스 감염 - 출혈, 자반, 신비대, 림프비대, PLT 만 감소 - 치료는 prednisolone, IVIG, splenectomy\nThrombotic thrombocytopenic purpura (TTP) : 혈소판 감소, 보라색 발진, 빈혈, 단백뇨, 혈뇨; AKI 동반되기도 - PLT 감소, PBS - 원인 질환 치료, 혈장 교환술, Prednisone, splenectomy\n피부근염 (Dermatomyositis) : 근력 저하에 앞서 매우 특징적인 피부 발진이 먼저 - 윗눈꺼풀의 붉기와 함께 자주색을 띠는 헬리오트로프 발진(heliotrope rash)과, 얼굴이나 가슴의 붉은 발진, 수막을 쥐었을 때 손등 부위의 홍반과 피부가 보랏빛이 되면서 벗겨지는 고트론 징후(Gottron sign)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) 프레드니솔론 투여**이다. 정상 백혈구·혈색소, 정상 말초도말과 응고검사를 동반한 심한 고립성 혈소판감소증(12,000/mm³) 및 점막 출혈은 새로 발생한 면역혈소판감소증(ITP)에 합당하다. 비장절제술과 리툭시맙은 초기 치료가 아니다.\n\n[보강] 성인 ITP에서 혈소판이 20~30×10⁹/L 미만이면 출혈 정도와 관계없이 치료를 권고하며, 점막 출혈이 있으면 스테로이드가 적절한 1차 치료이다. 즉각적인 혈소판 상승이 필요하거나 출혈이 심하면 정맥면역글로불린을 추가 또는 대안으로 고려한다. 용혈성 빈혈·분열적혈구·신장 또는 신경 이상이 없어 혈전성혈소판감소성자반증(TTP) 가능성은 낮다. 기존 해설의 “신비대”는 전형적 ITP 소견이 아니며, 비장비대가 있으면 다른 원인을 재평가해야 한다.[6][3]\n\n[참고지침] American Society of Hematology(ASH) 면역혈소판감소증 지침, 2019; Updated International Consensus Report on Primary ITP, 2019.[6][18]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -31,5 +31,14 @@
   "프레드니솔론 투여"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.8', '12.7', '12000', '13.2', '13.6'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.8', '12.7', '12000', '13.2', '13.6'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:49:23.384Z",
+   "chars": 558
+  }
+ ]
 }

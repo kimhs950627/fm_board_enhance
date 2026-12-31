@@ -5,8 +5,8 @@
  "options": [],
  "answer": "회피성",
  "answer_source": null,
- "explanation": "사회불안장애는 발표나 무대 같은 사회적 수행 상황에서 두근거림과 심한 불안을 보이며 수행불안과 무대공포가 나타난다. 사회적 상황을 회피하는 양상 때문에 회피성 인격장애가 동반되기 쉽다. 치료는 SSRI를 중심으로 하고 일시적 증상완화에 BZD, 수행불안에는 베타차단제를 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "사회불안장애는 발표나 무대 같은 사회적 수행 상황에서 두근거림과 심한 불안을 보이며 수행불안과 무대공포가 나타난다. 사회적 상황을 회피하는 양상 때문에 회피성 인격장애가 동반되기 쉽다. 치료는 SSRI를 중심으로 하고 일시적 증상완화에 BZD, 수행불안에는 베타차단제를 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **회피성 인격장애는 맞다.** 새 정답은 **회피성 인격장애(avoidant personality disorder)** 이다. 타인의 부정적 평가와 거절을 두려워하여 대인관계와 수행 상황을 지속적으로 회피하는 점이 사회불안장애와 연관된다.  \n[보강] 무대공포만 있고 다른 대인관계 영역의 전반적 회피가 없다면 사회불안장애의 수행형일 수 있다. 반면 회피성 인격장애는 비판·거절에 대한 과민성, 부적절감, 친밀한 관계에 대한 욕구와 동시에 전반적인 사회적 회피가 성격 특성처럼 지속되는 경우이다. 따라서 문항의 “누군가가 나를 좋아할까 두렵다”와 대인관계 회피는 단순 수행불안보다 회피성 인격장애를 시사한다.  \n[참고지침] American Psychiatric Association, DSM-5-TR(2022)의 사회불안장애 및 회피성 인격장애 진단기준.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -23,5 +23,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "회피성"
+ "answer_restored": "회피성",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:43:58.763Z",
+   "chars": 438
+  }
+ ]
 }

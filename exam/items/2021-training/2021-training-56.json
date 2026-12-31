@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문",
- "explanation": "[감염내과]\n연조직염 (Cellulitis, 봉와직염) : 진피, 피하조직의 급성화농성 염증 - 주로 S. pyogenes, S. aureus\n선행 피부 감염증 (영상, 찰과상, 외상 등), 가벼운 국소 홍반, 압통, 불궤감, 오한, 발열\n치료 - 1차 (Nafcillin IV, Oxacillin IV), 2차 (Cefazolin IV, amp/sul IV, erythromycin IV, clindamycin IV)\n답: 2) 세파드록실*",
- "explanation_source": "원문",
+ "explanation": "[감염내과]\n연조직염 (Cellulitis, 봉와직염) : 진피, 피하조직의 급성화농성 염증 - 주로 S. pyogenes, S. aureus\n선행 피부 감염증 (영상, 찰과상, 외상 등), 가벼운 국소 홍반, 압통, 불궤감, 오한, 발열\n치료 - 1차 (Nafcillin IV, Oxacillin IV), 2차 (Cefazolin IV, amp/sul IV, erythromycin IV, clindamycin IV)\n답: 2) 세파드록실*\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞음**. 정답은 **2) 세파드록실**이다.\n\n[보강] 발열과 편측 다리의 발적·열감·부종 및 서혜부 림프절 비대는 비화농성 연조직염을 시사한다. 기존 해설에서 정맥주사 항생제만을 1차 치료로 제시한 것은 외래에서 경구 치료가 가능한 환자까지 포괄하지 못한다.[4]\n\n세파드록실은 연쇄상구균과 포도알균에 의한 피부·연조직 감염에 사용되는 경구 세팔로스포린이다.[1]\n\n발열은 있지만 제시된 맥박·호흡수·혈압은 안정적이며, 혈액검사 결과는 없어 전신 중증도를 완전히 판단할 수는 없다. 경구 복용이 가능하고 면밀한 추적이 가능하다면 외래 치료를 고려한다. 악화하거나 중증 전신감염이 의심되면 즉시 재평가하고 정맥 치료를 고려한다. 메티실린 내성 황색포도알균 위험인자가 없으면 반코마이신을 일률적으로 선택하지 않는다.[4]\n\n[참고지침] 미국내과학회, 흔한 감염의 단기 항생제 사용 지침(2021). 검색된 자료에서 해당 문항에 직접 적용할 한국 지침은 확인되지 않았다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "독시사이클린",
   "시프로플록사신"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:56:30.870Z",
+   "chars": 503
+  }
+ ]
 }

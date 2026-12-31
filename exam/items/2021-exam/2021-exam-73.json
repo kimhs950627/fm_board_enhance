@@ -7,8 +7,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "구강 작열감 증후군은 구강 점막에 뚜렷한 병변이 없으면서 작열감이 지속되는 상태로, 국소·전신 원인과 구강 칸디다증 등을 먼저 배제한다. 치료는 원인 교정과 함께 clonazepam 같은 약물, 항우울제, 인지행동치료 등이 고려된다. clonazepam은 국소 또는 전신 적용이 논의되며 졸림·의존성 등 부작용을 고려한다. 당뇨 환자에서는 칸디다증 감별과 구강 위생 평가를 함께 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "구강 작열감 증후군은 구강 점막에 뚜렷한 병변이 없으면서 작열감이 지속되는 상태로, 국소·전신 원인과 구강 칸디다증 등을 먼저 배제한다. 치료는 원인 교정과 함께 clonazepam 같은 약물, 항우울제, 인지행동치료 등이 고려된다. clonazepam은 국소 또는 전신 적용이 논의되며 졸림·의존성 등 부작용을 고려한다. 당뇨 환자에서는 칸디다증 감별과 구강 위생 평가를 함께 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없으나, 정답은 **1번 Clonazepam**이다. 구강 점막에 뚜렷한 병변이 없는 일차성 구강 작열감 증후군에서 clonazepam은 국소 또는 경구로 고려할 수 있다.  \n[보강] 이 질환은 진단 전 구강 칸디다증, 구강건조, 철·비타민 B12·엽산 결핍, 당뇨, 갑상선질환, 접촉성 자극 등 이차 원인을 배제해야 한다. 2022년 네트워크 메타분석에서는 clonazepam이 위약보다 통증을 줄였으나, 근거는 중등도였고 장기 효과와 재발 자료는 제한적이다. 국소 사용은 졸림·의존 위험을 줄일 가능성이 있지만 전신 흡수는 가능하다.[3]  \n[참고지침] 구강 작열감 증후군 치료 네트워크 메타분석(2022), World Workshop on Oral Medicine VII 체계적 문헌고찰·메타분석(2021).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "incomplete_options",
@@ -27,5 +27,14 @@
  "options_clean": [
   "Clonazepam"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:42:05.519Z",
+   "chars": 422
+  }
+ ]
 }

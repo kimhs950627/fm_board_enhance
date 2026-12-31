@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "답 변경(2023/01/29)",
- "explanation": "[신경과]\n★ 두통 감별진단 : 원발성 (편두통, 긴장성 두통, 삼차 신경통, 군발두통), 이차성 (SAH, 뇌내출혈 / 뇌수막염 / 뇌종양)\n편두통 : 전조증상 (시각), 박동성, 반나절 이상 - NSAIDs, triptan\n긴장성 두통 : 양측성, 조이는 둔한, 저녁에 심함, 빼근 - NSAIDs\n삼차 신경통 : 강한 전기가 찌르는 듯한, 한쪽 - 항뇌전증제 (carbamazepine)\n군발두통 : 대부분 남성, 눈물, 콧물, 안구통증 동반 - 항뇌전증제 (carbamazepine)\n측두 동맥염 Temporal arteritis (거대세포동맥염 giant cell arteritis)\n- sx. : 박동성 두통, 발열, 근육통, 왼쪽 턱 통증 '턱 파행'\n- tx. : steroid (prednisolone) - 조직검사 나오기 전에라도 약 투여\n=> 이전 군발 두통으로 땀 했던 것으로, 측두 동맥염으로 변경합니다.",
- "explanation_source": "신경과",
+ "explanation": "[신경과]\n★ 두통 감별진단 : 원발성 (편두통, 긴장성 두통, 삼차 신경통, 군발두통), 이차성 (SAH, 뇌내출혈 / 뇌수막염 / 뇌종양)\n편두통 : 전조증상 (시각), 박동성, 반나절 이상 - NSAIDs, triptan\n긴장성 두통 : 양측성, 조이는 둔한, 저녁에 심함, 빼근 - NSAIDs\n삼차 신경통 : 강한 전기가 찌르는 듯한, 한쪽 - 항뇌전증제 (carbamazepine)\n군발두통 : 대부분 남성, 눈물, 콧물, 안구통증 동반 - 항뇌전증제 (carbamazepine)\n측두 동맥염 Temporal arteritis (거대세포동맥염 giant cell arteritis)\n- sx. : 박동성 두통, 발열, 근육통, 왼쪽 턱 통증 '턱 파행'\n- tx. : steroid (prednisolone) - 조직검사 나오기 전에라도 약 투여\n=> 이전 군발 두통으로 땀 했던 것으로, 측두 동맥염으로 변경합니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4) prednisolone**이다. 새로 발생한 측두부 두통, 턱 파행, 발열·체중감소, 시력저하는 **거대세포동맥염**에 합당하며, 시력 상실 위험 때문에 검사 결과를 기다리지 않고 고용량 글루코코르티코이드를 시작한다. 시력저력이 있어 실제 진료에서는 정맥 methylprednisolone을 우선 고려할 수 있다.  \n[보강] 적혈구침강속도, C-반응단백, 혈소판을 채취하되 치료를 지연하지 않으며, 신속한 안과 평가와 측두동맥 초음파 또는 생검이 필요하다. 기존 해설의 “군발두통에 carbamazepine”은 틀리며, 군발두통의 급성 치료는 산소·triptan이다.[3][12]  \n[참고지침] 2021 ACR/Vasculitis Foundation 거대세포동맥염 지침; 2023 EULAR 대혈관혈관염 영상 지침.[6]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "신경과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "prednisolone",
   "acetaminophen"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:55:57.269Z",
+   "chars": 435
+  }
+ ]
 }

@@ -15,8 +15,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "[내분비내과]\n갑상샘 중독증 (Thyrotoxicosis) : 갑상샘 호르몬 상승으로 인한 모든 증상, 징후 - 체중감소, 더위 못 참음, 빈맥, 심방세동, 회발월경, 무월경\n아급성 갑상샘염 (Subacute thyroiditis, '아급성이나까'아픔) : 전형적으로 상기도 감염 1-3주 후, 심한 경부 통증, 압통\nRAIU 낮음, ESR 증가, anti-TPO (-)\n치료 - aspirin or NSAIDs (통증 조절), propranolol (동반된 thyrotoxicosis control)\n답. 4) 아급성갑상선염",
- "explanation_source": "KMC",
+ "explanation": "[내분비내과]\n갑상샘 중독증 (Thyrotoxicosis) : 갑상샘 호르몬 상승으로 인한 모든 증상, 징후 - 체중감소, 더위 못 참음, 빈맥, 심방세동, 회발월경, 무월경\n아급성 갑상샘염 (Subacute thyroiditis, '아급성이나까'아픔) : 전형적으로 상기도 감염 1-3주 후, 심한 경부 통증, 압통\nRAIU 낮음, ESR 증가, anti-TPO (-)\n치료 - aspirin or NSAIDs (통증 조절), propranolol (동반된 thyrotoxicosis control)\n답. 4) 아급성갑상선염\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4번 아급성 갑상선염**이다. 상기도 감염 후 발생한 심한 전경부 통증과 갑상선 압통, 발열, 높은 ESR, 갑상선중독증, 음성 TSH 수용체항체가 전형적이다.  \n[보강] 아급성 갑상선염은 파괴성 갑상선염으로 갑상선호르몬 합성이 증가한 것이 아니므로 방사성요오드섭취율이 매우 낮고, 항갑상선제는 효과가 없다. 통증에는 비스테로이드소염제가 우선이며, 중증이거나 반응이 부족하면 글루코코르티코이드를 고려하고, 빈맥·떨림에는 베타차단제를 사용한다. 그레이브스병은 대개 TRAb 양성이고 섭취율이 증가한다. 급성 화농성 갑상선염은 고열과 압통이 가능하지만 국소 감염, 농양, 호중구증가 및 위험인자가 더 중요하다.[4]  \n[참고지침] American Thyroid Association 갑상선기능항진증 및 갑상선중독증 진료지침, 2016; 유럽 갑상선학회 갑상선기능항진증 진료 권고, 2018.[8]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [
   "options_unusual"
@@ -52,5 +52,14 @@
   "독성 다결절 갑상선종",
   "중독선종"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:28.972Z",
+   "chars": 472
+  }
+ ]
 }

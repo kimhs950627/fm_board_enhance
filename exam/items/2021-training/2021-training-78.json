@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안(2023/01/27 답 변경)",
- "explanation": "[혈액내과]\n빈혈의 진단: MCV, reticulocyte count\n용혈성 빈혈 - Reticulocyte count 증가\nMCV - Micro (IDA, thalassemia, sideroblastic anemia), normo (재생불량빈혈, 철 결핍, 만성 질환), Macro (거대적아구성)\n=> MCV 는 macro 에 해당, folate, vitamin B12 normal 로 거대적혈모구 해당 없음, 답 1\n답. 2) 만성질환 빈혈* -> 1) 대적혈구빈혈 [2023/01/27 답 변경]\ncf. 2022 FM Board 4권 혈종 p.27",
- "explanation_source": "KMC",
+ "explanation": "[혈액내과]\n빈혈의 진단: MCV, reticulocyte count\n용혈성 빈혈 - Reticulocyte count 증가\nMCV - Micro (IDA, thalassemia, sideroblastic anemia), normo (재생불량빈혈, 철 결핍, 만성 질환), Macro (거대적아구성)\n=> MCV 는 macro 에 해당, folate, vitamin B12 normal 로 거대적혈모구 해당 없음, 답 1\n답. 2) 만성질환 빈혈* -> 1) 대적혈구빈혈 [2023/01/27 답 변경]\ncf. 2022 FM Board 4권 혈종 p.27\n\n【Vera Health 재추론 보강】\n[정답확인] **기존 ① 대적혈구 빈혈은 근거가 부족하며, 단일 정답을 확정할 수 없다.** ② 만성질환 빈혈을 고려할 수 있으나, 류마티스 관절염 병력만으로 확진할 수 없다.\n\n[보강] 평균적혈구용적(MCV) 96.1 fL는 제시된 검사실 상한을 근소하게 넘지만, 통상적인 대적혈구증 기준인 100 fL를 넘지 않는다. 따라서 기존 해설처럼 이를 명백한 대적혈구 빈혈로 단정하기 어렵다. 다만 노인에서 MCV가 96 fL를 넘으면 추가 평가의 단서가 될 수 있다.[4] 페리틴 48.2 ng/mL는 염증이 있을 때 철결핍을 배제하지 못한다.[18] 백혈구 감소가 동반되어 ⑤ 골수형성이상증후군도 감별해야 하지만, 제시된 수치만으로 확진할 수 없다. 약제 확인과 망상적혈구·말초혈액도말·트랜스페린포화도·염증 및 신기능 검사가 우선이며, 원인 불명 혈구감소가 지속되면 혈액내과 평가가 필요하다.[5]\n\n[참고지침] 관련 한국 지침은 검색 결과에서 확인되지 않았다. 미국혈액학회 철결핍 진단 지침 2026; 국제 골수형성이상종양·증후군 컨소시엄 진단 권고 2024.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [
   "duplicate_page"
@@ -33,5 +33,14 @@
   "골수 형성이상 증후군"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['11.3', '1276.0', '13', '150', '187'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['11.3', '1276.0', '13', '150', '187'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:57:26.479Z",
+   "chars": 538
+  }
+ ]
 }

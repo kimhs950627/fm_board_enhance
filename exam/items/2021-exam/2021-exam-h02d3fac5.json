@@ -5,8 +5,8 @@
  "options": [],
  "answer": "Clonazepam",
  "answer_source": "원문표시",
- "explanation": "구강작열감증후군은 뚜렷한 점막 병변 없이 만성적인 구강 내 작열감을 호소하는 질환으로, 국소·전신 원인을 먼저 감별한다. 구강건조, 칸디다증, 철·비타민B12·아연 결핍, 당뇨, 약물, GERD 등을 평가하고 원인이 있으면 교정한다. 증상 조절에는 clonazepam을 국소 또는 전신으로 고려할 수 있고, 삼환계 항우울제나 gabapentinoid, 인지행동치료도 선택지가 된다. 치료는 원인 교정과 증상 완화를 함께 접근한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "구강작열감증후군은 뚜렷한 점막 병변 없이 만성적인 구강 내 작열감을 호소하는 질환으로, 국소·전신 원인을 먼저 감별한다. 구강건조, 칸디다증, 철·비타민B12·아연 결핍, 당뇨, 약물, GERD 등을 평가하고 원인이 있으면 교정한다. 증상 조절에는 clonazepam을 국소 또는 전신으로 고려할 수 있고, 삼환계 항우울제나 gabapentinoid, 인지행동치료도 선택지가 된다. 치료는 원인 교정과 증상 완화를 함께 접근한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **Clonazepam은 개념상 맞다.** 보기가 없으므로 새 정답은 **국소 clonazepam을 우선 고려하는 구강작열감증후군 치료**이다.  \n[보강] 구강작열감증후군은 정상 점막에서 발생하는 만성 구강통증으로, 칸디다증·구강건조·철·비타민 B12·아연 결핍·당뇨·약물 등 이차 원인을 먼저 배제해야 한다. 치료 근거는 제한적이고 표준화된 단일 1차 치료는 없지만, 국소 또는 경구 clonazepam이 통증 감소 근거가 가장 일관되다. 다만 졸림, 낙상, 의존성을 고려하면 국소 투여와 단기간 사용이 유리하다.[3][4][17]  \n[참고지침] 구강작열감증후군 치료 체계적 문헌고찰(2020, 2021), 치료 네트워크 메타분석(2022)\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "burning mouth syndrome의 치료는?",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:48:46.535Z",
+   "chars": 377
+  }
+ ]
 }

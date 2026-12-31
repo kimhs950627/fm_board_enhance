@@ -16,8 +16,8 @@
  ],
  "answer": "9",
  "answer_source": "가답안",
- "explanation": "천식 (Asthma) : 기도의 만성 염증 질환, 기도 과민성 증가, 가역적인 기도 폐쇄 cf. reversibility 는 COPD 와 구별됨 유발 인자 - Allergen (house dust mite), Infection, Pharmacologic agent, 운동 cf. Aspirin-sensitive asthma 증상 - 호흡곤란, 기침, 쌕쌕거림, 야간 증상 (밤중, 새벽 증상악화로 잠에서 깸) 진단 - 폐기능검사 (PFT) - obstructive lung disease (1) FEV1 > 80% -> Methacholine challenge, PC20 (FEV1 을 20% 이상 감소시키는 methacholine 농도) 측정 (2) FEV1 < 80% -> beta2-agonist 흡입 후 FEV1이 12% 이상 and 200mL 이상 증가 치료 - (1) reliever - b2-agonist (short-acting b2-agonist (albuterol, terbutaline, 금성 발작시 사용), long-acting b2-agonist (salmeterol, formoterol, 유지치료, 반드시 ICS 와 같이) 기타 - anti-cholinergics (ipratropium, tiotropium), theophylline, systemic glucocorticoid (2) controller - ICS (inhaled corticosteroid, 천식치료 1차 약제) ** 천식 조절정도 : 4주 이내 밤중증상 / 밤에 깸 / reliever 1주2회 이상 / 천식 때문에 활동 제한",
- "explanation_source": "호흡기내과",
+ "explanation": "천식 (Asthma) : 기도의 만성 염증 질환, 기도 과민성 증가, 가역적인 기도 폐쇄 cf. reversibility 는 COPD 와 구별됨 유발 인자 - Allergen (house dust mite), Infection, Pharmacologic agent, 운동 cf. Aspirin-sensitive asthma 증상 - 호흡곤란, 기침, 쌕쌕거림, 야간 증상 (밤중, 새벽 증상악화로 잠에서 깸) 진단 - 폐기능검사 (PFT) - obstructive lung disease (1) FEV1 > 80% -> Methacholine challenge, PC20 (FEV1 을 20% 이상 감소시키는 methacholine 농도) 측정 (2) FEV1 < 80% -> beta2-agonist 흡입 후 FEV1이 12% 이상 and 200mL 이상 증가 치료 - (1) reliever - b2-agonist (short-acting b2-agonist (albuterol, terbutaline, 금성 발작시 사용), long-acting b2-agonist (salmeterol, formoterol, 유지치료, 반드시 ICS 와 같이) 기타 - anti-cholinergics (ipratropium, tiotropium), theophylline, systemic glucocorticoid (2) controller - ICS (inhaled corticosteroid, 천식치료 1차 약제) ** 천식 조절정도 : 4주 이내 밤중증상 / 밤에 깸 / reliever 1주2회 이상 / 천식 때문에 활동 제한\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 9가 맞다. 정답은 **9) 기관지확장제 반응검사**이다. FEV1 55%, FEV1/FVC 55%로 폐쇄성 환기장애가 확인되고, 감염 후 발생한 호흡곤란·양측 천명·알레르기비염 병력이 천식 가능성을 높인다.  \n[보강] 폐쇄성 환기장애가 확인된 환자에서는 흡입 기관지확장제 전후 폐기능을 비교하여 가역성을 평가하는 것이 적절하다. 성인에서 FEV1 또는 FVC가 기관지확장제 후 예측치 대비 12% 초과이면서 200 mL 초과 증가하면 가역적 기류제한을 지지한다. 반응이 음성이어도 천식을 배제하지 않으며, 검사 당시 증상·치료·검사 재현성의 영향을 받는다. 반응이 불확실하면 메타콜린 유발검사를 후속 고려할 수 있으나, 이 환자에서는 이미 명확한 폐쇄성 이상이 있어 기관지확장제 반응검사가 우선이다.  \n[참고지침] Global Initiative for Asthma (GINA) 전략보고서, 2025; 대한결핵및호흡기학회 천식 진료지침.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "호흡기내과+vera",
  "images_hint": [],
  "flags": [
   "options_unusual"
@@ -43,5 +43,14 @@
   "가슴 전산화단층촬영"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['fvc'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['fvc'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:54:55.395Z",
+   "chars": 487
+  }
+ ]
 }

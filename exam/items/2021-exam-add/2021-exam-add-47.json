@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "의식저하와 소변량 감소가 동반되면 수분 상태와 전해질, 신기능을 함께 평가한다. 혈청 나트륨 상승과 소변 나트륨 저하가 있으면 수분 부족을 고려할 수 있다. 저칼륨혈증은 3.5 mEq/L 미만으로 정의되며 구토 등이 위험인자가 될 수 있다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "의식저하와 소변량 감소가 동반되면 수분 상태와 전해질, 신기능을 함께 평가한다. 혈청 나트륨 상승과 소변 나트륨 저하가 있으면 수분 부족을 고려할 수 있다. 저칼륨혈증은 3.5 mEq/L 미만으로 정의되며 구토 등이 위험인자가 될 수 있다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 새로 판단하면 **1) 설사**가 가장 타당하다. 고나트륨혈증, 심한 핍뇨, 소변 Na 10 mEq/L는 유효순환혈액량 감소에 의한 신외성 수분·나트륨 소실을 시사한다. 설사는 HCO₃⁻ 감소와 저칼륨혈증도 설명한다. 요붕증은 대개 다뇨와 매우 묽은 소변을 보이므로 현재 소견과 맞지 않는다.\n\n[보강] 이 환자는 중증 고나트륨혈증성 탈수와 신전성 급성신손상이 우선 의심된다. 이뇨제는 신성 나트륨 소실을 일으켜 소변 Na가 높을 가능성이 있고, 만성콩팥병은 단독으로 이런 급성 패턴을 설명하기 어렵다. 다만 실제 평가에서는 혈청·소변 삼투압, BUN/Cr, 설사·섭취량·약물력을 추가 확인한다. 노인에서는 갈증 저하와 의식장애 때문에 탈수가 늦게 발견될 수 있다.[24]\n\n[참고지침] 국내 특이 지침은 확인되지 않아 국제 고나트륨혈증·중환자 전해질 평가 원칙을 적용하였다(International expert consensus on congenital nephrogenic diabetes insipidus, 2025; Practical approach to hypernatremia in critically ill patients, 2012).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "answer_missing",
@@ -39,5 +39,14 @@
   "만성신질환",
   "감상선저하증"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:43:41.911Z",
+   "chars": 611
+  }
+ ]
 }

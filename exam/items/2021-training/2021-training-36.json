@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "변경답안",
- "explanation": "[산부인과]\n산욕열 (puerperal fever) : 산욕기 나타나는 38도 이상 고열 - 생식기 감염, 산욕기 자궁내막염\n(endometritis) - Clindamycin + Gentamicin\n유방울혈 breast engorgement\n- 젖의 양이 급속도로 증가하거나, 적당한 수유 안 할 경우, 양측성 가능\n- sx. : 화끈거림, 단단, 통증 - 산욕열\n- tx. : 동반된 감염 체크, 유방 펌질, 마사지, 자주 수유하면 저절로 가라앉음\n유방염, 유선염 mastitis\n- S. aureus m/c, Streptococcus viridans\n- sx. : 압통, 국소발열, 몸살, 대개 일측성\n- tx. : 고름 형성전 빠르게 항생제 - 페니실린, 세팔로스포린 - cephalexin\n*모유 수유는 지속\n=> [1/29] 기존 유선염으로 답 했던 것으로, 양측성이라는 것에 초점을 맞춰 유방울혈로 변경합니다",
- "explanation_source": "산부인과",
+ "explanation": "[산부인과]\n산욕열 (puerperal fever) : 산욕기 나타나는 38도 이상 고열 - 생식기 감염, 산욕기 자궁내막염\n(endometritis) - Clindamycin + Gentamicin\n유방울혈 breast engorgement\n- 젖의 양이 급속도로 증가하거나, 적당한 수유 안 할 경우, 양측성 가능\n- sx. : 화끈거림, 단단, 통증 - 산욕열\n- tx. : 동반된 감염 체크, 유방 펌질, 마사지, 자주 수유하면 저절로 가라앉음\n유방염, 유선염 mastitis\n- S. aureus m/c, Streptococcus viridans\n- sx. : 압통, 국소발열, 몸살, 대개 일측성\n- tx. : 고름 형성전 빠르게 항생제 - 페니실린, 세팔로스포린 - cephalexin\n*모유 수유는 지속\n=> [1/29] 기존 유선염으로 답 했던 것으로, 양측성이라는 것에 초점을 맞춰 유방울혈로 변경합니다\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4) 유방울혈**이다. 분만 4일 후 수유 시작, 양측 유방의 대칭적인 팽대·단단함, 종괴와 혈성 분비물의 부재는 유즙 생성 증가에 따른 생리적 유방울혈에 부합한다.  \n[보강] 유방울혈에서도 체온이 약간 상승할 수 있으나, 38.2℃가 지속되거나 전신 오한·국소 홍반·뚜렷한 압통이 생기면 유선염을 재평가해야 한다. 유선염은 대개 일측성 국소 염증 소견이 우세하고, 유방농양은 국소적인 변동성 종괴가 특징이다. 수유 또는 유축을 지속하면서 과도한 마사지와 불필요한 유축은 피한다. 기존 해설의 산욕열 정의는 단일 체온만으로 자궁내막염을 확정할 수 없다는 점에서 불충분하다.  \n[참고지침] Academy of Breastfeeding Medicine 유방염 스펙트럼 지침 2022; American College of Obstetricians and Gynecologists 산후 관리 지침 2018. 국내 산후 유방울혈 지침보다 임상 증상에 근거해 판단한다.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "산부인과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -31,5 +31,14 @@
   "유선염"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['11.0', '13000', '140000', 'mm3', 'platelet'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['11.0', '13000', '140000', 'mm3', 'platelet'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:55:57.293Z",
+   "chars": 509
+  }
+ ]
 }

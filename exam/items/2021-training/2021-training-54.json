@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "원문",
- "explanation": "[정신건강의학과] 전환 장애 (Conversion disorder) : 심리적 갈등이 원인이 되어 무의식적으로 감각기관/수의운동의 극적인 기능상실 일차이득, 이차이득으로 만족스러운 무관심(기분 좋은 무관심, la belle indifference) 증상 : 마비, 시력상실, 함구증 · 주변 사람들의 주위를 끌 때 심해짐 치료 : 이차적 이득의 만족을 차단, 지지적 정신 치료 신체이형장애 (Body dysmorphic disorder) : 증상이 아니라 ‘외형’ 에 집착 신체증상장애 (Somatic symptom disorder) : 여성 20-30대, 히스테리적 성격(의존적, 이기적) - Doctor shopping (진단중독증, 내과/한방진료 전전) 질병불안장애 (Illness anxiety disorder, 건강염려증) : 질병을 가졌다는 불안/공포에 집중 · 특정한 신체기관에 질병이 있다고 주장, 자기 나름대로 의학적 용어를 사용, 타당성 결명 cf. 신체증상장애는 ‘증상’ 에 집중",
- "explanation_source": "정신건강의학과",
+ "explanation": "[정신건강의학과] 전환 장애 (Conversion disorder) : 심리적 갈등이 원인이 되어 무의식적으로 감각기관/수의운동의 극적인 기능상실 일차이득, 이차이득으로 만족스러운 무관심(기분 좋은 무관심, la belle indifference) 증상 : 마비, 시력상실, 함구증 · 주변 사람들의 주위를 끌 때 심해짐 치료 : 이차적 이득의 만족을 차단, 지지적 정신 치료 신체이형장애 (Body dysmorphic disorder) : 증상이 아니라 ‘외형’ 에 집착 신체증상장애 (Somatic symptom disorder) : 여성 20-30대, 히스테리적 성격(의존적, 이기적) - Doctor shopping (진단중독증, 내과/한방진료 전전) 질병불안장애 (Illness anxiety disorder, 건강염려증) : 질병을 가졌다는 불안/공포에 집중 · 특정한 신체기관에 질병이 있다고 주장, 자기 나름대로 의학적 용어를 사용, 타당성 결명 cf. 신체증상장애는 ‘증상’ 에 집중\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 2번은 맞다. 정답은 **2) 신체이형장애**이다. 정상 또는 경미한 외모를 심각한 결함으로 지각하고, 거울 확인과 반복적인 성형수술을 하며, 그 결과 직업 기능까지 손상된 점이 핵심이다.\n\n[보강] 신체이형장애는 외모의 결함에 대한 지속적 집착과 반복행동 또는 회피가 특징인 강박 및 관련 장애이다. 전환장애는 신경학적 기능 이상, 신체증상장애는 하나 이상의 신체증상에 대한 과도한 생각과 행동, 질병불안장애는 질병 보유에 대한 불안이 중심이므로 이 사례와 다르다. 추가 성형수술은 대개 문제를 해결하지 못하므로 정신건강의학과 평가, 신체이형장애 특화 인지행동치료와 선택적 세로토닌 재흡수 억제제가 우선 고려된다. 자해·자살 위험도 평가한다.[14][15]\n\n[참고지침] International College of Obsessive-Compulsive Spectrum Disorders/European College of Neuropsychopharmacology 합의 권고, 2021; 미국산부인과학회 성형수술 관련 권고, 2019.[14][5]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "정신건강의학과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "주요우울장애",
   "질병불안장애"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:48.350Z",
+   "chars": 548
+  }
+ ]
 }

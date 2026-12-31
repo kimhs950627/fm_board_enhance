@@ -5,8 +5,8 @@
  "options": [],
  "answer": "1",
  "answer_source": "원문",
- "explanation": "요양원 등 집단 생활에서 손가락 사이부터 시작된 심한 소양감은 옴(scabies)을 고려해야 하며, 밤에 악화되는 가려움과 손가락 사이·손목의 굴을 확인한다. 옴은 Sarcoptes scabiei 감염으로 접촉 전파되므로 환자와 접촉자, 환경을 함께 치료하는 것이 원칙이다. 진단은 피부 긁기 검사나 현미경 검사로 확인하며, 국소 항옴제나 경구 ivermectin을 사용할 수 있다. 손발백선은 KOH 검사로 균사를 확인해 감별하며, 확진 전 스테로이드 단독 사용은 피한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "요양원 등 집단 생활에서 손가락 사이부터 시작된 심한 소양감은 옴(scabies)을 고려해야 하며, 밤에 악화되는 가려움과 손가락 사이·손목의 굴을 확인한다. 옴은 Sarcoptes scabiei 감염으로 접촉 전파되므로 환자와 접촉자, 환경을 함께 치료하는 것이 원칙이다. 진단은 피부 긁기 검사나 현미경 검사로 확인하며, 국소 항옴제나 경구 ivermectin을 사용할 수 있다. 손발백선은 KOH 검사로 균사를 확인해 감별하며, 확진 전 스테로이드 단독 사용은 피한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 보기가 복원되지 않아 기존 가답안의 보기 번호 1은 확인할 수 없다. 개념상 정답은 **옴(scabies)**이다. [보강] 요양원 거주 노인에서 손가락 사이부터 발생한 심한 소양감은 집단생활에 의한 접촉전파와 전형적으로 부합하며, 특히 야간 악화, 손가락 사이·손목·팔꿈치·겨드랑이·허리의 구진과 굴을 확인한다. 진단은 임상적으로 가능하고, 피부 긁개검사나 피부경검사가 보조적이다. 환자만 치료하면 재감염이 흔하므로 동거인·밀접접촉자를 동시에 평가·치료하고 침구와 의복을 관리한다. 노인 집단시설에서는 전형적 병변이 적고 전신성 가려움으로 나타날 수 있어 약물발진, 건조피부, 접촉피부염과 감별한다.  \n[참고지침] International Alliance for the Control of Scabies 합의 권고 2024; CDC Scabies Clinical Care 지침 2024.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -21,5 +21,14 @@
  "stem_clean": "요양원에 있는 노인의 손가락부터 가려운 증상이 나타났다.",
  "options_raw": [],
  "options_clean": [],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:42:30.724Z",
+   "chars": 451
+  }
+ ]
 }

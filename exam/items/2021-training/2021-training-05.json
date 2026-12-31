@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[소화기내과] 폴립절제 후 추적대장내시경검사 가이드라인\nhttps://m.gastrokorea.org/bbs/index.php?code=guide&mode=view&number=113&\n=> 고위험군에 해당되지 않으므로 5년\n답. 5) 5년",
- "explanation_source": "원문",
+ "explanation": "[소화기내과] 폴립절제 후 추적대장내시경검사 가이드라인\nhttps://m.gastrokorea.org/bbs/index.php?code=guide&mode=view&number=113&\n=> 고위험군에 해당되지 않으므로 5년\n답. 5) 5년\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **5) 5년은 현재 국제 지침 기준으로 부정확하다.** 정확한 개념적 정답은 **저위험 병변이므로 10년 후 대장내시경**이며, 보기에는 정답이 없다. 4 mm 비특이적 염증성 병변과 6 mm 과형성 용종은 선종 또는 톱니병변이 아니다.  \n[보강] 완전 절제된 10 mm 미만 과형성 용종은 정상 대장내시경과 동일하게 10년 간격이 권고된다. 사촌 오빠는 2촌이 아닌 3촌 친족으로, 1촌 가족력 기준의 고위험 추적 대상이 아니다. 단, 병리 보고서가 실제로 과형성 용종이 아니라 거치상 병변, 전통적 거치상 선종 또는 선종으로 재분류되면 추적 간격은 달라진다.[3] 따라서 시험이 한국의 당시 관행상 5년을 의도했을 가능성은 있으나, 현행 근거에 따른 답은 10년이다.  \n[참고지침] US Multi-Society Task Force 대장내시경 후 추적 지침, 2020; ESGE 대장내시경 후 추적 지침, 2020.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "4년",
   "5년"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:44:30.224Z",
+   "chars": 477
+  }
+ ]
 }

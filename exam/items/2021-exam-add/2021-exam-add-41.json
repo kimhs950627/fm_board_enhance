@@ -7,8 +7,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "유루낭종은 수유 중이나 수유 직후 발생하는 부드러운 무통성 종괴로, 녹색 크림 같은 분비물이 나타날 수 있다. 발열이나 발적, 통증 같은 감염 증상은 동반되지 않는다. 관내 유두종은 유두혈성 분비물의 흔한 원인이며 국소 절제로 평가한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "유루낭종은 수유 중이나 수유 직후 발생하는 부드러운 무통성 종괴로, 녹색 크림 같은 분비물이 나타날 수 있다. 발열이나 발적, 통증 같은 감염 증상은 동반되지 않는다. 관내 유두종은 유두혈성 분비물의 흔한 원인이며 국소 절제로 평가한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록되지 않았다. 복원된 보기에서 1)만 제시되었다면 정답은 **1) Galactocele(유루낭종)**로 보는 것이 시험 의도에 가장 부합한다.  \n[보강] 최근까지 수유한 여성에서 녹색 또는 크림색 유두 분비물은 정체된 모유와 연관된 유루낭종에서 나타날 수 있다. 다만 유루낭종은 일반적으로 유방 내 무통성 종괴가 동반되며, 종괴 없이 녹색 분비물만 있으면 유관확장증, 유선염, 관내 유두종을 감별해야 한다. 혈성·장액성의 일측성 단일 유관 분비물, 촉지되는 종괴, 피부 함몰 또는 림프절이 있으면 유방 초음파를 우선 고려한다.  \n[참고지침] American College of Radiology, Evaluation of Nipple Discharge(2022); American College of Obstetricians and Gynecologists, Breast Problems in Women(2016).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -26,5 +26,14 @@
  "options_clean": [
   "galactocele"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:54:51.763Z",
+   "chars": 477
+  }
+ ]
 }

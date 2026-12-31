@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "정답",
- "explanation": "[정신건강의학과 / 신경과]\n치매 (dementia) : 기억장애를 포함한 전반적 인지기능 장애, 생활/사회/직업적 기능 저하 - MMSE\n알츠하이머 치매 (1st. 서서히, 최근 일 기억 안남, 미묘한 성격 변화), 혈관성 치매 (2nd, 갑자기), 루이소체 치매 (환시), 이마관자엽 치매 (성격/행동 변화, 언어장애, Pick body)\n- 치료 : 알츠하이머 치매 - cholinesterase 억제제 (donepezil, rivastigmine, galantamine), NMDA rc. antagonist (memantine)\n경도인지장애 (Mild cognitive impairment) : 주관적 기억장애 호소, 객관적 기억 능력 저하 일상생활능력 (Activities of daily living, ADL) 보존 - 여러 질환의 진구 단계 (알츠하이머 치매 등)\n=> '일상 생활에 지장이 없으므로' 치매가 아니라 경도인지장애\n답. 2) 경도인지장애\ncf. MoCA (Montreal Cognitive Assessment) : MMSE 비슷 치매 선별 검사, 30점 만점, 예민도가 높다\nClinical Dementia Rating Scale (CDR) : 치매 환자의 전반적인 인지 및 사회 기능 정도를 측정",
- "explanation_source": "정신건강의학과 / 신경과",
+ "explanation": "[정신건강의학과 / 신경과]\n치매 (dementia) : 기억장애를 포함한 전반적 인지기능 장애, 생활/사회/직업적 기능 저하 - MMSE\n알츠하이머 치매 (1st. 서서히, 최근 일 기억 안남, 미묘한 성격 변화), 혈관성 치매 (2nd, 갑자기), 루이소체 치매 (환시), 이마관자엽 치매 (성격/행동 변화, 언어장애, Pick body)\n- 치료 : 알츠하이머 치매 - cholinesterase 억제제 (donepezil, rivastigmine, galantamine), NMDA rc. antagonist (memantine)\n경도인지장애 (Mild cognitive impairment) : 주관적 기억장애 호소, 객관적 기억 능력 저하 일상생활능력 (Activities of daily living, ADL) 보존 - 여러 질환의 진구 단계 (알츠하이머 치매 등)\n=> '일상 생활에 지장이 없으므로' 치매가 아니라 경도인지장애\n답. 2) 경도인지장애\ncf. MoCA (Montreal Cognitive Assessment) : MMSE 비슷 치매 선별 검사, 30점 만점, 예민도가 높다\nClinical Dementia Rating Scale (CDR) : 치매 환자의 전반적인 인지 및 사회 기능 정도를 측정\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 2) 경도인지장애**이다. 주관적 인지저하와 객관적 인지기능 저하(MoCA 24점)가 있으나, 장보기·요리하기 등 일상생활 독립성이 유지되고 CDR 0.5이므로 치매 기준에 해당하지 않는다.[1]  \n[보강] MMSE가 정상에 가깝더라도 경도인지장애를 배제하지 못하며, MoCA가 초기 실행기능·기억 저하에 더 민감하다. 정상 MRI는 구조적 병변을 배제하는 데 도움을 주지만 알츠하이머병 병리나 경도인지장애를 배제하지 않는다. 교육수준 보정, 가족 정보, 우울·수면·약물·갑상샘·비타민 B12 등 가역적 원인 평가가 필요하다.[3]  \n[참고지침] 미국 Alzheimer’s Association DETeCD-ADRD 지침, 2025; 미국신경과학회(AAN) 경도인지장애 지침, 2018.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "정신건강의학과 / 신경과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "전두측두치매",
   "알츠하이머병"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:44:30.200Z",
+   "chars": 413
+  }
+ ]
 }

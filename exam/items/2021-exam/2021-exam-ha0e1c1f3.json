@@ -5,8 +5,8 @@
  "options": [],
  "answer": "prednisone",
  "answer_source": "필기",
- "explanation": "이마 주름이 잡히지 않는 안면마비는 안면신경의 말초성 병변을 시사하며, 특발성이면 Bell’s palsy로 본다. 귀 주변 수포와 통증이 동반되면 Ramsay Hunt syndrome을 감별하고 항바이러스제와 스테로이드를 병용한다. Bell’s palsy의 치료 원칙은 조기 스테로이드(Prednisone)이며, HSV 의심 시 acyclovir 또는 valacyclovir를 추가할 수 있다. 눈꺼풀 감김 장애가 있으면 인공눈물과 안연고로 각막 보호를 병행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "이마 주름이 잡히지 않는 안면마비는 안면신경의 말초성 병변을 시사하며, 특발성이면 Bell’s palsy로 본다. 귀 주변 수포와 통증이 동반되면 Ramsay Hunt syndrome을 감별하고 항바이러스제와 스테로이드를 병용한다. Bell’s palsy의 치료 원칙은 조기 스테로이드(Prednisone)이며, HSV 의심 시 acyclovir 또는 valacyclovir를 추가할 수 있다. 눈꺼풀 감김 장애가 있으면 인공눈물과 안연고로 각막 보호를 병행한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **대체로 맞다**. 정답은 개념적으로 **발병 72시간 이내 특발성 말초성 안면신경마비(Bell 마비)에 경구 prednisone 또는 prednisolone**이다. 다만 이마를 포함한 편측 안면마비만으로 Bell 마비를 확정할 수는 없으며, 중추신경계 징후·재발·양측성·점진적 악화가 있으면 다른 원인을 평가한다.  \n[보강] 스테로이드는 72시간 이내 시작할 때 회복률을 높이는 1차 치료이다. Sullivan 등의 무작위시험에서 prednisolone은 3개월 및 9개월 완전회복률을 유의하게 높였다.[12] 항바이러스제 단독은 권장되지 않으며, 중증 완전마비나 Ramsay Hunt syndrome에서는 병용을 고려할 수 있다. 눈이 완전히 감기지 않으면 인공눈물·야간 안연고·눈꺼풀 보호가 필수이다.[5][6]  \n[참고지침] 대한안면신경학 관련 2026 말초성 안면마비 임상진료지침; 미국이비인후과학회(AAO-HNSF) Bell’s Palsy Guideline, 2013.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "족보문제. 50대 여환 우측 facial palsy로 내원. 우측 이마 주름이 잡히지 않는다. 치료는?",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['facial'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['facial'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:42:35.621Z",
+   "chars": 513
+  }
+ ]
 }

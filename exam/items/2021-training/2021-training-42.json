@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "성기능 장애, 발기 부전 (Erectile Dysfunction) : 심리적 불안, 정신과적 문제 - DM, HTN, 신장질환, 만성 간질환 - PDE5 inhibitor (Sildenafil (Viagra))\nSildenafil : 50mg, 100mg, 용량 확정제 - s/e 두통, 안면홍조, 발열\n발기지속증 (Priapism) : 발기가 수시간~수일동안 가라앉지 않음 - 비아그라, 테스토스테론 과다\n허혈성, 비허혈성 - 치료 패닐에프린 음경에 직접 주사, 수술적 요법 (해면체에서 혈액 제거)",
- "explanation_source": "비뇨의학과",
+ "explanation": "성기능 장애, 발기 부전 (Erectile Dysfunction) : 심리적 불안, 정신과적 문제 - DM, HTN, 신장질환, 만성 간질환 - PDE5 inhibitor (Sildenafil (Viagra))\nSildenafil : 50mg, 100mg, 용량 확정제 - s/e 두통, 안면홍조, 발열\n발기지속증 (Priapism) : 발기가 수시간~수일동안 가라앉지 않음 - 비아그라, 테스토스테론 과다\n허혈성, 비허혈성 - 치료 패닐에프린 음경에 직접 주사, 수술적 요법 (해면체에서 혈액 제거)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 4번은 **취지상 맞지만 약제명이 부정확하다**. 새 정답은 “허혈성 지속발기증에 해면체 내 phenylephrine 주사”이며, 보기 중 가장 가까운 답은 **4) ephedrine 해면체 주사**이다. 그러나 ephedrine보다 phenylephrine이 현재 표준 치료이다.  \n[보강] 통증을 동반한 4시간 이상 지속 발기는 허혈성 지속발기증으로, 발기부전과 음경해면체 섬유화 예방을 위해 비뇨의학과 응급 처치가 필요하다. 보존적 관찰이나 경구약은 치료를 지연시키므로 권장되지 않는다. 일반적으로 해면체 흡인·세척과 phenylephrine 주사를 시행하며, 반응이 없으면 수술적 단락술을 고려한다.[4]  \n[참고지침] 미국비뇨의학회/성의학회(AUA/SMSNA) 급성 허혈성 지속발기증 지침, 2021; 유럽비뇨의학회(EAU) 지속발기증 지침, 2013.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "비뇨의학과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "ephedrine 해면체 주사",
   "dexamethasone 해면체 주사"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:56:09.379Z",
+   "chars": 444
+  }
+ ]
 }

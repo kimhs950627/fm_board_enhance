@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "[호흡기내과] 규폐증 (Silicosis) : 유리 규산, 광산업, 채석장 (stone cutting) - CXR 상에서 egg shell type calcification\n석면증 (Asbestosis) : 건설업 - IPF, pleural disease, lung cancer, mesothelioma 관련 - CXR 상에서 pleural plaque (thickening, calcification) - 특별한 치료 방법 없음, 노출 회피, 금연, 백신",
- "explanation_source": "KMC",
+ "explanation": "[호흡기내과] 규폐증 (Silicosis) : 유리 규산, 광산업, 채석장 (stone cutting) - CXR 상에서 egg shell type calcification\n석면증 (Asbestosis) : 건설업 - IPF, pleural disease, lung cancer, mesothelioma 관련 - CXR 상에서 pleural plaque (thickening, calcification) - 특별한 치료 방법 없음, 노출 회피, 금연, 백신\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 2) silicosis(규폐증)**가 가장 가능하다.\n\n[보강] 사진에서 양쪽 폐, 특히 중·상부에 다발성 결절성 음영이 보여 규폐증에 합당하다. 다만 사진만으로 확진할 수는 없다. 기존 해설의 달걀껍질 모양 석회화는 규폐증에 나타날 수 있지만 필수도, 특이적이지도 않으며 이 사진에서는 뚜렷하게 확인하기 어렵다.[3] 석면증은 주로 하부 폐 섬유화와 흉막 변화가 특징이다.[10] 실제 진료에서는 대리석 가공 때 호흡성 결정형 유리규산에 노출됐는지 확인하고, 필요하면 고해상도 흉부 CT와 폐기능검사로 평가하며 결핵 등 다른 원인을 감별한다.[3]\n\n[참고지침] 독일 AWMF 직업성 유리규산 노출 폐질환 진단·평가 지침, 2026.[3]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [
   "흉부 X선 사진"
  ],
@@ -42,5 +42,14 @@
   "pulmonary tuberculosis",
   "hypersensitivity pneumonitis"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:56:34.754Z",
+   "chars": 379
+  }
+ ]
 }

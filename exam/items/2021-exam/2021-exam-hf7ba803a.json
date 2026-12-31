@@ -8,8 +8,8 @@
  ],
  "answer": "필로카핀",
  "answer_source": "원문표시",
- "explanation": "폐쇄각 녹내장은 가족력, 원시안, 얕은 앞방 등 해부학적 취약성과 관련되며 급성 발작 시 심한 안통과 두통을 동반한 시력저하가 나타난다. 진단은 앞방각경검사로 앞방각 폐쇄 여부를 확인하고 안압검사를 함께 시행하는 것이 핵심이다. 치료 약물에는 Pilocarpine이 포함되며, 급성 발작이 의심되면 신속히 안압과 앞방각 상태를 평가해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "폐쇄각 녹내장은 가족력, 원시안, 얕은 앞방 등 해부학적 취약성과 관련되며 급성 발작 시 심한 안통과 두통을 동반한 시력저하가 나타난다. 진단은 앞방각경검사로 앞방각 폐쇄 여부를 확인하고 안압검사를 함께 시행하는 것이 핵심이다. 치료 약물에는 Pilocarpine이 포함되며, 급성 발작이 의심되면 신속히 안압과 앞방각 상태를 평가해야 한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **필로카핀(보기 2)**은 두 보기 중에서는 맞다. 다만 폐쇄각 녹내장, 특히 급성 발작의 표준 치료 전체는 필로카핀 단독이 아니라 안압강하 약물로 안압을 낮춘 뒤 가능한 한 신속히 레이저 주변홍채절개술을 시행하는 것이다. 미토마이신은 일반적인 급성 폐쇄각 녹내장 치료제가 아니다.\n\n[보강] 급성 발작에서 안압이 매우 높으면 홍채괄약근 허혈로 필로카핀이 처음에는 효과가 없을 수 있으므로 안압을 먼저 낮춰야 한다. 국소 베타차단제·탄산탈수효소억제제, 필요 시 고삼투압제를 사용하고, 각막부종이 호전되면 레이저 홍채절개술을 시행한다. 반대쪽 눈도 위험 평가 후 예방적 처치를 고려한다.[36]\n\n[참고지침] American Academy of Ophthalmology Primary Angle-Closure Disease Preferred Practice Pattern(2020), European Glaucoma Society Guidelines 제5판(2021).[36][37]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -30,5 +30,14 @@
   "미토마이신",
   "필로카핀"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:48:43.902Z",
+   "chars": 510
+  }
+ ]
 }

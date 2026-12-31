@@ -5,8 +5,8 @@
  "options": [],
  "answer": "2주간 석고 고정 후 x-ray f/u",
  "answer_source": null,
- "explanation": "주상골 골절은 넘어지면서 손을 짚은 뒤 발생할 수 있으며 해부학적 코담배갑 부위의 압통이 중요한 임상 단서이다. 초기 X선에서 골절선이 보이지 않을 수 있으므로 임상적으로 의심되면 석고 고정 후 2주 정도 뒤 재촬영하거나 추가 영상검사를 고려한다. 전위 여부와 혈류 공급 특성을 고려해 보존적 고정 또는 수술적 치료를 결정한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "주상골 골절은 넘어지면서 손을 짚은 뒤 발생할 수 있으며 해부학적 코담배갑 부위의 압통이 중요한 임상 단서이다. 초기 X선에서 골절선이 보이지 않을 수 있으므로 임상적으로 의심되면 석고 고정 후 2주 정도 뒤 재촬영하거나 추가 영상검사를 고려한다. 전위 여부와 혈류 공급 특성을 고려해 보존적 고정 또는 수술적 치료를 결정한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n급성 손목 외상에서 잠복 주상골 골절 평가\n\n독감 유행 중 고위험군 미접종자의 항바이러스제\n\n우울 증상과 기능 보존의 감별 진단\n\n급성 통풍성 관절염의 확진 검사\n[ITEM: 문항 1 | id=2021-exam-add-16]\n[정답확인] 기존 답안은 **부분적으로만 타당**하다. 새 정답은 “임상적으로 주상골 골절로 간주하여 엄지 포함 손목을 고정하고, 가능한 경우 조기 MRI 또는 CT를 시행한다”이다. MRI·CT가 불가능하면 10~14일 후 재진 및 반복 X선 촬영을 고려한다.  \n[보강] 해부학적 코담배갑 압통과 외상 병력이 있으면 초기 X선 음성만으로 골절을 배제할 수 없다. 최근 권고는 2주간 일률적 석고 고정 후 재촬영만 반복하는 전략보다 MRI 또는 CT를 우선한다. MRI는 골절 및 골수부종에 민감하고, CT는 골절선·전위 평가에 유용하다. 압통이 지속되면 고정 상태로 정형외과 평가가 필요하다.[3]  \n[참고지침] Interdisciplinary consensus statements on imaging of scaphoid fractures, 2026; American College of Radiology Appropriateness Criteria, 2023.\n\n[ITEM: 문항 2 | id=2021-exam-add-17]\n[정답확인] 정답은 **2) oseltamivir 투여**이다. 70세이면서 천식이 있으면 인플루엔자 합병증 고위험군이고, 유행 중 미접종 상태라면 예방접종과 함께 단기간 화학예방을 고려할 수 있다.  \n[보강] 무증상이고 단순히 지역 유행만 있는 경우 항바이러스제를 모든 사람에게 일률적으로 예방 투여하지는 않는다. 그러나 이 문항의 고령·천식·미접종이라는 조건에서는 oseltamivir가 적절하다. Zanamivir는 흡입제이며 천식 환자에서 기관지경련 위험 때문에 피하는 것이 원칙이다. 이미 발열·기침 등 증상이 시작됐다면 예방 용량이 아니라 치료 용량으로 신속히 투여하며, 예방은 노출 후 가능한 48시간 이내 시작한다.[36]  \n[참고지침] Infectious Diseases Society of America Seasonal Influenza Guideline, 2018; WHO Influenza Guideline, 2024.\n\n[ITEM: 문항 3 | id=2021-exam-add-18]\n[정답확인] 기존 정보만으로는 단일 정답을 확정할 수 없다. 우울감이 **2년 이상 거의 지속**되었다면 **2) 지속적 우울장애**, 2주 이상 지속되면서 우울감 또는 흥미저하를 포함한 증상이 5개 이상이면 **3) 주요우울장애**가 맞다.  \n[보강] 직장에서 일을 잘한다는 사실만으로 주요우울장애를 배제할 수 없다. 주요우울장애는 기능이 완전히 소실되어야 진단하는 것이 아니며, 증상 수·지속기간·고통 또는 기능저하가 핵심이다. 스트레스가 뚜렷하고 증상이 스트레스원과 밀접하게 시작되어 기준을 충족하지 않으면 적응장애를 고려한다. 과거 조증·경조증이 있으면 양극성 장애를 우선 감별한다. 이 문항은 우울 증상의 기간과 개수가 복원되지 않아 출제 보기만으로는 불완전하다.  \n[참고지침] DSM-5-TR, 2022; American Psychiatric Association Practice Guideline for the Treatment of Patients With Major Depressive Disorder, 2010.\n\n[ITEM: 문항 4 | id=2021-exam-add-2]\n[정답확인] 기존 보기 중 정답은 **없다**. 확진검사는 **관절천자 후 활액에서 편광현미경으로 음성 복굴절을 보이는 바늘모양 monosodium urate 결정 확인**이다. 24시간 요산 배설검사와 발 X선은 확진검사가 아니다.  \n[보강] 제1중족지관절의 급성 통증·부종·발적은 통풍에 전형적이지만, 요산 8.0 mg/dL만으로 진단할 수 없고 급성 발작 중 혈청 요산이 정상일 수도 있다. 관절천자는 통풍 확진뿐 아니라 패혈성 관절염을 배제하기 위해 중요하다. 천자가 불가능하면 초음파의 double-contour sign 또는 이중에너지 CT에서 요산 침착을 확인할 수 있으나, 감염 가능성이 있으면 활액검사가 우선이다.[23][20]  \n[참고지침] 2018 EULAR Recommendations for the Diagnosis of Gout, 2019; 2023 EULAR Recommendations on Imaging in Crystal-Induced Arthropathies, 2024; ACR/EULAR Gout Classification Criteria, 2015.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -22,5 +22,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "2주간 석고 고정 후 x-ray f/u"
+ "answer_restored": "2주간 석고 고정 후 x-ray f/u",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:42:58.354Z",
+   "chars": 2270
+  }
+ ]
 }

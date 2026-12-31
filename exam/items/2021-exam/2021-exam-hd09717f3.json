@@ -5,8 +5,8 @@
  "options": [],
  "answer": "aspirin",
  "answer_source": "필기",
- "explanation": "ABI 0.6은 말초동맥질환을 시사하는 낮은 값이며, 간헐적 파행 등 증상이 있으면 PAD로 평가한다. PAD의 기본 치료는 항혈소판제로, aspirin 또는 clopidogrel 같은 단일 항혈소판제를 사용해 혈전 위험을 줄인다. 파행 증상 완화를 위해서는 cilostazol을 고려할 수 있으나, 항혈소판제와 역할이 다르다. 급성 사지허혈, 안정 시 통증, 약물치료에도 남는 심한 증상이 있으면 혈관재개통이나 우회술 의뢰를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "ABI 0.6은 말초동맥질환을 시사하는 낮은 값이며, 간헐적 파행 등 증상이 있으면 PAD로 평가한다. PAD의 기본 치료는 항혈소판제로, aspirin 또는 clopidogrel 같은 단일 항혈소판제를 사용해 혈전 위험을 줄인다. 파행 증상 완화를 위해서는 cilostazol을 고려할 수 있으나, 항혈소판제와 역할이 다르다. 급성 사지허혈, 안정 시 통증, 약물치료에도 남는 심한 증상이 있으면 혈관재개통이나 우회술 의뢰를 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **aspirin은 조건부로 맞을 수 있으나 확정할 수 없다.** 보기와 전체 문항이 복원되지 않았기 때문이다. ABI 0.6은 말초동맥질환(PAD)에 합당하며, 증상성 PAD의 항혈전 예방을 묻는 보기라면 **aspirin 또는 clopidogrel 단독요법**이 정답이다. ABI 수치만으로 혈관재개통이나 우회술을 선택하는 것은 틀리다.[3][6]  \n[보강] 간헐적 파행의 1차 치료는 금연·지질 및 혈압 조절, 단일 항혈소판제와 구조화된 보행운동이다. 운동과 약물치료에도 생활을 제한하는 파행이 지속될 때 해부학적 평가 후 재개통술을 고려하며, 안정 시 통증·궤양·괴저가 있으면 만성사지위협허혈로 신속한 혈관전문의 평가가 필요하다. Cilostazol은 파행거리를 늘릴 수 있지만 심부전에서는 피한다.[4][6]  \n[참고지침] 2024 ACC/AHA 하지 말초동맥질환 지침; Society for Vascular Surgery 간헐적 파행 지침 개정판 2025; Canadian Cardiovascular Society PAD 지침 2022.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "abi 0.6 주고 보기에 실로스타졸이 없어서 당황한문제가 기억나는데 aspirin(답) 인가 있었던것같은데 답맞나요..? aspirin revascularization bypass",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['aspirin', 'bypass', 'revascularization'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['aspirin', 'bypass', 'revascularization'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:42:32.833Z",
+   "chars": 546
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "[호흡기내과]\n천식(Asthma) : 기도의 만성 염증 질환, 기도 과민성 증가, 가역적인 기도 폐쇄 cf. reversibility 는 COPD 와 구별됨\n유발 인자- Allergen (house dust mite), Infection, Pharmacologic agent, 운동 cf. Aspirin-sensitive asthma\n증상- 호흡곤란, 기침, 쌕쌕거림, 야간 증상 (밤중, 새벽 증상악화로 잠에서 깸)\n진단- 폐기능검사 (PFT) - obstructive lung disease\n(1) FEV1 > 80% -> Methacholine challenge, PC20 (FEV1 을 20% 이상 감소 시키는 methacholine 농도) 측정\n(2) FEV1 < 80% -> beta2-agonist 흡입 후 FEV1이 12% 이상 and 200mL 이상 증가\n치료 - (1) reliever - b2-agonist (short-acting b2-agonist (albuterol, terbutaline, 금성 발작시 사용), long-acting b2-agonist (salmeterol, formoterol, 유지치료, 반드시 ICS 와 같이)\n기타- anti-cholinergics (ipratropium, tiotropium), theophylline, systemic glucocorticoid\n(2) controller - ICS (inhaled corticosteroid, 전식치료 1차 약제)\n** 천식 조절정도: 4주 이내 낮증상 / 밤에 잠을 깸 / reliever 1주 2회 이상 / 천식 때문에 활동 제한\n=> Step up 해야 함, ICS 추가",
- "explanation_source": "호흡기내과",
+ "explanation": "[호흡기내과]\n천식(Asthma) : 기도의 만성 염증 질환, 기도 과민성 증가, 가역적인 기도 폐쇄 cf. reversibility 는 COPD 와 구별됨\n유발 인자- Allergen (house dust mite), Infection, Pharmacologic agent, 운동 cf. Aspirin-sensitive asthma\n증상- 호흡곤란, 기침, 쌕쌕거림, 야간 증상 (밤중, 새벽 증상악화로 잠에서 깸)\n진단- 폐기능검사 (PFT) - obstructive lung disease\n(1) FEV1 > 80% -> Methacholine challenge, PC20 (FEV1 을 20% 이상 감소 시키는 methacholine 농도) 측정\n(2) FEV1 < 80% -> beta2-agonist 흡입 후 FEV1이 12% 이상 and 200mL 이상 증가\n치료 - (1) reliever - b2-agonist (short-acting b2-agonist (albuterol, terbutaline, 금성 발작시 사용), long-acting b2-agonist (salmeterol, formoterol, 유지치료, 반드시 ICS 와 같이)\n기타- anti-cholinergics (ipratropium, tiotropium), theophylline, systemic glucocorticoid\n(2) controller - ICS (inhaled corticosteroid, 전식치료 1차 약제)\n** 천식 조절정도: 4주 이내 낮증상 / 밤에 잠을 깸 / reliever 1주 2회 이상 / 천식 때문에 활동 제한\n=> Step up 해야 함, ICS 추가\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4) 저용량 흡입 스테로이드제**이다. 다만 현재 지침에서 선호되는 선택은 저용량 흡입 스테로이드-포르모테롤 기반 유지·완화요법(MART)이며, 보기 중에는 이에 해당하는 선택지가 없다.  \n[보강] 류코트리엔 조절제만 사용하면서 매일 주간 증상, 주 2회 야간 증상, 반복 응급실 방문이 지속되므로 항염증 치료를 포함한 단계 상승이 필요하다. 지속형 베타2항진제 단독요법은 천식에서 부적절하고, 고용량 흡입 스테로이드는 먼저 저용량 흡입 스테로이드 또는 흡입 스테로이드-지속형 베타2항진제 조합을 사용한 뒤 고려한다. 경구 스테로이드는 급성 중증 악화 때의 단기 치료이지 장기 추가약제가 아니다. 단계 상승 전 흡입기 사용법, 순응도, 진단 및 동반질환을 확인해야 한다.[17][22][24]  \n[참고지침] 대한결핵및호흡기학회 천식 진료지침; GINA 천식 전략보고서(2025); 미국 NAEPP 천식 지침 업데이트(2020).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "호흡기내과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -31,5 +31,14 @@
   "고용량 흡입 스테로이드제"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['pef'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['pef'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:57:44.736Z",
+   "chars": 492
+  }
+ ]
 }

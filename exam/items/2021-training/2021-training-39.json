@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "해설",
- "explanation": "[호흡기내과]\n결핵 : M. tuberculosis - 감염된 사람과 밀폐된 공간에 얼마나 있었는가; DM, chronic renal failure primary (면역력 저하, 종/하엽, Ghon complex), secondary (초기 잠복감염, 나중 재활성화, 상엽, 공동화)\n증상 - 기침 (m/c), 가래, 비특이적 발열, 발한, 근육통\n진단 - CXR (cavitary lesion, 모든 형태 가능), AFB stain, IGRA (latent infection), Sputum culture & PCR (확진)\n* 선별 검사 - Tuberculin test (latent infection)\n치료 - '2HERZ + 4HER' Isoniazid, Ethambutol, Rifampin, Pirazinamide\n* 약제 부작용 : LFT 5-6 배 일경우 중단\n* 임신시 : INH, RFP EMB 는 사용 가능 ('HER')\n잠복 결핵 (Latent TB infection, LTBI) : 접촉자, 의료인 - 활동성 결핵 배제, TST, IGRA\n치료 - INH 9개월 요법\n답: 2) INH 9개월 치료",
- "explanation_source": "호흡기내과",
+ "explanation": "[호흡기내과]\n결핵 : M. tuberculosis - 감염된 사람과 밀폐된 공간에 얼마나 있었는가; DM, chronic renal failure primary (면역력 저하, 종/하엽, Ghon complex), secondary (초기 잠복감염, 나중 재활성화, 상엽, 공동화)\n증상 - 기침 (m/c), 가래, 비특이적 발열, 발한, 근육통\n진단 - CXR (cavitary lesion, 모든 형태 가능), AFB stain, IGRA (latent infection), Sputum culture & PCR (확진)\n* 선별 검사 - Tuberculin test (latent infection)\n치료 - '2HERZ + 4HER' Isoniazid, Ethambutol, Rifampin, Pirazinamide\n* 약제 부작용 : LFT 5-6 배 일경우 중단\n* 임신시 : INH, RFP EMB 는 사용 가능 ('HER')\n잠복 결핵 (Latent TB infection, LTBI) : 접촉자, 의료인 - 활동성 결핵 배제, TST, IGRA\n치료 - INH 9개월 요법\n답: 2) INH 9개월 치료\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **보기 중에서는 맞다**. 정답은 **2) INH 9개월 치료**이다. 다만 이는 현재 선호되는 요법이 아니라 대체요법이다.  \n[보강] 양성 IGRA만으로 활동성 결핵과 잠복결핵을 구분할 수 없으므로, 증상 평가와 흉부 X선으로 활동성 결핵을 먼저 배제해야 한다. 기침·객담·발열·야간발한이 없고 흉부 X선이 정상이라면 격리나 객담검사는 일반적으로 필요하지 않다. 현재 지침은 3개월 주 1회 INH- rifapentine, 4개월 rifampin, 또는 3개월 INH-rifampin을 6~9개월 INH보다 우선한다. 따라서 시험 선택지에서는 2번이 맞지만, 실제 처방에서는 약물상호작용과 간독성을 고려해 단기 rifamycin 요법을 우선 검토한다.[34][37][40]  \n[참고지침] 결핵 진료지침(대한결핵및호흡기학회, 최신판 확인 필요); NTCA/CDC LTBI Treatment Guidelines 2020; ATS/IDSA/CDC TB Diagnosis Guideline 2016.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "호흡기내과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "격리하고 객담 검사 시행",
   "항결핵제 3제 요법으로 6개월 치료"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:55:55.761Z",
+   "chars": 520
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "[피부과]\n건선(psoriasis) : 홍반과 인설을 동반하는 대표적인 만성 재발성 피부질환\n한포진(pompholyx) : 손, 발의 피부에 투명하고 작은 물집이 무리지어 생기는 비염증성 수포성 피부질환\n지루피부염(seborrheic dermatitis) : 피지샘 활동이 활발한 두피, 얼굴에 주로 생기는 만성 염증성 피부 질환\n정체피부염 : 정맥 기능 떨어져 혈액순환이 되지 않는 경우 발생\n만성단순태선(lichen simplex chronicus) : 피부를 자주 긁으면 두꺼워지면서 주름이 심하게 보이는 태선화",
- "explanation_source": "원문",
+ "explanation": "[피부과]\n건선(psoriasis) : 홍반과 인설을 동반하는 대표적인 만성 재발성 피부질환\n한포진(pompholyx) : 손, 발의 피부에 투명하고 작은 물집이 무리지어 생기는 비염증성 수포성 피부질환\n지루피부염(seborrheic dermatitis) : 피지샘 활동이 활발한 두피, 얼굴에 주로 생기는 만성 염증성 피부 질환\n정체피부염 : 정맥 기능 떨어져 혈액순환이 되지 않는 경우 발생\n만성단순태선(lichen simplex chronicus) : 피부를 자주 긁으면 두꺼워지면서 주름이 심하게 보이는 태선화\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) 만성단순태선(lichen simplex chronicus)**이다. 반복적인 긁음으로 발생한 국소성 가려움, 두꺼운 건조 홍반판, 과색소침착과 태선화가 전형적이다.  \n[보강] 벌레물림 이후 시작되어 스트레스 때 악화되고 긁은 부위에 국한된 점이 만성단순태선을 지지한다. 건선은 경계가 뚜렷한 홍반과 은백색 인설, 한포진은 손·발의 작은 수포, 지루피부염은 두피·얼굴 등 피지 분포 부위, 정체피부염은 주로 하지의 부종·정맥류와 갈색 색소침착을 동반한다. 치료 전 접촉피부염, 아토피피부염, 진균감염을 병변 형태와 필요 시 검사로 감별한다.  \n[참고지침] American Academy of Dermatology 아토피피부염 지침(2023); British Association of Dermatologists 습진 지침(2022).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "정체피부염",
   "만성단순태선"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:44:32.765Z",
+   "chars": 439
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": "SSRI fluoxetine",
  "answer_source": null,
- "explanation": "강박장애는 과도하고 비현실적인 강박 사고와 행동을 억제하려다 실패하며 일상 기능이 저하되는 질환이다. 강박성 인격장애는 자아 동질성을 보여 자신의 완벽주의를 당연하게 여기는 점에서 감별한다. 치료는 SSRI 또는 clomipramine과 노출 및 반응 방지 치료를 병행한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "강박장애는 과도하고 비현실적인 강박 사고와 행동을 억제하려다 실패하며 일상 기능이 저하되는 질환이다. 강박성 인격장애는 자아 동질성을 보여 자신의 완벽주의를 당연하게 여기는 점에서 감별한다. 치료는 SSRI 또는 clomipramine과 노출 및 반응 방지 치료를 병행한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **SSRI fluoxetine**은 대체로 맞다. 보기 중 단일 약물을 고르는 문제라면 fluoxetine이 정답이며, 강박장애의 약물 1차 선택은 SSRI이다. 다만 64세라는 연령만으로 fluoxetine이 다른 SSRI보다 우월하거나 특별히 선호되는 것은 아니다.  \n[보강] ERP는 약물과 동등한 1차 치료 선택지이며, 증상이 심하거나 식사 제한과 기능저하가 크면 SSRI와 ERP 병합을 고려한다.[26-1] Fluoxetine은 강박장애에 허가된 SSRI이고 성인 초기 용량은 일반적으로 20 mg/일이나, 고령에서는 저나트륨혈증·출혈·약물상호작용과 불면·초조를 확인하며 낮게 시작하고 반응을 장기간 평가한다.[68-5][68-8]  \n[참고지침] International College of Obsessive-Compulsive Spectrum Disorders position statement, 2020; NICE OCD guideline, 2005(후속 업데이트 반영).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -21,5 +21,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "SSRI fluoxetine"
+ "answer_restored": "SSRI fluoxetine",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:49:12.052Z",
+   "chars": 513
+  }
+ ]
 }

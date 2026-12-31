@@ -8,8 +8,8 @@
  ],
  "answer": "primidone",
  "answer_source": "원문표시",
- "explanation": "본태 떨림은 의도적 움직임 시 떨림, 음주 시 완화, 가족력, 정상 소뇌기능이 특징이다. 치료에는 β-blocker인 propranolol과 항경련제 primidone을 사용하며 동반질환을 고려해 선택한다. 천식이 있는 경우 β-blocker는 주의가 필요하고, 참고자료에서는 primidone도 천식 치료 중인 사람에게 주의하도록 제시한다. 파킨슨병의 안정 시 떨림·경축·운동완만과 감별하는 것이 중요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "본태 떨림은 의도적 움직임 시 떨림, 음주 시 완화, 가족력, 정상 소뇌기능이 특징이다. 치료에는 β-blocker인 propranolol과 항경련제 primidone을 사용하며 동반질환을 고려해 선택한다. 천식이 있는 경우 β-blocker는 주의가 필요하고, 참고자료에서는 primidone도 천식 치료 중인 사람에게 주의하도록 제시한다. 파킨슨병의 안정 시 떨림·경축·운동완만과 감별하는 것이 중요하다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **2) primidone이 맞다.** 본태떨림에서 propranolol과 primidone은 모두 일차 치료 선택지지만, 천식 환자에서는 비선택적 베타차단제인 propranolol이 기관지경련을 유발할 수 있어 피하는 것이 타당하다.  \n[보강] 가족력이 있는 양측성 활동·자세떨림이면 본태떨림 가능성이 높지만, 안정 시 떨림·서동·경직·비대칭성이 있으면 파킨슨병을 재평가한다. Primidone은 propranolol과 유사한 효과가 보고되어 천식 환자에서 합리적인 선택이다. 다만 초기 어지럼, 졸림, 오심 및 운동실조가 흔하므로 저용량으로 시작해 서서히 증량하는 접근이 필요하다. 선택적 베타차단제도 대안이 될 수 있으나, 제시된 보기에서는 primidone이 우선이다.[14]  \n[참고지침] American Academy of Neurology(AAN) 본태떨림 치료 권고(2011 업데이트); 2019년 *BMJ* 본태떨림 진단·치료 종설.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -30,5 +30,14 @@
   "propranolol",
   "primidone"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:42:10.502Z",
+   "chars": 493
+  }
+ ]
 }

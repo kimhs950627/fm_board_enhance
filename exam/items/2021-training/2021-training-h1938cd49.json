@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "해설 내 답",
- "explanation": "[신장내과] 저나트륨혈증 (Hyponatremia) : Na < 135 - hypovolemia (renal loss), euvolemia (hypothyroidism, glucocorticoid def., SIADH), hypervolemia\n치료 : 중증 심하면 hypertonic saline (3%), hypovolemic 이면 N/S, euvolemic 이면 기저질환 치료, hypervolemic 이면 수분 제한\n저칼륨혈증 (Hypokalemia) : K < 3.5, 인슐린, 대사성 알칼리증, 중탄산염 - urine K, MAC/MAIk, HTN 유무; EKG U wave\n증상 : 근무력감, 피로, 근경련, 변비; 치료 : oral KCl\n답. 4) hypertonic saline 투여",
- "explanation_source": "원문",
+ "explanation": "[신장내과] 저나트륨혈증 (Hyponatremia) : Na < 135 - hypovolemia (renal loss), euvolemia (hypothyroidism, glucocorticoid def., SIADH), hypervolemia\n치료 : 중증 심하면 hypertonic saline (3%), hypovolemic 이면 N/S, euvolemic 이면 기저질환 치료, hypervolemic 이면 수분 제한\n저칼륨혈증 (Hypokalemia) : K < 3.5, 인슐린, 대사성 알칼리증, 중탄산염 - urine K, MAC/MAIk, HTN 유무; EKG U wave\n증상 : 근무력감, 피로, 근경련, 변비; 치료 : oral KCl\n답. 4) hypertonic saline 투여\n\n【Vera Health 재추론 보강】\n[정답확인] **기존 가답안은 맞다. 4) 고장성 식염수 투여.** 혈청 나트륨 115 mEq/L의 저장성 저나트륨혈증에 의식혼탁이 동반되어 신속한 치료가 필요하다.[8]\n\n[보강] 3% 고장성 식염수 투여 후 증상과 혈청 나트륨을 재평가하며, 초기에는 4~6 mEq/L 상승을 목표로 한다. 저칼륨혈증은 삼투성 탈수초증 위험을 높이므로 칼륨을 보충하되 나트륨 상승에 미치는 영향도 고려한다. 지속기간이 불명확한 이 환자는 24시간 상승을 8 mEq/L 이하로 제한하고 나트륨과 소변량을 자주 확인한다.[8][5][12] 소변 나트륨만으로 항이뇨호르몬 부적절분비증후군을 확진할 수는 없다.\n\n[참고지침] 유럽 저나트륨혈증 진료지침(2014), 미국 전문가 권고(2013). 국내 지침은 이번 검색에서 확인되지 않았다.[11][28]\n\n**임상 요점:** 의식혼탁이 저나트륨혈증과 관련된 것으로 판단되면 3% 고장성 식염수가 우선이며, 과교정 감시와 원인 평가를 병행한다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -32,5 +32,14 @@
   "low protein diet"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['115', '240', '3.0', '55', '90'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['115', '240', '3.0', '55', '90'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:11.920Z",
+   "chars": 487
+  }
+ ]
 }

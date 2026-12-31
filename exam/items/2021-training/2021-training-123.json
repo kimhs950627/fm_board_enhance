@@ -15,8 +15,8 @@
  ],
  "answer": "1",
  "answer_source": "해설",
- "explanation": "[내분비내과]\n그레이브스병 (Graves' disease) : 미만성 갑상선 비후, 갑상선 안구병증 (안구돌출, 사시경 장애)\nTSH 감소, T4 증가, RAIU 증가, anti TPO antibody (+), anti TSH receptor antibody (+)\n치료 : 프로필티오우라실 (PTU), 메티마졸 (MTZ, s/e 무과립구증)\ncf. 목아픔, 발열, 임 궤양 등 agranulocytosis 의심 증상 > 약 끊고 CBC\ncf. 갑상선중독주기적마비 (Thyrotoxic Periodic Paralysis) : 저칼륨혈증, episodic weakness, proximal limb paralysis - 칼륨 검사 시행 - hyperthyroidism 의 표정이 우선, propranolol 도 유용, acute attack 입 경우 KCl 투여\n무통 갑상선염 (Painless thyroiditis, 산후 갑상선염) : 출산 후 3-6개월 뒤, ESR 정상, 통증 없음, anti-TPO Ab (+), RAIU 감소 - 치료는 observation, 대증요법으로 beta-blocker 사용 가능\n답. 1) 그레이브스병",
- "explanation_source": "내분비내과",
+ "explanation": "[내분비내과]\n그레이브스병 (Graves' disease) : 미만성 갑상선 비후, 갑상선 안구병증 (안구돌출, 사시경 장애)\nTSH 감소, T4 증가, RAIU 증가, anti TPO antibody (+), anti TSH receptor antibody (+)\n치료 : 프로필티오우라실 (PTU), 메티마졸 (MTZ, s/e 무과립구증)\ncf. 목아픔, 발열, 임 궤양 등 agranulocytosis 의심 증상 > 약 끊고 CBC\ncf. 갑상선중독주기적마비 (Thyrotoxic Periodic Paralysis) : 저칼륨혈증, episodic weakness, proximal limb paralysis - 칼륨 검사 시행 - hyperthyroidism 의 표정이 우선, propranolol 도 유용, acute attack 입 경우 KCl 투여\n무통 갑상선염 (Painless thyroiditis, 산후 갑상선염) : 출산 후 3-6개월 뒤, ESR 정상, 통증 없음, anti-TPO Ab (+), RAIU 감소 - 치료는 observation, 대증요법으로 beta-blocker 사용 가능\n답. 1) 그레이브스병\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 1번 그레이브스병**이다. 산후 6개월의 발병, 무통성 미만성 갑상선종, TRAb 양성, 방사성요오드 섭취율 증가가 그레이브스병을 강하게 지지한다.  \n[보강] 산후 갑상선염은 일반적으로 출산 후 1~4개월에 갑상선중독기가 나타나고, 저장된 호르몬이 유출되는 파괴성 과정이므로 섭취율이 낮으며 항갑상선제가 유용하지 않다. 반면 그레이브스병은 산후 6~12개월에 더 흔하고 TRAb 양성 및 섭취율 증가가 감별에 결정적이다. 따라서 이 사례에서는 베타차단제로 증상을 조절하면서 항갑상선제를 고려한다. 모유수유를 하지 않으므로 임신·수유에 따른 약제 선택 제한은 없으며, 일반적으로 메티마졸이 우선 고려된다.[13]  \n[참고지침] American Thyroid Association 갑상선기능항진증 및 갑상선중독증 진료지침, 2016; European Thyroid Association 산후 갑상선질환 권고, 2019.[4]\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "내분비내과+vera",
  "images_hint": [],
  "flags": [
   "options_unusual"
@@ -52,5 +52,14 @@
   "독성 다결절 갑상선종",
   "중독선종"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:28.984Z",
+   "chars": 486
+  }
+ ]
 }

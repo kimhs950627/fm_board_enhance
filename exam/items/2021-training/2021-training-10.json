@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "★ 고혈압 감별 진단: 본태성, 백의, 신장 (CKD, renovascular), 내분비 (갑상선항진증 / 쿠싱, 알도스테론증, 갈색세포종)\n신동맥 협착 (renovascular) : 젊은 나이, 소변량 감소, 신동맥 잡음 - Plasma Renin Activity (PRA), Doppler 초음파\n치료 : ACEi\n쿠싱병 (Cushing disease) : 중심성 비만, 자색선조, 다모증, 무월경, 체중 증가, 명 질룸, 피로 - 혈중 cortisol, dexa suppression - 수술\n크롬세포친화종 (Pheochromocytoma) : 두통, 발한 증가, 빈맥 - 24시간 소변 메타네프린 검사, APCT - tx. a-blocker (phenoxybenzamine) 후 베타 차단제, 수술\n원발성 알도스테론증 (Primary aldosteronism) : 저칼륨혈증, 근력 약화, 경련, 피로, 젊은 나이 - Plasma Renin / Aldosterone activity - 수술, Spironolactone\n=> 고혈압, 저칼륨혈증 - 원발성 알도스테론증",
- "explanation_source": "KMC",
+ "explanation": "★ 고혈압 감별 진단: 본태성, 백의, 신장 (CKD, renovascular), 내분비 (갑상선항진증 / 쿠싱, 알도스테론증, 갈색세포종)\n신동맥 협착 (renovascular) : 젊은 나이, 소변량 감소, 신동맥 잡음 - Plasma Renin Activity (PRA), Doppler 초음파\n치료 : ACEi\n쿠싱병 (Cushing disease) : 중심성 비만, 자색선조, 다모증, 무월경, 체중 증가, 명 질룸, 피로 - 혈중 cortisol, dexa suppression - 수술\n크롬세포친화종 (Pheochromocytoma) : 두통, 발한 증가, 빈맥 - 24시간 소변 메타네프린 검사, APCT - tx. a-blocker (phenoxybenzamine) 후 베타 차단제, 수술\n원발성 알도스테론증 (Primary aldosteronism) : 저칼륨혈증, 근력 약화, 경련, 피로, 젊은 나이 - Plasma Renin / Aldosterone activity - 수술, Spironolactone\n=> 고혈압, 저칼륨혈증 - 원발성 알도스테론증\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4) primary aldosteronism(일차성 알도스테론증)**이다. 고혈압과 설명되지 않는 저칼륨혈증이 함께 있어 가장 의심된다.  \n[보강] 혈청 칼륨 3.2 mEq/L은 중요한 단서지만, 칼륨만으로 확진할 수 없다. 저칼륨을 교정한 뒤 아침 혈장 알도스테론과 레닌을 측정하여 알도스테론-레닌비(ARR)를 선별검사로 사용한다. 양성이면 상황에 따라 생리식염수 부하 등 확인검사, 부신 전산화단층촬영 및 수술 고려 시 부신정맥채혈을 시행한다. 정상 크레아티닌은 만성콩팥병 가능성을 낮추며, 발작성 두통·발한·빈맥이 없어 갈색세포종은 덜 적합하다.  \n[참고지침] 대한고혈압학회 고혈압 진료지침(2022); Endocrine Society 일차성 알도스테론증 지침(2025); AHA/ACC 성인 고혈압 지침(2025).[3][4]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -31,5 +31,14 @@
   "renovascular disease"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.34', '0.54', '1.29', '106', '13.1'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.34', '0.54', '1.29', '106', '13.1'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:44:32.755Z",
+   "chars": 439
+  }
+ ]
 }

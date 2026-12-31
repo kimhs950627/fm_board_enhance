@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "해설",
- "explanation": "[정신건강의학과]\n주의력결핍 과잉행동장애 (ADHD) : 부주의, 과잉행동, 충동성\ncf. 조현병 (Schizophrenia) : 양성증상 (망상, 환각, 지리멸렬한 사고 장애), 음성증상 (빈약, 내웅 없는 언어, 감정표현능력 감소) - Haloperidol, 비정형 항정신병 (Olanzapine, risperidone), 기타 BZD, lithium, carbamazepine\n조증 삽화 : '조증'이란 비정상적으로 고양된 기분이 일정 기간 이상 지속되는 것\n망상장애 (Delusional disorder) : 정교하고 체계화된 지속적 망상 - 1개월 이상 - 개인정신치료\n경계성 성격장애 (Borderline) : 자제력 부족, 충동성, 자해/자살\n답. 5) 주의력결핍 과잉행동장애",
- "explanation_source": "정신건강의학과",
+ "explanation": "[정신건강의학과]\n주의력결핍 과잉행동장애 (ADHD) : 부주의, 과잉행동, 충동성\ncf. 조현병 (Schizophrenia) : 양성증상 (망상, 환각, 지리멸렬한 사고 장애), 음성증상 (빈약, 내웅 없는 언어, 감정표현능력 감소) - Haloperidol, 비정형 항정신병 (Olanzapine, risperidone), 기타 BZD, lithium, carbamazepine\n조증 삽화 : '조증'이란 비정상적으로 고양된 기분이 일정 기간 이상 지속되는 것\n망상장애 (Delusional disorder) : 정교하고 체계화된 지속적 망상 - 1개월 이상 - 개인정신치료\n경계성 성격장애 (Borderline) : 자제력 부족, 충동성, 자해/자살\n답. 5) 주의력결핍 과잉행동장애\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) 주의력결핍 과잉행동장애(ADHD)**이다. 부주의, 과잉행동, 충동성이 1년간 지속되고 학교 기능을 방해한다.  \n[보강] ADHD 진단에는 증상이 6개월 이상 지속되고, 만 12세 이전에 시작하며, 가정과 학교 등 2개 이상의 환경에서 기능 손상을 일으키는지 확인해야 한다. 제시된 사례는 전형적인 복합형 양상이지만 학교 외 환경과 학습장애, 수면장애, 불안·기분장애를 감별해야 한다. 자폐증은 사회적 의사소통 결함과 제한적·반복적 행동이 핵심이며, 정신지체는 지적 기능 및 적응기능 저하가 필요하다.  \n[참고지침] DSM-5-TR(2022); American Academy of Pediatrics ADHD 임상진료지침(2019).[16]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "정신건강의학과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "적대적반항장애",
   "주의력결핍 과잉행동장애"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:44:32.735Z",
+   "chars": 390
+  }
+ ]
 }

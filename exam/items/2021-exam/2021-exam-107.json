@@ -7,8 +7,8 @@
  ],
  "answer": "마",
  "answer_source": "정답",
- "explanation": "대칭성 소관절 침범, 1시간 이상의 조조강직, RF와 anti-CCP 양성, ESR·CRP 상승은 류마티스 관절염에 합당하다. 치료의 기본은 MTX 등 DMARDs를 조기에 시작하는 것이며 NSAIDs와 스테로이드는 통증 조절을 위해 단기간 사용한다. MTX 불충분 시 하이드록시클로로퀸, 설파살라진, 생물학적 제제 병합을 고려한다. MTX 치료 중 빈혈이 생기면 엽산 결핍을 확인하고 관리한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "대칭성 소관절 침범, 1시간 이상의 조조강직, RF와 anti-CCP 양성, ESR·CRP 상승은 류마티스 관절염에 합당하다. 치료의 기본은 MTX 등 DMARDs를 조기에 시작하는 것이며 NSAIDs와 스테로이드는 통증 조절을 위해 단기간 사용한다. MTX 불충분 시 하이드록시클로로퀸, 설파살라진, 생물학적 제제 병합을 고려한다. MTX 치료 중 빈혈이 생기면 엽산 결핍을 확인하고 관리한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **1) MTX**는 맞다. 새 정답도 **1) 메토트렉세이트(MTX)**이다. 대칭성 중수지절·근위지절 관절염, 6개월의 경과, 조조강직, 염증수치 상승, RF 및 항CCP항체 양성은 류마티스관절염과 일치한다.  \n[보강] 지속성 염증성 관절염, 특히 자가항체 양성 및 염증수치 상승으로 예후 불량 위험이 있는 경우 DMARD는 진단 후 가능한 한 조기에 시작하며 MTX가 우선적인 앵커 약제다.[20-1] 2021 ACR 지침도 중등도-고도 활성의 DMARD 초치료 환자에서 MTX 단독요법을 우선한다.[17-2] 시작 전 CBC, 간·신장기능, 임신 가능성, B형·C형간염 및 결핵을 확인하고 엽산을 병용하며, 1~3개월 간격으로 질병활성과 독성을 평가한다.  \n[참고지침] 2021 미국류마티스학회 류마티스관절염 치료지침; EULAR 류마티스관절염 치료 권고안 2019.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -24,5 +24,14 @@
   "MTX"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.8', 'anti', 'ccp', 'nuclear', 'rnp'] extra=['0.8.', 'anti-ccp', 'anti-nuclear', 'anti-rnp']"
+ "rewrite_reject": "token_mismatch missing=['0.8', 'anti', 'ccp', 'nuclear', 'rnp'] extra=['0.8.', 'anti-ccp', 'anti-nuclear', 'anti-rnp']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:41:43.883Z",
+   "chars": 449
+  }
+ ]
 }

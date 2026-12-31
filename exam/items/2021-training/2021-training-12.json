@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "가답안",
- "explanation": "[소화기내과]\n원발성 담즙성 간경변 (Primary biliary cirrhosis) : 중년 여성- 피로, 소양감\n진단: AMA (anti-mitochondrial antibody) 양성, ALP 상승, rGT 상승\n치료: UDCA, 말기 간경변증의 경우 간이식\n원발성 경화성 담관염 (Primary sclerosing cholangitis) : 중년 남성- 피로, 소양감\n진단: p-ANCA, 50% 에서 UC 동반- ALP, AST/ALT 상승- 영상검사 MRCP (initial), ERCP - multifocal stricturing and beading\n치료: 간이식",
- "explanation_source": "소화기내과",
+ "explanation": "[소화기내과]\n원발성 담즙성 간경변 (Primary biliary cirrhosis) : 중년 여성- 피로, 소양감\n진단: AMA (anti-mitochondrial antibody) 양성, ALP 상승, rGT 상승\n치료: UDCA, 말기 간경변증의 경우 간이식\n원발성 경화성 담관염 (Primary sclerosing cholangitis) : 중년 남성- 피로, 소양감\n진단: p-ANCA, 50% 에서 UC 동반- ALP, AST/ALT 상승- 영상검사 MRCP (initial), ERCP - multifocal stricturing and beading\n치료: 간이식\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 4의 질환 선택은 맞지만 명칭은 현재 **4) 원발성 담즙성 담관염(primary biliary cholangitis, PBC)**으로 고쳐야 한다. 과거 명칭인 ‘원발성 담즙성 간경변’은 모든 환자가 간경변인 것처럼 오해를 일으켜 더 이상 권장되지 않는다.  \n[보강] 여성, 알칼리인산분해효소와 GGT가 우세하게 상승한 만성 담즙정체, AMA 양성, 초음파상 큰 담관 폐쇄가 없는 소견은 PBC에 전형적이다. 설명되지 않는 담즙정체와 AMA 양성이 함께 있으면 임상적으로 PBC를 진단할 수 있으며, 일반적으로 진단을 위한 간생검은 필요하지 않다. 원발성 경화성 담관염은 MRCP에서 다발성 협착과 담관 확장이 확인되어야 하고 AMA는 진단표지가 아니다. AMA 단독 양성이면서 간기능이 정상인 경우와 달리, 이 환자는 ALP·GGT가 상승해 단순 경과관찰 대상이 아니다.[2] [3]  \n[참고지침] AASLD PBC 진료지침, 2018; EASL PBC 진료지침, 2017; AGA/AASLD PBC 임상진료지침, 2026.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "소화기내과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -33,5 +33,14 @@
   "primary sclerosing cholangitis"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.20', '0.67', '10.3', '107', '124'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.20', '0.67', '10.3', '107', '124'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:54:55.404Z",
+   "chars": 535
+  }
+ ]
 }

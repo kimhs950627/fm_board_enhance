@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "해설",
- "explanation": "장미색 비강진 (Pityriasis Rosea) : 몸통 및 사지에 구진인설성 발진, 6-8주 이내 자연 소실되는 급성의 염증성 피부질환 진단 - 원발반 (홍반성 반, Herald patch), 속발진 (크리스마스 트리 패턴, Skin tension line) 치료 - 경과 관찰, 피부에 생기는 감기 정도로 이해 답: 1) 경과 관찰",
- "explanation_source": "피부과",
+ "explanation": "장미색 비강진 (Pityriasis Rosea) : 몸통 및 사지에 구진인설성 발진, 6-8주 이내 자연 소실되는 급성의 염증성 피부질환 진단 - 원발반 (홍반성 반, Herald patch), 속발진 (크리스마스 트리 패턴, Skin tension line) 치료 - 경과 관찰, 피부에 생기는 감기 정도로 이해 답: 1) 경과 관찰\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 1번은 맞다. 정답은 **1) 경과관찰**이다.\n[보강] 임상 양상은 원발반 이후 피부 긴장선 방향을 \n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "피부과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "사이클로스포린",
   "비타민D3유도체"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:56:32.980Z",
+   "chars": 72
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "[감염내과] 감염 심내막염 (Infective endocarditis) : Streptococcus, S. aureus, 수술 후 12개월 이내는 S. epidermidis m/c - IV user 는 S. aureus 가 가장 많다 증상: Fever (m/c), chill, sweat, Cardiac murmur, arterial embolism, splenomegaly 검사 소견: Anemia, leukocytosis, microscopic hematuria 진단: 혈액 배양 + 심초음파 cf. high risk 이면 TEE, low risk 이면 TTE 치료: 경험적 항생제 Vancomycin + Gentamycin, 수술적 치료 (부분적으로 타진 인공판막, 항생제 치료해도 계속 bacteremia 일 경우 * 예방: 인공판막, 이전 감염성 심내막염 병력, 교정되지 않은 청색증 심질환, 교정된 선천성 심질환 수술 후 6주 이내 - 치과 치료 * 예방적 항생제: Amoxicillin 2g PO, Ampicillin IM or IV 페니실린 알러지 있는 경우: Clarithromycin or azithromycin, Cephalexin, Clindamycin 답: 3) 심장 초음파",
- "explanation_source": "감염내과",
+ "explanation": "[감염내과] 감염 심내막염 (Infective endocarditis) : Streptococcus, S. aureus, 수술 후 12개월 이내는 S. epidermidis m/c - IV user 는 S. aureus 가 가장 많다 증상: Fever (m/c), chill, sweat, Cardiac murmur, arterial embolism, splenomegaly 검사 소견: Anemia, leukocytosis, microscopic hematuria 진단: 혈액 배양 + 심초음파 cf. high risk 이면 TEE, low risk 이면 TTE 치료: 경험적 항생제 Vancomycin + Gentamycin, 수술적 치료 (부분적으로 타진 인공판막, 항생제 치료해도 계속 bacteremia 일 경우 * 예방: 인공판막, 이전 감염성 심내막염 병력, 교정되지 않은 청색증 심질환, 교정된 선천성 심질환 수술 후 6주 이내 - 치과 치료 * 예방적 항생제: Amoxicillin 2g PO, Ampicillin IM or IV 페니실린 알러지 있는 경우: Clarithromycin or azithromycin, Cephalexin, Clindamycin 답: 3) 심장 초음파\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 3) 심장 초음파**가 적절하다.\n\n[보강] 기존 판막질환, 지속 발열과 손톱 밑 출혈로 감염성 심내막염이 의심된다. 우선 경흉부 심초음파로 증식물과 판막 합병증을 확인한다. 음성이어도 의심이 높거나 결과가 불명확하면 경식도 심초음파가 필요하다.[32] 보기에는 없지만 항생제 투여 전 혈액배양도 시행한다. 기존 해설처럼 반코마이신과 겐타마이신을 모든 환자에게 일률적으로 적용해서는 안 된다.[35]\n\n[참고지침] 미국심장학회·미국심장협회 판막질환 진료지침 2020; 미국심장협회 혈액배양 음성 심내막염 과학적 성명 2025.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "감염내과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "흉부 컴퓨터단층촬영",
   "관상동맥조영술"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:55:47.892Z",
+   "chars": 317
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "산욕열 (puerperal fever) : 산욕기 나타나는 38도 이상 고열 - 생식기 감염, 산욕기 자궁내막염(endometritis) - Clindamycin + Gentamicin\n산욕기 유방염 (Puerperal mastitis) : 일측성, 발적 - S. aureus - 조기 항균 치료 (dicloxacillin, erythromycin), 모유 수유 지속\n*2020년 113번 비슷",
- "explanation_source": "산부인과",
+ "explanation": "산욕열 (puerperal fever) : 산욕기 나타나는 38도 이상 고열 - 생식기 감염, 산욕기 자궁내막염(endometritis) - Clindamycin + Gentamicin\n산욕기 유방염 (Puerperal mastitis) : 일측성, 발적 - S. aureus - 조기 항균 치료 (dicloxacillin, erythromycin), 모유 수유 지속\n*2020년 113번 비슷\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답 4) Staphylococcus**이며, 대표적 원인균은 **Staphylococcus aureus**이다.  \n[보강] 수유 중 유방염은 유두 손상, 유관 폐쇄, 유즙 정체와 관련되어 발생하며 대개 피부 상재균인 S. aureus가 원인이다. Streptococcus도 가능하지만 가장 흔한 균은 아니다. 단순 유방 울혈은 양측성이고 전신 염증 소견이 경미한 반면, 이 사례는 일측성 발적·압통과 국소 부종이 있어 세균성 유방염에 합당하다. 항생제가 필요하더라도 수유를 중단할 필요는 없으며, 48시간 내 호전이 없거나 종괴가 지속되면 유방 농양에 대한 초음파 평가가 필요하다.  \n[참고지침] Academy of Breastfeeding Medicine Clinical Protocol #36: The Mastitis Spectrum, 2022; World Health Organization 산후·수유 관련 유방염 지침.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "산부인과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "Staphylococcus",
   "Acinetobacter"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:57:17.310Z",
+   "chars": 488
+  }
+ ]
 }

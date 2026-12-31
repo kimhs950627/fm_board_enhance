@@ -5,8 +5,8 @@
  "options": [],
  "answer": "FNA",
  "answer_source": null,
- "explanation": "참고교재는 갑상선 기능 이상과 수술 후 저칼슘혈증 중심이며, 정상 TFT에서 저에코·침상·고형 결절의 초음파 위험도나 조직검사 기준은 제시하지 않는다. 따라서 해당 초음파 소견에 따른 평가를 이 참고교재만으로 특정할 수 없다. 갑상선 결절은 기능 상태와 초음파 소견을 함께 해석해야 한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "참고교재는 갑상선 기능 이상과 수술 후 저칼슘혈증 중심이며, 정상 TFT에서 저에코·침상·고형 결절의 초음파 위험도나 조직검사 기준은 제시하지 않는다. 따라서 해당 초음파 소견에 따른 평가를 이 참고교재만으로 특정할 수 없다. 갑상선 결절은 기능 상태와 초음파 소견을 함께 해석해야 한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **FNA는 맞다.** 새 정답은 **초음파 유도 세침흡인검사(FNA)** 이다. 11 mm 크기의 고형 저에코 결절에 침상 또는 불규칙 변연이 동반되면 고위험 초음파 패턴으로 분류된다. 정상 갑상선기능검사(TFT)는 세침검사 필요성을 낮추지 않는다.  \n[보강] 한국 2023 갑상선결절 지침에서는 고위험 K-TIRADS 5 결절이 1 cm를 초과하면 병리검사를 권고하므로, 최대 직경 11 mm인 이 결절은 FNA 또는 중심바늘생검 대상이다. 반대로 5–10 mm이고 의심 림프절이나 국소 침범이 없으면 추적관찰이 가능하다. 경부 림프절과 피막외 침범 여부를 함께 평가해야 한다.[51][58]  \n[참고지침] 대한갑상선학회 2023 갑상선결절 진료 권고안; 대한갑상선학회 2025 저위험 갑상선미세유두암 능동감시 지침; American Thyroid Association 갑상선결절 지침(2015).[51][46]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -23,5 +23,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "raw",
- "answer_restored": "FNA"
+ "answer_restored": "FNA",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:43:58.749Z",
+   "chars": 474
+  }
+ ]
 }

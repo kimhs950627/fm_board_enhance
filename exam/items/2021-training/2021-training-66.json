@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "정답",
- "explanation": "급성 동맥 폐쇄 (Acute arterial occlusion) - sx. : 6P sign - 통증 pain, pallor, paresthesia, paralysis, pulselessness, poikilothermia *간헐적 파행 (intermittent claudication) : 운동하는 동안 또는 직후에 muscle 의 exertional ischemia, m/c 장딴지 calf - dx. : Hx, P/e (femoral artery m/c), preoperative arteriography - tx. : anticoagulants (heparin), fibrinolytics, vasodilators / 수술적 치료 (색전제거술) 정맥부전증 (Venous insufficiency), 정맥류 (Varicose vein) : Primary venous valvular incompetence m/c 피부 정맥이 돌출되어 구불구불, 걸으면 심해짐, 오전보다 오후에 심해짐, 부종/통증 동반 가능 진단 : Doppler USG, Brodie-Trendelenburg test 치료 : 보존적 치료 (주기적 다리 올려줌, 오래 서지 않도록, External compression stocking), 수술 (정맥절개술 (phlebotomy), 정맥발거술 (stripping, 증상 있는 GSV 제거) cf. pentoxifylline : 말초 혈류 개선 cf. 림프부종 (Lymphedema) : 코끼리 다리를 연상시키는 두껍고 거친 피부, 색소 침착, 오목부종, 피부궤양 cf. 버거씨병 - 젊은 남성, medium sized a., 정맥 침범 가능, calcification 드물 - 금연, antibiotics => intermittent claudication - clopidogrel",
- "explanation_source": "외과",
+ "explanation": "급성 동맥 폐쇄 (Acute arterial occlusion) - sx. : 6P sign - 통증 pain, pallor, paresthesia, paralysis, pulselessness, poikilothermia *간헐적 파행 (intermittent claudication) : 운동하는 동안 또는 직후에 muscle 의 exertional ischemia, m/c 장딴지 calf - dx. : Hx, P/e (femoral artery m/c), preoperative arteriography - tx. : anticoagulants (heparin), fibrinolytics, vasodilators / 수술적 치료 (색전제거술) 정맥부전증 (Venous insufficiency), 정맥류 (Varicose vein) : Primary venous valvular incompetence m/c 피부 정맥이 돌출되어 구불구불, 걸으면 심해짐, 오전보다 오후에 심해짐, 부종/통증 동반 가능 진단 : Doppler USG, Brodie-Trendelenburg test 치료 : 보존적 치료 (주기적 다리 올려줌, 오래 서지 않도록, External compression stocking), 수술 (정맥절개술 (phlebotomy), 정맥발거술 (stripping, 증상 있는 GSV 제거) cf. pentoxifylline : 말초 혈류 개선 cf. 림프부종 (Lymphedema) : 코끼리 다리를 연상시키는 두껍고 거친 피부, 색소 침착, 오목부종, 피부궤양 cf. 버거씨병 - 젊은 남성, medium sized a., 정맥 침범 가능, calcification 드물 - 금연, antibiotics => intermittent claudication - clopidogrel\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다**. 정답은 **1) clopidogrel 투여**이다. 운동 시 발생하고 휴식 5분 이내 소실되는 장딴지 통증은 만성 말초동맥질환에 의한 간헐적 파행에 해당한다.  \n[보강] 이는 급성 동맥폐쇄가 아니므로 6P 소견이나 응급 헤파린 치료의 상황이 아니다. 압박스타킹·주사 경화요법은 정맥류 치료이며, vitamin E와 pentoxifylline은 표준 치료가 아니다. 항혈소판제와 함께 금연, 고강도 스타틴, 혈압·당뇨 조절 및 구조화된 보행운동이 권장된다. 발목상완지수(ABI)로 진단하며, 보행운동과 약물치료에도 생활 제한이 지속되면 혈관영상 및 혈관 전문의 평가를 고려한다.  \n[참고지침] 2024 ACC/AHA 말초동맥질환 관리지침; 2017 ESC/ESVS 말초동맥질환 진료지침.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "외과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "압박 스타킹 착용",
   "주사 경화요법"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:50.677Z",
+   "chars": 408
+  }
+ ]
 }

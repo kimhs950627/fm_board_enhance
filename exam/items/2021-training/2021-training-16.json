@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문",
- "explanation": "[신장내과/ 비뇨의학과] 요로 결석 (Urinary stone) : 신산통, 요관산통 (colicky pain), 혈뇨, CVAT+ Dx. : KUB 1st (가장 중요하고 정확, 가장 우선적 시행), IVP, CT Tx. : 기대 요법 (직경 5mm 이하 매끄러우면 진통제, 수분 섭취 등 경과 관찰), 체외충격파쇄석술 (ESWL, 임신 금기), 요관경하 배석술, 경피 신결석 제거술 => 교과서적으로 1st 는 KUB 아나, 최근 가이드 바뀜 non-enhance CT [2022 FM Board review 참고]",
- "explanation_source": "원문",
+ "explanation": "[신장내과/ 비뇨의학과] 요로 결석 (Urinary stone) : 신산통, 요관산통 (colicky pain), 혈뇨, CVAT+ Dx. : KUB 1st (가장 중요하고 정확, 가장 우선적 시행), IVP, CT Tx. : 기대 요법 (직경 5mm 이하 매끄러우면 진통제, 수분 섭취 등 경과 관찰), 체외충격파쇄석술 (ESWL, 임신 금기), 요관경하 배석술, 경피 신결석 제거술 => 교과서적으로 1st 는 KUB 아나, 최근 가이드 바뀜 non-enhance CT [2022 FM Board review 참고]\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) 비조영 복부 컴퓨터단층촬영**이다. 발열 없이 반복되는 혈뇨와 급격히 악화된 산통은 요관결석이 우선 의심되며, 성인에서 비조영 컴퓨터단층촬영이 결석의 위치·크기·폐색 및 다른 복부 원인을 가장 정확하게 평가한다.  \n[보강] KUB 단순촬영은 방사선투과성 결석을 놓치고 민감도가 제한적이므로 초기 단독검사로 적절하지 않다. 초음파는 방사선 노출이 없어 임신, 소아 또는 방사선 회피가 필요한 경우 우선 고려하지만 요관 중·하부 결석 확인에는 제한이 있다. 발열, 오한, 패혈증 소견, 단일신, 무뇨 또는 신기능 악화가 동반되면 감염성 폐색 가능성이 있어 영상검사와 함께 긴급 비뇨의학과 감압이 필요하다.  \n[참고지침] European Association of Urology Guidelines on Urolithiasis, 2024; American College of Radiology Appropriateness Criteria: Acute Onset Flank Pain—Suspicion of Stone Disease, 2023.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "콩팥요관방광 X-선 검사",
   "비조영 복부 컴퓨터단층촬영"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:55:12.594Z",
+   "chars": 553
+  }
+ ]
 }

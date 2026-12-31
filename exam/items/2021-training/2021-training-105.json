@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안(2023/01/29 변경)",
- "explanation": "[가정의학과 / 외과] => 문제 BMI : 36.89, 수술 적응증에 해당되나, 수술이 먼저인지 약물치료 먼저인지는 환자 의사를 물어봐야 함...\n고도비만수술의 적응증 : 높은 BMI (BMI >35 & 비만 합병증), 식이치료 실패, 술/마약 중독자x\n고도비만수술 : (1) 식이제한술식 - 복강경 조절형 위밴드 삽입술 (LAGB, Laparoscopic adjustable gastric banding)\n실리콘 재질의 껍질 모양 밴드를 위상부에 삽입; 체중감량 효과 50-60%\n(2) 흡수제한술식 - 담도췌장우회술 (biliopancreatic diversion, BPD)\n위를 200~500mL 만 남기고 위아전절제술 subtotal gastrectomy 시행\n(3) 혼합형 술식 - 루엔와이 위우회술 (Roux-en-Y gastric bypass, RYGB)\nOrlistat : 지방을 변으로 배출시킴\nSaxenda (GLP-1 receptor agonist) : 일반적 식욕억제제 효과 없는 경우, 당뇨 예방 효과, 내장지방 주로 감소\n=> [2023/01/29 추가] GLP-1 은 eGFR 낮아서 사용하지 못합니다. / orlistat 은 지용성 비타민 흡수 감소시킵니다 (멀티비타민 같이 복용하도록 권고) / vit.D 수치까지 준결로 봐서는 수술을 의뢰한 것 같습니다 // 수술이 1차 치료로 하기에는 무리가 있습니다\n=> 저는 수술로 기도록 하겠습니다 (vit.D 준거 보면 의도가 보이네요). 작자 생각해보시고 결정하시길...",
- "explanation_source": "원문",
+ "explanation": "[가정의학과 / 외과] => 문제 BMI : 36.89, 수술 적응증에 해당되나, 수술이 먼저인지 약물치료 먼저인지는 환자 의사를 물어봐야 함...\n고도비만수술의 적응증 : 높은 BMI (BMI >35 & 비만 합병증), 식이치료 실패, 술/마약 중독자x\n고도비만수술 : (1) 식이제한술식 - 복강경 조절형 위밴드 삽입술 (LAGB, Laparoscopic adjustable gastric banding)\n실리콘 재질의 껍질 모양 밴드를 위상부에 삽입; 체중감량 효과 50-60%\n(2) 흡수제한술식 - 담도췌장우회술 (biliopancreatic diversion, BPD)\n위를 200~500mL 만 남기고 위아전절제술 subtotal gastrectomy 시행\n(3) 혼합형 술식 - 루엔와이 위우회술 (Roux-en-Y gastric bypass, RYGB)\nOrlistat : 지방을 변으로 배출시킴\nSaxenda (GLP-1 receptor agonist) : 일반적 식욕억제제 효과 없는 경우, 당뇨 예방 효과, 내장지방 주로 감소\n=> [2023/01/29 추가] GLP-1 은 eGFR 낮아서 사용하지 못합니다. / orlistat 은 지용성 비타민 흡수 감소시킵니다 (멀티비타민 같이 복용하도록 권고) / vit.D 수치까지 준결로 봐서는 수술을 의뢰한 것 같습니다 // 수술이 1차 치료로 하기에는 무리가 있습니다\n=> 저는 수술로 기도록 하겠습니다 (vit.D 준거 보면 의도가 보이네요). 작자 생각해보시고 결정하시길...\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **틀리다. 정답은 4) GLP-1 수용체 작용제 투여**이다. 비만, 제2형 당뇨병, 만성콩팥병이 동반된 BMI 36.9 kg/m² 환자에서 체중감량과 혈당개선을 함께 기대할 수 있는 약제가 우선 고려된다.  \n[보강] GLP-1 수용체 작용제는 비만·당뇨병에서 체중감량 효과가 크며, 만성콩팥병에서도 신장·심혈관 이득이 보고되어 eGFR 29에서도 고려할 수 있다. SGLT2 억제제는 eGFR 20 이상에서 콩팥 보호 목적으로 중요하지만, 이 문항의 핵심인 비만 치료에는 GLP-1 수용체 작용제가 더 적절하다. 피오글리타존은 체중증가를 일으킬 수 있고, 올리스타트는 비타민 D 결핍을 악화시킬 수 있다. BMI 35 이상이므로 대사비만수술 상담은 가능하지만, 복강경 조절형 위밴드가 일차 정답은 아니다.[6] [7] [8]  \n[참고지침] KDIGO 비만·만성콩팥병 지침(2026), 미국당뇨병학회 당뇨병 표준진료(2027), 미국심장학회 체중관리 지침(2025).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -31,5 +31,14 @@
   "laparoscopic adjustable gastric banding"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['1.73', '10.5', '12', '150', '2'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['1.73', '10.5', '12', '150', '2'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:44:54.438Z",
+   "chars": 505
+  }
+ ]
 }

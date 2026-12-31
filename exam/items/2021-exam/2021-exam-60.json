@@ -5,8 +5,8 @@
  "options": [],
  "answer": "심방조동",
  "answer_source": "원문",
- "explanation": "갑작스러운 두근거림에서 좁은 QRS 빈맥은 PSVT, 심방조동, 심방세동 등을 감별한다. 심방조동은 규칙적 또는 불규칙적일 수 있고 톱니 모양 flutter wave가 특징이며, 미주신경 자극으로 방실전도를 늦추면 드러나기도 한다. PSVT는 규칙적 좁은 QRS 빈맥으로 발살바·경동맥마사지 후 adenosine을 고려한다. 혈역학적 불안정이나 허혈 증상이 있으면 즉시 동기화 심율동전환을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "갑작스러운 두근거림에서 좁은 QRS 빈맥은 PSVT, 심방조동, 심방세동 등을 감별한다. 심방조동은 규칙적 또는 불규칙적일 수 있고 톱니 모양 flutter wave가 특징이며, 미주신경 자극으로 방실전도를 늦추면 드러나기도 한다. PSVT는 규칙적 좁은 QRS 빈맥으로 발살바·경동맥마사지 후 adenosine을 고려한다. 혈역학적 불안정이나 허혈 증상이 있으면 즉시 동기화 심율동전환을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 심전도 원본이 없어 기존 가답안의 **심방조동을 확정할 수 없다**. 실제 심전도에서 II, III, aVF의 연속적인 톱니모양 flutter wave와 일정한 심방활동이 보였다면 정답은 **심방조동**이다. 해당 소견이 없으면 심방세동, 발작성 상심실성 빈맥 또는 심방빈맥을 배제할 수 없다.  \n[보강] 전형적 심방조동은 하벽유도에서 음성 톱니모양 파형, V1에서 양성 flutter wave가 흔하며, 2:1 방실전도로 규칙적인 좁은 QRS 빈맥처럼 보일 수 있다. 경동맥 마사지나 아데노신은 치료 목적보다 방실전도를 일시적으로 늦춰 flutter wave를 드러내는 데 의미가 있다. 혈역학적 불안정, 허혈 또는 폐부종이 동반되면 즉시 동기화 심율동전환이 권고된다.[39][28]  \n[참고지침] AHA 심폐소생술·응급심혈관진료 지침 (2025); EHRA/ESC 심방빈맥 임상합의문 (2025).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "no_options",
@@ -23,5 +23,14 @@
  "options_raw": [],
  "options_clean": [],
  "rewrite": "ok",
- "image_note": "그림(원문 참조)"
+ "image_note": "그림(원문 참조)",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:48:44.318Z",
+   "chars": 459
+  }
+ ]
 }

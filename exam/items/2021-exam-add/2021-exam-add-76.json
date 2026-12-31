@@ -9,8 +9,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "기립성 저혈압은 누웠다 일어날 때 혈압이 떨어지며 어지럼 등이 나타나는 상태이다. 우선 천천히 일어나기, 수분과 염분 섭취 증가, 압박 스타킹 착용, 식후 저혈압 예방 같은 생활습관 조절을 시행한다. 증상이 지속되면 혈액량 증가나 혈관수축 작용을 하는 약물 치료를 고려할 수 있다. 원인 약물과 동반 질환도 함께 평가한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "기립성 저혈압은 누웠다 일어날 때 혈압이 떨어지며 어지럼 등이 나타나는 상태이다. 우선 천천히 일어나기, 수분과 염분 섭취 증가, 압박 스타킹 착용, 식후 저혈압 예방 같은 생활습관 조절을 시행한다. 증상이 지속되면 혈액량 증가나 혈관수축 작용을 하는 약물 치료를 고려할 수 있다. 원인 약물과 동반 질환도 함께 평가한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. **제시된 보기 중 적절한 정답은 없다.** 개념상 정답은 원인 약제 조정과 수분·염분 보충, 압박요법이며, 지속되는 증상에는 midodrine을 고려한다.  \n[보강] 기립성 저혈압은 누운 자세에서 일어선 뒤 3분 이내 수축기혈압 20 mmHg 이상 또는 이완기혈압 10 mmHg 이상 감소할 때 진단한다. 항고혈압제, 이뇨제, 탈수, 빈혈을 검토하고 천천히 일어나기, 충분한 수분, 큰 식사·음주 회피, 다리 교차나 복부 압박을 우선 적용한다. Diazepam과 scopolamine은 치료제가 아니며, methylprednisolone도 표준 치료가 아니다. 중증 증상에는 midodrine 또는 droxidopa를 고려하되 앙와위 고혈압을 감시한다.[42][56]  \n[참고지침] 2024 ESC 고혈압 지침; 미국심장협회 기립성 저혈압 과학성명, 2024.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only"
@@ -32,5 +32,14 @@
   "scolporamine",
   "methylprednisone"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:44:06.082Z",
+   "chars": 462
+  }
+ ]
 }

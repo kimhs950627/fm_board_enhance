@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "가답안",
- "explanation": "[감염내과]\n매독 (Syphilis) : Treponema pallidum, 직접 성 접촉, 키스, 수혈 등\n1기 매독 (Chancre, 경성하감 - 성기, 3-8주), 2기 매독 (Syphilid, 매독진 - 전신, 2-3개월), 3기 매독 (신경매독)\n진단 : VDRL (감염 6주 후부터 양성, 추적 관찰, 정량검사), RPR, FTA-ABS, TPHA (확진, 추적 검사로는 부적합)\nVDRL 1:8 이하 - false positive\n매독 환자 CSF exam 적응증 : 신경계 증상, RPR or VDRL titer > 1:32, active tertiay syphilis, 치료 실패 의심시, HIV 감염\n치료 : (1) 1기, 2기, 조기 잠복 매독 - benzathine penicillin G single dose\n(2) 후기기 잠복 매독, 심혈관계 매독, benign 3기 매독 - benzathine penicillin G weekly for 3 weeks\n(3) 신경매독 - aqueous penicillin G 10-14d\ncf. 신경매독이 아니라면 penicillin allergy -> doxycycline or tetracycline\n신경매독에서 penicillin allergy -> desensitization 후 penicillin 사용\n=> VDRL (+), 1년 이상으로 후기 잠복매독에 해당",
- "explanation_source": "감염내과",
+ "explanation": "[감염내과]\n매독 (Syphilis) : Treponema pallidum, 직접 성 접촉, 키스, 수혈 등\n1기 매독 (Chancre, 경성하감 - 성기, 3-8주), 2기 매독 (Syphilid, 매독진 - 전신, 2-3개월), 3기 매독 (신경매독)\n진단 : VDRL (감염 6주 후부터 양성, 추적 관찰, 정량검사), RPR, FTA-ABS, TPHA (확진, 추적 검사로는 부적합)\nVDRL 1:8 이하 - false positive\n매독 환자 CSF exam 적응증 : 신경계 증상, RPR or VDRL titer > 1:32, active tertiay syphilis, 치료 실패 의심시, HIV 감염\n치료 : (1) 1기, 2기, 조기 잠복 매독 - benzathine penicillin G single dose\n(2) 후기기 잠복 매독, 심혈관계 매독, benign 3기 매독 - benzathine penicillin G weekly for 3 weeks\n(3) 신경매독 - aqueous penicillin G 10-14d\ncf. 신경매독이 아니라면 penicillin allergy -> doxycycline or tetracycline\n신경매독에서 penicillin allergy -> desensitization 후 penicillin 사용\n=> VDRL (+), 1년 이상으로 후기 잠복매독에 해당\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) benzathine penicillin G 240만 단위 1주 간격으로 3회 근주**이다. 무증상이고 감염 시점을 1년 이내로 입증할 자료가 없으므로 후기 잠복매독 또는 감염 기간 불명 매독으로 분류한다.  \n[보강] VDRL 1:16과 TPHA 양성은 반복검사보다 매독으로 판단하고 치료해야 한다. 조기 잠복매독은 240만 단위 1회지만, 후기 또는 기간 불명은 총 720만 단위를 1주 간격 3회 투여한다. VDRL 역가는 치료 반응 추적에 사용하며 TPHA는 치료 후에도 지속 양성일 수 있어 추적검사로 부적절하다. VDRL 역가가 높다는 이유만으로 뇌척수액 검사를 시행하지 않으며 신경·안과 증상, 치료 실패 등이 적응증이다.[18][3]  \n[참고지침] 대한요로생식기감염학회 2023년 성매개감염병 지침; CDC Sexually Transmitted Infections Treatment Guidelines, 2021; European guideline on syphilis, 2020.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "감염내과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -40,5 +40,14 @@
   "benzathine penicillin G 240만 단위 1회 근주",
   "benzathine penicillin G 240만 단위 1주 간격으로 3회 근주"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:55:12.570Z",
+   "chars": 531
+  }
+ ]
 }

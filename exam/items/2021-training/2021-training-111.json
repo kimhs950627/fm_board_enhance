@@ -11,8 +11,8 @@
  ],
  "answer": "1",
  "answer_source": "가답안",
- "explanation": "[류마티스내과]\n류마티스성 관절염 (Rheumatoid arthritis) : 손목, MCP, PIP, swan-neck deformity (*홍추, 요추 침범) - 말초건염 대칭적 침범, 윤활막의 염증 및 증식 - HLA-DRB1 - 6주 기간, joint 침범 개수, serology (RF, anti-CCP Ab), CRP/ESR - NSAIDs, 스테로이드, DMARDs (Methotrexate, Leflunomide, Hydroxychloroquine), anti-TNF agents (infliximab, adalimumab, etanercept)\n- 류마티스인자 : 정상범 위성 (-), 정량법 0-35 IU/mL 이하\n=> 정량으로 정상 나왔으므로 경과관찰 / 골관절염 생각해서 무릎 x-ray?\n답. 1) 경과관찰* or 4) 무릎 x-선 검사 => 1) 경과관찰 [확실하지 않습니다]\ncf. 2022 FM Board review 2권 류마티스 p.12\n관절 (5점), RF, anti-CCP (3점), CRP, ESR (1점), 기간 6주 (1점) - 6점 넘으면 RA => 기준 고려했을 때 추가 검사 필요 없어서?",
- "explanation_source": "KMC",
+ "explanation": "[류마티스내과]\n류마티스성 관절염 (Rheumatoid arthritis) : 손목, MCP, PIP, swan-neck deformity (*홍추, 요추 침범) - 말초건염 대칭적 침범, 윤활막의 염증 및 증식 - HLA-DRB1 - 6주 기간, joint 침범 개수, serology (RF, anti-CCP Ab), CRP/ESR - NSAIDs, 스테로이드, DMARDs (Methotrexate, Leflunomide, Hydroxychloroquine), anti-TNF agents (infliximab, adalimumab, etanercept)\n- 류마티스인자 : 정상범 위성 (-), 정량법 0-35 IU/mL 이하\n=> 정량으로 정상 나왔으므로 경과관찰 / 골관절염 생각해서 무릎 x-ray?\n답. 1) 경과관찰* or 4) 무릎 x-선 검사 => 1) 경과관찰 [확실하지 않습니다]\ncf. 2022 FM Board review 2권 류마티스 p.12\n관절 (5점), RF, anti-CCP (3점), CRP, ESR (1점), 기간 6주 (1점) - 6점 넘으면 RA => 기준 고려했을 때 추가 검사 필요 없어서?\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 1은 부적절하다. 정답은 **4) 무릎 X-선 검사**이다. 류마티스인자 25 IU/mL는 고령자에서 비특이적으로 양성일 수 있고, 관절 종창·다발성 관절염·염증성 조조강직이 없어 류마티스관절염을 시사하지 않는다. 만성 단측 무릎통증과 5분 정도의 조조강직은 골관절염에 더 부합한다.  \n[보강] 이 환자에서 항 CCP 항체를 추가하는 것은 임상적으로 류마티스관절염 의심이 낮아 우선순위가 아니다. 무릎 골관절염이 의심되면 단순 X-선이 초기 영상검사이며, 관절액검사·자기공명영상은 삼출, 급성 염증, 잠김, 감염·결정성 관절염 또는 내부 구조 병변이 의심될 때 고려한다. RF는 단독으로 류마티스관절염을 진단하지 못한다.[51]  \n[참고지침] 2010 ACR/EULAR 류마티스관절염 분류기준; EULAR 류마티스관절염 위험군 평가 권고안, 2021.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -37,5 +37,14 @@
   "무릎 X-선 검사",
   "무릎 자기공명영상"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:54:55.379Z",
+   "chars": 438
+  }
+ ]
 }

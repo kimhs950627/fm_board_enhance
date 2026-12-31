@@ -8,8 +8,8 @@
  ],
  "answer": "예방적 항바이러스제 oseltamivir투여",
  "answer_source": "원문 표시",
- "explanation": "70세 천식 환자는 인플루엔자 감염 시 중증화 위험이 높은 고위험군이므로 유행 중 노출이 있으면 예방적 항바이러스제 투여를 고려한다. 인플루엔자 예방의 기본은 예방접종이지만, 유행 중 고위험군 노출 후에는 oseltamivir 같은 항바이러스제 예방요법이 필요할 수 있다. 단순 경과관찰은 고위험군에서 합병증 위험을 줄이는 데 충분하지 않다. 예방요법은 노출 후 가능한 빨리 시작하고, 증상이 발생하면 치료 용량으로 전환해 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "70세 천식 환자는 인플루엔자 감염 시 중증화 위험이 높은 고위험군이므로 유행 중 노출이 있으면 예방적 항바이러스제 투여를 고려한다. 인플루엔자 예방의 기본은 예방접종이지만, 유행 중 고위험군 노출 후에는 oseltamivir 같은 항바이러스제 예방요법이 필요할 수 있다. 단순 경과관찰은 고위험군에서 합병증 위험을 줄이는 데 충분하지 않다. 예방요법은 노출 후 가능한 빨리 시작하고, 증상이 발생하면 치료 용량으로 전환해 평가한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 2) 예방적 oseltamivir 투여는 문제에 ‘밀접 접촉’이 제시되지 않았다면 틀리다. 지역사회 유행만으로 무증상 70세 천식 환자에게 예방적 항바이러스제를 일률적으로 투여하지 않으며, 이 경우 정답은 1) 경과관찰이다.  \n[보강] 70세와 천식은 인플루엔자 중증화 고위험군이므로 예방접종 여부 확인과 증상 감시가 중요하다. 가정 내 밀접 노출, 집단시설 유행 또는 예방접종이 어렵고 고위험인 실제 노출이 있으면 oseltamivir 노출 후 예방을 고려할 수 있다. 발열·기침·근육통 등 증상이 생기면 단순 관찰이 아니라 신속한 검사와 치료적 항바이러스제 투여를 검토한다.  \n[참고지침] 미국 CDC Influenza Antiviral Medications 지침, 2025–2026; 미국 IDSA 계절성 인플루엔자 지침, 2018.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -26,5 +26,14 @@
   "예방적 항바이러스제 oseltamivir투여"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=[] extra=['oseltamivir']"
+ "rewrite_reject": "token_mismatch missing=[] extra=['oseltamivir']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:42:54.928Z",
+   "chars": 431
+  }
+ ]
 }

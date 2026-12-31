@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "2023/01/29 답 변경",
- "explanation": "골관절염 (Osteoarthritis) : 가장 흔한 관절염 - 활동에 의해 악화, 조조강직 30분 미만, 힘이 가해지는 부위와 관련\n** 영상소견 : joint narrowing, osteophytes, sclerosis, cyst\n치료 : 비약물적 치료 (체중 감소, 부하 운동 회피), 약물 치료 (acetaminophen, NSAIDs, intraarticular injection (steroid)) ; NSAIDs 속쓰림 빈번... 대안은 선택적 COX-2 억제제\n=> 기존 담은 이부프로펜으로 했던 것으로, GFR 때문에 NSAIDs 사용 어려워 acetaminophen 으로 변경함",
- "explanation_source": "류마티스 내과",
+ "explanation": "골관절염 (Osteoarthritis) : 가장 흔한 관절염 - 활동에 의해 악화, 조조강직 30분 미만, 힘이 가해지는 부위와 관련\n** 영상소견 : joint narrowing, osteophytes, sclerosis, cyst\n치료 : 비약물적 치료 (체중 감소, 부하 운동 회피), 약물 치료 (acetaminophen, NSAIDs, intraarticular injection (steroid)) ; NSAIDs 속쓰림 빈번... 대안은 선택적 COX-2 억제제\n=> 기존 담은 이부프로펜으로 했던 것으로, GFR 때문에 NSAIDs 사용 어려워 acetaminophen 으로 변경함\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5번 아세트아미노펜**이다. 활동 시 악화되는 양측 손가락 통증과 부종·발적이 없는 경과는 골관절염에 합당하다. 다만 적혈구침강속도 100 mm/h는 골관절염만으로 설명하기 어려워 감염, 다발근육통류마티스, 혈관염 및 다른 염증성 질환을 재평가해야 한다.  \n[보강] 크레아티닌 1.6 mg/dL에서는 이부프로펜을 피하는 것이 안전하다. 아세트아미노펜은 효과가 제한적이지만 신장 위험 때문에 보기 중 우선 선택이며, 간질환·과음 여부와 총용량을 확인한다. 골관절염에서 아세트아미노펜은 조건부 권고이고, 경구 NSAIDs는 신장 위험을 고려해 제한한다.[6]  \n[참고지침] 2019 ACR/Arthritis Foundation 골관절염 지침(2020), 2018 EULAR 손 골관절염 권고(2018).[7]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "류마티스 내과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -31,5 +31,14 @@
   "아세트아미노펜"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.2', '1.6', '100', '21.5', '25'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.2', '1.6', '100', '21.5', '25'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:40.554Z",
+   "chars": 423
+  }
+ ]
 }

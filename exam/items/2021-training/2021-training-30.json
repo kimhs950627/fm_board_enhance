@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "[감염내과] 쯔쯔가무시병 (Scrub typhus, Tsutsugamushi fever) : *숲, 논에 들어간 특징적 병력, 가피 - O. tsutsugamushi, 흠혈 통해 감염 - 증상 : 발열, 두통, 림프절 종대, 가피 (Eschar, 검은색, 소양감 통증 없음, 가장 특징적), 피부 발진 (반점구진 상으로 몸통, 사지 흉부) - 진단 : 임상 양상, 특징적 가피 소견 - 확진은 IFA (immunofluorescent assay) - 치료 : Doxycycline PO, azithromycin PO, chloramphenicol PO 답: 3) doxycycline",
- "explanation_source": "감염내과",
+ "explanation": "[감염내과] 쯔쯔가무시병 (Scrub typhus, Tsutsugamushi fever) : *숲, 논에 들어간 특징적 병력, 가피 - O. tsutsugamushi, 흠혈 통해 감염 - 증상 : 발열, 두통, 림프절 종대, 가피 (Eschar, 검은색, 소양감 통증 없음, 가장 특징적), 피부 발진 (반점구진 상으로 몸통, 사지 흉부) - 진단 : 임상 양상, 특징적 가피 소견 - 확진은 IFA (immunofluorescent assay) - 치료 : Doxycycline PO, azithromycin PO, chloramphenicol PO 답: 3) doxycycline\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 3) doxycycline**이다. 야외 노출 뒤 고열·두통·근육통, 몸통의 반점구진성 발진, 겨드랑이 가피와 백혈구·혈소판 감소는 쯔쯔가무시병에 전형적이다.  \n[보강] 쯔쯔가무시병은 *Orientia tsutsugamushi* 감염으로, 가피는 진단을 강하게 시사하는 소견이다. 베타락탐계 penicillin은 적절하지 않으며, doxycycline이 표준 치료제다.[12-1] 중증 환자에서는 정맥 doxycycline 또는 azithromycin을 고려하며, 2023년 무작위시험은 중증 쯔쯔가무시병에서 doxycycline과 azithromycin 병합요법이 단독요법보다 장기부전 관련 결과를 개선할 가능성을 제시했지만, 이 문항처럼 혈역학적으로 안정적인 환자에게 병합요법을 일반화할 수는 없다.[9-2]  \n[참고지침] 국내 공식 지침은 확인되지 않음; 2023년 중증 쯔쯔가무시병 무작위시험 및 2015년 국제 감염병 임상 리뷰.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "감염내과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -37,5 +37,14 @@
   "immunoglobulin",
   "hydroxychloroquine"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:26.514Z",
+   "chars": 496
+  }
+ ]
 }

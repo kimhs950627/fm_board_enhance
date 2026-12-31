@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문",
- "explanation": "[감염내과]\n인플루엔자 (Influenza) : A, B, C type - Type A 는 표면 항원인 H, N 에 의해 아형으로 분류\n증상: 전신적 증상 - 갑자기 시작되는 발열, 오한, 두통, 근육통 + 호흡기 증상 (마른기침, 콧물 등)\ncf. 전신 증상이 좋아지면 호흡기 증상이 두드러짐\n합병증: Pneumonia (S. pneumoniae), Reye syndrome (aspirin 투여시 빈도 증가)\n치료: 대증적 치료, antiviral therapy (amantadine (A만 효과적), rimantadine, zanamivir (A,B 모두), oseltamivir (A,B 모두))\n예방: Inactivated influenza vaccines - 계란 알레르기가 있으면 금기\nChemoprophylaxis (oseltamivir, zanamivir) - influenza A 예방에서 유효 - Live attenuated vaccine 과 투여할 때는 2주 후에 투약, inactivated vaccine 과는 additive 할 수 있음",
- "explanation_source": "원문",
+ "explanation": "[감염내과]\n인플루엔자 (Influenza) : A, B, C type - Type A 는 표면 항원인 H, N 에 의해 아형으로 분류\n증상: 전신적 증상 - 갑자기 시작되는 발열, 오한, 두통, 근육통 + 호흡기 증상 (마른기침, 콧물 등)\ncf. 전신 증상이 좋아지면 호흡기 증상이 두드러짐\n합병증: Pneumonia (S. pneumoniae), Reye syndrome (aspirin 투여시 빈도 증가)\n치료: 대증적 치료, antiviral therapy (amantadine (A만 효과적), rimantadine, zanamivir (A,B 모두), oseltamivir (A,B 모두))\n예방: Inactivated influenza vaccines - 계란 알레르기가 있으면 금기\nChemoprophylaxis (oseltamivir, zanamivir) - influenza A 예방에서 유효 - Live attenuated vaccine 과 투여할 때는 2주 후에 투약, inactivated vaccine 과는 additive 할 수 있음\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **3번은 현재 기준으로 일반화하면 틀리다.** 건강한 무증상 의료인에게 단순 노출만으로 oseltamivir를 일률적으로 투여하지 않으며, 올해 예방접종을 하지 않았다면 **불활화 인플루엔자 백신(IIV)** 접종이 기본이다. 보기 중 반드시 하나를 고르면 3번이 가장 가까우나, 이는 고위험 노출·기관 내 유행 또는 고위험 환자 보호가 필요한 상황에서만 조건부로 타당하다.  \n[보강] 현재 지침은 노출 후 예방을 고위험자, 고위험자의 미접종 동거인, 또는 기관 유행 통제에 선택적으로 고려하며, 가능하면 노출 48시간 이내 시작하도록 한다. Oseltamivir와 amantadine·rimantadine 같은 adamantane 계열은 구분해야 하고, 항바이러스제는 생백신의 효과를 떨어뜨릴 수 있어 live vaccine과 병용하지 않는다.[37] 2024년 메타분석에서도 예방효과는 중증 위험이 높은 사람에서 뚜렷하고, 건강한 저위험자에서는 제한적이었다.[46]  \n[참고지침] IDSA 인플루엔자 지침 2018; WHO 인플루엔자 예방 관련 체계적 문헌고찰 2024; 미국 ACIP 2024–2025.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -31,5 +31,14 @@
   "amantadine + inactivated vaccine"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['h1n1'] extra=['1']"
+ "rewrite_reject": "token_mismatch missing=['h1n1'] extra=['1']",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:57:52.167Z",
+   "chars": 583
+  }
+ ]
 }

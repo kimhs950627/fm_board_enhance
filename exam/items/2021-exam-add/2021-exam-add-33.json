@@ -9,8 +9,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "MET는 안정 시 산소 소비량을 기준으로 운동 강도를 표현하는 지표로, 체중과 운동 시간을 함께 고려해 에너지 소비량을 추정한다. 목표 열량에 도달하는 시간은 개인의 체력과 운동 효율에 따라 달라질 수 있으므로 임상 상태를 함께 고려한다. 고혈압이 동반된 운동선수에서는 베타차단제와 이뇨제 사용에 주의하고 ACEi/ARB를 고려할 수 있다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "MET는 안정 시 산소 소비량을 기준으로 운동 강도를 표현하는 지표로, 체중과 운동 시간을 함께 고려해 에너지 소비량을 추정한다. 목표 열량에 도달하는 시간은 개인의 체력과 운동 효율에 따라 달라질 수 있으므로 임상 상태를 함께 고려한다. 고혈압이 동반된 운동선수에서는 베타차단제와 이뇨제 사용에 주의하고 ACEi/ARB를 고려할 수 있다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[문항 1 | id=2021-exam-add-33]  \n[정답확인] 기존 가답안은 기록이 없습니다. 8 MET 활동의 열량소모를 1 MET=3.5 mL O₂/kg/min, 산소 1\n[ITEM: ]\n[정답확인] 기존 가답안은 기록되어 있지 않다. 정답은 **2번, 40분**이다. 표준 MET 계산식인 \\(kcal/min=MET×3.5×체중(kg)/200\\)에 따르면 8 MET, 75 kg은 약 10.5 kcal/min을 소모하므로 400 kcal에는 약 38분이 필요하다.  \n[보강] MET는 순수 운동 에너지뿐 아니라 안정 시 대사량을 포함한 총 에너지소비 추정치이므로 실제 소모량은 운동 효율과 기기 측정법에 따라 달라질 수 있다. 제시된 고혈압 운동선수의 약제 해설은 이 문항과 무관하다.  \n[참고지침] American College of Sports Medicine Guidelines for Exercise Testing and Prescription, 11th ed, 2021.\n\n[ITEM: ]\n[정답확인] 기존 가답안 **4번은 보기 원문이 없어 번호만으로는 검증할 수 없다.** 제시된 증상에 대한 개념적 정답은 **조증 삽화, 즉 양극성장애 I형의 조증 상태**이다.  \n[보강] 1개월간 말이 많아짐, 과도한 물품 구매, 수면욕구 감소, 행동 증가가 함께 나타나면 갑상선기능항진증보다 조증이 우선이다. 조증은 비정상적으로 고양되거나 과민한 기분과 에너지 증가가 1주 이상 지속되면서 수면욕구 감소, 다변, 위험한 소비 등의 증상이 동반되고 기능장애가 있어야 한다. 약물·물질, 갑상선기능항진증, 섬망을 감별하기 위해 병력과 갑상선기능검사가 필요하다.[36]  \n[참고지침] CANMAT/ISBD Bipolar Disorder Guidelines, 2018; DSM-5 조증 삽화 진단기준, 2013.\n\n[ITEM: ]\n[정답확인] 기존 가답안은 기록되어 있지 않다. 정답은 **2번, Pregabalin**이다. 양측 발목반사 소실과 무릎 이하 진동감각 소실은 전형적인 당뇨병성 원위 대칭 다발신경병증이며, 통증 조절에는 pregabalin이 적절한 선택지다.  \n[보강] Pregabalin과 duloxetine은 당뇨병성 신경병증 통증의 권고 약제이며, tramadol은 의존성과 부작용 때문에 일상적인 일차 치료로 권장되지 않는다. Naproxen은 신장질환 또는 알부민뇨가 의심되는 환자에서 신독성을 악화시킬 수 있어 부적절하다. 신기능에 따라 pregabalin 용량을 조절하고, HbA1c·혈압·요알부민 및 사구체여과율을 함께 관리해야 한다.[10]  \n[참고지침] American Diabetes Association Standards of Care in Diabetes—2020; American Association of Clinical Endocrinology Diabetes Guideline, 2022.\n\n[ITEM: ]\n[정답확인] 기존 가답안으로 제시된 **1번 galactocele은 현재 근거로는 부정확하다.** 보기의 다른 선택지가 없다면 개념적 정답은 **수유 직후의 생리적 유두분비 또는 잔류 유즙 분비**이며, 갈락토셀은 주로 유관 폐쇄로 생긴 유즙성 유방 종괴이다.[43]  \n[보강] 녹색 분비물이 양측성·다공성이고 압박할 때만 나오면 생리적 분비로 영상검사가 필요하지 않을 수 있다. 반대로 자발적·일측성·단일 유관의 장액성 또는 혈성 분비, 종괴가 있으면 유관확장증·관내유두종·유방암을 감별해야 하며 연령에 맞는 초음파와 유방촬영이 권고된다.[35][47]  \n[참고지침] European Society of Breast Imaging symptomatic breast disease recommendations, 2025; ACR Appropriateness Criteria® Evaluation of Nipple Discharge, 2022.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -33,5 +33,14 @@
   "40분",
   "60분"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:49:06.053Z",
+   "chars": 1911
+  }
+ ]
 }

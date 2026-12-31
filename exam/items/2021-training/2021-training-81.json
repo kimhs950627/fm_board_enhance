@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "해설",
- "explanation": "[내분비내과]\n단일 갑상선 결절 (Solitary thyroid nodule)\n진단: TSH 1st - TSH 검소시 갑상선 스캔 - 열결절이면 악성 아니므로 FNA 불필요\nTSH 정상 또는 스캔에서 열결절 아니면 초음파\n* 해리스 19th 에서는 초음파 먼저로 바뀜\n답: 3) 갑상선 초음파",
- "explanation_source": "KMC",
+ "explanation": "[내분비내과]\n단일 갑상선 결절 (Solitary thyroid nodule)\n진단: TSH 1st - TSH 검소시 갑상선 스캔 - 열결절이면 악성 아니므로 FNA 불필요\nTSH 정상 또는 스캔에서 열결절 아니면 초음파\n* 해리스 19th 에서는 초음파 먼저로 바뀜\n답: 3) 갑상선 초음파\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 3번은 **맞다.** 새 정답은 **3) 갑상선 초음파**이다. TSH가 정상인 촉지성 갑상선 결절에서는 초음파로 결절의 실제 크기, 구성, 석회화·경계·세로가로비 및 경부 림프절을 평가하는 것이 우선이다.  \n[보강] 갑상선 스캔은 일반적으로 TSH가 억제되거나 낮은 정상 범위일 때 자율기능성 결절을 확인하기 위해 시행한다. 이 환자의 T3가 낮은 것은 스캔을 우선할 근거가 아니며, TSH도 정상이다. 초음파 결과에 따라 세침흡인검사를 결정하므로 처음부터 5번을 선택하지 않는다. 1.5 cm 결절이라도 세침흡인 여부는 크기만이 아니라 K-TIRADS 초음파 위험도에 따라 결정한다.[43] [36]  \n[참고지침] 대한갑상선학회 2023 갑상선결절 진료 권고안; ATA 갑상선결절·분화갑상선암 지침, 2015; 유럽갑상선학회 갑상선결절 지침, 2023.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "KMC+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -32,5 +32,14 @@
   "갑상선 흡인세포 검사"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['0.35', '0.83', '0.95', '1.76', '12'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['0.35', '0.83', '0.95', '1.76', '12'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:57:45.284Z",
+   "chars": 441
+  }
+ ]
 }

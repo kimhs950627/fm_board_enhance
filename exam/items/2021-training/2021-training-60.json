@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "정답",
- "explanation": "[응급의학과] 약물 중독의 증상\n- Acetaminophen : 간중상(AST, ALT 상승, 황달) - N-acetylcysteine\n- Amphetamine, Cocaine, Caffeine : 빈맥, 고혈압\n- Anticholinergics (암페타민, 디펜히드라민, 아트로핀 등) : 구강 점막 건조, 빈맥, 동공 산대, 요정체, 혼돈\n- Narcotics (헤로인, 코데인 등) : 혼수, 호흡 억제, 저혈압\n- Organophosphate (유기인계 농약) : 동공 축소, 침흘림, 눈물흘림\n- Paraquat (제초제, Gramoxone) : 혼수, 서맥, 폐 손상\n- Methanol : 중추신경계 억제, 시각 장애, 동공 확장\n해독제: Acetaminophen (N-acetylcysteine), Atropine (Physostigmine), Benzodiazepines (Flumazenil), Carbon monoxide (Oxygen), Iron (Deferoxamine), Lead (Calcium-EDTA), Methyl alcohol, ethylene (Ethyl alcohol), Opiates (Naloxone), Organophosphate (Atropine, Pralidoxime)\n* 위세척 (Gastric lavage): 독물 먹은 후 1시간 이내에 시행 시 효과적 - 산, 알칼리에서는 금기\n* 활성탄 (Activated charcoal) : 1차 약제, 4시간 이후는 효과 없음\n=> 점고인, 동공 수축으로 유기인계 농약 -> 아트로핀 or 프랄리독심\ncf. 프랄리독심은 아트로핀 투여 이후 근력 약화 발생시 투여 고려 가능\n(FM Board 는 atropine 이 주로 답으로 되어 있습니다)\n답. 3) 아트로핀 투여 or 4) 프랄리독심 투여",
- "explanation_source": "응급의학과",
+ "explanation": "[응급의학과] 약물 중독의 증상\n- Acetaminophen : 간중상(AST, ALT 상승, 황달) - N-acetylcysteine\n- Amphetamine, Cocaine, Caffeine : 빈맥, 고혈압\n- Anticholinergics (암페타민, 디펜히드라민, 아트로핀 등) : 구강 점막 건조, 빈맥, 동공 산대, 요정체, 혼돈\n- Narcotics (헤로인, 코데인 등) : 혼수, 호흡 억제, 저혈압\n- Organophosphate (유기인계 농약) : 동공 축소, 침흘림, 눈물흘림\n- Paraquat (제초제, Gramoxone) : 혼수, 서맥, 폐 손상\n- Methanol : 중추신경계 억제, 시각 장애, 동공 확장\n해독제: Acetaminophen (N-acetylcysteine), Atropine (Physostigmine), Benzodiazepines (Flumazenil), Carbon monoxide (Oxygen), Iron (Deferoxamine), Lead (Calcium-EDTA), Methyl alcohol, ethylene (Ethyl alcohol), Opiates (Naloxone), Organophosphate (Atropine, Pralidoxime)\n* 위세척 (Gastric lavage): 독물 먹은 후 1시간 이내에 시행 시 효과적 - 산, 알칼리에서는 금기\n* 활성탄 (Activated charcoal) : 1차 약제, 4시간 이후는 효과 없음\n=> 점고인, 동공 수축으로 유기인계 농약 -> 아트로핀 or 프랄리독심\ncf. 프랄리독심은 아트로핀 투여 이후 근력 약화 발생시 투여 고려 가능\n(FM Board 는 atropine 이 주로 답으로 되어 있습니다)\n답. 3) 아트로핀 투여 or 4) 프랄리독심 투여\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **3번이 맞다**. 새 정답은 **3) 아트로핀 투여**이다. 침흘림, 축동, 서맥, 저혈압, 기관지분비물은 중증 유기인계 농약 중독의 전형적 콜린성 위기이다.  \n[보강] 가장 먼저 기도 확보, 산소화·환기 및 오염 제거를 시행하면서 아트로핀을 정맥 투여하고, 기관지분비물·기관지경련과 서맥이 호전될 때까지 반복 증량한다. 동공 크기 정상화가 투여 목표는 아니다. 프랄리독심은 유기인계 중독에서 추가 고려할 수 있으나 아트로핀보다 우선하지 않으며, 임상시험과 메타분석에서는 생존 이득이 일관되지 않았다. 위세척은 흡인 위험 때문에 일상적으로 시행하지 않고, 활성탄도 기도 보호가 확보된 경우에만 제한적으로 고려한다.[6][9][15]  \n[참고지침] American Heart Association 심폐소생술·응급심혈관치료 중독 지침 2025; American Heart Association 중독 관리 지침 2023.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "응급의학과+vera",
  "images_hint": [],
  "flags": [
   "split",
@@ -41,5 +41,14 @@
   "프랄리독심 투여",
   "플루마제닐 투여"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:56:47.966Z",
+   "chars": 476
+  }
+ ]
 }

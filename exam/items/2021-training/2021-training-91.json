@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "답 변경(2023/01/27)",
- "explanation": "[외과 / 소화기내과]\n급성 담낭염 (Acute cholecystitis) : 담석 (GB stone) - RUQ pain, N/V, bilirubin 증가, 오한, 발열\nUS 상에서 shadowing 확인됨. 체위에 따라 이동\n치료 : 무증상이면 경과 관찰, 증상/과거합병증, 3cm 이상, porcelain, wall thickening, APBDU 이면 수술\n약물 치료는 거의 안하긴 함 - UDCA\nCBD stone, choledocholithiasis\n- dx. : ERCP or MRCP - 진단 동시에 치료 가능\n**CBD stone 있는 경우, ERCP with endoscopic sphincterotomy 시행 후 cholecystectomy\n답. 3) laparoscopic cholecystectomy* => 4) ERCP with endoscopic sphincterotomy\n[2023/01/27 답 변경]\n*2020년 25번 문제와 비슷",
- "explanation_source": "외과 / 소화기내과",
+ "explanation": "[외과 / 소화기내과]\n급성 담낭염 (Acute cholecystitis) : 담석 (GB stone) - RUQ pain, N/V, bilirubin 증가, 오한, 발열\nUS 상에서 shadowing 확인됨. 체위에 따라 이동\n치료 : 무증상이면 경과 관찰, 증상/과거합병증, 3cm 이상, porcelain, wall thickening, APBDU 이면 수술\n약물 치료는 거의 안하긴 함 - UDCA\nCBD stone, choledocholithiasis\n- dx. : ERCP or MRCP - 진단 동시에 치료 가능\n**CBD stone 있는 경우, ERCP with endoscopic sphincterotomy 시행 후 cholecystectomy\n답. 3) laparoscopic cholecystectomy* => 4) ERCP with endoscopic sphincterotomy\n[2023/01/27 답 변경]\n*2020년 25번 문제와 비슷\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞으며, 정답은 4) ERCP with endoscopic sphincterotomy**이다. 이 환자는 단순 급성 담낭염이 아니라 담관결석에 의한 **급성 담관염**이다. 발열·오한·황달, 담관 확장과 결석, 백혈구 증가 및 직접 빌리루빈 상승이 함께 있어 항생제만으로 관찰할 상황이 아니며, 담도 감압과 결석 제거가 우선이다.[30]  \n[보강] 기존 해설은 질환을 급성 담낭염으로 설명한 점이 틀렸다. ERCP로 배액 및 결석 제거를 시행하고, 감염과 전신상태가 안정된 뒤 복강경 담낭절제술을 시행한다. ERCP가 실패하거나 불가능하면 경피경간 담도배액(PTBD)을 고려한다. 급성 담관염에서 조기 담도배액은 입원 사망, 30일 사망, 장기부전 위험을 낮추는 방향으로 권고된다.[32]  \n[참고지침] European Society of Gastrointestinal Endoscopy(ESGE) 담관결석 지침 2019; Tokyo Guidelines 2018 급성 담관염 권고.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "외과 / 소화기내과+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -33,5 +33,14 @@
   "percutaneous transhepatic cholangiogram"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['11', '13.3', '16800', '235000', '38'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['11', '13.3', '16800', '235000', '38'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:57:52.203Z",
+   "chars": 512
+  }
+ ]
 }

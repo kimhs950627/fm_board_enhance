@@ -7,8 +7,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "항암치료 후 발생한 찌르는 듯한 통증은 말초신경병증에 의한 신경병성 통증으로 평가할 수 있다. 가바펜틴계 약물에 반응이 불충분하면 삼환계 항우울제나 SNRI 등 다른 기전의 약제를 병용하거나 교체하는 전략을 고려한다. 통증을 악화시키는 약물과 기저 질환, 수면 및 기능 상태를 함께 평가해 치료를 조정한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "항암치료 후 발생한 찌르는 듯한 통증은 말초신경병증에 의한 신경병성 통증으로 평가할 수 있다. 가바펜틴계 약물에 반응이 불충분하면 삼환계 항우울제나 SNRI 등 다른 기전의 약제를 병용하거나 교체하는 전략을 고려한다. 통증을 악화시키는 약물과 기저 질환, 수면 및 기능 상태를 함께 평가해 치료를 조정한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없지만, 제시된 보기만 있다면 **duloxetine(보기 1)**이 정답이다. 항암제 유발 말초신경병증에 의한 찌르는 통증에서 gabapentin 반응이 불충분하면 duloxetine으로 교체하거나 신중히 추가하는 전략을 고려한다.\n\n[보강] 미국임상종양학회(ASCO)는 이미 발생한 통증성 항암제 유발 말초신경병증에서 duloxetine을 가장 근거가 있는 약제로 제시한다. 반면 gabapentin·pregabalin은 예방 목적으로 권고되지 않으며, 치료 효과도 제한적이다. 두 약을 무조건 병용하기보다 통증·졸림·어지럼·보행장애와 신장·간기능을 평가해 교체 또는 단계적 병용을 결정한다. 감각실조나 근력저하가 있으면 항암제 용량감소·중단도 재평가한다.[16][17]\n\n[참고지침] ASCO 항암제 유발 말초신경병증 지침 업데이트(2020), NCCN Adult Cancer Pain 지침(최신판).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "concept_only",
@@ -28,5 +28,14 @@
  "options_clean": [
   "duloxetine"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:48:43.920Z",
+   "chars": 470
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "[호흡기내과]\n만성폐쇄성폐질환 (COPD) : 폐기종, 만성 기관지염, small airway disease - 흡연, 기도 과민성\n증상 : 기침, 객담, exertional dyspnea, 흡연자 - Barrel chest\n진단 : PFT (확장제 흡입 후 FEV1/FVC < 70% 이면 비가역적 기도폐쇄), CXR 에서 increased lung volume\n치료 : 금연, 기관지확장제, 흡입형 스테로이드, 산소, 폐렴구균백신\nFEV<50% or 급성악화 2번 이상: ICS+LABA FEV>50% and 급성악화 1번 평가: SAMA or LAMA\n급성 악화에서: O2 (sat>90 유지), 속효성 기관지 확장제, 항생제, 경구 스테로이드\nCOPD 의 급성 악화 (Acute exacerbation of COPD) : 원인 infection m/c, arrhythmia, pneumothorax, pulmonary thromboembolism\n치료 : short acting bronchodilators, antibiotics, oral glucocorticoid, O2 (m/l, sat > 90%, PaO2 60-65 유지),\nMechanical ventilation (NIPPV, 적응증 PaCO2 > 45mmHg or pH < 7.35)\n기계 환기 (Mechanical ventilator) : 적응증 - 저산소혈증과 동반된 급성 호흡부전, 고탄산형 환기부전\n(1) Hypoxemic respiratory failure : FiO2 > 0.6 임에도 불구하고 SaO2 < 90%\n(2) Hypercarbic respiratory failure : PCO2 > 50mmHg, pH < 7.30\nMechanical ventilation (MV) 적용 기준 PaO2 < 55mmHg or pH < 7.30",
- "explanation_source": "원문",
+ "explanation": "[호흡기내과]\n만성폐쇄성폐질환 (COPD) : 폐기종, 만성 기관지염, small airway disease - 흡연, 기도 과민성\n증상 : 기침, 객담, exertional dyspnea, 흡연자 - Barrel chest\n진단 : PFT (확장제 흡입 후 FEV1/FVC < 70% 이면 비가역적 기도폐쇄), CXR 에서 increased lung volume\n치료 : 금연, 기관지확장제, 흡입형 스테로이드, 산소, 폐렴구균백신\nFEV<50% or 급성악화 2번 이상: ICS+LABA FEV>50% and 급성악화 1번 평가: SAMA or LAMA\n급성 악화에서: O2 (sat>90 유지), 속효성 기관지 확장제, 항생제, 경구 스테로이드\nCOPD 의 급성 악화 (Acute exacerbation of COPD) : 원인 infection m/c, arrhythmia, pneumothorax, pulmonary thromboembolism\n치료 : short acting bronchodilators, antibiotics, oral glucocorticoid, O2 (m/l, sat > 90%, PaO2 60-65 유지),\nMechanical ventilation (NIPPV, 적응증 PaCO2 > 45mmHg or pH < 7.35)\n기계 환기 (Mechanical ventilator) : 적응증 - 저산소혈증과 동반된 급성 호흡부전, 고탄산형 환기부전\n(1) Hypoxemic respiratory failure : FiO2 > 0.6 임에도 불구하고 SaO2 < 90%\n(2) Hypercarbic respiratory failure : PCO2 > 50mmHg, pH < 7.30\nMechanical ventilation (MV) 적용 기준 PaO2 < 55mmHg or pH < 7.30\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **조건부로 맞다. 정답은 4번 기계환기**이다. 다만 현재 지침에서 우선 의미하는 것은 **비침습적 양압환기(NIV)**이며, 곧바로 기관삽관·침습적 인공호흡기를 시행한다는 뜻은 아니다.  \n[보강] PaCO₂ 63 mmHg, pH 7.309, HCO₃⁻ 34 mmol/L은 만성 이산화탄소 저류에 급성 호흡성 산증이 겹친 급성 악화로 해석된다. 의식이 유지되고 기도 보호가 가능하며 혈역학적으로 안정하면 NIV가 우선이며, 치료에도 산증·호흡곤란·저산소혈증이 악화되거나 의식저하·기도보호 실패가 있으면 침습적 환기로 전환한다. 속효성 기관지확장제와 산소 조절도 병행하지만, 보기 중 핵심 조치는 4번이다.[12]  \n[참고지침] German National Guideline for Treating Chronic Respiratory Failure with Noninvasive Ventilation(2025); GOLD 만성폐쇄성폐질환 보고서(최신판).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [
   "split"
@@ -33,5 +33,14 @@
   "pulmonary rehabilitation"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['11800', '15.5', '297000', '34.0', '42.0'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['11800', '15.5', '297000', '34.0', '42.0'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:12.095Z",
+   "chars": 495
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문",
- "explanation": "[안과] - 검열반 (Pinguecula) : 흰자(결막)에 발생하는 볼록하게 솟은 노란색 덩어리. - 군날개 (익상편, pterygium) : 결막주름이나 섬유혈관성 조직이 날개 모양으로 각막을 덮으며 자라나는 안질환. - 노년환 (Gerontoxon) : 노인의 각막 가장자리에 생기는 고리 모양의 혼탁 - 각막의 주변부에 지질이나 단백질 같은 대사물질 침착. - 백내장 (Cataract) : 수정체가 혼탁해져 빛을 제대로 통과하지 못하게 되면서 안개 낀 것처럼 시야가 뿌옇게 흐려짐. - 원추각막 (Conical cornea) : 비염증성 원인에 의해 각막 변형 발생, 비정상적으로 얇아지면서 돌출되어 난시",
- "explanation_source": "원문",
+ "explanation": "[안과] - 검열반 (Pinguecula) : 흰자(결막)에 발생하는 볼록하게 솟은 노란색 덩어리. - 군날개 (익상편, pterygium) : 결막주름이나 섬유혈관성 조직이 날개 모양으로 각막을 덮으며 자라나는 안질환. - 노년환 (Gerontoxon) : 노인의 각막 가장자리에 생기는 고리 모양의 혼탁 - 각막의 주변부에 지질이나 단백질 같은 대사물질 침착. - 백내장 (Cataract) : 수정체가 혼탁해져 빛을 제대로 통과하지 못하게 되면서 안개 낀 것처럼 시야가 뿌옇게 흐려짐. - 원추각막 (Conical cornea) : 비염증성 원인에 의해 각막 변형 발생, 비정상적으로 얇아지면서 돌출되어 난시\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 3) 노년환(arcus senilis, corneal arcus)**이다. 각막 주변부에 투명한 간격을 두고 나타나는 회백색 고리 모양 혼탁은 각막윤부에서 시작하는 지방 침착인 노년환에 해당한다.  \n[보강] 검열반은 각막이 아닌 결막에 생기는 황백색 융기이고, 군날개는 섬유혈관성 결막조직이 각막 안으로 삼각형 모양 침범하는 병변이다. 백내장은 수정체 혼탁이므로 각막 가장자리의 고리 모양 병변과 다르며, 원추각막은 각막 돌출과 불규칙난시를 일으킨다. 49세에서 발생한 각막환은 단순 노화로만 보지 말고 공복 지질검사와 심혈관 위험인자를 확인한다.  \n[참고지침] American Academy of Ophthalmology Preferred Practice Pattern: Comprehensive Adult Medical Eye Evaluation, 2021; European Society of Cardiology cardiovascular prevention guideline, 2021.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "백내장",
   "원추각막"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:55:12.587Z",
+   "chars": 529
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "원문",
- "explanation": "[혈액내과]\n철결핍빈혈(IDA) : 위장관 실혈 의심, 결막 창백, 운동시 호흡 곤란, 피로, 스푼형 손톱 (koilonychia, 콩팥 파임)\nMicrocytic hypochromic anemia, MCV 낮음 - central pallor\nserum iron < 30, TIBC > 360, transferrin sat. < 10, ferritin < 15 cf. 만성질환에서의 빈혈(ACD)는 TIBC 감소\n치료 : ferrous sulfate - 국소부위에 흡수가 잘 되고, 제산제 쓰면 흡수 감소 - 6개월 가량 치료",
- "explanation_source": "원문",
+ "explanation": "[혈액내과]\n철결핍빈혈(IDA) : 위장관 실혈 의심, 결막 창백, 운동시 호흡 곤란, 피로, 스푼형 손톱 (koilonychia, 콩팥 파임)\nMicrocytic hypochromic anemia, MCV 낮음 - central pallor\nserum iron < 30, TIBC > 360, transferrin sat. < 10, ferritin < 15 cf. 만성질환에서의 빈혈(ACD)는 TIBC 감소\n치료 : ferrous sulfate - 국소부위에 흡수가 잘 되고, 제산제 쓰면 흡수 감소 - 6개월 가량 치료\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 4) 철분제 경구 투여**가 가장 적절하다. 사진에서 중심부가 넓게 창백한 적혈구가 관찰되며, 낮은 평균적혈구용적과 함께 철결핍빈혈을 시사한다. 다만 도말 사진만으로 확진할 수는 없다.[19]\n\n[보강] 혈청 페리틴과 트랜스페린 포화도로 철결핍을 확인한다. 기존 해설의 페리틴 15 ng/mL 미만은 유용하지만, 그 이상이면 철결핍이 배제된다는 뜻은 아니다. 미국소화기학회는 빈혈 환자에서 45 ng/mL 미만을 진단 기준으로 제안한다.[4] 월경량과 위장관 출혈 가능성을 평가하고, 철분제 투여 후 2주 내 혈색소 반응을 확인한다.[3] 위장관 실혈은 가능한 원인이지 이 환자에서 확인된 사실은 아니다.\n\n[참고지침] 미국소화기학회 철결핍빈혈 위장관 평가 지침(2020), 영국소화기학회 성인 철결핍빈혈 관리 지침(2021).\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "현미경으로 관찰한 말초혈액 도말 표본. 다수의 적혈구와 일부 백혈구가 보임"
  ],
@@ -35,5 +35,14 @@
  "rewrite_reject": "token_mismatch missing=['0.16', '0.34', '0.69', '0.8', '1.14'] extra=[]",
  "images": [
   "exam/images/2021-training/p0117-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:03.730Z",
+   "chars": 428
+  }
  ]
 }

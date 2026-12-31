@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "해설 내 답",
- "explanation": "[정신건강의학과] 하지불안증후군 (Restless leg syndrome, RLS) : 수면 직전 or 수면 중 하지에 근질거리는 이상감각, 초조함\ntx. IDA 교정, Pramipexole, Ropinirole, L-dopa\n답. 4) pramipexole",
- "explanation_source": "원문",
+ "explanation": "[정신건강의학과] 하지불안증후군 (Restless leg syndrome, RLS) : 수면 직전 or 수면 중 하지에 근질거리는 이상감각, 초조함\ntx. IDA 교정, Pramipexole, Ropinirole, L-dopa\n답. 4) pramipexole\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 **4번 pramipexole은 전통적 치료 기준으로는 맞지만, 현재 지침 기준으로는 틀리다. 새 정답은 2번 gabapentin**이다. 증상은 밤에 악화되고 움직이면 호전되는 하지불안증후군에 합당하다.  \n[보강] 2025년 미국수면의학회 지침은 gabapentin, gabapentin enacarbil, pregabalin을 강하게 권고하고, pramipexole은 장기 치료에서 증상 증강(augmentation) 위험 때문에 조건부 반대한다.[5] 치료 전 페리틴과 철포화도를 확인하여 철결핍을 교정하고, 항히스타민제·도파민 차단제 등 악화 약물을 점검한다. 고령자는 졸림·보행불안정에 주의하며, 신기능 저하 시 gabapentin 감량이 필요하다.[4]  \n[참고지침] 미국수면의학회 하지불안증후군 임상진료지침, 2025; Silber et al 하지불안증후군 치료 알고리즘, 2026.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -37,5 +37,14 @@
   "pramipexole",
   "carbamazepine"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:19.183Z",
+   "chars": 461
+  }
+ ]
 }

@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문",
- "explanation": "[내분비내과] 당뇨병 - 운동요법 : Aerobic exercise, 주당 3일 이상, 최대 심박수 (220-나이) 의 50-70% 를 목표 / 1주에 150분 / 이를 연속 쉬지 말 것. 금기 사항이 없으면 주 2회 이상 근력 운동. - Uncontrolled HTN, Autonomic neuropathy, Peripheral neuropathy, Foot lesion, Untreated proliferative retinopathy 등을 검사-> 이 경우 운동요법을 적극적으로 시행하지 않음. cf. 식후 운동이 저혈당 예방에 좋음 / 인슐린 주사부위의 근육의 운동은 삼가도록",
- "explanation_source": "원문",
+ "explanation": "[내분비내과] 당뇨병 - 운동요법 : Aerobic exercise, 주당 3일 이상, 최대 심박수 (220-나이) 의 50-70% 를 목표 / 1주에 150분 / 이를 연속 쉬지 말 것. 금기 사항이 없으면 주 2회 이상 근력 운동. - Uncontrolled HTN, Autonomic neuropathy, Peripheral neuropathy, Foot lesion, Untreated proliferative retinopathy 등을 검사-> 이 경우 운동요법을 적극적으로 시행하지 않음. cf. 식후 운동이 저혈당 예방에 좋음 / 인슐린 주사부위의 근육의 운동은 삼가도록\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 3번은 대체로 맞다. 새 정답은 **3) 힘을 많이 쓰는 근력운동을 자제한다**이다. 다만 망막병증의 중증도가 제시되지 않아, 중증 비증식성 또는 증식성 망막병증일 때 특히 적용된다. 무증상 당뇨병 환자에게 운동부하검사를 일률적으로 시행하지는 않지만, 이 환자처럼 운동 경험이 적고 심혈관 위험도 및 망막병증 상태가 불명확하면 사전 평가가 필요하다.\n\n[보강] 증식성 또는 중증 비증식성 망막병증에서는 강한 유산소운동이나 발살바를 유발하는 고강도 저항운동이 유리체출혈·망막박리 위험 때문에 제한된다. 인슐린은 운동할 근육에 주사하지 말고 복부 등 다른 부위를 고려하며, 장시간 운동 중 탄수화물은 제한하지 않고 저혈당 예방을 위해 혈당에 따라 보충한다. 운동 전후 혈당 측정과 안과 평가가 중요하다.[7]\n\n[참고지침] 대한당뇨병학회 「2023 당뇨병 진료지침」(2024 발간); 미국당뇨병학회 당뇨병 표준진료 2025.[10]\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "운동부위 근육에 인슐린주사를 놓는다",
   "장시간 운동 시 당 섭취를 제한한다"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:57:45.769Z",
+   "chars": 479
+  }
+ ]
 }

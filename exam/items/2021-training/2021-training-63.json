@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "원문",
- "explanation": "원내감염 (Nosocomial infections) : 3일 이상 입원한 경우 감염 - 요로 감염 m/c, 가장 위험한건 폐렴\nG(-) E. coli (m/c), G(+) S. aureus (MRSA)\n* 전파 경로: 의료인의 손 - 손씻기가 가장 중요 - MRSA, VRE transmission ; 알코올은 spore 없애지 못해서 C. difficile 전파를 막지 못함.",
- "explanation_source": "감염내과",
+ "explanation": "원내감염 (Nosocomial infections) : 3일 이상 입원한 경우 감염 - 요로 감염 m/c, 가장 위험한건 폐렴\nG(-) E. coli (m/c), G(+) S. aureus (MRSA)\n* 전파 경로: 의료인의 손 - 손씻기가 가장 중요 - MRSA, VRE transmission ; 알코올은 spore 없애지 못해서 C. difficile 전파를 막지 못함.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 답안 3번은 맞습니다. 매개체는 3) 의료인입니다.\n[보강] 서로 다른 환자에게서 유전적으로 동일한 VRE가 확인되면\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "감염내과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "수술 기구",
   "환자 식이"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:56:58.850Z",
+   "chars": 76
+  }
+ ]
 }

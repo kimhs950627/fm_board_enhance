@@ -11,8 +11,8 @@
  ],
  "answer": "3",
  "answer_source": "가답안",
- "explanation": "[소화기내과]\n★ 가슴통증 감별진단: CV (ACS, pericarditis, AD), PLM (Pn, PTx), GI (GERD), 기타 (대상포진, 갈비연골염)\n위식도 역류질환 (GERD): 일과성 하부식도 괄약근 이완 (transient LES relaxation), 낮은 LES tone, 식도열공 헤르니아 등의 해부학적 결손\n증상: 가슴쓰림, 흉골하 절양감 (heartburn), 산역류 증상, 흉통, 심킴곤란\n진단: 전형적 증상만으로 진단 가능 - 내시경, 24시간 식도 pH 측정 *내시경에서도 50% 이상 식도점막 손상 소견이 없음 (NERD, Non-erosive esophagitis)\n치료: 생활습관 조절 (흡연, 알코올, 커피, 과식), PPI *아침 식사30분 전\ncf. 약화 약물: anti-cholinergics, CCB, smooth muscle relaxants\ncf. 합병증: 바렛 식도 (10% 에서 Adenocarcinoma)",
- "explanation_source": "소화기내과",
+ "explanation": "[소화기내과]\n★ 가슴통증 감별진단: CV (ACS, pericarditis, AD), PLM (Pn, PTx), GI (GERD), 기타 (대상포진, 갈비연골염)\n위식도 역류질환 (GERD): 일과성 하부식도 괄약근 이완 (transient LES relaxation), 낮은 LES tone, 식도열공 헤르니아 등의 해부학적 결손\n증상: 가슴쓰림, 흉골하 절양감 (heartburn), 산역류 증상, 흉통, 심킴곤란\n진단: 전형적 증상만으로 진단 가능 - 내시경, 24시간 식도 pH 측정 *내시경에서도 50% 이상 식도점막 손상 소견이 없음 (NERD, Non-erosive esophagitis)\n치료: 생활습관 조절 (흡연, 알코올, 커피, 과식), PPI *아침 식사30분 전\ncf. 약화 약물: anti-cholinergics, CCB, smooth muscle relaxants\ncf. 합병증: 바렛 식도 (10% 에서 Adenocarcinoma)\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞음: 3) 양성자펌프억제제 투여**. 역류 증상과 식도염이 의심되는 내시경 소견을 고려할 때 보기 중 우선할 조치다.\n\n[보강] 사진에는 식도 점막의 발적과 불규칙한 손상이 보이나, 한 장만으로 침식 범위나 중증도를 확정하기 어렵다. 원인 불명 체중감소는 경고 증상이므로 기존 해설처럼 증상만으로 진단을 끝내서는 안 된다. 이미 시행한 내시경의 전체 소견을 확인하고 의심 병변이 있으면 조직검사가 필요하다.[7] 중증 미란성 식도염이라면 PPI 치료 후 추적 내시경도 필요하므로, ⑤는 치료를 대체하는 선택지가 아니다.[7] 정상 심전도만으로 심장성 흉통이 완전히 배제되지는 않는다.\n\n[참고지침] 검색된 한국 지침은 없어 미국소화기학회(ACG) 위식도역류질환 진료지침 2022를 적용했다.[7]\n\n**핵심 요점:** PPI 투여가 우선이지만, 체중감소와 내시경의 전체 소견에 대한 평가를 함께 완료해야 한다.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "소화기내과+vera",
  "images_hint": [
   "내시경으로 촬영한 식도 내부 사진"
  ],
@@ -42,5 +42,14 @@
  "rewrite": "ok",
  "images": [
   "exam/images/2021-training/p0040-fig1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:55:50.093Z",
+   "chars": 471
+  }
  ]
 }

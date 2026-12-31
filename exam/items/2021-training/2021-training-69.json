@@ -11,8 +11,8 @@
  ],
  "answer": "2",
  "answer_source": "가답안",
- "explanation": "[정형외과\n견갑부 탈구 (Shoulder dislocation) : subcoracoid m/c, 극상 외상성, 만성 불안정성\n전방 불안정증 (Anterior shoulder instability), 20-30대, 외전, 외회전 탈구 재발, 방카트 병변, 활-삭스 병변 - 수술\n*급성 외상성 견관절 전방탈구 (Acute traumatic anterior dislocation) : 견관절의 내전, 내회전 제한- 가능한 빨리 정복, Stimson 방법",
- "explanation_source": "정형외과",
+ "explanation": "[정형외과\n견갑부 탈구 (Shoulder dislocation) : subcoracoid m/c, 극상 외상성, 만성 불안정성\n전방 불안정증 (Anterior shoulder instability), 20-30대, 외전, 외회전 탈구 재발, 방카트 병변, 활-삭스 병변 - 수술\n*급성 외상성 견관절 전방탈구 (Acute traumatic anterior dislocation) : 견관절의 내전, 내회전 제한- 가능한 빨리 정복, Stimson 방법\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안 2는 맞다. 정답은 **2) 견관절 전방탈구**이다.\n\n[보강] 외상 직후 팔이 외전·외회전된 자세로 고정되고, 내전·내회전에서 통증이 심해지는 것은 전형적인 전방 견관절 탈구 소견이다. 후방 탈구는 주로 내전·내회전 자세와 외회전 제한으로 나타나며, 경련이나 전기손상 뒤에 흔하다. 진단은 전후면 및 액와 또는 견갑 Y 방사선촬영으로 확인하고, 정복 전후 액와신경 감각과 원위부 혈관 상태를 기록한다. 정복은 가능한 한 조기에 시행하되, 골절·신경혈관 손상 또는 정복 실패가 있으면 정형외과 처치가 필요하다.[15]\n\n[참고지침] American College of Emergency Physicians 어깨 탈구 임상정책; American Academy of Orthopaedic Surgeons 어깨 불안정성 지침, 최신판.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "정형외과+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -38,5 +38,14 @@
   "견봉쇄골관절 분리",
   "다방향성 견관절 불안정성"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:56:56.245Z",
+   "chars": 424
+  }
+ ]
 }

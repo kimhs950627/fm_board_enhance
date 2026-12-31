@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "원문 답",
- "explanation": "기관지확장증 bronchiectasis\n- 기관지 내경이 비가역적으로 넓어진, 괴사성 염증이 특징\n- 대량 객혈: 비후된 기관지 동맥 - 항생제, 안정 등으로 호전 안되면 수술적 절제, 기관지 동맥 색전술 고려\n- sx. : 진한 객담 + 지속적 기침, 콧부지 / 흉염력\n- dx. : HRCT (확진)***, CXR (말짐된 기관지 음영 증가, 무기폐, 낭성), sputum study, PFT, bronchoscopy - 벽 두꺼운 낭성 병변, 수포음, CXR 흉막, 기관지벽 비후\n- tx. : 금성기 항생제 치료, mucolytics, 항염증제제 / 기침 억제, 출혈 있는 부위로 늘고, 삼관은 없는 부위로 / 흉부 물리치료 / 기관지동맥색전증 bronchial artery embolization\n인플루엔자, 폐렴구균 접종 cf. H. influenza, 녹농균\n금성기 치료 후 처치 - 호흡 재활\n- 경험적 항생제 : ampicillin, amoxicillin, trimethoprim-sulfamethoxazole, cefaclor\n- P. aeruginosa : quinolone (levofloxacin), 3rd cepha\ncf. steroid 는 우선처치로 적절하지 않다",
- "explanation_source": "원문",
+ "explanation": "기관지확장증 bronchiectasis\n- 기관지 내경이 비가역적으로 넓어진, 괴사성 염증이 특징\n- 대량 객혈: 비후된 기관지 동맥 - 항생제, 안정 등으로 호전 안되면 수술적 절제, 기관지 동맥 색전술 고려\n- sx. : 진한 객담 + 지속적 기침, 콧부지 / 흉염력\n- dx. : HRCT (확진)***, CXR (말짐된 기관지 음영 증가, 무기폐, 낭성), sputum study, PFT, bronchoscopy - 벽 두꺼운 낭성 병변, 수포음, CXR 흉막, 기관지벽 비후\n- tx. : 금성기 항생제 치료, mucolytics, 항염증제제 / 기침 억제, 출혈 있는 부위로 늘고, 삼관은 없는 부위로 / 흉부 물리치료 / 기관지동맥색전증 bronchial artery embolization\n인플루엔자, 폐렴구균 접종 cf. H. influenza, 녹농균\n금성기 치료 후 처치 - 호흡 재활\n- 경험적 항생제 : ampicillin, amoxicillin, trimethoprim-sulfamethoxazole, cefaclor\n- P. aeruginosa : quinolone (levofloxacin), 3rd cepha\ncf. steroid 는 우선처치로 적절하지 않다\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 ⑤ 흉부 컴퓨터단층촬영**이다.\n\n[보강] 반복 폐렴과 평소의 기침·가래, 객혈은 기관지확장증을 시사한다. 사진에서 양측 하폐야의 기관지 주위 음영이 다소 증가해 보이나, 단순 흉부 X선만으로 확진할 수는 없다. 얇은 절편의 흉부 CT로 기관지 확장과 분포를 확인한다.[4] 객혈의 원인과 출혈 부위 평가에는 조영증강 CT가 유용하며, 결핵 등 감별을 위한 객담검사도 필요에 따라 병행한다.[23] 대량 객혈이나 호흡 불안정이 있으면 검사보다 기도 확보와 응급 처치가 우선이다.\n\n[참고지침] 2018 한국 객혈 영상진단 가이드라인, 2018 영국흉부학회 성인 기관지확장증 지침.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "원문+vera",
  "images_hint": [
   "흉부 X-선 사진"
  ],
@@ -42,5 +42,14 @@
   "객담 결핵균도말검사",
   "흉부 컴퓨터단층촬영"
  ],
- "rewrite": "ok"
+ "rewrite": "ok",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:55:27.841Z",
+   "chars": 349
+  }
+ ]
 }

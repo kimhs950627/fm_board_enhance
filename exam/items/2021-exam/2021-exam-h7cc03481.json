@@ -11,8 +11,8 @@
  ],
  "answer": "4",
  "answer_source": "필기",
- "explanation": "5권 이비인후과 55p 첫번째 문제(2019 인트레이닝), 57p 첫번째 문제(2016 전문의) 내용처럼 '국소용 비강 내 스테로이드제'가 답입니다.",
- "explanation_source": "필기",
+ "explanation": "5권 이비인후과 55p 첫번째 문제(2019 인트레이닝), 57p 첫번째 문제(2016 전문의) 내용처럼 '국소용 비강 내 스테로이드제'가 답입니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 4) 국소용 비강 내 스테로이드제**이다. 1년 내내 지속되고 수면을 방해할 정도로 중등도 이상인 알레르기 비염에서는 비강 내 스테로이드가 경구 항히스타민제, 류코트리엔 길항제보다 효과적이다. [보강] 비강 내 항히스타민제도 선택 가능하지만 일반적으로 비강 내 스테로이드가 우선이다. 증상이 충분히 조절되지 않으면 비강 내 항히스타민제 병용제제를 고려할 수 있다. 비점막수축제의 장기 사용은 반동성 비염 때문에 부적절하다. 2024–2025년 ARIA 지침은 비강 내 스테로이드를 경구 항히스타민제보다 강하게 권고한다.[3] 경구 항히스타민제 및 류코트리엔 길항제보다 비강 치료가 증상과 삶의 질 개선에 우수하다.[13]  \n[참고지침] ARIA-EAACI 알레르기 비염 지침 2024–2025; 미국 Rhinitis Practice Parameter 2020; Japanese Guidelines for Allergic Rhinitis 2020.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "필기+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -30,5 +30,14 @@
   "국소용 비점막수축제"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['2'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['2'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:42:30.706Z",
+   "chars": 501
+  }
+ ]
 }

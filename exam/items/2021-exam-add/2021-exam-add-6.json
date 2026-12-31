@@ -11,8 +11,8 @@
  ],
  "answer": null,
  "answer_source": null,
- "explanation": "간찰진은 피부가 접히는 부위에서 마찰과 습기, 열이 작용해 발생하는 염증성 피부질환으로 비만과 당뇨가 위험인자가 될 수 있다. 겨드랑이 등에 화끈거림과 가려움, 짓무름, 진물이 나타나며 세균이나 칸디다에 의한 2차 감염을 감별해야 한다. 치료는 습기와 마찰을 줄이고 피부를 건조하게 유지하면서 국소 항염증제와 감염 동반 여부에 따른 처치를 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "간찰진은 피부가 접히는 부위에서 마찰과 습기, 열이 작용해 발생하는 염증성 피부질환으로 비만과 당뇨가 위험인자가 될 수 있다. 겨드랑이 등에 화끈거림과 가려움, 짓무름, 진물이 나타나며 세균이나 칸디다에 의한 2차 감염을 감별해야 한다. 치료는 습기와 마찰을 줄이고 피부를 건조하게 유지하면서 국소 항염증제와 감염 동반 여부에 따른 처치를 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[문항 1 | id=2021-exam-add-6]\n[정답확인] 기존 가답안이 기록되지 않아 판정할 수 없다. 문구가 복원된 보기 중 정답을 특정하기 어렵다. 단순 간찰진이라면 습기\n[ITEM: 문항 1 | id=2021-exam-add-6]\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 제시된 보기 중 정답은 **4) ketoconazole**이다. 임상적으로는 칸디다성 간찰진으로 보이며, 국소 azole계 항진균제 또는 nystatin이 적절하다.  \n[보강] 비만과 당뇨는 간찰진 및 칸디다 중복감염의 위험인자이다. 피부를 건조하게 하고 마찰·밀폐를 줄이는 것이 기본이며, 위성 구진·농포가 있으면 칸디다를 의심한다. 국소 ketoconazole은 보기 중 가장 적절하지만 clotrimazole, miconazole, nystatin도 동등한 선택이다. 전신 doxycycline·erythromycin은 단순 간찰진이나 표재성 칸디다증에 적응되지 않으며, steroid 단독 사용은 감염을 악화시킬 수 있다. 치료 불응 시 KOH 검사와 세균·진균 배양을 고려한다.[4][5][6]  \n[참고지침] Cutaneous candidiasis evidence-based review, 2019; Recurrent candidal intertrigo: challenges and solutions, 2018; 독일 피부과학회 감염성 간찰진 지침, 2026.\n\n[ITEM: 문항 2 | id=2021-exam-add-63]\n[정답확인] 기존 가답안의 **엎드려 손목에 추를 매다는 Stimson 정복법**은 전방 어깨 탈구의 폐쇄정복 방법이므로 개념상 맞다. 다만 실제 처치는 정복 전후 방사선 검사, 진통·진정, 신경혈관 평가를 포함해야 한다.  \n[보강] 삼각근 윤곽 소실과 견봉 아래 함몰은 전방 견관절 탈구에 합당하며, 액와신경 손상 여부를 확인하기 위해 삼각근 수축과 어깨 외측 감각을 정복 전후 평가한다. Stimson법처럼 환자를 복와위로 하고 팔을 자연스럽게 늘어뜨리는 방법은 근육 이완을 이용한다. 무리한 견인이나 반복 시도는 골절·신경손상 위험이 있어 영상 확인 후 숙련자가 시행하며, 정복 뒤에는 재촬영과 단기간 sling 고정, 조기 재활이 권고된다.[12]  \n[참고지침] Clinical practice on treatment of primary traumatic anterior shoulder dislocation, 2026; ESSKA-ESA traumatic anterior shoulder instability consensus, 2024/2026.\n\n[ITEM: 문항 3 | id=2021-exam-add-68]\n[정답확인] 기존 가답안 **SSRI fluoxetine**은 정답으로 볼 수 있다. 보기가 복원되지 않았으므로 개념상 정답은 **SSRI와 노출 및 반응방지(ERP) 치료**이며, 약물 보기만 있었다면 fluoxetine은 적절한 선택이다.  \n[보강] 손 씻기와 오염·배변 관련 반복행동은 강박장애에 해당하며, 강박성 인격장애와 달리 환자가 증상을 불편하게 느끼고 저항하려는 경향이 있다. 64세에서는 SSRI를 저용량으로 시작해 서서히 증량하고, 약물치료와 ERP를 병행하는 것이 합리적이다. Fluoxetine은 반감기가 길고 약물상호작용 및 불면·초조를 확인해야 하며, clomipramine은 고령에서 항콜린성 작용·기립성 저혈압·부정맥 때문에 일반적으로 후순위이다. 충분한 반응에는 우울증보다 긴 치료기간이 필요하다.  \n[참고지침] NICE Obsessive-compulsive disorder guideline, 2005(2014 update); American Psychiatric Association Practice Guideline for OCD, 2007.\n\n[ITEM: 문항 4 | id=2021-exam-add-69]\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 이 증상만으로는 담석성 통증보다 **기능성 소화불량 또는 상부위장관 질환을 우선 평가**해야 하며, 전형적인 담도산통이 확인될 때 복강경 담낭절제술을 시행하는 것이 맞다.  \n[보강] 식후 더부룩함·트림 후 호전은 담석의 전형적 증상인 지속적인 우상복부 또는 명치 통증과 다르다. 따라서 담낭 확대와 결석이 있어도 우연히 발견된 무증상 담석일 수 있어 즉시 수술하지 않는다. 77세에서는 간기능검사, 복부초음파의 담관 확장·담낭벽·종괴 확인이 필요하고, 지속적인 소화불량은 위내시경으로 위암·궤양 등을 배제한다. 발열, 지속적 우상복부 통증, 황달, 구토 또는 췌장효소 상승이 있으면 급성 담낭염·총담관결석·췌장염 평가와 응급 의뢰가 필요하다.  \n[참고지침] Tokyo Guidelines 2018 for acute cholecystitis/cholangitis; NICE Gallstone disease guideline, 2014; EASL Clinical Practice Guidelines on gallstones, 2016.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "answer_missing",
@@ -39,5 +39,14 @@
   "ketoconazole ???",
   "steroid?? (prednisolone?)"
  ],
- "rewrite": "raw"
+ "rewrite": "raw",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:44:01.155Z",
+   "chars": 2463
+  }
+ ]
 }

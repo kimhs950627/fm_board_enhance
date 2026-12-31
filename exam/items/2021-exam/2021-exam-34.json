@@ -5,8 +5,8 @@
  "options": [],
  "answer": "praziquantel",
  "answer_source": "원문",
- "explanation": "민물고기 생식 후 발생하는 간흡충증은 담관염, 담석증, 담도암 위험과 관련된다. 민물고기 생식력이 핵심 위험인자이며 대변 충란 검출로 진단을 확인한다. 치료는 praziquantel을 사용하고, 담관 합병증 동반 여부를 평가한다. 폐흡충은 민물 게 생식과 관련되므로 섭취력을 구분해 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "민물고기 생식 후 발생하는 간흡충증은 담관염, 담석증, 담도암 위험과 관련된다. 민물고기 생식력이 핵심 위험인자이며 대변 충란 검출로 진단을 확인한다. 치료는 praziquantel을 사용하고, 담관 합병증 동반 여부를 평가한다. 폐흡충은 민물 게 생식과 관련되므로 섭취력을 구분해 확인한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 praziquantel**이다. 민물고기 생식 후 발생하는 선충이 아니라 **간흡충증(clonorchiasis)**을 묻는 문항이라면 praziquantel이 표준 치료이다.  \n[보강] 간흡충은 생민물고기 섭취로 감염되며, 대변 농축검사 또는 반복적인 충란검사로 진단한다. 만성 감염은 담관염, 담도확장, 담석 및 담관암 위험과 관련된다. 일반적인 치료는 praziquantel 25 mg/kg을 1일 3회, 2~3일 투여하는 요법이다. 반면 생민물게·가재 섭취와 폐흡충증을 묻는 경우에도 praziquantel이 사용될 수 있으나, 감염 부위와 진단검사가 다르므로 음식 종류를 구분해야 한다.[3]  \n[참고지침] WHO 간흡충증 치료 권고; *UK guidelines for the investigation and management of eosinophilia in returning travellers and migrants* (2024); *Clonorchiasis* (Lancet, 2015).\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete"
@@ -20,5 +20,14 @@
  "stem_clean": "1교시 34번: 선천장 민물회 먹은 아저씨 치료제",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['1', '34'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['1', '34'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:48:44.307Z",
+   "chars": 534
+  }
+ ]
 }

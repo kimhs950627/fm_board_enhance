@@ -11,8 +11,8 @@
  ],
  "answer": "5",
  "answer_source": "필기(불확실)",
- "explanation": "심방세동에서 저혈압 등 혈역학적 불안정이 동반되면 응급 동기화 심율동전환이 우선이다. 안정적이면 심박수 조절과 리듬 조절, 뇌졸중 예방을 위한 항응고를 함께 결정한다. 승모판 치환술, 특히 기계판막 병력은 항응고 필요성이 높아 aspirin만으로 대체하지 않는다. digoxin, metoprolol, amiodarone은 심박수·리듬 조절 약물로 상황에 따라 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 일반 원칙 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept-general",
+ "explanation": "심방세동에서 저혈압 등 혈역학적 불안정이 동반되면 응급 동기화 심율동전환이 우선이다. 안정적이면 심박수 조절과 리듬 조절, 뇌졸중 예방을 위한 항응고를 함께 결정한다. 승모판 치환술, 특히 기계판막 병력은 항응고 필요성이 높아 aspirin만으로 대체하지 않는다. digoxin, metoprolol, amiodarone은 심박수·리듬 조절 약물로 상황에 따라 선택한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 일반 원칙 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 **맞다. 정답은 5) 동기화 직류 심율동전환**이다. 심방세동으로 추정되는 빈맥성 부정맥과 증상성 저혈압(BP 90/60mmHg)이 동반되어 혈역학적 불안정으로 판단한다. 다만 심박수 78회로 실제 심방세동 여부와 저혈압의 원인은 심전도·재측정으로 확인해야 한다.\n\n[보강] 혈역학적으로 불안정한 심방세동은 약물보다 즉시 동기화 심율동전환이 우선이다. 기계적 승모판막 환자는 장기 와파린이 필요하며, 심율동전환 전후 항응고를 가능한 한 신속히 시행한다. 기계판막에는 직접경구항응고제와 aspirin 단독요법을 사용할 수 없다.[18]\n\n[참고지침] 2019 AHA/ACC/HRS 심방세동 지침; 2024 AHA/ACC 비심장수술 주술기 심혈관 관리 지침. 한국 심방세동 지침은 검색 결과에서 직접 확인되지 않았다.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept-general+vera",
  "images_hint": [],
  "flags": [],
  "year": 2021,
@@ -30,5 +30,14 @@
   "dc cardioversion"
  ],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['ekg', 'fib', 'nsr', 'stable'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['ekg', 'fib', 'nsr', 'stable'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:41:51.845Z",
+   "chars": 417
+  }
+ ]
 }

@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "요로결석은 옆구리 통증과 혈뇨, CVAT 양성 등으로 의심하며, 비조영 CT가 결석의 크기와 위치를 확인하고 다른 원인을 감별하는 데 가장 적합하다. 결석 크기에 따라 수분 섭취와 진통제, 알파차단제 등 보존적 치료, 체외충격파쇄석술, 요관내시경, 경피적 신절석술을 선택한다. 합병증이나 폐색이 있으면 요관 스텐트나 경피적 신루술로 감압을 우선 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.",
- "explanation_source": "concept",
+ "explanation": "요로결석은 옆구리 통증과 혈뇨, CVAT 양성 등으로 의심하며, 비조영 CT가 결석의 크기와 위치를 확인하고 다른 원인을 감별하는 데 가장 적합하다. 결석 크기에 따라 수분 섭취와 진통제, 알파차단제 등 보존적 치료, 체외충격파쇄석술, 요관내시경, 경피적 신절석술을 선택한다. 합병증이나 폐색이 있으면 요관 스텐트나 경피적 신루술로 감압을 우선 고려한다.\n\n※ 원문 복원이 부족하여 deepseek-v4.1-flash가 기본 교재(base)를 바탕으로 개념만 정리했습니다.\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없고, **보기와 KUB 사진이 복원되지 않아 특정 보기 번호나 결석 종류를 확정할 수 없다.** KUB에서 보이는 요관 결석이라면 방사선불투과성 결석, 대개 칼슘계 결석을 시사하지만 사진만으로 칼슘옥살산염·칼슘인산염·감염석을 구분할 수는 없다. 따라서 개념상 정답은 “KUB상 요관을 따라 보이는 방사선불투과성 결석”이다.\n\n[보강] KUB는 급성 요관결석의 진단 민감도가 제한적이며, 성인에서 결석의 크기·위치·폐색·밀도를 확정하는 검사는 저선량 비조영 CT이다. KUB는 이미 알려진 방사선불투과성 결석의 추적에 더 유용하다. 발열, 감염, 단일 신장 또는 폐색을 동반하면 결석 제거보다 요관 스텐트나 경피적 신루를 통한 긴급 감압이 우선이다.[40][41][47]\n\n[참고지침] American Urological Association Guideline on Kidney and Ureteral Stones, 2025; European Association of Urology Guidelines on Urolithiasis, 2025; Urological Association of Asia Clinical Guideline for Urinary Stone Disease, 2019; NICE Renal and Ureteric Stones Guideline, 2019.\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "answer_unclear",
@@ -26,5 +26,14 @@
  "images": [],
  "explanation_images": [
   "exam/images/2021-exam-add/p0002-m1.webp"
+ ],
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:43:41.927Z",
+   "chars": 678
+  }
  ]
 }

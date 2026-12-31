@@ -5,8 +5,8 @@
  "options": [],
  "answer": null,
  "answer_source": null,
- "explanation": "인공관절 주변 감염에서 S. aureus가 동정되고 oxacillin 내성이면 methicillin-resistant S. aureus를 고려해야 한다. Penicillin, oxacillin, ampicillin에 모두 내성인 경우 베타락탐 계열은 적절하지 않으므로 감수성 결과에 맞는 항균제를 선택한다. 인공관절 감염은 항생제만으로 부족할 수 있어 배양 결과와 함께 수술적 처치 및 감염내과 협진을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).",
- "explanation_source": "concept",
+ "explanation": "인공관절 주변 감염에서 S. aureus가 동정되고 oxacillin 내성이면 methicillin-resistant S. aureus를 고려해야 한다. Penicillin, oxacillin, ampicillin에 모두 내성인 경우 베타락탐 계열은 적절하지 않으므로 감수성 결과에 맞는 항균제를 선택한다. 인공관절 감염은 항생제만으로 부족할 수 있어 배양 결과와 함께 수술적 처치 및 감염내과 협진을 고려한다.\n\n※ 이 해설은 deepseek-v4.1-flash 가 기본 교재·근거 자료 를 참고해 개념만 정리했습니다(정답 미확정).\n\n【Vera Health 재추론 보강】\n[정답확인] 기존 가답안은 기록이 없어 판정할 수 없다. 새 정답은 **oxacillin 내성으로 판단되는 메티실린내성 황색포도알균(MRSA) 인공관절주위감염에는 정맥주사 반코마이신**이다. 신기능에 따라 용량·투여간격과 혈중농도 감시가 필요하며, 대안으로 다프토마이신을 고려할 수 있다.[3]  \n[보강] 단순히 감수성 결과에 맞는 약제를 고르는 문제를 넘어, 인공관절 감염은 생물막 때문에 항생제 단독으로 치료하기 어렵다. 급성 감염이고 삽입물이 안정적이면 변연절제·항생제·삽입물 유지(DAIR)를, 만성 감염이나 불안정한 삽입물이면 교환술을 검토한다. 삽입물 유지 시 리팜피신은 감수성 약제와 병용할 수 있으나 단독 사용은 금기이다. 당뇨병·만성콩팥병이 있어 감염내과 및 정형외과 협진이 필요하다.  \n[참고지침] IDSA 인공관절감염 지침, 2013; WHO AWaRe 항균제 지침, 2024; ESCMID 생물막감염 지침, 2015.\n\n\n\n※ 이 보강은 Vera Health로 다시 추론해 기존 해설에 덧붙였습니다.",
+ "explanation_source": "concept+vera",
  "images_hint": [],
  "flags": [
   "options_incomplete",
@@ -20,5 +20,14 @@
  "stem_clean": "78세 여자가 무릎 관절 치환술 후 수술 봉합 부위에 발적, 부종, 압통이 있어 시행한 천자액 배양검사에서 S. aureus 가 동정되었다. 당뇨병, 만성콩팥병, 천식으로 치료 중이다. 항생제 감수성 결과는 아래와 같다. 적절한 항균제는?\nPenicillin : R    Oxacillin : R    Ampicillin : R",
  "options_clean": [],
  "rewrite": "raw",
- "rewrite_reject": "token_mismatch missing=['ampicillin', 'aureus', 'oxacillin', 'penicillin'] extra=[]"
+ "rewrite_reject": "token_mismatch missing=['ampicillin', 'aureus', 'oxacillin', 'penicillin'] extra=[]",
+ "augmented": [
+  {
+   "provider": "vera",
+   "model": "vera",
+   "label": "Vera Health",
+   "at": "2026-12-31T16:58:19.174Z",
+   "chars": 473
+  }
+ ]
 }
